@@ -1,0 +1,579 @@
+{
+ "name": "Bell Ringer (endgame)",
+ "author": "Low-button builds",
+ "description": "Hold one key with empty hands: images of yourself slam the ground with Falling Thunder at the nearest enemy, and the bells that appear around you burst and ring when the slams hit them.",
+ "ascendancy": "Monk1",
+ "passives": [
+  {
+   "id": "attack_speed25",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence3",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence4",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence5",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "shadow_monk_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence9",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence10",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity6",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes28",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence7",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes41",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity44",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity43",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "passive_keystone_hollow_palm_technique",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals12",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals3",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning43",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning41",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack25",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed5",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed30",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield26",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield35_",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration11",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration8",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration17",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed47",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed37",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack41__",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack42",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack43",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack45",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes75",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "evasion_and_energy_shield30",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield36",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield32",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield31",
+   "weapon_set": 0
+  },
+  {
+   "id": "shock10",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMonk1Small6",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMonk1Notable7",
+   "weapon_set": 0
+  },
+  {
+   "id": "shock9",
+   "weapon_set": 0
+  },
+  {
+   "id": "shock12",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield34",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield28",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks44",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks51",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks52",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks58",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes35",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "lightning_penetration7",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning_penetration24",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield27",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_monk_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield17",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield15",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence66",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes25",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes76",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "AscendancyMonk1Small4",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMonk1Notable3",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence64",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack_speed26",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed10",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed36",
+   "weapon_set": 0
+  },
+  {
+   "id": "monkchakra1",
+   "weapon_set": 0
+  },
+  {
+   "id": "monkchakra2_",
+   "weapon_set": 0
+  },
+  {
+   "id": "monkchakra3",
+   "weapon_set": 0
+  },
+  {
+   "id": "monkchakra6",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes22_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity41",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes26",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack18",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_leech2",
+   "weapon_set": 0
+  },
+  {
+   "id": "accuracy30",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity59",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity58",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "melee27",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee13",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee14_",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee38",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes40",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence81",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes39",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence19",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence18",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence17",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence16",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence88",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "lightning_penetration8",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning_penetration10",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning_penetration25",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental20",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMonk1Small3",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMonk1Notable8",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold_penetration22",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity42",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity40",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "evasion_and_energy_shield24",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield23",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield25",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes56",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence62",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes68",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "triggers6",
+   "weapon_set": 0
+  },
+  {
+   "id": "triggers10",
+   "weapon_set": 0
+  },
+  {
+   "id": "triggers18",
+   "weapon_set": 0
+  },
+  {
+   "id": "jewel_slot2003",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMonk1Small5",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMonk1Notable4",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed11",
+   "weapon_set": 0
+  },
+  {
+   "id": "jewel_slot1996",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_recovery13",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence84",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "mana_regeneration46",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration45",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration50_",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield16",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield10",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield9_",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield14",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee15",
+   "weapon_set": 0
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemHeraldOfThunder",
+   "additional_text": "Level 16. Automatic. 30 Spirit."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemGhostDance",
+   "additional_text": "Level 20. Automatic. 40 Spirit with Clarity I.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemClarity"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "additional_text": "Level 16. Automatic. 30 Spirit."
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Grinning Mask}}\n<grey>{84% increased Evasion and Energy Shield}\n<grey>{+150 to maximum Life}\n<grey>{+90 to Evasion Rating}\n<grey>{+30 to maximum Energy Shield}\n<grey>{+35% to Fire Resistance}\n<grey>{+35% to Cold Resistance}\n\nIncreased Evasion and Energy Shield, flat Evasion and Energy Shield, life and two resistances."
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Austere Garb}}\n<grey>{92% increased Evasion and Energy Shield}\n<grey>{+180 to maximum Life}\n<grey>{+120 to Evasion Rating}\n<grey>{+37 to maximum Energy Shield}\n<grey>{+35% to Lightning Resistance}\n<grey>{+20% to Chaos Resistance}\n\nThe highest Evasion and Energy Shield garb or jacket you can find, with the increased and the flat defence prefix, life, a resistance and chaos resistance."
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Fists of Stone}}\n<grey>{Has +3 to Evasion Rating per 2 player levels}\n<grey>{Has +1 to maximum Energy Shield per 2 player levels}\n<grey>{Attacks Gain 19% of Damage as Extra Lightning Damage}\n<grey>{Attacks Gain 19% of Damage as Extra Physical Damage}\n<grey>{15% more Global Evasion Rating and Energy Shield}\n<grey>{+2% to Maximum Lightning Resistance}\n<grey>{+35% to Lightning Resistance}\n<grey>{21% increased Cooldown Recovery Rate}\n\nShown as Fists of Stone. In your bags: two damage prefixes of the level 65 tier, 68-79% increased Evasion and Energy Shield, 31-35% lightning resistance and 21-24 Intelligence."
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Daggerfoot Shoes}}\n<grey>{30% increased Movement Speed}\n<grey>{+145 to maximum Life}\n<grey>{80% increased Evasion and Energy Shield}\n<grey>{+35% to Cold Resistance}\n<grey>{+34% to Lightning Resistance}\n\n30% movement speed, life, increased Evasion and Energy Shield and two resistances."
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+145 to maximum Life}\n<grey>{32% increased Evasion Rating}\n<grey>{+14% to all Elemental Resistances}\n<grey>{52% increased Mana Regeneration Rate}\n\n+2 to Level of all Melee Skills (from item level 41), life, increased Evasion Rating, all resistances and mana regeneration."
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{Adds 2 to 50 Lightning damage to Attacks}\n<grey>{+130 to maximum Life}\n<grey>{+130 to maximum Mana}\n<grey>{+35% to Cold Resistance}\n<grey>{52% increased Mana Regeneration Rate}\n\nRuby Ring with Adds Lightning Damage to Attacks, life, mana, cold resistance and mana regeneration."
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+28% to Lightning Resistance}\n<grey>{Adds 11 to 21 Physical Damage to Attacks}\n<grey>{+130 to maximum Life}\n<grey>{+125 to maximum Mana}\n<grey>{+35% to Fire Resistance}\n<grey>{50% increased Mana Regeneration Rate}\n\nTopaz Ring with Adds Physical Damage to Attacks, life, mana, fire resistance and mana regeneration."
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{+170 to maximum Life}\n<grey>{+115 to maximum Mana}\n<grey>{+35% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n<grey>{+24% to Cold Resistance}\n\nLife, mana, fire, cold and chaos resistance."
+  }
+ ]
+}

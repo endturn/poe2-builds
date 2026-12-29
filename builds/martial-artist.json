@@ -1,0 +1,1304 @@
+{
+  "slug": "martial-artist",
+  "name": "Bell Ringer",
+  "class": "Monk",
+  "ascendancy": "Martial Artist",
+  "default_attribute": "Dexterity",
+  "tagline": "Hold one key with empty hands: images of yourself slam the ground with Falling Thunder at the nearest enemy, and the bells that appear around you burst and ring when the slams hit them.",
+  "buttons": {
+    "maps": "1",
+    "bosses": "1",
+    "maps_detail": "Hold Hollow Form and walk into the pack. Images appear near your cursor, and each one turns to the closest enemy and performs one Falling Thunder. Bells, their shockwaves, Hollow Resonance, Herald of Thunder, Ghost Dance and Wind Dancer need no key. Before level 22 you hold Falling Thunder yourself (also 1 button).",
+    "bosses_detail": "The same held key. Stand within 3 metres so the slams also cover your bells, and let go to walk out of telegraphed attacks: you move slowly while channelling. A long fight may need a Mana Flask press."
+  },
+  "summary": [
+    "Bell Ringer is an unarmed lightning attack build with one held key. Hollow Form, the Martial Artist's channelled skill, creates images of you that each perform one Falling Thunder at the closest enemy. Hollow Palm Technique lets you attack with empty hands, so there is no weapon to find: damage follows gem level, and the Evasion and Energy Shield on your armour become attack speed and critical hit chance.",
+    "Hollow Focus makes bells appear around you. Any hit of yours bursts a bell for a shockwave, and a hit against a bell is always a critical hit. That critical hit keeps Crashing Wave active and rings Hollow Resonance for a second burst, and the Resonance trigger keeps Dynamism active. 1.0 removed almost all critical hit chance from the tree; the bells are how this build still lands a critical hit every couple of seconds.",
+    "Choose this if you want a melee character that plays with one key and never needs a weapon drop. Know the limits: Martial Artist has nothing that works with zero keys, you fight within a few metres of the enemy, you walk slowly while the key is held, and Path of Building cannot compute the images, the bell shockwaves or Hollow Resonance. The damage figure on this page is Falling Thunder used by hand with the same supports."
+  ],
+  "how_it_works": [
+    {
+      "title": "Empty hands instead of a weapon",
+      "text": "Hollow Palm Technique: you can attack as though using a Quarterstaff while both hand slots are empty. The base physical damage of those attacks comes from the skill's gem level (180 to 270 at gem level 20 in Path of Building's table), not from an item. Each 75 Evasion on your armour pieces is 1% more attack speed, and each 10 Energy Shield on them is +0.1% critical hit chance."
+    },
+    {
+      "title": "One held key creates images",
+      "text": "Hollow Form is a channelled Meta skill with Falling Thunder socketed in it. While you hold it, images of you appear near the target location, up to 6 metres away. Each image performs Falling Thunder once, at the closest enemy, then vanishes. Socketed skills deal 15% less damage and have 30% less attack speed. Each image spends 80% of Falling Thunder's mana cost. Hollow Form reserves no Spirit in Path of Building."
+    },
+    {
+      "title": "Falling Thunder is the slam",
+      "text": "A slam in a cone 4 metres long that converts 60% of its physical damage to lightning. Lightning Attunement adds 25% of damage as extra lightning. Images cannot perform channelled or conditional skills and attack only once each, so a combo skill gives them nothing; a single wide slam is the right shape. Falling Thunder's Power Charge projectiles are not used: Hollow Form cannot gain or spend charges."
+    },
+    {
+      "title": "Bells give guaranteed critical hits",
+      "text": "Hollow Focus is a persistent buff. A bell appears within 3 metres of you every 3 to 2.05 seconds (gem level 1 to 20), up to 3 at once. Your hits destroy a bell and create a shockwave in a 2.3 metre radius for 90% to 237% of attack damage. Hits against bells are always critical hits. Cooldown Recovery Rate makes bells appear faster. Path of Building reserves no Spirit for it."
+    },
+    {
+      "title": "The critical hit turns two bonuses on",
+      "text": "Crashing Wave gives 35% increased Damage if you have dealt a critical hit in the past 8 seconds: every burst bell renews it. From early maps, Hollow Resonance rings on critical hits with other skills: 60% to 187% of attack damage in 2 metres, with three stored uses and a 0.5 second cooldown. It is a triggered skill, so Dynamism (40% increased Damage if you've Triggered a Skill Recently) stays on as well."
+    },
+    {
+      "title": "Gloves become damage",
+      "text": "Way of the Stonefist turns any gloves into Fists of Stone and rewrites their modifiers. Each Adds Lightning or Physical Damage to Attacks prefix becomes Attacks Gain 10% to 23% of Damage as Extra damage of that type; the lowest tier already gives 10%. A resistance suffix also gives +1% to +3% maximum resistance. An Intelligence suffix becomes increased Cooldown Recovery Rate, which speeds up the bells. Life and mana on gloves turn into low-life and low-mana modifiers: do not look for them."
+    },
+    {
+      "title": "Three automatic buffs on 100 Spirit",
+      "text": "The three skulls give 100 Spirit and you carry no sceptre. Herald of Thunder: after an attack hit kills a Shocked enemy, your next attack hits release lightning bolts. Ghost Dance: a Ghost Shroud is consumed when you are hit and restores Energy Shield based on Evasion. Wind Dancer: more Evasion per stage, and a knockback burst when you are hit. Clarity I on Ghost Dance spends the last 10 Spirit on mana regeneration."
+    },
+    {
+      "title": "Defence is Evasion, Energy Shield and life",
+      "text": "Hybrid Evasion and Energy Shield armour with life on every piece, deflection from First Teachings of the Keeper, Rakiata's Lesson and The Soul Meridian, and capped resistances from Act 2. Chakra of Thought takes 8% of damage from mana before life. You have no armour, so large physical hits are the danger."
+    }
+  ],
+  "strengths": [
+    "One held key from level 1 to tier 15 maps. The images pick their own targets.",
+    "No weapon, ever. Hollow Palm Technique scales with gem level, so a self-found start cannot stall on a quarterstaff drop.",
+    "A guaranteed critical hit each time a bell bursts, in a patch with almost no critical hit chance on the tree.",
+    "Way of the Stonefist makes any gloves with a damage prefix useful and ignores their attribute requirements.",
+    "No unique item needed. If the images disappoint, the same character holds Falling Thunder directly, which is exactly what Path of Building computes."
+  ],
+  "weaknesses": [
+    "Not zero buttons. Martial Artist has no automatic effect: you hold a key in every fight.",
+    "Melee range. Bells appear within 3 metres of you and images within 6.",
+    "You walk slowly while channelling. The datamined penalty is 80% less movement speed while Hollow Form is performed; whether it eases during the channel is unverified. Let go of the key to reposition.",
+    "Path of Building cannot compute how fast images are created, the bell shockwaves or Hollow Resonance. The 30,300.98 damage per second at the last stage is Falling Thunder used by hand against a pinnacle boss.",
+    "No weapon means two fewer item slots. Every other slot has to carry resistances.",
+    "Mana. Each image spends 80% of Falling Thunder's cost, so rings and the amulet need mana regeneration.",
+    "Zero armour, and only a 66% chance to hit in Act 1: unarmed attacks have no weapon accuracy."
+  ],
+  "originality": "The published Martial Artist was Hollow Form with Whirling Assault and Power Charges. Maxroll moved it to its dead tier in 1.0, because Hollow Form can no longer gain Power Charges while used. This build uses no charges and no combo. It sockets a plain slam, goes unarmed through Hollow Palm Technique, and hangs its damage bonuses on the bells: guaranteed critical hits for Crashing Wave and Hollow Resonance triggers for Dynamism.",
+  "evidence": "There is no ladder evidence for this build, and the research found no 1.0 ladder figures for Martial Artist at all. It rests on game data: the gem text of Hollow Form, Hollow Focus and Hollow Resonance on poe2db, the game's own recommended supports for Hollow Focus (Cooldown Recovery, Close Combat, Culling Strike), the datamined Fists of Stone modifier table, and Path of Building's Hollow Palm Technique numbers. The shape follows the one rule the ladder does support: one held attack or channel plus passive layers reaches level 97 to 100 self-found. Wind Dancer (28%) and Ghost Dance (24%) are two of the three most used Spirit skills in the 1.0 meta summaries.",
+  "verify_in_game": [
+    {
+      "claim": "Hits by Hollow Form images count as your hits: they burst Hollow Focus bells, their critical hits ring Hollow Resonance, and their kills count for Herald of Thunder.",
+      "status": "inferred",
+      "if_false": "Take Falling Thunder out of Hollow Form and hold it yourself with the same supports. Still one key, and it is exactly the skill Path of Building computes on this page. Move the two Hollow Form Technique points to Runic Meridians for five rune sockets."
+    },
+    {
+      "claim": "Hollow Form, Hollow Focus, Hollow Resonance, Herald of Thunder and Wind Dancer work with empty hands under Hollow Palm Technique. Their text asks for a Martial Weapon; the keystone says you attack as though using a Quarterstaff. Path of Building accepts it.",
+      "status": "inferred",
+      "if_false": "Equip the best quarterstaff you have and keep everything else. You lose Hollow Palm Technique's damage and its attack speed from Evasion, so refund the keystone point and look for a staff with high physical damage."
+    },
+    {
+      "claim": "Images are created fast enough to matter. If one image appears per Hollow Form attack, the rate is close to the hand-use rate Path of Building prints (2.07 per second at the last stage). No source states the rate.",
+      "status": "unverified",
+      "if_false": "Swap Efficiency II for Rapid Attacks II inside Hollow Form. If images are still slower than slamming by hand, hold Falling Thunder directly as in the first fallback."
+    },
+    {
+      "claim": "A critical hit against a bell counts as dealing a critical hit for Crashing Wave and for Hollow Resonance, and a Hollow Resonance trigger counts for Dynamism.",
+      "status": "inferred",
+      "if_false": "Refund Crashing Wave (2 points) and Dynamism (6 points) and take Echoing Thunder and Enhanced Reflexes instead. Path of Building's figure drops, because it assumes both bonuses are active."
+    },
+    {
+      "claim": "The slams reach the bells. Bells appear within 3 metres of you, images within 6 metres at the cursor, and the slam is a 4 metre cone pointed at the closest enemy.",
+      "status": "unverified",
+      "if_false": "Keep the cursor on your own character while holding the key so images appear next to you. If bells still survive, add Overabundance II to Hollow Focus so more bells are waiting when a slam does reach them."
+    },
+    {
+      "claim": "Bell shockwaves and Hollow Resonance use Hollow Palm Technique's unarmed damage. Path of Building shows 0 for the shockwave and does not count bell-triggered Resonance hits.",
+      "status": "unverified",
+      "if_false": "Nothing to change. They become a smaller bonus and the images do the work; the guaranteed critical hit still matters."
+    },
+    {
+      "claim": "The movement penalty while channelling Hollow Form eases after the channel starts. The datamined values are 80% less movement speed and an acceleration of 160% per second.",
+      "status": "unverified",
+      "if_false": "Play it as a stand-and-slam skill: release the key to walk, hold it to fight. Movement speed on boots still applies between packs."
+    },
+    {
+      "claim": "Hollow Form, Hollow Focus and Hollow Resonance reserve no Spirit. Path of Building reserves none; no official text says so.",
+      "status": "inferred",
+      "if_false": "Drop Herald of Thunder first, then Wind Dancer, until the reservation fits. Keep Ghost Dance."
+    },
+    {
+      "claim": "Way of the Stonefist converts modifiers as the datamined poe2db table says (for example the level 65 tier of Adds Lightning Damage to Attacks becomes 19% to 20% of Damage as Extra Lightning Damage). The 1.0 notes say several values were lowered.",
+      "status": "unverified",
+      "if_false": "Hover the gloves after allocating. If the extra damage is under about 12% per prefix, refund Way of the Stonefist, wear ordinary gloves with life and attack speed, and take Runic Meridians for the rune sockets."
+    },
+    {
+      "claim": "Supports socketed in Hollow Form apply to the images' Falling Thunder, including Efficiency II lowering the cost of each image.",
+      "status": "inferred",
+      "if_false": "If mana drains faster than the listed cost suggests, add mana regeneration on the belt slot's open suffix and take Efficient Casting earlier."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "Essentia Sanguis",
+      "why": "Furtive Wraps (level 54). With Way of the Stonefist the datamined table turns it into 15-20% more global Evasion and Energy Shield, Attacks Gain 17-21% of Damage as Extra Lightning Damage, +2% maximum and 25-35% lightning resistance, and 20-30% increased Cooldown Recovery Rate, which makes bells appear faster. Optional: rare gloves with two damage prefixes deal more."
+    },
+    {
+      "item": "Rare amulet with +3 to Level of all Melee Skills",
+      "why": "Not a unique: any amulet of item level 75 or higher that a guildmate cannot use. Falling Thunder and Hollow Form gain levels, and Hollow Palm Technique's base damage follows the gem level. Optional; the guide lists +2."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Gloves",
+      "steps": [
+        "Before Act 6: any wraps with Adds Lightning Damage to Attacks or Adds Physical Damage to Attacks. Check every vendor after each level-up.",
+        "After Way of the Stonefist the tier of a damage prefix matters little: the lowest tier gives 10% extra damage and the level 65 tier gives 19-20%. Count damage prefixes, not their size. Take lightning and physical: Lightning Attunement halves cold and fire damage.",
+        "On a magic pair with one damage prefix: Regal Orb, then Exalted Orbs. Put Forgemarks on life, mana or accuracy before the first reforge at Varric's bench. On Fists of Stone they become low-life, low-mana and blind modifiers.",
+        "Third prefix: increased Evasion and Energy Shield becomes 7-20% more global Evasion and Energy Shield.",
+        "Suffixes: a resistance (Essence of Grounding, Insulation or Thawing guarantees one) gains maximum resistance, and Intelligence becomes increased Cooldown Recovery Rate."
+      ]
+    },
+    {
+      "slot": "Helmet, body armour, boots",
+      "steps": [
+        "Use Evasion and Energy Shield bases: masks, garbs and jackets, shoes. Hollow Palm Technique reads the Evasion and Energy Shield printed on each piece.",
+        "Prefixes: increased Evasion and Energy Shield, then life. Quality raises the printed defences too, so use Armourer's Scraps on these three.",
+        "Suffixes: the two resistances you are missing. Use a Greater resistance essence on a magic item for a guaranteed 31-35% roll, then Regal.",
+        "Boots: movement speed first. You walk between packs with the key released."
+      ]
+    },
+    {
+      "slot": "Rings and amulet",
+      "steps": [
+        "Ruby, Topaz and Sapphire Rings give 20-30% of one resistance from the implicit alone. Wear the two you are shortest on.",
+        "Suffix: increased Mana Regeneration Rate on both rings and the amulet. Prefixes: life, mana, and Adds Damage to Attacks.",
+        "Amulet: Azure Amulet for the mana regeneration implicit. + to Level of all Melee Skills can roll from item level 5 (+1), 41 (+2) and 75 (+3). No essence guarantees it, so check vendors and keep any you see."
+      ]
+    },
+    {
+      "slot": "Belt",
+      "steps": [
+        "Life and two resistances. With no weapon slots the belt is a resistance slot through the campaign.",
+        "In maps add chaos resistance and mana once the elemental resistances are capped elsewhere.",
+        "Add runes to armour sockets for the last few resistance points instead of replacing a piece."
+      ]
+    }
+  ],
+  "endgame": {
+    "atlas": "Favour dense maps where monsters come to you, such as Breach and Ritual: you fight standing, and Herald of Thunder chains through packs. Avoid modifiers that reduce Cooldown Recovery Rate (slower bells) or mana regeneration, extra monster lightning resistance, and ground effects that slow you: you are already slow while channelling. Be careful with heavy physical damage, because you have no armour.",
+    "upgrades": [
+      "Amulet with +3 to Level of all Melee Skills (item level 75).",
+      "Gloves with item level 75 damage prefixes: 21-23% extra damage each on Fists of Stone.",
+      "Swap Efficiency II for Rapid Attacks II in Hollow Form if your mana stays above half in maps.",
+      "Higher Evasion and Energy Shield on helmet, body armour and boots, with quality: more attack speed and critical hit chance through Hollow Palm Technique.",
+      "Better jewels in the two sockets: attack damage, attack speed, Evasion.",
+      "Chaos resistance from 46% toward 75%.",
+      "+ to Spirit on the body armour or amulet: 20 more Spirit fits a fourth 30-Spirit buff. Untested which one is best."
+    ],
+    "pinnacle": "Expect an average fight, not a fast one. A lone boss gives Herald of Thunder nothing to kill, so the damage is images, bell shockwaves and Hollow Resonance on one target. Stand within 3 metres so every slam also covers your bells, and release the key to walk out of telegraphed attacks. Honed Blade's 50% increased damage against Rare and Unique enemies is included in the compiler's 30,300.98. With zero armour the largest physical hit you survive is 4,216 in Path of Building, so do not stand in slams. The quest Arbiters give unlimited revives."
+  },
+  "config": {
+    "conditionCritInPast8Sec": true,
+    "conditionTriggeredSkillRecently": true
+  },
+  "stages": [
+    {
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "goal": "Hold Falling Thunder, reach Hollow Palm Technique and take the quarterstaff off.",
+      "passives": [
+        "Flow Like Water",
+        "Hollow Palm Technique",
+        "Crashing Wave",
+        "Essence of the Storm",
+        {
+          "node": 55342,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 8975,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 11604,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 16387,
+          "attr": "Intelligence"
+        }
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "passive_notes": "Flow Like Water first (8% Skill Speed), then straight to Hollow Palm Technique: 14 points together. The nodes on the way are attribute nodes; take Intelligence on four of them and Dexterity on the rest. Crashing Wave and Essence of the Storm are the first damage nodes.",
+      "skills": [
+        {
+          "gem": "Falling Thunder",
+          "level": 5,
+          "supports": [
+            "Lightning Attunement",
+            "Efficiency I"
+          ],
+          "main": true,
+          "note": "Held. Your only button. A slam in a cone 4 metres long. It needs a quarterstaff until Hollow Palm Technique, then empty hands. Efficiency I keeps the cost at 14 mana."
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 4,
+          "supports": [],
+          "note": "Automatic. 30 Spirit from the Gembloom Skull. After an attack hit kills a Shocked enemy, your next attack hits release lightning bolts. Gem level 4 is enough: higher levels only ask for more Dexterity."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nFace Mask\nItem Level: 12\n+24 to maximum Life\n+12% to Fire Resistance",
+          "advice": "Any mask with life or a resistance."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStill Mantle\nWaxed Jacket\nItem Level: 14\n+27 to maximum Life\n21% increased Evasion and Energy Shield\n+12% to Lightning Resistance",
+          "advice": "Evasion and Energy Shield jacket or garb. The Evasion printed on it starts to count as attack speed once you have Hollow Palm Technique."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: MAGIC\nGauze Wraps\nItem Level: 12\nAdds 1 to 12 Lightning damage to Attacks\nGain 4 Mana per enemy killed",
+          "advice": "Wraps with Adds Lightning Damage to Attacks. Gain Mana per enemy killed is the best second modifier this early."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: MAGIC\nFrayed Shoes\nItem Level: 13\n10% increased Movement Speed\n+9% to Cold Resistance",
+          "advice": "Movement speed. 10% can roll from level 1."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nAzure Amulet\nItem Level: 12\nImplicits: 1\n24% increased Mana Regeneration Rate\n+25 to maximum Life\n16% increased Mana Regeneration Rate",
+          "advice": "Azure Amulet for mana regeneration. Life is a bonus."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 12\nImplicits: 1\n+25% to Fire Resistance\n+20 to maximum Mana\n+9% to Lightning Resistance",
+          "advice": "Ruby Ring (level 8) for the fire resistance implicit. Mana helps."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 13\nImplicits: 1\n+25% to Cold Resistance\nAdds 2 to 5 Physical Damage to Attacks\n15% increased Mana Regeneration Rate",
+          "advice": "Sapphire Ring (level 12). Flat damage to attacks or mana regeneration."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\n+26 to maximum Life\n+12% to Lightning Resistance",
+          "advice": "Life and any resistance."
+        }
+      ],
+      "gear_priorities": [
+        "A quarterstaff for the first levels only. Any white one from the vendor.",
+        "Mana: regeneration on the amulet and rings, Gain Mana per enemy killed on gloves.",
+        "Adds damage to Attacks on gloves and a ring.",
+        "Life and movement speed. Resistances are not penalised yet."
+      ],
+      "notes": [
+        "Levels 1 to about 12: equip any quarterstaff and hold Falling Thunder. It is a first-tier gem, so you can cut it from your first Uncut Skill Gem.",
+        "When you allocate Hollow Palm Technique, unequip the staff: both hand slots must be empty. Your base damage now comes from Falling Thunder's gem level, so level that gem before anything else.",
+        "Mana is tight. Falling Thunder costs 14 with Efficiency I and you regenerate 11.3 per second. Drink the Mana Flask in long fights.",
+        "The compiler's 65.43 damage per second is Falling Thunder against a pinnacle boss with a 66% chance to hit. Accuracy on a ring or gloves helps until your Dexterity grows.",
+        "Crashing Wave needs a critical hit in the past 8 seconds. Before the bells that is luck (3.7% chance), so the compiler leaves it off in Acts 1 and 2.",
+        "Take the Gembloom Skull, Head of the Winter Wolf and Candlemass' Essence rewards."
+      ],
+      "config": {
+        "conditionCritInPast8Sec": false
+      }
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "goal": "Take Hollow Form Technique at level 22 and move Falling Thunder into it. From here images do the slamming while you hold one key.",
+      "passives": [
+        "Tenfold Attacks",
+        "Mindful Awareness",
+        "Conservative Casting",
+        "Flow State",
+        "Concussive Attack",
+        "First Principle of the Hollow",
+        "#54678"
+      ],
+      "ascendancy": [
+        "Hollow Form Technique"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "passive_notes": "Conservative Casting and Flow State are mana: every image spends 80% of Falling Thunder's cost. Tenfold Attacks is attack speed and the 10 Strength that red supports need. Mindful Awareness and First Principle of the Hollow are Evasion, Energy Shield and 5% cold and lightning resistance. Concussive Attack is 25% attack damage.",
+      "skills": [
+        {
+          "granted": "Hollow Form",
+          "level": 9,
+          "supports": [
+            {
+              "gem": "Falling Thunder",
+              "level": 9
+            },
+            "Lightning Attunement"
+          ],
+          "note": "Held. Your one button from level 22, granted by Hollow Form Technique after the Trial of the Sekhemas. Socket Falling Thunder and Lightning Attunement in it. Images appear near the cursor, up to 6 metres away, and each performs one Falling Thunder at the closest enemy."
+        },
+        {
+          "gem": "Falling Thunder",
+          "level": 9,
+          "supports": [
+            "Lightning Attunement"
+          ],
+          "main": true,
+          "enabled": false,
+          "note": "Not socketed. Listed only so Path of Building prints Falling Thunder's numbers."
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 8,
+          "supports": [],
+          "note": "Automatic. 30 Spirit. Gem level 8 needs 48 Dexterity."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nHollow Gaze\nVeiled Mask\nItem Level: 29\n+46 to maximum Life\n+18% to Fire Resistance\n+17% to Cold Resistance",
+          "advice": "Mask with life and two resistances."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStill Mantle\nWayfarer Jacket\nItem Level: 30\n+48 to maximum Life\n32% increased Evasion and Energy Shield\n+18% to Lightning Resistance",
+          "advice": "Jacket or garb with increased Evasion and Energy Shield, life and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStorm Knuckle\nLinen Wraps\nItem Level: 28\nAdds 1 to 19 Lightning damage to Attacks\n+17% to Fire Resistance\nGain 7 Mana per enemy killed",
+          "advice": "Wraps with Adds Lightning Damage to Attacks. Fire resistance and Gain Mana per enemy killed as suffixes."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nQuiet Step\nThreaded Shoes\nItem Level: 29\n15% increased Movement Speed\n+16% to Cold Resistance\n+17% to Fire Resistance",
+          "advice": "15% movement speed can roll from level 16. Then two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nTemple Bell\nAzure Amulet\nItem Level: 28\nImplicits: 1\n25% increased Mana Regeneration Rate\n+44 to maximum Life\n+7% to all Elemental Resistances\n24% increased Mana Regeneration Rate",
+          "advice": "Azure Amulet. + to all Elemental Resistances can roll from level 12 and is worth three suffixes to you."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 27\nImplicits: 1\n+27% to Fire Resistance\n+40 to maximum Mana\n+16% to Lightning Resistance",
+          "advice": "Ruby Ring with mana and lightning resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nTopaz Ring\nItem Level: 27\nImplicits: 1\n+26% to Lightning Resistance\nAdds 3 to 7 Physical Damage to Attacks\n+17% to Cold Resistance",
+          "advice": "Topaz Ring (level 16) with a damage prefix and cold resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nKnot Cord\nWide Belt\nItem Level: 28\n+45 to maximum Life\n+17% to Cold Resistance\n+17% to Lightning Resistance",
+          "advice": "Life and two resistances. The belt is a resistance slot for this build."
+        }
+      ],
+      "gear_priorities": [
+        "Resistances: Act 2 takes 10% off each. The listed gear reaches 75% in all three.",
+        "Mana regeneration and mana, now that each image spends mana.",
+        "Increased Evasion and Energy Shield on the body armour: it is attack speed under Hollow Palm Technique.",
+        "Life."
+      ],
+      "notes": [
+        "Levels 16-21: play as in Act 1. Do the Trial of the Sekhemas as soon as it opens.",
+        "At level 22 allocate Hollow Form Technique and move Falling Thunder into Hollow Form. Hold Hollow Form from now on.",
+        "You do not aim. Point the cursor at the pack; each image turns to the closest enemy by itself.",
+        "You can walk while holding the key, but slowly. Release it to move between packs.",
+        "Each image spends about 18 mana (80% of 22) and you regenerate 19.6 per second. If mana runs out the images stop: let go for a moment or drink.",
+        "The compiler's 321.96 damage per second is Falling Thunder used by hand with Lightning Attunement. Images hit for 15% less; how many appear per second is not modelled.",
+        "Take the Sisters of Garukhan reward and the Kabala Clan Relic."
+      ],
+      "config": {
+        "conditionCritInPast8Sec": false
+      }
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "goal": "Take Hollow Focus Technique. Bells now appear around you and burst when a slam hits them.",
+      "passives": [
+        "General Electric",
+        "First Teachings of the Keeper",
+        "Dizzying Sweep",
+        "Storm Surge",
+        "Step Like Mist",
+        "Shimmering",
+        "#16705",
+        "#42379",
+        "#3463"
+      ],
+      "ascendancy": [
+        "Hollow Focus Technique"
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of Clarity"
+        }
+      ],
+      "passive_notes": "General Electric, Dizzying Sweep and Storm Surge are shock chance, slam area and lightning penetration. First Teachings of the Keeper gives fire and chaos resistance and deflection. Step Like Mist and Shimmering add mana regeneration and movement speed. The three spare points go into attribute nodes on the way to Deep Trance; take Dexterity.",
+      "skills": [
+        {
+          "granted": "Hollow Form",
+          "level": 11,
+          "supports": [
+            {
+              "gem": "Falling Thunder",
+              "level": 11
+            },
+            "Lightning Attunement",
+            "Elemental Armament II"
+          ],
+          "note": "Held. Your one button. Elemental Armament II is the second support: the third socket opens at level 36."
+        },
+        {
+          "granted": "Hollow Focus",
+          "level": 11,
+          "supports": [
+            "Cooldown Recovery I",
+            "Lightning Attunement",
+            "Magnified Area II"
+          ],
+          "note": "Automatic. Granted by Hollow Focus Technique after the Trial of Chaos. Bells appear within 3 metres of you; your hits burst them for a shockwave and a guaranteed critical hit. Cooldown Recovery I makes them appear faster, Magnified Area II widens the shockwave."
+        },
+        {
+          "gem": "Falling Thunder",
+          "level": 11,
+          "supports": [
+            "Lightning Attunement",
+            "Elemental Armament II"
+          ],
+          "main": true,
+          "enabled": false,
+          "note": "Not socketed. Listed only so Path of Building prints Falling Thunder's numbers."
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 10,
+          "supports": [],
+          "note": "Automatic. 30 Spirit. Gem level 10 needs 65 Dexterity."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 10,
+          "supports": [],
+          "note": "Automatic. 30 Spirit from the Gemrot Skull. When you are hit, a Ghost Shroud is consumed and restores Energy Shield based on your Evasion."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nHollow Gaze\nSolid Mask\nItem Level: 45\n+70 to maximum Life\n+23% to Fire Resistance\n+24% to Cold Resistance",
+          "advice": "Mask with life and two resistances."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStill Mantle\nScalper's Jacket\nItem Level: 44\n+74 to maximum Life\n47% increased Evasion and Energy Shield\n+23% to Lightning Resistance",
+          "advice": "Increased Evasion and Energy Shield, life and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStorm Knuckle\nSpiral Wraps\nItem Level: 42\nAdds 1 to 25 Lightning damage to Attacks\nAdds 4 to 9 Physical Damage to Attacks\n9% increased Attack Speed",
+          "advice": "Two damage prefixes, lightning and physical, and attack speed. These will convert well in Act 6."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nQuiet Step\nHunting Shoes\nItem Level: 42\n20% increased Movement Speed\n+23% to Cold Resistance\n+22% to Lightning Resistance",
+          "advice": "20% movement speed can roll from level 33. Two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nTemple Bell\nAzure Amulet\nItem Level: 42\nImplicits: 1\n25% increased Mana Regeneration Rate\n+68 to maximum Life\n+10% to all Elemental Resistances\n33% increased Mana Regeneration Rate",
+          "advice": "Azure Amulet with life, + to all Elemental Resistances and mana regeneration."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 42\nImplicits: 1\n+27% to Fire Resistance\n+58 to maximum Mana\n+24% to Cold Resistance\n32% increased Mana Regeneration Rate",
+          "advice": "Ruby Ring with mana, cold resistance and mana regeneration."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nThunder Loop\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+26% to Lightning Resistance\nAdds 4 to 9 Physical Damage to Attacks\n+66 to maximum Life\n+22% to Fire Resistance",
+          "advice": "Topaz Ring with a damage prefix, life and fire resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nKnot Cord\nOrnate Belt\nItem Level: 42\n+72 to maximum Life\n+60 to maximum Mana\n+10% to Chaos Resistance",
+          "advice": "Life and mana. Chaos resistance if you find it."
+        }
+      ],
+      "gear_priorities": [
+        "Resistances: Act 3 takes 20% off each. The listed gear reaches 75% in all three.",
+        "Mana regeneration: 43.5 per second listed, against about 26 mana per image.",
+        "Two damage prefixes on gloves.",
+        "Life, then Evasion and Energy Shield on the armour pieces."
+      ],
+      "notes": [
+        "Run the Trial of Chaos for ascendancy points 3 and 4 and take Hollow Focus Technique.",
+        "Fight close from now on. Bells appear within 3 metres of you, so keep the cursor near your character and let the slams cover the bells.",
+        "Every burst bell is a critical hit, which turns on Crashing Wave (35% increased Damage for 8 seconds). The compiler counts it as active from this stage.",
+        "Cooldown Recovery II replaces Cooldown Recovery I at level 45.",
+        "The compiler's 1,443.21 damage per second is Falling Thunder by hand. Bell shockwaves are not in it: Path of Building shows 0 for them.",
+        "Take the Gemrot Skull, The Flame Core and Venom Draught of Clarity (25% increased Mana Regeneration Rate)."
+      ],
+      "config": {}
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "goal": "Attack speed and mana: Deep Trance and Chakra of Thought.",
+      "passives": [
+        "Deep Trance",
+        "Chakra of Thought",
+        "#32183",
+        "#12253",
+        "#41017",
+        "#45012",
+        {
+          "node": 32183,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 12253,
+          "attr": "Intelligence"
+        }
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Fire Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Lightning Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Cold Tattoo of Tasalio"
+        },
+        {
+          "node": "Karui Lesson",
+          "choice": "Rakiata's Lesson"
+        }
+      ],
+      "passive_notes": "Deep Trance is 8% attack speed and 15% Cost Efficiency. Chakra of Thought is 15% attack speed while not on Low Mana and takes 8% of damage from mana before life. The four spare points start the path to Honed Blade. Take Intelligence on two of the new attribute nodes: Falling Thunder at gem level 13 needs 51 and you have exactly 51.",
+      "skills": [
+        {
+          "granted": "Hollow Form",
+          "level": 13,
+          "supports": [
+            {
+              "gem": "Falling Thunder",
+              "level": 13
+            },
+            "Lightning Attunement",
+            "Elemental Armament II"
+          ],
+          "note": "Held. Your one button. Falling Thunder, Lightning Attunement and Elemental Armament II inside."
+        },
+        {
+          "granted": "Hollow Focus",
+          "level": 13,
+          "supports": [
+            "Cooldown Recovery II",
+            "Lightning Attunement",
+            "Magnified Area II"
+          ],
+          "note": "Automatic. Cooldown Recovery II, Lightning Attunement and Magnified Area II."
+        },
+        {
+          "gem": "Falling Thunder",
+          "level": 13,
+          "supports": [
+            "Lightning Attunement",
+            "Elemental Armament II"
+          ],
+          "main": true,
+          "enabled": false,
+          "note": "Not socketed. Listed only so Path of Building prints Falling Thunder's numbers."
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 12,
+          "supports": [],
+          "note": "Automatic. 30 Spirit. Gem level 12 needs 82 Dexterity."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 12,
+          "supports": [],
+          "note": "Automatic. 30 Spirit."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nHollow Gaze\nSkulking Mask\nItem Level: 52\n+102 to maximum Life\n+27% to Fire Resistance\n+27% to Cold Resistance",
+          "advice": "Mask with life and two resistances."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStill Mantle\nAscetic Garb\nItem Level: 52\n+105 to maximum Life\n58% increased Evasion and Energy Shield\n+27% to Lightning Resistance",
+          "advice": "Increased Evasion and Energy Shield, life and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStorm Knuckle\nCambric Wraps\nItem Level: 51\nAdds 1 to 30 Lightning damage to Attacks\nAdds 5 to 11 Physical Damage to Attacks\n11% increased Attack Speed",
+          "advice": "Lightning and physical damage prefixes and attack speed."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nQuiet Step\nSilverbuckled Shoes\nItem Level: 51\n25% increased Movement Speed\n+27% to Cold Resistance\n+26% to Lightning Resistance",
+          "advice": "25% movement speed can roll from level 46. Two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nTemple Bell\nAzure Amulet\nItem Level: 50\nImplicits: 1\n25% increased Mana Regeneration Rate\n+100 to maximum Life\n+10% to all Elemental Resistances\n41% increased Mana Regeneration Rate",
+          "advice": "Life, + to all Elemental Resistances and mana regeneration."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+27% to Fire Resistance\n+82 to maximum Mana\n+26% to Cold Resistance\n42% increased Mana Regeneration Rate",
+          "advice": "Ruby Ring with mana, cold resistance and mana regeneration."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nThunder Loop\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+26% to Lightning Resistance\nAdds 5 to 11 Physical Damage to Attacks\n+85 to maximum Life\n+27% to Fire Resistance",
+          "advice": "Topaz Ring with a damage prefix, life and fire resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nKnot Cord\nDouble Belt\nItem Level: 50\n+102 to maximum Life\n+80 to maximum Mana\n+13% to Chaos Resistance",
+          "advice": "Life, mana and chaos resistance."
+        }
+      ],
+      "gear_priorities": [
+        "Resistances: Act 4 takes 30% off each. The listed gear reaches 75% with the three resistance tattoos.",
+        "Mana regeneration: 64.4 per second listed.",
+        "Life: 1,200 listed.",
+        "Increased Evasion and Energy Shield on body armour and helmet."
+      ],
+      "notes": [
+        "Quest choices: Fire Tattoo of Ngamahu, Lightning Tattoo of Tawhoa and Cold Tattoo of Tasalio (5% resistance each), and Rakiata's Lesson for deflection equal to 12% of Evasion.",
+        "Chakra of Thought's attack speed turns off on Low Mana. If you see your mana near empty, drink before the pack, not after.",
+        "The compiler's 2,493.56 damage per second is Falling Thunder by hand at 1.85 attacks per second.",
+        "If your Strength, Dexterity or Intelligence is short for a gem, change one attribute node; it costs little gold at this level."
+      ],
+      "config": {}
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "goal": "Third Spirit buff from the Gemcrust Skull, and damage against rares and bosses.",
+      "passives": [
+        "Honed Blade",
+        "Reaching Strike",
+        "#30555",
+        "#4203",
+        "#42736",
+        {
+          "node": 30555,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 4203,
+          "attr": "Intelligence"
+        }
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "passive_notes": "Honed Blade gives 50% increased Damage with Hits against Rare and Unique Enemies. Reaching Strike gives 25% Melee Damage and 0.2 metres of range. The three spare points start the long path to Breath of Lightning; take Intelligence on two of them.",
+      "skills": [
+        {
+          "granted": "Hollow Form",
+          "level": 14,
+          "supports": [
+            {
+              "gem": "Falling Thunder",
+              "level": 14
+            },
+            "Lightning Attunement",
+            "Elemental Armament II"
+          ],
+          "note": "Held. Your one button. Falling Thunder, Lightning Attunement and Elemental Armament II inside."
+        },
+        {
+          "granted": "Hollow Focus",
+          "level": 14,
+          "supports": [
+            "Cooldown Recovery II",
+            "Lightning Attunement",
+            "Magnified Area II"
+          ],
+          "note": "Automatic. Cooldown Recovery II, Lightning Attunement and Magnified Area II."
+        },
+        {
+          "gem": "Falling Thunder",
+          "level": 14,
+          "supports": [
+            "Lightning Attunement",
+            "Elemental Armament II"
+          ],
+          "main": true,
+          "enabled": false,
+          "note": "Not socketed. Listed only so Path of Building prints Falling Thunder's numbers."
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 12,
+          "supports": [],
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 14,
+          "supports": [
+            "Clarity I"
+          ],
+          "note": "Automatic. 40 Spirit with Clarity I, which adds 30% increased Mana Regeneration Rate for the 10 Spirit left over."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 12,
+          "supports": [],
+          "note": "Automatic. 30 Spirit from the Gemcrust Skull. More Evasion per stage; when you are hit the stages are spent on a burst that knocks enemies back."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nHollow Gaze\nAvian Mask\nItem Level: 59\n+125 to maximum Life\n+29% to Fire Resistance\n+29% to Cold Resistance",
+          "advice": "Mask with life and two resistances."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStill Mantle\nMonastic Garb\nItem Level: 59\n+128 to maximum Life\n70% increased Evasion and Energy Shield\n+29% to Lightning Resistance",
+          "advice": "Increased Evasion and Energy Shield, life and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStorm Knuckle\nAdorned Wraps\nItem Level: 59\nAdds 1 to 36 Lightning damage to Attacks\nAdds 7 to 13 Physical Damage to Attacks\n12% increased Attack Speed",
+          "advice": "Lightning and physical damage prefixes and attack speed. Keep any pair with two damage prefixes for Act 6, whatever the tier."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nQuiet Step\nTreerunner Shoes\nItem Level: 59\n25% increased Movement Speed\n+29% to Cold Resistance\n+29% to Lightning Resistance",
+          "advice": "25% movement speed and two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nTemple Bell\nAzure Amulet\nItem Level: 58\nImplicits: 1\n25% increased Mana Regeneration Rate\n+122 to maximum Life\n+13% to all Elemental Resistances\n50% increased Mana Regeneration Rate",
+          "advice": "Life, 12% or more to all Elemental Resistances (from level 54) and mana regeneration."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+27% to Fire Resistance\n+95 to maximum Mana\n+29% to Cold Resistance\n51% increased Mana Regeneration Rate",
+          "advice": "Ruby Ring with mana, cold resistance and mana regeneration."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nThunder Loop\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+26% to Lightning Resistance\nAdds 6 to 13 Physical Damage to Attacks\n+122 to maximum Life\n+29% to Fire Resistance",
+          "advice": "Topaz Ring with a damage prefix, life and fire resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nKnot Cord\nDouble Belt\nItem Level: 58\n+124 to maximum Life\n+92 to maximum Mana\n+17% to Chaos Resistance",
+          "advice": "Life, mana and chaos resistance."
+        }
+      ],
+      "gear_priorities": [
+        "Resistances: Act 5 takes 40% off each. The listed gear reaches 75% in all three.",
+        "Life: 1,482 listed.",
+        "Mana regeneration: 85.4 per second listed, against about 30 mana per image.",
+        "A pair of gloves with two damage prefixes, kept ready for Way of the Stonefist."
+      ],
+      "notes": [
+        "Spirit is 100 with all of it reserved: Herald of Thunder 30, Ghost Dance with Clarity I 40, Wind Dancer 30.",
+        "The compiler's 4,832.25 damage per second is Falling Thunder by hand against a pinnacle boss, so Honed Blade's bonus is included.",
+        "Take the Gemcrust Skull and the Mysterious Vial.",
+        "Before the next stage, sort out your resistances: the penalty goes from 40% to 60% when the campaign ends."
+      ],
+      "config": {}
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "goal": "Take Way of the Stonefist and cap resistances for maps.",
+      "passives": [
+        "Breath of Lightning",
+        "#37304",
+        {
+          "node": 60685,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 1826,
+          "attr": "Strength"
+        }
+      ],
+      "ascendancy": [
+        "Way of the Stonefist"
+      ],
+      "quest": [],
+      "passive_notes": "Breath of Lightning is 15% lightning damage, 15% lightning penetration and 10 Dexterity at the end of a long attribute path. On that path take one Strength node for the red supports (5 Strength each; early maps need 20) and one more Intelligence; the rest Dexterity.",
+      "skills": [
+        {
+          "granted": "Hollow Form",
+          "level": 15,
+          "supports": [
+            {
+              "gem": "Falling Thunder",
+              "level": 15
+            },
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Efficiency II"
+          ],
+          "note": "Held. Your one button. The fourth socket opens at level 64: add Efficiency II, which takes 40% off the cost of every image."
+        },
+        {
+          "granted": "Hollow Focus",
+          "level": 15,
+          "supports": [
+            "Cooldown Recovery II",
+            "Lightning Attunement",
+            "Magnified Area II",
+            "Close Combat I"
+          ],
+          "note": "Automatic. Fourth support: Close Combat I, more attack damage to enemies close to you, which is where the bells are."
+        },
+        {
+          "gem": "Falling Thunder",
+          "level": 15,
+          "supports": [
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Efficiency II"
+          ],
+          "main": true,
+          "enabled": false,
+          "note": "Not socketed. Listed only so Path of Building prints Falling Thunder's numbers."
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 14,
+          "supports": [],
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 15,
+          "supports": [
+            "Clarity I"
+          ],
+          "note": "Automatic. 40 Spirit with Clarity I."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 14,
+          "supports": [],
+          "note": "Automatic. 30 Spirit."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nHollow Gaze\nDeath Mask\nItem Level: 64\n+142 to maximum Life\n+32% to Fire Resistance\n+32% to Cold Resistance",
+          "advice": "Mask with life and two resistances of 30% or more."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStill Mantle\nHawker's Jacket\nItem Level: 64\n+145 to maximum Life\n82% increased Evasion and Energy Shield\n+32% to Lightning Resistance",
+          "advice": "Increased Evasion and Energy Shield, life and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStorm Knuckle\nFists of Stone\nItem Level: 62\nImplicits: 2\nHas +3 to Evasion Rating per 2 player levels\nHas +1 to maximum Energy Shield per 2 player levels\nAttacks Gain 15% of Damage as Extra Lightning Damage\nAttacks Gain 15% of Damage as Extra Physical Damage\n+2% to Maximum Lightning Resistance\n+28% to Lightning Resistance",
+          "advice": "Shown as Fists of Stone, the way Way of the Stonefist rewrites them. In your bags this is a pair of wraps with Adds 1 to 33-40 Lightning Damage to Attacks, Adds 6-10 to 12-17 Physical Damage to Attacks and 26-30% lightning resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nQuiet Step\nBladed Shoes\nItem Level: 63\n25% increased Movement Speed\n+32% to Cold Resistance\n+31% to Lightning Resistance",
+          "advice": "25% movement speed and two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nTemple Bell\nAzure Amulet\nItem Level: 62\nImplicits: 1\n25% increased Mana Regeneration Rate\n+135 to maximum Life\n+13% to all Elemental Resistances\n52% increased Mana Regeneration Rate",
+          "advice": "Life, + to all Elemental Resistances and mana regeneration."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 62\nImplicits: 1\n+28% to Fire Resistance\n+110 to maximum Mana\n+32% to Cold Resistance\n52% increased Mana Regeneration Rate",
+          "advice": "Ruby Ring with mana, cold resistance and mana regeneration."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nThunder Loop\nTopaz Ring\nItem Level: 62\nImplicits: 1\n+28% to Lightning Resistance\nAdds 7 to 14 Physical Damage to Attacks\n+125 to maximum Life\n+32% to Fire Resistance",
+          "advice": "Topaz Ring with a damage prefix, life and fire resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nKnot Cord\nUtility Belt\nItem Level: 62\n+145 to maximum Life\n+32% to Fire Resistance\n+32% to Cold Resistance",
+          "advice": "Life and two resistances. The mana and chaos resistance from the last belt give way to the 60% penalty."
+        }
+      ],
+      "gear_priorities": [
+        "Resistances: the penalty is now 60%. The listed gear reaches 75% fire and cold and 77% lightning.",
+        "Gloves with two damage prefixes for Way of the Stonefist. Each is 15% of damage as extra at this tier.",
+        "Life: 1,630 listed.",
+        "Chaos resistance is only 5% here. Fix it in maps, after the elemental three."
+      ],
+      "notes": [
+        "The third trial gives ascendancy points 5 and 6: take Way of the Stonefist. Gloves then ignore attribute requirements, so any base works.",
+        "Do not look for life or mana on gloves any more. Stonefist turns them into low-life and low-mana modifiers.",
+        "The lightning resistance suffix on the gloves also gives +2% maximum lightning resistance, which is the 77%.",
+        "The compiler's 7,807.34 damage per second is Falling Thunder by hand. Mana cost per use drops to 25 with Efficiency II, about 20 per image.",
+        "Effective hit pool is 5,037.29 in the compiler. Stay in early map tiers until the four-modifier gear of the next stage is on."
+      ],
+      "config": {}
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "goal": "Take Hollow Resonance Technique and Dynamism, and move to four-modifier gear.",
+      "passives": [
+        "Storm Swell",
+        "Subterfuge Mask",
+        "Dynamism",
+        "#32671",
+        {
+          "node": 14658,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 26598,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 25557,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 24165,
+          "attr": "Strength"
+        },
+        {
+          "node": 41029,
+          "attr": "Strength"
+        }
+      ],
+      "ascendancy": [
+        "Hollow Resonance Technique"
+      ],
+      "quest": [],
+      "passive_notes": "Dynamism is 40% increased Damage if you've Triggered a Skill Recently; Hollow Resonance is the trigger, so take them together. Storm Swell adds lightning penetration. Subterfuge Mask turns the helmet's Energy Shield into Evasion. The jewel socket is one point. New attribute nodes: three Intelligence and two Strength, for 81 Intelligence and 32 Strength.",
+      "skills": [
+        {
+          "granted": "Hollow Form",
+          "level": 18,
+          "supports": [
+            {
+              "gem": "Falling Thunder",
+              "level": 18
+            },
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Efficiency II"
+          ],
+          "note": "Held. Your one button. Falling Thunder, Lightning Attunement, Elemental Armament II and Efficiency II inside."
+        },
+        {
+          "granted": "Hollow Focus",
+          "level": 18,
+          "supports": [
+            "Cooldown Recovery II",
+            "Lightning Attunement",
+            "Magnified Area II",
+            "Close Combat I"
+          ],
+          "note": "Automatic. Cooldown Recovery II, Lightning Attunement, Magnified Area II and Close Combat I."
+        },
+        {
+          "granted": "Hollow Resonance",
+          "level": 18,
+          "supports": [
+            "Lightning Attunement",
+            "Magnified Area II",
+            "Execute II",
+            "Elemental Armament II"
+          ],
+          "note": "Automatic. Granted by Hollow Resonance Technique from the fourth trial. Rings when another skill deals a critical hit, which every burst bell does. Three stored uses, 0.5 second cooldown."
+        },
+        {
+          "gem": "Falling Thunder",
+          "level": 18,
+          "supports": [
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Efficiency II"
+          ],
+          "main": true,
+          "enabled": false,
+          "note": "Not socketed. Listed only so Path of Building prints Falling Thunder's numbers."
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 16,
+          "supports": [],
+          "note": "Automatic. 30 Spirit. Gem level 16 needs 116 Dexterity."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 18,
+          "supports": [
+            "Clarity I"
+          ],
+          "note": "Automatic. 40 Spirit with Clarity I."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 16,
+          "supports": [],
+          "note": "Automatic. 30 Spirit."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nHollow Gaze\nSoaring Mask\nItem Level: 76\n72% increased Evasion and Energy Shield\n+150 to maximum Life\n+34% to Fire Resistance\n+34% to Cold Resistance",
+          "advice": "Increased Evasion and Energy Shield, life and two resistances. Subterfuge Mask counts this item's Energy Shield again as Evasion."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStill Mantle\nAssassin Garb\nItem Level: 76\n84% increased Evasion and Energy Shield\n+165 to maximum Life\n+34% to Lightning Resistance\n+19% to Chaos Resistance",
+          "advice": "Increased Evasion and Energy Shield, life, a resistance and chaos resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStorm Knuckle\nFists of Stone\nItem Level: 75\nImplicits: 2\nHas +3 to Evasion Rating per 2 player levels\nHas +1 to maximum Energy Shield per 2 player levels\nAttacks Gain 17% of Damage as Extra Lightning Damage\nAttacks Gain 17% of Damage as Extra Physical Damage\n+2% to Maximum Lightning Resistance\n+33% to Lightning Resistance\n14% increased Cooldown Recovery Rate",
+          "advice": "Shown as Fists of Stone. In your bags: two damage prefixes of the level 60 tier, 31-35% lightning resistance and 13-16 Intelligence, which becomes Cooldown Recovery Rate."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nQuiet Step\nQuickslip Shoes\nItem Level: 76\n30% increased Movement Speed\n+140 to maximum Life\n+34% to Cold Resistance\n+33% to Lightning Resistance",
+          "advice": "30% movement speed can roll from level 65. Life and two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nTemple Bell\nAzure Amulet\nItem Level: 75\nImplicits: 1\n25% increased Mana Regeneration Rate\n+1 to Level of all Melee Skills\n+140 to maximum Life\n+13% to all Elemental Resistances\n52% increased Mana Regeneration Rate",
+          "advice": "+1 to Level of all Melee Skills, life, all resistances and mana regeneration."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 75\nImplicits: 1\n+28% to Fire Resistance\n+125 to maximum Mana\n+125 to maximum Life\n+34% to Cold Resistance\n52% increased Mana Regeneration Rate",
+          "advice": "Ruby Ring with mana, life, cold resistance and mana regeneration."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nThunder Loop\nTopaz Ring\nItem Level: 75\nImplicits: 1\n+28% to Lightning Resistance\nAdds 9 to 17 Physical Damage to Attacks\n+125 to maximum Life\n+34% to Fire Resistance\n45% increased Mana Regeneration Rate",
+          "advice": "Topaz Ring with a damage prefix, life, fire resistance and mana regeneration."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nKnot Cord\nFine Belt\nItem Level: 75\n+160 to maximum Life\n+110 to maximum Mana\n+33% to Fire Resistance\n+19% to Chaos Resistance",
+          "advice": "Life, mana, fire resistance and chaos resistance."
+        },
+        {
+          "slot": "Jewel 32671",
+          "item": "Rarity: RARE\nCalm Shard\nEmerald\nItem Level: 75\n12% increased Attack Damage\n3% increased Attack Speed\n10% increased Evasion Rating",
+          "advice": "Emerald with increased Attack Damage, Attack Speed or Evasion Rating. Any two of the three."
+        }
+      ],
+      "gear_priorities": [
+        "Keep 75% fire, cold and lightning resistance while you swap pieces.",
+        "Life and Energy Shield: 2,143 and 854 listed.",
+        "+ to Level of all Melee Skills on the amulet.",
+        "Mana regeneration: 123.8 per second listed.",
+        "Chaos resistance: 43% listed."
+      ],
+      "notes": [
+        "With Hollow Resonance the loop is complete: slam, bell bursts, critical hit, Resonance rings, Crashing Wave and Dynamism both active.",
+        "The compiler's 15,512.4 damage per second is Falling Thunder by hand with both bonuses on. Images, shockwaves and Resonance hits are not added to it.",
+        "Red supports need 5 Strength each. In game you socket four (Elemental Armament II and Efficiency II in Hollow Form, Elemental Armament II and Execute II in Hollow Resonance): 20 Strength. The compiler also counts the two on the Falling Thunder copy it uses for its numbers, so the tree carries 32.",
+        "Evasion is 3,377 (27% chance to evade) and deflection chance 7%. This is the stage where the build is thinnest; do not rush tiers.",
+        "If bells are not bursting, your cursor is too far away. Hold the key with the cursor on your own character."
+      ],
+      "config": {}
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "goal": "Tier 15 maps with five supports on the three Hollow skills and five-modifier gear.",
+      "passives": [
+        "The Soul Meridian",
+        "Efficient Casting",
+        "Immaterial",
+        "#35985",
+        {
+          "node": 11672,
+          "attr": "Intelligence"
+        }
+      ],
+      "ascendancy": [],
+      "quest": [],
+      "passive_notes": "The last 12 points are mana and defence: Efficient Casting (20% Mana Cost Efficiency, 15% mana regeneration), The Soul Meridian (deflection, cost efficiency and 10% Reservation Efficiency) and Immaterial (30% increased Evasion while you have Energy Shield). The path passes a second jewel socket. The last point is 10% Melee Damage, and the last attribute node is Intelligence for Falling Thunder at gem level 20.",
+      "skills": [
+        {
+          "granted": "Hollow Form",
+          "level": 20,
+          "supports": [
+            {
+              "gem": "Falling Thunder",
+              "level": 20
+            },
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Efficiency II",
+            "Lightning Mastery"
+          ],
+          "note": "Held. Your one button. Fifth socket at level 90: Lightning Mastery, +1 level to Falling Thunder."
+        },
+        {
+          "granted": "Hollow Focus",
+          "level": 20,
+          "supports": [
+            "Cooldown Recovery II",
+            "Lightning Attunement",
+            "Magnified Area II",
+            "Close Combat II",
+            "Culling Strike II"
+          ],
+          "note": "Automatic. Close Combat II replaces Close Combat I, and Culling Strike II is the fifth support: bells can be culled, and so can anything the shockwave leaves near death."
+        },
+        {
+          "granted": "Hollow Resonance",
+          "level": 20,
+          "supports": [
+            "Lightning Attunement",
+            "Magnified Area II",
+            "Execute II",
+            "Elemental Armament II",
+            "Close Combat II"
+          ],
+          "note": "Automatic. Fifth support: Close Combat II."
+        },
+        {
+          "gem": "Falling Thunder",
+          "level": 20,
+          "supports": [
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Efficiency II",
+            "Lightning Mastery"
+          ],
+          "main": true,
+          "enabled": false,
+          "note": "Not socketed. Listed only so Path of Building prints Falling Thunder's numbers."
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 16,
+          "supports": [],
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 20,
+          "supports": [
+            "Clarity I"
+          ],
+          "note": "Automatic. 40 Spirit with Clarity I."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 16,
+          "supports": [],
+          "note": "Automatic. 30 Spirit."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nHollow Gaze\nGrinning Mask\nItem Level: 82\n84% increased Evasion and Energy Shield\n+150 to maximum Life\n+90 to Evasion Rating\n+30 to maximum Energy Shield\n+35% to Fire Resistance\n+35% to Cold Resistance",
+          "advice": "Increased Evasion and Energy Shield, flat Evasion and Energy Shield, life and two resistances."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStill Mantle\nAustere Garb\nItem Level: 82\n92% increased Evasion and Energy Shield\n+180 to maximum Life\n+120 to Evasion Rating\n+37 to maximum Energy Shield\n+35% to Lightning Resistance\n+20% to Chaos Resistance",
+          "advice": "The highest Evasion and Energy Shield garb or jacket you can find, with the increased and the flat defence prefix, life, a resistance and chaos resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStorm Knuckle\nFists of Stone\nItem Level: 82\nImplicits: 2\nHas +3 to Evasion Rating per 2 player levels\nHas +1 to maximum Energy Shield per 2 player levels\nAttacks Gain 19% of Damage as Extra Lightning Damage\nAttacks Gain 19% of Damage as Extra Physical Damage\n15% more Global Evasion Rating and Energy Shield\n+2% to Maximum Lightning Resistance\n+35% to Lightning Resistance\n21% increased Cooldown Recovery Rate",
+          "advice": "Shown as Fists of Stone. In your bags: two damage prefixes of the level 65 tier, 68-79% increased Evasion and Energy Shield, 31-35% lightning resistance and 21-24 Intelligence."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nQuiet Step\nDaggerfoot Shoes\nItem Level: 82\n30% increased Movement Speed\n+145 to maximum Life\n80% increased Evasion and Energy Shield\n+35% to Cold Resistance\n+34% to Lightning Resistance",
+          "advice": "30% movement speed, life, increased Evasion and Energy Shield and two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nTemple Bell\nAzure Amulet\nItem Level: 82\nImplicits: 1\n25% increased Mana Regeneration Rate\n+2 to Level of all Melee Skills\n+145 to maximum Life\n32% increased Evasion Rating\n+14% to all Elemental Resistances\n52% increased Mana Regeneration Rate",
+          "advice": "+2 to Level of all Melee Skills (from item level 41), life, increased Evasion Rating, all resistances and mana regeneration."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 82\nImplicits: 1\n+28% to Fire Resistance\nAdds 2 to 50 Lightning damage to Attacks\n+130 to maximum Life\n+130 to maximum Mana\n+35% to Cold Resistance\n52% increased Mana Regeneration Rate",
+          "advice": "Ruby Ring with Adds Lightning Damage to Attacks, life, mana, cold resistance and mana regeneration."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nThunder Loop\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+28% to Lightning Resistance\nAdds 11 to 21 Physical Damage to Attacks\n+130 to maximum Life\n+125 to maximum Mana\n+35% to Fire Resistance\n50% increased Mana Regeneration Rate",
+          "advice": "Topaz Ring with Adds Physical Damage to Attacks, life, mana, fire resistance and mana regeneration."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nKnot Cord\nFine Belt\nItem Level: 82\n+170 to maximum Life\n+115 to maximum Mana\n+35% to Fire Resistance\n+21% to Chaos Resistance\n+24% to Cold Resistance",
+          "advice": "Life, mana, fire, cold and chaos resistance."
+        },
+        {
+          "slot": "Jewel 32671",
+          "item": "Rarity: RARE\nCalm Shard\nEmerald\nItem Level: 82\n14% increased Attack Damage\n4% increased Attack Speed\n12% increased Evasion Rating\n10% increased Critical Damage Bonus",
+          "advice": "Emerald with increased Attack Damage, Attack Speed, Evasion Rating and Critical Damage Bonus."
+        },
+        {
+          "slot": "Jewel 22613",
+          "item": "Rarity: RARE\nStorm Shard\nEmerald\nItem Level: 80\n13% increased Attack Damage\n3% increased Attack Speed\n11% increased Evasion Rating",
+          "advice": "A second Emerald in the socket on the way to Immaterial. Attack Damage, Attack Speed, Evasion Rating."
+        }
+      ],
+      "gear_priorities": [
+        "Evasion and Energy Shield on helmet, body armour and boots: 7,454 Evasion and 1,670 Energy Shield listed, and they are also your attack speed and critical hit chance.",
+        "Life: 2,342 listed.",
+        "+2 to Level of all Melee Skills on the amulet.",
+        "Three gloves prefixes: two damage, one increased Evasion and Energy Shield.",
+        "Mana regeneration: 164.1 per second listed, against 28 mana per image.",
+        "Chaos resistance toward 75%: 46% listed."
+      ],
+      "notes": [
+        "Path of Building's 30,300.98 damage per second is Falling Thunder used by hand against a pinnacle boss: 14,644.52 per hit, 2.07 hits per second, Crashing Wave and Dynamism active.",
+        "What it leaves out: images hit for 15% less than that hit, and how many appear per second is not modelled. Bell shockwaves (237% of attack damage at gem level 20) and Hollow Resonance (187%) are not added. Read the figure as a floor only if the image rate matches the hand rate; that is unverified.",
+        "By the gem text, bells appear every 2.05 seconds at gem level 20 before Cooldown Recovery Rate. Cooldown Recovery II (40%) and the gloves (21%) bring that to about 1.3 seconds.",
+        "Defences in the compiler: 45% chance to evade, 18% deflection chance, effective hit pool 16,884.55, largest physical hit survived 4,216.",
+        "Spirit is 100 with 10 free: The Soul Meridian makes the three buffs cheaper to reserve.",
+        "Resistances are 75% fire, 75% cold, 77% lightning and 46% chaos with the listed gear."
+      ],
+      "config": {}
+    }
+  ]
+}

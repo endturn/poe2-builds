@@ -1,0 +1,1585 @@
+{
+ "name": "Bell Ringer",
+ "author": "Low-button builds",
+ "description": "Hold one key with empty hands: images of yourself slam the ground with Falling Thunder at the nearest enemy, and the bells that appear around you burst and ring when the slams hit them.",
+ "ascendancy": "Monk1",
+ "passives": [
+  {
+   "id": "attack_speed25",
+   "weapon_set": 0,
+   "level_interval": [
+    2,
+    100
+   ]
+  },
+  {
+   "id": "intelligence3",
+   "weapon_set": 0,
+   "level_interval": [
+    3,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence4",
+   "weapon_set": 0,
+   "level_interval": [
+    4,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence5",
+   "weapon_set": 0,
+   "level_interval": [
+    5,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "shadow_monk_notable1",
+   "weapon_set": 0,
+   "level_interval": [
+    6,
+    100
+   ]
+  },
+  {
+   "id": "intelligence9",
+   "weapon_set": 0,
+   "level_interval": [
+    7,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence10",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity6",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes28",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence7",
+   "weapon_set": 0,
+   "level_interval": [
+    9,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes41",
+   "weapon_set": 0,
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity44",
+   "weapon_set": 0,
+   "level_interval": [
+    11,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity43",
+   "weapon_set": 0,
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "passive_keystone_hollow_palm_technique",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "criticals12",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "criticals3",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "lightning43",
+   "weapon_set": 0,
+   "level_interval": [
+    14,
+    100
+   ]
+  },
+  {
+   "id": "lightning41",
+   "weapon_set": 0,
+   "level_interval": [
+    15,
+    100
+   ]
+  },
+  {
+   "id": "attack25",
+   "weapon_set": 0,
+   "level_interval": [
+    16,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed5",
+   "weapon_set": 0,
+   "level_interval": [
+    17,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed30",
+   "weapon_set": 0,
+   "level_interval": [
+    18,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield26",
+   "weapon_set": 0,
+   "level_interval": [
+    19,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield35_",
+   "weapon_set": 0,
+   "level_interval": [
+    20,
+    100
+   ]
+  },
+  {
+   "id": "mana_regeneration11",
+   "weapon_set": 0,
+   "level_interval": [
+    21,
+    100
+   ]
+  },
+  {
+   "id": "mana_regeneration8",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "mana_regeneration17",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed47",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed37",
+   "weapon_set": 0,
+   "level_interval": [
+    23,
+    100
+   ]
+  },
+  {
+   "id": "attack41__",
+   "weapon_set": 0,
+   "level_interval": [
+    24,
+    100
+   ]
+  },
+  {
+   "id": "attack42",
+   "weapon_set": 0,
+   "level_interval": [
+    25,
+    100
+   ]
+  },
+  {
+   "id": "attack43",
+   "weapon_set": 0,
+   "level_interval": [
+    26,
+    100
+   ]
+  },
+  {
+   "id": "attack45",
+   "weapon_set": 0,
+   "level_interval": [
+    27,
+    100
+   ]
+  },
+  {
+   "id": "attributes75",
+   "weapon_set": 0,
+   "level_interval": [
+    28,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "evasion_and_energy_shield30",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield36",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield32",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield31",
+   "weapon_set": 0,
+   "level_interval": [
+    30,
+    100
+   ]
+  },
+  {
+   "id": "shock10",
+   "weapon_set": 0,
+   "level_interval": [
+    31,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk1Small6",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk1Notable7",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "shock9",
+   "weapon_set": 0,
+   "level_interval": [
+    32,
+    100
+   ]
+  },
+  {
+   "id": "shock12",
+   "weapon_set": 0,
+   "level_interval": [
+    33,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield34",
+   "weapon_set": 0,
+   "level_interval": [
+    34,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield28",
+   "weapon_set": 0,
+   "level_interval": [
+    35,
+    100
+   ]
+  },
+  {
+   "id": "area_attacks44",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "area_attacks51",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "area_attacks52",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "area_attacks58",
+   "weapon_set": 0,
+   "level_interval": [
+    37,
+    100
+   ]
+  },
+  {
+   "id": "attributes35",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "lightning_penetration7",
+   "weapon_set": 0,
+   "level_interval": [
+    39,
+    100
+   ]
+  },
+  {
+   "id": "lightning_penetration24",
+   "weapon_set": 0,
+   "level_interval": [
+    40,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield27",
+   "weapon_set": 0,
+   "level_interval": [
+    41,
+    100
+   ]
+  },
+  {
+   "id": "shadow_monk_notable2",
+   "weapon_set": 0,
+   "level_interval": [
+    42,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield17",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield15",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "intelligence66",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes25",
+   "weapon_set": 0,
+   "level_interval": [
+    44,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes76",
+   "weapon_set": 0,
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "AscendancyMonk1Small4",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk1Notable3",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "intelligence64",
+   "weapon_set": 0,
+   "level_interval": [
+    46,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack_speed26",
+   "weapon_set": 0,
+   "level_interval": [
+    47,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed10",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed36",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "monkchakra1",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "monkchakra2_",
+   "weapon_set": 0,
+   "level_interval": [
+    49,
+    100
+   ]
+  },
+  {
+   "id": "monkchakra3",
+   "weapon_set": 0,
+   "level_interval": [
+    50,
+    100
+   ]
+  },
+  {
+   "id": "monkchakra6",
+   "weapon_set": 0,
+   "level_interval": [
+    51,
+    100
+   ]
+  },
+  {
+   "id": "attributes22_",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity41",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes26",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack18",
+   "weapon_set": 0,
+   "level_interval": [
+    53,
+    100
+   ]
+  },
+  {
+   "id": "mana_leech2",
+   "weapon_set": 0,
+   "level_interval": [
+    54,
+    100
+   ]
+  },
+  {
+   "id": "accuracy30",
+   "weapon_set": 0,
+   "level_interval": [
+    55,
+    100
+   ]
+  },
+  {
+   "id": "dexterity59",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity58",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "melee27",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "melee13",
+   "weapon_set": 0,
+   "level_interval": [
+    57,
+    100
+   ]
+  },
+  {
+   "id": "melee14_",
+   "weapon_set": 0,
+   "level_interval": [
+    58,
+    100
+   ]
+  },
+  {
+   "id": "melee38",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "attributes40",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence81",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes39",
+   "weapon_set": 0,
+   "level_interval": [
+    60,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence19",
+   "weapon_set": 0,
+   "level_interval": [
+    61,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence18",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence17",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence16",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence88",
+   "weapon_set": 0,
+   "level_interval": [
+    63,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "lightning_penetration8",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "lightning_penetration10",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "lightning_penetration25",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "elemental20",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk1Small3",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk1Notable8",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "cold_penetration22",
+   "weapon_set": 0,
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "id": "dexterity42",
+   "weapon_set": 0,
+   "level_interval": [
+    67,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity40",
+   "weapon_set": 0,
+   "level_interval": [
+    68,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "evasion_and_energy_shield24",
+   "weapon_set": 0,
+   "level_interval": [
+    69,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield23",
+   "weapon_set": 0,
+   "level_interval": [
+    70,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield25",
+   "weapon_set": 0,
+   "level_interval": [
+    71,
+    100
+   ]
+  },
+  {
+   "id": "attributes56",
+   "weapon_set": 0,
+   "level_interval": [
+    72,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence62",
+   "weapon_set": 0,
+   "level_interval": [
+    73,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes68",
+   "weapon_set": 0,
+   "level_interval": [
+    74,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "triggers6",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "triggers10",
+   "weapon_set": 0,
+   "level_interval": [
+    76,
+    100
+   ]
+  },
+  {
+   "id": "triggers18",
+   "weapon_set": 0,
+   "level_interval": [
+    77,
+    100
+   ]
+  },
+  {
+   "id": "jewel_slot2003",
+   "weapon_set": 0,
+   "level_interval": [
+    78,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk1Small5",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk1Notable4",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed11",
+   "weapon_set": 0,
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "id": "jewel_slot1996",
+   "weapon_set": 0,
+   "level_interval": [
+    80,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield_recovery13",
+   "weapon_set": 0,
+   "level_interval": [
+    81,
+    100
+   ]
+  },
+  {
+   "id": "intelligence84",
+   "weapon_set": 0,
+   "level_interval": [
+    82,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "mana_regeneration46",
+   "weapon_set": 0,
+   "level_interval": [
+    83,
+    100
+   ]
+  },
+  {
+   "id": "mana_regeneration45",
+   "weapon_set": 0,
+   "level_interval": [
+    84,
+    100
+   ]
+  },
+  {
+   "id": "mana_regeneration50_",
+   "weapon_set": 0,
+   "level_interval": [
+    85,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield16",
+   "weapon_set": 0,
+   "level_interval": [
+    86,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield10",
+   "weapon_set": 0,
+   "level_interval": [
+    87,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield9_",
+   "weapon_set": 0,
+   "level_interval": [
+    88,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield14",
+   "weapon_set": 0,
+   "level_interval": [
+    89,
+    100
+   ]
+  },
+  {
+   "id": "melee15",
+   "weapon_set": 0,
+   "level_interval": [
+    90,
+    100
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemFallingThunder",
+   "level_interval": [
+    1,
+    15
+   ],
+   "additional_text": "Level 5. Held. Your only button. A slam in a cone 4 metres long. It needs a quarterstaff until Hollow Palm Technique, then empty hands. Efficiency I keeps the cost at 14 mana.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+     "level_interval": [
+      1,
+      15
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspiration",
+     "level_interval": [
+      1,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemHeraldOfThunder",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Level 16. Automatic. 30 Spirit."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemGhostDance",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Level 20. Automatic. 40 Spirit with Clarity I.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemClarity",
+     "level_interval": [
+      54,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Level 16. Automatic. 30 Spirit."
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<blue>{<b>{Face Mask}}\n<grey>{+24 to maximum Life}\n<grey>{+12% to Fire Resistance}\n\nAny mask with life or a resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Waxed Jacket}}\n<grey>{+27 to maximum Life}\n<grey>{21% increased Evasion and Energy Shield}\n<grey>{+12% to Lightning Resistance}\n\nEvasion and Energy Shield jacket or garb. The Evasion printed on it starts to count as attack speed once you have Hollow Palm Technique.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<blue>{<b>{Gauze Wraps}}\n<grey>{Adds 1 to 12 Lightning damage to Attacks}\n<grey>{Gain 4 Mana per enemy killed}\n\nWraps with Adds Lightning Damage to Attacks. Gain Mana per enemy killed is the best second modifier this early.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<blue>{<b>{Frayed Shoes}}\n<grey>{10% increased Movement Speed}\n<grey>{+9% to Cold Resistance}\n\nMovement speed. 10% can roll from level 1.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<blue>{<b>{Azure Amulet}}\n<grey>{24% increased Mana Regeneration Rate}\n<grey>{+25 to maximum Life}\n<grey>{16% increased Mana Regeneration Rate}\n\nAzure Amulet for mana regeneration. Life is a bonus.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<blue>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+20 to maximum Mana}\n<grey>{+9% to Lightning Resistance}\n\nRuby Ring (level 8) for the fire resistance implicit. Mana helps.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<blue>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{Adds 2 to 5 Physical Damage to Attacks}\n<grey>{15% increased Mana Regeneration Rate}\n\nSapphire Ring (level 12). Flat damage to attacks or mana regeneration.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{+26 to maximum Life}\n<grey>{+12% to Lightning Resistance}\n\nLife and any resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Veiled Mask}}\n<grey>{+46 to maximum Life}\n<grey>{+18% to Fire Resistance}\n<grey>{+17% to Cold Resistance}\n\nMask with life and two resistances.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Wayfarer Jacket}}\n<grey>{+48 to maximum Life}\n<grey>{32% increased Evasion and Energy Shield}\n<grey>{+18% to Lightning Resistance}\n\nJacket or garb with increased Evasion and Energy Shield, life and a resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Linen Wraps}}\n<grey>{Adds 1 to 19 Lightning damage to Attacks}\n<grey>{+17% to Fire Resistance}\n<grey>{Gain 7 Mana per enemy killed}\n\nWraps with Adds Lightning Damage to Attacks. Fire resistance and Gain Mana per enemy killed as suffixes.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Threaded Shoes}}\n<grey>{15% increased Movement Speed}\n<grey>{+16% to Cold Resistance}\n<grey>{+17% to Fire Resistance}\n\n15% movement speed can roll from level 16. Then two resistances.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+44 to maximum Life}\n<grey>{+7% to all Elemental Resistances}\n<grey>{24% increased Mana Regeneration Rate}\n\nAzure Amulet. + to all Elemental Resistances can roll from level 12 and is worth three suffixes to you.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<blue>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+40 to maximum Mana}\n<grey>{+16% to Lightning Resistance}\n\nRuby Ring with mana and lightning resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<blue>{<b>{Topaz Ring}}\n<grey>{+26% to Lightning Resistance}\n<grey>{Adds 3 to 7 Physical Damage to Attacks}\n<grey>{+17% to Cold Resistance}\n\nTopaz Ring (level 16) with a damage prefix and cold resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Wide Belt}}\n<grey>{+45 to maximum Life}\n<grey>{+17% to Cold Resistance}\n<grey>{+17% to Lightning Resistance}\n\nLife and two resistances. The belt is a resistance slot for this build.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Solid Mask}}\n<grey>{+70 to maximum Life}\n<grey>{+23% to Fire Resistance}\n<grey>{+24% to Cold Resistance}\n\nMask with life and two resistances.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Scalper's Jacket}}\n<grey>{+74 to maximum Life}\n<grey>{47% increased Evasion and Energy Shield}\n<grey>{+23% to Lightning Resistance}\n\nIncreased Evasion and Energy Shield, life and a resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Spiral Wraps}}\n<grey>{Adds 1 to 25 Lightning damage to Attacks}\n<grey>{Adds 4 to 9 Physical Damage to Attacks}\n<grey>{9% increased Attack Speed}\n\nTwo damage prefixes, lightning and physical, and attack speed. These will convert well in Act 6.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Hunting Shoes}}\n<grey>{20% increased Movement Speed}\n<grey>{+23% to Cold Resistance}\n<grey>{+22% to Lightning Resistance}\n\n20% movement speed can roll from level 33. Two resistances.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+68 to maximum Life}\n<grey>{+10% to all Elemental Resistances}\n<grey>{33% increased Mana Regeneration Rate}\n\nAzure Amulet with life, + to all Elemental Resistances and mana regeneration.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+58 to maximum Mana}\n<grey>{+24% to Cold Resistance}\n<grey>{32% increased Mana Regeneration Rate}\n\nRuby Ring with mana, cold resistance and mana regeneration.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+26% to Lightning Resistance}\n<grey>{Adds 4 to 9 Physical Damage to Attacks}\n<grey>{+66 to maximum Life}\n<grey>{+22% to Fire Resistance}\n\nTopaz Ring with a damage prefix, life and fire resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{+72 to maximum Life}\n<grey>{+60 to maximum Mana}\n<grey>{+10% to Chaos Resistance}\n\nLife and mana. Chaos resistance if you find it.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Skulking Mask}}\n<grey>{+102 to maximum Life}\n<grey>{+27% to Fire Resistance}\n<grey>{+27% to Cold Resistance}\n\nMask with life and two resistances.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Ascetic Garb}}\n<grey>{+105 to maximum Life}\n<grey>{58% increased Evasion and Energy Shield}\n<grey>{+27% to Lightning Resistance}\n\nIncreased Evasion and Energy Shield, life and a resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Cambric Wraps}}\n<grey>{Adds 1 to 30 Lightning damage to Attacks}\n<grey>{Adds 5 to 11 Physical Damage to Attacks}\n<grey>{11% increased Attack Speed}\n\nLightning and physical damage prefixes and attack speed.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Silverbuckled Shoes}}\n<grey>{25% increased Movement Speed}\n<grey>{+27% to Cold Resistance}\n<grey>{+26% to Lightning Resistance}\n\n25% movement speed can roll from level 46. Two resistances.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+100 to maximum Life}\n<grey>{+10% to all Elemental Resistances}\n<grey>{41% increased Mana Regeneration Rate}\n\nLife, + to all Elemental Resistances and mana regeneration.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+82 to maximum Mana}\n<grey>{+26% to Cold Resistance}\n<grey>{42% increased Mana Regeneration Rate}\n\nRuby Ring with mana, cold resistance and mana regeneration.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+26% to Lightning Resistance}\n<grey>{Adds 5 to 11 Physical Damage to Attacks}\n<grey>{+85 to maximum Life}\n<grey>{+27% to Fire Resistance}\n\nTopaz Ring with a damage prefix, life and fire resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Double Belt}}\n<grey>{+102 to maximum Life}\n<grey>{+80 to maximum Mana}\n<grey>{+13% to Chaos Resistance}\n\nLife, mana and chaos resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Avian Mask}}\n<grey>{+125 to maximum Life}\n<grey>{+29% to Fire Resistance}\n<grey>{+29% to Cold Resistance}\n\nMask with life and two resistances.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Monastic Garb}}\n<grey>{+128 to maximum Life}\n<grey>{70% increased Evasion and Energy Shield}\n<grey>{+29% to Lightning Resistance}\n\nIncreased Evasion and Energy Shield, life and a resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Adorned Wraps}}\n<grey>{Adds 1 to 36 Lightning damage to Attacks}\n<grey>{Adds 7 to 13 Physical Damage to Attacks}\n<grey>{12% increased Attack Speed}\n\nLightning and physical damage prefixes and attack speed. Keep any pair with two damage prefixes for Act 6, whatever the tier.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Treerunner Shoes}}\n<grey>{25% increased Movement Speed}\n<grey>{+29% to Cold Resistance}\n<grey>{+29% to Lightning Resistance}\n\n25% movement speed and two resistances.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+122 to maximum Life}\n<grey>{+13% to all Elemental Resistances}\n<grey>{50% increased Mana Regeneration Rate}\n\nLife, 12% or more to all Elemental Resistances (from level 54) and mana regeneration.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+95 to maximum Mana}\n<grey>{+29% to Cold Resistance}\n<grey>{51% increased Mana Regeneration Rate}\n\nRuby Ring with mana, cold resistance and mana regeneration.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+26% to Lightning Resistance}\n<grey>{Adds 6 to 13 Physical Damage to Attacks}\n<grey>{+122 to maximum Life}\n<grey>{+29% to Fire Resistance}\n\nTopaz Ring with a damage prefix, life and fire resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Double Belt}}\n<grey>{+124 to maximum Life}\n<grey>{+92 to maximum Mana}\n<grey>{+17% to Chaos Resistance}\n\nLife, mana and chaos resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Death Mask}}\n<grey>{+142 to maximum Life}\n<grey>{+32% to Fire Resistance}\n<grey>{+32% to Cold Resistance}\n\nMask with life and two resistances of 30% or more.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Hawker's Jacket}}\n<grey>{+145 to maximum Life}\n<grey>{82% increased Evasion and Energy Shield}\n<grey>{+32% to Lightning Resistance}\n\nIncreased Evasion and Energy Shield, life and a resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Fists of Stone}}\n<grey>{Has +3 to Evasion Rating per 2 player levels}\n<grey>{Has +1 to maximum Energy Shield per 2 player levels}\n<grey>{Attacks Gain 15% of Damage as Extra Lightning Damage}\n<grey>{Attacks Gain 15% of Damage as Extra Physical Damage}\n<grey>{+2% to Maximum Lightning Resistance}\n<grey>{+28% to Lightning Resistance}\n\nShown as Fists of Stone, the way Way of the Stonefist rewrites them. In your bags this is a pair of wraps with Adds 1 to 33-40 Lightning Damage to Attacks, Adds 6-10 to 12-17 Physical Damage to Attacks and 26-30% lightning resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Bladed Shoes}}\n<grey>{25% increased Movement Speed}\n<grey>{+32% to Cold Resistance}\n<grey>{+31% to Lightning Resistance}\n\n25% movement speed and two resistances.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+135 to maximum Life}\n<grey>{+13% to all Elemental Resistances}\n<grey>{52% increased Mana Regeneration Rate}\n\nLife, + to all Elemental Resistances and mana regeneration.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{+110 to maximum Mana}\n<grey>{+32% to Cold Resistance}\n<grey>{52% increased Mana Regeneration Rate}\n\nRuby Ring with mana, cold resistance and mana regeneration.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+28% to Lightning Resistance}\n<grey>{Adds 7 to 14 Physical Damage to Attacks}\n<grey>{+125 to maximum Life}\n<grey>{+32% to Fire Resistance}\n\nTopaz Ring with a damage prefix, life and fire resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Utility Belt}}\n<grey>{+145 to maximum Life}\n<grey>{+32% to Fire Resistance}\n<grey>{+32% to Cold Resistance}\n\nLife and two resistances. The mana and chaos resistance from the last belt give way to the 60% penalty.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Soaring Mask}}\n<grey>{72% increased Evasion and Energy Shield}\n<grey>{+150 to maximum Life}\n<grey>{+34% to Fire Resistance}\n<grey>{+34% to Cold Resistance}\n\nIncreased Evasion and Energy Shield, life and two resistances. Subterfuge Mask counts this item's Energy Shield again as Evasion.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Assassin Garb}}\n<grey>{84% increased Evasion and Energy Shield}\n<grey>{+165 to maximum Life}\n<grey>{+34% to Lightning Resistance}\n<grey>{+19% to Chaos Resistance}\n\nIncreased Evasion and Energy Shield, life, a resistance and chaos resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Fists of Stone}}\n<grey>{Has +3 to Evasion Rating per 2 player levels}\n<grey>{Has +1 to maximum Energy Shield per 2 player levels}\n<grey>{Attacks Gain 17% of Damage as Extra Lightning Damage}\n<grey>{Attacks Gain 17% of Damage as Extra Physical Damage}\n<grey>{+2% to Maximum Lightning Resistance}\n<grey>{+33% to Lightning Resistance}\n<grey>{14% increased Cooldown Recovery Rate}\n\nShown as Fists of Stone. In your bags: two damage prefixes of the level 60 tier, 31-35% lightning resistance and 13-16 Intelligence, which becomes Cooldown Recovery Rate.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Quickslip Shoes}}\n<grey>{30% increased Movement Speed}\n<grey>{+140 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{+33% to Lightning Resistance}\n\n30% movement speed can roll from level 65. Life and two resistances.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+1 to Level of all Melee Skills}\n<grey>{+140 to maximum Life}\n<grey>{+13% to all Elemental Resistances}\n<grey>{52% increased Mana Regeneration Rate}\n\n+1 to Level of all Melee Skills, life, all resistances and mana regeneration.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{+125 to maximum Mana}\n<grey>{+125 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{52% increased Mana Regeneration Rate}\n\nRuby Ring with mana, life, cold resistance and mana regeneration.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+28% to Lightning Resistance}\n<grey>{Adds 9 to 17 Physical Damage to Attacks}\n<grey>{+125 to maximum Life}\n<grey>{+34% to Fire Resistance}\n<grey>{45% increased Mana Regeneration Rate}\n\nTopaz Ring with a damage prefix, life, fire resistance and mana regeneration.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{+160 to maximum Life}\n<grey>{+110 to maximum Mana}\n<grey>{+33% to Fire Resistance}\n<grey>{+19% to Chaos Resistance}\n\nLife, mana, fire resistance and chaos resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Grinning Mask}}\n<grey>{84% increased Evasion and Energy Shield}\n<grey>{+150 to maximum Life}\n<grey>{+90 to Evasion Rating}\n<grey>{+30 to maximum Energy Shield}\n<grey>{+35% to Fire Resistance}\n<grey>{+35% to Cold Resistance}\n\nIncreased Evasion and Energy Shield, flat Evasion and Energy Shield, life and two resistances.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Austere Garb}}\n<grey>{92% increased Evasion and Energy Shield}\n<grey>{+180 to maximum Life}\n<grey>{+120 to Evasion Rating}\n<grey>{+37 to maximum Energy Shield}\n<grey>{+35% to Lightning Resistance}\n<grey>{+20% to Chaos Resistance}\n\nThe highest Evasion and Energy Shield garb or jacket you can find, with the increased and the flat defence prefix, life, a resistance and chaos resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Fists of Stone}}\n<grey>{Has +3 to Evasion Rating per 2 player levels}\n<grey>{Has +1 to maximum Energy Shield per 2 player levels}\n<grey>{Attacks Gain 19% of Damage as Extra Lightning Damage}\n<grey>{Attacks Gain 19% of Damage as Extra Physical Damage}\n<grey>{15% more Global Evasion Rating and Energy Shield}\n<grey>{+2% to Maximum Lightning Resistance}\n<grey>{+35% to Lightning Resistance}\n<grey>{21% increased Cooldown Recovery Rate}\n\nShown as Fists of Stone. In your bags: two damage prefixes of the level 65 tier, 68-79% increased Evasion and Energy Shield, 31-35% lightning resistance and 21-24 Intelligence.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Daggerfoot Shoes}}\n<grey>{30% increased Movement Speed}\n<grey>{+145 to maximum Life}\n<grey>{80% increased Evasion and Energy Shield}\n<grey>{+35% to Cold Resistance}\n<grey>{+34% to Lightning Resistance}\n\n30% movement speed, life, increased Evasion and Energy Shield and two resistances.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+145 to maximum Life}\n<grey>{32% increased Evasion Rating}\n<grey>{+14% to all Elemental Resistances}\n<grey>{52% increased Mana Regeneration Rate}\n\n+2 to Level of all Melee Skills (from item level 41), life, increased Evasion Rating, all resistances and mana regeneration.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{Adds 2 to 50 Lightning damage to Attacks}\n<grey>{+130 to maximum Life}\n<grey>{+130 to maximum Mana}\n<grey>{+35% to Cold Resistance}\n<grey>{52% increased Mana Regeneration Rate}\n\nRuby Ring with Adds Lightning Damage to Attacks, life, mana, cold resistance and mana regeneration.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+28% to Lightning Resistance}\n<grey>{Adds 11 to 21 Physical Damage to Attacks}\n<grey>{+130 to maximum Life}\n<grey>{+125 to maximum Mana}\n<grey>{+35% to Fire Resistance}\n<grey>{50% increased Mana Regeneration Rate}\n\nTopaz Ring with Adds Physical Damage to Attacks, life, mana, fire resistance and mana regeneration.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{+170 to maximum Life}\n<grey>{+115 to maximum Mana}\n<grey>{+35% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n<grey>{+24% to Cold Resistance}\n\nLife, mana, fire, cold and chaos resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  }
+ ]
+}
