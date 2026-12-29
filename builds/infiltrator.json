@@ -4,13 +4,193 @@
   "class": "Shadow",
   "ascendancy": "Infiltrator",
   "default_attribute": "Strength",
+  "tagline": "Shrapnel Traps run at enemies on mechanical legs and leave them full of Impales; Dart Traps fire on every detonation and tear the Impales out. You tap one button and walk.",
+  "buttons": {
+    "maps": "1",
+    "bosses": "2",
+    "maps_detail": "Tap Shrapnel Trap as you walk, about once per pack. Dart Traps fire on their own from level 22, and from level 55 Skitterbots carry the traps to enemies. Before level 22 it is 2 buttons: Shrapnel Trap and Freezing Trap.",
+    "bosses_detail": "Throw Shrapnel Traps at the boss, place Izaro's Prototype beside them, and place it again when it expires (about every 13 seconds). Optional third button: Freezing Trap, to freeze the boss and strip more Impales."
+  },
+  "summary": [
+    "Clockwork Minefield is a trap build. A Trap is a two-handed weapon that grants Shrapnel Trap. Each explosion hits an area and leaves Impales, which store part of the hit. Target: The Lord's Labyrinth triggers Dart Traps whenever one of your traps detonates, and dart hits pull the Impales back out as extra damage. One thrown trap does both jobs.",
+    "Three things keep the button count down. Skitterbots give the traps legs, so you do not aim. The Lead Trap and Heavy Trap bases rearm every trap after it goes off. On bosses, Izaro's Prototype holds your traps in place and sets them all off again every second or two.",
+    "Be clear about the numbers. Path of Building shows one Shrapnel Trap explosion: 5,343 average damage against a pinnacle boss at the last stage. It does not count the Impales, the darts, the rearming or the Prototype, and those are most of the build. Choose this if you like throwing something and walking on. Do not choose it if you want damage you can check on paper, or a thick life pool: you have 2,820 life behind 1,000 Nightguard."
+  ],
+  "how_it_works": [
+    {
+      "title": "The Trap is your weapon",
+      "text": "Every Trap base grants Shrapnel Trap, which levels with your character. A thrown trap arms after 0.4 seconds and goes off when an enemy comes within 1.6 metres. Shrapnel Trap costs no mana; it has a 3 second cooldown that stores 4 uses. You can have 7 traps out, 9 with Clever Construction and a Trap Limit modifier on the weapon."
+    },
+    {
+      "title": "Explosions leave Impales",
+      "text": "Shrapnel Trap Impales 3 times per hit, 4 times by gem level 10 and 5 times by level 18. An Impale stores 30% of the hit's physical damage before mitigation, and Shrapnel Trap has 150% more Impale Magnitude. A hit that can Impale cannot remove Impales, so the traps only load the target. A target holds 20 Impales, 22 with Shuriken."
+    },
+    {
+      "title": "Dart Traps take the Impales out",
+      "text": "Target: The Lord's Labyrinth grants Dart Traps: four poisoning darts in a cross, triggered each time one of your Hazards detonates. No button, no cost. An attack hit on an Impaled target Extracts an Impale and adds its stored damage to that hit. Excision extracts one more per hit and the tree adds a 95% Surpassing chance for another. Extracting from a Poisoned target also bursts for 20% of the stored damage within 1.5 metres; the darts supply the Poison."
+    },
+    {
+      "title": "The weapon rearms your traps",
+      "text": "Lead Trap (level 48) and Heavy Trap (level 77) carry the implicit Traps have 100% Surpassing Chance to Rearm, with a 4 second rearm time. The tree adds 45%. Surpassing means each full 100% happens for certain and the rest is a normal roll: at 145% every trap explodes a second time and, 45% of the time, a third. Each explosion fires the darts again."
+    },
+    {
+      "title": "Skitterbots do the aiming",
+      "text": "From level 55 the Skitterbots support makes thrown traps land in front of you and run at enemies. Their trigger range is 60% less, so they go off on top of the target. With Multitrap each press throws three traps."
+    },
+    {
+      "title": "Izaro's Prototype is the boss button",
+      "text": "The Grand Heist grants Izaro's Prototype, a totem that holds your Hazards in stasis and pulses in a 4 metre radius every 2.5 seconds, triggering and rearming them. Cooldown Recovery Rate also speeds up the pulse: about every 1.3 seconds at the last stage, by the gem text. Hazards it detonates deal 30% less damage. It lasts 10 seconds, 13.5 with Prolonged Duration II, and you may have one."
+    },
+    {
+      "title": "Black Venom makes Impales explode",
+      "text": "Target: Maligaro's Workshop, your last two ascendancy points, makes Impales Spectral. When extracted they add Chaos damage instead of Physical, and they explode for 60% of the stored damage as Chaos to everything within 1.5 metres. That explosion is your pack clear. It is also why this guide uses Brutality II and never Pure Brutality, which makes a skill deal no Chaos damage."
+    },
+    {
+      "title": "Nightguard instead of Spirit",
+      "text": "Embrace the Night removes your Spirit and gives Nightguard: 100 plus 10 per level, so 1,000 at level 90. Damage that would take life is reserved from Nightguard instead, and each reservation comes back after 5 seconds. Behind it are capped resistances, 18% of Damage taken Recouped as Life and life on kill. No Spirit gem is used, so ignore Spirit on gear."
+    }
+  ],
+  "strengths": [
+    "One button in maps from level 22, and nothing to aim from level 55.",
+    "Shrapnel Trap and Dart Traps cost no mana and no Spirit. Only Izaro's Prototype and Freezing Trap use mana.",
+    "You fight from a distance: the traps walk to the enemy while you keep moving.",
+    "Self-found friendly. The weapon is any rare Trap, and an Essence of Abrasion guarantees added Physical Damage on it.",
+    "+ to Level of all Trap Skills on weapon and amulet is a large, simple upgrade path: the listed gear reaches +8 with Clever Construction.",
+    "Resistances are capped from Act 2 with the listed gear, chaos included at the last stage.",
+    "Nightguard refills by itself every 5 seconds and needs no gear."
+  ],
+  "weaknesses": [
+    "Most of the damage cannot be checked. Path of Building models one explosion (5,343) and one dart hit (1,548), not the Impales, the extraction, the rearming or the Prototype's pulses.",
+    "Low life: 2,820 at level 90, with 3,018 evasion (25% chance to evade) and no armour. Nightguard is the only buffer.",
+    "Bosses that move leave your traps and the Prototype behind. You throw again.",
+    "Two buttons until level 22, and the engine arrives late: Lead Trap at level 48, Skitterbots at 55.",
+    "Dart Traps do the extracting, and guide authors expect them to be nerfed.",
+    "Three attributes to feed: a Heavy Trap needs 89 Dexterity and 89 Intelligence, and red supports need Strength.",
+    "No Spirit gems at all with Embrace the Night."
+  ],
+  "originality": "The usual 1.0 Infiltrator is not a trapper: it is the Gas Arrow bow build with The Flame of Hope, which 61% of Infiltrators carry. A Shrapnel and Dart Trap Infiltrator guide exists on Maxroll, so pairing Shrapnel Trap with Dart Traps is not new; we know that guide only by its title. What is ours is the automation around the pair: Skitterbots so nothing is aimed, the Lead Trap and Heavy Trap rearm implicit with rearm chance from the tree, Izaro's Prototype as the boss engine (5 of 10,422 self-found ladder characters use it), Spectral Impales for pack clear, and Embrace the Night in place of every Spirit gem.",
+  "evidence": "Infiltrator is 6.9% of the self-found ladder, down from 12.5% early in the league, and most of that is the bow build. Embrace the Night is on 126 self-found and 230 hardcore self-found characters, one of them level 100. Izaro's Prototype is on 5 self-found characters and no guide covers it. So the chassis rests on game data, not on the ladder: the gem pages recommend Skitterbots, Multitrap and Brutality for Shrapnel Trap and Excision for Dart Traps, which only makes sense if darts extract Impales. Whether the Prototype and Skitterbots together sustain boss damage is untested.",
+  "verify_in_game": [
+    {
+      "claim": "Dart Traps hits Extract the Impales that Shrapnel Trap leaves. The rules say an attack hit that cannot Impale extracts, and the game recommends Excision for Dart Traps.",
+      "status": "inferred",
+      "if_false": "Throw Freezing Trap after each batch of Shrapnel Traps: its gem text says it extracts. Replace Excision on Dart Traps with Chain II."
+    },
+    {
+      "claim": "A trap rearms once for each full 100% Surpassing Chance to Rearm, plus one roll for the remainder: about 2.45 explosions per trap at 145%. The Surpassing rule is confirmed; that rearming follows it this way is not.",
+      "status": "inferred",
+      "if_false": "If rearming rolls again after every explosion, traps keep going off and the build is stronger: change nothing. If chance above 100% does nothing, move Efficient Contraptions and the small rearm nodes into Trap Damage."
+    },
+    {
+      "claim": "A trap carried by Skitterbots still works after it rearms. The support says 'Triggering once in range'.",
+      "status": "unverified",
+      "if_false": "Maps do not change: packs die to the first explosion and the darts. For long fights swap Skitterbots for Rearm II on Shrapnel Trap and throw by hand."
+    },
+    {
+      "claim": "Izaro's Prototype holds and pulses traps that Skitterbots are carrying, the same as thrown traps.",
+      "status": "unverified",
+      "if_false": "Carry a spare Rearm II for bosses: swap it in for Skitterbots and throw the traps onto the totem yourself."
+    },
+    {
+      "claim": "Every trap the Prototype pulses also triggers Dart Traps. Their text says 'when your Hazards are activated'.",
+      "status": "inferred",
+      "if_false": "The pulses still deal trap damage and add Impales. Throw Freezing Trap into the pile to extract them: bosses become three buttons."
+    },
+    {
+      "claim": "Pure Brutality ('deal no Chaos Damage') would remove the Chaos damage of Spectral Impales. That is why the guide uses Brutality II on Shrapnel Trap and Dart Traps.",
+      "status": "unverified",
+      "if_false": "Swap Brutality II for Pure Brutality on both skills. The gain is a few percent."
+    },
+    {
+      "claim": "+ to Level of all Trap Skills raises the Shrapnel Trap granted by the weapon. Path of Building applies it, and the skill has the Trap tag.",
+      "status": "inferred",
+      "if_false": "Roll the weapon for increased and added Physical Damage only and drop the amulet modifier. Expect clearly less damage than listed."
+    },
+    {
+      "claim": "Nightguard takes part of a hit that is larger than the Nightguard you have left. The keystone says 'Reserve that much Nightguard instead if able'.",
+      "status": "unverified",
+      "if_false": "Big hits then land on 2,820 life. Move four ascendancy points from Expert Planning and Target: Maligaro's Workshop to Stolen Sight and Perfect Crime: Scapegoat's Shade takes 20% of damage from hits. This costs damage and the Spectral explosions."
+    },
+    {
+      "claim": "Impale and extraction damage is enough for tier 15 maps and the quest Arbiters. Nothing models it.",
+      "status": "unverified",
+      "if_false": "Stay in the tiers where it holds and push what is certain: + to Level of all Trap Skills on weapon and amulet, Physical Damage on the Trap, added Physical Damage on rings and gloves."
+    },
+    {
+      "claim": "Dart Traps keep their 1.0.1 numbers: 4 darts, 0.30 second cooldown, 6 uses.",
+      "status": "unverified",
+      "if_false": "Freezing Trap becomes a required second button as your extractor. Give it a fifth socket and keep Excision and Second Wind II in it."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "Lead Trap or Heavy Trap (any rarity)",
+      "why": "The base is the engine and only drops from level 48 and 77. A spare white or magic one from a guildmate saves the wait. Optional: any Trap with Rearm I works until then."
+    },
+    {
+      "item": "Amulet with + to Level of all Trap Skills",
+      "why": "Worth nothing to the guild's other builds and a lot here: +2 rolls from item level 41, +3 from 75. Optional."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Weapon 1",
+      "steps": [
+        "Every Trap base grants Shrapnel Trap, so judge a Trap by its base and its Physical Damage. Bases to stop for: Clamping Trap (level 11), Bladed Trap (26), Spike Trap (33), Lead Trap (48), Heavy Trap (77).",
+        "On a white base: Orb of Transmutation, Orb of Augmentation, then an Essence of Abrasion. It makes the item rare with guaranteed added Physical Damage (Lesser, normal and Greater versions).",
+        "You want increased Physical Damage and added Physical Damage as prefixes and + to Level of all Trap Skills as a suffix: +2 from item level 18, +3 from 36, +4 from 55, +5 from 81. Check vendors after every level-up.",
+        "Put Forgemarks on the modifiers you do not want before the first reforge at Varric's bench: an item with a Fractured Modifier cannot be marked again. Then fill open slots with Exalted Orbs.",
+        "Late suffixes worth keeping: +1 to Trap Limit (item level 50) and increased Cooldown Recovery Rate for throwing Traps (item level 42).",
+        "A Perfect Essence of Battle puts +3 to Level of all Attack Skills on a Trap. Shrapnel Trap is an Attack, so it should count; this is not confirmed."
+      ]
+    },
+    {
+      "slot": "Amulet",
+      "steps": [
+        "Use a Lapis Amulet for its Intelligence implicit.",
+        "+ to Level of all Trap Skills is an ordinary suffix: +1 from item level 5, +2 from 41, +3 from 75. No essence is known to guarantee it, so check vendors and identify every amulet.",
+        "Then life, and + to all Elemental Resistances or + to all Attributes."
+      ]
+    },
+    {
+      "slot": "Body Armour, Helmet, Boots, Gloves",
+      "steps": [
+        "Body armour, helmet and boots on evasion bases. Gloves on an Evasion and Energy Shield base (Wraps): pure evasion gloves cannot roll Intelligence.",
+        "Life as a prefix on every piece, resistances as suffixes. Boots: movement speed first.",
+        "A Greater Essence of Insulation, Thawing or Grounding guarantees 31-35% fire, cold or lightning resistance. An Essence of the Body guarantees life.",
+        "In maps add increased Evasion Rating on body and helmet, Adds Physical Damage to Attacks on gloves, and chaos resistance wherever a suffix is free."
+      ]
+    },
+    {
+      "slot": "Rings and Belt",
+      "steps": [
+        "Ruby Ring and Sapphire Ring give 20-30% resistance from the implicit alone.",
+        "Rings can roll Adds Physical Damage to Attacks as a prefix. Trap explosions and darts are attacks, so it counts for both.",
+        "Belt: life and mana. Mana is only for Izaro's Prototype (121 per placement at the last stage). Use a Utility Belt from level 55.",
+        "Put runes in armour sockets for the last few points of resistance instead of replacing a piece."
+      ]
+    }
+  ],
+  "endgame": {
+    "atlas": "Favour dense maps with open ground: Spectral Impale explosions chain through packs and Skitterbots need room to run. Breach suits it. Be careful with modifiers that speed monsters up or add extra damage: a fast pack reaches you before the traps arm, and 2,820 life does not forgive much. Avoid modifiers that give monsters chaos resistance once your Impales are Spectral. Skip maps with several unique bosses until the Prototype routine feels safe.",
+    "upgrades": [
+      "Weapon with +5 to Level of all Trap Skills (item level 81) and both Physical Damage prefixes.",
+      "More life on every piece: the listed rares are middling rolls.",
+      "+2 to Trap Limit on the weapon (item level 70).",
+      "A Perfect Jeweller's Orb for a fifth support on Freezing Trap, if you use it.",
+      "Chaos resistance on gloves and helmet if yours has slipped under 75%.",
+      "Try Rearm II in place of Heft on Shrapnel Trap: 180% rearm chance means most traps explode three times.",
+      "Passive points after level 90: the Trap Damage, Hazard Damage and Strength nodes next to your tree."
+    ],
+    "pinnacle": "The quest versions of the Arbiters allow unlimited revives. Throw a full set of Shrapnel Traps where the boss stands, place Izaro's Prototype beside them and keep it up. When the boss moves or changes phase, the traps and the totem stay behind: throw again. Nightguard covers small hits only, so anything telegraphed must be dodged. Expect long fights with downtime. Repeatable pinnacle versions are a stretch for this build."
+  },
   "config": {},
   "stages": [
     {
       "id": "act1",
       "label": "Act 1",
       "level": 15,
-      "goal": "x",
+      "goal": "Learn the loop with two buttons: Shrapnel Trap loads Impales, Freezing Trap cashes them in. Reach Embrace the Night.",
       "passives": [
         {
           "node": 55342,
@@ -39,7 +219,7 @@
         "Head of the Winter Wolf",
         "Candlemass' Essence"
       ],
-      "passive_notes": "x",
+      "passive_notes": "Three Dexterity nodes for the Trap, then Nimble Hands and Careful Planning: skill speed and 15% Cooldown Recovery Rate. The eight travel nodes to Embrace the Night are set to Strength for life and red supports. Embrace the Night gives 250 Nightguard at level 15.",
       "skills": [
         {
           "granted": "Shrapnel Trap",
@@ -50,7 +230,7 @@
           ],
           "main": true,
           "label": "Main button",
-          "note": "x"
+          "note": "Pressed. Your main button: throw it at a pack or ahead of you. 4 stored uses, one back about every 2.6 seconds. Rearm I gives each trap a 25% chance to go off a second time."
         },
         {
           "gem": "Freezing Trap",
@@ -58,62 +238,70 @@
           "supports": [
             "Magnified Area I"
           ],
-          "label": "Optional extractor",
-          "note": "x"
+          "label": "Second button",
+          "note": "Pressed. Your second button until level 22. Cut it from the first Uncut Skill Gem. Throw it onto enemies that already took Shrapnel Traps: it freezes them and each hit extracts two Impales. 2 uses, 6 second cooldown."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nDread Snare\nClamping Trap\nItem Level: 13\nImplicits: 2\nGrants Skill: Shrapnel Trap\nPhysical Damage is Pinning\n55% increased Physical Damage\nAdds 6 to 11 Physical Damage",
-          "advice": "x"
+          "advice": "You start with a Basket Trap; every Trap base grants Shrapnel Trap. Move to a Clay Trap (level 5), then a Clamping Trap (level 11). Look for increased and added Physical Damage. A Lesser Essence of Abrasion on a magic Trap guarantees the added damage."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: MAGIC\nPathfinder Coat\nItem Level: 12\n+25 to maximum Life\n+12% to Fire Resistance",
-          "advice": "x"
+          "advice": "Any evasion body armour with life and a resistance. Vendors sell them."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: MAGIC\nFelt Cap\nItem Level: 11\n+22 to maximum Life\n+10% to Lightning Resistance",
-          "advice": "x"
+          "advice": "Evasion cap with life and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nFirm Bracers\nItem Level: 12\n+21 to maximum Life\n+8 to Intelligence",
-          "advice": "x"
+          "item": "Rarity: MAGIC\nGauze Wraps\nItem Level: 12\n+21 to maximum Life\n+8 to Intelligence",
+          "advice": "Gauze Wraps or any gloves with life. Wraps are Evasion and Energy Shield gloves, the kind that can roll Intelligence."
         },
         {
           "slot": "Boots",
           "item": "Rarity: MAGIC\nLaced Boots\nItem Level: 12\n10% increased Movement Speed\n+9% to Cold Resistance",
-          "advice": "x"
+          "advice": "10% movement speed first, then a resistance."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+22 to maximum Life",
-          "advice": "x"
+          "advice": "Iron Ring: its implicit adds Physical Damage to Attacks, and trap explosions are attacks. Life on top."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+8% to Fire Resistance",
-          "advice": "x"
+          "advice": "A second Iron Ring, with a resistance."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 10\nImplicits: 1\n+12 to Intelligence\n+24 to maximum Life",
-          "advice": "x"
+          "advice": "Lapis Amulet: the Trap needs Intelligence as much as Dexterity."
         },
         {
           "slot": "Belt",
           "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 10\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+23 to maximum Life",
-          "advice": "x"
+          "advice": "Any belt with life."
         }
       ],
       "gear_priorities": [
-        "x"
+        "The best Trap base you can equip, with Physical Damage on it.",
+        "Life on every piece.",
+        "Movement speed on boots.",
+        "Cold resistance before Count Geonor."
       ],
       "notes": [
-        "x"
+        "Levels 1-21 are two buttons. Throw Shrapnel Traps until the pack walks onto them, then one Freezing Trap on anything still standing.",
+        "Shrapnel Trap is limited by its cooldown early: 4 stored uses. Throw ahead of you while walking so the uses refill between packs.",
+        "On bosses, lay traps where the boss is about to stand, pull it over them, then throw Freezing Trap.",
+        "The King in the Mists gives the Gembloom Skull (+30 Spirit). You will not use it: Embrace the Night sets Spirit to zero. Do not cut Spirit gems.",
+        "The compiler shows 9.36 damage per second. That is one explosion (4.74 on average, with a 57% chance to hit) measured against a pinnacle boss; it says little about Act 1.",
+        "Resistances are 20% fire, 19% cold and 10% lightning. Act 1 has no penalty."
       ],
       "config": {}
     },
@@ -121,7 +309,7 @@
       "id": "act2",
       "label": "Act 2",
       "level": 31,
-      "goal": "x",
+      "goal": "Take Target: The Lord's Labyrinth at level 22. Dart Traps then extract for you and you are down to one button.",
       "passives": [
         "Weak Points",
         {
@@ -149,7 +337,7 @@
           "choice": "Kabala Clan Relic"
         }
       ],
-      "passive_notes": "x",
+      "passive_notes": "Weak Points first: more damage after extracting an Impale or poisoning. Then the trap cluster: Engineering Enigma (+1 Cooldown use), Clever Construction (+1 to Level of all Trap Skills, +1 to Trap Limit), Explosives Expert (faster arming), 36% Trap Damage and 26% Cooldown Recovery Rate for throwing Traps. Killer Instinct is 40% Attack Damage on Full Life. Specialty Sapper starts the rearm chance.",
       "skills": [
         {
           "granted": "Shrapnel Trap",
@@ -160,7 +348,7 @@
           ],
           "main": true,
           "label": "Main button",
-          "note": "x"
+          "note": "Pressed. Your only required button from level 22. Engineering Enigma makes it 5 stored uses and the trap limit is 8."
         },
         {
           "granted": "Dart Traps",
@@ -170,7 +358,7 @@
             "Ricochet I"
           ],
           "label": "Automatic",
-          "note": "x"
+          "note": "Automatic from level 22 (Target: The Lord's Labyrinth). Four poisoning darts fire each time a trap goes off; every dart that hits extracts an Impale. Ricochet I bounces darts off walls for more hits."
         },
         {
           "gem": "Freezing Trap",
@@ -179,62 +367,70 @@
             "Second Wind I",
             "Magnified Area I"
           ],
-          "label": "Optional extractor",
-          "note": "x"
+          "label": "Second button until level 22",
+          "note": "Pressed. Required until level 22, optional after. Second Wind I doubles its uses to 4 at half the recovery rate."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nGrim Bite\nBladed Trap\nItem Level: 28\nImplicits: 1\nGrants Skill: Shrapnel Trap\n72% increased Physical Damage\nAdds 9 to 17 Physical Damage\n+12 to Intelligence",
-          "advice": "x"
+          "advice": "Bladed Trap (level 26). Physical Damage first. Keep any Trap that shows + to Level of all Trap Skills: +2 rolls from item level 18."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nCarrion Shell\nStudded Vest\nItem Level: 28\n+48 to maximum Life\n+18% to Fire Resistance\n+17% to Cold Resistance",
-          "advice": "x"
+          "advice": "Rare evasion body armour with life and two resistances."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nDusk Crest\nSwathed Cap\nItem Level: 27\n+45 to maximum Life\n+18% to Lightning Resistance\n+13% to Fire Resistance",
-          "advice": "x"
+          "advice": "Rare evasion helmet with life and two resistances."
         },
         {
           "slot": "Gloves",
           "item": "Rarity: RARE\nRune Grip\nSectioned Bracers\nItem Level: 29\n+42 to maximum Life\n+19% to Cold Resistance\n+16% to Fire Resistance",
-          "advice": "x"
+          "advice": "Any rare gloves with life and two resistances."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nStorm Trail\nStudded Boots\nItem Level: 29\n15% increased Movement Speed\n+18% to Lightning Resistance\n+40 to maximum Life",
-          "advice": "x"
+          "advice": "15% movement speed rolls from item level 16. Then lightning resistance and life."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 24\nImplicits: 1\n+24% to Fire Resistance\n+44 to maximum Life\n+15% to Cold Resistance\n+10% to Lightning Resistance",
-          "advice": "x"
+          "advice": "Ruby Ring for 20-30% fire resistance from the implicit. Add life and the resistances you lack."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 24\nImplicits: 1\n+24% to Cold Resistance\n+42 to maximum Life\n+14% to Fire Resistance",
-          "advice": "x"
+          "advice": "Sapphire Ring for the cold resistance implicit. Life and fire resistance."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 26\nImplicits: 1\n+12 to Intelligence\n+1 to Level of all Trap Skills\n+45 to maximum Life\n+14% to Lightning Resistance",
-          "advice": "x"
+          "advice": "+1 to Level of all Trap Skills rolls on amulets from item level 5. Check every vendor amulet."
         },
         {
           "slot": "Belt",
           "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 25\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+46 to maximum Life\n+15% to Lightning Resistance",
-          "advice": "x"
+          "advice": "Life and a resistance."
         }
       ],
       "gear_priorities": [
-        "x"
+        "Resistances: Act 2 takes 10% off each. The listed gear reaches 75% in all three.",
+        "+1 to Level of all Trap Skills on the amulet.",
+        "Physical Damage on the Trap.",
+        "Life: 854 listed."
       ],
       "notes": [
-        "x"
+        "Levels 16-21: play as in Act 1.",
+        "Balbala's Barya opens the Trial of the Sekhemas at level 22. Take Target: The Lord's Labyrinth. Fighting at range with traps also protects your Honour.",
+        "From then on: throw Shrapnel Traps and keep walking. Each explosion fires Dart Traps and the darts pull the Impales out.",
+        "Freezing Trap is now optional. Keep it for rares and bosses that need freezing.",
+        "Clan Relics: take the Kabala Clan Relic. Either choice gives the extra charm slot.",
+        "The compiler's 43.58 is one explosion (20.93) against a pinnacle boss, times the weapon's attack rate. Path of Building shows 15.71 for one dart hit."
       ],
       "config": {}
     },
@@ -242,7 +438,7 @@
       "id": "act3",
       "label": "Act 3",
       "level": 45,
-      "goal": "x",
+      "goal": "Add Izaro's Prototype as the boss button and Excision on the darts. Three supports per skill.",
       "passives": [
         {
           "node": 24647,
@@ -278,7 +474,7 @@
           "choice": "Venom Draught of the Veil"
         }
       ],
-      "passive_notes": "x",
+      "passive_notes": "Lasting Anguish and the node behind it give a 40% Surpassing chance to extract an additional Impale, with 30% Impale Magnitude on the way. Catalytic Trigger refunds trap uses when poisoned enemies die. Infused Flesh brings Damage taken Recouped as Life to 18%. Stylebender is 25% Physical Damage; Mindful Awareness is evasion.",
       "skills": [
         {
           "granted": "Shrapnel Trap",
@@ -290,7 +486,7 @@
           ],
           "main": true,
           "label": "Main button",
-          "note": "x"
+          "note": "Pressed. Third socket at gem level 10: Cooldown Recovery I. On bosses throw every use, then place the Prototype."
         },
         {
           "granted": "Dart Traps",
@@ -301,7 +497,7 @@
             "Cooldown Recovery I"
           ],
           "label": "Automatic",
-          "note": "x"
+          "note": "Automatic. Third socket at level 36. Excision makes each dart hit extract one more Impale; Cooldown Recovery I keeps up with many traps going off together."
         },
         {
           "granted": "Izaro's Prototype",
@@ -312,7 +508,7 @@
             "Magnified Area II"
           ],
           "label": "Boss button",
-          "note": "x"
+          "note": "Pressed on bosses and tough rares. From The Grand Heist (Trial of Chaos). Place it next to your traps: it sets them all off about every 1.7 seconds and rearms them, for 13.5 seconds. 51 mana."
         },
         {
           "gem": "Freezing Trap",
@@ -322,62 +518,70 @@
             "Second Wind I",
             "Magnified Area II"
           ],
-          "label": "Optional extractor",
-          "note": "x"
+          "label": "Optional",
+          "note": "Optional. Throw it on a boss or rare you want frozen. With Excision each hit extracts three Impales. Your Lesser Jeweller's Orb goes here."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nDoom Barb\nSpike Trap\nItem Level: 42\nImplicits: 2\nGrants Skill: Shrapnel Trap\nImpaling Hits with this Weapon Impale +1 time\n95% increased Physical Damage\nAdds 13 to 23 Physical Damage\n+2 to Level of all Trap Skills",
-          "advice": "x"
+          "advice": "Spike Trap (level 33): Impaling Hits with this Weapon Impale +1 time. Aim for +2 to Level of all Trap Skills with both Physical Damage prefixes. An Essence of Abrasion guarantees the added damage."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nCarrion Shell\nSerpentscale Coat\nItem Level: 40\n+85 to maximum Life\n+22% to Fire Resistance\n+22% to Cold Resistance",
-          "advice": "x"
+          "advice": "Life and two resistances. Change the base only when the new piece also has more life."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nDusk Crest\nViper Cap\nItem Level: 40\n+82 to maximum Life\n+22% to Lightning Resistance\n+22% to Fire Resistance",
-          "advice": "x"
+          "advice": "Life and two resistances."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nSpined Bracers\nItem Level: 38\n+70 to maximum Life\n+22% to Cold Resistance\n+18 to Intelligence",
-          "advice": "x"
+          "item": "Rarity: RARE\nRune Grip\nSpiral Wraps\nItem Level: 38\n+70 to maximum Life\n+22% to Cold Resistance\n+18 to Intelligence",
+          "advice": "Spiral Wraps (level 33). Wraps can roll Intelligence, pure evasion gloves cannot. Life, cold resistance, Intelligence."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nStorm Trail\nLizardscale Boots\nItem Level: 38\n20% increased Movement Speed\n+22% to Lightning Resistance\n+65 to maximum Life",
-          "advice": "x"
+          "advice": "20% movement speed rolls from item level 33. Then a resistance and life."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 38\nImplicits: 1\n+25% to Fire Resistance\n+68 to maximum Life\n+18% to Lightning Resistance\n+16 to Intelligence",
-          "advice": "x"
+          "advice": "Ruby Ring with life, lightning resistance and Intelligence."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 38\nImplicits: 1\n+25% to Cold Resistance\n+66 to maximum Life\n+7% to all Elemental Resistances",
-          "advice": "x"
+          "advice": "Sapphire Ring with life and + to all Elemental Resistances."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 36\nImplicits: 1\n+12 to Intelligence\n+1 to Level of all Trap Skills\n+70 to maximum Life\n+18% to Lightning Resistance",
-          "advice": "x"
+          "advice": "Lapis Amulet with +1 to Level of all Trap Skills, life and a resistance."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nHale Strap\nRawhide Belt\nItem Level: 38\nImplicits: 2\nHas 2 Charm Slot\n35% increased Life Recovery from Flasks\n+85 to maximum Life\n+22% to Cold Resistance\n+20% to Fire Resistance",
-          "advice": "x"
+          "advice": "Life and two resistances. A rare Rawhide Belt can have two charm slots."
         }
       ],
       "gear_priorities": [
-        "x"
+        "A Spike Trap with +2 to Level of all Trap Skills.",
+        "Resistances at 75% after the Act 3 penalty.",
+        "Life: 1,311 listed.",
+        "Intelligence on gloves and a ring: 62 listed, and the next Trap needs 48."
       ],
       "notes": [
-        "x"
+        "Run the Trial of Chaos after the Chimeral Wetlands for ascendancy points 3 and 4. Take The Grand Heist and choose Izaro's Prototype.",
+        "Boss routine from here: throw all your Shrapnel Traps, place the Prototype beside them, place it again when it falls. Two buttons.",
+        "The first Lesser Jeweller's Orb is at the Orok Campsite in the Sandswept Marsh. Freezing Trap is your only socketed skill, so it goes there.",
+        "The compiler warns that Path of Building does not model the Spike Trap's 'Impaling Hits with this Weapon Impale +1 time'. The printed 125.33 is one explosion (61.95) against a pinnacle boss, with no Impale counted at all.",
+        "Gemrot Skull: 30 more Spirit you do not use. Venom Draught: take Venom Draught of the Veil.",
+        "Nightguard is 550 at level 45, next to 1,311 life."
       ],
       "config": {}
     },
@@ -385,7 +589,7 @@
       "id": "act4",
       "label": "Act 4",
       "level": 53,
-      "goal": "x",
+      "goal": "Equip a Lead Trap at level 48 and add Multitrap. Every trap now explodes at least twice.",
       "passives": [
         {
           "node": 21746,
@@ -426,12 +630,13 @@
           "node": "Tattoo of Tasalio",
           "choice": "Cold Tattoo of Tasalio"
         },
+        "Goddess of Justice",
         {
           "node": "Karui Lesson",
           "choice": "Kaom's Lesson"
         }
       ],
-      "passive_notes": "x",
+      "passive_notes": "Five travel nodes are set to Dexterity for the armour bases. Shuriken and the two nodes beside it raise the extra-extraction chance to 95% and the Impale cap to 22. Honed Blade: 50% increased Damage with Hits against Rare and Unique Enemies.",
       "skills": [
         {
           "granted": "Shrapnel Trap",
@@ -443,7 +648,7 @@
           ],
           "main": true,
           "label": "Main button",
-          "note": "x"
+          "note": "Pressed. Multitrap throws three traps per use, for 20% less damage and one stored use fewer (4). Rearm I comes out: the Lead Trap rearms every trap."
         },
         {
           "granted": "Dart Traps",
@@ -454,7 +659,7 @@
             "Cooldown Recovery II"
           ],
           "label": "Automatic",
-          "note": "x"
+          "note": "Automatic. Each dart hit now extracts two Impales and has a 95% chance of a third."
         },
         {
           "granted": "Izaro's Prototype",
@@ -465,7 +670,7 @@
             "Magnified Area II"
           ],
           "label": "Boss button",
-          "note": "x"
+          "note": "Pressed on bosses. Cooldown Recovery II brings the pulse to about every 1.6 seconds. 61 mana. Place it again when it expires."
         },
         {
           "gem": "Freezing Trap",
@@ -475,62 +680,71 @@
             "Second Wind II",
             "Magnified Area II"
           ],
-          "label": "Optional extractor",
-          "note": "x"
+          "label": "Optional",
+          "note": "Optional. Freezes dangerous rares and strips a pile of Impales at once. Second Wind II: 4 uses."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nSorrow Weight\nLead Trap\nItem Level: 50\nImplicits: 3\nGrants Skill: Shrapnel Trap\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm\n118% increased Physical Damage\nAdds 16 to 28 Physical Damage\n+3 to Level of all Trap Skills",
-          "advice": "x"
+          "advice": "Lead Trap (level 48, 48 Dexterity and 48 Intelligence). Its implicit is the engine: Traps have 100% Surpassing Chance to Rearm, on a 4 second rearm time. Use the first one you find, whatever its rarity, then craft a better one. +3 to Level of all Trap Skills rolls from item level 36."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nCarrion Shell\nPatchwork Vest\nItem Level: 50\n+108 to maximum Life\n+27% to Fire Resistance\n+27% to Cold Resistance",
-          "advice": "x"
+          "advice": "Life and two resistances of 26% or more (item level 50)."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nDusk Crest\nRotted Hood\nItem Level: 50\n+105 to maximum Life\n+27% to Lightning Resistance\n+27% to Fire Resistance",
-          "advice": "x"
+          "advice": "Life and two resistances of 26% or more."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nHunting Bracers\nItem Level: 48\n+102 to maximum Life\n+27% to Cold Resistance\n+22 to Intelligence",
-          "advice": "x"
+          "item": "Rarity: RARE\nRune Grip\nBuckled Wraps\nItem Level: 50\n+102 to maximum Life\n+27% to Cold Resistance\n+22 to Intelligence",
+          "advice": "Buckled Wraps (level 45): life, cold resistance and Intelligence for the Lead Trap."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nStorm Trail\nFlared Boots\nItem Level: 50\n25% increased Movement Speed\n+29% to Lightning Resistance\n+84 to maximum Life",
-          "advice": "x"
+          "advice": "25% movement speed rolls from item level 46. Then a resistance and life."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 48\nImplicits: 1\n+26% to Fire Resistance\n+85 to maximum Life\n+24% to Lightning Resistance\n+20 to Intelligence",
-          "advice": "x"
+          "advice": "Ruby Ring with life, lightning resistance and Intelligence."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 48\nImplicits: 1\n+26% to Cold Resistance\n+84 to maximum Life\n+10% to all Elemental Resistances\nAdds 4 to 9 Physical Damage to Attacks",
-          "advice": "x"
+          "advice": "Sapphire Ring with life, + to all Elemental Resistances and, if you can, Adds Physical Damage to Attacks."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 48\nImplicits: 1\n+13 to Intelligence\n+2 to Level of all Trap Skills\n+88 to maximum Life\n+10% to all Elemental Resistances",
-          "advice": "x"
+          "advice": "+2 to Level of all Trap Skills rolls from item level 41. Keep +1 until you find it."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nHale Strap\nRawhide Belt\nItem Level: 48\nImplicits: 2\nHas 2 Charm Slot\n35% increased Life Recovery from Flasks\n+104 to maximum Life\n+70 to maximum Mana",
-          "advice": "x"
+          "advice": "Life and mana. The mana pays for Izaro's Prototype."
         }
       ],
       "gear_priorities": [
-        "x"
+        "A Lead Trap, any rarity, as soon as one drops (level 48).",
+        "+3 to Level of all Trap Skills on the Trap, +2 on the amulet.",
+        "Resistances at 75%.",
+        "Life: 1,586 listed.",
+        "Mana on the belt for Izaro's Prototype."
       ],
       "notes": [
-        "x"
+        "Until a Lead Trap drops, stay on the Act 3 weapon and keep Rearm I in Shrapnel Trap. Ask the guild: a white Lead Trap is enough.",
+        "Uncut Support Gems of level 4 drop from level 45: Multitrap, Cooldown Recovery II and Second Wind II.",
+        "Rearm chance is 115% with the Lead Trap: every trap explodes twice, 15% of them a third time, 4 seconds apart.",
+        "The compiler warns that Path of Building does not model 'Trap Rearm time is 4 seconds' and 'Traps have 100% Surpassing Chance to Rearm'. The printed 668.75 is one explosion (374.65) against a pinnacle boss: no second explosion, no Impales, no darts. One dart hit shows 172.95.",
+        "Act 4 rewards: the three resistance tattoos, Goddess of Justice for life flask recovery, Kaom's Lesson for evasion.",
+        "One press now throws three traps. Tap, do not hold: 4 stored uses is 12 traps and the limit is 8."
       ],
       "config": {}
     },
@@ -538,7 +752,7 @@
       "id": "act5",
       "label": "Act 5",
       "level": 60,
-      "goal": "x",
+      "goal": "Add Skitterbots at level 55. Traps run to enemies and you stop aiming.",
       "passives": [
         "Concussive Attack",
         "Material Solidification",
@@ -550,7 +764,7 @@
         "Gemcrust Skull",
         "Mysterious Vial"
       ],
-      "passive_notes": "x",
+      "passive_notes": "Concussive Attack and the three nodes before it: 55% Attack Damage. Material Solidification: Gain 8% of Damage as Extra Physical Damage, which Impales store as well. Two more Impale Magnitude nodes make 48% in total.",
       "skills": [
         {
           "granted": "Shrapnel Trap",
@@ -562,18 +776,18 @@
           ],
           "main": true,
           "label": "Main button",
-          "note": "x"
+          "note": "Pressed. Skitterbots takes Brutality II's socket: the three traps land in front of you and run at enemies. Brutality II returns with the fourth socket at level 64."
         },
         {
           "granted": "Dart Traps",
           "level": 14,
           "supports": [
             "Excision",
-            "Pure Brutality",
+            "Brutality II",
             "Cooldown Recovery II"
           ],
           "label": "Automatic",
-          "note": "x"
+          "note": "Automatic. Unchanged. The darts fire from wherever the Skitterbots trap explodes."
         },
         {
           "granted": "Izaro's Prototype",
@@ -584,7 +798,7 @@
             "Magnified Area II"
           ],
           "label": "Boss button",
-          "note": "x"
+          "note": "Pressed on bosses. 67 mana. Place it where the Skitterbots traps have stopped, next to the boss."
         },
         {
           "gem": "Freezing Trap",
@@ -594,62 +808,70 @@
             "Excision",
             "Second Wind II"
           ],
-          "label": "Optional extractor",
-          "note": "x"
+          "label": "Optional",
+          "note": "Optional. Skitterbots goes in so it also runs to the target; Magnified Area II comes out until the fourth socket."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nSorrow Weight\nLead Trap\nItem Level: 50\nImplicits: 3\nGrants Skill: Shrapnel Trap\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm\n118% increased Physical Damage\nAdds 16 to 28 Physical Damage\n+3 to Level of all Trap Skills",
-          "advice": "x"
+          "advice": "The same Lead Trap. Pick up every Lead Trap to craft on: you want +3 to Level of all Trap Skills with both Physical Damage prefixes."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nCarrion Shell\nPatchwork Vest\nItem Level: 50\n+108 to maximum Life\n+27% to Fire Resistance\n+27% to Cold Resistance",
-          "advice": "x"
+          "advice": "Life and two resistances. Same piece as Act 4 is fine."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nDusk Crest\nRotted Hood\nItem Level: 50\n+105 to maximum Life\n+27% to Lightning Resistance\n+27% to Fire Resistance",
-          "advice": "x"
+          "advice": "Life and two resistances. Same piece as Act 4 is fine."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nHunting Bracers\nItem Level: 48\n+102 to maximum Life\n+27% to Cold Resistance\n+22 to Intelligence",
-          "advice": "x"
+          "item": "Rarity: RARE\nRune Grip\nBuckled Wraps\nItem Level: 50\n+102 to maximum Life\n+27% to Cold Resistance\n+22 to Intelligence",
+          "advice": "Life, cold resistance, Intelligence. Same piece as Act 4 is fine."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nStorm Trail\nFlared Boots\nItem Level: 50\n25% increased Movement Speed\n+29% to Lightning Resistance\n+84 to maximum Life",
-          "advice": "x"
+          "advice": "25% movement speed, a resistance and life. Same piece as Act 4 is fine."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 48\nImplicits: 1\n+26% to Fire Resistance\n+85 to maximum Life\n+24% to Lightning Resistance\n+20 to Intelligence",
-          "advice": "x"
+          "advice": "Ruby Ring with life, lightning resistance and Intelligence. Same piece as Act 4 is fine."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 48\nImplicits: 1\n+26% to Cold Resistance\n+84 to maximum Life\n+10% to all Elemental Resistances\nAdds 4 to 9 Physical Damage to Attacks",
-          "advice": "x"
+          "advice": "Sapphire Ring with life and + to all Elemental Resistances. Same piece as Act 4 is fine."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 48\nImplicits: 1\n+13 to Intelligence\n+2 to Level of all Trap Skills\n+88 to maximum Life\n+10% to all Elemental Resistances",
-          "advice": "x"
+          "advice": "+2 to Level of all Trap Skills, life, + to all Elemental Resistances. Same piece as Act 4 is fine."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nHale Strap\nRawhide Belt\nItem Level: 48\nImplicits: 2\nHas 2 Charm Slot\n35% increased Life Recovery from Flasks\n+104 to maximum Life\n+70 to maximum Mana",
-          "advice": "x"
+          "advice": "Life and mana. Same piece as Act 4 is fine."
         }
       ],
       "gear_priorities": [
-        "x"
+        "+3 to Level of all Trap Skills and both Physical Damage prefixes on the Lead Trap.",
+        "Resistances at 75%.",
+        "Life: 1,754 listed.",
+        "Dexterity and Intelligence for the next bases: 86 and 71 listed."
       ],
       "notes": [
-        "x"
+        "Uncut Support Gems of level 5 drop from level 55: cut Skitterbots first.",
+        "With Skitterbots you throw in the direction of the pack and walk on. The traps explode on top of the target because their trigger range is 60% less.",
+        "Mana only matters for Izaro's Prototype (67 per placement here) and Freezing Trap.",
+        "Gemcrust Skull: 40 more unused Spirit. Mysterious Vial: 5% life.",
+        "The compiler's 809.98 is one explosion (453.77) against a pinnacle boss; rearming, Impales and darts are not in it. One dart hit shows 316.07.",
+        "The last zones of Act 5 are level 60+: keep a Djinn Barya from there for your third trial."
       ],
       "config": {}
     },
@@ -657,7 +879,7 @@
       "id": "act6",
       "label": "Act 6 and first maps",
       "level": 65,
-      "goal": "x",
+      "goal": "Finish the campaign with capped resistances, four supports per skill and Expert Planning.",
       "passives": [
         "Dizzying Sweep",
         "Chakra of Life",
@@ -668,7 +890,7 @@
         "Expert Planning"
       ],
       "quest": [],
-      "passive_notes": "x",
+      "passive_notes": "Dizzying Sweep and three small nodes: 26% Area of Effect for Attacks and 26% Attack Area Damage, so explosions reach further. Chakra of Life and Reaping give life and life on kill. Expert Planning, from the third trial: +1 Cooldown use and 30% Cooldown Recovery Rate, which also speeds up the Prototype's pulse.",
       "skills": [
         {
           "granted": "Shrapnel Trap",
@@ -677,23 +899,23 @@
             "Skitterbots",
             "Multitrap",
             "Cooldown Recovery II",
-            "Pure Brutality"
+            "Brutality II"
           ],
           "main": true,
           "label": "Main button",
-          "note": "x"
+          "note": "Pressed, about once per pack. Fourth socket: Brutality II. Expert Planning gives 5 stored uses."
         },
         {
           "granted": "Dart Traps",
           "level": 15,
           "supports": [
             "Excision",
-            "Pure Brutality",
+            "Brutality II",
             "Cooldown Recovery II",
             "Culling Strike I"
           ],
           "label": "Automatic",
-          "note": "x"
+          "note": "Automatic. Fourth socket at level 64: Culling Strike I, so darts finish Rare and Unique enemies at low life."
         },
         {
           "granted": "Izaro's Prototype",
@@ -705,7 +927,7 @@
             "Urgent Totems II"
           ],
           "label": "Boss button",
-          "note": "x"
+          "note": "Pressed on bosses. Fourth socket at level 64: Urgent Totems II, so placing it takes 0.28 seconds. Pulses about every 1.3 seconds. 73 mana."
         },
         {
           "gem": "Freezing Trap",
@@ -716,62 +938,70 @@
             "Second Wind II",
             "Magnified Area II"
           ],
-          "label": "Optional extractor",
-          "note": "x"
+          "label": "Optional",
+          "note": "Optional. Fourth socket (Greater Jeweller's Orb): Magnified Area II back in."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nSorrow Weight\nLead Trap\nItem Level: 62\nImplicits: 3\nGrants Skill: Shrapnel Trap\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm\n142% increased Physical Damage\nAdds 25 to 43 Physical Damage\n+3 to Level of all Trap Skills",
-          "advice": "x"
+          "advice": "A Lead Trap of item level 60 or more for the next Physical Damage tiers. A Greater Essence of Abrasion guarantees Adds 21-32 to 36-54 Physical Damage."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nCarrion Shell\nSmuggler Coat\nItem Level: 62\n+146 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance",
-          "advice": "x"
+          "advice": "Life and two resistances above 30% (item level 60). A Greater Essence of Insulation or Thawing guarantees one."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nDusk Crest\nCovert Hood\nItem Level: 62\n+128 to maximum Life\n+33% to Lightning Resistance\n+33% to Fire Resistance",
-          "advice": "x"
+          "advice": "Life and two resistances above 30%."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nSpiked Bracers\nItem Level: 62\n+126 to maximum Life\n+33% to Cold Resistance\n+26 to Intelligence",
-          "advice": "x"
+          "item": "Rarity: RARE\nRune Grip\nUtility Wraps\nItem Level: 62\n+126 to maximum Life\n+33% to Cold Resistance\n+26 to Intelligence",
+          "advice": "Utility Wraps (level 61): life, cold resistance above 30%, Intelligence."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nStorm Trail\nSerpentscale Boots\nItem Level: 62\n25% increased Movement Speed\n+33% to Lightning Resistance\n+124 to maximum Life",
-          "advice": "x"
+          "advice": "25% movement speed, lightning resistance above 30%, life."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 60\nImplicits: 1\n+27% to Fire Resistance\n+105 to maximum Life\n+31% to Lightning Resistance\n+24 to Intelligence",
-          "advice": "x"
+          "advice": "Ruby Ring with life, lightning resistance above 30% and Intelligence."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 60\nImplicits: 1\n+27% to Cold Resistance\n+102 to maximum Life\n+13% to all Elemental Resistances\nAdds 7 to 13 Physical Damage to Attacks",
-          "advice": "x"
+          "advice": "Sapphire Ring with life, + to all Elemental Resistances and Adds Physical Damage to Attacks."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 60\nImplicits: 1\n+13 to Intelligence\n+2 to Level of all Trap Skills\n+124 to maximum Life\n+14% to all Elemental Resistances",
-          "advice": "x"
+          "advice": "+2 to Level of all Trap Skills, life, + to all Elemental Resistances."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nHale Strap\nUtility Belt\nItem Level: 60\nImplicits: 2\nHas 2 Charm Slot\n20% of Flask Recovery applied Instantly\n+128 to maximum Life\n+95 to maximum Mana",
-          "advice": "x"
+          "advice": "Utility Belt (level 55): 20% of Flask Recovery applied Instantly. Life and mana."
         }
       ],
       "gear_priorities": [
-        "x"
+        "Resistances at 75% with the -60% map penalty. The listed gear holds all three.",
+        "Physical Damage and trap levels on the Lead Trap.",
+        "Life: 2,109 listed.",
+        "Mana on the belt: the Prototype costs 73."
       ],
       "notes": [
-        "x"
+        "Third set of ascendancy points: a level 60+ Djinn Barya, three floors of the Trial of the Sekhemas. Take Expert Planning.",
+        "Shrapnel Trap gets its fourth socket at gem level 15 (character level 64); ascendancy skills get theirs at level 64 too.",
+        "Maps take 60% off resistances. The listed gear holds 75% in all three. Chaos resistance is 0%: avoid chaos-heavy maps for now.",
+        "With Expert Planning the Prototype pulses about every 1.3 seconds (2.5 seconds with 93% Cooldown Recovery Rate, by the gem text).",
+        "The compiler's 1,981.05 is one explosion (1,109.83) against a pinnacle boss; rearming (120% here), Impales, darts and pulses are not in it. One dart hit shows 504.70.",
+        "Nightguard is 750 at level 65, next to 2,109 life. Path of Building's EHP figure does not include it."
       ],
       "config": {}
     },
@@ -779,7 +1009,7 @@
       "id": "maps-early",
       "label": "Maps, tiers 1–10",
       "level": 78,
-      "goal": "x",
+      "goal": "Take Target: Maligaro's Workshop so extracted Impales explode, and raise the trap limit to 9.",
       "passives": [
         "Escalating Mayhem",
         "Efficient Contraptions",
@@ -789,7 +1019,7 @@
         "Target: Maligaro's Workshop"
       ],
       "quest": [],
-      "passive_notes": "x",
+      "passive_notes": "Six Strength travel nodes (life) lead to Escalating Mayhem: 10% increased Damage for each Hazard triggered in the last 8 seconds, up to 50%, with 36% Hazard Damage on the way. Efficient Contraptions and two small nodes take rearm chance to 145%. Target: Maligaro's Workshop makes Impales Spectral.",
       "skills": [
         {
           "granted": "Shrapnel Trap",
@@ -798,23 +1028,23 @@
             "Skitterbots",
             "Multitrap",
             "Cooldown Recovery II",
-            "Pure Brutality"
+            "Brutality II"
           ],
           "main": true,
           "label": "Main button",
-          "note": "x"
+          "note": "Pressed, about once per pack. Three traps per press, 9 out at once. Use Brutality II, not Pure Brutality."
         },
         {
           "granted": "Dart Traps",
           "level": 18,
           "supports": [
             "Excision",
-            "Pure Brutality",
+            "Brutality II",
             "Cooldown Recovery II",
             "Culling Strike I"
           ],
           "label": "Automatic",
-          "note": "x"
+          "note": "Automatic. With Target: Maligaro's Workshop every Impale a dart extracts adds Chaos damage and explodes in 1.5 metres. Keep Brutality II here, not Pure Brutality."
         },
         {
           "granted": "Izaro's Prototype",
@@ -826,7 +1056,7 @@
             "Urgent Totems II"
           ],
           "label": "Boss button",
-          "note": "x"
+          "note": "Pressed on bosses and map bosses. 93 mana, 13.5 seconds, a pulse about every 1.3 seconds in 4.8 metres. Traps it detonates deal 30% less damage."
         },
         {
           "gem": "Freezing Trap",
@@ -837,62 +1067,71 @@
             "Second Wind II",
             "Magnified Area II"
           ],
-          "label": "Optional extractor",
-          "note": "x"
+          "label": "Optional",
+          "note": "Optional third button. Use it when a rare or boss must stop moving, or if Dart Traps are not extracting fast enough."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nSorrow Weight\nLead Trap\nItem Level: 75\nImplicits: 3\nGrants Skill: Shrapnel Trap\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm\n146% increased Physical Damage\nAdds 31 to 53 Physical Damage\n+4 to Level of all Trap Skills\n+1 to Trap Limit",
-          "advice": "x"
+          "advice": "Lead Trap with +4 to Level of all Trap Skills (item level 55) and +1 to Trap Limit (item level 50). Forgemark the modifiers you do not want before the first reforge."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nCarrion Shell\nLizardscale Coat\nItem Level: 74\n+168 to maximum Life\n+34% to Fire Resistance\n+34% to Cold Resistance\n72% increased Evasion Rating",
-          "advice": "x"
+          "advice": "Life and two resistances, plus increased Evasion Rating as a second prefix."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nDusk Crest\nWoven Cap\nItem Level: 74\n+146 to maximum Life\n+34% to Lightning Resistance\n+34% to Fire Resistance\n60% increased Evasion Rating",
-          "advice": "x"
+          "advice": "Life and two resistances, plus increased Evasion Rating as a second prefix."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nStalking Bracers\nItem Level: 72\n+142 to maximum Life\n+34% to Cold Resistance\n+26 to Intelligence\nAdds 7 to 14 Physical Damage to Attacks",
-          "advice": "x"
+          "item": "Rarity: RARE\nRune Grip\nElegant Wraps\nItem Level: 72\n+142 to maximum Life\n+34% to Cold Resistance\n+26 to Intelligence\nAdds 7 to 14 Physical Damage to Attacks",
+          "advice": "Elegant Wraps (level 70): life, cold resistance and Intelligence, plus Adds Physical Damage to Attacks. Gloves and rings both roll it."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nStorm Trail\nCinched Boots\nItem Level: 72\n30% increased Movement Speed\n+34% to Lightning Resistance\n+126 to maximum Life\n+13% to Chaos Resistance",
-          "advice": "x"
+          "advice": "30% movement speed rolls from item level 65. Chaos resistance as the fourth modifier."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 72\nImplicits: 1\n+28% to Fire Resistance\n+110 to maximum Life\n+33% to Lightning Resistance\n+26 to Intelligence\nAdds 8 to 15 Physical Damage to Attacks",
-          "advice": "x"
+          "advice": "Ruby Ring with life, lightning resistance and Intelligence, plus Adds Physical Damage to Attacks as a second prefix."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 72\nImplicits: 1\n+28% to Cold Resistance\n+108 to maximum Life\n+13% to all Elemental Resistances\nAdds 8 to 14 Physical Damage to Attacks",
-          "advice": "x"
+          "advice": "Sapphire Ring with life, + to all Elemental Resistances and Adds Physical Damage to Attacks."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 72\nImplicits: 1\n+14 to Intelligence\n+2 to Level of all Trap Skills\n+146 to maximum Life\n+13% to all Elemental Resistances\n+18 to all Attributes",
-          "advice": "x"
+          "advice": "+2 to Level of all Trap Skills, life and + to all Elemental Resistances. + to all Attributes as the fourth modifier covers Strength, Dexterity and Intelligence at once."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nHale Strap\nUtility Belt\nItem Level: 72\nImplicits: 2\nHas 3 Charm Slot\n20% of Flask Recovery applied Instantly\n+164 to maximum Life\n+110 to maximum Mana\n+14% to Chaos Resistance",
-          "advice": "x"
+          "advice": "Utility Belt with life, mana and chaos resistance. Look for three charm slots."
         }
       ],
       "gear_priorities": [
-        "x"
+        "+4 to Level of all Trap Skills and +1 to Trap Limit on the Trap.",
+        "Life: 2,519 listed.",
+        "Adds Physical Damage to Attacks on rings and gloves.",
+        "Evasion on body and helmet.",
+        "Chaos resistance: 27% listed, more is better."
       ],
       "notes": [
-        "x"
+        "The fourth set of ascendancy points needs a level 75+ trial key, from tier 11 maps up. Until then you have 6 points and ordinary Impales.",
+        "Once Impales are Spectral, never socket Pure Brutality in Shrapnel Trap or Dart Traps.",
+        "The Chaos explosions also build Neurotoxin, which immobilises a target for 5 seconds at 100%.",
+        "Trap limit is 9 with the weapon modifier and one press throws three: three presses fill the field.",
+        "The compiler's 3,686.24 is one explosion (2,065.12) against a pinnacle boss; rearming (145%), Impales, darts and pulses are not in it. One dart hit shows 832.88.",
+        "Chaos resistance is 27%. Nightguard is 880 at level 78, next to 2,519 life."
       ],
       "config": {}
     },
@@ -900,7 +1139,7 @@
       "id": "maps-late",
       "label": "Maps, tier 15",
       "level": 90,
-      "goal": "x",
+      "goal": "Tier 15 maps on a Heavy Trap with five supports and +8 trap levels.",
       "passives": [
         "Resolute Reach",
         "Immortal Infamy",
@@ -912,7 +1151,7 @@
       ],
       "ascendancy": [],
       "quest": [],
-      "passive_notes": "x",
+      "passive_notes": "Resolute Reach: 15% Area of Effect for Attacks, at 3% reduced Movement Speed. Immortal Infamy: Recover 2% of maximum Life on Kill. The last five points are 24% Trap Damage, 20% Cooldown Recovery Rate for throwing Traps and a Hazard Duration node on the path.",
       "skills": [
         {
           "granted": "Shrapnel Trap",
@@ -921,25 +1160,25 @@
             "Skitterbots",
             "Multitrap",
             "Cooldown Recovery II",
-            "Pure Brutality",
+            "Brutality II",
             "Heft"
           ],
           "main": true,
           "label": "Main button",
-          "note": "x"
+          "note": "Pressed, about once per pack. Fifth socket at gem level 20 (level 90): Heft. Path of Building shows 5,342.51 per explosion against a pinnacle boss."
         },
         {
           "granted": "Dart Traps",
           "level": 20,
           "supports": [
             "Excision",
-            "Pure Brutality",
+            "Brutality II",
             "Cooldown Recovery II",
             "Culling Strike I",
             "Ricochet II"
           ],
           "label": "Automatic",
-          "note": "x"
+          "note": "Automatic. Fifth socket at level 90: Ricochet II, for more dart hits in tight rooms. Path of Building shows 1,547.51 per dart hit, without extracted Impales."
         },
         {
           "granted": "Izaro's Prototype",
@@ -952,7 +1191,7 @@
             "Hardy Totems II"
           ],
           "label": "Boss button",
-          "note": "x"
+          "note": "Pressed on bosses. Fifth socket at level 90: Hardy Totems II, 50% more totem life. 121 mana per placement."
         },
         {
           "gem": "Freezing Trap",
@@ -963,62 +1202,71 @@
             "Second Wind II",
             "Magnified Area II"
           ],
-          "label": "Optional extractor",
-          "note": "x"
+          "label": "Optional",
+          "note": "Optional third button. Path of Building shows 2,360.41 for its first burst. It is your fallback extractor if Dart Traps are changed."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nSorrow Weight\nHeavy Trap\nItem Level: 82\nImplicits: 3\nGrants Skill: Shrapnel Trap\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm\n160% increased Physical Damage\nAdds 39 to 68 Physical Damage\n+4 to Level of all Trap Skills\n+1 to Trap Limit\n27% increased Cooldown Recovery Rate for throwing Traps",
-          "advice": "x"
+          "advice": "Heavy Trap (level 77, 89 Dexterity and 89 Intelligence): the Lead Trap implicit on a stronger base. Trap levels and the two Physical Damage prefixes matter most; Trap Limit and Cooldown Recovery Rate for throwing Traps are the bonus."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nCarrion Shell\nSlipstrike Vest\nItem Level: 80\n+205 to maximum Life\n+37% to Fire Resistance\n+37% to Cold Resistance\n84% increased Evasion Rating\n+19% to Chaos Resistance",
-          "advice": "x"
+          "advice": "Life above 200 needs item level 75. Chaos resistance is the fifth modifier; take it when a suffix is free."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nDusk Crest\nDesert Cap\nItem Level: 80\n+166 to maximum Life\n+37% to Lightning Resistance\n+37% to Fire Resistance\n70% increased Evasion Rating\n+18% to Chaos Resistance",
-          "advice": "x"
+          "advice": "Life, two resistances, evasion. Chaos resistance is the modifier to give up first if you cannot find all five."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nGrand Bracers\nItem Level: 80\n+148 to maximum Life\n+37% to Cold Resistance\n+28 to Intelligence\nAdds 10 to 18 Physical Damage to Attacks\n+17% to Chaos Resistance",
-          "advice": "x"
+          "item": "Rarity: RARE\nRune Grip\nSecured Wraps\nItem Level: 80\n+148 to maximum Life\n+37% to Cold Resistance\n+28 to Intelligence\nAdds 10 to 18 Physical Damage to Attacks\n+17% to Chaos Resistance",
+          "advice": "Secured Wraps (level 80): life, cold resistance, Intelligence, Adds Physical Damage to Attacks. Chaos resistance is the modifier to give up first."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nStorm Trail\nCavalry Boots\nItem Level: 80\n30% increased Movement Speed\n+37% to Lightning Resistance\n+146 to maximum Life\n+18% to Chaos Resistance",
-          "advice": "x"
+          "advice": "30% movement speed, life, lightning and chaos resistance."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 80\nImplicits: 1\n+28% to Fire Resistance\n+126 to maximum Life\n+31% to Lightning Resistance\n+28 to Intelligence\nAdds 11 to 20 Physical Damage to Attacks",
-          "advice": "x"
+          "advice": "Ruby Ring: life, lightning resistance, Intelligence, Adds Physical Damage to Attacks."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 80\nImplicits: 1\n+28% to Cold Resistance\n+124 to maximum Life\n+15% to all Elemental Resistances\nAdds 11 to 19 Physical Damage to Attacks\n+26 to Dexterity",
-          "advice": "x"
+          "advice": "Sapphire Ring. The Dexterity here covers the body armour's 121 requirement; move it to any free suffix you like."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 80\nImplicits: 1\n+14 to Intelligence\n+3 to Level of all Trap Skills\n+148 to maximum Life\n+15% to all Elemental Resistances\n+20 to all Attributes",
-          "advice": "x"
+          "advice": "+3 to Level of all Trap Skills needs item level 75. Then life, + to all Elemental Resistances and + to all Attributes."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nHale Strap\nUtility Belt\nItem Level: 80\nImplicits: 2\nHas 3 Charm Slot\n20% of Flask Recovery applied Instantly\n+168 to maximum Life\n+120 to maximum Mana\n+17% to Chaos Resistance",
-          "advice": "x"
+          "advice": "Utility Belt with life, mana and chaos resistance."
         }
       ],
       "gear_priorities": [
-        "x"
+        "A Heavy Trap with +4 to Level of all Trap Skills and both Physical Damage prefixes.",
+        "+3 to Level of all Trap Skills on the amulet (item level 75).",
+        "Life: 2,820 listed.",
+        "Chaos resistance to 75%.",
+        "Dexterity 121 for the body armour, Intelligence 89 for the Trap."
       ],
       "notes": [
-        "x"
+        "The compiler's 9,536.37 is one Shrapnel Trap explosion (5,342.51 against a pinnacle boss) times the weapon's 1.79 attacks per second. It is not your damage per second: the cooldown, three traps per throw, rearming, Impales, Dart Traps and Prototype pulses are all outside it.",
+        "Path of Building's other per-hit figures here: 1,547.51 for one dart and 2,360.41 for Freezing Trap's first burst. Neither includes extracted Impales.",
+        "By the gem text an Impale stores 30% of the explosion's physical damage with 150% more and 63% increased Magnitude, and each explosion leaves five. How many the darts pull out per second is not known, so no damage-per-second figure is given.",
+        "By the listed modifiers one Shrapnel Trap use returns about every 1.1 seconds and you store five. Cooldown is no longer a limit; the trap limit of 9 is.",
+        "Defences: 2,820 life, 1,000 Nightguard, 75% to all four resistances, 3,018 evasion. Path of Building's EHP of 8,504.73 leaves Nightguard out.",
+        "Bosses: three presses of Shrapnel Trap, then Izaro's Prototype (121 mana) every 13 seconds. Throw again whenever the boss leaves the pile."
       ],
       "config": {}
     }

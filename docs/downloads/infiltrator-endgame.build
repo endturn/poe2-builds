@@ -1,7 +1,7 @@
 {
  "name": "Clockwork Minefield (endgame)",
  "author": "Low-button builds",
- "description": "",
+ "description": "Shrapnel Traps run at enemies on mechanical legs and leave them full of Impales; Dart Traps fire on every detonation and tear the Impales out. You tap one button and walk.",
  "ascendancy": "Shadow2",
  "passives": [
   {
@@ -523,7 +523,7 @@
  "skills": [
   {
    "id": "Metadata/Items/Gems/SkillGemFreezingTrap",
-   "additional_text": "Level 20. x",
+   "additional_text": "Level 20. Optional third button. Path of Building shows 2,360.41 for its first burst. It is your fallback extractor if Dart Traps are changed.",
    "support_skills": [
     "Metadata/Items/Gems/SupportGemSkitterbots",
     "Metadata/Items/Gems/SupportGemExcision",
@@ -535,39 +535,39 @@
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Heavy Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{160% increased Physical Damage}\n<grey>{Adds 39 to 68 Physical Damage}\n<grey>{+4 to Level of all Trap Skills}\n<grey>{+1 to Trap Limit}\n<grey>{27% increased Cooldown Recovery Rate for throwing Traps}\n\nx"
+   "additional_text": "<yellow>{<b>{Heavy Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{160% increased Physical Damage}\n<grey>{Adds 39 to 68 Physical Damage}\n<grey>{+4 to Level of all Trap Skills}\n<grey>{+1 to Trap Limit}\n<grey>{27% increased Cooldown Recovery Rate for throwing Traps}\n\nHeavy Trap (level 77, 89 Dexterity and 89 Intelligence): the Lead Trap implicit on a stronger base. Trap levels and the two Physical Damage prefixes matter most; Trap Limit and Cooldown Recovery Rate for throwing Traps are the bonus."
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Slipstrike Vest}}\n<grey>{+205 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+37% to Cold Resistance}\n<grey>{84% increased Evasion Rating}\n<grey>{+19% to Chaos Resistance}\n\nx"
+   "additional_text": "<yellow>{<b>{Slipstrike Vest}}\n<grey>{+205 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+37% to Cold Resistance}\n<grey>{84% increased Evasion Rating}\n<grey>{+19% to Chaos Resistance}\n\nLife above 200 needs item level 75. Chaos resistance is the fifth modifier; take it when a suffix is free."
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Desert Cap}}\n<grey>{+166 to maximum Life}\n<grey>{+37% to Lightning Resistance}\n<grey>{+37% to Fire Resistance}\n<grey>{70% increased Evasion Rating}\n<grey>{+18% to Chaos Resistance}\n\nx"
+   "additional_text": "<yellow>{<b>{Desert Cap}}\n<grey>{+166 to maximum Life}\n<grey>{+37% to Lightning Resistance}\n<grey>{+37% to Fire Resistance}\n<grey>{70% increased Evasion Rating}\n<grey>{+18% to Chaos Resistance}\n\nLife, two resistances, evasion. Chaos resistance is the modifier to give up first if you cannot find all five."
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Grand Bracers}}\n<grey>{+148 to maximum Life}\n<grey>{+37% to Cold Resistance}\n<grey>{+28 to Intelligence}\n<grey>{Adds 10 to 18 Physical Damage to Attacks}\n<grey>{+17% to Chaos Resistance}\n\nx"
+   "additional_text": "<yellow>{<b>{Secured Wraps}}\n<grey>{+148 to maximum Life}\n<grey>{+37% to Cold Resistance}\n<grey>{+28 to Intelligence}\n<grey>{Adds 10 to 18 Physical Damage to Attacks}\n<grey>{+17% to Chaos Resistance}\n\nSecured Wraps (level 80): life, cold resistance, Intelligence, Adds Physical Damage to Attacks. Chaos resistance is the modifier to give up first."
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Cavalry Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+37% to Lightning Resistance}\n<grey>{+146 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n\nx"
+   "additional_text": "<yellow>{<b>{Cavalry Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+37% to Lightning Resistance}\n<grey>{+146 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n\n30% movement speed, life, lightning and chaos resistance."
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{+126 to maximum Life}\n<grey>{+31% to Lightning Resistance}\n<grey>{+28 to Intelligence}\n<grey>{Adds 11 to 20 Physical Damage to Attacks}\n\nx"
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{+126 to maximum Life}\n<grey>{+31% to Lightning Resistance}\n<grey>{+28 to Intelligence}\n<grey>{Adds 11 to 20 Physical Damage to Attacks}\n\nRuby Ring: life, lightning resistance, Intelligence, Adds Physical Damage to Attacks."
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+28% to Cold Resistance}\n<grey>{+124 to maximum Life}\n<grey>{+15% to all Elemental Resistances}\n<grey>{Adds 11 to 19 Physical Damage to Attacks}\n<grey>{+26 to Dexterity}\n\nx"
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+28% to Cold Resistance}\n<grey>{+124 to maximum Life}\n<grey>{+15% to all Elemental Resistances}\n<grey>{Adds 11 to 19 Physical Damage to Attacks}\n<grey>{+26 to Dexterity}\n\nSapphire Ring. The Dexterity here covers the body armour's 121 requirement; move it to any free suffix you like."
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+14 to Intelligence}\n<grey>{+3 to Level of all Trap Skills}\n<grey>{+148 to maximum Life}\n<grey>{+15% to all Elemental Resistances}\n<grey>{+20 to all Attributes}\n\nx"
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+14 to Intelligence}\n<grey>{+3 to Level of all Trap Skills}\n<grey>{+148 to maximum Life}\n<grey>{+15% to all Elemental Resistances}\n<grey>{+20 to all Attributes}\n\n+3 to Level of all Trap Skills needs item level 75. Then life, + to all Elemental Resistances and + to all Attributes."
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Utility Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{20% of Flask Recovery applied Instantly}\n<grey>{+168 to maximum Life}\n<grey>{+120 to maximum Mana}\n<grey>{+17% to Chaos Resistance}\n\nx"
+   "additional_text": "<yellow>{<b>{Utility Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{20% of Flask Recovery applied Instantly}\n<grey>{+168 to maximum Life}\n<grey>{+120 to maximum Mana}\n<grey>{+17% to Chaos Resistance}\n\nUtility Belt with life, mana and chaos resistance."
   }
  ]
 }
