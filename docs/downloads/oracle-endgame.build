@@ -1,7 +1,7 @@
 {
  "name": "Totem Grove Oracle (endgame)",
  "author": "Low-button builds",
- "description": "",
+ "description": "Two Ancestral Warrior Totems conjure spirit warriors that Earthquake everything near them. You place the totems and stand behind them.",
  "ascendancy": "Druid1",
  "passives": [
   {
@@ -84,22 +84,6 @@
    "weapon_set": 0
   },
   {
-   "id": "totems29",
-   "weapon_set": 0
-  },
-  {
-   "id": "totems2",
-   "weapon_set": 0
-  },
-  {
-   "id": "totems4_",
-   "weapon_set": 0
-  },
-  {
-   "id": "totems7",
-   "weapon_set": 0
-  },
-  {
    "id": "strength20",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
@@ -118,22 +102,6 @@
    "id": "strength15",
    "weapon_set": 0,
    "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "totems1",
-   "weapon_set": 0
-  },
-  {
-   "id": "totems6",
-   "weapon_set": 0
-  },
-  {
-   "id": "totems3",
-   "weapon_set": 0
-  },
-  {
-   "id": "totems20",
-   "weapon_set": 0
   },
   {
    "id": "attributes32",
@@ -164,6 +132,38 @@
   },
   {
    "id": "slow_attacks10",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems29",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems2",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems4_",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems7",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems1",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems6",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems3",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems20",
    "weapon_set": 0
   },
   {
@@ -283,6 +283,11 @@
    "additional_text": "Allocate Strength"
   },
   {
+   "id": "attributes4",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
    "id": "intelligence72",
    "weapon_set": 0,
    "additional_text": "Allocate Strength"
@@ -316,11 +321,6 @@
   {
    "id": "totems52_",
    "weapon_set": 0
-  },
-  {
-   "id": "attributes4",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
   },
   {
    "id": "strength46",
@@ -425,9 +425,57 @@
    "weapon_set": 0
   },
   {
+   "id": "strength67",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes71",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength65_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength64",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "totems61",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems56",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems55",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems63",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems57",
+   "weapon_set": 0
+  },
+  {
    "id": "intelligence41__",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancyDruid1Small7",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyDruid1Notable7",
+   "weapon_set": 0
   },
   {
    "id": "oracle_beast_corruption10",
@@ -463,18 +511,6 @@
    "weapon_set": 0
   },
   {
-   "id": "oracle_duration_physical1__",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyDruid1Small7",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyDruid1Notable7",
-   "weapon_set": 0
-  },
-  {
    "id": "oracle_totems9",
    "weapon_set": 0
   },
@@ -489,92 +525,88 @@
   {
    "id": "oracle_totems8",
    "weapon_set": 0
-  },
-  {
-   "id": "mana2",
-   "weapon_set": 0
-  },
-  {
-   "id": "mana4",
-   "weapon_set": 0
-  },
-  {
-   "id": "mana17",
-   "weapon_set": 0
-  },
-  {
-   "id": "oracle_duration_physical2",
-   "weapon_set": 0
-  },
-  {
-   "id": "oracle_duration_physical3",
-   "weapon_set": 0
-  },
-  {
-   "id": "oracle_duration_physical4",
-   "weapon_set": 0
-  },
-  {
-   "id": "oracle_duration_physical5",
-   "weapon_set": 0
-  },
-  {
-   "id": "oracle_duration_physical6",
-   "weapon_set": 0
   }
  ],
  "skills": [
   {
    "id": "Metadata/Items/Gems/SkillGemAncestralWarriorTotem",
-   "additional_text": "Level 20. pressed",
+   "additional_text": "Level 20. Pressed: two totems per pack, re-placed every 10 seconds on bosses. Five sockets: Earthquake, Escalating Totems, Short Fuse I, Heavy Swing, Unstable Ground. Earthquake is level 28 with the listed gear.",
    "support_skills": [
     "Metadata/Items/Gems/SupportGemEscalatingTotems",
     "Metadata/Items/Gem/SupportGemExpedite",
     "Metadata/Items/Gems/SupportGemHeavySwing",
-    "Metadata/Items/Gems/SupportGemPersistenceTwo"
+    "Metadata/Items/Gems/SupportGemUnstableGround"
    ]
   },
   {
    "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
-   "additional_text": "Level 20. automatic"
+   "additional_text": "Level 20. Automatic, 70 Spirit with Clarity II and Vitality I. Heals 628 Life every 8.1 seconds and removes curses and elemental ailments.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemClarityTwo",
+    "Metadata/Items/Gems/SupportGemVitality"
+   ]
   }
  ],
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Massive Greathammer}}\n<grey>{150% increased Physical Damage}\n<grey>{Adds 32 to 55 Physical Damage}\n<grey>{+4 to Level of all Melee Skills}\n<grey>{20% increased Attack Speed}\n<grey>{+25 to Strength}\n\nAny upgrade with life and a missing resistance is fine here."
+   "additional_text": "<yellow>{<b>{Massive Greathammer}}\n<grey>{150% increased Physical Damage}\n<grey>{Adds 32 to 55 Physical Damage}\n<grey>{+4 to Level of all Melee Skills}\n<grey>{20% increased Attack Speed}\n<grey>{+25 to Strength}\n\n+4 to Level of all Melee Skills, 150% increased Physical Damage and added Physical Damage. Upgrade any of the three when a better mace drops."
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Soldier Cuirass}}\n<grey>{+175 to maximum Life}\n<grey>{+52 to Spirit}\n<grey>{+36% to Fire Resistance}\n<grey>{+27 to Strength}\n<grey>{85% increased Armour}\n\nAny upgrade with life and a missing resistance is fine here."
+   "additional_text": "<yellow>{<b>{Soldier Cuirass}}\n<grey>{+175 to maximum Life}\n<grey>{+52 to Spirit}\n<grey>{+36% to Fire Resistance}\n<grey>{+27 to Strength}\n<grey>{85% increased Armour}\n\n+ to Spirit (51-53 from item level 60), Life and increased Armour as prefixes; a resistance and Strength as suffixes."
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Paragon Greathelm}}\n<grey>{+165 to maximum Life}\n<grey>{+36% to Lightning Resistance}\n<grey>{+35% to Cold Resistance}\n<grey>{+27 to Strength}\n<grey>{+170 to Armour}\n\nAny upgrade with life and a missing resistance is fine here."
+   "additional_text": "<yellow>{<b>{Paragon Greathelm}}\n<grey>{+165 to maximum Life}\n<grey>{+36% to Lightning Resistance}\n<grey>{+35% to Cold Resistance}\n<grey>{+27 to Strength}\n<grey>{+170 to Armour}\n\nLife, two resistances and Strength. Flat Armour if a prefix is free."
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Vaal Mitts}}\n<grey>{+135 to maximum Life}\n<grey>{+35% to Cold Resistance}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+25 to Strength}\n<grey>{+18% to Chaos Resistance}\n\nAny upgrade with life and a missing resistance is fine here."
+   "additional_text": "<yellow>{<b>{Vaal Mitts}}\n<grey>{+135 to maximum Life}\n<grey>{+120 to Armour}\n<grey>{+35% to Cold Resistance}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+25 to Strength}\n\nLife, cold resistance, +2 to Level of all Melee Skills and Strength. Flat Armour if a prefix is free."
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Vaal Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+35% to Fire Resistance}\n<grey>{+135 to maximum Life}\n<grey>{+34% to Lightning Resistance}\n<grey>{+18% to Chaos Resistance}\n\nAny upgrade with life and a missing resistance is fine here."
+   "additional_text": "<yellow>{<b>{Vaal Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+35% to Fire Resistance}\n<grey>{+135 to maximum Life}\n<grey>{+34% to Lightning Resistance}\n<grey>{+18% to Chaos Resistance}\n\n30% movement speed, Life, two resistances and chaos resistance."
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Sinew Belt}}\n<grey>{+18 to Strength}\n<grey>{+165 to maximum Life}\n<grey>{+35% to Lightning Resistance}\n<grey>{+27 to Strength}\n<grey>{+19% to Chaos Resistance}\n<grey>{+110 to maximum Mana}\n\nAny upgrade with life and a missing resistance is fine here."
+   "additional_text": "<yellow>{<b>{Sinew Belt}}\n<grey>{+18 to Strength}\n<grey>{+165 to maximum Life}\n<grey>{+35% to Lightning Resistance}\n<grey>{+27 to Strength}\n<grey>{+19% to Chaos Resistance}\n<grey>{+110 to maximum Mana}\n\nLife and maximum Mana as prefixes; lightning, chaos resistance and Strength as suffixes."
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+13 to Spirit}\n<grey>{+49 to Spirit}\n<grey>{52% increased Mana Regeneration Rate}\n<grey>{+13% to all Elemental Resistances}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+95 to maximum Life}\n\nAny upgrade with life and a missing resistance is fine here."
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+13 to Spirit}\n<grey>{+49 to Spirit}\n<grey>{52% increased Mana Regeneration Rate}\n<grey>{+13% to all Elemental Resistances}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+95 to maximum Life}\n\nSolar Amulet: + to Spirit, Life, Mana regeneration, +2 to Level of all Melee Skills."
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+110 to maximum Mana}\n<grey>{52% increased Mana Regeneration Rate}\n<grey>{+34% to Fire Resistance}\n<grey>{+90 to maximum Life}\n<grey>{+17% to Chaos Resistance}\n\nAny upgrade with life and a missing resistance is fine here."
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+110 to maximum Mana}\n<grey>{52% increased Mana Regeneration Rate}\n<grey>{+34% to Fire Resistance}\n<grey>{+90 to maximum Life}\n<grey>{+17% to Chaos Resistance}\n\nPrismatic Ring: Mana regeneration (50-59% from item level 55), maximum Mana, Life, fire and chaos resistance."
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+95 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{50% increased Mana Regeneration Rate}\n<grey>{+17% to Chaos Resistance}\n<grey>{+100 to maximum Mana}\n\nAny upgrade with life and a missing resistance is fine here."
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+95 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{50% increased Mana Regeneration Rate}\n<grey>{+17% to Chaos Resistance}\n<grey>{+100 to maximum Mana}\n\nPrismatic Ring: Mana regeneration, maximum Mana, Life, cold and chaos resistance."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nLife flask. Upgrade the base each act."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Ultimate Mana Flask}}\n\nMana flask. You will use it: every totem attack is paid from your Mana. Upgrade the base each act.",
+   "slot_x": 1
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Thawing Charm}}\n\nThawing Charm: removes Freeze by itself.",
+   "slot_x": 2
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Stone Charm}}\n\nStone Charm: breaks Stun by itself.",
+   "slot_x": 3
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Amethyst Charm}}\n\nAmethyst Charm: fires when you take a chaos hit.",
+   "slot_x": 4
   }
  ]
 }

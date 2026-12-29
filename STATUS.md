@@ -20,7 +20,7 @@ Working notes for whoever picks this up next. Delete this file once every ascend
 | martial-artist (Bell Ringer) | Published |
 | acolyte-of-chayula (Keeper's Shadow) | Published |
 | infernalist (Ember Pack) | Published. The review found it is a variant of the ladder's standard Infernalist, not an original chassis; the guide says so |
-| oracle (Totem Grove Oracle) | Compiles; guide text being written. An unreviewed page from the first commit is live |
+| oracle (Totem Grove Oracle) | Published. One button from level 52; a two-button mace character before that |
 | knight (Shield and squire) | Compiles; not reviewed; text not checked. An unreviewed page is live |
 | spirit-walker (Beast pack) | Compiles; no guide text. An unreviewed page is live |
 | invoker (Auto-caster) | Compile errors |
