@@ -1,0 +1,598 @@
+{
+ "name": "Ember Pack (endgame)",
+ "author": "Low-button builds",
+ "description": "Three Infernal Hounds set fire to everything near you, a Demon Magus casts your fire spells, and burning enemies explode when they die. You walk.",
+ "ascendancy": "Witch1",
+ "passives": [
+  {
+   "id": "spells18",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence11",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence12",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence13",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "witch_sorceress_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed10",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed36_",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed15_",
+   "weapon_set": 0
+  },
+  {
+   "id": "witch_sorceress_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_recovery24",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_recovery14",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_recovery29",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence17",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence84",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence86",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_defence20",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence12",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence19",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence15",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration21",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration22_",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental14",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold2",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold34",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence26",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes2",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence27",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence37",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence38",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence2",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_offence18",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence19",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence21",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence13",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence25",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence21_",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence16",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence6",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancyWitch1Small7",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Notable7",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes21",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes57",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence46",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence47",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_defence31",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence33",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence35",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes78",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes62",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_reservation11",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_reservation12",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_reservation13_",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_reservation15_",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_reservation16",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana18",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence57",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence56",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence45",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancyWitch1Small10",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Notable10",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence35",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence16",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence49",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes53",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence76",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes79",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "companions43",
+   "weapon_set": 0
+  },
+  {
+   "id": "companions44",
+   "weapon_set": 0
+  },
+  {
+   "id": "companions50",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence6",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence7",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence40",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield11",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield37",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield29",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield39",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence58",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence59",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_defence28",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence30",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence42",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence17",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence39",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence48",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_defence32",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence24",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence36_",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_recoup3",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_recoup4__",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_recoup13",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence18",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence9",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Small11",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Notable11_",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence102",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield46_",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield33_",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras8",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras6",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras19",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration46",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration45",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration50_",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence101_",
+   "weapon_set": 0
+  },
+  {
+   "id": "jewel_slot2006",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes14",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes13",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancyWitch1Small4",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Notable4",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes83",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence51",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_offence7",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence9",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence11__",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence11",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence12_",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence14",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence8",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence10",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence17",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence16",
+   "weapon_set": 0
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gem/SkillGemRagingSpirits",
+   "additional_text": "Level 19. Automatic. Path of Building shows 1,397 damage per second for each spirit against a pinnacle boss.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+    "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemBlasphemy",
+   "additional_text": "Level 19. Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+   "additional_text": "Level 19. Automatic. 30 Spirit. Swarms attack and poison anything within 4 metres of you."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+   "additional_text": "Level 19. Automatic aura, 30 Spirit. Withers enemies in your Presence so they take more damage over time. First to drop if Spirit is short."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalArsonist",
+   "additional_text": "Level 19. Automatic. Five Arsonists.",
+   "support_skills": [
+    "Metadata/Items/Gem/SupportGemLastGasp",
+    "Metadata/Items/Gems/SupportGemElementalArmy"
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 19 Skeletal Warrior Minion}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{57% increased Spirit}\n<grey>{Allies in your Presence deal 80% increased Damage}\n<grey>{Minions have 46% increased maximum Life}\n<grey>{Allies in your Presence have +14% to all Elemental Resistances}\n\nThe build's one chase item. Minion levels first, then increased Spirit, minion life, and Allies in your Presence deal increased Damage."
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Tasalian Focus}}\n<grey>{+84 to maximum Energy Shield}\n<grey>{92% increased Energy Shield}\n<grey>{+130 to maximum Mana}\n<grey>{+32% to Fire Resistance}\n<grey>{+34% to Lightning Resistance}\n\nAny focus with Energy Shield and two resistances."
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+162 to maximum Life}\n<grey>{+66 to maximum Energy Shield}\n<grey>{85% increased Energy Shield}\n<grey>{+32% to Cold Resistance}\n\n+2 to Level of all Minion Skills rolls on helmets from item level 41."
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+55 to Spirit}\n<grey>{+185 to maximum Life}\n<grey>{95% increased Energy Shield}\n<grey>{+34% to Cold Resistance}\n<grey>{+28 to Intelligence}\n\nEnergy Shield robe with life and a resistance. + to Spirit can roll from level 16."
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+150 to maximum Life}\n<grey>{+52 to maximum Energy Shield}\n<grey>{88% increased Energy Shield}\n<grey>{+34% to Fire Resistance}\n\nLife and one resistance."
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{86% increased Energy Shield}\n<grey>{+32% to Cold Resistance}\n<grey>{+32% to Lightning Resistance}\n\nMovement speed first: you walk everywhere. Then resistances."
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+14 to Spirit}\n<grey>{+49 to Spirit}\n<grey>{+130 to maximum Life}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+15% to all Elemental Resistances}\n<grey>{54% increased Mana Regeneration Rate}\n\n+2 minion levels and Spirit. +3 needs item level 75."
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{+132 to maximum Life}\n<grey>{+140 to maximum Mana}\n<grey>{+20% to Cold Resistance}\n<grey>{52% increased Mana Regeneration Rate}\n<grey>{+20% to Chaos Resistance}\n\nRuby Ring for the fire resistance implicit. Add life and whichever resistance is low."
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+28% to Lightning Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+135 to maximum Mana}\n<grey>{54% increased Mana Regeneration Rate}\n<grey>{+19% to Chaos Resistance}\n\nA resistance ring with mana or mana regeneration."
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{+172 to maximum Life}\n<grey>{+110 to maximum Mana}\n<grey>{+26% to Fire Resistance}\n<grey>{+22% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife and resistances."
+  }
+ ]
+}

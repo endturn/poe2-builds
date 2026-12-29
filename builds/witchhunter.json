@@ -1,0 +1,1090 @@
+{
+  "slug": "witchhunter",
+  "name": "Chain-Reaction Inquisitor",
+  "class": "Mercenary",
+  "ascendancy": "Witchhunter",
+  "default_attribute": "Dexterity",
+  "tagline": "TODO",
+  "buttons": {
+    "maps": "1",
+    "bosses": "1-2",
+    "maps_detail": "TODO",
+    "bosses_detail": "TODO"
+  },
+  "summary": [
+    "TODO"
+  ],
+  "how_it_works": [
+    {
+      "title": "TODO",
+      "text": "TODO"
+    }
+  ],
+  "strengths": [
+    "TODO"
+  ],
+  "weaknesses": [
+    "TODO"
+  ],
+  "originality": "TODO",
+  "evidence": "TODO",
+  "verify_in_game": [
+    {
+      "claim": "TODO",
+      "status": "inferred",
+      "if_false": "TODO"
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "Gravebind",
+      "why": "TODO"
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Weapon",
+      "steps": [
+        "TODO"
+      ]
+    }
+  ],
+  "endgame": {
+    "atlas": "TODO",
+    "upgrades": [
+      "TODO"
+    ],
+    "pinnacle": "TODO"
+  },
+  "config": {
+    "conditionReloadedRecently": true
+  },
+  "stages": [
+    {
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "passives": [
+        "Remorseless",
+        "Specialised Shots",
+        "Ricochet",
+        "Volatile Catalyst"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "skills": [
+        {
+          "gem": "Galvanic Rounds",
+          "level": 5,
+          "supports": [
+            "Rapid Attacks I",
+            "Lightning Attunement"
+          ],
+          "main": true,
+          "note": "TODO"
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 4,
+          "supports": [],
+          "note": "TODO"
+        }
+      ],
+      "goal": "TODO",
+      "passive_notes": "TODO",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nStorm Barb\nSturdy Crossbow\nItem Level: 14\n56% increased Physical Damage\nAdds 2 to 20 Lightning Damage\n9% increased Attack Speed",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: MAGIC\nRogue Armour\nItem Level: 13\n+24 to maximum Life\n+12% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nGuarded Helm\nItem Level: 12\n+22 to maximum Life\n+8% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: MAGIC\nRingmail Gauntlets\nItem Level: 10\n+26 to Accuracy Rating\n6% increased Attack Speed",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: MAGIC\nMail Sabatons\nItem Level: 10\n10% increased Movement Speed\n+8% to Fire Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 13\nImplicits: 1\n+25% to Cold Resistance\n+16 to maximum Life",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+15 to maximum Life\n+28 to Accuracy Rating",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nJade Amulet\nItem Level: 10\nImplicits: 1\n+12 to Dexterity\n+17 to maximum Life",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 10\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+22 to maximum Life",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGreater Life Flask",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGreater Mana Flask",
+          "advice": "TODO"
+        }
+      ],
+      "gear_priorities": [
+        "TODO"
+      ],
+      "notes": [
+        "TODO"
+      ]
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "passives": [
+        "Battle-hardened",
+        "Adrenaline Rush",
+        "Rapid Reload",
+        "Hard to Kill",
+        "Feel no Pain"
+      ],
+      "ascendancy": [
+        "Zealous Inquisition"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "skills": [
+        {
+          "gem": "Galvanic Rounds",
+          "level": 9,
+          "supports": [
+            "Rapid Attacks I",
+            "Lightning Attunement",
+            "Fresh Clip"
+          ],
+          "main": true,
+          "note": "TODO"
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 8,
+          "supports": [],
+          "note": "TODO"
+        }
+      ],
+      "goal": "TODO",
+      "passive_notes": "TODO",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nStorm Barb\nAlloy Crossbow\nItem Level: 30\nImplicits: 1\n12% reduced Movement Speed Penalty from using Skills while moving\n74% increased Physical Damage\nAdds 2 to 34 Lightning Damage\n12% increased Attack Speed",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nCloaked Mail\nItem Level: 29\n+48 to maximum Life\n+18% to Fire Resistance\n+17% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Visor\nCowled Helm\nItem Level: 28\n+46 to maximum Life\n+70 to Accuracy Rating\n+18% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nLayered Gauntlets\nItem Level: 25\n+34 to maximum Life\n+72 to Accuracy Rating\n+14% to Fire Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nAsh Trail\nBraced Sabatons\nItem Level: 25\n15% increased Movement Speed\n+35 to maximum Life\n+14% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nTopaz Ring\nItem Level: 24\nImplicits: 1\n+24% to Lightning Resistance\n+32 to maximum Life\n+13% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 24\nImplicits: 1\n+25% to Fire Resistance\n+30 to maximum Life\n+50 to Accuracy Rating",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nBloodstone Amulet\nItem Level: 26\nImplicits: 1\n+35 to maximum Life\n+52 to Accuracy Rating\n+6 to all Attributes",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 27\nImplicits: 2\nHas 2 Charm Slots\n35% increased Life Recovery from Flasks\n+45 to maximum Life\n+17% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nColossal Life Flask",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nColossal Mana Flask",
+          "advice": "TODO"
+        }
+      ],
+      "gear_priorities": [
+        "TODO"
+      ],
+      "notes": [
+        "TODO"
+      ]
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "passives": [
+        "Iron Reflexes",
+        "Reusable Ammunition",
+        "Full Salvo",
+        "Efficient Loading",
+        "Brinerot Ferocity"
+      ],
+      "ascendancy": [
+        "Pitiless Killer"
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of Clarity"
+        }
+      ],
+      "skills": [
+        {
+          "gem": "Galvanic Rounds",
+          "level": 11,
+          "supports": [
+            "Lightning Attunement",
+            "Fresh Clip",
+            "Thrill of the Kill II"
+          ],
+          "main": true,
+          "note": "TODO"
+        },
+        {
+          "gem": "Stormblast Bolts",
+          "level": 11,
+          "supports": [
+            "Elemental Armament I",
+            "Heavy Projectiles I"
+          ],
+          "note": "TODO"
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 11,
+          "supports": [],
+          "note": "TODO"
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 11,
+          "supports": [],
+          "note": "TODO"
+        }
+      ],
+      "goal": "TODO",
+      "passive_notes": "TODO",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Bite\nBombard Crossbow\nItem Level: 44\nImplicits: 1\nGrenade Skills Fire an additional Projectile\n96% increased Physical Damage\nAdds 3 to 58 Lightning Damage\n15% increased Attack Speed",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nScale Mail\nItem Level: 42\n+70 to maximum Life\n+23% to Fire Resistance\n+22% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Visor\nShielded Helm\nItem Level: 40\n+68 to maximum Life\n+105 to Accuracy Rating\n+22% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nDoubled Gauntlets\nItem Level: 40\n+64 to maximum Life\n+100 to Accuracy Rating\n+19% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nAsh Trail\nStacked Sabatons\nItem Level: 40\n20% increased Movement Speed\n+66 to maximum Life\n+22% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 38\nImplicits: 1\n+24% to Lightning Resistance\n+45 to maximum Life\n+18% to Cold Resistance\n+7% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 38\nImplicits: 1\n+25% to Fire Resistance\n+48 to maximum Life\n+95 to Accuracy Rating\n+6% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nBloodstone Amulet\nItem Level: 40\nImplicits: 1\n+35 to maximum Life\n+100 to Accuracy Rating\n+9 to all Attributes\n+7% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 40\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+66 to maximum Life\n+22% to Fire Resistance\n+18% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGargantuan Life Flask",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGargantuan Mana Flask",
+          "advice": "TODO"
+        }
+      ],
+      "gear_priorities": [
+        "TODO"
+      ],
+      "notes": [
+        "TODO"
+      ]
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "passives": [
+        "Doomsayer",
+        "Flash Storm",
+        "Redblade Discipline",
+        "Mutewind Agility"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Fire Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Lightning Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Cold Tattoo of Tasalio"
+        },
+        "Goddess of Justice",
+        {
+          "node": "Karui Lesson",
+          "choice": "Rakiata's Lesson"
+        }
+      ],
+      "skills": [
+        {
+          "gem": "Galvanic Rounds",
+          "level": 13,
+          "supports": [
+            "Lightning Attunement",
+            "Rapid Clip",
+            "Thrill of the Kill II",
+            "Elemental Armament II"
+          ],
+          "main": true,
+          "note": "TODO"
+        },
+        {
+          "gem": "Stormblast Bolts",
+          "level": 13,
+          "supports": [
+            "Elemental Armament I",
+            "Heavy Projectiles II",
+            "Elemental Focus"
+          ],
+          "note": "TODO"
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 12,
+          "supports": [
+            "Precision I"
+          ],
+          "note": "TODO"
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 12,
+          "supports": [],
+          "note": "TODO"
+        }
+      ],
+      "goal": "TODO",
+      "passive_notes": "TODO",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Bite\nPainted Crossbow\nItem Level: 52\n118% increased Physical Damage\nAdds 3 to 76 Lightning Damage\nLeeches 6.4% of Physical Damage as Mana",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nAncestral Mail\nItem Level: 51\n+105 to maximum Life\n+27% to Fire Resistance\n+27% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Visor\nSoldier Helm\nItem Level: 51\n+102 to maximum Life\n+180 to Accuracy Rating\n+27% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nCaptain Gauntlets\nItem Level: 51\n+84 to maximum Life\n12% increased Attack Speed\n+24% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nAsh Trail\nGoldwork Sabatons\nItem Level: 51\n25% increased Movement Speed\n+85 to maximum Life\n+27% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+70 to maximum Life\n+24% to Cold Resistance\n+10% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+72 to maximum Life\n+140 to Accuracy Rating\n+9% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 50\nImplicits: 1\n+12 to Spirit\n+44 to Spirit\n+14 to all Attributes\n+10% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 50\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+90 to maximum Life\n+27% to Fire Resistance\n+23% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nTranscendent Life Flask",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+          "advice": "TODO"
+        }
+      ],
+      "gear_priorities": [
+        "TODO"
+      ],
+      "notes": [
+        "TODO"
+      ]
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "passives": [
+        "Giantslayer",
+        "Lightning Rod",
+        "Overwhelm"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "skills": [
+        {
+          "gem": "Galvanic Rounds",
+          "level": 14,
+          "supports": [
+            "Lightning Attunement",
+            "Rapid Clip",
+            "Thrill of the Kill II",
+            "Elemental Armament II"
+          ],
+          "main": true,
+          "note": "TODO"
+        },
+        {
+          "gem": "Stormblast Bolts",
+          "level": 14,
+          "supports": [
+            "Elemental Armament I",
+            "Heavy Projectiles II",
+            "Elemental Focus"
+          ],
+          "note": "TODO"
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 14,
+          "supports": [
+            "Precision II",
+            "Deadly Herald"
+          ],
+          "note": "TODO"
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 14,
+          "supports": [],
+          "note": "TODO"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 10,
+          "supports": [],
+          "note": "TODO"
+        }
+      ],
+      "goal": "TODO",
+      "passive_notes": "TODO",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Bite\nPainted Crossbow\nItem Level: 58\n124% increased Physical Damage\nAdds 4 to 98 Lightning Damage\nLeeches 7.3% of Physical Damage as Mana",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nTrailblazer Armour\nItem Level: 59\n+128 to maximum Life\n+28% to Fire Resistance\n+34% of Armour also applies to Elemental Damage",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Visor\nCassis Helm\nItem Level: 59\n+125 to maximum Life\n+200 to Accuracy Rating\n+28% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nZealot Gauntlets\nItem Level: 59\n+105 to maximum Life\n12% increased Attack Speed\n+28% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nAsh Trail\nBastion Sabatons\nItem Level: 59\n25% increased Movement Speed\n+105 to maximum Life\n+28% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 58\nImplicits: 1\n+9% to all Elemental Resistances\n+95 to maximum Life\n+28% to Cold Resistance\n+13% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nEmber Coil\nPrismatic Ring\nItem Level: 58\nImplicits: 1\n+8% to all Elemental Resistances\n+92 to maximum Life\n+28% to Fire Resistance\n+12% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+17 to all Attributes\n+13% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 58\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+125 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nTranscendent Life Flask",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+          "advice": "TODO"
+        }
+      ],
+      "gear_priorities": [
+        "TODO"
+      ],
+      "notes": [
+        "TODO"
+      ]
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "passives": [
+        "Heavy Ammunition",
+        "Careful Aim"
+      ],
+      "ascendancy": [
+        "Witchbane"
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "gem": "Galvanic Rounds",
+          "level": 15,
+          "supports": [
+            "Lightning Attunement",
+            "Rapid Clip",
+            "Thrill of the Kill II",
+            "Elemental Armament II"
+          ],
+          "main": true,
+          "note": "TODO"
+        },
+        {
+          "gem": "Stormblast Bolts",
+          "level": 15,
+          "supports": [
+            "Elemental Armament I",
+            "Heavy Projectiles II",
+            "Elemental Focus"
+          ],
+          "note": "TODO"
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 15,
+          "supports": [
+            "Precision II",
+            "Deadly Herald"
+          ],
+          "note": "TODO"
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 15,
+          "supports": [],
+          "note": "TODO"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 10,
+          "supports": [],
+          "note": "TODO"
+        }
+      ],
+      "goal": "TODO",
+      "passive_notes": "TODO",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Bite\nPainted Crossbow\nItem Level: 64\n140% increased Physical Damage\nAdds 5 to 130 Lightning Damage\nLeeches 7.5% of Physical Damage as Mana",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nGolden Mail\nItem Level: 64\n+148 to maximum Life\n+33% to Fire Resistance\n+34% of Armour also applies to Elemental Damage",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Visor\nWarded Helm\nItem Level: 65\n+145 to maximum Life\n+33% to Fire Resistance\n+33% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nSteelmail Gauntlets\nItem Level: 65\n+125 to maximum Life\n+33% to Lightning Resistance\n+33% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nAsh Trail\nVeteran Sabatons\nItem Level: 65\n25% increased Movement Speed\n+33% to Cold Resistance\n+32% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 64\nImplicits: 1\n+9% to all Elemental Resistances\n+110 to maximum Life\n+33% to Cold Resistance\n+13% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nEmber Coil\nPrismatic Ring\nItem Level: 64\nImplicits: 1\n+9% to all Elemental Resistances\n+108 to maximum Life\n+33% to Fire Resistance\n+13% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 64\nImplicits: 1\n+12 to Spirit\n+50 to Spirit\n+19 to all Attributes\n+13% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 64\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+140 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "TODO"
+        }
+      ],
+      "gear_priorities": [
+        "TODO"
+      ],
+      "notes": [
+        "TODO"
+      ]
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "passives": [],
+      "ascendancy": [
+        "No Mercy"
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "gem": "Galvanic Rounds",
+          "level": 18,
+          "supports": [
+            "Lightning Attunement",
+            "Rapid Clip",
+            "Thrill of the Kill II",
+            "Elemental Armament II"
+          ],
+          "main": true,
+          "note": "TODO"
+        },
+        {
+          "gem": "Stormblast Bolts",
+          "level": 18,
+          "supports": [
+            "Elemental Armament I",
+            "Heavy Projectiles II",
+            "Elemental Focus"
+          ],
+          "note": "TODO"
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 18,
+          "supports": [
+            "Precision II",
+            "Deadly Herald"
+          ],
+          "note": "TODO"
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 18,
+          "supports": [],
+          "note": "TODO"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 12,
+          "supports": [],
+          "note": "TODO"
+        }
+      ],
+      "goal": "TODO",
+      "passive_notes": "TODO",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Bite\nEngraved Crossbow\nItem Level: 75\nImplicits: 1\nLoads an additional bolt\n142% increased Physical Damage\nAdds 6 to 170 Lightning Damage\n+3 to Level of all Projectile Skills\nLeeches 8.3% of Physical Damage as Mana",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nShrouded Mail\nItem Level: 74\nImplicits: 1\n+22% to Fire Resistance\n+165 to maximum Life\n82% increased Armour and Evasion\n+34% to Cold Resistance\n+39% of Armour also applies to Elemental Damage",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Visor\nCryptic Helm\nItem Level: 74\n+150 to maximum Life\n70% increased Armour and Evasion\n+34% to Fire Resistance\n+34% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nCommander Gauntlets\nItem Level: 74\n+130 to maximum Life\n14% increased Attack Speed\n+34% to Lightning Resistance\n+33% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nAsh Trail\nNoble Sabatons\nItem Level: 74\n30% increased Movement Speed\n+130 to maximum Life\n+34% to Cold Resistance\n+33% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 74\nImplicits: 1\n+9% to all Elemental Resistances\n+115 to maximum Life\n+280 to Accuracy Rating\n+33% to Fire Resistance\n+15% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nEmber Coil\nPrismatic Ring\nItem Level: 74\nImplicits: 1\n+9% to all Elemental Resistances\n+112 to maximum Life\n30% increased Lightning Damage\n+33% to Fire Resistance\n+15% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 74\nImplicits: 1\n+13 to Spirit\n+52 to Spirit\n+135 to maximum Life\n+20 to all Attributes\n+15% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 74\nImplicits: 2\n+165 to Armour\nHas 3 Charm Slots\n+160 to maximum Life\n+240 to Armour\n+34% to Fire Resistance\n+26 to Strength",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nStaunching Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "TODO"
+        }
+      ],
+      "gear_priorities": [
+        "TODO"
+      ],
+      "notes": [
+        "TODO"
+      ]
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "passives": [],
+      "ascendancy": [],
+      "quest": [],
+      "skills": [
+        {
+          "gem": "Galvanic Rounds",
+          "level": 20,
+          "supports": [
+            "Lightning Attunement",
+            "Rapid Clip",
+            "Thrill of the Kill II",
+            "Elemental Armament II",
+            "Rapid Attacks II"
+          ],
+          "main": true,
+          "note": "TODO"
+        },
+        {
+          "gem": "Stormblast Bolts",
+          "level": 20,
+          "supports": [
+            "Elemental Armament I",
+            "Heavy Projectiles II",
+            "Elemental Focus",
+            "Nimble Reload"
+          ],
+          "note": "TODO"
+        },
+        {
+          "gem": "Herald of Thunder",
+          "level": 20,
+          "supports": [
+            "Precision II",
+            "Deadly Herald"
+          ],
+          "note": "TODO"
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 20,
+          "supports": [],
+          "note": "TODO"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 12,
+          "supports": [],
+          "note": "TODO"
+        }
+      ],
+      "goal": "TODO",
+      "passive_notes": "TODO",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Bite\nEngraved Crossbow\nItem Level: 82\nImplicits: 1\nLoads an additional bolt\n150% increased Physical Damage\nAdds 30 to 52 Physical Damage\nAdds 8 to 225 Lightning Damage\n+4 to Level of all Projectile Skills\nLeeches 8.5% of Physical Damage as Mana",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nDeath Mail\nItem Level: 81\n+190 to maximum Life\n92% increased Armour and Evasion\n+36% to Fire Resistance\n+36% to Cold Resistance\n+40% of Armour also applies to Elemental Damage",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Visor\nGladiatorial Helm\nItem Level: 81\n+165 to maximum Life\n84% increased Armour and Evasion\n+300 to Accuracy Rating\n+36% to Fire Resistance\n+36% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nBlacksteel Gauntlets\nItem Level: 81\n+145 to maximum Life\nAdds 2 to 52 Lightning damage to Attacks\n15% increased Attack Speed\n+36% to Lightning Resistance\n+34% to Cold Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nAsh Trail\nBlacksteel Sabatons\nItem Level: 81\n30% increased Movement Speed\n+145 to maximum Life\n80% increased Armour and Evasion\n+36% to Cold Resistance\n+35% to Lightning Resistance",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 80\nImplicits: 1\n+10% to all Elemental Resistances\n+125 to maximum Life\n+320 to Accuracy Rating\n+34% to Fire Resistance\n+15% to all Elemental Resistances\n+13 to all Attributes",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nEmber Coil\nPrismatic Ring\nItem Level: 80\nImplicits: 1\n+10% to all Elemental Resistances\n+122 to maximum Life\n32% increased Lightning Damage\nAdds 9 to 17 Physical Damage to Attacks\n+34% to Cold Resistance\n+15% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 80\nImplicits: 1\n+14 to Spirit\n+54 to Spirit\n+145 to maximum Life\n+2 to Level of all Projectile Skills\n+21 to all Attributes\n+16% to all Elemental Resistances",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 80\nImplicits: 2\n+170 to Armour\nHas 3 Charm Slots\n+170 to maximum Life\n+280 to Armour\n+36% to Fire Resistance\n+18% to Chaos Resistance\n+29 to Strength",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nStaunching Charm",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "TODO"
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "TODO"
+        }
+      ],
+      "gear_priorities": [
+        "TODO"
+      ],
+      "notes": [
+        "TODO"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,785 @@
+{
+ "slug": "invoker",
+ "name": "Comet Caller",
+ "class": "Monk",
+ "ascendancy": "Invoker",
+ "default_attribute": "Intelligence",
+ "config": {},
+ "stages": [
+  {
+   "id": "act1",
+   "label": "Act 1",
+   "level": 15,
+   "passives": [
+    {
+     "node": 55342,
+     "attr": "Strength"
+    },
+    "Flow Like Water",
+    "Essence of the Mountain",
+    "Echoing Frost"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gembloom Skull",
+    "Head of the Winter Wolf",
+    "Candlemass' Essence"
+   ],
+   "skills": [
+    {
+     "gem": "Ice Strike",
+     "level": 5,
+     "supports": [
+      "Cold Attunement",
+      "Elemental Armament I"
+     ],
+     "main": true
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 5,
+     "supports": []
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Song\nGothic Quarterstaff\nItem Level: 15\n55% increased Physical Damage\nAdds 6 to 10 Cold Damage\n9% increased Attack Speed"
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: MAGIC\nFace Mask\nItem Level: 15\n+25 to maximum Life\n+13% to Fire Resistance"
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nStorm Shroud\nWaxed Jacket\nItem Level: 15\n+25 to maximum Life\n+13% to Lightning Resistance"
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: MAGIC\nGauze Wraps\nItem Level: 15\n+25 to maximum Life\n6% increased Attack Speed"
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: MAGIC\nFrayed Shoes\nItem Level: 15\n10% increased Movement Speed\n+13% to Fire Resistance"
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: MAGIC\nIron Ring\nItem Level: 15\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+13% to Cold Resistance"
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 15\nImplicits: 1\n+25 to maximum Mana\n+13% to Lightning Resistance"
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: MAGIC\nAzure Amulet\nItem Level: 15\nImplicits: 1\n25% increased Mana Regeneration Rate\n+25 to maximum Life"
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 15\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+25 to maximum Life\n+13% to Cold Resistance"
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nMedium Life Flask"
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nMedium Mana Flask"
+    }
+   ]
+  },
+  {
+   "id": "act2",
+   "label": "Act 2",
+   "level": 31,
+   "passives": [
+    "Flow State",
+    "Concussive Attack",
+    "Blinding Strike",
+    "Shattering",
+    "#47177"
+   ],
+   "ascendancy": [
+    "I am the Blizzard..."
+   ],
+   "quest": [
+    "Sisters of Garukhan",
+    {
+     "node": "Clan Relics",
+     "choice": "Kabala Clan Relic"
+    }
+   ],
+   "skills": [
+    {
+     "gem": "Ice Strike",
+     "level": 9,
+     "supports": [
+      "Cold Attunement",
+      "Elemental Armament II",
+      "Efficiency I"
+     ],
+     "main": true
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 9,
+     "supports": [
+      "Magnified Area I"
+     ]
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Song\nSteelpoint Quarterstaff\nItem Level: 31\n75% increased Physical Damage\nAdds 11 to 18 Cold Damage\nLeeches 5.4% of Physical Damage as Mana"
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDusk Visage\nVeiled Mask\nItem Level: 31\n+50 to maximum Life\n+18% to Fire Resistance\n+18% to Cold Resistance"
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nStorm Shroud\nWayfarer Jacket\nItem Level: 31\n+50 to maximum Life\n+18% to Lightning Resistance\n34% increased Evasion and Energy Shield"
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grasp\nLinen Wraps\nItem Level: 31\n+50 to maximum Life\n+18% to Fire Resistance\n9% increased Attack Speed"
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Stride\nThreaded Shoes\nItem Level: 31\n15% increased Movement Speed\n+18% to Cold Resistance\n+18% to Lightning Resistance"
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 31\nImplicits: 1\n+25% to Fire Resistance\n+18% to Cold Resistance\n34% increased Mana Regeneration Rate\n+45 to maximum Mana"
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 31\nImplicits: 1\n+25% to Lightning Resistance\n+18% to Fire Resistance\n34% increased Mana Regeneration Rate\n+45 to maximum Mana"
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDawn Locket\nAzure Amulet\nItem Level: 31\nImplicits: 1\n25% increased Mana Regeneration Rate\n+7% to all Elemental Resistances\n+50 to maximum Life\n34% increased Mana Regeneration Rate"
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRift Cord\nRawhide Belt\nItem Level: 31\nImplicits: 2\nHas 2 Charm Slots\n35% increased Life Recovery from Flasks\n+50 to maximum Life\n+18% to Cold Resistance\n+18% to Lightning Resistance"
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGreater Life Flask"
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGreater Mana Flask"
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm"
+    }
+   ]
+  },
+  {
+   "id": "act3",
+   "label": "Act 3",
+   "level": 45,
+   "passives": [
+    "Efficient Casting",
+    "Deep Trance",
+    "Tenfold Attacks",
+    "#29408"
+   ],
+   "ascendancy": [
+    "I am the Thunder..."
+   ],
+   "quest": [
+    "Gemrot Skull",
+    "The Flame Core",
+    {
+     "node": "Venom Draught",
+     "choice": "Venom Draught of Clarity"
+    }
+   ],
+   "skills": [
+    {
+     "gem": "Ice Strike",
+     "level": 11,
+     "supports": [
+      "Cold Attunement",
+      "Elemental Armament II",
+      "Efficiency II"
+     ],
+     "main": true
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 11,
+     "supports": [
+      "Magnified Area I"
+     ]
+    },
+    {
+     "gem": "Ghost Dance",
+     "level": 11,
+     "supports": []
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Song\nReaching Quarterstaff\nItem Level: 45\nImplicits: 1\n16% increased Melee Strike Range with this weapon\n97% increased Physical Damage\nAdds 18 to 27 Cold Damage\nLeeches 6.4% of Physical Damage as Mana"
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDusk Visage\nSolid Mask\nItem Level: 45\n+90 to maximum Life\n+23% to Fire Resistance\n+23% to Cold Resistance"
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nStorm Shroud\nScoundrel Jacket\nItem Level: 45\n+90 to maximum Life\n+23% to Lightning Resistance\n49% increased Evasion and Energy Shield"
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grasp\nBuckled Wraps\nItem Level: 45\n+90 to maximum Life\n+23% to Fire Resistance\n12% increased Attack Speed"
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Stride\nSteelpoint Shoes\nItem Level: 45\n20% increased Movement Speed\n+23% to Cold Resistance\n+23% to Lightning Resistance"
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 45\nImplicits: 1\n+25% to Fire Resistance\n+23% to Cold Resistance\n44% increased Mana Regeneration Rate\n+72 to maximum Mana"
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 45\nImplicits: 1\n+25% to Lightning Resistance\n+23% to Fire Resistance\n44% increased Mana Regeneration Rate\n+72 to maximum Mana"
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDawn Locket\nStellar Amulet\nItem Level: 45\nImplicits: 1\n+6 to all Attributes\n+10% to all Elemental Resistances\n+90 to maximum Life\n44% increased Mana Regeneration Rate"
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRift Cord\nRawhide Belt\nItem Level: 45\nImplicits: 2\nHas 2 Charm Slots\n35% increased Life Recovery from Flasks\n+90 to maximum Life\n+23% to Cold Resistance\n+23% to Lightning Resistance"
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGiant Life Flask"
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGiant Mana Flask"
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm"
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm"
+    }
+   ]
+  },
+  {
+   "id": "act4",
+   "label": "Act 4",
+   "level": 53,
+   "passives": [
+    "Conservative Casting",
+    "Siphon",
+    "Storm Swell",
+    "#8908"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Eye of Hinekora"
+   ],
+   "skills": [
+    {
+     "gem": "Ice Strike",
+     "level": 13,
+     "supports": [
+      "Cold Attunement",
+      "Elemental Armament II",
+      "Efficiency II",
+      "Rapid Attacks II"
+     ],
+     "main": true
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 13,
+     "supports": [
+      "Magnified Area II"
+     ]
+    },
+    {
+     "gem": "Ghost Dance",
+     "level": 13,
+     "supports": []
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Song\nBarbarous Quarterstaff\nItem Level: 53\n120% increased Physical Damage\nAdds 25 to 39 Cold Damage\nLeeches 6.4% of Physical Damage as Mana"
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDusk Visage\nSkulking Mask\nItem Level: 53\n+110 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance"
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nStorm Shroud\nAscetic Garb\nItem Level: 53\n+110 to maximum Life\n+28% to Lightning Resistance\n61% increased Evasion and Energy Shield"
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grasp\nCambric Wraps\nItem Level: 53\n+110 to maximum Life\n+28% to Fire Resistance\n12% increased Attack Speed"
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Stride\nSilverbuckled Shoes\nItem Level: 53\n25% increased Movement Speed\n+28% to Cold Resistance\n+28% to Lightning Resistance"
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 53\nImplicits: 1\n+25% to Fire Resistance\n+28% to Cold Resistance\n44% increased Mana Regeneration Rate\n+85 to maximum Mana"
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 53\nImplicits: 1\n+25% to Lightning Resistance\n+28% to Fire Resistance\n44% increased Mana Regeneration Rate\n+85 to maximum Mana"
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDawn Locket\nStellar Amulet\nItem Level: 53\nImplicits: 1\n+6 to all Attributes\n+10% to all Elemental Resistances\n+110 to maximum Life\n44% increased Mana Regeneration Rate"
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRift Cord\nRawhide Belt\nItem Level: 53\nImplicits: 2\nHas 2 Charm Slots\n35% increased Life Recovery from Flasks\n+110 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance"
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nColossal Life Flask"
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nColossal Mana Flask"
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm"
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm"
+    }
+   ]
+  },
+  {
+   "id": "act5",
+   "label": "Act 5",
+   "level": 60,
+   "passives": [
+    "Inner Faith",
+    "Thin Ice",
+    "Heavy Frost",
+    "#42736"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gemcrust Skull",
+    "Mysterious Vial"
+   ],
+   "skills": [
+    {
+     "gem": "Ice Strike",
+     "level": 14,
+     "supports": [
+      "Cold Attunement",
+      "Elemental Armament II",
+      "Efficiency II",
+      "Rapid Attacks II"
+     ],
+     "main": true
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 14,
+     "supports": [
+      "Magnified Area II"
+     ]
+    },
+    {
+     "gem": "Ghost Dance",
+     "level": 14,
+     "supports": []
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 14,
+     "supports": []
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Song\nBladed Quarterstaff\nItem Level: 60\n120% increased Physical Damage\nAdds 47 to 72 Cold Damage\nLeeches 7.4% of Physical Damage as Mana"
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDusk Visage\nAvian Mask\nItem Level: 60\n+150 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance"
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nStorm Shroud\nMonastic Garb\nItem Level: 60\n+150 to maximum Life\n+33% to Lightning Resistance\n85% increased Evasion and Energy Shield"
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grasp\nAdorned Wraps\nItem Level: 60\n+150 to maximum Life\n+33% to Fire Resistance\n15% increased Attack Speed"
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Stride\nTreerunner Shoes\nItem Level: 60\n25% increased Movement Speed\n+33% to Cold Resistance\n+33% to Lightning Resistance"
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 60\nImplicits: 1\n+25% to Fire Resistance\n+33% to Cold Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana"
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 60\nImplicits: 1\n+25% to Lightning Resistance\n+33% to Fire Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana"
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDawn Locket\nStellar Amulet\nItem Level: 60\nImplicits: 1\n+6 to all Attributes\n+13% to all Elemental Resistances\n+150 to maximum Life\n54% increased Mana Regeneration Rate"
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRift Cord\nUtility Belt\nItem Level: 60\nImplicits: 2\nHas 2 Charm Slots\n20% of Flask Recovery applied Instantly\n+150 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance"
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGargantuan Life Flask"
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGargantuan Mana Flask"
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm"
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm"
+    }
+   ]
+  },
+  {
+   "id": "act6",
+   "label": "Act 6 and first maps",
+   "level": 65,
+   "passives": [
+    "Pure Energy",
+    "Dynamism",
+    "Insightfulness"
+   ],
+   "ascendancy": [
+    "The Soul Springs Eternal"
+   ],
+   "quest": [],
+   "skills": [
+    {
+     "gem": "Ice Strike",
+     "level": 15,
+     "supports": [
+      "Cold Attunement",
+      "Elemental Armament II",
+      "Efficiency II",
+      "Rapid Attacks II"
+     ],
+     "main": true
+    },
+    {
+     "gem": "Cast on Elemental Ailment",
+     "level": 15,
+     "supports": [
+      {
+       "gem": "Comet",
+       "level": 15
+      },
+      "Boundless Energy II",
+      "Energy Retention"
+     ]
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 15,
+     "supports": [
+      "Magnified Area II"
+     ]
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Song\nBladed Quarterstaff\nItem Level: 65\n120% increased Physical Damage\nAdds 47 to 72 Cold Damage\nLeeches 7.4% of Physical Damage as Mana"
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDusk Visage\nBrigand Mask\nItem Level: 65\n+170 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance"
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nStorm Shroud\nSleek Jacket\nItem Level: 65\n+170 to maximum Life\n+33% to Lightning Resistance\n96% increased Evasion and Energy Shield"
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grasp\nWar Wraps\nItem Level: 65\n+150 to maximum Life\n+33% to Fire Resistance\n15% increased Attack Speed"
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Stride\nWanderer Shoes\nItem Level: 65\n30% increased Movement Speed\n+33% to Cold Resistance\n+33% to Lightning Resistance"
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 65\nImplicits: 1\n+25% to Fire Resistance\n+33% to Cold Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana"
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 65\nImplicits: 1\n+25% to Lightning Resistance\n+33% to Fire Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana"
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDawn Locket\nStellar Amulet\nItem Level: 65\nImplicits: 1\n+6 to all Attributes\n+13% to all Elemental Resistances\n+150 to maximum Life\n54% increased Mana Regeneration Rate"
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRift Cord\nUtility Belt\nItem Level: 65\nImplicits: 2\nHas 2 Charm Slots\n20% of Flask Recovery applied Instantly\n+170 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance"
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nTranscendent Life Flask"
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nTranscendent Mana Flask"
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm"
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm"
+    }
+   ]
+  },
+  {
+   "id": "maps-early",
+   "label": "Maps, tiers 1–10",
+   "level": 78,
+   "passives": [
+    "Elemental Force",
+    "Breath of Ice",
+    "Efficient Inscriptions"
+   ],
+   "ascendancy": [
+    "Lead me through Grace..."
+   ],
+   "quest": [],
+   "skills": [
+    {
+     "gem": "Ice Strike",
+     "level": 18,
+     "supports": [
+      "Cold Attunement",
+      "Elemental Armament II",
+      "Efficiency II",
+      "Rapid Attacks II"
+     ],
+     "main": true
+    },
+    {
+     "gem": "Cast on Elemental Ailment",
+     "level": 18,
+     "supports": [
+      {
+       "gem": "Comet",
+       "level": 18
+      },
+      "Boundless Energy II",
+      "Energy Retention"
+     ]
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 18,
+     "supports": [
+      "Magnified Area II"
+     ]
+    },
+    {
+     "gem": "Ghost Dance",
+     "level": 18,
+     "supports": []
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Song\nStriking Quarterstaff\nItem Level: 78\nImplicits: 1\n16% increased Melee Strike Range with this weapon\n144% increased Physical Damage\nAdds 64 to 98 Cold Damage\n21% increased Attack Speed\nLeeches 8.4% of Physical Damage as Mana"
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDusk Visage\nSoaring Mask\nItem Level: 78\n+170 to maximum Life\n+38% to Fire Resistance\n+38% to Cold Resistance\n96% increased Evasion and Energy Shield"
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nStorm Shroud\nAssassin Garb\nItem Level: 78\n+170 to maximum Life\n+38% to Lightning Resistance\n96% increased Evasion and Energy Shield\n+151 to Evasion Rating\n+45 to maximum Energy Shield"
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grasp\nVaal Wraps\nItem Level: 78\n+150 to maximum Life\n+38% to Fire Resistance\n15% increased Attack Speed\nAdds 18 to 28 Cold damage to Attacks"
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Stride\nQuickslip Shoes\nItem Level: 78\n30% increased Movement Speed\n+38% to Cold Resistance\n+38% to Lightning Resistance\n+150 to maximum Life"
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 78\nImplicits: 1\n+25% to Fire Resistance\n+38% to Cold Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana\nAdds 18 to 28 Cold damage to Attacks"
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 78\nImplicits: 1\n+25% to Lightning Resistance\n+38% to Fire Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana\nAdds 18 to 28 Cold damage to Attacks"
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDawn Locket\nStellar Amulet\nItem Level: 78\nImplicits: 1\n+6 to all Attributes\n+15% to all Elemental Resistances\n+150 to maximum Life\n54% increased Mana Regeneration Rate\n+115 to maximum Mana"
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRift Cord\nUtility Belt\nItem Level: 78\nImplicits: 2\nHas 2 Charm Slots\n20% of Flask Recovery applied Instantly\n+170 to maximum Life\n+38% to Cold Resistance\n+38% to Lightning Resistance\n+115 to maximum Mana"
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask"
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask"
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm"
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm"
+    }
+   ]
+  },
+  {
+   "id": "maps-late",
+   "label": "Maps, tier 15",
+   "level": 90,
+   "passives": [
+    "One with the River"
+   ],
+   "ascendancy": [],
+   "quest": [],
+   "skills": [
+    {
+     "gem": "Ice Strike",
+     "level": 20,
+     "supports": [
+      "Cold Attunement",
+      "Elemental Armament II",
+      "Efficiency II",
+      "Rapid Attacks II",
+      "Elemental Penetration"
+     ],
+     "main": true
+    },
+    {
+     "gem": "Cast on Elemental Ailment",
+     "level": 20,
+     "supports": [
+      {
+       "gem": "Comet",
+       "level": 20
+      },
+      "Boundless Energy II",
+      "Energy Retention",
+      "Magnified Area I"
+     ]
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 20,
+     "supports": [
+      "Magnified Area II"
+     ]
+    },
+    {
+     "gem": "Ghost Dance",
+     "level": 20,
+     "supports": []
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Song\nStriking Quarterstaff\nItem Level: 82\nImplicits: 1\n16% increased Melee Strike Range with this weapon\n144% increased Physical Damage\nAdds 34 to 57 Physical Damage\nAdds 64 to 98 Cold Damage\n21% increased Attack Speed\nLeeches 8.4% of Physical Damage as Mana"
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDusk Visage\nGrinning Mask\nItem Level: 82\n+170 to maximum Life\n+38% to Fire Resistance\n+38% to Cold Resistance\n96% increased Evasion and Energy Shield\n+86 to Evasion Rating\n+27 to maximum Energy Shield"
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nStorm Shroud\nAssassin Garb\nItem Level: 82\n+170 to maximum Life\n+38% to Lightning Resistance\n96% increased Evasion and Energy Shield\n+151 to Evasion Rating\n+45 to maximum Energy Shield\n+33% to Fire Resistance"
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grasp\nSecured Wraps\nItem Level: 82\n+150 to maximum Life\n+38% to Fire Resistance\n15% increased Attack Speed\nAdds 18 to 28 Cold damage to Attacks\nGain 24 Mana per enemy killed"
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Stride\nDaggerfoot Shoes\nItem Level: 82\n30% increased Movement Speed\n+38% to Cold Resistance\n+38% to Lightning Resistance\n+150 to maximum Life\n85% increased Evasion and Energy Shield"
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+25% to Fire Resistance\n+38% to Cold Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana\nAdds 18 to 28 Cold damage to Attacks\n+130 to maximum Life"
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+25% to Lightning Resistance\n+38% to Fire Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana\nAdds 18 to 28 Cold damage to Attacks\n+130 to maximum Life"
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDawn Locket\nStellar Amulet\nItem Level: 82\nImplicits: 1\n+6 to all Attributes\n+15% to all Elemental Resistances\n+150 to maximum Life\n54% increased Mana Regeneration Rate\n+115 to maximum Mana\n+2 to Level of all Melee Skills"
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRift Cord\nUtility Belt\nItem Level: 82\nImplicits: 2\nHas 2 Charm Slots\n20% of Flask Recovery applied Instantly\n+170 to maximum Life\n+38% to Cold Resistance\n+38% to Lightning Resistance\n+115 to maximum Mana\n+24 to Strength"
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask"
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask"
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm"
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm"
+    }
+   ]
+  }
+ ]
+}

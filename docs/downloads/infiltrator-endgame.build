@@ -1,0 +1,573 @@
+{
+ "name": "Clockwork Minefield (endgame)",
+ "author": "Low-button builds",
+ "description": "",
+ "ascendancy": "Shadow2",
+ "passives": [
+  {
+   "id": "attack_speed25",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence3",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence4",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence5",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "shadow_monk_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed46",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed37",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning42",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence9",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence10",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity6",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes28",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence7",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes41",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence25",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity9",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity7",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "passive_keystone_darkness",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning41",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity44",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "shadow_traps11_",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_traps7",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_traps10",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_traps5",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence67",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "trap3_",
+   "weapon_set": 0
+  },
+  {
+   "id": "trap2",
+   "weapon_set": 0
+  },
+  {
+   "id": "trap1",
+   "weapon_set": 0
+  },
+  {
+   "id": "trap18",
+   "weapon_set": 0
+  },
+  {
+   "id": "trap11",
+   "weapon_set": 0
+  },
+  {
+   "id": "trap10",
+   "weapon_set": 0
+  },
+  {
+   "id": "trap13",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack25",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack24",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack27",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_traps9",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_traps1",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_traps13",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow2Small2",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow2Notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity5",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity10",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "shadow_impale7",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_impale8",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_impale1",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_impale9",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_traps6_",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes40",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence81",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "life_recoup12",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_recoup11",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_recoup16",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos8",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos6",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos35",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield26",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield35_",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_impale15",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow2Small10",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow2Notable4",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity11",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity39",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity40",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity42",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity41",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes26",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attack18",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack8",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_leech19",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_leech2",
+   "weapon_set": 0
+  },
+  {
+   "id": "accuracy30",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_leech6",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack41__",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack42",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack43",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack45",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical47",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical46",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical49",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical40",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_impale12",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_impale10",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_on_kill1",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks44",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks51",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks52",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks58",
+   "weapon_set": 0
+  },
+  {
+   "id": "monkchakra16",
+   "weapon_set": 0
+  },
+  {
+   "id": "monkchakra17_",
+   "weapon_set": 0
+  },
+  {
+   "id": "monkchakra18",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_on_kill14",
+   "weapon_set": 0
+  },
+  {
+   "id": "trap5",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow2Small5_",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow2Notable6",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes27",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes34",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity50",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes10",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity51",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity52",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "hazards10",
+   "weapon_set": 0
+  },
+  {
+   "id": "hazards8",
+   "weapon_set": 0
+  },
+  {
+   "id": "hazards12",
+   "weapon_set": 0
+  },
+  {
+   "id": "hazards3",
+   "weapon_set": 0
+  },
+  {
+   "id": "hazards5",
+   "weapon_set": 0
+  },
+  {
+   "id": "hazards4",
+   "weapon_set": 0
+  },
+  {
+   "id": "trap6",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow2Small4",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow2Notable1_",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks53",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks55",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks57_",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_on_kill4",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_on_kill3",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_on_kill13",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity46",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "shadow_traps22__",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_traps21",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_traps18",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_traps19",
+   "weapon_set": 0
+  },
+  {
+   "id": "hazards7",
+   "weapon_set": 0
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemFreezingTrap",
+   "additional_text": "Level 20. x",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemSkitterbots",
+    "Metadata/Items/Gems/SupportGemExcision",
+    "Metadata/Items/Gems/SupportGemSecondWindTwo",
+    "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Heavy Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{160% increased Physical Damage}\n<grey>{Adds 39 to 68 Physical Damage}\n<grey>{+4 to Level of all Trap Skills}\n<grey>{+1 to Trap Limit}\n<grey>{27% increased Cooldown Recovery Rate for throwing Traps}\n\nx"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Slipstrike Vest}}\n<grey>{+205 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+37% to Cold Resistance}\n<grey>{84% increased Evasion Rating}\n<grey>{+19% to Chaos Resistance}\n\nx"
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Desert Cap}}\n<grey>{+166 to maximum Life}\n<grey>{+37% to Lightning Resistance}\n<grey>{+37% to Fire Resistance}\n<grey>{70% increased Evasion Rating}\n<grey>{+18% to Chaos Resistance}\n\nx"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Grand Bracers}}\n<grey>{+148 to maximum Life}\n<grey>{+37% to Cold Resistance}\n<grey>{+28 to Intelligence}\n<grey>{Adds 10 to 18 Physical Damage to Attacks}\n<grey>{+17% to Chaos Resistance}\n\nx"
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Cavalry Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+37% to Lightning Resistance}\n<grey>{+146 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n\nx"
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{+126 to maximum Life}\n<grey>{+31% to Lightning Resistance}\n<grey>{+28 to Intelligence}\n<grey>{Adds 11 to 20 Physical Damage to Attacks}\n\nx"
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+28% to Cold Resistance}\n<grey>{+124 to maximum Life}\n<grey>{+15% to all Elemental Resistances}\n<grey>{Adds 11 to 19 Physical Damage to Attacks}\n<grey>{+26 to Dexterity}\n\nx"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+14 to Intelligence}\n<grey>{+3 to Level of all Trap Skills}\n<grey>{+148 to maximum Life}\n<grey>{+15% to all Elemental Resistances}\n<grey>{+20 to all Attributes}\n\nx"
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Utility Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{20% of Flask Recovery applied Instantly}\n<grey>{+168 to maximum Life}\n<grey>{+120 to maximum Mana}\n<grey>{+17% to Chaos Resistance}\n\nx"
+  }
+ ]
+}

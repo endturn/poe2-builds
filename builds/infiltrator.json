@@ -1,0 +1,1026 @@
+{
+  "slug": "infiltrator",
+  "name": "Clockwork Minefield",
+  "class": "Shadow",
+  "ascendancy": "Infiltrator",
+  "default_attribute": "Strength",
+  "config": {},
+  "stages": [
+    {
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "goal": "x",
+      "passives": [
+        {
+          "node": 55342,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 17248,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 53960,
+          "attr": "Dexterity"
+        },
+        "Nimble Hands",
+        "#34233",
+        "#36778",
+        {
+          "node": 8975,
+          "attr": "Dexterity"
+        },
+        "Embrace the Night"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "passive_notes": "x",
+      "skills": [
+        {
+          "granted": "Shrapnel Trap",
+          "level": 5,
+          "supports": [
+            "Rearm I",
+            "Brutality I"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "x"
+        },
+        {
+          "gem": "Freezing Trap",
+          "level": 5,
+          "supports": [
+            "Magnified Area I"
+          ],
+          "label": "Optional extractor",
+          "note": "x"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nDread Snare\nClamping Trap\nItem Level: 13\nImplicits: 2\nGrants Skill: Shrapnel Trap\nPhysical Damage is Pinning\n55% increased Physical Damage\nAdds 6 to 11 Physical Damage",
+          "advice": "x"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: MAGIC\nPathfinder Coat\nItem Level: 12\n+25 to maximum Life\n+12% to Fire Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nFelt Cap\nItem Level: 11\n+22 to maximum Life\n+10% to Lightning Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: MAGIC\nFirm Bracers\nItem Level: 12\n+21 to maximum Life\n+8 to Intelligence",
+          "advice": "x"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: MAGIC\nLaced Boots\nItem Level: 12\n10% increased Movement Speed\n+9% to Cold Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+22 to maximum Life",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+8% to Fire Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 10\nImplicits: 1\n+12 to Intelligence\n+24 to maximum Life",
+          "advice": "x"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 10\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+23 to maximum Life",
+          "advice": "x"
+        }
+      ],
+      "gear_priorities": [
+        "x"
+      ],
+      "notes": [
+        "x"
+      ],
+      "config": {}
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "goal": "x",
+      "passives": [
+        "Weak Points",
+        {
+          "node": 24958,
+          "attr": "Dexterity"
+        },
+        "Engineering Enigma",
+        {
+          "node": 59538,
+          "attr": "Dexterity"
+        },
+        "Explosives Expert",
+        "Clever Construction",
+        "Killer Instinct",
+        "Specialty Sapper",
+        "#35304"
+      ],
+      "ascendancy": [
+        "Target: The Lord's Labyrinth"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "passive_notes": "x",
+      "skills": [
+        {
+          "granted": "Shrapnel Trap",
+          "level": 9,
+          "supports": [
+            "Brutality II",
+            "Rearm I"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "x"
+        },
+        {
+          "granted": "Dart Traps",
+          "level": 9,
+          "supports": [
+            "Brutality II",
+            "Ricochet I"
+          ],
+          "label": "Automatic",
+          "note": "x"
+        },
+        {
+          "gem": "Freezing Trap",
+          "level": 9,
+          "supports": [
+            "Second Wind I",
+            "Magnified Area I"
+          ],
+          "label": "Optional extractor",
+          "note": "x"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bite\nBladed Trap\nItem Level: 28\nImplicits: 1\nGrants Skill: Shrapnel Trap\n72% increased Physical Damage\nAdds 9 to 17 Physical Damage\n+12 to Intelligence",
+          "advice": "x"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nCarrion Shell\nStudded Vest\nItem Level: 28\n+48 to maximum Life\n+18% to Fire Resistance\n+17% to Cold Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crest\nSwathed Cap\nItem Level: 27\n+45 to maximum Life\n+18% to Lightning Resistance\n+13% to Fire Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nSectioned Bracers\nItem Level: 29\n+42 to maximum Life\n+19% to Cold Resistance\n+16% to Fire Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nStudded Boots\nItem Level: 29\n15% increased Movement Speed\n+18% to Lightning Resistance\n+40 to maximum Life",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 24\nImplicits: 1\n+24% to Fire Resistance\n+44 to maximum Life\n+15% to Cold Resistance\n+10% to Lightning Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 24\nImplicits: 1\n+24% to Cold Resistance\n+42 to maximum Life\n+14% to Fire Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 26\nImplicits: 1\n+12 to Intelligence\n+1 to Level of all Trap Skills\n+45 to maximum Life\n+14% to Lightning Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 25\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+46 to maximum Life\n+15% to Lightning Resistance",
+          "advice": "x"
+        }
+      ],
+      "gear_priorities": [
+        "x"
+      ],
+      "notes": [
+        "x"
+      ],
+      "config": {}
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "goal": "x",
+      "passives": [
+        {
+          "node": 24647,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 43691,
+          "attr": "Dexterity"
+        },
+        "Lasting Anguish",
+        "#13890",
+        "Catalytic Trigger",
+        {
+          "node": 30555,
+          "attr": "Dexterity"
+        },
+        "Infused Flesh",
+        "Stylebender",
+        "Mindful Awareness",
+        "#5655"
+      ],
+      "ascendancy": [
+        {
+          "node": "The Grand Heist",
+          "choice": "Izaro's Prototype"
+        }
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of the Veil"
+        }
+      ],
+      "passive_notes": "x",
+      "skills": [
+        {
+          "granted": "Shrapnel Trap",
+          "level": 11,
+          "supports": [
+            "Brutality II",
+            "Rearm I",
+            "Cooldown Recovery I"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "x"
+        },
+        {
+          "granted": "Dart Traps",
+          "level": 11,
+          "supports": [
+            "Excision",
+            "Brutality II",
+            "Cooldown Recovery I"
+          ],
+          "label": "Automatic",
+          "note": "x"
+        },
+        {
+          "granted": "Izaro's Prototype",
+          "level": 11,
+          "supports": [
+            "Cooldown Recovery I",
+            "Prolonged Duration II",
+            "Magnified Area II"
+          ],
+          "label": "Boss button",
+          "note": "x"
+        },
+        {
+          "gem": "Freezing Trap",
+          "level": 11,
+          "supports": [
+            "Excision",
+            "Second Wind I",
+            "Magnified Area II"
+          ],
+          "label": "Optional extractor",
+          "note": "x"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nDoom Barb\nSpike Trap\nItem Level: 42\nImplicits: 2\nGrants Skill: Shrapnel Trap\nImpaling Hits with this Weapon Impale +1 time\n95% increased Physical Damage\nAdds 13 to 23 Physical Damage\n+2 to Level of all Trap Skills",
+          "advice": "x"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nCarrion Shell\nSerpentscale Coat\nItem Level: 40\n+85 to maximum Life\n+22% to Fire Resistance\n+22% to Cold Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crest\nViper Cap\nItem Level: 40\n+82 to maximum Life\n+22% to Lightning Resistance\n+22% to Fire Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nSpined Bracers\nItem Level: 38\n+70 to maximum Life\n+22% to Cold Resistance\n+18 to Intelligence",
+          "advice": "x"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nLizardscale Boots\nItem Level: 38\n20% increased Movement Speed\n+22% to Lightning Resistance\n+65 to maximum Life",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 38\nImplicits: 1\n+25% to Fire Resistance\n+68 to maximum Life\n+18% to Lightning Resistance\n+16 to Intelligence",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 38\nImplicits: 1\n+25% to Cold Resistance\n+66 to maximum Life\n+7% to all Elemental Resistances",
+          "advice": "x"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 36\nImplicits: 1\n+12 to Intelligence\n+1 to Level of all Trap Skills\n+70 to maximum Life\n+18% to Lightning Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHale Strap\nRawhide Belt\nItem Level: 38\nImplicits: 2\nHas 2 Charm Slot\n35% increased Life Recovery from Flasks\n+85 to maximum Life\n+22% to Cold Resistance\n+20% to Fire Resistance",
+          "advice": "x"
+        }
+      ],
+      "gear_priorities": [
+        "x"
+      ],
+      "notes": [
+        "x"
+      ],
+      "config": {}
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "goal": "x",
+      "passives": [
+        {
+          "node": 21746,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 32701,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 26598,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 14658,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 12253,
+          "attr": "Dexterity"
+        },
+        "#37742",
+        "Honed Blade",
+        "#37548"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Fire Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Lightning Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Cold Tattoo of Tasalio"
+        },
+        {
+          "node": "Karui Lesson",
+          "choice": "Kaom's Lesson"
+        }
+      ],
+      "passive_notes": "x",
+      "skills": [
+        {
+          "granted": "Shrapnel Trap",
+          "level": 13,
+          "supports": [
+            "Multitrap",
+            "Cooldown Recovery II",
+            "Brutality II"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "x"
+        },
+        {
+          "granted": "Dart Traps",
+          "level": 13,
+          "supports": [
+            "Excision",
+            "Brutality II",
+            "Cooldown Recovery II"
+          ],
+          "label": "Automatic",
+          "note": "x"
+        },
+        {
+          "granted": "Izaro's Prototype",
+          "level": 13,
+          "supports": [
+            "Cooldown Recovery II",
+            "Prolonged Duration II",
+            "Magnified Area II"
+          ],
+          "label": "Boss button",
+          "note": "x"
+        },
+        {
+          "gem": "Freezing Trap",
+          "level": 13,
+          "supports": [
+            "Excision",
+            "Second Wind II",
+            "Magnified Area II"
+          ],
+          "label": "Optional extractor",
+          "note": "x"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nSorrow Weight\nLead Trap\nItem Level: 50\nImplicits: 3\nGrants Skill: Shrapnel Trap\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm\n118% increased Physical Damage\nAdds 16 to 28 Physical Damage\n+3 to Level of all Trap Skills",
+          "advice": "x"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nCarrion Shell\nPatchwork Vest\nItem Level: 50\n+108 to maximum Life\n+27% to Fire Resistance\n+27% to Cold Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crest\nRotted Hood\nItem Level: 50\n+105 to maximum Life\n+27% to Lightning Resistance\n+27% to Fire Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nHunting Bracers\nItem Level: 48\n+102 to maximum Life\n+27% to Cold Resistance\n+22 to Intelligence",
+          "advice": "x"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nFlared Boots\nItem Level: 50\n25% increased Movement Speed\n+29% to Lightning Resistance\n+84 to maximum Life",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 48\nImplicits: 1\n+26% to Fire Resistance\n+85 to maximum Life\n+24% to Lightning Resistance\n+20 to Intelligence",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 48\nImplicits: 1\n+26% to Cold Resistance\n+84 to maximum Life\n+10% to all Elemental Resistances\nAdds 4 to 9 Physical Damage to Attacks",
+          "advice": "x"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 48\nImplicits: 1\n+13 to Intelligence\n+2 to Level of all Trap Skills\n+88 to maximum Life\n+10% to all Elemental Resistances",
+          "advice": "x"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHale Strap\nRawhide Belt\nItem Level: 48\nImplicits: 2\nHas 2 Charm Slot\n35% increased Life Recovery from Flasks\n+104 to maximum Life\n+70 to maximum Mana",
+          "advice": "x"
+        }
+      ],
+      "gear_priorities": [
+        "x"
+      ],
+      "notes": [
+        "x"
+      ],
+      "config": {}
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "goal": "x",
+      "passives": [
+        "Concussive Attack",
+        "Material Solidification",
+        "#3418",
+        "#58182"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "passive_notes": "x",
+      "skills": [
+        {
+          "granted": "Shrapnel Trap",
+          "level": 14,
+          "supports": [
+            "Skitterbots",
+            "Multitrap",
+            "Cooldown Recovery II"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "x"
+        },
+        {
+          "granted": "Dart Traps",
+          "level": 14,
+          "supports": [
+            "Excision",
+            "Pure Brutality",
+            "Cooldown Recovery II"
+          ],
+          "label": "Automatic",
+          "note": "x"
+        },
+        {
+          "granted": "Izaro's Prototype",
+          "level": 14,
+          "supports": [
+            "Cooldown Recovery II",
+            "Prolonged Duration II",
+            "Magnified Area II"
+          ],
+          "label": "Boss button",
+          "note": "x"
+        },
+        {
+          "gem": "Freezing Trap",
+          "level": 14,
+          "supports": [
+            "Skitterbots",
+            "Excision",
+            "Second Wind II"
+          ],
+          "label": "Optional extractor",
+          "note": "x"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nSorrow Weight\nLead Trap\nItem Level: 50\nImplicits: 3\nGrants Skill: Shrapnel Trap\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm\n118% increased Physical Damage\nAdds 16 to 28 Physical Damage\n+3 to Level of all Trap Skills",
+          "advice": "x"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nCarrion Shell\nPatchwork Vest\nItem Level: 50\n+108 to maximum Life\n+27% to Fire Resistance\n+27% to Cold Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crest\nRotted Hood\nItem Level: 50\n+105 to maximum Life\n+27% to Lightning Resistance\n+27% to Fire Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nHunting Bracers\nItem Level: 48\n+102 to maximum Life\n+27% to Cold Resistance\n+22 to Intelligence",
+          "advice": "x"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nFlared Boots\nItem Level: 50\n25% increased Movement Speed\n+29% to Lightning Resistance\n+84 to maximum Life",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 48\nImplicits: 1\n+26% to Fire Resistance\n+85 to maximum Life\n+24% to Lightning Resistance\n+20 to Intelligence",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 48\nImplicits: 1\n+26% to Cold Resistance\n+84 to maximum Life\n+10% to all Elemental Resistances\nAdds 4 to 9 Physical Damage to Attacks",
+          "advice": "x"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 48\nImplicits: 1\n+13 to Intelligence\n+2 to Level of all Trap Skills\n+88 to maximum Life\n+10% to all Elemental Resistances",
+          "advice": "x"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHale Strap\nRawhide Belt\nItem Level: 48\nImplicits: 2\nHas 2 Charm Slot\n35% increased Life Recovery from Flasks\n+104 to maximum Life\n+70 to maximum Mana",
+          "advice": "x"
+        }
+      ],
+      "gear_priorities": [
+        "x"
+      ],
+      "notes": [
+        "x"
+      ],
+      "config": {}
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "goal": "x",
+      "passives": [
+        "Dizzying Sweep",
+        "Chakra of Life",
+        "Reaping",
+        "#4664"
+      ],
+      "ascendancy": [
+        "Expert Planning"
+      ],
+      "quest": [],
+      "passive_notes": "x",
+      "skills": [
+        {
+          "granted": "Shrapnel Trap",
+          "level": 15,
+          "supports": [
+            "Skitterbots",
+            "Multitrap",
+            "Cooldown Recovery II",
+            "Pure Brutality"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "x"
+        },
+        {
+          "granted": "Dart Traps",
+          "level": 15,
+          "supports": [
+            "Excision",
+            "Pure Brutality",
+            "Cooldown Recovery II",
+            "Culling Strike I"
+          ],
+          "label": "Automatic",
+          "note": "x"
+        },
+        {
+          "granted": "Izaro's Prototype",
+          "level": 15,
+          "supports": [
+            "Cooldown Recovery II",
+            "Prolonged Duration II",
+            "Magnified Area II",
+            "Urgent Totems II"
+          ],
+          "label": "Boss button",
+          "note": "x"
+        },
+        {
+          "gem": "Freezing Trap",
+          "level": 15,
+          "supports": [
+            "Skitterbots",
+            "Excision",
+            "Second Wind II",
+            "Magnified Area II"
+          ],
+          "label": "Optional extractor",
+          "note": "x"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nSorrow Weight\nLead Trap\nItem Level: 62\nImplicits: 3\nGrants Skill: Shrapnel Trap\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm\n142% increased Physical Damage\nAdds 25 to 43 Physical Damage\n+3 to Level of all Trap Skills",
+          "advice": "x"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nCarrion Shell\nSmuggler Coat\nItem Level: 62\n+146 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crest\nCovert Hood\nItem Level: 62\n+128 to maximum Life\n+33% to Lightning Resistance\n+33% to Fire Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nSpiked Bracers\nItem Level: 62\n+126 to maximum Life\n+33% to Cold Resistance\n+26 to Intelligence",
+          "advice": "x"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nSerpentscale Boots\nItem Level: 62\n25% increased Movement Speed\n+33% to Lightning Resistance\n+124 to maximum Life",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 60\nImplicits: 1\n+27% to Fire Resistance\n+105 to maximum Life\n+31% to Lightning Resistance\n+24 to Intelligence",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 60\nImplicits: 1\n+27% to Cold Resistance\n+102 to maximum Life\n+13% to all Elemental Resistances\nAdds 7 to 13 Physical Damage to Attacks",
+          "advice": "x"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 60\nImplicits: 1\n+13 to Intelligence\n+2 to Level of all Trap Skills\n+124 to maximum Life\n+14% to all Elemental Resistances",
+          "advice": "x"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHale Strap\nUtility Belt\nItem Level: 60\nImplicits: 2\nHas 2 Charm Slot\n20% of Flask Recovery applied Instantly\n+128 to maximum Life\n+95 to maximum Mana",
+          "advice": "x"
+        }
+      ],
+      "gear_priorities": [
+        "x"
+      ],
+      "notes": [
+        "x"
+      ],
+      "config": {}
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "goal": "x",
+      "passives": [
+        "Escalating Mayhem",
+        "Efficient Contraptions",
+        "#43938"
+      ],
+      "ascendancy": [
+        "Target: Maligaro's Workshop"
+      ],
+      "quest": [],
+      "passive_notes": "x",
+      "skills": [
+        {
+          "granted": "Shrapnel Trap",
+          "level": 18,
+          "supports": [
+            "Skitterbots",
+            "Multitrap",
+            "Cooldown Recovery II",
+            "Pure Brutality"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "x"
+        },
+        {
+          "granted": "Dart Traps",
+          "level": 18,
+          "supports": [
+            "Excision",
+            "Pure Brutality",
+            "Cooldown Recovery II",
+            "Culling Strike I"
+          ],
+          "label": "Automatic",
+          "note": "x"
+        },
+        {
+          "granted": "Izaro's Prototype",
+          "level": 18,
+          "supports": [
+            "Cooldown Recovery II",
+            "Prolonged Duration II",
+            "Magnified Area II",
+            "Urgent Totems II"
+          ],
+          "label": "Boss button",
+          "note": "x"
+        },
+        {
+          "gem": "Freezing Trap",
+          "level": 18,
+          "supports": [
+            "Skitterbots",
+            "Excision",
+            "Second Wind II",
+            "Magnified Area II"
+          ],
+          "label": "Optional extractor",
+          "note": "x"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nSorrow Weight\nLead Trap\nItem Level: 75\nImplicits: 3\nGrants Skill: Shrapnel Trap\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm\n146% increased Physical Damage\nAdds 31 to 53 Physical Damage\n+4 to Level of all Trap Skills\n+1 to Trap Limit",
+          "advice": "x"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nCarrion Shell\nLizardscale Coat\nItem Level: 74\n+168 to maximum Life\n+34% to Fire Resistance\n+34% to Cold Resistance\n72% increased Evasion Rating",
+          "advice": "x"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crest\nWoven Cap\nItem Level: 74\n+146 to maximum Life\n+34% to Lightning Resistance\n+34% to Fire Resistance\n60% increased Evasion Rating",
+          "advice": "x"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nStalking Bracers\nItem Level: 72\n+142 to maximum Life\n+34% to Cold Resistance\n+26 to Intelligence\nAdds 7 to 14 Physical Damage to Attacks",
+          "advice": "x"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nCinched Boots\nItem Level: 72\n30% increased Movement Speed\n+34% to Lightning Resistance\n+126 to maximum Life\n+13% to Chaos Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 72\nImplicits: 1\n+28% to Fire Resistance\n+110 to maximum Life\n+33% to Lightning Resistance\n+26 to Intelligence\nAdds 8 to 15 Physical Damage to Attacks",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 72\nImplicits: 1\n+28% to Cold Resistance\n+108 to maximum Life\n+13% to all Elemental Resistances\nAdds 8 to 14 Physical Damage to Attacks",
+          "advice": "x"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 72\nImplicits: 1\n+14 to Intelligence\n+2 to Level of all Trap Skills\n+146 to maximum Life\n+13% to all Elemental Resistances\n+18 to all Attributes",
+          "advice": "x"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHale Strap\nUtility Belt\nItem Level: 72\nImplicits: 2\nHas 3 Charm Slot\n20% of Flask Recovery applied Instantly\n+164 to maximum Life\n+110 to maximum Mana\n+14% to Chaos Resistance",
+          "advice": "x"
+        }
+      ],
+      "gear_priorities": [
+        "x"
+      ],
+      "notes": [
+        "x"
+      ],
+      "config": {}
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "goal": "x",
+      "passives": [
+        "Resolute Reach",
+        "Immortal Infamy",
+        "#39192",
+        "#21486",
+        "#55540",
+        "#22031",
+        "#39608"
+      ],
+      "ascendancy": [],
+      "quest": [],
+      "passive_notes": "x",
+      "skills": [
+        {
+          "granted": "Shrapnel Trap",
+          "level": 20,
+          "supports": [
+            "Skitterbots",
+            "Multitrap",
+            "Cooldown Recovery II",
+            "Pure Brutality",
+            "Heft"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "x"
+        },
+        {
+          "granted": "Dart Traps",
+          "level": 20,
+          "supports": [
+            "Excision",
+            "Pure Brutality",
+            "Cooldown Recovery II",
+            "Culling Strike I",
+            "Ricochet II"
+          ],
+          "label": "Automatic",
+          "note": "x"
+        },
+        {
+          "granted": "Izaro's Prototype",
+          "level": 20,
+          "supports": [
+            "Cooldown Recovery II",
+            "Prolonged Duration II",
+            "Magnified Area II",
+            "Urgent Totems II",
+            "Hardy Totems II"
+          ],
+          "label": "Boss button",
+          "note": "x"
+        },
+        {
+          "gem": "Freezing Trap",
+          "level": 20,
+          "supports": [
+            "Skitterbots",
+            "Excision",
+            "Second Wind II",
+            "Magnified Area II"
+          ],
+          "label": "Optional extractor",
+          "note": "x"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nSorrow Weight\nHeavy Trap\nItem Level: 82\nImplicits: 3\nGrants Skill: Shrapnel Trap\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm\n160% increased Physical Damage\nAdds 39 to 68 Physical Damage\n+4 to Level of all Trap Skills\n+1 to Trap Limit\n27% increased Cooldown Recovery Rate for throwing Traps",
+          "advice": "x"
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nCarrion Shell\nSlipstrike Vest\nItem Level: 80\n+205 to maximum Life\n+37% to Fire Resistance\n+37% to Cold Resistance\n84% increased Evasion Rating\n+19% to Chaos Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crest\nDesert Cap\nItem Level: 80\n+166 to maximum Life\n+37% to Lightning Resistance\n+37% to Fire Resistance\n70% increased Evasion Rating\n+18% to Chaos Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nRune Grip\nGrand Bracers\nItem Level: 80\n+148 to maximum Life\n+37% to Cold Resistance\n+28 to Intelligence\nAdds 10 to 18 Physical Damage to Attacks\n+17% to Chaos Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nCavalry Boots\nItem Level: 80\n30% increased Movement Speed\n+37% to Lightning Resistance\n+146 to maximum Life\n+18% to Chaos Resistance",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 80\nImplicits: 1\n+28% to Fire Resistance\n+126 to maximum Life\n+31% to Lightning Resistance\n+28 to Intelligence\nAdds 11 to 20 Physical Damage to Attacks",
+          "advice": "x"
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Coil\nSapphire Ring\nItem Level: 80\nImplicits: 1\n+28% to Cold Resistance\n+124 to maximum Life\n+15% to all Elemental Resistances\nAdds 11 to 19 Physical Damage to Attacks\n+26 to Dexterity",
+          "advice": "x"
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nGrim Locket\nLapis Amulet\nItem Level: 80\nImplicits: 1\n+14 to Intelligence\n+3 to Level of all Trap Skills\n+148 to maximum Life\n+15% to all Elemental Resistances\n+20 to all Attributes",
+          "advice": "x"
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHale Strap\nUtility Belt\nItem Level: 80\nImplicits: 2\nHas 3 Charm Slot\n20% of Flask Recovery applied Instantly\n+168 to maximum Life\n+120 to maximum Mana\n+17% to Chaos Resistance",
+          "advice": "x"
+        }
+      ],
+      "gear_priorities": [
+        "x"
+      ],
+      "notes": [
+        "x"
+      ],
+      "config": {}
+    }
+  ]
+}

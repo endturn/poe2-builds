@@ -1,0 +1,1206 @@
+{
+  "slug": "lich",
+  "name": "Curse Walker",
+  "class": "Witch",
+  "ascendancy": "Lich",
+  "default_attribute": "Intelligence",
+  "tagline": "",
+  "buttons": {
+    "maps": "1",
+    "bosses": "2",
+    "maps_detail": "",
+    "bosses_detail": ""
+  },
+  "summary": [],
+  "how_it_works": [],
+  "strengths": [],
+  "weaknesses": [],
+  "originality": "",
+  "evidence": "",
+  "verify_in_game": [],
+  "guild_handoffs": [],
+  "crafting": [],
+  "endgame": {
+    "atlas": "",
+    "upgrades": [],
+    "pinnacle": ""
+  },
+  "config": {
+    "conditionEnemyPoisoned": true,
+    "multiplierWitheredStackCount": 10,
+    "conditionFullEnergyShield": true
+  },
+  "stages": [
+    {
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "passives": [
+        "Raw Destruction",
+        "Practiced Signs",
+        "Pure Energy",
+        "Entropy",
+        "Dampening Shield",
+        "#517",
+        "#39037",
+        "#11672",
+        "#47177"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "skills": [
+        {
+          "granted": "Skeletal Warrior",
+          "level": 5
+        },
+        {
+          "gem": "Skeletal Sniper",
+          "level": 5,
+          "count": 3
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "level": 5
+        },
+        {
+          "gem": "Contagion",
+          "level": 5,
+          "supports": [
+            "Magnified Area I"
+          ],
+          "main": true
+        },
+        {
+          "gem": "Essence Drain",
+          "level": 5,
+          "supports": [
+            "Swift Affliction I"
+          ]
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nRattling Sceptre\nItem Level: 12\nImplicits: 1\nGrants Skill: Level 5 Skeletal Warrior Minion\n24% increased Spirit\n+8 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: MAGIC\nWoven Focus\nItem Level: 12\n+20 to maximum Energy Shield\n10% increased Cast Speed",
+          "advice": ""
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nHexer's Robe\nItem Level: 13\n+21 to maximum Energy Shield\n+25 to maximum Life\n+12% to Cold Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nWicker Tiara\nItem Level: 12\n+19 to maximum Energy Shield\n+22 to maximum Life",
+          "advice": ""
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 12\n+22 to maximum Life\n+9% to Fire Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 12\n10% increased Movement Speed\n+12% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 12\nImplicits: 1\n+12 to Intelligence\n+24 to maximum Life",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 12\nImplicits: 1\n+24% to Fire Resistance\n+20 to maximum Mana",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n+9% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\nImplicits: 2\nHas 1 Charm Slot\n32% increased Life Recovery from Flasks\n+24 to maximum Life",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
+          "advice": ""
+        }
+      ]
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "passives": [
+        "Lingering Horror",
+        "Zone of Control",
+        "Hindered Capabilities",
+        "#25557",
+        "#4059",
+        "#10382",
+        "#48736",
+        "#3251",
+        "#10131"
+      ],
+      "ascendancy": [
+        "Rupture the Soul"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "skills": [
+        {
+          "gem": "Blasphemy",
+          "level": 9,
+          "supports": [
+            {
+              "gem": "Despair",
+              "level": 9
+            }
+          ],
+          "label": "Curse aura"
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "level": 9,
+          "supports": [
+            "Escalating Poison"
+          ]
+        },
+        {
+          "gem": "Withering Presence",
+          "level": 9
+        },
+        {
+          "gem": "Dark Effigy",
+          "level": 9,
+          "supports": [
+            "Controlled Destruction",
+            "Heavy Projectiles I",
+            "Efficiency I"
+          ],
+          "main": true
+        },
+        {
+          "gem": "Contagion",
+          "level": 9,
+          "supports": [
+            "Prolonged Duration I",
+            "Magnified Area I"
+          ]
+        },
+        {
+          "gem": "Essence Drain",
+          "level": 9,
+          "supports": [
+            "Swift Affliction I",
+            "Rapid Casting I"
+          ]
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 9
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nOchre Sceptre\nItem Level: 28\nImplicits: 1\nGrants Skill: Level 9 Skeletal Warrior Minion\n30% increased Spirit\n+14 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nCrystal Focus\nItem Level: 28\n+31 to maximum Energy Shield\n14% increased Cast Speed\n+17% to Fire Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nKeth Raiment\nItem Level: 29\nSockets: S\nRune: Lesser Glacial Rune\n+33 to maximum Energy Shield\n+48 to maximum Life\n+18% to Fire Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nChain Tiara\nItem Level: 28\n+31 to maximum Energy Shield\n+42 to maximum Life\n+17% to Cold Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nJewelled Gloves\nItem Level: 28\n+26 to maximum Energy Shield\n+16% to Fire Resistance\n+17% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nSilk Slippers\nItem Level: 28\n15% increased Movement Speed\n+18% to Cold Resistance\n+16% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nLunar Amulet\nItem Level: 28\nImplicits: 1\n+25 to maximum Energy Shield\n+1 to Level of all Spell Skills\n+44 to maximum Life",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n+17% to Cold Resistance\n+40 to maximum Mana",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+42 to maximum Life\n+18% to Fire Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nWide Belt\nItem Level: 28\nImplicits: 2\nHas 1 Charm Slot\n25% increased Flask Charges gained\n+46 to maximum Life\n+16% to Cold Resistance\n+18% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
+          "advice": ""
+        }
+      ]
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "passives": [
+        "Withering Disintegration",
+        "Dark Entries",
+        "Melding",
+        "Turn the Clock Forward",
+        "Preservation",
+        "#53697",
+        "#3041"
+      ],
+      "ascendancy": [
+        "Incessant Cacophony"
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of Clarity"
+        }
+      ],
+      "skills": [
+        {
+          "gem": "Blasphemy",
+          "level": 11,
+          "supports": [
+            {
+              "gem": "Despair",
+              "level": 11
+            },
+            {
+              "gem": "Enfeeble",
+              "level": 11
+            },
+            "Magnified Area II"
+          ],
+          "label": "Curse auras"
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "level": 11,
+          "supports": [
+            "Escalating Poison"
+          ]
+        },
+        {
+          "gem": "Withering Presence",
+          "level": 11,
+          "supports": [
+            "Prolonged Duration II",
+            "Mysticism I"
+          ]
+        },
+        {
+          "gem": "Dark Effigy",
+          "level": 11,
+          "supports": [
+            "Controlled Destruction",
+            "Deliberation",
+            "Efficiency II"
+          ],
+          "main": true
+        },
+        {
+          "gem": "Contagion",
+          "level": 11,
+          "supports": [
+            "Prolonged Duration II",
+            "Magnified Area II"
+          ]
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nDevouring Sceptre\nItem Level: 42\nImplicits: 1\nGrants Skill: Level 11 Skeletal Warrior Minion\n35% increased Spirit\n+18 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nPlumed Focus\nItem Level: 42\nSockets: S\nRune: Desert Rune\n46% increased Energy Shield\n16% increased Cast Speed\n+22% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nAltar Robe\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+38 to maximum Energy Shield\n47% increased Energy Shield\n+22% to Fire Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nGold Circlet\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+37 to maximum Energy Shield\n+68 to maximum Life\n+22% to Cold Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nIntricate Gloves\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+36 to maximum Energy Shield\n+21% to Fire Resistance\n+22% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nFeathered Sandals\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+23% to Cold Resistance\n+21% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 42\nImplicits: 1\n+12 to Spirit\n+1 to Level of all Spell Skills\n+66 to maximum Life\n+18 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n+21% to Cold Resistance\n20% increased Chaos Damage",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+64 to maximum Life\n+58 to maximum Mana",
+          "advice": ""
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 42\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+70 to maximum Life\n+22% to Cold Resistance\n+60 to maximum Mana",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 42",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 42",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": ""
+        }
+      ]
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "passives": [
+        "Spiral into Insanity",
+        "Patient Barrier",
+        "#61403",
+        "#14446",
+        "#58022",
+        "#5186"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Fire Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Lightning Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Cold Tattoo of Tasalio"
+        },
+        "Goddess of Justice",
+        {
+          "node": "Karui Lesson",
+          "choice": "Kaom's Lesson"
+        }
+      ],
+      "skills": [
+        {
+          "gem": "Blasphemy",
+          "level": 13,
+          "supports": [
+            {
+              "gem": "Despair",
+              "level": 13
+            },
+            {
+              "gem": "Enfeeble",
+              "level": 13
+            },
+            "Magnified Area II"
+          ],
+          "label": "Curse auras"
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "level": 13,
+          "supports": [
+            "Escalating Poison"
+          ]
+        },
+        {
+          "gem": "Withering Presence",
+          "level": 13,
+          "supports": [
+            "Prolonged Duration II",
+            "Mysticism I"
+          ]
+        },
+        {
+          "gem": "Dark Effigy",
+          "level": 13,
+          "supports": [
+            "Controlled Destruction",
+            "Deliberation",
+            "Efficiency II",
+            "Chaos Attunement"
+          ],
+          "main": true
+        },
+        {
+          "gem": "Contagion",
+          "level": 13,
+          "supports": [
+            "Prolonged Duration II",
+            "Magnified Area II"
+          ]
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 13
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nDevouring Sceptre\nItem Level: 50\nImplicits: 1\nGrants Skill: Level 13 Skeletal Warrior Minion\n36% increased Spirit\n+21 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nWhorl Focus\nItem Level: 51\nSockets: S\nRune: Desert Rune\n58% increased Energy Shield\n18% more Spell Damage\n+26% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nMystic Raiment\nItem Level: 50\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+44 to maximum Energy Shield\n58% increased Energy Shield\n+27% to Fire Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nJade Tiara\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+44 to maximum Energy Shield\n+104 to maximum Life\n+27% to Cold Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nPauascale Gloves\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+43 to maximum Energy Shield\n+26% to Fire Resistance\n+27% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nFlax Sandals\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+27% to Cold Resistance\n+26% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 50\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n+84 to maximum Life\n+21 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+27% to Cold Resistance\n25% increased Chaos Damage",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+26% to Fire Resistance\n+82 to maximum Mana",
+          "advice": ""
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 50\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+105 to maximum Life\n+27% to Cold Resistance\n+84 to maximum Mana",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": ""
+        }
+      ]
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "passives": [
+        "Pure Chaos",
+        "Wither Away",
+        "#19240",
+        "#46358",
+        "#30979",
+        "#44733",
+        "#29432"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "skills": [
+        {
+          "gem": "Blasphemy",
+          "level": 14,
+          "supports": [
+            {
+              "gem": "Despair",
+              "level": 14
+            },
+            {
+              "gem": "Enfeeble",
+              "level": 14
+            },
+            "Magnified Area II",
+            "Clarity II"
+          ],
+          "label": "Curse auras"
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "level": 14,
+          "supports": [
+            "Escalating Poison"
+          ]
+        },
+        {
+          "gem": "Withering Presence",
+          "level": 14,
+          "supports": [
+            "Prolonged Duration II",
+            "Mysticism II"
+          ]
+        },
+        {
+          "gem": "Dark Effigy",
+          "level": 14,
+          "supports": [
+            "Controlled Destruction",
+            "Deliberation",
+            "Efficiency II",
+            "Chaos Attunement"
+          ],
+          "main": true
+        },
+        {
+          "gem": "Contagion",
+          "level": 14,
+          "supports": [
+            "Prolonged Duration II",
+            "Magnified Area II"
+          ]
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 14
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nAromatic Sceptre\nItem Level: 58\nImplicits: 1\nGrants Skill: Level 14 Skeletal Warrior Minion\n38% increased Spirit\n+24 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nAttuned Focus\nItem Level: 58\nSockets: S\nRune: Desert Rune\n70% increased Energy Shield\n20% more Spell Damage\n+28% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nScholar's Raiment\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+54 to maximum Energy Shield\n72% increased Energy Shield\n+28% to Fire Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nNoble Circlet\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+52 to maximum Energy Shield\n70% increased Energy Shield\n+28% to Cold Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nEmbroidered Gloves\nItem Level: 58\nSockets: S\nRune: Glacial Rune\n+50 to maximum Energy Shield\n+28% to Fire Resistance\n+28% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nStudded Sandals\nItem Level: 58\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n+110 to maximum Life\n+24 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+28% to Cold Resistance\n26% increased Chaos Damage\n+95 to maximum Mana",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+28% to Fire Resistance\n+95 to maximum Mana\n17% increased Cast Speed",
+          "advice": ""
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 58\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+125 to maximum Life\n+28% to Cold Resistance\n+95 to maximum Mana",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 58",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 58",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": ""
+        }
+      ]
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "passives": [
+        "Heavy Buffer",
+        "Dreamcatcher",
+        "Mana Blessing",
+        "Ingenuity"
+      ],
+      "ascendancy": [
+        "Soulless Form"
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "gem": "Blasphemy",
+          "level": 15,
+          "supports": [
+            {
+              "gem": "Despair",
+              "level": 15
+            },
+            {
+              "gem": "Enfeeble",
+              "level": 15
+            },
+            "Magnified Area II",
+            "Clarity II"
+          ],
+          "label": "Curse auras"
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "level": 15,
+          "supports": [
+            "Escalating Poison"
+          ]
+        },
+        {
+          "gem": "Withering Presence",
+          "level": 15,
+          "supports": [
+            "Prolonged Duration II",
+            "Mysticism II"
+          ]
+        },
+        {
+          "gem": "Dark Effigy",
+          "level": 15,
+          "supports": [
+            "Controlled Destruction",
+            "Deliberation",
+            "Efficiency II",
+            "Chaos Attunement"
+          ],
+          "main": true
+        },
+        {
+          "gem": "Contagion",
+          "level": 15,
+          "supports": [
+            "Prolonged Duration II",
+            "Magnified Area II"
+          ]
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 15
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nHallowed Sceptre\nItem Level: 63\nImplicits: 1\nGrants Skill: Level 15 Skeletal Warrior Minion\n41% increased Spirit\n+25 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nOracular Focus\nItem Level: 63\nSockets: S\nRune: Desert Rune\n82% increased Energy Shield\n20% more Spell Damage\n+32% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nHavoc Raiment\nItem Level: 63\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+64 to maximum Energy Shield\n84% increased Energy Shield\n+32% to Fire Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nMagus Tiara\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+62 to maximum Energy Shield\n82% increased Energy Shield\n+32% to Cold Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nAdorned Gloves\nItem Level: 63\nSockets: S\nRune: Glacial Rune\n+54 to maximum Energy Shield\n+32% to Fire Resistance\n+32% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nElaborate Sandals\nItem Level: 63\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+32% to Cold Resistance\n+32% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 63\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n+120 to maximum Life\n36% increased Spell Damage",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+32% to Cold Resistance\n26% increased Chaos Damage\n+110 to maximum Mana",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+32% to Fire Resistance\n+110 to maximum Mana\n19% increased Cast Speed",
+          "advice": ""
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 63\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.25 charges per Second\n+145 to maximum Life\n+32% to Cold Resistance\n+110 to maximum Mana",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 63",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 63",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": ""
+        }
+      ]
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "passives": [
+        "Void",
+        "Spiral into Mania"
+      ],
+      "ascendancy": [
+        "Eternal Life"
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "gem": "Blasphemy",
+          "level": 18,
+          "supports": [
+            {
+              "gem": "Despair",
+              "level": 18
+            },
+            {
+              "gem": "Enfeeble",
+              "level": 18
+            },
+            "Magnified Area II",
+            "Clarity II"
+          ],
+          "label": "Curse auras"
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "level": 18,
+          "supports": [
+            "Escalating Poison",
+            "Chaos Mastery"
+          ]
+        },
+        {
+          "gem": "Withering Presence",
+          "level": 18,
+          "supports": [
+            "Prolonged Duration II",
+            "Mysticism II"
+          ]
+        },
+        {
+          "gem": "Dark Effigy",
+          "level": 18,
+          "supports": [
+            "Controlled Destruction",
+            "Deliberation",
+            "Efficiency II",
+            "Chaos Attunement"
+          ],
+          "main": true
+        },
+        {
+          "gem": "Contagion",
+          "level": 18,
+          "supports": [
+            "Prolonged Duration II",
+            "Magnified Area II",
+            "Efficiency II"
+          ]
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 18
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nHallowed Sceptre\nItem Level: 75\nImplicits: 1\nGrants Skill: Level 18 Skeletal Warrior Minion\n46% increased Spirit\n+28 to Intelligence\n+120 to maximum Mana\n50% increased Presence Area of Effect",
+          "advice": ""
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nSacred Focus\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n90% increased Energy Shield\n20% more Spell Damage\n+34% to Lightning Resistance\n22% increased Cast Speed",
+          "advice": ""
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 76\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+78 to maximum Energy Shield\n92% increased Energy Shield\n+34% to Fire Resistance\n+28 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nKamasan Tiara\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n+66 to maximum Energy Shield\n88% increased Energy Shield\n+34% to Cold Resistance\n+26 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nVaal Gloves\nItem Level: 76\nSockets: S\nRune: Greater Glacial Rune\n+55 to maximum Energy Shield\n84% increased Energy Shield\n+34% to Fire Resistance\n+34% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nSandsworn Sandals\nItem Level: 76\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+56 to maximum Energy Shield\n+34% to Cold Resistance\n+34% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+13 to Spirit\n+2 to Level of all Spell Skills\n40% increased maximum Energy Shield\n38% increased Spell Damage\n19% increased Cast Speed",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 76\nImplicits: 1\n+26% to Fire Resistance\n+34% to Cold Resistance\n30% increased Chaos Damage\n+130 to maximum Mana\n19% increased Cast Speed",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+26% to Lightning Resistance\n+34% to Fire Resistance\n30% increased Chaos Damage\n+130 to maximum Mana\n19% increased Cast Speed",
+          "advice": ""
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 76\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.28 charges per Second\n+165 to maximum Life\n+34% to Cold Resistance\n+115 to maximum Mana\n+18% to Chaos Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 70",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 70",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
+          "advice": ""
+        }
+      ]
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "passives": [
+        "Wasting Casts",
+        "Whispers of Doom",
+        "Lasting Incantations",
+        "Illuminated Crown"
+      ],
+      "ascendancy": [],
+      "quest": [],
+      "skills": [
+        {
+          "gem": "Blasphemy",
+          "level": 20,
+          "supports": [
+            {
+              "gem": "Despair",
+              "level": 20
+            },
+            {
+              "gem": "Enfeeble",
+              "level": 20
+            },
+            {
+              "gem": "Temporal Chains",
+              "level": 20
+            },
+            "Magnified Area II",
+            "Clarity II"
+          ],
+          "label": "Curse auras"
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "level": 20,
+          "supports": [
+            "Escalating Poison",
+            "Chaos Mastery"
+          ]
+        },
+        {
+          "gem": "Withering Presence",
+          "level": 20,
+          "supports": [
+            "Prolonged Duration II",
+            "Mysticism II"
+          ]
+        },
+        {
+          "gem": "Dark Effigy",
+          "level": 20,
+          "supports": [
+            "Controlled Destruction",
+            "Deliberation",
+            "Efficiency II",
+            "Chaos Attunement",
+            "Chaos Mastery"
+          ],
+          "main": true,
+          "quality": 20
+        },
+        {
+          "gem": "Contagion",
+          "level": 20,
+          "supports": [
+            "Prolonged Duration II",
+            "Magnified Area II",
+            "Efficiency II"
+          ]
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 20
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nHallowed Sceptre\nItem Level: 82\nImplicits: 1\nGrants Skill: Level 20 Skeletal Warrior Minion\n48% increased Spirit\n+30 to Intelligence\n+140 to maximum Mana\n60% increased Presence Area of Effect",
+          "advice": ""
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nTasalian Focus\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+82 to maximum Energy Shield\n94% increased Energy Shield\n21% more Spell Damage\n+38% to Lightning Resistance\n25% increased Cast Speed",
+          "advice": ""
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 82\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n23% increased Energy Shield Recharge Rate\n+88 to maximum Energy Shield\n102% increased Energy Shield\n+52 to Spirit\n+38% to Fire Resistance\n+30 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nAncestral Tiara\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+68 to maximum Energy Shield\n95% increased Energy Shield\n+38% to Cold Resistance\n+30 to Intelligence\n+20% to Chaos Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nSirenscale Gloves\nItem Level: 82\nSockets: S\nRune: Greater Glacial Rune\n+56 to maximum Energy Shield\n92% increased Energy Shield\n+38% to Fire Resistance\n+38% to Lightning Resistance\n+18% to Chaos Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nSekhema Sandals\nItem Level: 82\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+57 to maximum Energy Shield\n90% increased Energy Shield\n+38% to Cold Resistance\n+38% to Lightning Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+14 to Spirit\n+3 to Level of all Spell Skills\n44% increased maximum Energy Shield\n40% increased Spell Damage\n20% increased Cast Speed\n+28 to Intelligence",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\n+38% to Cold Resistance\n34% increased Chaos Damage\n+150 to maximum Mana\n19% increased Cast Speed\n+20% to Chaos Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+27% to Lightning Resistance\n+38% to Fire Resistance\n34% increased Chaos Damage\n+150 to maximum Mana\n19% increased Cast Speed\n+20% to Chaos Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+170 to maximum Life\n+38% to Cold Resistance\n+118 to maximum Mana\n+20% to Chaos Resistance\n+38% to Fire Resistance",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
+          "advice": ""
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
+          "advice": ""
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 70",
+          "advice": ""
+        }
+      ]
+    }
+  ]
+}

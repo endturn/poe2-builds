@@ -1,0 +1,11 @@
+#!/bin/bash
+# Compile and check one build spec with headless Path of Building.
+# Usage: tools/compile <slug>          (reads builds/<slug>.json, writes out/<slug>/)
+#        tools/compile <path/to/spec.json> [out dir]
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+if [ -f "$1" ]; then SPEC="$(realpath "$1")"; SLUG="$(basename "$1" .json)"; else SLUG="$1"; SPEC="$ROOT/builds/$SLUG.json"; fi
+OUT="$(realpath -m "${2:-$ROOT/out/$SLUG}")"
+mkdir -p "$OUT"
+"$ROOT/tools/pob/run.sh" "$ROOT/tools/pob/compile.lua" "$SPEC" "$OUT" 2>&1 \
+	| grep -v -e '^missing node' -e '^Loading ' -e '^Unicode support' -e '^Processing tree' -e '^Startup time' -e ' loaded$'

@@ -1,0 +1,1899 @@
+{
+ "name": "Shield and Squire",
+ "author": "Low-button builds",
+ "description": "",
+ "ascendancy": "Duelist2",
+ "passives": [
+  {
+   "id": "armour_and_evasion2",
+   "weapon_set": 0,
+   "level_interval": [
+    2,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion1",
+   "weapon_set": 0,
+   "level_interval": [
+    3,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion25",
+   "weapon_set": 0,
+   "level_interval": [
+    4,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion3",
+   "weapon_set": 0,
+   "level_interval": [
+    5,
+    100
+   ]
+  },
+  {
+   "id": "duelist_mercenary_notable1",
+   "weapon_set": 0,
+   "level_interval": [
+    6,
+    100
+   ]
+  },
+  {
+   "id": "life_regeneration24",
+   "weapon_set": 0,
+   "level_interval": [
+    7,
+    100
+   ]
+  },
+  {
+   "id": "life_regeneration17_",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ]
+  },
+  {
+   "id": "strength32",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength31",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength86",
+   "weapon_set": 0,
+   "level_interval": [
+    9,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength27",
+   "weapon_set": 0,
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength24_",
+   "weapon_set": 0,
+   "level_interval": [
+    11,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "marauder_brute_notable2",
+   "weapon_set": 0,
+   "level_interval": [
+    12,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion26",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion28",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "armour14",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "armour35",
+   "weapon_set": 0,
+   "level_interval": [
+    14,
+    100
+   ]
+  },
+  {
+   "id": "block7_",
+   "weapon_set": 0,
+   "level_interval": [
+    15,
+    100
+   ]
+  },
+  {
+   "id": "block15",
+   "weapon_set": 0,
+   "level_interval": [
+    16,
+    100
+   ]
+  },
+  {
+   "id": "attributes64",
+   "weapon_set": 0,
+   "level_interval": [
+    17,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength40_",
+   "weapon_set": 0,
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength50",
+   "weapon_set": 0,
+   "level_interval": [
+    19,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength79",
+   "weapon_set": 0,
+   "level_interval": [
+    20,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength76",
+   "weapon_set": 0,
+   "level_interval": [
+    21,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes18",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "duelist97",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "duelist111",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "duelist39",
+   "weapon_set": 0,
+   "level_interval": [
+    23,
+    100
+   ]
+  },
+  {
+   "id": "attributes59_",
+   "weapon_set": 0,
+   "level_interval": [
+    24,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength75",
+   "weapon_set": 0,
+   "level_interval": [
+    25,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "auras20",
+   "weapon_set": 0,
+   "level_interval": [
+    26,
+    100
+   ]
+  },
+  {
+   "id": "auras21",
+   "weapon_set": 0,
+   "level_interval": [
+    27,
+    100
+   ]
+  },
+  {
+   "id": "auras23",
+   "weapon_set": 0,
+   "level_interval": [
+    28,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed28",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed29",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed4",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed33",
+   "weapon_set": 0,
+   "level_interval": [
+    30,
+    100
+   ]
+  },
+  {
+   "id": "life_regeneration33",
+   "weapon_set": 0,
+   "level_interval": [
+    31,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDuelist2Small3",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDuelist2Notable1",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "life_regeneration35",
+   "weapon_set": 0,
+   "level_interval": [
+    32,
+    100
+   ]
+  },
+  {
+   "id": "life_regeneration34",
+   "weapon_set": 0,
+   "level_interval": [
+    33,
+    100
+   ]
+  },
+  {
+   "id": "life_regeneration4_",
+   "weapon_set": 0,
+   "level_interval": [
+    34,
+    100
+   ]
+  },
+  {
+   "id": "life_regeneration25",
+   "weapon_set": 0,
+   "level_interval": [
+    35,
+    100
+   ]
+  },
+  {
+   "id": "strength36",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength37",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes30_",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity13",
+   "weapon_set": 0,
+   "level_interval": [
+    37,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attack23_",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "attack26",
+   "weapon_set": 0,
+   "level_interval": [
+    39,
+    100
+   ]
+  },
+  {
+   "id": "attack30",
+   "weapon_set": 0,
+   "level_interval": [
+    40,
+    100
+   ]
+  },
+  {
+   "id": "attack29",
+   "weapon_set": 0,
+   "level_interval": [
+    41,
+    100
+   ]
+  },
+  {
+   "id": "stun_threshold7",
+   "weapon_set": 0,
+   "level_interval": [
+    42,
+    100
+   ]
+  },
+  {
+   "id": "stun_threshold11",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "spell_suppression8",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "spell_suppression14",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "strength23",
+   "weapon_set": 0,
+   "level_interval": [
+    44,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength22",
+   "weapon_set": 0,
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "AscendancyDuelist2Small2",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDuelist2Notable10_",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "armour19",
+   "weapon_set": 0,
+   "level_interval": [
+    46,
+    100
+   ]
+  },
+  {
+   "id": "armour8",
+   "weapon_set": 0,
+   "level_interval": [
+    47,
+    100
+   ]
+  },
+  {
+   "id": "armour11",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "armour12",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "strength39_",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "armour_break28",
+   "weapon_set": 0,
+   "level_interval": [
+    49,
+    100
+   ]
+  },
+  {
+   "id": "armour_break29",
+   "weapon_set": 0,
+   "level_interval": [
+    50,
+    100
+   ]
+  },
+  {
+   "id": "armour_break37",
+   "weapon_set": 0,
+   "level_interval": [
+    51,
+    100
+   ]
+  },
+  {
+   "id": "attributes44",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength78_",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "armour_and_evasion46",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion48",
+   "weapon_set": 0,
+   "level_interval": [
+    53,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion55",
+   "weapon_set": 0,
+   "level_interval": [
+    54,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion52",
+   "weapon_set": 0,
+   "level_interval": [
+    55,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion50",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion53",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "attributes82",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength73",
+   "weapon_set": 0,
+   "level_interval": [
+    57,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes58",
+   "weapon_set": 0,
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "stun_threshold14",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "stun_threshold24_",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "strength104",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "strength102",
+   "weapon_set": 0,
+   "level_interval": [
+    60,
+    100
+   ]
+  },
+  {
+   "id": "attributes42",
+   "weapon_set": 0,
+   "level_interval": [
+    61,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity73",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes46",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "armour_and_evasion42_",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion43",
+   "weapon_set": 0,
+   "level_interval": [
+    63,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion44",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion39",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion41",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion35_",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDuelist2Small6",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDuelist2Notable6",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "jewel_slot1986",
+   "weapon_set": 0,
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "id": "strength82",
+   "weapon_set": 0,
+   "level_interval": [
+    67,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity79",
+   "weapon_set": 0,
+   "level_interval": [
+    68,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength81",
+   "weapon_set": 0,
+   "level_interval": [
+    69,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity77",
+   "weapon_set": 0,
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes8_",
+   "weapon_set": 0,
+   "level_interval": [
+    71,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity76",
+   "weapon_set": 0,
+   "level_interval": [
+    72,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "passive_keystone_emergency_aid",
+   "weapon_set": 0,
+   "level_interval": [
+    73,
+    100
+   ]
+  },
+  {
+   "id": "duelist_minions1",
+   "weapon_set": 0,
+   "level_interval": [
+    74,
+    100
+   ]
+  },
+  {
+   "id": "duelist_minions8",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "duelist_minions11",
+   "weapon_set": 0,
+   "level_interval": [
+    76,
+    100
+   ]
+  },
+  {
+   "id": "companions33",
+   "weapon_set": 0,
+   "level_interval": [
+    77,
+    100
+   ]
+  },
+  {
+   "id": "companions4",
+   "weapon_set": 0,
+   "level_interval": [
+    78,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDuelist2Small1_",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDuelist2Notable9",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion36_",
+   "weapon_set": 0,
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion37",
+   "weapon_set": 0,
+   "level_interval": [
+    80,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion45",
+   "weapon_set": 0,
+   "level_interval": [
+    81,
+    100
+   ]
+  },
+  {
+   "id": "dexterity75",
+   "weapon_set": 0,
+   "level_interval": [
+    82,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes37",
+   "weapon_set": 0,
+   "level_interval": [
+    83,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes20-",
+   "weapon_set": 0,
+   "level_interval": [
+    84,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "block22",
+   "weapon_set": 0,
+   "level_interval": [
+    85,
+    100
+   ]
+  },
+  {
+   "id": "block20",
+   "weapon_set": 0,
+   "level_interval": [
+    86,
+    100
+   ]
+  },
+  {
+   "id": "block17",
+   "weapon_set": 0,
+   "level_interval": [
+    87,
+    100
+   ]
+  },
+  {
+   "id": "duelist_minions2",
+   "weapon_set": 0,
+   "level_interval": [
+    88,
+    100
+   ]
+  },
+  {
+   "id": "companions58",
+   "weapon_set": 0,
+   "level_interval": [
+    89,
+    100
+   ]
+  },
+  {
+   "id": "companions69",
+   "weapon_set": 0,
+   "level_interval": [
+    90,
+    100
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemEarthquake",
+   "level_interval": [
+    1,
+    15
+   ],
+   "additional_text": "Level 5",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "level_interval": [
+      1,
+      15
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFistOfWar",
+     "level_interval": [
+      1,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemResonatingShield",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Level 20",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemSteadfast",
+     "level_interval": [
+      1,
+      31
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspiration",
+     "level_interval": [
+      1,
+      31
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemDemolisher",
+     "level_interval": [
+      16,
+      31
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemDeadlyResolve",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSteadfastTwo",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemDemolisherTwo",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemCullingStrikeTwo",
+     "level_interval": [
+      79,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemMagmaBarrier",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Level 20"
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemScavengedPlating",
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Level 20"
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWarBanner",
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Level 4"
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemAttrition",
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Level 4"
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemOverwhelmingPresence",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Level 20"
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<blue>{<b>{Slim Mace}}\n<grey>{Adds 5 to 9 Physical Damage}\n<grey>{9% increased Attack Speed}\n\nUntil the Squire arrives at level 22 you kill with Rolling Slam, so you still need a real weapon. Any one-hand mace with added Physical Damage works. Replace it every few levels from vendors.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Braced Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+24 to maximum Life}\n<grey>{20% increased Armour}\n<grey>{+9% to Fire Resistance}\n\nStart using Tower Shields now. Resonating Shield (level 14) and Magma Barrier both need one.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Iron Cuirass}}\n<grey>{+25 to maximum Life}\n<grey>{20% increased Armour}\n<grey>{+12% to Lightning Resistance}\n\nStrength body armour only. Sturdy Metal on the tree raises Armour from this slot by 80%.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<blue>{<b>{Soldier Greathelm}}\n<grey>{+22 to maximum Life}\n<grey>{+9% to Fire Resistance}\n\nLife and one resistance. Nothing special yet.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<blue>{<b>{Riveted Mitts}}\n<grey>{+20 to maximum Life}\n\nLife. Any Strength gloves.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<blue>{<b>{Iron Greaves}}\n<grey>{10% increased Movement Speed}\n<grey>{+8% to Lightning Resistance}\n\nMovement Speed is the first thing to look for on boots at every stage.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<blue>{<b>{Crimson Amulet}}\n<grey>{3 Life Regeneration per second}\n<grey>{+22 to maximum Life}\n\nLife. The base is not important.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<blue>{<b>{Ruby Ring}}\n<grey>{+24% to Fire Resistance}\n<grey>{+22 to maximum Life}\n\nResistance rings carry the campaign. Buy them from vendors.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<blue>{<b>{Sapphire Ring}}\n<grey>{+23% to Cold Resistance}\n<grey>{+21 to maximum Life}\n\nSecond resistance ring.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{34% increased Life Recovery from Flasks}\n<grey>{+24 to maximum Life}\n\nLife. Put a Stone Charm in the slot when you find one.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Greater Life Flask}}\n\nKeep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Greater Mana Flask}}\n\nRolling Slam and the shield channel both drink mana this early. Keep this flask up to date.",
+   "slot_x": 1,
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<blue>{<b>{Rattling Sceptre}}\n<grey>{Grants Skill: Level 9 Skeletal Warrior Minion}\n<grey>{Allies in your Presence deal 49% increased Damage}\n<grey>{32% increased Mana Regeneration Rate}\n\nSwap the mace for a sceptre as soon as the Squire can kill on its own. Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Rampart Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+48 to maximum Life}\n<grey>{34% increased Armour}\n<grey>{+18% to Cold Resistance}\n\nMust be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Steel Plate}}\n<grey>{+50 to maximum Life}\n<grey>{33% increased Armour}\n<grey>{+18% to Lightning Resistance}\n\nLife, % Armour and a resistance. Keep the base close to your level: Sturdy Metal multiplies it.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Spired Greathelm}}\n<grey>{+46 to maximum Life}\n<grey>{+17% to Fire Resistance}\n<grey>{+17% to Cold Resistance}\n\nLife and two resistances.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Bolstered Mitts}}\n<grey>{+44 to maximum Life}\n<grey>{+17% to Lightning Resistance}\n\nLife and a resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Trimmed Greaves}}\n<grey>{15% increased Movement Speed}\n<grey>{+42 to maximum Life}\n<grey>{+18% to Cold Resistance}\n\nMovement Speed first. You walk at half speed while the shield is up, so every point counts double.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+44 to maximum Life}\n<grey>{+17% to Lightning Resistance}\n\nThe Azure base gives Mana Regeneration, which is what pays for the shield channel.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+42 to maximum Life}\n<grey>{+17% to Lightning Resistance}\n\nResistance ring with Life.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{+42 to maximum Life}\n<grey>{+17% to Fire Resistance}\n\nResistance ring with Life.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+150 to Armour}\n<grey>{Has 1 Charm Slot}\n<grey>{+46 to maximum Life}\n<grey>{+17% to Fire Resistance}\n<grey>{+62 to Stun Threshold}\n\nBelts can roll flat Stun Threshold. Start collecting it: a Heavy Stun is what ends a hold.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Giant Life Flask}}\n\nKeep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Giant Mana Flask}}\n\nInsurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed.",
+   "slot_x": 1,
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Stone Charm}}\n<grey>{Used when you become Stunned}\n\nFires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block.",
+   "slot_x": 2,
+   "level_interval": [
+    16,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Rattling Sceptre}}\n<grey>{Grants Skill: Level 12 Skeletal Warrior Minion}\n<grey>{Allies in your Presence deal 59% increased Damage}\n<grey>{Allies in your Presence have 12% increased Attack Speed}\n<grey>{43% increased Mana Regeneration Rate}\n\nAny sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear. The suffix \"Allies in your Presence have % increased Attack Speed\" is the second one to want.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Stone Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+84 to maximum Life}\n<grey>{48% increased Armour}\n<grey>{+23% to Cold Resistance}\n\nMust be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Vaal Cuirass}}\n<grey>{+86 to maximum Life}\n<grey>{48% increased Armour}\n<grey>{+23% to Lightning Resistance}\n\nLife, % Armour, one resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Warrior Greathelm}}\n<grey>{+84 to maximum Life}\n<grey>{+23% to Fire Resistance}\n<grey>{+23% to Cold Resistance}\n\nLife and two resistances.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Moulded Mitts}}\n<grey>{+82 to maximum Life}\n<grey>{+23% to Lightning Resistance}\n<grey>{44% increased Armour}\n\nLife, a resistance, Armour.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Stone Greaves}}\n<grey>{20% increased Movement Speed}\n<grey>{+82 to maximum Life}\n<grey>{+23% to Cold Resistance}\n\nMovement Speed, Life, a resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{26% increased Mana Regeneration Rate}\n<grey>{+84 to maximum Life}\n<grey>{+23% to Lightning Resistance}\n<grey>{+18 to Strength}\n\nStrength is Life and, with Natural Immunity, +2 Stun Threshold per point.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+26% to Fire Resistance}\n<grey>{+82 to maximum Life}\n<grey>{+23% to Lightning Resistance}\n\nResistance ring with Life.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+26% to Cold Resistance}\n<grey>{+82 to maximum Life}\n<grey>{+23% to Fire Resistance}\n\nResistance ring with Life.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{Has 2 Charm Slots}\n<grey>{+86 to maximum Life}\n<grey>{+23% to Fire Resistance}\n<grey>{+112 to Stun Threshold}\n\nLife, a resistance, flat Stun Threshold.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Colossal Life Flask}}\n\nKeep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Colossal Mana Flask}}\n\nInsurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed.",
+   "slot_x": 1,
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Thawing Charm}}\n<grey>{Used when you become Frozen}\n\nFires by itself when you are Frozen. Freeze is the other way a blocker gets locked in place.",
+   "slot_x": 3,
+   "level_interval": [
+    32,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Rattling Sceptre}}\n<grey>{Grants Skill: Level 13 Skeletal Warrior Minion}\n<grey>{Allies in your Presence deal 69% increased Damage}\n<grey>{Allies in your Presence have 12% increased Attack Speed}\n<grey>{45% increased Mana Regeneration Rate}\n\nAny sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Ancestor Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+108 to maximum Life}\n<grey>{60% increased Armour}\n<grey>{+28% to Cold Resistance}\n\nMust be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Chieftain Cuirass}}\n<grey>{+108 to maximum Life}\n<grey>{60% increased Armour}\n<grey>{+28% to Lightning Resistance}\n\nLife, % Armour, one resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Commander Greathelm}}\n<grey>{+106 to maximum Life}\n<grey>{+28% to Fire Resistance}\n<grey>{+28% to Cold Resistance}\n\nLife and two resistances.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Detailed Mitts}}\n<grey>{+104 to maximum Life}\n<grey>{+28% to Lightning Resistance}\n<grey>{58% increased Armour}\n\nLife, a resistance, Armour.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Reefsteel Greaves}}\n<grey>{25% increased Movement Speed}\n<grey>{+104 to maximum Life}\n<grey>{+28% to Cold Resistance}\n\nMovement Speed, Life, a resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{26% increased Mana Regeneration Rate}\n<grey>{+104 to maximum Life}\n<grey>{+28% to Lightning Resistance}\n<grey>{+22 to Strength}\n\nLife, a resistance, Strength.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+26% to Fire Resistance}\n<grey>{+104 to maximum Life}\n<grey>{+28% to Lightning Resistance}\n\nResistance ring with Life.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+26% to Cold Resistance}\n<grey>{+104 to maximum Life}\n<grey>{+28% to Fire Resistance}\n\nResistance ring with Life.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 2 Charm Slots}\n<grey>{25% increased Stun Threshold}\n<grey>{+106 to maximum Life}\n<grey>{+28% to Fire Resistance}\n<grey>{+140 to Stun Threshold}\n\nThe Heavy Belt base gives 20–30% increased Stun Threshold. Use it from level 50 to the end.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Transcendent Life Flask}}\n\nKeep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too.",
+   "level_interval": [
+    46,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Transcendent Mana Flask}}\n\nInsurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed.",
+   "slot_x": 1,
+   "level_interval": [
+    46,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Rattling Sceptre}}\n<grey>{Grants Skill: Level 14 Skeletal Warrior Minion}\n<grey>{Allies in your Presence deal 72% increased Damage}\n<grey>{Allies in your Presence have 15% increased Attack Speed}\n<grey>{52% increased Mana Regeneration Rate}\n\nAny sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Defiant Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+128 to maximum Life}\n<grey>{72% increased Armour}\n<grey>{+29% to Cold Resistance}\n\nMust be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Champion Cuirass}}\n<grey>{Grants 12% of this item's Armour to Allies in your Presence}\n<grey>{+128 to maximum Life}\n<grey>{72% increased Armour}\n<grey>{+29% to Lightning Resistance}\n\nThe Champion Cuirass base shares part of its Armour with allies in your Presence, which includes the Squire.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Goliath Greathelm}}\n<grey>{+126 to maximum Life}\n<grey>{+29% to Fire Resistance}\n<grey>{+29% to Cold Resistance}\n\nLife and two resistances.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Titan Mitts}}\n<grey>{+124 to maximum Life}\n<grey>{+29% to Lightning Resistance}\n<grey>{70% increased Armour}\n\nLife, a resistance, Armour.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Monument Greaves}}\n<grey>{25% increased Movement Speed}\n<grey>{+124 to maximum Life}\n<grey>{+29% to Cold Resistance}\n\nMovement Speed, Life, a resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{27% increased Mana Regeneration Rate}\n<grey>{+124 to maximum Life}\n<grey>{+29% to Lightning Resistance}\n<grey>{+26 to Strength}\n\nLife, a resistance, Strength.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+124 to maximum Life}\n<grey>{+29% to Lightning Resistance}\n\nResistance ring with Life.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+27% to Cold Resistance}\n<grey>{+124 to maximum Life}\n<grey>{+29% to Fire Resistance}\n\nResistance ring with Life.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 2 Charm Slots}\n<grey>{25% increased Stun Threshold}\n<grey>{+126 to maximum Life}\n<grey>{+29% to Fire Resistance}\n<grey>{+180 to Stun Threshold}\n\nLife, a resistance, flat Stun Threshold.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Rattling Sceptre}}\n<grey>{Grants Skill: Level 15 Skeletal Warrior Minion}\n<grey>{Allies in your Presence deal 80% increased Damage}\n<grey>{Allies in your Presence have 15% increased Attack Speed}\n<grey>{53% increased Mana Regeneration Rate}\n\nAny sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Blacksteel Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+146 to maximum Life}\n<grey>{84% increased Armour}\n<grey>{+33% to Cold Resistance}\n\nMust be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Champion Cuirass}}\n<grey>{Grants 12% of this item's Armour to Allies in your Presence}\n<grey>{+146 to maximum Life}\n<grey>{84% increased Armour}\n<grey>{+33% to Lightning Resistance}\n\nLife, % Armour, one resistance. Keep the Champion Cuirass base until you find a Conqueror Plate.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Guardian Greathelm}}\n<grey>{+146 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{+33% to Cold Resistance}\n\nLife and two resistances.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Destroyer Mitts}}\n<grey>{+144 to maximum Life}\n<grey>{+33% to Lightning Resistance}\n<grey>{82% increased Armour}\n\nLife, a resistance, Armour.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Totemic Greaves}}\n<grey>{25% increased Movement Speed}\n<grey>{+144 to maximum Life}\n<grey>{+33% to Cold Resistance}\n\nMovement Speed, Life, a resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{27% increased Mana Regeneration Rate}\n<grey>{+144 to maximum Life}\n<grey>{+33% to Lightning Resistance}\n<grey>{+26 to Strength}\n\nLife, a resistance, Strength.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+33% to Lightning Resistance}\n\nResistance ring with Life.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+27% to Cold Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+33% to Fire Resistance}\n\nResistance ring with Life.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 2 Charm Slots}\n<grey>{25% increased Stun Threshold}\n<grey>{+146 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{+220 to Stun Threshold}\n\nLife, a resistance, flat Stun Threshold.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nKeep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too.",
+   "level_interval": [
+    61,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nInsurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed.",
+   "slot_x": 1,
+   "level_interval": [
+    61,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Rattling Sceptre}}\n<grey>{Grants Skill: Level 17 Skeletal Warrior Minion}\n<grey>{Allies in your Presence deal 95% increased Damage}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{Allies in your Presence have 15% increased Attack Speed}\n<grey>{53% increased Mana Regeneration Rate}\n\nAny sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear. \"+ to Level of all Minion Skills\" raises the Summon Squire gem, which raises the Squire's attributes.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Vaal Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+170 to maximum Life}\n<grey>{94% increased Armour}\n<grey>{+37% to Cold Resistance}\n<grey>{+230 to Stun Threshold}\n\nMust be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Conqueror Plate}}\n<grey>{Intimidate enemies when they Hit you}\n<grey>{+185 to maximum Life}\n<grey>{94% increased Armour}\n<grey>{+37% to Lightning Resistance}\n<grey>{+230 to Stun Threshold}\n\nThe Conqueror Plate base Intimidates enemies that Hit you. Everything hits your shield, so everything near you is Intimidated for the Squire. Path of Building does not count this.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Masked Greathelm}}\n<grey>{+165 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+37% to Cold Resistance}\n<grey>{+20% to Chaos Resistance}\n\nLife, two resistances, Chaos Resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Ornate Mitts}}\n<grey>{+148 to maximum Life}\n<grey>{+37% to Lightning Resistance}\n<grey>{88% increased Armour}\n<grey>{+28 to Strength}\n\nLife, a resistance, Armour, Strength.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Ornate Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{+37% to Cold Resistance}\n<grey>{+230 to Stun Threshold}\n\nMovement Speed, Life, a resistance, Stun Threshold.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{28% increased Mana Regeneration Rate}\n<grey>{+148 to maximum Life}\n<grey>{+37% to Lightning Resistance}\n<grey>{+29 to Strength}\n<grey>{+21% to Chaos Resistance}\n\nLife, a resistance, Strength, Chaos Resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+130 to maximum Life}\n<grey>{+37% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nResistance ring with Life and Chaos Resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+27% to Cold Resistance}\n<grey>{+130 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nResistance ring with Life and Chaos Resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 3 Charm Slots}\n<grey>{25% increased Stun Threshold}\n<grey>{+165 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+265 to Stun Threshold}\n<grey>{+230 to Armour}\n\nLife, a resistance, Stun Threshold, flat Armour.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Amethyst Charm}}\n<grey>{Used when you take Chaos damage from a Hit}\n\nChaos damage is the element your shield and armour handle worst. This fires by itself on a Chaos hit.",
+   "slot_x": 4,
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Rattling Sceptre}}\n<grey>{Grants Skill: Level 19 Skeletal Warrior Minion}\n<grey>{Allies in your Presence deal 108% increased Damage}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{Allies in your Presence have 15% increased Attack Speed}\n<grey>{53% increased Mana Regeneration Rate}\n<grey>{Allies in your Presence have +13% to all Elemental Resistances}\n\nAny sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear. This is the item worth crafting on: see the crafting section.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Tawhoan Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+188 to maximum Life}\n<grey>{104% increased Armour}\n<grey>{+236 to Armour}\n<grey>{+38% to Cold Resistance}\n<grey>{+280 to Stun Threshold}\n\nMust be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Conqueror Plate}}\n<grey>{Intimidate enemies when they Hit you}\n<grey>{+205 to maximum Life}\n<grey>{104% increased Armour}\n<grey>{+236 to Armour}\n<grey>{+38% to Lightning Resistance}\n<grey>{+280 to Stun Threshold}\n\nConqueror Plate has the same base Armour as the level 75 and 80 bases and keeps the Intimidate implicit.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Imperial Greathelm}}\n<grey>{+170 to maximum Life}\n<grey>{90% increased Armour}\n<grey>{+38% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n<grey>{+22% to Chaos Resistance}\n\nLife, Armour, two resistances, Chaos Resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Massive Mitts}}\n<grey>{+152 to maximum Life}\n<grey>{90% increased Armour}\n<grey>{+38% to Lightning Resistance}\n<grey>{+30 to Strength}\n<grey>{+22% to Chaos Resistance}\n\nLife, Armour, a resistance, Strength, Chaos Resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Tasalian Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+152 to maximum Life}\n<grey>{+38% to Cold Resistance}\n<grey>{+280 to Stun Threshold}\n<grey>{+22% to Chaos Resistance}\n\nMovement Speed, Life, a resistance, Stun Threshold, Chaos Resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{28% increased Mana Regeneration Rate}\n<grey>{+152 to maximum Life}\n<grey>{+38% to Lightning Resistance}\n<grey>{+31 to Strength}\n<grey>{+22% to Chaos Resistance}\n<grey>{+2 to Level of all Minion Skills}\n\nAmulets can roll \"+ to Level of all Minion Skills\" for the Squire gem.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{+134 to maximum Life}\n<grey>{+38% to Lightning Resistance}\n<grey>{+25% to Chaos Resistance}\n<grey>{+28 to Strength}\n\nResistance ring with Life, Chaos Resistance and Strength.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+28% to Cold Resistance}\n<grey>{+134 to maximum Life}\n<grey>{+38% to Fire Resistance}\n<grey>{+25% to Chaos Resistance}\n<grey>{+28 to Strength}\n\nResistance ring with Life, Chaos Resistance and Strength.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 3 Charm Slots}\n<grey>{27% increased Stun Threshold}\n<grey>{+170 to maximum Life}\n<grey>{+320 to Armour}\n<grey>{+38% to Fire Resistance}\n<grey>{+290 to Stun Threshold}\n<grey>{+31 to Strength}\n\nLife, flat Armour, a resistance, Stun Threshold, Strength.",
+   "level_interval": [
+    79,
+    100
+   ]
+  }
+ ]
+}

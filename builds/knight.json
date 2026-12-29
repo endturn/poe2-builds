@@ -1,0 +1,1233 @@
+{
+  "slug": "knight",
+  "name": "Shield and Squire",
+  "class": "Duelist",
+  "ascendancy": "Knight",
+  "default_attribute": "Strength",
+  "config": {},
+  "stages": [
+    {
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "passives": [
+        "Untouchable",
+        "Hard to Kill",
+        "Relentless",
+        "Effortless Grace",
+        "Sturdy Metal",
+        "#18629"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "skills": [
+        {
+          "gem": "Earthquake",
+          "level": 5,
+          "supports": [
+            "Brutality I",
+            "Fist of War I"
+          ],
+          "main": true
+        },
+        {
+          "gem": "Resonating Shield",
+          "level": 5,
+          "supports": [
+            "Steadfast I",
+            "Efficiency I"
+          ]
+        },
+        {
+          "gem": "Magma Barrier",
+          "level": 4
+        }
+      ],
+      "goal": "",
+      "passive_notes": "",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: MAGIC\nSlim Mace\nItem Level: 12\nAdds 5 to 9 Physical Damage\n9% increased Attack Speed",
+          "advice": "Until the Squire arrives at level 22 you kill with Rolling Slam, so you still need a real weapon. Any one-hand mace with added Physical Damage works. Replace it every few levels from vendors."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Bastion\nBraced Tower Shield\nItem Level: 13\nImplicits: 1\nGrants Skill: Raise Shield\n+24 to maximum Life\n20% increased Armour\n+9% to Fire Resistance",
+          "advice": "Start using Tower Shields now. Resonating Shield (level 14) and Magma Barrier both need one."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStorm Shell\nIron Cuirass\nItem Level: 12\n+25 to maximum Life\n20% increased Armour\n+12% to Lightning Resistance",
+          "advice": "Strength body armour only. Sturdy Metal on the tree raises Armour from this slot by 80%."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nSoldier Greathelm\nItem Level: 12\n+22 to maximum Life\n+9% to Fire Resistance",
+          "advice": "Life and one resistance. Nothing special yet."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: MAGIC\nRiveted Mitts\nItem Level: 11\n+20 to maximum Life",
+          "advice": "Life. Any Strength gloves."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: MAGIC\nIron Greaves\nItem Level: 11\n10% increased Movement Speed\n+8% to Lightning Resistance",
+          "advice": "Movement Speed is the first thing to look for on boots at every stage."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nCrimson Amulet\nItem Level: 10\nImplicits: 1\n3 Life Regeneration per second\n+22 to maximum Life",
+          "advice": "Life. The base is not important."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 10\nImplicits: 1\n+24% to Fire Resistance\n+22 to maximum Life",
+          "advice": "Resistance rings carry the campaign. Buy them from vendors."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 12\nImplicits: 1\n+23% to Cold Resistance\n+21 to maximum Life",
+          "advice": "Second resistance ring."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 10\nImplicits: 2\nHas 1 Charm Slot\n34% increased Life Recovery from Flasks\n+24 to maximum Life",
+          "advice": "Life. Put a Stone Charm in the slot when you find one."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGreater Life Flask\nItem Level: 10",
+          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGreater Mana Flask\nItem Level: 10",
+          "advice": "Rolling Slam and the shield channel both drink mana this early. Keep this flask up to date."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "passives": [
+        "Defender's Resolve",
+        "Perpetual Motion",
+        "Warlord Leader",
+        "Mass Hysteria",
+        "#17294"
+      ],
+      "ascendancy": [
+        "Esteemed Mentor"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "skills": [
+        {
+          "gem": "Resonating Shield",
+          "level": 9,
+          "supports": [
+            "Efficiency I",
+            "Steadfast I",
+            "Armour Demolisher I"
+          ],
+          "main": true
+        },
+        {
+          "granted": "Summon Squire",
+          "level": 9,
+          "supports": [
+            {
+              "gem": "Earthshatter",
+              "level": 9
+            },
+            {
+              "gem": "Infernal Cry",
+              "level": 9
+            }
+          ]
+        },
+        {
+          "gem": "Magma Barrier",
+          "level": 9
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 9
+        },
+        {
+          "gem": "War Banner",
+          "level": 4
+        },
+        {
+          "gem": "Attrition",
+          "level": 4
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 9
+        }
+      ],
+      "goal": "",
+      "passive_notes": "",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: MAGIC\nRattling Sceptre\nItem Level: 28\nImplicits: 1\nGrants Skill: Level 9 Skeletal Warrior Minion\nAllies in your Presence deal 49% increased Damage\n32% increased Mana Regeneration Rate",
+          "advice": "Swap the mace for a sceptre as soon as the Squire can kill on its own. Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Bastion\nRampart Tower Shield\nItem Level: 29\nImplicits: 1\nGrants Skill: Raise Shield\n+48 to maximum Life\n34% increased Armour\n+18% to Cold Resistance",
+          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStorm Shell\nSteel Plate\nItem Level: 28\n+50 to maximum Life\n33% increased Armour\n+18% to Lightning Resistance",
+          "advice": "Life, % Armour and a resistance. Keep the base close to your level: Sturdy Metal multiplies it."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Crest\nSpired Greathelm\nItem Level: 28\n+46 to maximum Life\n+17% to Fire Resistance\n+17% to Cold Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStone Grasp\nBolstered Mitts\nItem Level: 28\n+44 to maximum Life\n+17% to Lightning Resistance",
+          "advice": "Life and a resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nIron Stride\nTrimmed Greaves\nItem Level: 28\n15% increased Movement Speed\n+42 to maximum Life\n+18% to Cold Resistance",
+          "advice": "Movement Speed first. You walk at half speed while the shield is up, so every point counts double."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nCalm Locket\nAzure Amulet\nItem Level: 26\nImplicits: 1\n25% increased Mana Regeneration Rate\n+44 to maximum Life\n+17% to Lightning Resistance",
+          "advice": "The Azure base gives Mana Regeneration, which is what pays for the shield channel."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 26\nImplicits: 1\n+25% to Fire Resistance\n+42 to maximum Life\n+17% to Lightning Resistance",
+          "advice": "Resistance ring with Life."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 26\nImplicits: 1\n+25% to Cold Resistance\n+42 to maximum Life\n+17% to Fire Resistance",
+          "advice": "Resistance ring with Life."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHide Cinch\nPlate Belt\nItem Level: 26\nImplicits: 2\n+150 to Armour\nHas 1 Charm Slot\n+46 to maximum Life\n+17% to Fire Resistance\n+62 to Stun Threshold",
+          "advice": "Belts can roll flat Stun Threshold. Start collecting it: a Heavy Stun is what ends a hold."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGiant Life Flask\nItem Level: 24",
+          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGiant Mana Flask\nItem Level: 24",
+          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
+          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "passives": [
+        "Mass Rejuvenation",
+        "Presence Present",
+        "Titan's Determination",
+        "Natural Immunity",
+        "#44659",
+        "#36629"
+      ],
+      "ascendancy": [
+        "Righteous Bastion"
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of Stone"
+        }
+      ],
+      "skills": [
+        {
+          "gem": "Resonating Shield",
+          "level": 11,
+          "supports": [
+            "Deadly Resolve",
+            "Efficiency II",
+            "Steadfast II"
+          ],
+          "main": true
+        },
+        {
+          "granted": "Summon Squire",
+          "level": 11,
+          "supports": [
+            {
+              "gem": "Earthshatter",
+              "level": 11
+            },
+            {
+              "gem": "Infernal Cry",
+              "level": 11
+            },
+            {
+              "gem": "Sunder",
+              "level": 11
+            }
+          ]
+        },
+        {
+          "gem": "Magma Barrier",
+          "level": 11
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 11
+        },
+        {
+          "gem": "War Banner",
+          "level": 4
+        },
+        {
+          "gem": "Attrition",
+          "level": 4
+        },
+        {
+          "gem": "Overwhelming Presence",
+          "level": 11
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 12
+        }
+      ],
+      "goal": "",
+      "passive_notes": "",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 42\nImplicits: 1\nGrants Skill: Level 12 Skeletal Warrior Minion\nAllies in your Presence deal 59% increased Damage\nAllies in your Presence have 12% increased Attack Speed\n43% increased Mana Regeneration Rate",
+          "advice": "Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear. The suffix \"Allies in your Presence have % increased Attack Speed\" is the second one to want."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Bastion\nStone Tower Shield\nItem Level: 42\nImplicits: 1\nGrants Skill: Raise Shield\n+84 to maximum Life\n48% increased Armour\n+23% to Cold Resistance",
+          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStorm Shell\nVaal Cuirass\nItem Level: 42\n+86 to maximum Life\n48% increased Armour\n+23% to Lightning Resistance",
+          "advice": "Life, % Armour, one resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Crest\nWarrior Greathelm\nItem Level: 42\n+84 to maximum Life\n+23% to Fire Resistance\n+23% to Cold Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStone Grasp\nMoulded Mitts\nItem Level: 42\n+82 to maximum Life\n+23% to Lightning Resistance\n44% increased Armour",
+          "advice": "Life, a resistance, Armour."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nIron Stride\nStone Greaves\nItem Level: 42\n20% increased Movement Speed\n+82 to maximum Life\n+23% to Cold Resistance",
+          "advice": "Movement Speed, Life, a resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nCalm Locket\nAzure Amulet\nItem Level: 40\nImplicits: 1\n26% increased Mana Regeneration Rate\n+84 to maximum Life\n+23% to Lightning Resistance\n+18 to Strength",
+          "advice": "Strength is Life and, with Natural Immunity, +2 Stun Threshold per point."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 40\nImplicits: 1\n+26% to Fire Resistance\n+82 to maximum Life\n+23% to Lightning Resistance",
+          "advice": "Resistance ring with Life."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 40\nImplicits: 1\n+26% to Cold Resistance\n+82 to maximum Life\n+23% to Fire Resistance",
+          "advice": "Resistance ring with Life."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHide Cinch\nPlate Belt\nItem Level: 40\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+86 to maximum Life\n+23% to Fire Resistance\n+112 to Stun Threshold",
+          "advice": "Life, a resistance, flat Stun Threshold."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nColossal Life Flask\nItem Level: 40",
+          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nColossal Mana Flask\nItem Level: 40",
+          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
+          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nThawing Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Frozen",
+          "advice": "Fires by itself when you are Frozen. Freeze is the other way a blocker gets locked in place."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "passives": [
+        "Polished Iron",
+        "Cruel Methods",
+        "#37612",
+        "#13279",
+        "#61657",
+        "#17750"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Fire Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Lightning Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Cold Tattoo of Tasalio"
+        },
+        {
+          "node": "Goddess of Justice",
+          "choice": "Goddess of Justice"
+        },
+        {
+          "node": "Karui Lesson",
+          "choice": "Rakiata's Lesson"
+        }
+      ],
+      "skills": [
+        {
+          "gem": "Resonating Shield",
+          "level": 13,
+          "supports": [
+            "Deadly Resolve",
+            "Efficiency II",
+            "Steadfast II",
+            "Armour Demolisher II"
+          ],
+          "main": true
+        },
+        {
+          "granted": "Summon Squire",
+          "level": 13,
+          "supports": [
+            {
+              "gem": "Earthshatter",
+              "level": 13
+            },
+            {
+              "gem": "Infernal Cry",
+              "level": 13
+            },
+            {
+              "gem": "Sunder",
+              "level": 13
+            }
+          ]
+        },
+        {
+          "gem": "Magma Barrier",
+          "level": 13
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 13
+        },
+        {
+          "gem": "War Banner",
+          "level": 4
+        },
+        {
+          "gem": "Attrition",
+          "level": 4
+        },
+        {
+          "gem": "Overwhelming Presence",
+          "level": 13
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 13
+        }
+      ],
+      "goal": "",
+      "passive_notes": "",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 50\nImplicits: 1\nGrants Skill: Level 13 Skeletal Warrior Minion\nAllies in your Presence deal 69% increased Damage\nAllies in your Presence have 12% increased Attack Speed\n45% increased Mana Regeneration Rate",
+          "advice": "Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Bastion\nAncestor Tower Shield\nItem Level: 51\nImplicits: 1\nGrants Skill: Raise Shield\n+108 to maximum Life\n60% increased Armour\n+28% to Cold Resistance",
+          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStorm Shell\nChieftain Cuirass\nItem Level: 51\n+108 to maximum Life\n60% increased Armour\n+28% to Lightning Resistance",
+          "advice": "Life, % Armour, one resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Crest\nCommander Greathelm\nItem Level: 50\n+106 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStone Grasp\nDetailed Mitts\nItem Level: 50\n+104 to maximum Life\n+28% to Lightning Resistance\n58% increased Armour",
+          "advice": "Life, a resistance, Armour."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nIron Stride\nReefsteel Greaves\nItem Level: 50\n25% increased Movement Speed\n+104 to maximum Life\n+28% to Cold Resistance",
+          "advice": "Movement Speed, Life, a resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nCalm Locket\nAzure Amulet\nItem Level: 48\nImplicits: 1\n26% increased Mana Regeneration Rate\n+104 to maximum Life\n+28% to Lightning Resistance\n+22 to Strength",
+          "advice": "Life, a resistance, Strength."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 48\nImplicits: 1\n+26% to Fire Resistance\n+104 to maximum Life\n+28% to Lightning Resistance",
+          "advice": "Resistance ring with Life."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 48\nImplicits: 1\n+26% to Cold Resistance\n+104 to maximum Life\n+28% to Fire Resistance",
+          "advice": "Resistance ring with Life."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHide Cinch\nHeavy Belt\nItem Level: 50\nImplicits: 2\nHas 2 Charm Slots\n25% increased Stun Threshold\n+106 to maximum Life\n+28% to Fire Resistance\n+140 to Stun Threshold",
+          "advice": "The Heavy Belt base gives 20–30% increased Stun Threshold. Use it from level 50 to the end."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nTranscendent Life Flask\nItem Level: 50",
+          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nTranscendent Mana Flask\nItem Level: 50",
+          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
+          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nThawing Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Frozen",
+          "advice": "Fires by itself when you are Frozen. Freeze is the other way a blocker gets locked in place."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "passives": [
+        "Knight of Tarcus",
+        "Knight of Izaro",
+        "Hefty Unit",
+        "Beef"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "skills": [
+        {
+          "gem": "Resonating Shield",
+          "level": 14,
+          "supports": [
+            "Deadly Resolve",
+            "Efficiency II",
+            "Steadfast II",
+            "Armour Demolisher II"
+          ],
+          "main": true
+        },
+        {
+          "granted": "Summon Squire",
+          "level": 14,
+          "supports": [
+            {
+              "gem": "Earthshatter",
+              "level": 14
+            },
+            {
+              "gem": "Infernal Cry",
+              "level": 14
+            },
+            {
+              "gem": "Sunder",
+              "level": 14
+            }
+          ]
+        },
+        {
+          "gem": "Magma Barrier",
+          "level": 14
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 14
+        },
+        {
+          "gem": "War Banner",
+          "level": 4
+        },
+        {
+          "gem": "Attrition",
+          "level": 4
+        },
+        {
+          "gem": "Overwhelming Presence",
+          "level": 14
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 14
+        }
+      ],
+      "goal": "",
+      "passive_notes": "",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 58\nImplicits: 1\nGrants Skill: Level 14 Skeletal Warrior Minion\nAllies in your Presence deal 72% increased Damage\nAllies in your Presence have 15% increased Attack Speed\n52% increased Mana Regeneration Rate",
+          "advice": "Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Bastion\nDefiant Tower Shield\nItem Level: 58\nImplicits: 1\nGrants Skill: Raise Shield\n+128 to maximum Life\n72% increased Armour\n+29% to Cold Resistance",
+          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStorm Shell\nChampion Cuirass\nItem Level: 58\nImplicits: 1\nGrants 12% of this item's Armour to Allies in your Presence\n+128 to maximum Life\n72% increased Armour\n+29% to Lightning Resistance",
+          "advice": "The Champion Cuirass base shares part of its Armour with allies in your Presence, which includes the Squire."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Crest\nGoliath Greathelm\nItem Level: 58\n+126 to maximum Life\n+29% to Fire Resistance\n+29% to Cold Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStone Grasp\nTitan Mitts\nItem Level: 57\n+124 to maximum Life\n+29% to Lightning Resistance\n70% increased Armour",
+          "advice": "Life, a resistance, Armour."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nIron Stride\nMonument Greaves\nItem Level: 57\n25% increased Movement Speed\n+124 to maximum Life\n+29% to Cold Resistance",
+          "advice": "Movement Speed, Life, a resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nCalm Locket\nAzure Amulet\nItem Level: 57\nImplicits: 1\n27% increased Mana Regeneration Rate\n+124 to maximum Life\n+29% to Lightning Resistance\n+26 to Strength",
+          "advice": "Life, a resistance, Strength."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 57\nImplicits: 1\n+27% to Fire Resistance\n+124 to maximum Life\n+29% to Lightning Resistance",
+          "advice": "Resistance ring with Life."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 57\nImplicits: 1\n+27% to Cold Resistance\n+124 to maximum Life\n+29% to Fire Resistance",
+          "advice": "Resistance ring with Life."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHide Cinch\nHeavy Belt\nItem Level: 57\nImplicits: 2\nHas 2 Charm Slots\n25% increased Stun Threshold\n+126 to maximum Life\n+29% to Fire Resistance\n+180 to Stun Threshold",
+          "advice": "Life, a resistance, flat Stun Threshold."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nTranscendent Life Flask\nItem Level: 57",
+          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nTranscendent Mana Flask\nItem Level: 57",
+          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
+          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nThawing Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Frozen",
+          "advice": "Fires by itself when you are Frozen. Freeze is the other way a blocker gets locked in place."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "passives": [
+        "Redblade Discipline",
+        "Brinerot Ferocity",
+        "#43431"
+      ],
+      "ascendancy": [
+        {
+          "node": "Bannerlord",
+          "choice": "Bannerlord of the Ezomyte"
+        }
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "gem": "Resonating Shield",
+          "level": 15,
+          "supports": [
+            "Deadly Resolve",
+            "Efficiency II",
+            "Steadfast II",
+            "Armour Demolisher II"
+          ],
+          "main": true
+        },
+        {
+          "granted": "Summon Squire",
+          "level": 15,
+          "supports": [
+            {
+              "gem": "Earthshatter",
+              "level": 15
+            },
+            {
+              "gem": "Infernal Cry",
+              "level": 15
+            },
+            {
+              "gem": "Sunder",
+              "level": 15
+            },
+            "Feeding Frenzy II"
+          ]
+        },
+        {
+          "gem": "Magma Barrier",
+          "level": 15
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 15
+        },
+        {
+          "gem": "War Banner",
+          "level": 4
+        },
+        {
+          "gem": "Attrition",
+          "level": 4
+        },
+        {
+          "gem": "Overwhelming Presence",
+          "level": 15
+        },
+        {
+          "granted": "Ezomyte Standard",
+          "level": 15,
+          "supports": [
+            {
+              "gem": "Enfeeble",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 15
+        }
+      ],
+      "goal": "",
+      "passive_notes": "",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 63\nImplicits: 1\nGrants Skill: Level 15 Skeletal Warrior Minion\nAllies in your Presence deal 80% increased Damage\nAllies in your Presence have 15% increased Attack Speed\n53% increased Mana Regeneration Rate",
+          "advice": "Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Bastion\nBlacksteel Tower Shield\nItem Level: 63\nImplicits: 1\nGrants Skill: Raise Shield\n+146 to maximum Life\n84% increased Armour\n+33% to Cold Resistance",
+          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStorm Shell\nChampion Cuirass\nItem Level: 63\nImplicits: 1\nGrants 12% of this item's Armour to Allies in your Presence\n+146 to maximum Life\n84% increased Armour\n+33% to Lightning Resistance",
+          "advice": "Life, % Armour, one resistance. Keep the Champion Cuirass base until you find a Conqueror Plate."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Crest\nGuardian Greathelm\nItem Level: 63\n+146 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStone Grasp\nDestroyer Mitts\nItem Level: 63\n+144 to maximum Life\n+33% to Lightning Resistance\n82% increased Armour",
+          "advice": "Life, a resistance, Armour."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nIron Stride\nTotemic Greaves\nItem Level: 63\n25% increased Movement Speed\n+144 to maximum Life\n+33% to Cold Resistance",
+          "advice": "Movement Speed, Life, a resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nCalm Locket\nAzure Amulet\nItem Level: 63\nImplicits: 1\n27% increased Mana Regeneration Rate\n+144 to maximum Life\n+33% to Lightning Resistance\n+26 to Strength",
+          "advice": "Life, a resistance, Strength."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 63\nImplicits: 1\n+27% to Fire Resistance\n+128 to maximum Life\n+33% to Lightning Resistance",
+          "advice": "Resistance ring with Life."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 63\nImplicits: 1\n+27% to Cold Resistance\n+128 to maximum Life\n+33% to Fire Resistance",
+          "advice": "Resistance ring with Life."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHide Cinch\nHeavy Belt\nItem Level: 63\nImplicits: 2\nHas 2 Charm Slots\n25% increased Stun Threshold\n+146 to maximum Life\n+33% to Fire Resistance\n+220 to Stun Threshold",
+          "advice": "Life, a resistance, flat Stun Threshold."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask\nItem Level: 63",
+          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask\nItem Level: 63",
+          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
+          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nThawing Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Frozen",
+          "advice": "Fires by itself when you are Frozen. Freeze is the other way a blocker gets locked in place."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "passives": [
+        "#11753",
+        "Emergency Aid",
+        "Sturdy Ally",
+        "Captivating Companionship"
+      ],
+      "ascendancy": [
+        "#30474",
+        {
+          "node": "Lead the Crusade",
+          "choice": "Crusade of Faith"
+        }
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "gem": "Resonating Shield",
+          "level": 18,
+          "supports": [
+            "Deadly Resolve",
+            "Efficiency II",
+            "Steadfast II",
+            "Armour Demolisher II"
+          ],
+          "main": true
+        },
+        {
+          "granted": "Summon Squire",
+          "level": 18,
+          "supports": [
+            {
+              "gem": "Earthshatter",
+              "level": 18
+            },
+            {
+              "gem": "Infernal Cry",
+              "level": 18
+            },
+            {
+              "gem": "Sunder",
+              "level": 18
+            },
+            "Feeding Frenzy II"
+          ]
+        },
+        {
+          "gem": "Magma Barrier",
+          "level": 18
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 18
+        },
+        {
+          "gem": "War Banner",
+          "level": 4
+        },
+        {
+          "gem": "Attrition",
+          "level": 4
+        },
+        {
+          "gem": "Overwhelming Presence",
+          "level": 18
+        },
+        {
+          "granted": "Ezomyte Standard",
+          "level": 18,
+          "supports": [
+            {
+              "gem": "Enfeeble",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 17
+        }
+      ],
+      "goal": "",
+      "passive_notes": "",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 74\nImplicits: 1\nGrants Skill: Level 17 Skeletal Warrior Minion\nAllies in your Presence deal 95% increased Damage\n+3 to Level of all Minion Skills\nAllies in your Presence have 15% increased Attack Speed\n53% increased Mana Regeneration Rate",
+          "advice": "Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear. \"+ to Level of all Minion Skills\" raises the Summon Squire gem, which raises the Squire's attributes."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Bastion\nVaal Tower Shield\nItem Level: 76\nImplicits: 1\nGrants Skill: Raise Shield\n+170 to maximum Life\n94% increased Armour\n+37% to Cold Resistance\n+230 to Stun Threshold",
+          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStorm Shell\nConqueror Plate\nItem Level: 74\nImplicits: 1\nIntimidate enemies when they Hit you\n+185 to maximum Life\n94% increased Armour\n+37% to Lightning Resistance\n+230 to Stun Threshold",
+          "advice": "The Conqueror Plate base Intimidates enemies that Hit you. Everything hits your shield, so everything near you is Intimidated for the Squire. Path of Building does not count this."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Crest\nMasked Greathelm\nItem Level: 74\n+165 to maximum Life\n+37% to Fire Resistance\n+37% to Cold Resistance\n+20% to Chaos Resistance",
+          "advice": "Life, two resistances, Chaos Resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStone Grasp\nOrnate Mitts\nItem Level: 74\n+148 to maximum Life\n+37% to Lightning Resistance\n88% increased Armour\n+28 to Strength",
+          "advice": "Life, a resistance, Armour, Strength."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nIron Stride\nOrnate Greaves\nItem Level: 74\n30% increased Movement Speed\n+148 to maximum Life\n+37% to Cold Resistance\n+230 to Stun Threshold",
+          "advice": "Movement Speed, Life, a resistance, Stun Threshold."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nCalm Locket\nAzure Amulet\nItem Level: 74\nImplicits: 1\n28% increased Mana Regeneration Rate\n+148 to maximum Life\n+37% to Lightning Resistance\n+29 to Strength\n+21% to Chaos Resistance",
+          "advice": "Life, a resistance, Strength, Chaos Resistance."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 74\nImplicits: 1\n+27% to Fire Resistance\n+130 to maximum Life\n+37% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "Resistance ring with Life and Chaos Resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 74\nImplicits: 1\n+27% to Cold Resistance\n+130 to maximum Life\n+37% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Resistance ring with Life and Chaos Resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHide Cinch\nHeavy Belt\nItem Level: 74\nImplicits: 2\nHas 3 Charm Slots\n25% increased Stun Threshold\n+165 to maximum Life\n+37% to Fire Resistance\n+265 to Stun Threshold\n+230 to Armour",
+          "advice": "Life, a resistance, Stun Threshold, flat Armour."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask\nItem Level: 74",
+          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask\nItem Level: 74",
+          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
+          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nThawing Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Frozen",
+          "advice": "Fires by itself when you are Frozen. Freeze is the other way a blocker gets locked in place."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nAmethyst Charm\nItem Level: 45\nImplicits: 1\nUsed when you take Chaos damage from a Hit",
+          "advice": "Chaos damage is the element your shield and armour handle worst. This fires by itself on a Chaos hit."
+        },
+        {
+          "slot": "Jewel 11753",
+          "item": "Rarity: RARE\nOath Shard\nEmerald\nItem Level: 74\nCompanions deal 15% increased Damage\nCompanions have 15% increased maximum Life\n20% increased Stun Threshold if you haven't been Stunned Recently",
+          "advice": "Emerald jewels roll the Companion mods. \"Companions deal % increased Damage\" is the one that matters."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "passives": [
+        "Mutewind Agility",
+        "Path of the Renegade",
+        "Spiked Shield",
+        "#18519",
+        "#28142",
+        "#44684"
+      ],
+      "ascendancy": [],
+      "quest": [],
+      "skills": [
+        {
+          "gem": "Resonating Shield",
+          "level": 20,
+          "supports": [
+            "Deadly Resolve",
+            "Efficiency II",
+            "Steadfast II",
+            "Armour Demolisher II",
+            "Culling Strike II"
+          ],
+          "main": true
+        },
+        {
+          "granted": "Summon Squire",
+          "level": 20,
+          "supports": [
+            {
+              "gem": "Earthshatter",
+              "level": 20
+            },
+            {
+              "gem": "Infernal Cry",
+              "level": 20
+            },
+            {
+              "gem": "Sunder",
+              "level": 20
+            },
+            "Feeding Frenzy II",
+            "Hulking Minions"
+          ]
+        },
+        {
+          "gem": "Magma Barrier",
+          "level": 20
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 20
+        },
+        {
+          "gem": "War Banner",
+          "level": 4
+        },
+        {
+          "gem": "Attrition",
+          "level": 4
+        },
+        {
+          "gem": "Overwhelming Presence",
+          "level": 20
+        },
+        {
+          "granted": "Ezomyte Standard",
+          "level": 20,
+          "supports": [
+            {
+              "gem": "Enfeeble",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 19
+        }
+      ],
+      "goal": "",
+      "passive_notes": "",
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 82\nImplicits: 1\nGrants Skill: Level 19 Skeletal Warrior Minion\nAllies in your Presence deal 108% increased Damage\n+3 to Level of all Minion Skills\nAllies in your Presence have 15% increased Attack Speed\n53% increased Mana Regeneration Rate\nAllies in your Presence have +13% to all Elemental Resistances",
+          "advice": "Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear. This is the item worth crafting on: see the crafting section."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Bastion\nTawhoan Tower Shield\nItem Level: 82\nImplicits: 1\nGrants Skill: Raise Shield\n+188 to maximum Life\n104% increased Armour\n+236 to Armour\n+38% to Cold Resistance\n+280 to Stun Threshold",
+          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nStorm Shell\nConqueror Plate\nItem Level: 82\nImplicits: 1\nIntimidate enemies when they Hit you\n+205 to maximum Life\n104% increased Armour\n+236 to Armour\n+38% to Lightning Resistance\n+280 to Stun Threshold",
+          "advice": "Conqueror Plate has the same base Armour as the level 75 and 80 bases and keeps the Intimidate implicit."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nGrim Crest\nImperial Greathelm\nItem Level: 82\n+170 to maximum Life\n90% increased Armour\n+38% to Fire Resistance\n+38% to Cold Resistance\n+22% to Chaos Resistance",
+          "advice": "Life, Armour, two resistances, Chaos Resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nStone Grasp\nMassive Mitts\nItem Level: 82\n+152 to maximum Life\n90% increased Armour\n+38% to Lightning Resistance\n+30 to Strength\n+22% to Chaos Resistance",
+          "advice": "Life, Armour, a resistance, Strength, Chaos Resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nIron Stride\nTasalian Greaves\nItem Level: 82\n30% increased Movement Speed\n+152 to maximum Life\n+38% to Cold Resistance\n+280 to Stun Threshold\n+22% to Chaos Resistance",
+          "advice": "Movement Speed, Life, a resistance, Stun Threshold, Chaos Resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nCalm Locket\nAzure Amulet\nItem Level: 82\nImplicits: 1\n28% increased Mana Regeneration Rate\n+152 to maximum Life\n+38% to Lightning Resistance\n+31 to Strength\n+22% to Chaos Resistance\n+2 to Level of all Minion Skills",
+          "advice": "Amulets can roll \"+ to Level of all Minion Skills\" for the Squire gem."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 82\nImplicits: 1\n+28% to Fire Resistance\n+134 to maximum Life\n+38% to Lightning Resistance\n+25% to Chaos Resistance\n+28 to Strength",
+          "advice": "Resistance ring with Life, Chaos Resistance and Strength."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+28% to Cold Resistance\n+134 to maximum Life\n+38% to Fire Resistance\n+25% to Chaos Resistance\n+28 to Strength",
+          "advice": "Resistance ring with Life, Chaos Resistance and Strength."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHide Cinch\nHeavy Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slots\n27% increased Stun Threshold\n+170 to maximum Life\n+320 to Armour\n+38% to Fire Resistance\n+290 to Stun Threshold\n+31 to Strength",
+          "advice": "Life, flat Armour, a resistance, Stun Threshold, Strength."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask\nItem Level: 82",
+          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask\nItem Level: 82",
+          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
+          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nThawing Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Frozen",
+          "advice": "Fires by itself when you are Frozen. Freeze is the other way a blocker gets locked in place."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nAmethyst Charm\nItem Level: 45\nImplicits: 1\nUsed when you take Chaos damage from a Hit",
+          "advice": "Chaos damage is the element your shield and armour handle worst. This fires by itself on a Chaos hit."
+        },
+        {
+          "slot": "Jewel 11753",
+          "item": "Rarity: RARE\nOath Shard\nEmerald\nItem Level: 82\nCompanions deal 16% increased Damage\nCompanions have 16% increased maximum Life\n22% increased Stun Threshold if you haven't been Stunned Recently\n11% increased Life Recovery from Flasks",
+          "advice": "Emerald jewels roll the Companion mods. \"Companions deal % increased Damage\" is the one that matters."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    }
+  ]
+}

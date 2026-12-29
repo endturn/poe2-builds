@@ -1,0 +1,30 @@
+{
+  "slug": "sample", "name": "Sample Lich", "class": "Witch", "ascendancy": "Lich", "default_attribute": "Intelligence",
+  "stages": [
+    { "id": "act1", "label": "Act 1", "level": 15,
+      "passives": ["Raw Destruction", "Pure Energy", "#17973"],
+      "quest": ["Gembloom Skull", "Head of the Winter Wolf", "Candlemass' Essence"],
+      "skills": [
+        { "gem": "Contagion", "level": 5, "supports": ["Unleash"], "main": true },
+        { "granted": "Skeletal Warrior", "level": 5, "supports": ["Brutality I"] }
+      ],
+      "gear": [
+        { "slot": "Weapon 1", "item": "Rarity: RARE\nGrim Bane\nRattling Sceptre\nItem Level: 12\nImplicits: 1\nGrants Skill: Level 5 Skeletal Warrior Minion\n+12 to Intelligence\n+10% to Fire Resistance", "advice": "Any sceptre: it gives 100 Spirit" },
+        { "slot": "Body Armour", "item": "Rarity: MAGIC\nFeathered Robe\n+25 to maximum Life" }
+      ]
+    },
+    { "id": "act3", "label": "Act 3", "level": 45,
+      "passives": ["Zone of Control", "Dampening Shield", "Whispers of Doom"],
+      "ascendancy": ["Rupture the Soul", "Incessant Cacophony"],
+      "quest": ["Sisters of Garukhan", "Gemrot Skull", {"node": "Venom Draught", "choice": "Venom Draught of the Veil"}, {"node": "Clan Relics", "choice": "Kabala Clan Relic"}],
+      "skills": [
+        { "gem": "Blasphemy", "level": 9, "supports": [{"gem": "Despair", "level": 9}], "label": "Curse aura" },
+        { "gem": "Ravenous Swarm", "level": 9, "main": true },
+        { "gem": "Withering Presence", "level": 9 }
+      ],
+      "gear": [
+        { "slot": "Weapon 1", "item": "Rarity: RARE\nGrim Bane\nRattling Sceptre\nItem Level: 40\n+25 to Intelligence\n+30% to Fire Resistance\n+30% to Cold Resistance" }
+      ]
+    }
+  ]
+}

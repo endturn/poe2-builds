@@ -1,0 +1,211 @@
+{
+  "slug": "smith-of-kitava",
+  "name": "Living Forge",
+  "class": "Warrior",
+  "ascendancy": "Smith of Kitava",
+  "default_attribute": "Strength",
+  "tagline": "TODO",
+  "buttons": {
+    "maps": "1",
+    "bosses": "1",
+    "maps_detail": "TODO",
+    "bosses_detail": "TODO"
+  },
+  "summary": [
+    "TODO"
+  ],
+  "how_it_works": [],
+  "strengths": [],
+  "weaknesses": [],
+  "originality": "TODO",
+  "evidence": "TODO",
+  "verify_in_game": [],
+  "guild_handoffs": [],
+  "crafting": [],
+  "endgame": {
+    "atlas": "TODO",
+    "upgrades": [],
+    "pinnacle": "TODO"
+  },
+  "config": {},
+  "stages": [
+    {
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "goal": "TODO",
+      "passives": [
+        "Brutal",
+        "Singular Purpose",
+        "#1913"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "passive_notes": "TODO",
+      "skills": [
+        {
+          "gem": "Rolling Slam",
+          "level": 5,
+          "supports": [
+            "Fist of War I",
+            "Brutality I"
+          ],
+          "main": true
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 4
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: MAGIC\nForgehammer\nItem Level: 12\n50% increased Physical Damage"
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "goal": "TODO",
+      "passives": [
+        "Relentless",
+        "Burning Strikes",
+        "Beef",
+        "Unwavering Stance"
+      ],
+      "ascendancy": [
+        "Living Weapon"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "passive_notes": "TODO",
+      "skills": [
+        {
+          "gem": "Cyclone",
+          "level": 9,
+          "supports": [
+            "Rage I",
+            "Momentum",
+            "Fire Attunement"
+          ],
+          "main": true
+        },
+        {
+          "granted": "Manifest Weapon",
+          "level": 9,
+          "supports": [
+            "Brutality I",
+            "Rapid Attacks I"
+          ]
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 9
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nForge Edge\nArced Blade\nItem Level: 30\n60% increased Physical Damage\nAdds 6 to 12 Physical Damage\nLeeches 5% of Physical Damage as Mana"
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {
+        "multiplierRage": 30,
+        "momentumDamage": true
+      }
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "goal": "TODO",
+      "passives": [
+        "Brute Strength",
+        "Blazing Arms"
+      ],
+      "ascendancy": [
+        "Heat of the Forge"
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of the Veil"
+        }
+      ],
+      "passive_notes": "TODO",
+      "skills": [
+        {
+          "gem": "Cyclone",
+          "level": 11,
+          "supports": [
+            "Rage II",
+            "Momentum",
+            "Fire Attunement"
+          ],
+          "main": true
+        },
+        {
+          "granted": "Manifest Weapon",
+          "level": 11,
+          "supports": [
+            "Brutality II",
+            "Rapid Attacks I",
+            "Heavy Swing"
+          ]
+        },
+        {
+          "granted": "Fire Spell on Hit",
+          "level": 11,
+          "supports": [
+            {
+              "gem": "Flame Wall",
+              "level": 3
+            },
+            "Boundless Energy I",
+            "Fire Exposure"
+          ]
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 11
+        },
+        {
+          "gem": "Time of Need",
+          "level": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nForge Edge\nArming Longsword\nItem Level: 45\n90% increased Physical Damage\nAdds 10 to 18 Physical Damage\nLeeches 6% of Physical Damage as Mana"
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {
+        "multiplierRage": 30,
+        "momentumDamage": true,
+        "conditionEnemyIgnited": true,
+        "conditionEnemyFireExposure": true
+      }
+    }
+  ]
+}

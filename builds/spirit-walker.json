@@ -1,0 +1,985 @@
+{
+  "slug": "spirit-walker",
+  "name": "Beast Pack",
+  "class": "Huntress",
+  "ascendancy": "Spirit Walker",
+  "default_attribute": "Dexterity",
+  "config": {},
+  "stages": [
+    {
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "passives": [
+        "Primal Instinct",
+        "Catalysis",
+        "Escape Velocity",
+        "#54984",
+        "#34702"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "skills": [
+        {
+          "gem": "Lightning Spear",
+          "level": 5,
+          "supports": [
+            "Lightning Attunement",
+            "Rapid Attacks I"
+          ],
+          "main": true,
+          "note": "Held. Your only button until level 22. Throw it at the nearest pack."
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "level": 4,
+          "supports": [],
+          "note": "Automatic. Costs the 30 Spirit from the Gembloom Skull. Swarms attack anything within 4 metres."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nStorm Fang\nHunting Spear\nItem Level: 13\nImplicits: 1\nGrants Skill: Spear Throw\n58% increased Physical Damage\nAdds 1 to 15 Lightning Damage",
+          "advice": "Any spear. Buy a new one from the vendor every few levels: Lightning Spear uses its damage. Flat lightning or physical damage is best."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: MAGIC\nPlated Buckler\nItem Level: 12\nImplicits: 1\nGrants Skill: Parry\n+24 to maximum Life",
+          "advice": "Any buckler or shield. Life on it is a bonus."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nShabby Hood\nItem Level: 10\n+22 to maximum Life",
+          "advice": "Any helmet with life."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nHunt Hide\nPathfinder Coat\nItem Level: 13\n+25 to maximum Life\n+13% to Cold Resistance",
+          "advice": "Evasion body armour with life. Cold resistance helps against Count Geonor at the end of the act."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: MAGIC\nSuede Bracers\nItem Level: 9\n+21 to maximum Life",
+          "advice": "Any gloves with life."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: MAGIC\nLaced Boots\nItem Level: 12\n10% increased Movement Speed\n+20 to maximum Life",
+          "advice": "Movement speed first. Check the vendor after every level; a Transmutation and Augmentation on white boots also works."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 10\nImplicits: 1\n+12 to Intelligence\n+20 to maximum Life",
+          "advice": "A Lapis Amulet covers the Intelligence that Ravenous Swarm needs."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 13\nImplicits: 1\n+25% to Cold Resistance\n+22 to maximum Life",
+          "advice": "Sapphire Ring for Count Geonor."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 10\nImplicits: 1\n+24% to Fire Resistance\n+21 to maximum Life",
+          "advice": "Any ring with life or a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 10\n+24 to maximum Life",
+          "advice": "Any belt with life."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGreater Life Flask\nItem Level: 10",
+          "advice": "Upgrade the flask base whenever a higher one drops."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGreater Mana Flask\nItem Level: 10",
+          "advice": "Lightning Spear drinks mana in Act 1."
+        }
+      ]
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "passives": [
+        "Bond of the Cat",
+        "Nurturing Guardian",
+        "Unspoken Bond",
+        "Trusted Kinship",
+        "Bond of the Owl",
+        "Bond of the Mamba",
+        "#24287"
+      ],
+      "ascendancy": [
+        "Wild Protector"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "skills": [
+        {
+          "granted": "Wild Protector",
+          "level": 9,
+          "supports": [
+            "Rapid Attacks I",
+            "Elemental Army"
+          ],
+          "note": "Automatic, from level 22. Costs no Spirit and does not use a Companion slot. Its roar taunts."
+        },
+        {
+          "gem": "Companion: Drudge Osseodon",
+          "level": 9,
+          "supports": [
+            "Rapid Attacks I",
+            "Elemental Army"
+          ],
+          "note": "Automatic. Tame a Rare one in The Bone Pits at level 22. Reserves 47.4% of your Spirit.",
+          "main": true,
+          "label": "Tamed beast (fallback)"
+        },
+        {
+          "gem": "Lightning Spear",
+          "level": 9,
+          "supports": [
+            "Lightning Attunement",
+            "Rapid Attacks I"
+          ],
+          "note": "Optional. Hold it on bosses while the pack is small."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nStorm Fang\nForked Spear\nItem Level: 28\nImplicits: 1\nGrants Skill: Spear Throw\n72% increased Physical Damage\nAdds 8 to 15 Fire Damage\nAdds 1 to 24 Lightning Damage",
+          "advice": "Still a spear, for Lightning Spear on bosses. From level 22 the bear and the beast do most of the work, so do not spend currency here."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nHunt Ward\nRidged Buckler\nItem Level: 26\nImplicits: 1\nGrants Skill: Parry\n+46 to maximum Life\n+18% to Lightning Resistance",
+          "advice": "Life and a resistance. You drop the off-hand in Act 3."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nPack Crown\nLace Hood\nItem Level: 28\n+47 to maximum Life\n+18% to Fire Resistance\n+1 to Level of all Minion Skills",
+          "advice": "Helmets and amulets can roll +1 to Level of all Minion Skills from item level 5. It raises the bear and every beast. Check every vendor helmet."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nHunt Hide\nRhoahide Coat\nItem Level: 28\n+50 to maximum Life\n+18% to Cold Resistance\n+18% to Fire Resistance",
+          "advice": "Life and two resistances. A Spirit modifier here is a bonus, not needed yet."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nPack Grip\nBound Bracers\nItem Level: 26\n+44 to maximum Life\n+17% to Lightning Resistance",
+          "advice": "Life and a resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nTrail Step\nStudded Boots\nItem Level: 30\n15% increased Movement Speed\n+42 to maximum Life\n+17% to Cold Resistance",
+          "advice": "15% movement speed is available from item level 16. You only walk, so boots are your best upgrade."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 31\nImplicits: 1\n+12 to Spirit\n+44 to maximum Life\n+17% to Fire Resistance",
+          "advice": "Solar Amulets drop from level 30 and add 10–15 Spirit. Until then keep the Lapis Amulet."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n+42 to maximum Life\n+17% to Lightning Resistance",
+          "advice": "Ruby Ring: fire resistance for Rudja and the Act 2 fire areas."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+41 to maximum Life\n+17% to Cold Resistance",
+          "advice": "Topaz Ring for Jamanra's lightning."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 28\nImplicits: 1\n25% increased Flask Charges gained\n+48 to maximum Life\n+18% to Lightning Resistance",
+          "advice": "Wide Belt: more flask charges. Your life flask also heals the pack once Nurturing Guardian is allocated."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nColossal Life Flask\nItem Level: 30",
+          "advice": "Highest life flask base you have."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nColossal Mana Flask\nItem Level: 30",
+          "advice": "Only needed while you still throw spears."
+        }
+      ]
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "passives": [
+        "Bond of the Ape",
+        "Long Distance Relationship",
+        "#13828",
+        "Blur",
+        "#18923",
+        "#8789",
+        "#16938"
+      ],
+      "ascendancy": [
+        "The Mórrigan's Balance"
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of the Veil"
+        }
+      ],
+      "skills": [
+        {
+          "granted": "Wild Protector",
+          "level": 11,
+          "supports": [
+            "Rapid Attacks I",
+            "Elemental Armament I",
+            "Elemental Army"
+          ],
+          "note": "Automatic. Now hits with 60% of your weapon's damage on top of its own."
+        },
+        {
+          "gem": "Companion: Quadrilla",
+          "level": 11,
+          "supports": [
+            "Rapid Attacks I",
+            "Feeding Frenzy I",
+            "Elemental Army"
+          ],
+          "note": "Automatic. Tame a Rare Quadrilla in Jungle Ruins. Reserves 42.3% of Spirit before Trusted Kinship.",
+          "main": true,
+          "label": "Tamed beast 1"
+        },
+        {
+          "gem": "Companion: Drudge Osseodon",
+          "level": 11,
+          "supports": [
+            "Rapid Attacks I",
+            "Feeding Frenzy I",
+            "Elemental Army"
+          ],
+          "note": "Automatic. Second Companion, allowed by Trusted Kinship.",
+          "label": "Tamed beast 2"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBeast Fang\nHefty Quarterstaff\nItem Level: 44\n96% increased Physical Damage\nAdds 12 to 22 Physical Damage\nAdds 20 to 33 Fire Damage",
+          "advice": "From The Mórrigan's Balance on, your weapon is a stat stick: the pack adds 60% of its damage to every attack. Equip the two-handed weapon with the biggest damage numbers you own. Attack speed and critical chance do not matter. Quarterstaves need Dexterity, which you have; a two-handed mace or bow is fine if you meet its requirements."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nPack Crown\nHunter Hood\nItem Level: 42\n+84 to maximum Life\n+23% to Fire Resistance\n+1 to Level of all Minion Skills",
+          "advice": "Life, a resistance and +1 to Level of all Minion Skills (+2 exists from item level 41)."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nHunt Hide\nScout's Vest\nItem Level: 42\n+88 to maximum Life\n+23% to Cold Resistance\n+23% to Lightning Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nPack Grip\nSpined Bracers\nItem Level: 42\n+82 to maximum Life\n+22% to Fire Resistance\n+22% to Lightning Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nTrail Step\nBound Boots\nItem Level: 45\n20% increased Movement Speed\n+80 to maximum Life\n+23% to Cold Resistance",
+          "advice": "20% movement speed from item level 33."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 44\nImplicits: 1\n+12 to Spirit\n+82 to maximum Life\n+22% to Lightning Resistance\n+1 to Level of all Minion Skills",
+          "advice": "Solar Amulet with life and +1 to Level of all Minion Skills."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n+80 to maximum Life\n+22% to Cold Resistance",
+          "advice": "Resistance ring with life."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+80 to maximum Life\n+22% to Fire Resistance",
+          "advice": "Resistance ring with life."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 42\nImplicits: 1\n25% increased Flask Charges gained\n+85 to maximum Life\n+23% to Cold Resistance",
+          "advice": "Life and a resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGargantuan Life Flask\nItem Level: 40",
+          "advice": "Your flask is the pack's heal. Keep it at the best base."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGargantuan Mana Flask\nItem Level: 40",
+          "advice": "Nothing costs mana now. Carry it only for the slot."
+        }
+      ]
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "passives": [
+        "Nourishing Ally",
+        "Sic 'Em",
+        "Emergency Aid",
+        "Bond of the Wolf"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Fire Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Lightning Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Cold Tattoo of Tasalio"
+        },
+        {
+          "node": "Goddess of Justice",
+          "choice": "Goddess of Justice"
+        },
+        {
+          "node": "Karui Lesson",
+          "choice": "Rakiata's Lesson"
+        }
+      ],
+      "skills": [
+        {
+          "granted": "Wild Protector",
+          "level": 13,
+          "supports": [
+            "Rapid Attacks II",
+            "Heavy Swing",
+            "Elemental Army"
+          ],
+          "note": "Automatic."
+        },
+        {
+          "gem": "Companion: Quadrilla",
+          "level": 13,
+          "supports": [
+            "Rapid Attacks II",
+            "Feeding Frenzy II",
+            "Heavy Swing",
+            "Elemental Army"
+          ],
+          "note": "Automatic.",
+          "main": true,
+          "label": "Tamed beast 1"
+        },
+        {
+          "gem": "Companion: Drudge Osseodon",
+          "level": 13,
+          "supports": [
+            "Rapid Attacks II",
+            "Feeding Frenzy II",
+            "Heavy Swing",
+            "Elemental Army"
+          ],
+          "note": "Automatic.",
+          "label": "Tamed beast 2"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBeast Fang\nArcing Quarterstaff\nItem Level: 52\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\nAdds 30 to 46 Fire Damage",
+          "advice": "Biggest two-handed damage you can find. Greater Essences of Flames, Ice or Electricity put a guaranteed flat elemental damage modifier on a magic weapon; that damage counts for the pack too."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nPack Crown\nNarrow Hood\nItem Level: 52\n+104 to maximum Life\n+28% to Fire Resistance\n+2 to Level of all Minion Skills",
+          "advice": "+2 to Level of all Minion Skills rolls from item level 41. This is the best helmet modifier for the build."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nHunt Hide\nSmuggler Coat\nItem Level: 52\n+108 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nPack Grip\nHunting Bracers\nItem Level: 50\n+102 to maximum Life\n+27% to Fire Resistance\n+27% to Lightning Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nTrail Step\nSleek Boots\nItem Level: 52\n25% increased Movement Speed\n+100 to maximum Life\n+28% to Cold Resistance",
+          "advice": "25% movement speed from item level 46."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 52\nImplicits: 1\n+12 to Spirit\n+100 to maximum Life\n+27% to Lightning Resistance\n+1 to Level of all Minion Skills",
+          "advice": "Start looking for a Solar Amulet with a Spirit prefix (+43 to 46 from item level 46). You need it in Act 5."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+100 to maximum Life\n+27% to Cold Resistance",
+          "advice": "Resistance ring with life."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+100 to maximum Life\n+27% to Fire Resistance",
+          "advice": "Resistance ring with life."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 50\nImplicits: 1\n25% increased Flask Charges gained\n+105 to maximum Life\n+28% to Cold Resistance",
+          "advice": "Life and a resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nTranscendent Life Flask\nItem Level: 50",
+          "advice": "Best life flask base. Emergency Aid makes the pack drink it."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nTranscendent Mana Flask\nItem Level: 50",
+          "advice": "Filler."
+        }
+      ]
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "passives": [
+        "Staunching",
+        "Refills",
+        "Sturdy Ally",
+        "Captivating Companionship"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "skills": [
+        {
+          "granted": "Wild Protector",
+          "level": 14,
+          "supports": [
+            "Rapid Attacks II",
+            "Heavy Swing",
+            "Elemental Army"
+          ],
+          "note": "Automatic."
+        },
+        {
+          "gem": "Companion: Quadrilla",
+          "level": 14,
+          "supports": [
+            "Rapid Attacks II",
+            "Feeding Frenzy II",
+            "Heavy Swing",
+            "Elemental Army"
+          ],
+          "note": "Automatic.",
+          "main": true,
+          "label": "Tamed beast 1"
+        },
+        {
+          "gem": "Companion: Drudge Osseodon",
+          "level": 14,
+          "supports": [
+            "Rapid Attacks II",
+            "Feeding Frenzy II",
+            "Heavy Swing",
+            "Elemental Army"
+          ],
+          "note": "Automatic.",
+          "label": "Tamed beast 2"
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 14,
+          "supports": [],
+          "note": "Automatic. More Evasion in stages; a hit triggers Gale Force and knocks enemies back. Needs the Spirit from your amulet."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBeast Fang\nArcing Quarterstaff\nItem Level: 58\n125% increased Physical Damage\nAdds 17 to 30 Physical Damage\nAdds 31 to 48 Fire Damage",
+          "advice": "Keep upgrading total damage. A third damage modifier (cold or lightning) beats any suffix."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nPack Crown\nDeerstalker Hood\nItem Level: 59\n+115 to maximum Life\n+29% to Fire Resistance\n+2 to Level of all Minion Skills",
+          "advice": "Life, resistance, +2 to Level of all Minion Skills."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nHunt Hide\nRunner Vest\nItem Level: 59\n+118 to maximum Life\n+29% to Cold Resistance\n+29% to Lightning Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nPack Grip\nSpiked Bracers\nItem Level: 59\n+112 to maximum Life\n+29% to Fire Resistance\n+29% to Lightning Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nTrail Step\nStudded Boots\nItem Level: 58\n25% increased Movement Speed\n+110 to maximum Life\n+29% to Cold Resistance",
+          "advice": "Movement speed, life, resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+44 to Spirit\n+29% to Lightning Resistance\n+1 to Level of all Minion Skills",
+          "advice": "The Spirit prefix pays for Wind Dancer. Without it, leave Wind Dancer off: the pack does not need it."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+26% to Fire Resistance\n+112 to maximum Life\n+29% to Cold Resistance",
+          "advice": "Resistance ring with life. Lumerius and the other Act 5 bosses punish low fire and lightning resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+26% to Lightning Resistance\n+112 to maximum Life\n+29% to Fire Resistance",
+          "advice": "Resistance ring with life."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTrail Cord\nUtility Belt\nItem Level: 58\nImplicits: 1\n20% of Flask Recovery applied Instantly\n+118 to maximum Life\n+29% to Cold Resistance\n+28% to Fire Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nTranscendent Life Flask\nItem Level: 55",
+          "advice": "Best life flask base."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nTranscendent Mana Flask\nItem Level: 55",
+          "advice": "Filler."
+        }
+      ]
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "passives": [
+        "The Wild Cat",
+        "Hunter's Talisman",
+        "Freedom of Movement",
+        "#3775"
+      ],
+      "ascendancy": [
+        "The Natural Order"
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "granted": "Wild Protector",
+          "level": 15,
+          "supports": [
+            "Rapid Attacks II",
+            "Heavy Swing",
+            "Heft",
+            "Elemental Army"
+          ],
+          "note": "Automatic."
+        },
+        {
+          "gem": "Companion: Mighty Silverfist",
+          "level": 15,
+          "supports": [
+            "Rapid Attacks II",
+            "Feeding Frenzy II",
+            "Heavy Swing",
+            "Elemental Army"
+          ],
+          "note": "Automatic. Tame it in Jungle Ruins (Act 3) once you have The Natural Order. Replaces the Drudge Osseodon.",
+          "main": true,
+          "label": "Unique beast"
+        },
+        {
+          "gem": "Companion: Quadrilla",
+          "level": 15,
+          "supports": [
+            "Rapid Attacks II",
+            "Feeding Frenzy II",
+            "Heavy Swing",
+            "Elemental Army"
+          ],
+          "note": "Automatic.",
+          "label": "Tamed beast 2"
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 15,
+          "supports": [],
+          "note": "Automatic."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBeast Fang\nGuardian Quarterstaff\nItem Level: 64\n142% increased Physical Damage\nAdds 26 to 45 Physical Damage\nAdds 57 to 88 Fire Damage",
+          "advice": "Guardian Quarterstaff (level 62) or any stronger two-hander. Item level 60 unlocks much larger flat damage tiers, so re-roll or replace the Act 4 weapon now."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nPack Crown\nWoven Cap\nItem Level: 64\n+140 to maximum Life\n+33% to Fire Resistance\n+2 to Level of all Minion Skills",
+          "advice": "Life, resistance, +2 to Level of all Minion Skills."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nHunt Hide\nLizardscale Coat\nItem Level: 64\n+150 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+          "advice": "Life and two resistances at the item level 60 tier (31–35%)."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nPack Grip\nStalking Bracers\nItem Level: 65\n+142 to maximum Life\n+33% to Fire Resistance\n+33% to Lightning Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nTrail Step\nEmbroidered Boots\nItem Level: 65\n30% increased Movement Speed\n+140 to maximum Life\n+33% to Cold Resistance",
+          "advice": "30% movement speed from item level 65."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 62\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+33% to Lightning Resistance\n+2 to Level of all Minion Skills",
+          "advice": "Spirit prefix (+47 to 50 from item level 54) and +2 to Level of all Minion Skills."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 62\nImplicits: 1\n+26% to Fire Resistance\n+125 to maximum Life\n+33% to Cold Resistance\n+13% to all Elemental Resistances",
+          "advice": "Two resistance modifiers and life. Use Greater resistance Essences to fill a missing element."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 62\nImplicits: 1\n+26% to Lightning Resistance\n+125 to maximum Life\n+33% to Fire Resistance\n+13% to all Elemental Resistances",
+          "advice": "Two resistance modifiers and life."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTrail Cord\nFine Belt\nItem Level: 64\nImplicits: 1\nFlasks gain 0.29 charges per Second\n+150 to maximum Life\n+33% to Cold Resistance\n+32% to Fire Resistance",
+          "advice": "Fine Belt (level 62): flasks refill on their own, which keeps Emergency Aid supplied on bosses."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask\nItem Level: 60",
+          "advice": "Ultimate Life Flask from level 60. Look for increased charges or recovery on a magic one."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask\nItem Level: 60",
+          "advice": "Filler."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm\nItem Level: 30",
+          "advice": "Freeze is what kills a character that only walks."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 30",
+          "advice": "Breaks stuns."
+        }
+      ]
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "passives": [
+        "#23788",
+        "Lifelong Friend",
+        "#28475",
+        "Easy Going",
+        "Catlike Agility",
+        "#38966",
+        "#30210"
+      ],
+      "ascendancy": [
+        "Idolatry"
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "granted": "Wild Protector",
+          "level": 18,
+          "supports": [
+            "Rapid Attacks II",
+            "Heavy Swing",
+            "Heft",
+            "Elemental Army"
+          ],
+          "note": "Automatic."
+        },
+        {
+          "gem": "Companion: Mighty Silverfist",
+          "level": 18,
+          "supports": [
+            "Rapid Attacks II",
+            "Feeding Frenzy II",
+            "Heavy Swing",
+            "Elemental Army"
+          ],
+          "note": "Automatic.",
+          "main": true,
+          "label": "Unique beast"
+        },
+        {
+          "gem": "Companion: Quadrilla",
+          "level": 18,
+          "supports": [
+            "Rapid Attacks II",
+            "Heavy Swing",
+            "Heft",
+            "Elemental Army"
+          ],
+          "note": "Automatic.",
+          "label": "Tamed beast 2"
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 18,
+          "supports": [],
+          "note": "Automatic."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBeast Fang\nSkullcrusher Quarterstaff\nItem Level: 76\n148% increased Physical Damage\nAdds 30 to 52 Physical Damage\nAdds 76 to 118 Fire Damage\nAdds 62 to 96 Cold Damage",
+          "advice": "Four damage modifiers. Craft it: a white or magic high-level quarterstaff, a Greater Essence for flat elemental damage, Regal, then Exalted Orbs. Forgemark the modifiers that are not damage before you reforge."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nPack Crown\nTrapper Hood\nItem Level: 76\n+150 to maximum Life\n+36% to Fire Resistance\n+34% to Cold Resistance\n+2 to Level of all Minion Skills",
+          "advice": "Life, two resistances, +2 to Level of all Minion Skills."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nHunt Hide\nAdorned Coat\nItem Level: 76\nImplicits: 1\nYou are Immune to Bleeding\n+175 to maximum Life\n+50 to Spirit\n+36% to Cold Resistance\n+36% to Lightning Resistance",
+          "advice": "A Spirit prefix on the body armour (+51 to 53 from item level 60) frees the amulet for life. Adorned Coat is immune to bleeding."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nPack Grip\nBarbed Bracers\nItem Level: 76\n+145 to maximum Life\n+36% to Fire Resistance\n+36% to Lightning Resistance\n+26 to Dexterity",
+          "advice": "Life, two resistances, Dexterity for the level 18–20 companion gems."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nTrail Step\nCavalry Boots\nItem Level: 76\n30% increased Movement Speed\n+145 to maximum Life\n+36% to Cold Resistance\n+34% to Lightning Resistance",
+          "advice": "30% movement speed, life, two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+140 to maximum Life\n+34% to Fire Resistance\n+2 to Level of all Minion Skills",
+          "advice": "Spirit, life, +2 to Level of all Minion Skills (+3 exists from item level 75)."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nPrismatic Ring\nItem Level: 75\nImplicits: 1\n+8% to all Elemental Resistances\n+125 to maximum Life\n+36% to Fire Resistance\n+18% to Chaos Resistance\n+26 to Intelligence",
+          "advice": "Prismatic Ring. Start adding chaos resistance; Intelligence covers the blue supports."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 75\nImplicits: 1\n+8% to all Elemental Resistances\n+125 to maximum Life\n+36% to Lightning Resistance\n+18% to Chaos Resistance\n+26 to Strength",
+          "advice": "Prismatic Ring. Strength covers the red supports."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTrail Cord\nFine Belt\nItem Level: 76\nImplicits: 1\nFlasks gain 0.29 charges per Second\n+165 to maximum Life\nFlasks gain 0.42 charges per Second\n+36% to Cold Resistance\n+34% to Fire Resistance",
+          "advice": "Fine Belt with a second flask-charge modifier. With Staunching and Refills your life flask gains over 1.2 charges a second."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask\nItem Level: 70",
+          "advice": "Magic Ultimate Life Flask with more recovery or charges."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask\nItem Level: 70",
+          "advice": "Filler."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm\nItem Level: 60",
+          "advice": "Automatic freeze removal."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 60",
+          "advice": "Automatic stun removal."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nStaunching Charm\nItem Level: 60",
+          "advice": "Swap for an Antidote or Dousing Charm by map modifier."
+        }
+      ]
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "passives": [
+        "Wary Dodging",
+        "Spring Well",
+        "Primal Protection",
+        "Combat Alchemy",
+        "Shedding Skin"
+      ],
+      "ascendancy": [],
+      "quest": [],
+      "skills": [
+        {
+          "granted": "Wild Protector",
+          "level": 20,
+          "supports": [
+            "Rapid Attacks II",
+            "Heavy Swing",
+            "Heft",
+            "Minion Mastery",
+            "Elemental Army"
+          ],
+          "note": "Automatic."
+        },
+        {
+          "gem": "Companion: Mighty Silverfist",
+          "level": 20,
+          "supports": [
+            "Rapid Attacks II",
+            "Feeding Frenzy II",
+            "Heavy Swing",
+            "Minion Mastery",
+            "Elemental Army"
+          ],
+          "note": "Automatic.",
+          "main": true,
+          "label": "Unique beast"
+        },
+        {
+          "gem": "Companion: Quadrilla",
+          "level": 20,
+          "supports": [
+            "Rapid Attacks II",
+            "Heavy Swing",
+            "Heft",
+            "Minion Mastery",
+            "Elemental Army"
+          ],
+          "note": "Automatic.",
+          "label": "Tamed beast 2"
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 20,
+          "supports": [],
+          "note": "Automatic."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBeast Fang\nDreaming Quarterstaff\nItem Level: 80\n152% increased Physical Damage\nAdds 35 to 60 Physical Damage\nAdds 80 to 122 Fire Damage\nAdds 64 to 98 Cold Damage\n+28 to Dexterity",
+          "advice": "Dreaming Quarterstaff (level 78) has the highest base damage of the Dexterity two-handers. Aim for physical %, flat physical and two flat elemental prefixes... three prefixes fit, so keep the three biggest. This is the item to spend your best currency on."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nPack Crown\nTrapper Hood\nItem Level: 80\n+160 to maximum Life\n+38% to Fire Resistance\n+37% to Cold Resistance\n+2 to Level of all Minion Skills\n+27 to Intelligence",
+          "advice": "Life, two resistances, +2 to Level of all Minion Skills, Intelligence."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nHunt Hide\nCorsair Coat\nItem Level: 81\nImplicits: 1\n5% increased Movement Speed\n+200 to maximum Life\n+52 to Spirit\n38% increased Evasion Rating\n+38% to Cold Resistance\n+38% to Lightning Resistance",
+          "advice": "Corsair Coat (level 80) for the movement speed implicit. Life, Spirit, two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nPack Grip\nBarbed Bracers\nItem Level: 80\n+148 to maximum Life\n+38% to Fire Resistance\n+38% to Lightning Resistance\n+29 to Dexterity\n+20% to Chaos Resistance",
+          "advice": "Life, resistances, Dexterity."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nTrail Step\nDrakeskin Boots\nItem Level: 81\n30% increased Movement Speed\n+148 to maximum Life\n+38% to Cold Resistance\n+37% to Lightning Resistance\n+20% to Chaos Resistance",
+          "advice": "30% movement speed (35% exists at item level 82), life, resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 80\nImplicits: 1\n+13 to Spirit\n+48 to Spirit\n+145 to maximum Life\n+37% to Fire Resistance\n+3 to Level of all Minion Skills\n+17 to all Attributes",
+          "advice": "+3 to Level of all Minion Skills rolls on amulets from item level 75. Best single upgrade after the weapon."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nPrismatic Ring\nItem Level: 80\nImplicits: 1\n+9% to all Elemental Resistances\n+130 to maximum Life\n+38% to Fire Resistance\n+21% to Chaos Resistance\n+28 to Intelligence",
+          "advice": "Life, resistances, Intelligence."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 80\nImplicits: 1\n+9% to all Elemental Resistances\n+130 to maximum Life\n+38% to Lightning Resistance\n+21% to Chaos Resistance\n+28 to Strength",
+          "advice": "Life, resistances, Strength."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTrail Cord\nFine Belt\nItem Level: 80\nImplicits: 1\nFlasks gain 0.3 charges per Second\n+170 to maximum Life\nFlasks gain 0.5 charges per Second\n+38% to Cold Resistance\n+37% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Fine Belt with flask charges per second, life and resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask\nItem Level: 80",
+          "advice": "Magic Ultimate Life Flask. Recovery amount matters more than speed: one use has to refill a companion."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask\nItem Level: 80",
+          "advice": "Filler."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm\nItem Level: 80",
+          "advice": "Automatic freeze removal."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 80",
+          "advice": "Automatic stun removal."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nStaunching Charm\nItem Level: 80",
+          "advice": "Not needed with an Adorned Coat; use Antidote or Dousing instead."
+        },
+        {
+          "slot": "Charm 4",
+          "item": "Rarity: NORMAL\nSilver Charm\nItem Level: 80",
+          "advice": "Removes slows. You have the slots from Hunter's Talisman and the Kabala Clan Relic."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,811 @@
+{
+  "slug": "oracle",
+  "name": "Totem Grove Oracle",
+  "class": "Druid",
+  "ascendancy": "Oracle",
+  "default_attribute": "Strength",
+  "config": {},
+  "stages": [
+    {
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "goal": "",
+      "passives": [
+        "Guardian of the Wilds",
+        "Brutal",
+        "Smash",
+        "Tasalio's Torrent"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "passive_notes": "",
+      "skills": [
+        {
+          "gem": "Rolling Slam",
+          "level": 5,
+          "supports": [
+            "Brutality I",
+            "Fist of War I"
+          ],
+          "main": true,
+          "note": "pressed"
+        },
+        {
+          "gem": "Shockwave Totem",
+          "level": 5,
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": "pressed"
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 5,
+          "note": "automatic"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: MAGIC\nForge Maul\nItem Level: 14\n55% increased Physical Damage\n8% increased Attack Speed",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nIron Cuirass\nItem Level: 13\n+25 to maximum Life\n+12% to Fire Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nRusted Greathelm\nItem Level: 12\n+22 to maximum Life",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: MAGIC\nStocky Mitts\nItem Level: 12\n+20 to maximum Life",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: MAGIC\nRough Greaves\nItem Level: 12\n10% increased Movement Speed\n+9% to Cold Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\n+24 to maximum Life",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nAzure Amulet\nItem Level: 12\nImplicits: 1\n24% increased Mana Regeneration Rate\n+8 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 10\nImplicits: 1\n+25 to maximum Mana\n+9% to Lightning Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+18 to maximum Life",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "goal": "",
+      "passives": [
+        "Valako's Tempest",
+        "Ngamahu's Scorching",
+        "Crushing Verdict",
+        "#22975"
+      ],
+      "ascendancy": [
+        "Unnamed Heartwood"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "passive_notes": "",
+      "skills": [
+        {
+          "gem": "Rolling Slam",
+          "level": 9,
+          "supports": [
+            "Brutality II",
+            "Fist of War I",
+            "Magnified Area I"
+          ],
+          "main": true,
+          "note": "pressed"
+        },
+        {
+          "gem": "Shockwave Totem",
+          "level": 9,
+          "count": 2,
+          "supports": [
+            "Urgent Totems I",
+            "Prolonged Duration I"
+          ],
+          "note": "pressed"
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 9,
+          "note": "automatic"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 8,
+          "note": "automatic"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Thunder\nTemple Maul\nItem Level: 29\n72% increased Physical Damage\nAdds 8 to 16 Physical Damage\n9% increased Attack Speed",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nSteel Plate\nItem Level: 28\nSockets: S S\nRune: Lesser Glacial Rune\nRune: Lesser Storm Rune\n+46 to maximum Life\n+18% to Fire Resistance\n+14 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nBrood Crest\nWrapped Greathelm\nItem Level: 26\nSockets: S\nRune: Lesser Desert Rune\n+34 to maximum Life\n+18% to Lightning Resistance\n+17% to Fire Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nHate Grip\nTempered Mitts\nItem Level: 26\n+32 to maximum Life\n+17% to Cold Resistance\n+1 to Level of all Melee Skills",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nBronze Greaves\nItem Level: 26\n15% increased Movement Speed\n+18% to Fire Resistance\n+30 to maximum Life",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRune Cord\nPlate Belt\nItem Level: 27\nImplicits: 1\n+150 to Armour\n+45 to maximum Life\n+17% to Cold Resistance\n+18% to Lightning Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nAzure Amulet\nItem Level: 27\nImplicits: 1\n24% increased Mana Regeneration Rate\n+32 to Spirit\n+12 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nViper Loop\nRuby Ring\nItem Level: 26\nImplicits: 1\n+25% to Fire Resistance\n+35 to maximum Mana\n+5% to all Elemental Resistances\n+15% to Cold Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nGale Coil\nTopaz Ring\nItem Level: 26\nImplicits: 1\n+25% to Lightning Resistance\n+32 to maximum Life\n+16% to Cold Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "goal": "",
+      "passives": [
+        "Nimble Strength",
+        "Ancestral Artifice",
+        "Tawhoa's Cultivation",
+        "Ramako's Solstice",
+        {
+          "node": 37629,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 55933,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 32194,
+          "attr": "Intelligence"
+        },
+        "#28002",
+        "#49938",
+        {
+          "node": 30494,
+          "attr": "Intelligence"
+        }
+      ],
+      "ascendancy": [
+        "The Unseen Path"
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of Clarity"
+        }
+      ],
+      "passive_notes": "",
+      "skills": [
+        {
+          "gem": "Rolling Slam",
+          "level": 11,
+          "supports": [
+            "Brutality II",
+            "Fist of War II",
+            "Magnified Area I"
+          ],
+          "main": true,
+          "note": "pressed"
+        },
+        {
+          "gem": "Shockwave Totem",
+          "level": 11,
+          "count": 2,
+          "supports": [
+            "Escalating Totems",
+            "Urgent Totems I",
+            "Prolonged Duration I"
+          ],
+          "note": "pressed"
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 11,
+          "note": "automatic"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 11,
+          "note": "automatic"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Thunder\nPointed Maul\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n95% increased Physical Damage\nAdds 13 to 23 Physical Damage\n15% increased Attack Speed",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nVaal Cuirass\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+70 to maximum Life\n+23% to Fire Resistance\n+18 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nBrood Crest\nElite Greathelm\nItem Level: 40\nSockets: S\nRune: Desert Rune\n+65 to maximum Life\n+23% to Lightning Resistance\n+22% to Cold Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nHate Grip\nMoulded Mitts\nItem Level: 40\nSockets: S\nRune: Storm Rune\n+62 to maximum Life\n+22% to Cold Resistance\n+1 to Level of all Melee Skills",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nStone Greaves\nItem Level: 40\nSockets: S\nRune: Glacial Rune\n20% increased Movement Speed\n+23% to Fire Resistance\n+60 to maximum Life",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRune Cord\nSinew Belt\nItem Level: 40\nImplicits: 1\n+17 to Strength\n+70 to maximum Life\n+22% to Lightning Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nViper Loop\nPrismatic Ring\nItem Level: 40\nImplicits: 1\n+8% to all Elemental Resistances\n+60 to maximum Mana\n25% increased Mana Regeneration Rate\n+22% to Fire Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nGale Coil\nPrismatic Ring\nItem Level: 40\nImplicits: 1\n+8% to all Elemental Resistances\n+45 to maximum Life\n+22% to Cold Resistance\n+22% to Lightning Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 40\nImplicits: 1\n+12 to Spirit\n+40 to Spirit\n32% increased Mana Regeneration Rate\n+7% to all Elemental Resistances",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "goal": "",
+      "passives": [
+        "Ancestral Bond",
+        "Ikiaho's Teachings",
+        "#48979",
+        {
+          "node": 32474,
+          "attr": "Intelligence"
+        }
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Fire Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Lightning Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Cold Tattoo of Tasalio"
+        },
+        {
+          "node": "Karui Lesson",
+          "choice": "Rakiata's Lesson"
+        }
+      ],
+      "passive_notes": "",
+      "skills": [
+        {
+          "gem": "Ancestral Warrior Totem",
+          "level": 13,
+          "count": 1,
+          "supports": [
+            {
+              "gem": "Earthquake",
+              "level": 13
+            },
+            "Escalating Totems",
+            "Short Fuse I",
+            "Heavy Swing"
+          ],
+          "main": true,
+          "note": "pressed"
+        },
+        {
+          "gem": "Rolling Slam",
+          "level": 13,
+          "supports": [
+            "Brutality II",
+            "Fist of War II",
+            "Magnified Area I"
+          ],
+          "note": "pressed, optional"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 13,
+          "note": "automatic"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Thunder\nTotemic Greatclub\nItem Level: 52\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\n+3 to Level of all Melee Skills",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nVaal Cuirass\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+70 to maximum Life\n+23% to Fire Resistance\n+18 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nBrood Crest\nElite Greathelm\nItem Level: 40\nSockets: S\nRune: Desert Rune\n+65 to maximum Life\n+23% to Lightning Resistance\n+22% to Cold Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nHate Grip\nMoulded Mitts\nItem Level: 40\nSockets: S\nRune: Storm Rune\n+62 to maximum Life\n+22% to Cold Resistance\n+1 to Level of all Melee Skills",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nStone Greaves\nItem Level: 40\nSockets: S\nRune: Glacial Rune\n20% increased Movement Speed\n+23% to Fire Resistance\n+60 to maximum Life",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRune Cord\nSinew Belt\nItem Level: 40\nImplicits: 1\n+17 to Strength\n+70 to maximum Life\n+22% to Lightning Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nViper Loop\nPrismatic Ring\nItem Level: 40\nImplicits: 1\n+8% to all Elemental Resistances\n+60 to maximum Mana\n25% increased Mana Regeneration Rate\n+22% to Fire Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nGale Coil\nPrismatic Ring\nItem Level: 40\nImplicits: 1\n+8% to all Elemental Resistances\n+45 to maximum Life\n+22% to Cold Resistance\n+22% to Lightning Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 50\nImplicits: 1\n+12 to Spirit\n+44 to Spirit\n42% increased Mana Regeneration Rate\n+10% to all Elemental Resistances",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "goal": "",
+      "passives": [
+        "Ancestral Boon",
+        "Ancestral Blockade",
+        "#17517",
+        "#17655"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "passive_notes": "",
+      "skills": [
+        {
+          "gem": "Ancestral Warrior Totem",
+          "level": 14,
+          "count": 2,
+          "supports": [
+            {
+              "gem": "Earthquake",
+              "level": 14
+            },
+            "Escalating Totems",
+            "Short Fuse I",
+            "Heavy Swing"
+          ],
+          "main": true,
+          "note": "pressed"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Thunder\nHeavy Greathammer\nItem Level: 59\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n125% increased Physical Damage\nAdds 20 to 36 Physical Damage\n+3 to Level of all Melee Skills",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nElegant Plate\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+110 to maximum Life\n+28% to Fire Resistance\n+22 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nBrood Crest\nSentinel Greathelm\nItem Level: 57\nSockets: S\nRune: Desert Rune\n+105 to maximum Life\n+28% to Lightning Resistance\n+27% to Cold Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nHate Grip\nAncient Mitts\nItem Level: 57\nSockets: S\nRune: Storm Rune\n+100 to maximum Life\n+27% to Cold Resistance\n+2 to Level of all Melee Skills",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nElegant Greaves\nItem Level: 57\nSockets: S\nRune: Glacial Rune\n25% increased Movement Speed\n+27% to Fire Resistance\n+95 to maximum Life",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRune Cord\nSinew Belt\nItem Level: 57\nImplicits: 1\n+17 to Strength\n+110 to maximum Life\n+27% to Lightning Resistance\n+20 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 56\nImplicits: 1\n+12 to Spirit\n+45 to Spirit\n45% increased Mana Regeneration Rate\n+10% to all Elemental Resistances",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nViper Loop\nPrismatic Ring\nItem Level: 56\nImplicits: 1\n+8% to all Elemental Resistances\n+75 to maximum Mana\n36% increased Mana Regeneration Rate\n+27% to Fire Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nGale Coil\nPrismatic Ring\nItem Level: 56\nImplicits: 1\n+8% to all Elemental Resistances\n+70 to maximum Life\n+27% to Cold Resistance\n+27% to Lightning Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "goal": "",
+      "passives": [
+        "Harbinger of Disaster",
+        "Singular Purpose",
+        "#15580",
+        "#61977",
+        "#61471"
+      ],
+      "ascendancy": [
+        "Entwined Realities"
+      ],
+      "quest": [],
+      "passive_notes": "",
+      "skills": [
+        {
+          "gem": "Ancestral Warrior Totem",
+          "level": 15,
+          "count": 2,
+          "supports": [
+            {
+              "gem": "Earthquake",
+              "level": 15
+            },
+            "Escalating Totems",
+            "Short Fuse I",
+            "Heavy Swing"
+          ],
+          "main": true,
+          "note": "pressed"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Thunder\nGiant Maul\nItem Level: 64\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n140% increased Physical Damage\nAdds 24 to 42 Physical Damage\n+3 to Level of all Melee Skills",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nElegant Plate\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+110 to maximum Life\n+28% to Fire Resistance\n+22 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nBrood Crest\nSentinel Greathelm\nItem Level: 57\nSockets: S\nRune: Desert Rune\n+105 to maximum Life\n+28% to Lightning Resistance\n+27% to Cold Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nHate Grip\nAncient Mitts\nItem Level: 57\nSockets: S\nRune: Storm Rune\n+100 to maximum Life\n+27% to Cold Resistance\n+2 to Level of all Melee Skills",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nElegant Greaves\nItem Level: 57\nSockets: S\nRune: Glacial Rune\n25% increased Movement Speed\n+27% to Fire Resistance\n+95 to maximum Life",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRune Cord\nSinew Belt\nItem Level: 57\nImplicits: 1\n+17 to Strength\n+110 to maximum Life\n+27% to Lightning Resistance\n+20 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 56\nImplicits: 1\n+12 to Spirit\n+45 to Spirit\n45% increased Mana Regeneration Rate\n+10% to all Elemental Resistances",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nViper Loop\nPrismatic Ring\nItem Level: 56\nImplicits: 1\n+8% to all Elemental Resistances\n+75 to maximum Mana\n36% increased Mana Regeneration Rate\n+27% to Fire Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nGale Coil\nPrismatic Ring\nItem Level: 56\nImplicits: 1\n+8% to all Elemental Resistances\n+70 to maximum Life\n+27% to Cold Resistance\n+27% to Lightning Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "goal": "",
+      "passives": [
+        "Comradery",
+        "Dangerous Blossom",
+        "#6355",
+        {
+          "node": 23382,
+          "attr": "Intelligence"
+        },
+        "Relinquish Your Life",
+        "Cower Before the First Ones",
+        "#61811"
+      ],
+      "ascendancy": [
+        "The Lesser Harm"
+      ],
+      "quest": [],
+      "passive_notes": "",
+      "skills": [
+        {
+          "gem": "Ancestral Warrior Totem",
+          "level": 18,
+          "count": 2,
+          "supports": [
+            {
+              "gem": "Earthquake",
+              "level": 18
+            },
+            "Escalating Totems",
+            "Short Fuse I",
+            "Heavy Swing"
+          ],
+          "main": true,
+          "note": "pressed"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 18,
+          "note": "automatic"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Thunder\nMassive Greathammer\nItem Level: 78\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n145% increased Physical Damage\nAdds 30 to 52 Physical Damage\n+4 to Level of all Melee Skills\n18% increased Attack Speed",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nSoldier Cuirass\nItem Level: 75\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+150 to maximum Life\n+48 to Spirit\n+33% to Fire Resistance\n+25 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nBrood Crest\nWarmonger Greathelm\nItem Level: 74\nSockets: S\nRune: Desert Rune\n+140 to maximum Life\n+32% to Lightning Resistance\n+32% to Cold Resistance\n+25 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nHate Grip\nKnightly Mitts\nItem Level: 74\nSockets: S\nRune: Storm Rune\n+125 to maximum Life\n+32% to Cold Resistance\n+2 to Level of all Melee Skills\n+22 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nBulwark Greaves\nItem Level: 74\nSockets: S\nRune: Glacial Rune\n30% increased Movement Speed\n+32% to Fire Resistance\n+120 to maximum Life\n+30% to Lightning Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRune Cord\nSinew Belt\nItem Level: 74\nImplicits: 1\n+17 to Strength\n+150 to maximum Life\n+32% to Lightning Resistance\n+25 to Strength\n+16% to Chaos Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 74\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n45% increased Mana Regeneration Rate\n+12% to all Elemental Resistances\n+2 to Level of all Melee Skills",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nViper Loop\nPrismatic Ring\nItem Level: 74\nImplicits: 1\n+8% to all Elemental Resistances\n+95 to maximum Mana\n45% increased Mana Regeneration Rate\n+32% to Fire Resistance\n+80 to maximum Life",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nGale Coil\nPrismatic Ring\nItem Level: 74\nImplicits: 1\n+8% to all Elemental Resistances\n+85 to maximum Life\n+32% to Cold Resistance\n42% increased Mana Regeneration Rate\n+15% to Chaos Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "goal": "",
+      "passives": [
+        "Mighty Trunk",
+        "Sturdy Mind",
+        "Deadly Thorns"
+      ],
+      "ascendancy": [],
+      "quest": [],
+      "passive_notes": "",
+      "skills": [
+        {
+          "gem": "Ancestral Warrior Totem",
+          "level": 20,
+          "count": 2,
+          "supports": [
+            {
+              "gem": "Earthquake",
+              "level": 20
+            },
+            "Escalating Totems",
+            "Short Fuse I",
+            "Heavy Swing",
+            "Prolonged Duration II"
+          ],
+          "main": true,
+          "note": "pressed"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 20,
+          "note": "automatic"
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Thunder\nMassive Greathammer\nItem Level: 82\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n150% increased Physical Damage\nAdds 32 to 55 Physical Damage\n+4 to Level of all Melee Skills\n20% increased Attack Speed\n+25 to Strength",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shell\nSoldier Cuirass\nItem Level: 82\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+175 to maximum Life\n+52 to Spirit\n+36% to Fire Resistance\n+27 to Strength\n85% increased Armour",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nBrood Crest\nParagon Greathelm\nItem Level: 82\nSockets: S\nRune: Desert Rune\n+165 to maximum Life\n+36% to Lightning Resistance\n+35% to Cold Resistance\n+27 to Strength\n+170 to Armour",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nHate Grip\nVaal Mitts\nItem Level: 82\nSockets: S\nRune: Storm Rune\n+135 to maximum Life\n+35% to Cold Resistance\n+2 to Level of all Melee Skills\n+25 to Strength\n+18% to Chaos Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nStorm Trail\nVaal Greaves\nItem Level: 82\nSockets: S\nRune: Glacial Rune\n30% increased Movement Speed\n+35% to Fire Resistance\n+135 to maximum Life\n+34% to Lightning Resistance\n+18% to Chaos Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nRune Cord\nSinew Belt\nItem Level: 82\nImplicits: 1\n+18 to Strength\n+165 to maximum Life\n+35% to Lightning Resistance\n+27 to Strength\n+19% to Chaos Resistance\n+110 to maximum Mana",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+13 to Spirit\n+49 to Spirit\n52% increased Mana Regeneration Rate\n+13% to all Elemental Resistances\n+2 to Level of all Melee Skills\n+95 to maximum Life",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nViper Loop\nPrismatic Ring\nItem Level: 82\nImplicits: 1\n+9% to all Elemental Resistances\n+110 to maximum Mana\n52% increased Mana Regeneration Rate\n+34% to Fire Resistance\n+90 to maximum Life\n+17% to Chaos Resistance",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nGale Coil\nPrismatic Ring\nItem Level: 82\nImplicits: 1\n+9% to all Elemental Resistances\n+95 to maximum Life\n+34% to Cold Resistance\n50% increased Mana Regeneration Rate\n+17% to Chaos Resistance\n+100 to maximum Mana",
+          "advice": "Any upgrade with life and a missing resistance is fine here."
+        }
+      ],
+      "gear_priorities": [],
+      "notes": [],
+      "config": {}
+    }
+  ]
+}
