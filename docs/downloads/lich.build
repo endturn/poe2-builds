@@ -1,7 +1,7 @@
 {
  "name": "Curse Walker",
  "author": "Low-button builds",
- "description": "",
+ "description": "Curse auras make enemies near you explode when they die, a swarm of insects poisons them, and one Dark Effigy totem bombards whatever is poisoned. You place the totem and walk.",
  "ascendancy": "Witch3",
  "passives": [
   {
@@ -234,7 +234,7 @@
     23,
     100
    ],
-   "additional_text": "Allocate Dexterity"
+   "additional_text": "Allocate Strength"
   },
   {
    "id": "attributes68",
@@ -243,7 +243,7 @@
     24,
     100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
    "id": "slowed_enemies13",
@@ -349,7 +349,7 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "passive_keystone_withering_disintegration",
+   "id": "chaos7",
    "weapon_set": 0,
    "level_interval": [
     33,
@@ -357,7 +357,7 @@
    ]
   },
   {
-   "id": "chaos7",
+   "id": "chaos9",
    "weapon_set": 0,
    "level_interval": [
     34,
@@ -365,18 +365,10 @@
    ]
   },
   {
-   "id": "chaos9",
-   "weapon_set": 0,
-   "level_interval": [
-    35,
-    100
-   ]
-  },
-  {
    "id": "chaos10",
    "weapon_set": 0,
    "level_interval": [
-    36,
+    35,
     100
    ]
   },
@@ -397,58 +389,10 @@
    ]
   },
   {
-   "id": "energy_shield12",
-   "weapon_set": 0,
-   "level_interval": [
-    37,
-    100
-   ]
-  },
-  {
-   "id": "energy_shield16",
-   "weapon_set": 0,
-   "level_interval": [
-    38,
-    100
-   ]
-  },
-  {
-   "id": "energy_shield35",
-   "weapon_set": 0,
-   "level_interval": [
-    39,
-    100
-   ]
-  },
-  {
-   "id": "projectile_spells1",
-   "weapon_set": 0,
-   "level_interval": [
-    40,
-    100
-   ]
-  },
-  {
-   "id": "projectile_spells3",
-   "weapon_set": 0,
-   "level_interval": [
-    41,
-    100
-   ]
-  },
-  {
-   "id": "projectile_spells9",
-   "weapon_set": 0,
-   "level_interval": [
-    42,
-    100
-   ]
-  },
-  {
    "id": "duration12",
    "weapon_set": 0,
    "level_interval": [
-    43,
+    36,
     100
    ]
   },
@@ -456,12 +400,68 @@
    "id": "duration10",
    "weapon_set": 0,
    "level_interval": [
-    43,
+    37,
     100
    ]
   },
   {
    "id": "duration6",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield12",
+   "weapon_set": 0,
+   "level_interval": [
+    39,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield16",
+   "weapon_set": 0,
+   "level_interval": [
+    40,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield35",
+   "weapon_set": 0,
+   "level_interval": [
+    41,
+    100
+   ]
+  },
+  {
+   "id": "projectile_spells1",
+   "weapon_set": 0,
+   "level_interval": [
+    42,
+    100
+   ]
+  },
+  {
+   "id": "projectile_spells3",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "projectile_spells9",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "passive_keystone_withering_disintegration",
    "weapon_set": 0,
    "level_interval": [
     43,
@@ -805,7 +805,7 @@
     68,
     100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Dexterity"
   },
   {
    "id": "intelligence47",
@@ -814,7 +814,7 @@
     69,
     100
    ],
-   "additional_text": "Allocate Intelligence"
+   "additional_text": "Allocate Strength"
   },
   {
    "id": "chaos3",
@@ -1013,7 +1013,7 @@
     1,
     15
    ],
-   "additional_text": "Level 5"
+   "additional_text": "Level 5. Automatic. Three Snipers, 37 Spirit each at gem level 5. They leave in Act 2 when Blasphemy needs the Spirit."
   },
   {
    "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
@@ -1021,7 +1021,7 @@
     1,
     100
    ],
-   "additional_text": "Level 20",
+   "additional_text": "Level 20. Automatic. 30 Spirit. Path of Building shows 473 damage per second for each swarm with its poison, against a pinnacle boss.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemComorbidity",
@@ -1031,7 +1031,21 @@
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemChaosMastery",
+     "id": "Metadata/Items/Gems/SupportGemDeadlyPoison",
+     "level_interval": [
+      32,
+      45
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemCullingStrike",
      "level_interval": [
       66,
       100
@@ -1045,7 +1059,7 @@
     1,
     100
    ],
-   "additional_text": "Level 20",
+   "additional_text": "Level 20. Pressed on bosses and rares only, every 15 seconds. A marker for Dark Effigy; it deals no damage.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
@@ -1090,7 +1104,7 @@
     1,
     31
    ],
-   "additional_text": "Level 9",
+   "additional_text": "Level 9. Pressed, on rares and bosses. It leaves the build when you take Withering Disintegration in Act 3.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
@@ -1114,19 +1128,12 @@
     16,
     100
    ],
-   "additional_text": "Level 20",
+   "additional_text": "Level 20. Automatic auras, 180 Spirit: Despair, Enfeeble and Temporal Chains, about 4.8 metres wide. Needs four sockets.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
      "level_interval": [
       32,
-      100
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemClarityTwo",
-     "level_interval": [
-      54,
       100
      ]
     }
@@ -1138,7 +1145,7 @@
     16,
     100
    ],
-   "additional_text": "Level 20",
+   "additional_text": "Level 20. Automatic aura, 80 Spirit with Mysticism II and Clarity II. A Withered stack lasts 16.9 seconds.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
@@ -1160,6 +1167,13 @@
       54,
       100
      ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemClarityTwo",
+     "level_interval": [
+      54,
+      100
+     ]
     }
    ]
   },
@@ -1169,7 +1183,7 @@
     16,
     100
    ],
-   "additional_text": "Level 20",
+   "additional_text": "Level 20. Pressed: your one map button, and the boss damage. Fifth socket: Chaos Mastery. Bring it to 20% quality.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
@@ -1179,10 +1193,10 @@
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemDeceleration",
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
      "level_interval": [
       16,
-      31
+      100
      ]
     },
     {
@@ -1190,13 +1204,6 @@
      "level_interval": [
       16,
       31
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gem/SupportGemDeliberation",
-     "level_interval": [
-      32,
-      100
      ]
     },
     {
@@ -1226,7 +1233,7 @@
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Rattling Sceptre}}\n<grey>{Grants Skill: Level 5 Skeletal Warrior Minion}\n<grey>{24% increased Spirit}\n<grey>{+8 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Rattling Sceptre}}\n<grey>{Grants Skill: Level 5 Skeletal Warrior Minion}\n<grey>{24% increased Spirit}\n<grey>{+8 to Intelligence}\n\nBuy or pick up the first sceptre you see: every sceptre has 100 Spirit. A Rattling Sceptre grants Skeletal Warriors. 20-26% increased Spirit can roll from level 1.",
    "level_interval": [
     1,
     15
@@ -1234,7 +1241,7 @@
   },
   {
    "inventory_id": "Offhand1",
-   "additional_text": "<blue>{<b>{Woven Focus}}\n<grey>{+20 to maximum Energy Shield}\n<grey>{10% increased Cast Speed}",
+   "additional_text": "<blue>{<b>{Woven Focus}}\n<grey>{+20 to maximum Energy Shield}\n<grey>{10% increased Cast Speed}\n\nAny focus with Energy Shield. Cast speed is a bonus.",
    "level_interval": [
     1,
     15
@@ -1242,7 +1249,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Hexer's Robe}}\n<grey>{+21 to maximum Energy Shield}\n<grey>{+25 to maximum Life}\n<grey>{+12% to Cold Resistance}",
+   "additional_text": "<yellow>{<b>{Hexer's Robe}}\n<grey>{+21 to maximum Energy Shield}\n<grey>{+25 to maximum Life}\n<grey>{+12% to Cold Resistance}\n\nEnergy Shield robe with life and a resistance.",
    "level_interval": [
     1,
     15
@@ -1250,7 +1257,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<blue>{<b>{Wicker Tiara}}\n<grey>{+19 to maximum Energy Shield}\n<grey>{+22 to maximum Life}",
+   "additional_text": "<blue>{<b>{Wicker Tiara}}\n<grey>{+19 to maximum Energy Shield}\n<grey>{+22 to maximum Life}\n\nTiara with Energy Shield and life.",
    "level_interval": [
     1,
     15
@@ -1258,7 +1265,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<blue>{<b>{Sombre Gloves}}\n<grey>{+22 to maximum Life}\n<grey>{+9% to Fire Resistance}",
+   "additional_text": "<blue>{<b>{Sombre Gloves}}\n<grey>{+22 to maximum Life}\n<grey>{+9% to Fire Resistance}\n\nLife and one resistance.",
    "level_interval": [
     1,
     15
@@ -1266,7 +1273,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<blue>{<b>{Wrapped Sandals}}\n<grey>{10% increased Movement Speed}\n<grey>{+12% to Lightning Resistance}",
+   "additional_text": "<blue>{<b>{Wrapped Sandals}}\n<grey>{10% increased Movement Speed}\n<grey>{+12% to Lightning Resistance}\n\nMovement speed first: you walk through everything. Then a resistance.",
    "level_interval": [
     1,
     15
@@ -1274,7 +1281,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<blue>{<b>{Lapis Amulet}}\n<grey>{+12 to Intelligence}\n<grey>{+24 to maximum Life}",
+   "additional_text": "<blue>{<b>{Lapis Amulet}}\n<grey>{+12 to Intelligence}\n<grey>{+24 to maximum Life}\n\nLapis Amulet for Intelligence, which gems need.",
    "level_interval": [
     1,
     15
@@ -1282,7 +1289,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<blue>{<b>{Ruby Ring}}\n<grey>{+24% to Fire Resistance}\n<grey>{+20 to maximum Mana}",
+   "additional_text": "<blue>{<b>{Ruby Ring}}\n<grey>{+24% to Fire Resistance}\n<grey>{+20 to maximum Mana}\n\nA Ruby Ring from a vendor: 20-30% fire resistance from the implicit.",
    "level_interval": [
     1,
     15
@@ -1290,7 +1297,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<blue>{<b>{Lazuli Ring}}\n<grey>{+25 to maximum Mana}\n<grey>{+9% to Lightning Resistance}",
+   "additional_text": "<blue>{<b>{Lazuli Ring}}\n<grey>{+25 to maximum Mana}\n<grey>{+9% to Lightning Resistance}\n\nA Lazuli Ring: mana for Contagion and Essence Drain.",
    "level_interval": [
     1,
     15
@@ -1298,7 +1305,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{32% increased Life Recovery from Flasks}\n<grey>{+24 to maximum Life}",
+   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{32% increased Life Recovery from Flasks}\n<grey>{+24 to maximum Life}\n\nAny belt with life.",
    "level_interval": [
     1,
     15
@@ -1306,7 +1313,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Greater Life Flask}}",
+   "additional_text": "<blue>{<b>{Greater Life Flask}}\n\nLife flask. Upgrade the base each act.",
    "level_interval": [
     1,
     15
@@ -1314,7 +1321,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Greater Mana Flask}}",
+   "additional_text": "<blue>{<b>{Greater Mana Flask}}\n\nMana flask. Upgrade the base each act.",
    "slot_x": 1,
    "level_interval": [
     1,
@@ -1323,7 +1330,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Ochre Sceptre}}\n<grey>{Grants Skill: Level 9 Skeletal Warrior Minion}\n<grey>{30% increased Spirit}\n<grey>{+14 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Ochre Sceptre}}\n<grey>{Grants Skill: Level 9 Skeletal Warrior Minion}\n<grey>{30% increased Spirit}\n<grey>{+14 to Intelligence}\n\nOchre Sceptre (level 21). 27-32% increased Spirit rolls from item level 8.",
    "level_interval": [
     16,
     31
@@ -1331,7 +1338,7 @@
   },
   {
    "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Crystal Focus}}\n<grey>{+31 to maximum Energy Shield}\n<grey>{14% increased Cast Speed}\n<grey>{+17% to Fire Resistance}",
+   "additional_text": "<yellow>{<b>{Crystal Focus}}\n<grey>{+31 to maximum Energy Shield}\n<grey>{14% increased Cast Speed}\n<grey>{+17% to Fire Resistance}\n\nFocus with Energy Shield, cast speed and a resistance.",
    "level_interval": [
     16,
     31
@@ -1339,7 +1346,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Keth Raiment}}\n<grey>{+33 to maximum Energy Shield}\n<grey>{+48 to maximum Life}\n<grey>{+18% to Fire Resistance}",
+   "additional_text": "<yellow>{<b>{Keth Raiment}}\n<grey>{+33 to maximum Energy Shield}\n<grey>{+48 to maximum Life}\n<grey>{+18% to Fire Resistance}\n\nEnergy Shield robe with life and a resistance. Add a rune socket with an Artificer's Orb for the resistance you lack.",
    "level_interval": [
     16,
     31
@@ -1347,7 +1354,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Chain Tiara}}\n<grey>{+31 to maximum Energy Shield}\n<grey>{+42 to maximum Life}\n<grey>{+17% to Cold Resistance}",
+   "additional_text": "<yellow>{<b>{Chain Tiara}}\n<grey>{+31 to maximum Energy Shield}\n<grey>{+42 to maximum Life}\n<grey>{+17% to Cold Resistance}\n\nEnergy Shield, life and one resistance.",
    "level_interval": [
     16,
     31
@@ -1355,7 +1362,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Jewelled Gloves}}\n<grey>{+26 to maximum Energy Shield}\n<grey>{+16% to Fire Resistance}\n<grey>{+17% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Jewelled Gloves}}\n<grey>{+26 to maximum Energy Shield}\n<grey>{+16% to Fire Resistance}\n<grey>{+17% to Lightning Resistance}\n\nEnergy Shield and two resistances.",
    "level_interval": [
     16,
     31
@@ -1363,7 +1370,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Silk Slippers}}\n<grey>{15% increased Movement Speed}\n<grey>{+18% to Cold Resistance}\n<grey>{+16% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Silk Slippers}}\n<grey>{15% increased Movement Speed}\n<grey>{+18% to Cold Resistance}\n<grey>{+16% to Lightning Resistance}\n\nMovement speed first: you walk through everything. Then two resistances.",
    "level_interval": [
     16,
     31
@@ -1371,7 +1378,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Lunar Amulet}}\n<grey>{+25 to maximum Energy Shield}\n<grey>{+1 to Level of all Spell Skills}\n<grey>{+44 to maximum Life}",
+   "additional_text": "<yellow>{<b>{Lunar Amulet}}\n<grey>{+25 to maximum Energy Shield}\n<grey>{+1 to Level of all Spell Skills}\n<grey>{+44 to maximum Life}\n\nLunar Amulet for Energy Shield. +1 to Level of all Spell Skills rolls from item level 10: check vendors every level.",
    "level_interval": [
     16,
     31
@@ -1379,7 +1386,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+17% to Cold Resistance}\n<grey>{+40 to maximum Mana}",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+17% to Cold Resistance}\n<grey>{+40 to maximum Mana}\n\nRuby Ring for the fire resistance implicit. Add a second resistance and mana.",
    "level_interval": [
     16,
     31
@@ -1387,7 +1394,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+42 to maximum Life}\n<grey>{+18% to Fire Resistance}",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+42 to maximum Life}\n<grey>{+18% to Fire Resistance}\n\nTopaz Ring (level 16) for the lightning resistance implicit. Add life and a second resistance.",
    "level_interval": [
     16,
     31
@@ -1395,7 +1402,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Wide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{25% increased Flask Charges gained}\n<grey>{+46 to maximum Life}\n<grey>{+16% to Cold Resistance}\n<grey>{+18% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Wide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{25% increased Flask Charges gained}\n<grey>{+46 to maximum Life}\n<grey>{+16% to Cold Resistance}\n<grey>{+18% to Lightning Resistance}\n\nWide Belt with life and two resistances.",
    "level_interval": [
     16,
     31
@@ -1403,7 +1410,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Colossal Life Flask}}",
+   "additional_text": "<blue>{<b>{Colossal Life Flask}}\n\nLife flask. Upgrade the base each act.",
    "level_interval": [
     16,
     31
@@ -1411,7 +1418,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Colossal Mana Flask}}",
+   "additional_text": "<blue>{<b>{Colossal Mana Flask}}\n\nMana flask. Upgrade the base each act.",
    "slot_x": 1,
    "level_interval": [
     16,
@@ -1420,7 +1427,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Thawing Charm}}",
+   "additional_text": "<blue>{<b>{Thawing Charm}}\n\nThawing Charm: removes Freeze by itself.",
    "slot_x": 2,
    "level_interval": [
     16,
@@ -1429,7 +1436,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Devouring Sceptre}}\n<grey>{Grants Skill: Level 11 Skeletal Warrior Minion}\n<grey>{35% increased Spirit}\n<grey>{+18 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Devouring Sceptre}}\n<grey>{Grants Skill: Level 11 Skeletal Warrior Minion}\n<grey>{35% increased Spirit}\n<grey>{+18 to Intelligence}\n\nDevouring Sceptre (level 33). 33-38% increased Spirit rolls from item level 16, 39-44% from 33.",
    "level_interval": [
     32,
     45
@@ -1437,7 +1444,7 @@
   },
   {
    "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Plumed Focus}}\n<grey>{46% increased Energy Shield}\n<grey>{16% increased Cast Speed}\n<grey>{+22% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Plumed Focus}}\n<grey>{46% increased Energy Shield}\n<grey>{16% increased Cast Speed}\n<grey>{+22% to Lightning Resistance}\n\nIncreased Energy Shield, cast speed (the totem casts at your speed) and a resistance.",
    "level_interval": [
     32,
     45
@@ -1445,7 +1452,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Altar Robe}}\n<grey>{+38 to maximum Energy Shield}\n<grey>{47% increased Energy Shield}\n<grey>{+22% to Fire Resistance}",
+   "additional_text": "<yellow>{<b>{Altar Robe}}\n<grey>{+38 to maximum Energy Shield}\n<grey>{47% increased Energy Shield}\n<grey>{+22% to Fire Resistance}\n\nFlat and increased Energy Shield together now beat life. Two rune sockets for resistances.",
    "level_interval": [
     32,
     45
@@ -1453,7 +1460,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Gold Circlet}}\n<grey>{+37 to maximum Energy Shield}\n<grey>{+68 to maximum Life}\n<grey>{+22% to Cold Resistance}",
+   "additional_text": "<yellow>{<b>{Gold Circlet}}\n<grey>{+37 to maximum Energy Shield}\n<grey>{+68 to maximum Life}\n<grey>{+22% to Cold Resistance}\n\nEnergy Shield, life and one resistance.",
    "level_interval": [
     32,
     45
@@ -1461,7 +1468,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Intricate Gloves}}\n<grey>{+36 to maximum Energy Shield}\n<grey>{+21% to Fire Resistance}\n<grey>{+22% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Intricate Gloves}}\n<grey>{+36 to maximum Energy Shield}\n<grey>{+21% to Fire Resistance}\n<grey>{+22% to Lightning Resistance}\n\nEnergy Shield and two resistances.",
    "level_interval": [
     32,
     45
@@ -1469,7 +1476,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Feathered Sandals}}\n<grey>{20% increased Movement Speed}\n<grey>{+23% to Cold Resistance}\n<grey>{+21% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Feathered Sandals}}\n<grey>{20% increased Movement Speed}\n<grey>{+23% to Cold Resistance}\n<grey>{+21% to Lightning Resistance}\n\n20% movement speed and two resistances.",
    "level_interval": [
     32,
     45
@@ -1477,7 +1484,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+1 to Level of all Spell Skills}\n<grey>{+66 to maximum Life}\n<grey>{+18 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+1 to Level of all Spell Skills}\n<grey>{+66 to maximum Life}\n<grey>{+18 to Intelligence}\n\nSolar Amulet (level 30) for +10-15 Spirit. Keep +1 to Level of all Spell Skills; add life and Intelligence.",
    "level_interval": [
     32,
     45
@@ -1485,7 +1492,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+21% to Cold Resistance}\n<grey>{20% increased Chaos Damage}",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+21% to Cold Resistance}\n<grey>{20% increased Chaos Damage}\n\nRuby Ring with a second resistance and increased Chaos Damage (19-23% from item level 33).",
    "level_interval": [
     32,
     45
@@ -1493,7 +1500,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+64 to maximum Life}\n<grey>{+58 to maximum Mana}",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+64 to maximum Life}\n<grey>{+58 to maximum Mana}\n\nTopaz Ring with life and mana.",
    "level_interval": [
     32,
     45
@@ -1501,7 +1508,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+70 to maximum Life}\n<grey>{+22% to Cold Resistance}\n<grey>{+60 to maximum Mana}",
+   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+70 to maximum Life}\n<grey>{+22% to Cold Resistance}\n<grey>{+60 to maximum Mana}\n\nOrnate Belt (level 31) with life, mana and a resistance.",
    "level_interval": [
     32,
     45
@@ -1509,7 +1516,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Gargantuan Life Flask}}",
+   "additional_text": "<blue>{<b>{Gargantuan Life Flask}}\n\nLife flask. Upgrade the base each act.",
    "level_interval": [
     32,
     45
@@ -1517,7 +1524,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Gargantuan Mana Flask}}",
+   "additional_text": "<blue>{<b>{Gargantuan Mana Flask}}\n\nMana flask. Upgrade the base each act.",
    "slot_x": 1,
    "level_interval": [
     32,
@@ -1526,7 +1533,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Stone Charm}}",
+   "additional_text": "<blue>{<b>{Stone Charm}}\n\nStone Charm: breaks Stun by itself.",
    "slot_x": 3,
    "level_interval": [
     32,
@@ -1535,7 +1542,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Devouring Sceptre}}\n<grey>{Grants Skill: Level 13 Skeletal Warrior Minion}\n<grey>{36% increased Spirit}\n<grey>{+21 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Devouring Sceptre}}\n<grey>{Grants Skill: Level 13 Skeletal Warrior Minion}\n<grey>{36% increased Spirit}\n<grey>{+21 to Intelligence}\n\nAny sceptre with more increased Spirit than you have. The base matters less than the roll.",
    "level_interval": [
     46,
     53
@@ -1543,7 +1550,7 @@
   },
   {
    "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Whorl Focus}}\n<grey>{58% increased Energy Shield}\n<grey>{18% more Spell Damage}\n<grey>{+26% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Whorl Focus}}\n<grey>{58% increased Energy Shield}\n<grey>{18% more Spell Damage}\n<grey>{+26% to Lightning Resistance}\n\nLook for more Spell Damage (18-19% from item level 40): it multiplies the totem. Keep increased Energy Shield and one resistance.",
    "level_interval": [
     46,
     53
@@ -1551,7 +1558,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Mystic Raiment}}\n<grey>{+44 to maximum Energy Shield}\n<grey>{58% increased Energy Shield}\n<grey>{+27% to Fire Resistance}",
+   "additional_text": "<yellow>{<b>{Mystic Raiment}}\n<grey>{+44 to maximum Energy Shield}\n<grey>{58% increased Energy Shield}\n<grey>{+27% to Fire Resistance}\n\nEnergy Shield robe with flat and increased Energy Shield and a resistance. Two rune sockets for the resistances you lack.",
    "level_interval": [
     46,
     53
@@ -1559,7 +1566,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Jade Tiara}}\n<grey>{+44 to maximum Energy Shield}\n<grey>{+104 to maximum Life}\n<grey>{+27% to Cold Resistance}",
+   "additional_text": "<yellow>{<b>{Jade Tiara}}\n<grey>{+44 to maximum Energy Shield}\n<grey>{+104 to maximum Life}\n<grey>{+27% to Cold Resistance}\n\nEnergy Shield, life and one resistance.",
    "level_interval": [
     46,
     53
@@ -1567,7 +1574,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Pauascale Gloves}}\n<grey>{+43 to maximum Energy Shield}\n<grey>{+26% to Fire Resistance}\n<grey>{+27% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Pauascale Gloves}}\n<grey>{+43 to maximum Energy Shield}\n<grey>{+26% to Fire Resistance}\n<grey>{+27% to Lightning Resistance}\n\nEnergy Shield and two resistances.",
    "level_interval": [
     46,
     53
@@ -1575,7 +1582,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Flax Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+27% to Cold Resistance}\n<grey>{+26% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Flax Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+27% to Cold Resistance}\n<grey>{+26% to Lightning Resistance}\n\nMovement speed first: you walk through everything. Then two resistances.",
    "level_interval": [
     46,
     53
@@ -1583,7 +1590,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{+84 to maximum Life}\n<grey>{+21 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{+84 to maximum Life}\n<grey>{+21 to Intelligence}\n\n+2 to Level of all Spell Skills rolls from item level 41. It raises Dark Effigy, the curses and both auras.",
    "level_interval": [
     46,
     53
@@ -1591,7 +1598,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+27% to Cold Resistance}\n<grey>{25% increased Chaos Damage}",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+27% to Cold Resistance}\n<grey>{25% increased Chaos Damage}\n\nRuby Ring for the fire resistance implicit. Add a second resistance and increased Chaos Damage.",
    "level_interval": [
     46,
     53
@@ -1599,7 +1606,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+26% to Fire Resistance}\n<grey>{+82 to maximum Mana}",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+26% to Fire Resistance}\n<grey>{+82 to maximum Mana}\n\nTopaz Ring with a second resistance and mana.",
    "level_interval": [
     46,
     53
@@ -1607,7 +1614,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+105 to maximum Life}\n<grey>{+27% to Cold Resistance}\n<grey>{+84 to maximum Mana}",
+   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+105 to maximum Life}\n<grey>{+27% to Cold Resistance}\n<grey>{+84 to maximum Mana}\n\nLife, mana and a resistance.",
    "level_interval": [
     46,
     53
@@ -1615,7 +1622,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Transcendent Life Flask}}",
+   "additional_text": "<blue>{<b>{Transcendent Life Flask}}\n\nLife flask. Upgrade the base each act.",
    "level_interval": [
     46,
     60
@@ -1623,7 +1630,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Transcendent Mana Flask}}",
+   "additional_text": "<blue>{<b>{Transcendent Mana Flask}}\n\nMana flask. Upgrade the base each act.",
    "slot_x": 1,
    "level_interval": [
     46,
@@ -1632,7 +1639,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Aromatic Sceptre}}\n<grey>{Grants Skill: Level 14 Skeletal Warrior Minion}\n<grey>{38% increased Spirit}\n<grey>{+24 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Aromatic Sceptre}}\n<grey>{Grants Skill: Level 14 Skeletal Warrior Minion}\n<grey>{38% increased Spirit}\n<grey>{+24 to Intelligence}\n\nAromatic Sceptre (level 54). 45-50% increased Spirit rolls from item level 46.",
    "level_interval": [
     54,
     60
@@ -1640,7 +1647,7 @@
   },
   {
    "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Attuned Focus}}\n<grey>{70% increased Energy Shield}\n<grey>{20% more Spell Damage}\n<grey>{+28% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Attuned Focus}}\n<grey>{70% increased Energy Shield}\n<grey>{20% more Spell Damage}\n<grey>{+28% to Lightning Resistance}\n\n20-21% more Spell Damage rolls from item level 55. Keep increased Energy Shield and one resistance.",
    "level_interval": [
     54,
     60
@@ -1648,7 +1655,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Scholar's Raiment}}\n<grey>{+54 to maximum Energy Shield}\n<grey>{72% increased Energy Shield}\n<grey>{+28% to Fire Resistance}",
+   "additional_text": "<yellow>{<b>{Scholar's Raiment}}\n<grey>{+54 to maximum Energy Shield}\n<grey>{72% increased Energy Shield}\n<grey>{+28% to Fire Resistance}\n\nEnergy Shield robe with flat and increased Energy Shield and a resistance. Two rune sockets for the resistances you lack.",
    "level_interval": [
     54,
     60
@@ -1656,7 +1663,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Noble Circlet}}\n<grey>{+52 to maximum Energy Shield}\n<grey>{70% increased Energy Shield}\n<grey>{+28% to Cold Resistance}",
+   "additional_text": "<yellow>{<b>{Noble Circlet}}\n<grey>{+52 to maximum Energy Shield}\n<grey>{70% increased Energy Shield}\n<grey>{+28% to Cold Resistance}\n\nFlat and increased Energy Shield now, not life, and one resistance.",
    "level_interval": [
     54,
     60
@@ -1664,7 +1671,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Embroidered Gloves}}\n<grey>{+50 to maximum Energy Shield}\n<grey>{+28% to Fire Resistance}\n<grey>{+28% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Embroidered Gloves}}\n<grey>{+50 to maximum Energy Shield}\n<grey>{+28% to Fire Resistance}\n<grey>{+28% to Lightning Resistance}\n\nEnergy Shield and two resistances.",
    "level_interval": [
     54,
     60
@@ -1672,7 +1679,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Studded Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+28% to Cold Resistance}\n<grey>{+28% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Studded Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+28% to Cold Resistance}\n<grey>{+28% to Lightning Resistance}\n\nMovement speed first: you walk through everything. Then two resistances.",
    "level_interval": [
     54,
     60
@@ -1680,7 +1687,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{+110 to maximum Life}\n<grey>{+24 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{+110 to maximum Life}\n<grey>{+24 to Intelligence}\n\n+2 to Level of all Spell Skills, then life (mana regeneration after Soulless Form) and Intelligence.",
    "level_interval": [
     54,
     60
@@ -1688,7 +1695,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+28% to Cold Resistance}\n<grey>{26% increased Chaos Damage}\n<grey>{+95 to maximum Mana}",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+28% to Cold Resistance}\n<grey>{26% increased Chaos Damage}\n<grey>{+95 to maximum Mana}\n\nRuby Ring with a second resistance, increased Chaos Damage and mana.",
    "level_interval": [
     54,
     60
@@ -1696,7 +1703,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+28% to Fire Resistance}\n<grey>{+95 to maximum Mana}\n<grey>{17% increased Cast Speed}",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+28% to Fire Resistance}\n<grey>{+95 to maximum Mana}\n<grey>{17% increased Cast Speed}\n\nTopaz Ring with a second resistance, mana and cast speed.",
    "level_interval": [
     54,
     60
@@ -1704,7 +1711,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+125 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+95 to maximum Mana}",
+   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+125 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+95 to maximum Mana}\n\nLife, mana and a resistance.",
    "level_interval": [
     54,
     60
@@ -1712,7 +1719,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 15 Skeletal Warrior Minion}\n<grey>{41% increased Spirit}\n<grey>{+25 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 15 Skeletal Warrior Minion}\n<grey>{41% increased Spirit}\n<grey>{+25 to Intelligence}\n\nHallowed Sceptre (level 61). 51-55% increased Spirit rolls from item level 60; 41% is listed.",
    "level_interval": [
     61,
     65
@@ -1720,7 +1727,7 @@
   },
   {
    "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Oracular Focus}}\n<grey>{82% increased Energy Shield}\n<grey>{20% more Spell Damage}\n<grey>{+32% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Oracular Focus}}\n<grey>{82% increased Energy Shield}\n<grey>{20% more Spell Damage}\n<grey>{+32% to Lightning Resistance}\n\nFocus with increased Energy Shield, more Spell Damage or cast speed, and one resistance.",
    "level_interval": [
     61,
     65
@@ -1728,7 +1735,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Havoc Raiment}}\n<grey>{+64 to maximum Energy Shield}\n<grey>{84% increased Energy Shield}\n<grey>{+32% to Fire Resistance}",
+   "additional_text": "<yellow>{<b>{Havoc Raiment}}\n<grey>{+64 to maximum Energy Shield}\n<grey>{84% increased Energy Shield}\n<grey>{+32% to Fire Resistance}\n\nEnergy Shield robe with flat and increased Energy Shield and a resistance. Two rune sockets for the resistances you lack.",
    "level_interval": [
     61,
     65
@@ -1736,7 +1743,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Magus Tiara}}\n<grey>{+62 to maximum Energy Shield}\n<grey>{82% increased Energy Shield}\n<grey>{+32% to Cold Resistance}",
+   "additional_text": "<yellow>{<b>{Magus Tiara}}\n<grey>{+62 to maximum Energy Shield}\n<grey>{82% increased Energy Shield}\n<grey>{+32% to Cold Resistance}\n\nFlat and increased Energy Shield and one resistance.",
    "level_interval": [
     61,
     65
@@ -1744,7 +1751,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Adorned Gloves}}\n<grey>{+54 to maximum Energy Shield}\n<grey>{+32% to Fire Resistance}\n<grey>{+32% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Adorned Gloves}}\n<grey>{+54 to maximum Energy Shield}\n<grey>{+32% to Fire Resistance}\n<grey>{+32% to Lightning Resistance}\n\nEnergy Shield and two resistances.",
    "level_interval": [
     61,
     65
@@ -1752,7 +1759,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Elaborate Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+32% to Cold Resistance}\n<grey>{+32% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Elaborate Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+32% to Cold Resistance}\n<grey>{+32% to Lightning Resistance}\n\nMovement speed first: you walk through everything. Then two resistances.",
    "level_interval": [
     61,
     65
@@ -1760,7 +1767,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{+120 to maximum Life}\n<grey>{36% increased Spell Damage}",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{+120 to maximum Life}\n<grey>{36% increased Spell Damage}\n\n+2 to Level of all Spell Skills, life and increased Spell Damage.",
    "level_interval": [
     61,
     65
@@ -1768,7 +1775,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+32% to Cold Resistance}\n<grey>{26% increased Chaos Damage}\n<grey>{+110 to maximum Mana}",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+32% to Cold Resistance}\n<grey>{26% increased Chaos Damage}\n<grey>{+110 to maximum Mana}\n\nRuby Ring with a second resistance, increased Chaos Damage and mana.",
    "level_interval": [
     61,
     65
@@ -1776,7 +1783,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+32% to Fire Resistance}\n<grey>{+110 to maximum Mana}\n<grey>{19% increased Cast Speed}",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+32% to Fire Resistance}\n<grey>{+110 to maximum Mana}\n<grey>{19% increased Cast Speed}\n\nTopaz Ring with a second resistance, mana and cast speed.",
    "level_interval": [
     61,
     65
@@ -1784,7 +1791,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{Flasks gain 0.25 charges per Second}\n<grey>{+145 to maximum Life}\n<grey>{+32% to Cold Resistance}\n<grey>{+110 to maximum Mana}",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{Flasks gain 0.25 charges per Second}\n<grey>{+145 to maximum Life}\n<grey>{+17% to Chaos Resistance}\n<grey>{+110 to maximum Mana}\n\nFine Belt (level 62). Take chaos resistance here: it is your first. Life on it is mana regeneration with Soulless Form.",
    "level_interval": [
     61,
     65
@@ -1792,15 +1799,15 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Ultimate Life Flask}}",
+   "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nLife flask. Upgrade the base each act.",
    "level_interval": [
     61,
-    100
+    65
    ]
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Ultimate Mana Flask}}",
+   "additional_text": "<blue>{<b>{Ultimate Mana Flask}}\n\nMana flask. Upgrade the base each act.",
    "slot_x": 1,
    "level_interval": [
     61,
@@ -1809,7 +1816,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 18 Skeletal Warrior Minion}\n<grey>{46% increased Spirit}\n<grey>{+28 to Intelligence}\n<grey>{+120 to maximum Mana}\n<grey>{50% increased Presence Area of Effect}",
+   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 18 Skeletal Warrior Minion}\n<grey>{46% increased Spirit}\n<grey>{+28 to Intelligence}\n<grey>{+120 to maximum Mana}\n<grey>{50% increased Presence Area of Effect}\n\nFour modifiers now: increased Spirit, Intelligence, mana and increased Presence Area of Effect (46-55% from item level 40). A larger Presence widens Withering Presence and the area where ally kills explode.",
    "level_interval": [
     66,
     78
@@ -1817,7 +1824,7 @@
   },
   {
    "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Sacred Focus}}\n<grey>{90% increased Energy Shield}\n<grey>{20% more Spell Damage}\n<grey>{+34% to Lightning Resistance}\n<grey>{22% increased Cast Speed}",
+   "additional_text": "<yellow>{<b>{Sacred Focus}}\n<grey>{90% increased Energy Shield}\n<grey>{20% more Spell Damage}\n<grey>{+34% to Lightning Resistance}\n<grey>{22% increased Cast Speed}\n\nIncreased Energy Shield, more Spell Damage, cast speed and one resistance.",
    "level_interval": [
     66,
     78
@@ -1825,7 +1832,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{22% increased Energy Shield Recharge Rate}\n<grey>{+78 to maximum Energy Shield}\n<grey>{92% increased Energy Shield}\n<grey>{+34% to Fire Resistance}\n<grey>{+28 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{22% increased Energy Shield Recharge Rate}\n<grey>{+78 to maximum Energy Shield}\n<grey>{92% increased Energy Shield}\n<grey>{+34% to Fire Resistance}\n<grey>{+28 to Intelligence}\n\nSacramental Robe (level 75) for Energy Shield recharge rate. Flat and increased Energy Shield, a resistance and Intelligence.",
    "level_interval": [
     66,
     78
@@ -1833,7 +1840,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Kamasan Tiara}}\n<grey>{+66 to maximum Energy Shield}\n<grey>{88% increased Energy Shield}\n<grey>{+34% to Cold Resistance}\n<grey>{+26 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Kamasan Tiara}}\n<grey>{+66 to maximum Energy Shield}\n<grey>{88% increased Energy Shield}\n<grey>{+34% to Cold Resistance}\n<grey>{+26 to Intelligence}\n\nFlat and increased Energy Shield, a resistance and Intelligence.",
    "level_interval": [
     66,
     78
@@ -1841,7 +1848,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Vaal Gloves}}\n<grey>{+55 to maximum Energy Shield}\n<grey>{84% increased Energy Shield}\n<grey>{+34% to Fire Resistance}\n<grey>{+34% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Vaal Gloves}}\n<grey>{+55 to maximum Energy Shield}\n<grey>{84% increased Energy Shield}\n<grey>{+18% to Chaos Resistance}\n<grey>{+34% to Lightning Resistance}\n\nFlat and increased Energy Shield, one elemental resistance and chaos resistance.",
    "level_interval": [
     66,
     78
@@ -1849,7 +1856,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Sandsworn Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+56 to maximum Energy Shield}\n<grey>{+34% to Cold Resistance}\n<grey>{+34% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Sandsworn Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+56 to maximum Energy Shield}\n<grey>{+34% to Cold Resistance}\n<grey>{+18% to Chaos Resistance}\n\n30% movement speed, Energy Shield, one elemental resistance and chaos resistance.",
    "level_interval": [
     66,
     78
@@ -1857,7 +1864,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+13 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{40% increased maximum Energy Shield}\n<grey>{38% increased Spell Damage}\n<grey>{19% increased Cast Speed}",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+13 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{40% increased maximum Energy Shield}\n<grey>{38% increased Spell Damage}\n<grey>{19% increased Cast Speed}\n\n+2 to Level of all Spell Skills, increased maximum Energy Shield, spell damage and cast speed.",
    "level_interval": [
     66,
     78
@@ -1865,7 +1872,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+26% to Fire Resistance}\n<grey>{+34% to Cold Resistance}\n<grey>{30% increased Chaos Damage}\n<grey>{+130 to maximum Mana}\n<grey>{19% increased Cast Speed}",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+26% to Fire Resistance}\n<grey>{+34% to Cold Resistance}\n<grey>{30% increased Chaos Damage}\n<grey>{+130 to maximum Mana}\n<grey>{19% increased Cast Speed}\n\nRuby Ring with a second resistance, increased Chaos Damage, mana and cast speed.",
    "level_interval": [
     66,
     78
@@ -1873,7 +1880,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+26% to Lightning Resistance}\n<grey>{+34% to Fire Resistance}\n<grey>{30% increased Chaos Damage}\n<grey>{+130 to maximum Mana}\n<grey>{19% increased Cast Speed}",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+26% to Lightning Resistance}\n<grey>{+34% to Fire Resistance}\n<grey>{30% increased Chaos Damage}\n<grey>{+130 to maximum Mana}\n<grey>{19% increased Cast Speed}\n\nTopaz Ring with a second resistance, increased Chaos Damage, mana and cast speed.",
    "level_interval": [
     66,
     78
@@ -1881,7 +1888,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{Flasks gain 0.28 charges per Second}\n<grey>{+165 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{+115 to maximum Mana}\n<grey>{+18% to Chaos Resistance}",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{Flasks gain 0.28 charges per Second}\n<grey>{+165 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{+115 to maximum Mana}\n<grey>{+18% to Chaos Resistance}\n\nLife, mana, a resistance and chaos resistance.",
    "level_interval": [
     66,
     78
@@ -1889,7 +1896,15 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Amethyst Charm}}",
+   "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nLife flask. It only matters when your Energy Shield is gone.",
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Amethyst Charm}}\n\nAmethyst Charm: fires when you take a chaos hit.",
    "slot_x": 4,
    "level_interval": [
     66,
@@ -1898,7 +1913,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 20 Skeletal Warrior Minion}\n<grey>{48% increased Spirit}\n<grey>{+30 to Intelligence}\n<grey>{+140 to maximum Mana}\n<grey>{60% increased Presence Area of Effect}",
+   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 20 Skeletal Warrior Minion}\n<grey>{48% increased Spirit}\n<grey>{+30 to Intelligence}\n<grey>{+140 to maximum Mana}\n<grey>{60% increased Presence Area of Effect}\n\n48% increased Spirit is listed; 51-55% rolls from item level 60. Keep increased Presence Area of Effect, mana and Intelligence.",
    "level_interval": [
     79,
     100
@@ -1906,7 +1921,7 @@
   },
   {
    "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Tasalian Focus}}\n<grey>{+82 to maximum Energy Shield}\n<grey>{94% increased Energy Shield}\n<grey>{21% more Spell Damage}\n<grey>{+38% to Lightning Resistance}\n<grey>{25% increased Cast Speed}",
+   "additional_text": "<yellow>{<b>{Tasalian Focus}}\n<grey>{+70 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{21% more Spell Damage}\n<grey>{+38% to Lightning Resistance}\n<grey>{22% increased Cast Speed}\n\nFlat and increased Energy Shield, 20-21% more Spell Damage, cast speed and one resistance. Only the more Spell Damage roll is top tier here.",
    "level_interval": [
     79,
     100
@@ -1914,7 +1929,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{23% increased Energy Shield Recharge Rate}\n<grey>{+88 to maximum Energy Shield}\n<grey>{102% increased Energy Shield}\n<grey>{+52 to Spirit}\n<grey>{+38% to Fire Resistance}\n<grey>{+30 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{23% increased Energy Shield Recharge Rate}\n<grey>{+88 to maximum Energy Shield}\n<grey>{102% increased Energy Shield}\n<grey>{+52 to Spirit}\n<grey>{+38% to Fire Resistance}\n<grey>{+30 to Intelligence}\n\n+ to Spirit (51-53 rolls from item level 60) pays for the third curse. Then flat and increased Energy Shield, a resistance and Intelligence.",
    "level_interval": [
     79,
     100
@@ -1922,7 +1937,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+68 to maximum Energy Shield}\n<grey>{95% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+30 to Intelligence}\n<grey>{+20% to Chaos Resistance}",
+   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+68 to maximum Energy Shield}\n<grey>{88% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+30 to Intelligence}\n<grey>{+20% to Chaos Resistance}\n\nFlat and increased Energy Shield, a resistance, Intelligence and chaos resistance.",
    "level_interval": [
     79,
     100
@@ -1930,7 +1945,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+56 to maximum Energy Shield}\n<grey>{92% increased Energy Shield}\n<grey>{+38% to Fire Resistance}\n<grey>{+38% to Lightning Resistance}\n<grey>{+18% to Chaos Resistance}",
+   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+56 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{+38% to Fire Resistance}\n<grey>{+38% to Lightning Resistance}\n<grey>{+18% to Chaos Resistance}\n\nFlat and increased Energy Shield, two resistances and chaos resistance.",
    "level_interval": [
     79,
     100
@@ -1938,7 +1953,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+57 to maximum Energy Shield}\n<grey>{90% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+38% to Lightning Resistance}",
+   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+57 to maximum Energy Shield}\n<grey>{90% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+38% to Lightning Resistance}\n\n30% movement speed, flat and increased Energy Shield and two resistances.",
    "level_interval": [
     79,
     100
@@ -1946,7 +1961,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+14 to Spirit}\n<grey>{+3 to Level of all Spell Skills}\n<grey>{44% increased maximum Energy Shield}\n<grey>{40% increased Spell Damage}\n<grey>{20% increased Cast Speed}\n<grey>{+28 to Intelligence}",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+14 to Spirit}\n<grey>{+3 to Level of all Spell Skills}\n<grey>{44% increased maximum Energy Shield}\n<grey>{40% increased Spell Damage}\n<grey>{20% increased Cast Speed}\n<grey>{+28 to Intelligence}\n\n+3 to Level of all Spell Skills needs item level 75. Then increased maximum Energy Shield, spell damage, cast speed and Intelligence.",
    "level_interval": [
     79,
     100
@@ -1954,7 +1969,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n<grey>{34% increased Chaos Damage}\n<grey>{+150 to maximum Mana}\n<grey>{19% increased Cast Speed}\n<grey>{+20% to Chaos Resistance}",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n<grey>{34% increased Chaos Damage}\n<grey>{+150 to maximum Mana}\n<grey>{19% increased Cast Speed}\n<grey>{+20% to Chaos Resistance}\n\nRuby Ring with a second resistance, increased Chaos Damage, mana, cast speed and chaos resistance.",
    "level_interval": [
     79,
     100
@@ -1962,7 +1977,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+27% to Lightning Resistance}\n<grey>{+38% to Fire Resistance}\n<grey>{34% increased Chaos Damage}\n<grey>{+150 to maximum Mana}\n<grey>{19% increased Cast Speed}\n<grey>{+20% to Chaos Resistance}",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+27% to Lightning Resistance}\n<grey>{+38% to Fire Resistance}\n<grey>{34% increased Chaos Damage}\n<grey>{+150 to maximum Mana}\n<grey>{19% increased Cast Speed}\n<grey>{+20% to Chaos Resistance}\n\nTopaz Ring with a second resistance, increased Chaos Damage, mana, cast speed and chaos resistance.",
    "level_interval": [
     79,
     100
@@ -1970,7 +1985,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+170 to maximum Life}\n<grey>{+38% to Cold Resistance}\n<grey>{+118 to maximum Mana}\n<grey>{+20% to Chaos Resistance}\n<grey>{+38% to Fire Resistance}",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+170 to maximum Life}\n<grey>{+38% to Cold Resistance}\n<grey>{+118 to maximum Mana}\n<grey>{+20% to Chaos Resistance}\n<grey>{+38% to Fire Resistance}\n\nFine Belt with three charm slots. Life, mana, chaos resistance and two resistances.",
    "level_interval": [
     79,
     100

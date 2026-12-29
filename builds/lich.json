@@ -4,26 +4,214 @@
   "class": "Witch",
   "ascendancy": "Lich",
   "default_attribute": "Intelligence",
-  "tagline": "",
+  "tagline": "Curse auras make enemies near you explode when they die, a swarm of insects poisons them, and one Dark Effigy totem bombards whatever is poisoned. You place the totem and walk.",
   "buttons": {
     "maps": "1",
     "bosses": "2",
-    "maps_detail": "",
-    "bosses_detail": ""
+    "maps_detail": "Place Dark Effigy at each pack, or every 8 seconds, without stopping. The Blasphemy curses, Withering Presence and Ravenous Swarm are always on, and Rupture the Soul explosions clear what the totem starts. Weak packs die with nothing pressed. Until the end of Act 3 you cast Contagion and Essence Drain as well (2 buttons, 3 from level 31).",
+    "bosses_detail": "Dark Effigy every 8 seconds, and Contagion about every 13 seconds. Contagion gives the totem a second debuff to shoot at, which by the gem text is a second projectile per cast."
   },
-  "summary": [],
-  "how_it_works": [],
-  "strengths": [],
-  "weaknesses": [],
-  "originality": "",
-  "evidence": "",
-  "verify_in_game": [],
-  "guild_handoffs": [],
-  "crafting": [],
+  "summary": [
+    "Curse Walker is a chaos build that deals no damage over time of its own. Blasphemy keeps Despair and Enfeeble (later also Temporal Chains) on every enemy within about 5 metres. Rupture the Soul gives each Cursed enemy a 33% chance to explode for a quarter of its maximum life when it dies. Ravenous Swarm poisons whatever is close, and Dark Effigy fires at every enemy that carries a chaos damage over time debuff.",
+    "The Withering Disintegration keystone is the twist. It removes your own damage over time and makes Withered raise chaos hit damage taken instead. Withering Presence applies Withered for free, so one aura boosts both the totem and the explosions. Contagion stays only as a marker: one more debuff on a boss is one more projectile.",
+    "Choose this for relaxed mapping behind a large Energy Shield with Eternal Life. Do not choose it for fast boss kills. The damage line on this page is one Ravenous Swarm, because the compiler cannot select the totem's projectile or the explosion. Their Path of Building figures were read by hand and are quoted in the stage notes with their assumptions. Several interactions the build depends on are untested: read \"Verify in game\" before you commit."
+  ],
+  "how_it_works": [
+    {
+      "title": "Curses without casting",
+      "text": "Blasphemy (level 26) turns socketed curses into auras for 60 Spirit each, at 41-47% less magnitude. Despair lowers chaos resistance. Enfeeble makes enemies deal less damage. Incessant Cacophony allows a second curse and Whispers of Doom a third (Temporal Chains). Zone of Control makes everything you Curse Hindered, which two passives turn into 55% increased hit damage."
+    },
+    {
+      "title": "Cursed enemies explode",
+      "text": "Rupture the Soul: Cursed Enemies killed by you, or by Allies in your Presence, have a 33% chance to explode, dealing a quarter of their maximum Life as Chaos damage. The explosion is a share of monster life, so it keeps pace with map tier without gear. Path of Building models it as a chaos hit with a 2.2 metre radius that your increased Chaos Damage, Despair and Withered scale: about twice the life of a normal monster of the same level at the last stage. That scaling is not tested in game. Your Presence is 4 metres by default: fight close."
+    },
+    {
+      "title": "The swarm marks, the totem shoots",
+      "text": "Ravenous Swarm (30 Spirit) sends 3-5 untargetable swarms at anything within 4 metres. They poison and break armour. Dark Effigy is a totem that lasts 8 seconds. Each cast it fires one projectile at every nearby enemy afflicted by a chaos damage over time debuff, and more projectiles at enemies with more debuffs. Since 1.0 you pay the cost of every totem cast."
+    },
+    {
+      "title": "Withered becomes hit damage",
+      "text": "Withering Disintegration: Withered you inflict also increases Chaos Hit Damage Taken; you deal no Damage over Time. Withering Presence adds a Withered stack every 1.4-1.7 seconds. With the duration passives and Prolonged Duration II a stack lasts about 16 seconds, so a boss holds the maximum of 10. Wither Away and two small nodes raise each stack from 5% to 7%: 70% at 10 stacks in Path of Building."
+    },
+    {
+      "title": "Contagion is only a marker",
+      "text": "After the keystone Contagion deals nothing. You cast it on bosses and rares because Dark Effigy fires one projectile per debuff: poison plus Contagion is two. It still spreads to nearby enemies when its target dies."
+    },
+    {
+      "title": "Energy Shield and Eternal Life",
+      "text": "No life nodes: the tree stacks Energy Shield (8,320 at the last stage). Soulless Form and Heavy Buffer make 15% of damage bypass Energy Shield, and Eternal Life says your Life cannot change while you have Energy Shield. Together that 15% is simply not taken while the shield is up. Enfeeble and Temporal Chains auras weaken and slow everything near you."
+    },
+    {
+      "title": "Mana comes from life",
+      "text": "Soulless Form replaces mana regeneration with 6% of maximum life per second, and Clarity II and passives increase it: 173.5 per second at the last stage. The totem spends about 100 per second there (47 per cast, 2.16 casts per second in Path of Building). Efficiency II is what keeps that affordable."
+    }
+  ],
+  "strengths": [
+    "One button in maps and two on bosses from the end of Act 3. Nothing to aim: the totem picks its own targets.",
+    "Explosions deal a quarter of monster life, so pack clear does not depend on your gear.",
+    "No unique item needed. Blasphemy is cut at level 26, Dark Effigy and Despair at 31.",
+    "Strong passive defence at the last stage: 8,320 Energy Shield, 75% to all four resistances, Enfeeble and Temporal Chains auras.",
+    "Gets better in a party: kills by allies in your Presence also explode.",
+    "Gear is ordinary Energy Shield rares. The listed gear carries spare elemental resistance at every stage after Act 3."
+  ],
+  "weaknesses": [
+    "Low single-target damage, and part of it is unverified. Path of Building's Full DPS for Dark Effigy is 59,123 at the last stage in the best case; by the gem text it is about 39,400 with poison and Contagion on the boss, and 19,700 with poison alone.",
+    "The damage line on this page is one Ravenous Swarm (473 per second at the last stage), not the build. The explosion and totem figures are hand readings from Path of Building.",
+    "Explosions reach 2.2 metres and happen on 33% of kills. Sparse packs do not chain.",
+    "The engine rests on interactions nobody has tested: swarm and totem kills counting for Rupture the Soul, swarm poison marking for Dark Effigy, and a Contagion that deals no damage still counting as a debuff.",
+    "You must stand close: the swarm reaches 4 metres, the curse auras about 5, your Presence 4.",
+    "Levels 1-30 are an ordinary two-button Contagion and Essence Drain character, and Act 3 bosses are slow.",
+    "No chaos resistance in the campaign (17% at level 65, 67% in early maps). Chaos damage removes Energy Shield twice as fast.",
+    "Spirit is tight: 290 of 314 reserved at the last stage. The third curse needs + to Spirit on the body armour."
+  ],
+  "originality": "The Lich on the ladder is a damage over time caster: 65% of self-found Liches use Essence Drain, 64% Contagion and 59% Dark Effigy. This build deals no damage over time. It takes Withering Disintegration so Withering Presence multiplies chaos hits, clears maps with Rupture the Soul explosions fed by Blasphemy auras, and uses Ravenous Swarm poison as the marker for Dark Effigy. Dark Effigy, Contagion and Eternal Life are shared with the ladder build; Contagion is kept only as a marker.",
+  "evidence": "Lich is 3.1% of the self-found ladder and 5.2% of hardcore self-found (poe.ninja, 18 days into the league). Eternal Life is on 276 self-found characters, the highest at level 100. Blasphemy is on 1,492 self-found characters, Ravenous Swarm on 1,004, Withering Presence on 726 and Dark Effigy on 258. Each part is proven. The combination is not on the ladder: there is no evidence for a Lich without damage over time, or for Rupture the Soul as the main map clear.",
+  "verify_in_game": [
+    {
+      "claim": "Kills by Ravenous Swarm count for Rupture the Soul. The passive says \"killed by you, or by Allies in your Presence\"; the swarms are minions and stay within 4 metres.",
+      "status": "inferred",
+      "if_false": "Nothing to change: Dark Effigy then starts every chain, so place it on every pack. Maps stay at one button but weak packs no longer die untouched."
+    },
+    {
+      "claim": "Kills by Dark Effigy count for Rupture the Soul, as your kills or as kills by an ally in your Presence.",
+      "status": "inferred",
+      "if_false": "Place the totem within 4 metres of you and get increased Presence Area of Effect on the sceptre. If its kills never explode, wear Gravebind from a guildmate (kills in your Presence count as yours). Without either, refund Withering Disintegration and kill with Contagion and Essence Drain."
+    },
+    {
+      "claim": "Dark Effigy fires at enemies poisoned by Ravenous Swarm. The gem says \"afflicted by a Chaos damage over time Debuff\" and does not say whose. Path of Building counts poison.",
+      "status": "inferred",
+      "if_false": "Cast Contagion on one enemy per pack: it spreads when the target dies. Maps become two buttons."
+    },
+    {
+      "claim": "Withering Disintegration does not stop Ravenous Swarm from poisoning. The swarms are minions and the keystone says \"You deal no Damage over Time\". Path of Building keeps the swarm's poison.",
+      "status": "inferred",
+      "if_false": "Mark targets with Contagion instead, as above."
+    },
+    {
+      "claim": "A Contagion that deals no damage (after Withering Disintegration) still counts as a chaos damage over time debuff for Dark Effigy.",
+      "status": "unverified",
+      "if_false": "Bosses get one projectile per cast from poison alone (about 19,700 per second at the last stage). If poison does not count either, refund Withering Disintegration (one point) and play Contagion, Essence Drain and Dark Effigy: three buttons, and the totem loses the Withered bonus."
+    },
+    {
+      "claim": "Rupture the Soul explosions are chaos hits that scale with increased Chaos Damage, damage against Hindered enemies, Despair and Withered. Path of Building models them this way: one explosion is 0.6 times the life of a same-level normal monster at level 31, 1.4 times at level 65 and 2.0 times at level 90.",
+      "status": "inferred",
+      "if_false": "Each explosion is a flat quarter of life. One no longer kills a neighbour of the same size; clear is slower and leans more on Dark Effigy. Nothing to change."
+    },
+    {
+      "claim": "Withered from Withering Presence reaches 10 stacks on a boss and, with the keystone, each stack adds 7% chaos hit damage taken. Durations (16.9 seconds) and the 70% total are Path of Building's.",
+      "status": "inferred",
+      "if_false": "Boss damage is the one-stack figure: about 12,400 per second per projectile at the last stage instead of 19,700. Nothing to change."
+    },
+    {
+      "claim": "Concentrated Area's 30% more Area Damage applies to Dark Effigy's projectiles. Path of Building applies it and shrinks the totem's reach from 12 metres to 8.4, still twice the 4 metres you fight in. The game lists it as a recommended support.",
+      "status": "inferred",
+      "if_false": "Swap it for Rapid Casting II (Rapid Casting I before level 45)."
+    },
+    {
+      "claim": "Mysticism and Dreamcatcher are active while the totem fires. Both need full Energy Shield, and Mysticism turns spell costs into Energy Shield costs. All listed totem figures assume they are active.",
+      "status": "unverified",
+      "if_false": "Expect the lower figure: 15,630 per second per projectile at the last stage instead of 19,708. Remove Mysticism II and keep the 30 Spirit free."
+    },
+    {
+      "claim": "Eternal Life cancels the 15% of damage that Soulless Form and Heavy Buffer send past Energy Shield. Published Lich guides use the same three passives this way.",
+      "status": "inferred",
+      "if_false": "Refund Heavy Buffer (40% increased Energy Shield, one notable) and keep a life flask on the bar."
+    },
+    {
+      "claim": "Dark Effigy at 20% quality has a limit of 2 totems (the gem data lists \"Limit (0-1) Totems\" from quality). Path of Building does not count it and no listed figure uses it.",
+      "status": "unverified",
+      "if_false": "Nothing to change. Put quality on Blasphemy instead."
+    },
+    {
+      "claim": "Whispers of Doom's \"Double Activation Delay of Curses\" does not make Blasphemy auras noticeably slower to curse enemies that walk in. Only the last stage uses it.",
+      "status": "unverified",
+      "if_false": "Refund Whispers of Doom and the node before it, remove Temporal Chains, and spend the 60 Spirit and two points on Energy Shield."
+    },
+    {
+      "claim": "Optional test, not used in this guide: Wasting Hex socketed in Blasphemy puts a chaos debuff on every enemy the aura curses. The game data lets it support aura curses.",
+      "status": "unverified",
+      "if_false": "Ignore it. If it works, it replaces Contagion and bosses need only the totem."
+    },
+    {
+      "claim": "Impending Doom does not work in Blasphemy: the gem supports \"Curse Skills you cast yourself\" and its data excludes auras. Not used in this guide.",
+      "status": "confirmed",
+      "if_false": "Nothing to change."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "Gravebind",
+      "why": "Gloves, level 5: \"Enemies in your Presence killed by anyone count as being killed by you instead\". Insurance if swarm or totem kills do not trigger Rupture the Soul. Optional: it has little Energy Shield and only cold resistance."
+    },
+    {
+      "item": "Veilpiercer",
+      "why": "Ring: 20-40% increased Damage with Hits against targets in your Presence, Intelligence and mana, and your curses affect Hexproof enemies. Optional."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Weapon 1",
+      "steps": [
+        "Every sceptre has 100 Spirit. Use a base that grants Skeletal Warrior: Rattling (level 1), Lupine (12), Ochre (21), Devouring (33), Aromatic (54) or Hallowed (61).",
+        "The modifier that matters is increased Spirit, a prefix: 27-32% from item level 8, 33-38% from 16, 39-44% from 33, 45-50% from 46, 51-55% from 60.",
+        "Check every vendor after each level-up. On a white sceptre: Orb of Transmutation, Orb of Augmentation, Regal Orb. Keep it if increased Spirit lands.",
+        "Put Forgemarks on the modifiers you do not want before the first reforge at Varric's bench, then fill open slots with Exalted Orbs. Good extras: increased Presence Area of Effect (suffix, from item level 23), mana and Intelligence."
+      ]
+    },
+    {
+      "slot": "Weapon 2",
+      "steps": [
+        "Use the highest Energy Shield focus you can equip.",
+        "Prefixes: more Spell Damage (10-12% from item level 1, 16-17% from 25, 18-19% from 40, 20-21% from 55), increased Energy Shield and flat Energy Shield. Suffixes: cast speed and one resistance.",
+        "more Spell Damage is the one to fish for: Transmute and Augment white foci until it shows, then Regal."
+      ]
+    },
+    {
+      "slot": "Amulet",
+      "steps": [
+        "Use a Solar Amulet (level 30) for the +10-15 Spirit implicit.",
+        "+ to Level of all Spell Skills is a prefix: +1 from item level 10, +2 from 41, +3 from 75. It raises Dark Effigy, the curses and both auras. Check vendors after every level-up.",
+        "After that: increased maximum Energy Shield, spell damage and cast speed."
+      ]
+    },
+    {
+      "slot": "Body Armour",
+      "steps": [
+        "Take the highest Energy Shield robe you can wear. Sacramental Robe (level 75) adds Energy Shield recharge rate.",
+        "Prefixes: flat Energy Shield, increased Energy Shield and + to Spirit (30-33 from item level 16, 43-46 from 46, 51-53 from 60). Spirit on the robe is what pays for the third curse.",
+        "Add two rune sockets with Artificer's Orbs and fill them with the resistances you lack."
+      ]
+    },
+    {
+      "slot": "Helmet, gloves, boots, rings, belt",
+      "steps": [
+        "These carry your resistances. Ruby and Topaz Rings give 20-30% from the implicit alone.",
+        "A Greater resistance essence on a magic item guarantees 31-35% of one resistance; then use a Regal Orb.",
+        "Desert, Glacial and Storm Runes in sockets close the last gap without replacing a piece.",
+        "From the first maps put chaos resistance on gloves, boots and belt: 16-19% rolls from item level 56."
+      ]
+    },
+    {
+      "slot": "Gems",
+      "steps": [
+        "Lesser Jeweller's Orbs: third socket on Dark Effigy first, then Blasphemy, Withering Presence and Ravenous Swarm.",
+        "Greater Jeweller's Orb: Dark Effigy in Act 4, then Blasphemy for the third curse. Perfect Jeweller's Orb: Dark Effigy.",
+        "Gemcutter's Prisms: Dark Effigy first. See \"Verify in game\" for what 20% quality may do.",
+        "Keep the curse gems levelled. Below gem level 18 a curse does not apply to monsters above a level set by the gem: 74 at gem level 15, 78 at 17."
+      ]
+    }
+  ],
   "endgame": {
-    "atlas": "",
-    "upgrades": [],
-    "pinnacle": ""
+    "atlas": "Favour dense maps and Breach: packed monsters chain more explosions and all stand in the swarm. Avoid map modifiers that reduce the effect of curses on monsters: without the curse nothing explodes. Be careful with extra chaos damage until your chaos resistance is 75%, because chaos damage removes Energy Shield twice as fast. Skip modifiers that add many rare or unique monsters if kills feel slow.",
+    "upgrades": [
+      "Dark Effigy to 20% quality with Gemcutter's Prisms. The gem data says this allows a second totem (unverified).",
+      "Sceptre with 51-55% increased Spirit or better, and 56-65% increased Presence Area of Effect.",
+      "A fifth socket on Blasphemy and a test of Wasting Hex in it (see \"Verify in game\").",
+      "+ to Spirit on the amulet as well (43-46 from item level 46): room to keep Mysticism II and Clarity II without Spirit on the robe.",
+      "More Energy Shield on every armour piece, toward 10,000.",
+      "Veilpiercer from a guildmate, if one drops."
+    ],
+    "pinnacle": "Expect slow but safe fights on the quest Arbiters, which give unlimited revives. A lone boss never explodes, so all damage is Dark Effigy plus the swarm. Stay within 4 metres so Withering Presence builds 10 stacks (about 15 seconds) and the swarm keeps its poison on the boss, keep Contagion up, and re-place the totem every 8 seconds. Best case in Path of Building is 59,123 damage per second; plan for 20,000 to 40,000. Repeatable pinnacle versions are a stretch for this build."
   },
   "config": {
     "conditionEnemyPoisoned": true,
@@ -35,6 +223,9 @@
       "id": "act1",
       "label": "Act 1",
       "level": 15,
+      "config": {
+        "multiplierWitheredStackCount": 0
+      },
       "passives": [
         "Raw Destruction",
         "Practiced Signs",
@@ -55,16 +246,19 @@
       "skills": [
         {
           "granted": "Skeletal Warrior",
-          "level": 5
+          "level": 5,
+          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
         },
         {
           "gem": "Skeletal Sniper",
           "level": 5,
-          "count": 3
+          "count": 3,
+          "note": "Automatic. Three Snipers, 37 Spirit each at gem level 5. They leave in Act 2 when Blasphemy needs the Spirit."
         },
         {
           "gem": "Ravenous Swarm",
-          "level": 5
+          "level": 5,
+          "note": "Automatic. 30 Spirit, from level 10. Swarms attack and poison anything within 4 metres of you."
         },
         {
           "gem": "Contagion",
@@ -72,83 +266,105 @@
           "supports": [
             "Magnified Area I"
           ],
-          "main": true
+          "note": "Pressed, once per pack. When the target dies it spreads to nearby enemies and takes Essence Drain's debuff with it."
         },
         {
           "gem": "Essence Drain",
           "level": 5,
           "supports": [
             "Swift Affliction I"
-          ]
+          ],
+          "main": true,
+          "note": "Pressed, on rares and bosses, and on a Contagion target when a pack is large. From level 6."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nGrim Bane\nRattling Sceptre\nItem Level: 12\nImplicits: 1\nGrants Skill: Level 5 Skeletal Warrior Minion\n24% increased Spirit\n+8 to Intelligence",
-          "advice": ""
+          "advice": "Buy or pick up the first sceptre you see: every sceptre has 100 Spirit. A Rattling Sceptre grants Skeletal Warriors. 20-26% increased Spirit can roll from level 1."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: MAGIC\nWoven Focus\nItem Level: 12\n+20 to maximum Energy Shield\n10% increased Cast Speed",
-          "advice": ""
+          "advice": "Any focus with Energy Shield. Cast speed is a bonus."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nHexer's Robe\nItem Level: 13\n+21 to maximum Energy Shield\n+25 to maximum Life\n+12% to Cold Resistance",
-          "advice": ""
+          "item": "Rarity: RARE\nDusk Shroud\nHexer's Robe\nItem Level: 14\n+21 to maximum Energy Shield\n+25 to maximum Life\n+12% to Cold Resistance",
+          "advice": "Energy Shield robe with life and a resistance."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: MAGIC\nWicker Tiara\nItem Level: 12\n+19 to maximum Energy Shield\n+22 to maximum Life",
-          "advice": ""
+          "advice": "Tiara with Energy Shield and life."
         },
         {
           "slot": "Gloves",
           "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 12\n+22 to maximum Life\n+9% to Fire Resistance",
-          "advice": ""
+          "advice": "Life and one resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 12\n10% increased Movement Speed\n+12% to Lightning Resistance",
-          "advice": ""
+          "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 13\n10% increased Movement Speed\n+12% to Lightning Resistance",
+          "advice": "Movement speed first: you walk through everything. Then a resistance."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 12\nImplicits: 1\n+12 to Intelligence\n+24 to maximum Life",
-          "advice": ""
+          "advice": "Lapis Amulet for Intelligence, which gems need."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 12\nImplicits: 1\n+24% to Fire Resistance\n+20 to maximum Mana",
-          "advice": ""
+          "advice": "A Ruby Ring from a vendor: 20-30% fire resistance from the implicit."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n+9% to Lightning Resistance",
-          "advice": ""
+          "advice": "A Lazuli Ring: mana for Contagion and Essence Drain."
         },
         {
           "slot": "Belt",
           "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\nImplicits: 2\nHas 1 Charm Slot\n32% increased Life Recovery from Flasks\n+24 to maximum Life",
-          "advice": ""
+          "advice": "Any belt with life."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
-          "advice": ""
+          "advice": "Life flask. Upgrade the base each act."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
-          "advice": ""
+          "advice": "Mana flask. Upgrade the base each act."
         }
+      ],
+      "goal": "A normal Contagion and Essence Drain start, with a sceptre, Skeletal Snipers and Ravenous Swarm doing part of the work. Two buttons.",
+      "passive_notes": "Raw Destruction and Entropy for spell and chaos damage, Practiced Signs for cast speed, Pure Energy and Dampening Shield for Energy Shield. Every point is still in the level 90 tree.",
+      "gear_priorities": [
+        "Any sceptre, as soon as you see one: 100 Spirit.",
+        "Increased Spirit on the sceptre: 141 Spirit is in use (three Skeletal Snipers and Ravenous Swarm), 154 listed.",
+        "Life and Energy Shield on every piece.",
+        "Movement speed on boots.",
+        "Cold resistance before Count Geonor."
+      ],
+      "notes": [
+        "Buttons: 2. Contagion on the first enemy of a pack, Essence Drain on anything that does not die.",
+        "Levels 1-5: cast Contagion and let the sceptre's Skeletal Warriors finish the target so it spreads. Level 6: add Essence Drain.",
+        "Cut Skeletal Sniper as soon as you hold a sceptre. One fits at first (65 Spirit at gem level 2). Three fit at gem level 5 (37 Spirit each) with the listed sceptre.",
+        "The Gembloom Skull (+30 Spirit) comes from the King in the Mists. Use it at once, and cut Ravenous Swarm from your first Uncut Spirit Gem (level 10).",
+        "The compiler's 54.73 damage per second is the hit of Essence Drain against a pinnacle boss, without its damage over time. That figure is not useful this early.",
+        "Resistances are not capped here (33% fire, 22% cold, 21% lightning) and do not need to be: Act 1 has no penalty."
       ]
     },
     {
       "id": "act2",
       "label": "Act 2",
       "level": 31,
+      "config": {
+        "multiplierWitheredStackCount": 5
+      },
       "passives": [
         "Lingering Horror",
         "Zone of Control",
@@ -180,28 +396,32 @@
               "level": 9
             }
           ],
-          "label": "Curse aura"
+          "label": "Curse aura",
+          "note": "Automatic aura, 60 Spirit, from level 26. Despair (level 31) lowers the chaos resistance of everything near you and makes it Cursed for Rupture the Soul. Use Enfeeble from level 26 to 30."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 9,
           "supports": [
             "Escalating Poison"
-          ]
+          ],
+          "note": "Automatic. 30 Spirit. Escalating Poison lets each enemy carry one more poison from the swarm."
         },
         {
           "gem": "Withering Presence",
-          "level": 9
+          "level": 9,
+          "note": "Automatic aura, 30 Spirit. Withers enemies in your Presence so they take more damage over time."
         },
         {
           "gem": "Dark Effigy",
           "level": 9,
           "supports": [
             "Controlled Destruction",
-            "Heavy Projectiles I",
+            "Concentrated Area",
             "Efficiency I"
           ],
-          "main": true
+          "full_dps": true,
+          "note": "Pressed, from level 31. A totem that lasts 8 seconds and fires at every enemy within about 8 metres that has a chaos damage over time debuff. Concentrated Area: 30% more Area Damage, shorter reach and smaller impact."
         },
         {
           "gem": "Contagion",
@@ -209,7 +429,8 @@
           "supports": [
             "Prolonged Duration I",
             "Magnified Area I"
-          ]
+          ],
+          "note": "Pressed, once per pack."
         },
         {
           "gem": "Essence Drain",
@@ -217,79 +438,100 @@
           "supports": [
             "Swift Affliction I",
             "Rapid Casting I"
-          ]
+          ],
+          "main": true,
+          "note": "Pressed, on rares and bosses. It leaves the build when you take Withering Disintegration in Act 3."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 9
+          "level": 9,
+          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nGrim Bane\nOchre Sceptre\nItem Level: 28\nImplicits: 1\nGrants Skill: Level 9 Skeletal Warrior Minion\n30% increased Spirit\n+14 to Intelligence",
-          "advice": ""
+          "advice": "Ochre Sceptre (level 21). 27-32% increased Spirit rolls from item level 8."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nPale Whisper\nCrystal Focus\nItem Level: 28\n+31 to maximum Energy Shield\n14% increased Cast Speed\n+17% to Fire Resistance",
-          "advice": ""
+          "advice": "Focus with Energy Shield, cast speed and a resistance."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nDusk Shroud\nKeth Raiment\nItem Level: 29\nSockets: S\nRune: Lesser Glacial Rune\n+33 to maximum Energy Shield\n+48 to maximum Life\n+18% to Fire Resistance",
-          "advice": ""
+          "advice": "Energy Shield robe with life and a resistance. Add a rune socket with an Artificer's Orb for the resistance you lack."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nRune Crest\nChain Tiara\nItem Level: 28\n+31 to maximum Energy Shield\n+42 to maximum Life\n+17% to Cold Resistance",
-          "advice": ""
+          "advice": "Energy Shield, life and one resistance."
         },
         {
           "slot": "Gloves",
           "item": "Rarity: RARE\nGrim Clutches\nJewelled Gloves\nItem Level: 28\n+26 to maximum Energy Shield\n+16% to Fire Resistance\n+17% to Lightning Resistance",
-          "advice": ""
+          "advice": "Energy Shield and two resistances."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nGale Trail\nSilk Slippers\nItem Level: 28\n15% increased Movement Speed\n+18% to Cold Resistance\n+16% to Lightning Resistance",
-          "advice": ""
+          "advice": "Movement speed first: you walk through everything. Then two resistances."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nHex Locket\nLunar Amulet\nItem Level: 28\nImplicits: 1\n+25 to maximum Energy Shield\n+1 to Level of all Spell Skills\n+44 to maximum Life",
-          "advice": ""
+          "advice": "Lunar Amulet for Energy Shield. +1 to Level of all Spell Skills rolls from item level 10: check vendors every level."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n+17% to Cold Resistance\n+40 to maximum Mana",
-          "advice": ""
+          "advice": "Ruby Ring for the fire resistance implicit. Add a second resistance and mana."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+42 to maximum Life\n+18% to Fire Resistance",
-          "advice": ""
+          "advice": "Topaz Ring (level 16) for the lightning resistance implicit. Add life and a second resistance."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nTide Cord\nWide Belt\nItem Level: 28\nImplicits: 2\nHas 1 Charm Slot\n25% increased Flask Charges gained\n+46 to maximum Life\n+16% to Cold Resistance\n+18% to Lightning Resistance",
-          "advice": ""
+          "advice": "Wide Belt with life and two resistances."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
-          "advice": ""
+          "advice": "Life flask. Upgrade the base each act."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
-          "advice": ""
+          "advice": "Mana flask. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
-          "advice": ""
+          "advice": "Thawing Charm: removes Freeze by itself."
         }
+      ],
+      "goal": "Rupture the Soul at level 22, Blasphemy at 26, Despair and Dark Effigy at 31. The explosions start here.",
+      "passive_notes": "Lingering Horror is chaos damage and duration. Zone of Control makes the curse aura larger and stronger and Hinders what it curses; Hindered Capabilities then gives 30% increased hit damage against those enemies. One travel node each goes to Dexterity and Strength for supports.",
+      "gear_priorities": [
+        "Resistances: Act 2 takes 10% off each. The listed gear reaches 75% in all three.",
+        "Increased Spirit on the sceptre: 120 of 160 Spirit is in use.",
+        "Energy Shield and life on armour.",
+        "+1 to Level of all Spell Skills on the amulet (rolls from item level 10).",
+        "Mana: you still cast two spells."
+      ],
+      "notes": [
+        "Buttons: 2 (Contagion and Essence Drain), 3 once Dark Effigy arrives at level 31.",
+        "Do the Trial of the Sekhemas as soon as it opens (area level 22) and take Rupture the Soul. It does nothing until enemies are Cursed.",
+        "Level 26: cut Blasphemy and socket Enfeeble in it. Drop the Skeletal Snipers and turn on Withering Presence. Everything near you is now Cursed and a third of it explodes on death.",
+        "Level 31: replace Enfeeble with Despair and cut Dark Effigy. Place it near enemies you have hit with Contagion or Essence Drain, or that the swarm has poisoned.",
+        "40 Spirit is free. One Skeletal Sniper (35 Spirit at gem level 8) fits if you want it.",
+        "The compiler's 255.99 damage per second is the hit of Essence Drain against a pinnacle boss. Path of Building's Full DPS for Dark Effigy is 579 with Contagion, Essence Drain and poison on the target; by the gem text three debuffs are three projectiles, about 434.",
+        "The Despair aura reaches only 2.9 metres until Magnified Area II in Act 3. In Path of Building one explosion deals about 0.6 times the life of a normal monster of the same level, so it finishes wounded packs but does not chain by itself yet."
       ]
     },
     {
@@ -297,11 +539,11 @@
       "label": "Act 3",
       "level": 45,
       "passives": [
-        "Withering Disintegration",
         "Dark Entries",
+        "Preservation",
         "Melding",
         "Turn the Clock Forward",
-        "Preservation",
+        "Withering Disintegration",
         "#53697",
         "#3041"
       ],
@@ -331,14 +573,18 @@
             },
             "Magnified Area II"
           ],
-          "label": "Curse auras"
+          "label": "Curse auras",
+          "note": "Automatic auras, 120 Spirit. Enfeeble joins Despair after Incessant Cacophony. Magnified Area II widens both auras to about 3.7 metres."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 11,
           "supports": [
-            "Escalating Poison"
-          ]
+            "Escalating Poison",
+            "Deadly Poison I"
+          ],
+          "main": true,
+          "note": "Automatic. 30 Spirit. Its poison is what Dark Effigy shoots at. Deadly Poison I: 75% more poison magnitude, 25% less hit damage."
         },
         {
           "gem": "Withering Presence",
@@ -346,17 +592,19 @@
           "supports": [
             "Prolonged Duration II",
             "Mysticism I"
-          ]
+          ],
+          "note": "Automatic aura, 45 Spirit with Mysticism I. Prolonged Duration II makes each Withered stack last 15.6 seconds, enough for 10 stacks on a boss."
         },
         {
           "gem": "Dark Effigy",
           "level": 11,
           "supports": [
             "Controlled Destruction",
-            "Deliberation",
+            "Concentrated Area",
             "Efficiency II"
           ],
-          "main": true
+          "full_dps": true,
+          "note": "Pressed: your one map button after the keystone. Place it next to you at each pack or every 8 seconds. You pay for each of its casts, so keep Efficiency II."
         },
         {
           "gem": "Contagion",
@@ -364,84 +612,104 @@
           "supports": [
             "Prolonged Duration II",
             "Magnified Area II"
-          ]
+          ],
+          "note": "Pressed on bosses and rares only. No damage after Withering Disintegration: it is a second debuff for Dark Effigy and lasts 13 seconds."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 11
+          "level": 11,
+          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nGrim Bane\nDevouring Sceptre\nItem Level: 42\nImplicits: 1\nGrants Skill: Level 11 Skeletal Warrior Minion\n35% increased Spirit\n+18 to Intelligence",
-          "advice": ""
+          "advice": "Devouring Sceptre (level 33). 33-38% increased Spirit rolls from item level 16, 39-44% from 33."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nPale Whisper\nPlumed Focus\nItem Level: 42\nSockets: S\nRune: Desert Rune\n46% increased Energy Shield\n16% increased Cast Speed\n+22% to Lightning Resistance",
-          "advice": ""
+          "advice": "Increased Energy Shield, cast speed (the totem casts at your speed) and a resistance."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nDusk Shroud\nAltar Robe\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+38 to maximum Energy Shield\n47% increased Energy Shield\n+22% to Fire Resistance",
-          "advice": ""
+          "advice": "Flat and increased Energy Shield together now beat life. Two rune sockets for resistances."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nRune Crest\nGold Circlet\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+37 to maximum Energy Shield\n+68 to maximum Life\n+22% to Cold Resistance",
-          "advice": ""
+          "advice": "Energy Shield, life and one resistance."
         },
         {
           "slot": "Gloves",
           "item": "Rarity: RARE\nGrim Clutches\nIntricate Gloves\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+36 to maximum Energy Shield\n+21% to Fire Resistance\n+22% to Lightning Resistance",
-          "advice": ""
+          "advice": "Energy Shield and two resistances."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nGale Trail\nFeathered Sandals\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+23% to Cold Resistance\n+21% to Lightning Resistance",
-          "advice": ""
+          "advice": "20% movement speed and two resistances."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 42\nImplicits: 1\n+12 to Spirit\n+1 to Level of all Spell Skills\n+66 to maximum Life\n+18 to Intelligence",
-          "advice": ""
+          "advice": "Solar Amulet (level 30) for +10-15 Spirit. Keep +1 to Level of all Spell Skills; add life and Intelligence."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n+21% to Cold Resistance\n20% increased Chaos Damage",
-          "advice": ""
+          "advice": "Ruby Ring with a second resistance and increased Chaos Damage (19-23% from item level 33)."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+64 to maximum Life\n+58 to maximum Mana",
-          "advice": ""
+          "advice": "Topaz Ring with life and mana."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 42\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+70 to maximum Life\n+22% to Cold Resistance\n+60 to maximum Mana",
-          "advice": ""
+          "advice": "Ornate Belt (level 31) with life, mana and a resistance."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 42",
-          "advice": ""
+          "advice": "Life flask. Upgrade the base each act."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 42",
-          "advice": ""
+          "advice": "Mana flask. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": ""
+          "advice": "Thawing Charm: removes Freeze by itself."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": ""
+          "advice": "Stone Charm: breaks Stun by itself."
         }
+      ],
+      "goal": "A second curse from Incessant Cacophony, then Withering Disintegration. After the keystone you press Dark Effigy in maps and add Contagion on bosses.",
+      "passive_notes": "Dark Entries is +1 to Level of all Chaos Skills. Preservation makes Withered last long enough for 10 stacks. Melding is Energy Shield and Turn the Clock Forward spell damage. Take Withering Disintegration last: from that point Withered raises chaos hit damage taken and you deal no damage over time.",
+      "gear_priorities": [
+        "Resistances for the Act 3 penalty (-20%): 75% in all three with the listed gear and runes.",
+        "Spirit: 195 of 207 in use. The Gemrot Skull and a Solar Amulet pay for the second curse.",
+        "Energy Shield: it overtakes life here (1,031 against 878).",
+        "Cast speed on the focus: the totem casts at your speed.",
+        "Increased Chaos Damage on a ring."
+      ],
+      "notes": [
+        "Buttons: 3 until you allocate Withering Disintegration, then 1 in maps and 2 on bosses.",
+        "The Gemrot Skull (+30 Spirit) comes early in the act. After the Trial of Chaos (area level 38) take Incessant Cacophony and socket Enfeeble next to Despair in Blasphemy.",
+        "Keep casting Essence Drain until you take Withering Disintegration with your last Act 3 points. After it Essence Drain and Contagion deal no damage: remove Essence Drain and keep Contagion as a marker.",
+        "From then on: walk into a pack so the swarm poisons it, place Dark Effigy next to you, keep walking. On a boss also cast Contagion about every 13 seconds.",
+        "Path of Building's Full DPS for Dark Effigy is 1,742 against a pinnacle boss with 10 Withered stacks, full Energy Shield, and Contagion and poison on the target. It counts three projectiles per cast; by the gem text two debuffs are two, about 1,160. Act 3 bosses are slow.",
+        "The compiler's 107.98 damage per second is one Ravenous Swarm with its poison. In Path of Building one explosion is about 0.8 times the life of a normal monster of the same level.",
+        "Mysticism I costs 15 Spirit and only works on full Energy Shield. It is the first thing to drop if Spirit is short."
       ]
     },
     {
@@ -492,14 +760,18 @@
             },
             "Magnified Area II"
           ],
-          "label": "Curse auras"
+          "label": "Curse auras",
+          "note": "Automatic auras, 120 Spirit: Despair and Enfeeble."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 13,
           "supports": [
-            "Escalating Poison"
-          ]
+            "Escalating Poison",
+            "Deadly Poison II"
+          ],
+          "main": true,
+          "note": "Automatic. 30 Spirit. Deadly Poison II: 100% more poison magnitude, 30% less hit damage."
         },
         {
           "gem": "Withering Presence",
@@ -507,18 +779,20 @@
           "supports": [
             "Prolonged Duration II",
             "Mysticism I"
-          ]
+          ],
+          "note": "Automatic aura, 45 Spirit with Mysticism I. Keeps 10 Withered stacks on anything that stays near you for 15 seconds."
         },
         {
           "gem": "Dark Effigy",
           "level": 13,
           "supports": [
             "Controlled Destruction",
-            "Deliberation",
+            "Concentrated Area",
             "Efficiency II",
             "Chaos Attunement"
           ],
-          "main": true
+          "full_dps": true,
+          "note": "Pressed: your one map button. Fourth socket: Chaos Attunement."
         },
         {
           "gem": "Contagion",
@@ -526,84 +800,103 @@
           "supports": [
             "Prolonged Duration II",
             "Magnified Area II"
-          ]
+          ],
+          "note": "Pressed on bosses and rares only, about every 13 seconds. A marker for Dark Effigy; it deals no damage."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 13
+          "level": 13,
+          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nGrim Bane\nDevouring Sceptre\nItem Level: 50\nImplicits: 1\nGrants Skill: Level 13 Skeletal Warrior Minion\n36% increased Spirit\n+21 to Intelligence",
-          "advice": ""
+          "advice": "Any sceptre with more increased Spirit than you have. The base matters less than the roll."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nPale Whisper\nWhorl Focus\nItem Level: 51\nSockets: S\nRune: Desert Rune\n58% increased Energy Shield\n18% more Spell Damage\n+26% to Lightning Resistance",
-          "advice": ""
+          "advice": "Look for more Spell Damage (18-19% from item level 40): it multiplies the totem. Keep increased Energy Shield and one resistance."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nDusk Shroud\nMystic Raiment\nItem Level: 50\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+44 to maximum Energy Shield\n58% increased Energy Shield\n+27% to Fire Resistance",
-          "advice": ""
+          "advice": "Energy Shield robe with flat and increased Energy Shield and a resistance. Two rune sockets for the resistances you lack."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nRune Crest\nJade Tiara\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+44 to maximum Energy Shield\n+104 to maximum Life\n+27% to Cold Resistance",
-          "advice": ""
+          "advice": "Energy Shield, life and one resistance."
         },
         {
           "slot": "Gloves",
           "item": "Rarity: RARE\nGrim Clutches\nPauascale Gloves\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+43 to maximum Energy Shield\n+26% to Fire Resistance\n+27% to Lightning Resistance",
-          "advice": ""
+          "advice": "Energy Shield and two resistances."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nGale Trail\nFlax Sandals\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+27% to Cold Resistance\n+26% to Lightning Resistance",
-          "advice": ""
+          "advice": "Movement speed first: you walk through everything. Then two resistances."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 50\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n+84 to maximum Life\n+21 to Intelligence",
-          "advice": ""
+          "advice": "+2 to Level of all Spell Skills rolls from item level 41. It raises Dark Effigy, the curses and both auras."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+27% to Cold Resistance\n25% increased Chaos Damage",
-          "advice": ""
+          "advice": "Ruby Ring for the fire resistance implicit. Add a second resistance and increased Chaos Damage."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+26% to Fire Resistance\n+82 to maximum Mana",
-          "advice": ""
+          "advice": "Topaz Ring with a second resistance and mana."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 50\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+105 to maximum Life\n+27% to Cold Resistance\n+84 to maximum Mana",
-          "advice": ""
+          "advice": "Life, mana and a resistance."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
-          "advice": ""
+          "advice": "Life flask. Upgrade the base each act."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
-          "advice": ""
+          "advice": "Mana flask. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": ""
+          "advice": "Thawing Charm: removes Freeze by itself."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": ""
+          "advice": "Stone Charm: breaks Stun by itself."
         }
+      ],
+      "goal": "A fourth support on Dark Effigy, +2 spell levels on the amulet and the first big jump in Energy Shield.",
+      "passive_notes": "Spiral into Insanity is 29% increased Chaos Damage and 20% increased Energy Shield. Patient Barrier is 50% increased maximum Energy Shield with a 20% slower recharge start. The rest are chaos damage nodes on the way.",
+      "gear_priorities": [
+        "Resistances for the -30% penalty. Take the three Act 4 tattoos as resistance.",
+        "A focus with more Spell Damage (18-19% rolls from item level 40).",
+        "+2 to Level of all Spell Skills on the amulet (from item level 41).",
+        "Energy Shield: 1,928 listed.",
+        "Spirit is unchanged: 195 of 208."
+      ],
+      "notes": [
+        "Buttons: 1 in maps, 2 on bosses.",
+        "Use a Greater Jeweller's Orb on Dark Effigy and add Chaos Attunement: 20% of damage as extra chaos for 20% more cost.",
+        "Deadly Poison II replaces Deadly Poison I on Ravenous Swarm (it drops from level 45).",
+        "Quest choices: Fire, Lightning and Cold tattoos for 5% resistance each, and Kaom's Lesson for 30% increased Energy Shield.",
+        "Path of Building's Full DPS for Dark Effigy: 4,380 on the same assumptions as in Act 3. Two projectiles by the gem text: about 2,920. One swarm: 152.42.",
+        "The totem's casts are paid by you: about 23 mana per second while it fires, against 35.6 regeneration. Keep the mana flask."
       ]
     },
     {
@@ -637,36 +930,42 @@
               "gem": "Enfeeble",
               "level": 14
             },
-            "Magnified Area II",
-            "Clarity II"
+            "Magnified Area II"
           ],
-          "label": "Curse auras"
+          "label": "Curse auras",
+          "note": "Automatic auras, 120 Spirit: Despair and Enfeeble."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 14,
           "supports": [
-            "Escalating Poison"
-          ]
+            "Escalating Poison",
+            "Deadly Poison II"
+          ],
+          "main": true,
+          "note": "Automatic. 30 Spirit. Poisons everything within 4 metres for Dark Effigy."
         },
         {
           "gem": "Withering Presence",
           "level": 14,
           "supports": [
             "Prolonged Duration II",
-            "Mysticism II"
-          ]
+            "Mysticism II",
+            "Clarity II"
+          ],
+          "note": "Automatic aura, 80 Spirit with Mysticism II (30) and Clarity II (20). Clarity II gives 50% increased mana regeneration. Mysticism works only on full Energy Shield."
         },
         {
           "gem": "Dark Effigy",
           "level": 14,
           "supports": [
             "Controlled Destruction",
-            "Deliberation",
+            "Concentrated Area",
             "Efficiency II",
             "Chaos Attunement"
           ],
-          "main": true
+          "full_dps": true,
+          "note": "Pressed: your one map button. Place it next to you at each pack or every 8 seconds."
         },
         {
           "gem": "Contagion",
@@ -674,84 +973,102 @@
           "supports": [
             "Prolonged Duration II",
             "Magnified Area II"
-          ]
+          ],
+          "note": "Pressed on bosses and rares only, about every 13 seconds. A marker for Dark Effigy; it deals no damage."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 14
+          "level": 14,
+          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nGrim Bane\nAromatic Sceptre\nItem Level: 58\nImplicits: 1\nGrants Skill: Level 14 Skeletal Warrior Minion\n38% increased Spirit\n+24 to Intelligence",
-          "advice": ""
+          "advice": "Aromatic Sceptre (level 54). 45-50% increased Spirit rolls from item level 46."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nPale Whisper\nAttuned Focus\nItem Level: 58\nSockets: S\nRune: Desert Rune\n70% increased Energy Shield\n20% more Spell Damage\n+28% to Lightning Resistance",
-          "advice": ""
+          "advice": "20-21% more Spell Damage rolls from item level 55. Keep increased Energy Shield and one resistance."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nDusk Shroud\nScholar's Raiment\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+54 to maximum Energy Shield\n72% increased Energy Shield\n+28% to Fire Resistance",
-          "advice": ""
+          "advice": "Energy Shield robe with flat and increased Energy Shield and a resistance. Two rune sockets for the resistances you lack."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nRune Crest\nNoble Circlet\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+52 to maximum Energy Shield\n70% increased Energy Shield\n+28% to Cold Resistance",
-          "advice": ""
+          "advice": "Flat and increased Energy Shield now, not life, and one resistance."
         },
         {
           "slot": "Gloves",
           "item": "Rarity: RARE\nGrim Clutches\nEmbroidered Gloves\nItem Level: 58\nSockets: S\nRune: Glacial Rune\n+50 to maximum Energy Shield\n+28% to Fire Resistance\n+28% to Lightning Resistance",
-          "advice": ""
+          "advice": "Energy Shield and two resistances."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nGale Trail\nStudded Sandals\nItem Level: 58\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+28% to Cold Resistance\n+28% to Lightning Resistance",
-          "advice": ""
+          "advice": "Movement speed first: you walk through everything. Then two resistances."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n+110 to maximum Life\n+24 to Intelligence",
-          "advice": ""
+          "advice": "+2 to Level of all Spell Skills, then life (mana regeneration after Soulless Form) and Intelligence."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+28% to Cold Resistance\n26% increased Chaos Damage\n+95 to maximum Mana",
-          "advice": ""
+          "advice": "Ruby Ring with a second resistance, increased Chaos Damage and mana."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+28% to Fire Resistance\n+95 to maximum Mana\n17% increased Cast Speed",
-          "advice": ""
+          "advice": "Topaz Ring with a second resistance, mana and cast speed."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 58\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+125 to maximum Life\n+28% to Cold Resistance\n+95 to maximum Mana",
-          "advice": ""
+          "advice": "Life, mana and a resistance."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 58",
-          "advice": ""
+          "advice": "Life flask. Upgrade the base each act."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 58",
-          "advice": ""
+          "advice": "Mana flask. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": ""
+          "advice": "Thawing Charm: removes Freeze by itself."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": ""
+          "advice": "Stone Charm: breaks Stun by itself."
         }
+      ],
+      "goal": "The Gemcrust Skull gives 40 Spirit for Mysticism II and Clarity II, and Wither Away makes enemies arrive already Withered.",
+      "passive_notes": "Pure Chaos is 11% of damage as extra chaos. Wither Away withers enemies the moment they enter your Presence and, with the two small nodes before it, raises each Withered stack from 5% to 7%. The rest is Energy Shield and Intelligence.",
+      "gear_priorities": [
+        "Fire and lightning resistance at 75% before Nero, Magnus and Lumerius (-40% penalty). The listed gear has about 37% to spare.",
+        "Flat and increased Energy Shield on body armour and helmet: 2,724 listed.",
+        "Spirit: 230 of 250 in use.",
+        "Mana on rings and belt: the totem spends about 29 per second, regeneration is 63.",
+        "Cast speed on a ring."
+      ],
+      "notes": [
+        "Buttons: 1 in maps, 2 on bosses.",
+        "The Gemcrust Skull (+40 Spirit) comes from the Blighted Crypt. Spend it on Mysticism II (30 Spirit) and Clarity II (20) in Withering Presence, in place of Mysticism I (15).",
+        "Path of Building's Full DPS for Dark Effigy: 7,990 on the same assumptions. Two projectiles by the gem text: about 5,330. One swarm: 193.91.",
+        "You have no chaos resistance yet. Leave chaos ground at once: chaos damage removes Energy Shield twice as fast.",
+        "Look for a level 60+ Djinn Barya for the third ascendancy trial."
       ]
     },
     {
@@ -781,36 +1098,42 @@
               "gem": "Enfeeble",
               "level": 15
             },
-            "Magnified Area II",
-            "Clarity II"
+            "Magnified Area II"
           ],
-          "label": "Curse auras"
+          "label": "Curse auras",
+          "note": "Automatic auras, 120 Spirit: Despair and Enfeeble, about 4.3 metres wide."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 15,
           "supports": [
-            "Escalating Poison"
-          ]
+            "Escalating Poison",
+            "Deadly Poison II"
+          ],
+          "main": true,
+          "note": "Automatic. 30 Spirit. Poisons everything within 4 metres for Dark Effigy."
         },
         {
           "gem": "Withering Presence",
           "level": 15,
           "supports": [
             "Prolonged Duration II",
-            "Mysticism II"
-          ]
+            "Mysticism II",
+            "Clarity II"
+          ],
+          "note": "Automatic aura, 80 Spirit with Mysticism II and Clarity II."
         },
         {
           "gem": "Dark Effigy",
           "level": 15,
           "supports": [
             "Controlled Destruction",
-            "Deliberation",
+            "Concentrated Area",
             "Efficiency II",
             "Chaos Attunement"
           ],
-          "main": true
+          "full_dps": true,
+          "note": "Pressed: your one map button. Place it next to you at each pack or every 8 seconds."
         },
         {
           "gem": "Contagion",
@@ -818,84 +1141,102 @@
           "supports": [
             "Prolonged Duration II",
             "Magnified Area II"
-          ]
+          ],
+          "note": "Pressed on bosses and rares only, about every 13 seconds. A marker for Dark Effigy; it deals no damage."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 15
+          "level": 15,
+          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nGrim Bane\nHallowed Sceptre\nItem Level: 63\nImplicits: 1\nGrants Skill: Level 15 Skeletal Warrior Minion\n41% increased Spirit\n+25 to Intelligence",
-          "advice": ""
+          "advice": "Hallowed Sceptre (level 61). 51-55% increased Spirit rolls from item level 60; 41% is listed."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nPale Whisper\nOracular Focus\nItem Level: 63\nSockets: S\nRune: Desert Rune\n82% increased Energy Shield\n20% more Spell Damage\n+32% to Lightning Resistance",
-          "advice": ""
+          "advice": "Focus with increased Energy Shield, more Spell Damage or cast speed, and one resistance."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nDusk Shroud\nHavoc Raiment\nItem Level: 63\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+64 to maximum Energy Shield\n84% increased Energy Shield\n+32% to Fire Resistance",
-          "advice": ""
+          "advice": "Energy Shield robe with flat and increased Energy Shield and a resistance. Two rune sockets for the resistances you lack."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nRune Crest\nMagus Tiara\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+62 to maximum Energy Shield\n82% increased Energy Shield\n+32% to Cold Resistance",
-          "advice": ""
+          "advice": "Flat and increased Energy Shield and one resistance."
         },
         {
           "slot": "Gloves",
           "item": "Rarity: RARE\nGrim Clutches\nAdorned Gloves\nItem Level: 63\nSockets: S\nRune: Glacial Rune\n+54 to maximum Energy Shield\n+32% to Fire Resistance\n+32% to Lightning Resistance",
-          "advice": ""
+          "advice": "Energy Shield and two resistances."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nGale Trail\nElaborate Sandals\nItem Level: 63\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+32% to Cold Resistance\n+32% to Lightning Resistance",
-          "advice": ""
+          "advice": "Movement speed first: you walk through everything. Then two resistances."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 63\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n+120 to maximum Life\n36% increased Spell Damage",
-          "advice": ""
+          "advice": "+2 to Level of all Spell Skills, life and increased Spell Damage."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+32% to Cold Resistance\n26% increased Chaos Damage\n+110 to maximum Mana",
-          "advice": ""
+          "advice": "Ruby Ring with a second resistance, increased Chaos Damage and mana."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+32% to Fire Resistance\n+110 to maximum Mana\n19% increased Cast Speed",
-          "advice": ""
+          "advice": "Topaz Ring with a second resistance, mana and cast speed."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 63\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.25 charges per Second\n+145 to maximum Life\n+32% to Cold Resistance\n+110 to maximum Mana",
-          "advice": ""
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 63\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.25 charges per Second\n+145 to maximum Life\n+17% to Chaos Resistance\n+110 to maximum Mana",
+          "advice": "Fine Belt (level 62). Take chaos resistance here: it is your first. Life on it is mana regeneration with Soulless Form."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 63",
-          "advice": ""
+          "advice": "Life flask. Upgrade the base each act."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 63",
-          "advice": ""
+          "advice": "Mana flask. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": ""
+          "advice": "Thawing Charm: removes Freeze by itself."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": ""
+          "advice": "Stone Charm: breaks Stun by itself."
         }
+      ],
+      "goal": "Soulless Form from the third trial, the end of the campaign and the first maps.",
+      "passive_notes": "Heavy Buffer and Dreamcatcher are Energy Shield; Dreamcatcher also gives 25% increased spell damage on full Energy Shield. Mana Blessing and Ingenuity are mana regeneration and Intelligence. Soulless Form replaces mana regeneration with 6% of maximum life per second.",
+      "gear_priorities": [
+        "Resistances for maps (-60%): 75% in all three with the listed gear. Cold has only 4% to spare.",
+        "Chaos resistance on the belt: your first 17%.",
+        "Energy Shield: 3,776 listed.",
+        "Life on belt and amulet is mana now: Soulless Form turns 6% of it into regeneration (142.4 per second listed).",
+        "Spirit: 230 of 253 in use."
+      ],
+      "notes": [
+        "Buttons: 1 in maps, 2 on bosses.",
+        "Run a level 60+ Djinn Barya (three floors) for the third set of ascendancy points and take Soulless Form.",
+        "Until Eternal Life, 15% of every hit goes past Energy Shield to your 1,204 life. Keep the life flask on the bar and use it.",
+        "Path of Building's Full DPS for Dark Effigy: 10,659 on the same assumptions. Two projectiles by the gem text: about 7,100. One swarm: 226. One explosion: about 1.4 times the life of a normal monster of the same level.",
+        "Level 15 curses do not apply to monsters above level 74. That covers maps up to tier 10; level the gems before going higher."
       ]
     },
     {
@@ -923,37 +1264,43 @@
               "gem": "Enfeeble",
               "level": 18
             },
-            "Magnified Area II",
-            "Clarity II"
+            "Magnified Area II"
           ],
-          "label": "Curse auras"
+          "label": "Curse auras",
+          "note": "Automatic auras, 120 Spirit: Despair and Enfeeble, about 4.6 metres wide. Level 18 curses apply to monsters of any level."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 18,
           "supports": [
             "Escalating Poison",
-            "Chaos Mastery"
-          ]
+            "Deadly Poison II",
+            "Culling Strike I"
+          ],
+          "main": true,
+          "note": "Automatic. 30 Spirit. Third socket: Culling Strike I, so swarm hits finish rare and unique enemies at low life."
         },
         {
           "gem": "Withering Presence",
           "level": 18,
           "supports": [
             "Prolonged Duration II",
-            "Mysticism II"
-          ]
+            "Mysticism II",
+            "Clarity II"
+          ],
+          "note": "Automatic aura, 80 Spirit with Mysticism II and Clarity II."
         },
         {
           "gem": "Dark Effigy",
           "level": 18,
           "supports": [
             "Controlled Destruction",
-            "Deliberation",
+            "Concentrated Area",
             "Efficiency II",
             "Chaos Attunement"
           ],
-          "main": true
+          "full_dps": true,
+          "note": "Pressed: your one map button. Place it next to you at each pack or every 8 seconds. It casts 2.15 times per second here."
         },
         {
           "gem": "Contagion",
@@ -962,89 +1309,108 @@
             "Prolonged Duration II",
             "Magnified Area II",
             "Efficiency II"
-          ]
+          ],
+          "note": "Pressed on bosses and rares only, about every 13 seconds. A marker for Dark Effigy; it deals no damage. Efficiency II keeps it cheap."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 18
+          "level": 18,
+          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nGrim Bane\nHallowed Sceptre\nItem Level: 75\nImplicits: 1\nGrants Skill: Level 18 Skeletal Warrior Minion\n46% increased Spirit\n+28 to Intelligence\n+120 to maximum Mana\n50% increased Presence Area of Effect",
-          "advice": ""
+          "advice": "Four modifiers now: increased Spirit, Intelligence, mana and increased Presence Area of Effect (46-55% from item level 40). A larger Presence widens Withering Presence and the area where ally kills explode."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nPale Whisper\nSacred Focus\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n90% increased Energy Shield\n20% more Spell Damage\n+34% to Lightning Resistance\n22% increased Cast Speed",
-          "advice": ""
+          "advice": "Increased Energy Shield, more Spell Damage, cast speed and one resistance."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 76\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+78 to maximum Energy Shield\n92% increased Energy Shield\n+34% to Fire Resistance\n+28 to Intelligence",
-          "advice": ""
+          "advice": "Sacramental Robe (level 75) for Energy Shield recharge rate. Flat and increased Energy Shield, a resistance and Intelligence."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nRune Crest\nKamasan Tiara\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n+66 to maximum Energy Shield\n88% increased Energy Shield\n+34% to Cold Resistance\n+26 to Intelligence",
-          "advice": ""
+          "advice": "Flat and increased Energy Shield, a resistance and Intelligence."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nVaal Gloves\nItem Level: 76\nSockets: S\nRune: Greater Glacial Rune\n+55 to maximum Energy Shield\n84% increased Energy Shield\n+34% to Fire Resistance\n+34% to Lightning Resistance",
-          "advice": ""
+          "item": "Rarity: RARE\nGrim Clutches\nVaal Gloves\nItem Level: 76\nSockets: S\nRune: Greater Glacial Rune\n+55 to maximum Energy Shield\n84% increased Energy Shield\n+18% to Chaos Resistance\n+34% to Lightning Resistance",
+          "advice": "Flat and increased Energy Shield, one elemental resistance and chaos resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nSandsworn Sandals\nItem Level: 76\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+56 to maximum Energy Shield\n+34% to Cold Resistance\n+34% to Lightning Resistance",
-          "advice": ""
+          "item": "Rarity: RARE\nGale Trail\nSandsworn Sandals\nItem Level: 76\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+56 to maximum Energy Shield\n+34% to Cold Resistance\n+18% to Chaos Resistance",
+          "advice": "30% movement speed, Energy Shield, one elemental resistance and chaos resistance."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+13 to Spirit\n+2 to Level of all Spell Skills\n40% increased maximum Energy Shield\n38% increased Spell Damage\n19% increased Cast Speed",
-          "advice": ""
+          "advice": "+2 to Level of all Spell Skills, increased maximum Energy Shield, spell damage and cast speed."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 76\nImplicits: 1\n+26% to Fire Resistance\n+34% to Cold Resistance\n30% increased Chaos Damage\n+130 to maximum Mana\n19% increased Cast Speed",
-          "advice": ""
+          "advice": "Ruby Ring with a second resistance, increased Chaos Damage, mana and cast speed."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+26% to Lightning Resistance\n+34% to Fire Resistance\n30% increased Chaos Damage\n+130 to maximum Mana\n19% increased Cast Speed",
-          "advice": ""
+          "advice": "Topaz Ring with a second resistance, increased Chaos Damage, mana and cast speed."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 76\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.28 charges per Second\n+165 to maximum Life\n+34% to Cold Resistance\n+115 to maximum Mana\n+18% to Chaos Resistance",
-          "advice": ""
+          "advice": "Life, mana, a resistance and chaos resistance."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 70",
-          "advice": ""
+          "advice": "Life flask. It only matters when your Energy Shield is gone."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 70",
-          "advice": ""
+          "advice": "Mana flask. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-          "advice": ""
+          "advice": "Thawing Charm: removes Freeze by itself."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-          "advice": ""
+          "advice": "Stone Charm: breaks Stun by itself."
         },
         {
           "slot": "Charm 3",
           "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
-          "advice": ""
+          "advice": "Amethyst Charm: fires when you take a chaos hit."
         }
+      ],
+      "goal": "Eternal Life from the fourth trial, four modifiers on every rare, and chaos resistance.",
+      "passive_notes": "Void is 29% increased Chaos Damage and -3% chaos resistance on enemies you Curse. Spiral into Mania is 10% cast speed and +13% chaos resistance. Eternal Life: your Life cannot change while you have Energy Shield.",
+      "gear_priorities": [
+        "Energy Shield as flat and increased prefixes on every armour piece: 6,190 listed.",
+        "Chaos resistance on gloves, boots and belt: 67% listed.",
+        "Elemental resistances stay at 75%. Fire and lightning have 10% to spare, cold 52%.",
+        "Cast speed on focus, amulet and both rings: the totem goes from 1.33 to 2.15 casts per second.",
+        "Increased Presence Area of Effect on the sceptre."
+      ],
+      "notes": [
+        "Buttons: 1 in maps, 2 on bosses.",
+        "The fourth set of ascendancy points needs a level 75+ Djinn Barya (four floors) or the Trial of Chaos with the Trialmaster. Check the key tooltip for the level. Take Eternal Life.",
+        "With Eternal Life the life flask does nothing while you have Energy Shield. When the shield breaks, back off for 5 seconds: it recharges at 944 per second.",
+        "Ravenous Swarm gets a third socket: Culling Strike I. Swarm hits then kill rare enemies at 10% life and unique enemies at 5%.",
+        "Path of Building's Full DPS for Dark Effigy: 31,257 on the same assumptions. Two projectiles by the gem text: about 20,800. One swarm: 360.18. One explosion: about 1.8 times the life of a normal monster of the same level.",
+        "Curse gems are level 18 here, which has no monster level limit."
       ]
     },
     {
@@ -1076,39 +1442,45 @@
               "gem": "Temporal Chains",
               "level": 20
             },
-            "Magnified Area II",
-            "Clarity II"
+            "Magnified Area II"
           ],
-          "label": "Curse auras"
+          "label": "Curse auras",
+          "note": "Automatic auras, 180 Spirit: Despair, Enfeeble and Temporal Chains, about 4.8 metres wide. Needs four sockets."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 20,
           "supports": [
             "Escalating Poison",
-            "Chaos Mastery"
-          ]
+            "Deadly Poison II",
+            "Culling Strike I"
+          ],
+          "main": true,
+          "note": "Automatic. 30 Spirit. Path of Building shows 473 damage per second for each swarm with its poison, against a pinnacle boss."
         },
         {
           "gem": "Withering Presence",
           "level": 20,
           "supports": [
             "Prolonged Duration II",
-            "Mysticism II"
-          ]
+            "Mysticism II",
+            "Clarity II"
+          ],
+          "note": "Automatic aura, 80 Spirit with Mysticism II and Clarity II. A Withered stack lasts 16.9 seconds."
         },
         {
           "gem": "Dark Effigy",
           "level": 20,
           "supports": [
             "Controlled Destruction",
-            "Deliberation",
+            "Concentrated Area",
             "Efficiency II",
             "Chaos Attunement",
             "Chaos Mastery"
           ],
-          "main": true,
-          "quality": 20
+          "full_dps": true,
+          "quality": 20,
+          "note": "Pressed: your one map button, and the boss damage. Fifth socket: Chaos Mastery. Bring it to 20% quality."
         },
         {
           "gem": "Contagion",
@@ -1117,89 +1489,110 @@
             "Prolonged Duration II",
             "Magnified Area II",
             "Efficiency II"
-          ]
+          ],
+          "note": "Pressed on bosses and rares only, every 15 seconds. A marker for Dark Effigy; it deals no damage."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 20
+          "level": 20,
+          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
           "item": "Rarity: RARE\nGrim Bane\nHallowed Sceptre\nItem Level: 82\nImplicits: 1\nGrants Skill: Level 20 Skeletal Warrior Minion\n48% increased Spirit\n+30 to Intelligence\n+140 to maximum Mana\n60% increased Presence Area of Effect",
-          "advice": ""
+          "advice": "48% increased Spirit is listed; 51-55% rolls from item level 60. Keep increased Presence Area of Effect, mana and Intelligence."
         },
         {
           "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nTasalian Focus\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+82 to maximum Energy Shield\n94% increased Energy Shield\n21% more Spell Damage\n+38% to Lightning Resistance\n25% increased Cast Speed",
-          "advice": ""
+          "item": "Rarity: RARE\nPale Whisper\nTasalian Focus\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+70 to maximum Energy Shield\n86% increased Energy Shield\n21% more Spell Damage\n+38% to Lightning Resistance\n22% increased Cast Speed",
+          "advice": "Flat and increased Energy Shield, 20-21% more Spell Damage, cast speed and one resistance. Only the more Spell Damage roll is top tier here."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 82\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n23% increased Energy Shield Recharge Rate\n+88 to maximum Energy Shield\n102% increased Energy Shield\n+52 to Spirit\n+38% to Fire Resistance\n+30 to Intelligence",
-          "advice": ""
+          "advice": "+ to Spirit (51-53 rolls from item level 60) pays for the third curse. Then flat and increased Energy Shield, a resistance and Intelligence."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nAncestral Tiara\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+68 to maximum Energy Shield\n95% increased Energy Shield\n+38% to Cold Resistance\n+30 to Intelligence\n+20% to Chaos Resistance",
-          "advice": ""
+          "item": "Rarity: RARE\nRune Crest\nAncestral Tiara\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+68 to maximum Energy Shield\n88% increased Energy Shield\n+38% to Cold Resistance\n+30 to Intelligence\n+20% to Chaos Resistance",
+          "advice": "Flat and increased Energy Shield, a resistance, Intelligence and chaos resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nSirenscale Gloves\nItem Level: 82\nSockets: S\nRune: Greater Glacial Rune\n+56 to maximum Energy Shield\n92% increased Energy Shield\n+38% to Fire Resistance\n+38% to Lightning Resistance\n+18% to Chaos Resistance",
-          "advice": ""
+          "item": "Rarity: RARE\nGrim Clutches\nSirenscale Gloves\nItem Level: 82\nSockets: S\nRune: Greater Glacial Rune\n+56 to maximum Energy Shield\n86% increased Energy Shield\n+38% to Fire Resistance\n+38% to Lightning Resistance\n+18% to Chaos Resistance",
+          "advice": "Flat and increased Energy Shield, two resistances and chaos resistance."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nGale Trail\nSekhema Sandals\nItem Level: 82\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+57 to maximum Energy Shield\n90% increased Energy Shield\n+38% to Cold Resistance\n+38% to Lightning Resistance",
-          "advice": ""
+          "advice": "30% movement speed, flat and increased Energy Shield and two resistances."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+14 to Spirit\n+3 to Level of all Spell Skills\n44% increased maximum Energy Shield\n40% increased Spell Damage\n20% increased Cast Speed\n+28 to Intelligence",
-          "advice": ""
+          "advice": "+3 to Level of all Spell Skills needs item level 75. Then increased maximum Energy Shield, spell damage, cast speed and Intelligence."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\n+38% to Cold Resistance\n34% increased Chaos Damage\n+150 to maximum Mana\n19% increased Cast Speed\n+20% to Chaos Resistance",
-          "advice": ""
+          "advice": "Ruby Ring with a second resistance, increased Chaos Damage, mana, cast speed and chaos resistance."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+27% to Lightning Resistance\n+38% to Fire Resistance\n34% increased Chaos Damage\n+150 to maximum Mana\n19% increased Cast Speed\n+20% to Chaos Resistance",
-          "advice": ""
+          "advice": "Topaz Ring with a second resistance, increased Chaos Damage, mana, cast speed and chaos resistance."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+170 to maximum Life\n+38% to Cold Resistance\n+118 to maximum Mana\n+20% to Chaos Resistance\n+38% to Fire Resistance",
-          "advice": ""
+          "advice": "Fine Belt with three charm slots. Life, mana, chaos resistance and two resistances."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
-          "advice": ""
+          "advice": "Life flask. It only matters when your Energy Shield is gone."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
-          "advice": ""
+          "advice": "Mana flask. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
-          "advice": ""
+          "advice": "Thawing Charm: removes Freeze by itself."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
-          "advice": ""
+          "advice": "Stone Charm: breaks Stun by itself."
         },
         {
           "slot": "Charm 3",
           "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 70",
-          "advice": ""
+          "advice": "Amethyst Charm: fires when you take a chaos hit."
         }
+      ],
+      "goal": "Tier 15 maps with a third curse, five supports on Dark Effigy and all four resistances at 75%.",
+      "passive_notes": "Whispers of Doom allows the third curse, Temporal Chains. Wasting Casts is 25% increased hit damage against Hindered enemies. Lasting Incantations is spell damage and duration. Illuminated Crown is 70% increased Energy Shield from the helmet.",
+      "gear_priorities": [
+        "+ to Spirit on the body armour: 314 Spirit listed, 290 in use. Without it stay on two curses.",
+        "+3 to Level of all Spell Skills on the amulet (item level 75).",
+        "Energy Shield: 8,320 listed.",
+        "Chaos resistance at 75%.",
+        "Elemental resistances are far over the cap in the listed gear (57% to 95% spare). Three or four of those rolls can be lower or missing."
+      ],
+      "notes": [
+        "Buttons: 1 in maps, 2 on bosses.",
+        "Spirit: three curses 180, Ravenous Swarm 30, Withering Presence 30, Mysticism II 30, Clarity II 20. Total 290 of 314.",
+        "The compiler's damage line (473 per second) is one Ravenous Swarm. The explosions and the totem are not in it. In Path of Building one explosion deals about twice the life of a normal monster of the same level, in a 2.2 metre radius.",
+        "Path of Building's Full DPS for Dark Effigy is 59,123 against a pinnacle boss. It assumes 10 Withered stacks, full Energy Shield, and Contagion and poison on the boss, and it counts three projectiles per cast.",
+        "By the gem text one debuff is one projectile: 19,708 per second each (a 9,124 hit, 2.16 casts per second). Poison and Contagion together: about 39,400. Without full Energy Shield: 15,630 each.",
+        "Against a normal pack (one Withered stack) each projectile hits for about 5,700. A normal level 79 monster has roughly 25,000 life.",
+        "On a boss: stand within 4 metres, cast Contagion every 15 seconds, re-place Dark Effigy every 8 seconds. The totem costs you about 100 mana per second; regeneration is 173.5.",
+        "The fifth socket on Dark Effigy needs a Perfect Jeweller's Orb. Blasphemy needs four sockets for three curses and Magnified Area II."
       ]
     }
   ]
