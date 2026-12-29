@@ -1,0 +1,1884 @@
+{
+ "name": "Keeper's Shadow",
+ "author": "Low-button builds",
+ "description": "Your Keeper of the Flame fights with three quarterstaff attacks of its own. You hold a sceptre, walk behind it and pick up purple flames that make it hit harder. From level 36 you press nothing.",
+ "ascendancy": "Monk3",
+ "passives": [
+  {
+   "id": "attack_speed25",
+   "weapon_set": 0,
+   "level_interval": [
+    2,
+    100
+   ]
+  },
+  {
+   "id": "intelligence3",
+   "weapon_set": 0,
+   "level_interval": [
+    3,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence4",
+   "weapon_set": 0,
+   "level_interval": [
+    4,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence5",
+   "weapon_set": 0,
+   "level_interval": [
+    5,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "shadow_monk_notable1",
+   "weapon_set": 0,
+   "level_interval": [
+    6,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield26",
+   "weapon_set": 0,
+   "level_interval": [
+    7,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield35_",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ]
+  },
+  {
+   "id": "attributes40",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence81",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes39",
+   "weapon_set": 0,
+   "level_interval": [
+    9,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence19",
+   "weapon_set": 0,
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "witch_sorceress_notable2",
+   "weapon_set": 0,
+   "level_interval": [
+    11,
+    100
+   ]
+  },
+  {
+   "id": "intelligence18",
+   "weapon_set": 0,
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence17",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence84",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence86",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "minion_defence20",
+   "weapon_set": 0,
+   "level_interval": [
+    14,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence12",
+   "weapon_set": 0,
+   "level_interval": [
+    15,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence19",
+   "weapon_set": 0,
+   "level_interval": [
+    16,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence15",
+   "weapon_set": 0,
+   "level_interval": [
+    17,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence18",
+   "weapon_set": 0,
+   "level_interval": [
+    18,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence9",
+   "weapon_set": 0,
+   "level_interval": [
+    19,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence13",
+   "weapon_set": 0,
+   "level_interval": [
+    20,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence25",
+   "weapon_set": 0,
+   "level_interval": [
+    21,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence21_",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence26",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence20",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "intelligence16",
+   "weapon_set": 0,
+   "level_interval": [
+    23,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence6",
+   "weapon_set": 0,
+   "level_interval": [
+    24,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes21",
+   "weapon_set": 0,
+   "level_interval": [
+    25,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes57",
+   "weapon_set": 0,
+   "level_interval": [
+    26,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence46",
+   "weapon_set": 0,
+   "level_interval": [
+    27,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence47",
+   "weapon_set": 0,
+   "level_interval": [
+    28,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_defence31",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence33",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence35",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield11",
+   "weapon_set": 0,
+   "level_interval": [
+    30,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield37",
+   "weapon_set": 0,
+   "level_interval": [
+    31,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk3Small1",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk3Notable1",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "attributes78",
+   "weapon_set": 0,
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes62",
+   "weapon_set": 0,
+   "level_interval": [
+    33,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_reservation11",
+   "weapon_set": 0,
+   "level_interval": [
+    34,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation12",
+   "weapon_set": 0,
+   "level_interval": [
+    35,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation13_",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation15_",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation16",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "remnant6",
+   "weapon_set": 0,
+   "level_interval": [
+    37,
+    100
+   ]
+  },
+  {
+   "id": "remnant7",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "remnant9",
+   "weapon_set": 0,
+   "level_interval": [
+    39,
+    100
+   ]
+  },
+  {
+   "id": "intelligence85",
+   "weapon_set": 0,
+   "level_interval": [
+    40,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence79",
+   "weapon_set": 0,
+   "level_interval": [
+    41,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "curses8",
+   "weapon_set": 0,
+   "level_interval": [
+    42,
+    100
+   ]
+  },
+  {
+   "id": "curses9",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "curses7",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "curses6",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "jewel_slot2006",
+   "weapon_set": 0,
+   "level_interval": [
+    44,
+    100
+   ]
+  },
+  {
+   "id": "remnant1",
+   "weapon_set": 0,
+   "level_interval": [
+    45,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk3Small5",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk3Notable5",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "intelligence48",
+   "weapon_set": 0,
+   "level_interval": [
+    46,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes33",
+   "weapon_set": 0,
+   "level_interval": [
+    47,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence49",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence2",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "minion_offence18",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence19",
+   "weapon_set": 0,
+   "level_interval": [
+    49,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence21",
+   "weapon_set": 0,
+   "level_interval": [
+    50,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence32",
+   "weapon_set": 0,
+   "level_interval": [
+    51,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence24",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence36_",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "remnant5",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "remnant4",
+   "weapon_set": 0,
+   "level_interval": [
+    53,
+    100
+   ]
+  },
+  {
+   "id": "intelligence57",
+   "weapon_set": 0,
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence56",
+   "weapon_set": 0,
+   "level_interval": [
+    55,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence45",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence58",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "passive_keystone_whispers_of_doom",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield12",
+   "weapon_set": 0,
+   "level_interval": [
+    57,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield16",
+   "weapon_set": 0,
+   "level_interval": [
+    58,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield35",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "life_recoup12",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "life_recoup11",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "life_recoup16",
+   "weapon_set": 0,
+   "level_interval": [
+    60,
+    100
+   ]
+  },
+  {
+   "id": "intelligence38",
+   "weapon_set": 0,
+   "level_interval": [
+    61,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence37",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence39",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "auras31",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "auras35",
+   "weapon_set": 0,
+   "level_interval": [
+    63,
+    100
+   ]
+  },
+  {
+   "id": "auras36",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "auras37",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence17",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence39",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk3Small6",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk3Notable6_Choice",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "intelligence59",
+   "weapon_set": 0,
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "minion_defence28",
+   "weapon_set": 0,
+   "level_interval": [
+    67,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence30",
+   "weapon_set": 0,
+   "level_interval": [
+    68,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence42",
+   "weapon_set": 0,
+   "level_interval": [
+    69,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence35",
+   "weapon_set": 0,
+   "level_interval": [
+    70,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence16",
+   "weapon_set": 0,
+   "level_interval": [
+    71,
+    100
+   ]
+  },
+  {
+   "id": "intelligence40",
+   "weapon_set": 0,
+   "level_interval": [
+    72,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence33_",
+   "weapon_set": 0,
+   "level_interval": [
+    73,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "minion_offence1",
+   "weapon_set": 0,
+   "level_interval": [
+    74,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence13",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield_recovery29",
+   "weapon_set": 0,
+   "level_interval": [
+    76,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield_recovery14",
+   "weapon_set": 0,
+   "level_interval": [
+    77,
+    100
+   ]
+  },
+  {
+   "id": "attributes69",
+   "weapon_set": 0,
+   "level_interval": [
+    78,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "AscendancyMonk3Small4_",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyMonk3Notable4",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "attributes68",
+   "weapon_set": 0,
+   "level_interval": [
+    79,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence62",
+   "weapon_set": 0,
+   "level_interval": [
+    80,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes23",
+   "weapon_set": 0,
+   "level_interval": [
+    81,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "remnant17",
+   "weapon_set": 0,
+   "level_interval": [
+    82,
+    100
+   ]
+  },
+  {
+   "id": "remnant12_",
+   "weapon_set": 0,
+   "level_interval": [
+    83,
+    100
+   ]
+  },
+  {
+   "id": "remnant14",
+   "weapon_set": 0,
+   "level_interval": [
+    84,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield7",
+   "weapon_set": 0,
+   "level_interval": [
+    85,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield13",
+   "weapon_set": 0,
+   "level_interval": [
+    86,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield34_",
+   "weapon_set": 0,
+   "level_interval": [
+    87,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield27",
+   "weapon_set": 0,
+   "level_interval": [
+    88,
+    100
+   ]
+  },
+  {
+   "id": "shadow_monk_notable2",
+   "weapon_set": 0,
+   "level_interval": [
+    89,
+    100
+   ]
+  },
+  {
+   "id": "jewel_slot2007",
+   "weapon_set": 0,
+   "level_interval": [
+    90,
+    100
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemFallingThunder",
+   "level_interval": [
+    1,
+    15
+   ],
+   "additional_text": "Level 5. Held. Your one button: a slam in a cone in front of you. Cut it from your first Uncut Skill Gem. It moves into the Keeper at level 22.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+     "level_interval": [
+      1,
+      15
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+     "level_interval": [
+      1,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Level 19. Automatic. 40 Spirit. Path of Building shows 3,229.99 damage per second per swarm (4,535.42 with poison) against a pinnacle boss with 5 flames.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemComorbidity",
+     "level_interval": [
+      16,
+      45
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemDeadlyPoison",
+     "level_interval": [
+      32,
+      45
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemChaosMastery",
+     "level_interval": [
+      66,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemTempestFlurry",
+   "level_interval": [
+    16,
+    31
+   ],
+   "additional_text": "Level 9. Held. Your one button from level 22. A fast strike chain; the fourth hit throws a shocking bolt. It moves into the Keeper at level 36.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+     "level_interval": [
+      16,
+      31
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+     "level_interval": [
+      16,
+      31
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemLastingShock",
+     "level_interval": [
+      16,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemBlasphemy",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Level 19. Automatic aura, 120 Spirit. Elemental Weakness and Temporal Chains. On bosses Despair can replace Elemental Weakness."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemPainOffering",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Level 19. Pressed, optional, bosses only. 104 mana before supports. Skewers a Skeletal Warrior; for 6 seconds (about 8 with Prolonged Duration II) minions within 6 metres have 29% increased Attack and Cast Speed and 56% increased damage. Meat Shield II keeps the spike alive: if it dies the effect ends. Switched off in the Path of Building file, so the printed figures are without it.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMeatShieldTwo",
+     "level_interval": [
+      32,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalCleric",
+   "level_interval": [
+    46,
+    100
+   ],
+   "additional_text": "Level 19. Automatic. 28 Spirit.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemElementalArmy",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemLastGasp",
+     "level_interval": [
+      46,
+      100
+     ]
+    }
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Gothic Quarterstaff}}\n<grey>{52% increased Physical Damage}\n<grey>{Adds 4 to 8 Physical Damage}\n<grey>{8% increased Attack Speed}\n\nAny quarterstaff with increased or added Physical Damage. Check the vendor every few levels: the weapon is your Act 1 damage.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<blue>{<b>{Face Mask}}\n<grey>{+24 to maximum Life}\n<grey>{+12% to Fire Resistance}\n\nLife and a resistance on any base.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Waxed Jacket}}\n<grey>{+26 to maximum Life}\n<grey>{+13% to Lightning Resistance}\n\nLife and a resistance. Evasion and Energy Shield bases are what a Monk finds.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<blue>{<b>{Gauze Wraps}}\n<grey>{+22 to maximum Life}\n<grey>{6% increased Attack Speed}\n\nLife. Attack speed helps until level 36.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<blue>{<b>{Frayed Shoes}}\n<grey>{10% increased Movement Speed}\n<grey>{+12% to Fire Resistance}\n\nMovement speed as soon as you see it.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<blue>{<b>{Lapis Amulet}}\n<grey>{+12 to Intelligence}\n<grey>{+24 to maximum Life}\n<grey>{+10 to Dexterity}\n\nLapis Amulet for Intelligence, with life.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{+12% to Cold Resistance}\n\nIron Ring for flat attack damage this early.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<blue>{<b>{Lazuli Ring}}\n<grey>{+25 to maximum Mana}\n<grey>{+22 to maximum Life}\n<grey>{+12% to Lightning Resistance}\n\nAny ring with life or a resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{+25 to maximum Life}\n<grey>{+12% to Cold Resistance}\n\nLife.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Medium Life Flask}}\n\nThe best life flask your level allows. It is not a skill button; use it when you need it.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Medium Mana Flask}}\n\nA mana flask. You only need one until level 36.",
+   "slot_x": 1,
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Steelpoint Quarterstaff}}\n<grey>{72% increased Physical Damage}\n<grey>{Adds 8 to 15 Physical Damage}\n<grey>{9% increased Attack Speed}\n\nA quarterstaff with Physical Damage. This is the last one you need: stop upgrading it after level 30.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Veiled Mask}}\n<grey>{+48 to maximum Life}\n<grey>{+18% to Fire Resistance}\n<grey>{+17% to Cold Resistance}\n\nLife and two resistances.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Wayfarer Jacket}}\n<grey>{+50 to maximum Life}\n<grey>{+18% to Lightning Resistance}\n<grey>{+17% to Fire Resistance}\n\nLife and two resistances.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Linen Wraps}}\n<grey>{+46 to maximum Life}\n<grey>{+18% to Fire Resistance}\n<grey>{8% increased Attack Speed}\n\nLife and a resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Threaded Shoes}}\n<grey>{15% increased Movement Speed}\n<grey>{+18% to Cold Resistance}\n<grey>{+17% to Lightning Resistance}\n\n15% movement speed and two resistances.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+12 to Intelligence}\n<grey>{+7% to all Elemental Resistances}\n<grey>{+48 to maximum Life}\n<grey>{+14 to Dexterity}\n\nLapis Amulet with life, + to all Elemental Resistances and Dexterity.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+17% to Cold Resistance}\n<grey>{+45 to maximum Life}\n<grey>{+13 to Dexterity}\n\nRuby Ring for the fire implicit, with life and Dexterity.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+16% to Cold Resistance}\n<grey>{+44 to maximum Life}\n\nTopaz Ring for the lightning implicit, with life and cold resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Rawhide Belt}}\n<grey>{+50 to maximum Life}\n<grey>{+17% to Cold Resistance}\n<grey>{+16% to Lightning Resistance}\n\nLife and two resistances.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Giant Life Flask}}\n\nThe best life flask your level allows. It is not a skill button; use it when you need it.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Giant Mana Flask}}\n\nA mana flask for Tempest Flurry.",
+   "slot_x": 1,
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Thawing Charm}}\n\nThawing Charm: being frozen is how a walking character dies.",
+   "slot_x": 2,
+   "level_interval": [
+    16,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Devouring Sceptre}}\n<grey>{Grants Skill: Level 11 Skeletal Warrior Minion}\n<grey>{+1 to Level of all Minion Skills}\n<grey>{Allies in your Presence deal 58% increased Damage}\n<grey>{Minions have 33% increased maximum Life}\n\nAny sceptre at level 36; a Devouring Sceptre from level 33 if you can. Minion levels and Allies in your Presence deal increased Damage are the two prefixes to look for.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Plumed Focus}}\n<grey>{+38 to maximum Energy Shield}\n<grey>{+23% to Fire Resistance}\n<grey>{+22% to Lightning Resistance}\n\nAny focus with Energy Shield and two resistances.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Gold Circlet}}\n<grey>{+70 to maximum Life}\n<grey>{+22% to Lightning Resistance}\n<grey>{+12% to Cold Resistance}\n\nSwitch to Energy Shield bases as they drop. Life and resistances.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Altar Robe}}\n<grey>{+38 to maximum Energy Shield}\n<grey>{+72 to maximum Life}\n<grey>{+23% to Cold Resistance}\n\nEnergy Shield robe with life and a resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<blue>{<b>{Intricate Gloves}}\n<grey>{+66 to maximum Life}\n<grey>{+12% to Fire Resistance}\n\nLife and one resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Feathered Sandals}}\n<grey>{20% increased Movement Speed}\n<grey>{+23% to Cold Resistance}\n<grey>{+21% to Lightning Resistance}\n\n20% movement speed and two resistances.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+13 to Intelligence}\n<grey>{+1 to Level of all Minion Skills}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+64 to maximum Life}\n\n+1 to Level of all Minion Skills rolls from item level 5. Then life and resistances.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+64 to maximum Life}\n<grey>{+15% to Lightning Resistance}\n<grey>{+17 to Dexterity}\n\nRuby Ring with life, a resistance and Dexterity.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<blue>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{+62 to maximum Life}\n<grey>{+16 to Dexterity}\n\nSapphire Ring with life and Dexterity.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<blue>{<b>{Ornate Belt}}\n<grey>{+70 to maximum Life}\n<grey>{+23% to Fire Resistance}\n\nLife and a resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Gargantuan Life Flask}}\n\nThe best life flask your level allows. It is not a skill button; use it when you need it.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Devouring Sceptre}}\n<grey>{Grants Skill: Level 13 Skeletal Warrior Minion}\n<grey>{+1 to Level of all Minion Skills}\n<grey>{Allies in your Presence deal 58% increased Damage}\n<grey>{Minions have 33% increased maximum Life}\n\nKeep the Act 3 sceptre unless a vendor shows +2 minion levels (item level 25 and up).",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Whorl Focus}}\n<grey>{+45 to maximum Energy Shield}\n<grey>{+27% to Fire Resistance}\n<grey>{+26% to Lightning Resistance}\n\nFocus with Energy Shield and two resistances.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Jade Tiara}}\n<grey>{+102 to maximum Life}\n<grey>{+27% to Lightning Resistance}\n<grey>{+10% to Cold Resistance}\n\nLife and two resistances. +1 minion levels if you find it.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Mystic Raiment}}\n<grey>{+45 to maximum Energy Shield}\n<grey>{+105 to maximum Life}\n<grey>{+27% to Cold Resistance}\n\nEnergy Shield robe with life and a resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<blue>{<b>{Pauascale Gloves}}\n<grey>{+100 to maximum Life}\n<grey>{+12% to Fire Resistance}\n\nLife and one resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Flax Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+26% to Cold Resistance}\n<grey>{+26% to Lightning Resistance}\n\n25% movement speed and two resistances.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+13 to Intelligence}\n<grey>{+1 to Level of all Minion Skills}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+64 to maximum Life}\n\nThe Act 3 amulet still does the job.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+85 to maximum Life}\n<grey>{+10% to Lightning Resistance}\n<grey>{+21 to Dexterity}\n\nRuby Ring with life, a resistance and Dexterity.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<blue>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{+82 to maximum Life}\n<grey>{+21 to Dexterity}\n\nSapphire Ring with life and Dexterity.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<blue>{<b>{Double Belt}}\n<grey>{+102 to maximum Life}\n<grey>{+27% to Fire Resistance}\n\nLife and a resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Transcendent Life Flask}}\n\nThe best life flask your level allows. It is not a skill button; use it when you need it.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Aromatic Sceptre}}\n<grey>{Grants Skill: Level 14 Skeletal Warrior Minion}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{Allies in your Presence deal 68% increased Damage}\n<grey>{Minions have 38% increased maximum Life}\n\nAromatic Sceptre (level 54). +2 minion levels and ally damage. +3 can roll from item level 55.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Radiant Focus}}\n<grey>{+52 to maximum Energy Shield}\n<grey>{+29% to Fire Resistance}\n<grey>{+28% to Lightning Resistance}\n\nFocus with Energy Shield and two resistances.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Twilight Tiara}}\n<grey>{+125 to maximum Life}\n<grey>{+29% to Lightning Resistance}\n<grey>{+8% to Cold Resistance}\n\nLife and two resistances. +2 minion levels rolls from item level 41.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Scholar's Raiment}}\n<grey>{+55 to maximum Energy Shield}\n<grey>{+125 to maximum Life}\n<grey>{+29% to Cold Resistance}\n\nEnergy Shield robe with life and a resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<blue>{<b>{Gold Gloves}}\n<grey>{+122 to maximum Life}\n<grey>{+12% to Fire Resistance}\n\nLife and one resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Dunerunner Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+28% to Cold Resistance}\n<grey>{+27% to Lightning Resistance}\n\n25% movement speed and two resistances.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+15 to Intelligence}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+12% to all Elemental Resistances}\n<grey>{+105 to maximum Life}\n\n+2 to Level of all Minion Skills rolls from item level 41. Keep any amulet that has it.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+26% to Fire Resistance}\n<grey>{+110 to maximum Life}\n<grey>{+8% to Lightning Resistance}\n<grey>{+25 to Dexterity}\n\nRuby Ring with life, a resistance and Dexterity.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<blue>{<b>{Sapphire Ring}}\n<grey>{+26% to Cold Resistance}\n<grey>{+105 to maximum Life}\n<grey>{+25 to Dexterity}\n\nSapphire Ring with life and Dexterity.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<blue>{<b>{Utility Belt}}\n<grey>{+125 to maximum Life}\n<grey>{+29% to Fire Resistance}\n\nLife and a resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nThe best life flask your level allows. It is not a skill button; use it when you need it.",
+   "level_interval": [
+    54,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 15 Skeletal Warrior Minion}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{Allies in your Presence deal 80% increased Damage}\n<grey>{Minions have 42% increased maximum Life}\n\nHallowed Sceptre (level 61). Minion levels, ally damage, minion life.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Druidic Focus}}\n<grey>{+66 to maximum Energy Shield}\n<grey>{+28% to Fire Resistance}\n<grey>{+30% to Lightning Resistance}\n\nFocus with Energy Shield and two resistances.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Skycrown Tiara}}\n<grey>{+145 to maximum Life}\n<grey>{+60 to maximum Energy Shield}\n<grey>{+28% to Cold Resistance}\n\nLife, Energy Shield and a resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+70 to maximum Energy Shield}\n<grey>{+150 to maximum Life}\n<grey>{+30% to Cold Resistance}\n\nVile Robe (level 65) with Energy Shield, life and a resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Grim Gloves}}\n<grey>{+142 to maximum Life}\n<grey>{+48 to maximum Energy Shield}\n<grey>{+30% to Fire Resistance}\n\nLife, Energy Shield and a resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Bound Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+28% to Cold Resistance}\n<grey>{+28% to Lightning Resistance}\n\n30% movement speed and two resistances.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+15 to Intelligence}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+13% to all Elemental Resistances}\n<grey>{+112 to maximum Life}\n\n+2 minion levels, + to all Elemental Resistances and life.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+125 to maximum Life}\n<grey>{+24% to Cold Resistance}\n<grey>{+26 to Dexterity}\n\nRuby Ring with life, cold resistance and Dexterity.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+27% to Lightning Resistance}\n<grey>{+120 to maximum Life}\n<grey>{+26 to Dexterity}\n<grey>{+17% to Chaos Resistance}\n\nTopaz Ring with life, Dexterity and chaos resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{+150 to maximum Life}\n<grey>{+30% to Fire Resistance}\n<grey>{+28% to Lightning Resistance}\n\nLife and two resistances.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 18 Skeletal Warrior Minion}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{Allies in your Presence deal 84% increased Damage}\n<grey>{Minions have 43% increased maximum Life}\n<grey>{Allies in your Presence have +12% to all Elemental Resistances}\n\n+3 to Level of all Minion Skills rolls from item level 55. Then ally damage, minion life, and Allies in your Presence have + to all Elemental Resistances.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Sacred Focus}}\n<grey>{+75 to maximum Energy Shield}\n<grey>{84% increased Energy Shield}\n<grey>{+30% to Fire Resistance}\n<grey>{+32% to Lightning Resistance}\n\nFocus with flat and increased Energy Shield and two resistances.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Kamasan Tiara}}\n<grey>{+1 to Level of all Minion Skills}\n<grey>{+150 to maximum Life}\n<grey>{+64 to maximum Energy Shield}\n<grey>{+30% to Cold Resistance}\n\n+1 or +2 minion levels, life, Energy Shield and a resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+82 to maximum Energy Shield}\n<grey>{+165 to maximum Life}\n<grey>{86% increased Energy Shield}\n<grey>{+32% to Cold Resistance}\n\nVile Robe with flat and increased Energy Shield, life and a resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Vaal Gloves}}\n<grey>{+146 to maximum Life}\n<grey>{82% increased Energy Shield}\n<grey>{+32% to Fire Resistance}\n<grey>{+19% to Chaos Resistance}\n\nLife, Energy Shield, a resistance and chaos resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Sandsworn Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+140 to maximum Life}\n<grey>{+30% to Cold Resistance}\n<grey>{+30% to Lightning Resistance}\n\n30% movement speed, life and two resistances.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+15 to Intelligence}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+14% to all Elemental Resistances}\n<grey>{+130 to maximum Life}\n<grey>{36% increased maximum Energy Shield}\n\n+2 minion levels, + to all Elemental Resistances, life and increased maximum Energy Shield.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+130 to maximum Life}\n<grey>{+22% to Cold Resistance}\n<grey>{+28 to Dexterity}\n<grey>{+17% to Chaos Resistance}\n\nRuby Ring with life, a resistance, Dexterity and chaos resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+27% to Lightning Resistance}\n<grey>{+125 to maximum Life}\n<grey>{+28 to Dexterity}\n<grey>{+16% to Fire Resistance}\n<grey>{+20 to Intelligence}\n\nTopaz Ring with life, Dexterity, Intelligence and a resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{+165 to maximum Life}\n<grey>{+30% to Fire Resistance}\n<grey>{+28% to Lightning Resistance}\n<grey>{+220 to Stun Threshold}\n\nLife, two resistances and stun threshold.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Stone Charm}}\n\nStone Charm: an Energy Shield character is stunned more easily than a life one.",
+   "slot_x": 3,
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 19 Skeletal Warrior Minion}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{Allies in your Presence deal 96% increased Damage}\n<grey>{Minions have 44% increased maximum Life}\n<grey>{Allies in your Presence have +15% to all Elemental Resistances}\n<grey>{Allies in your Presence have 15% increased Attack Speed}\n\nThe build's one chase item. Minion levels first (+4 needs item level 78), then Allies in your Presence deal increased Damage, ally attack speed, ally resistances and minion life.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Tasalian Focus}}\n<grey>{+84 to maximum Energy Shield}\n<grey>{92% increased Energy Shield}\n<grey>{+32% to Fire Resistance}\n<grey>{+34% to Lightning Resistance}\n<grey>{+26 to Intelligence}\n\nFocus with flat and increased Energy Shield, two resistances and Intelligence.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+162 to maximum Life}\n<grey>{+66 to maximum Energy Shield}\n<grey>{85% increased Energy Shield}\n<grey>{+32% to Cold Resistance}\n\n+2 to Level of all Minion Skills rolls on helmets from item level 41. Then life and Energy Shield.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+88 to maximum Energy Shield}\n<grey>{+185 to maximum Life}\n<grey>{95% increased Energy Shield}\n<grey>{+34% to Cold Resistance}\n<grey>{+28 to Intelligence}\n\nVile Robe with both Energy Shield prefixes, life, a resistance and Intelligence.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+150 to maximum Life}\n<grey>{+52 to maximum Energy Shield}\n<grey>{88% increased Energy Shield}\n<grey>{+34% to Fire Resistance}\n<grey>{+20% to Chaos Resistance}\n\nLife, Energy Shield, a resistance and chaos resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{86% increased Energy Shield}\n<grey>{+32% to Cold Resistance}\n<grey>{+32% to Lightning Resistance}\n\n30% movement speed first. Then life, Energy Shield and resistances.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+15 to Intelligence}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{+15% to all Elemental Resistances}\n<grey>{+135 to maximum Life}\n<grey>{6% increased maximum Life}\n<grey>{42% increased maximum Energy Shield}\n\n+3 minion levels needs item level 75. Then + to all Elemental Resistances, life and increased maximum Energy Shield.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{+132 to maximum Life}\n<grey>{+20% to Cold Resistance}\n<grey>{+30 to Dexterity}\n<grey>{+20% to Chaos Resistance}\n\nRuby Ring with life, a resistance, Dexterity and chaos resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+28% to Lightning Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+30 to Dexterity}\n<grey>{+18% to Fire Resistance}\n\nTopaz Ring with life, Dexterity and a resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{+172 to maximum Life}\n<grey>{+26% to Fire Resistance}\n<grey>{+22% to Lightning Resistance}\n<grey>{+260 to Stun Threshold}\n<grey>{25 Life Regeneration per second}\n\nLife, resistances, stun threshold and life regeneration.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Stone Charm}}\n\nStone Charm against stuns.",
+   "slot_x": 3,
+   "level_interval": [
+    79,
+    100
+   ]
+  }
+ ]
+}
