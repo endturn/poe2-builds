@@ -15,6 +15,7 @@ files and the Path of Building codes.
 
     tools/q Witch Lich search "curse"     # look things up in the game data
     tools/compile lich                    # check builds/lich.json, results in out/lich/
+                                          # (reuses the saved result if the build has not changed; --force recompiles)
     tools/build_site.py --verify          # rebuild docs/ and round-trip every file through Path of Building
 
 `tools/AUTHORING.md` describes the spec format and the rules a build has to meet.

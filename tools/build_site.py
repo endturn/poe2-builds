@@ -2,7 +2,7 @@
 """Builds the static site in docs/ from the build specs in builds/.
 
 For every builds/<slug>.json it compiles the spec with headless Path of Building
-(tools/compile), then writes:
+(tools/compile, which reuses its saved result for a build that has not changed), then writes:
   docs/builds/<slug>.html            the guide page
   docs/downloads/<slug>.build        in-game Build Planner file with the whole leveling path
   docs/downloads/<slug>-endgame.build  the final tree, skills and gear only
@@ -743,8 +743,8 @@ def main():
         spec = json.loads(path.read_text(encoding="utf-8"))
         slug = spec.setdefault("slug", path.stem)
         if args and slug not in args:
-            # still listed on the index if it was compiled before
-            if (OUT / slug / f"{slug}.json").exists():
+            # still listed on the index if an earlier run wrote its page
+            if (DOCS / "builds" / f"{slug}.html").exists():
                 specs.append(spec)
             continue
         if not no_compile or not (OUT / slug / f"{slug}.json").exists():

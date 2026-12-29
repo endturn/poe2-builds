@@ -1,11 +1,31 @@
 #!/bin/bash
 # Compile and check one build spec with headless Path of Building.
-# Usage: tools/compile <slug>          (reads builds/<slug>.json, writes out/<slug>/)
-#        tools/compile <path/to/spec.json> [out dir]
+# Usage: tools/compile [--force] <slug>          (reads builds/<slug>.json, writes out/<slug>/)
+#        tools/compile [--force] <path/to/spec.json> [out dir]
+#
+# A compile takes about half a minute. When nothing the compiler reads has changed since
+# the last one (see tools/fingerprint.py; guide text alone does not count), the saved
+# report is printed again and nothing is compiled. --force compiles regardless.
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+FORCE=0
+if [ "${1:-}" = "--force" ]; then FORCE=1; shift; fi
+if [ $# -lt 1 ]; then echo "usage: tools/compile [--force] <slug | path/to/spec.json> [out dir]" >&2; exit 2; fi
 if [ -f "$1" ]; then SPEC="$(realpath "$1")"; SLUG="$(basename "$1" .json)"; else SLUG="$1"; SPEC="$ROOT/builds/$SLUG.json"; fi
 OUT="$(realpath -m "${2:-$ROOT/out/$SLUG}")"
 mkdir -p "$OUT"
+STAMP="$OUT/.fingerprint"
+LOG="$OUT/compile.log"
+PRINT="$("$ROOT/tools/fingerprint.py" "$SPEC")"
+if [ "$FORCE" = 0 ] && [ -f "$STAMP" ] && [ -f "$LOG" ] && [ "$(cat "$STAMP")" = "$PRINT" ]; then
+	cat "$LOG"
+	echo "(unchanged since the last compile: saved result reused; --force compiles again)"
+	exit 0
+fi
+rm -f "$STAMP"
 "$ROOT/tools/pob/run.sh" "$ROOT/tools/pob/compile.lua" "$SPEC" "$OUT" 2>&1 \
-	| grep -v -e '^missing node' -e '^Loading ' -e '^Unicode support' -e '^Processing tree' -e '^Startup time' -e ' loaded$'
+	| grep -v -e '^missing node' -e '^Loading ' -e '^Unicode support' -e '^Processing tree' -e '^Startup time' -e ' loaded$' \
+	| tee "$LOG"
+# A compile is remembered only if it ran to its verdict (OK or errors) and the spec was
+# not edited while it was running.
+if grep -q '^RESULT: ' "$LOG" && [ "$("$ROOT/tools/fingerprint.py" "$SPEC")" = "$PRINT" ]; then echo "$PRINT" > "$STAMP"; fi

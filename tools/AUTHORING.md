@@ -28,7 +28,7 @@ Run all of these from the repository root.
   - `bases <text>`: item base types (by name or item class, for example `bases sceptre`).
   - `unique <text>`: unique items with their full text. `slots`: gear slot names.
   - Add `--spec builds/<slug>.json --stage <id>` so distances and paths start from that stage's tree.
-- `tools/compile <slug>` compiles `builds/<slug>.json` into `out/<slug>/` and prints, per stage, points used, key stats, errors and warnings. `out/<slug>/<slug>.json` has the full result (every allocated node, every gem, every stat).
+- `tools/compile <slug>` compiles `builds/<slug>.json` into `out/<slug>/` and prints, per stage, points used, key stats, errors and warnings. `out/<slug>/<slug>.json` has the full result (every allocated node, every gem, every stat). A compile takes about half a minute, so when nothing the compiler reads has changed since the last one it prints the saved report again and does not compile; guide text other than gear `advice` does not count as a change. `--force` compiles regardless.
 - A small working example is `tools/examples/sample.json` (`tools/compile tools/examples/sample.json`).
 
 Path of Building is the authority for names. If `tools/compile` rejects a gem, passive or item name, look it up with `tools/q` and use that spelling. For what a skill, support or item actually does in 1.0, read its page on poe2db (`https://poe2db.tw/us/<Name_With_Underscores>`); fetch pages with `curl`, not the shared browser. Do not rely on memory of earlier patches: 1.0 changed a great deal.
