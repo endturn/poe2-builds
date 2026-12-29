@@ -435,19 +435,19 @@
    "weapon_set": 0
   },
   {
-   "id": "mana_regeneration46",
+   "id": "energy_shield12",
    "weapon_set": 0
   },
   {
-   "id": "mana_regeneration45",
+   "id": "energy_shield16",
    "weapon_set": 0
   },
   {
-   "id": "mana_regeneration50_",
+   "id": "energy_shield35",
    "weapon_set": 0
   },
   {
-   "id": "intelligence101_",
+   "id": "energy_shield27",
    "weapon_set": 0
   },
   {
@@ -526,30 +526,41 @@
  "skills": [
   {
    "id": "Metadata/Items/Gem/SkillGemRagingSpirits",
-   "additional_text": "Level 19. Automatic. Path of Building shows 1,397 damage per second for each spirit against a pinnacle boss.",
+   "additional_text": "Level 19. Automatic. Fifth socket, opened with a Perfect Jeweller's Orb: Minion Mastery. Path of Building shows 2,237 damage per second for each spirit against a pinnacle boss.",
    "support_skills": [
     "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
-    "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
+    "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+    "Metadata/Items/Gems/SupportGemElementalFocus",
+    "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+    "Metadata/Items/Gems/SupportGemMinionMastery"
    ]
   },
   {
    "id": "Metadata/Items/Gems/SkillGemBlasphemy",
-   "additional_text": "Level 19. Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you."
+   "additional_text": "Level 19. Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+   ]
   },
   {
    "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
-   "additional_text": "Level 19. Automatic. 30 Spirit. Swarms attack and poison anything within 4 metres of you."
+   "additional_text": "Level 19. Automatic. 34 Spirit with Lord of Horrors, with Minion Mastery.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemMinionMastery"
+   ]
   },
   {
    "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
-   "additional_text": "Level 19. Automatic aura, 30 Spirit. Withers enemies in your Presence so they take more damage over time. First to drop if Spirit is short."
+   "additional_text": "Level 19. Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
   },
   {
    "id": "Metadata/Items/Gems/SkillGemSkeletalArsonist",
-   "additional_text": "Level 19. Automatic. Five Arsonists.",
+   "additional_text": "Level 19. Automatic. Five Arsonists. Minion Mastery replaces Elemental Army: gear and tree already hold their resistances at 83%.",
    "support_skills": [
     "Metadata/Items/Gem/SupportGemLastGasp",
-    "Metadata/Items/Gems/SupportGemElementalArmy"
+    "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+    "Metadata/Items/Gems/SupportGemElementalFocus",
+    "Metadata/Items/Gems/SupportGemMinionMastery"
    ]
   }
  ],

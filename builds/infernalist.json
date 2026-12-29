@@ -8,13 +8,13 @@
   "buttons": {
     "maps": "0",
     "bosses": "0-1",
-    "maps_detail": "Walk next to your pack. The hounds, the Demon Magus, Raging Spirits, Skeletal Arsonists, Ravenous Swarm and both auras all act on their own. Before level 22 you cast Flame Wall yourself (1 button).",
-    "bosses_detail": "Nothing is required. Optional: press Command on Summon Infernal Hound so a hound charges the boss and explodes. It revives by itself."
+    "maps_detail": "Walk next to your pack. The hounds, the Demon Magus, Raging Spirits, Skeletal Arsonists, Ravenous Swarm and both auras act on their own. Levels 1-21 are 1 button: you cast Flame Wall yourself at every pack.",
+    "bosses_detail": "Nothing has to be pressed, but a boss then dies slowly: Fiery Death and Detonate Dead do nothing to a lone target. The one button that helps is Command on Summon Infernal Hound (from level 38): a hound leaps at the boss, explodes and revives. Before level 22 you keep recasting Flame Wall (1 button)."
   },
   "summary": [
     "Ember Pack is a fire minion build with no skill to press in maps. Infernal Hounds ignite every enemy within 2.5 metres with no hit and no chance roll. The Fiery Death support makes burning enemies explode when anything kills them. A Demon Magus casts Detonate Dead, Ember Fusillade, Firestorm and Flame Wall for you, and those casts summon Raging Spirits.",
     "The hound ignite scales with hound life, so the tree takes almost every minion life node a Witch can reach. Be clear about what it does: Path of Building cannot compute it, and by the gem text it is about 2,300 fire damage per second at the last stage. That softens packs and marks them for Fiery Death. The kills come from the Magus, the spirits, the Arsonists and the chain of explosions.",
-    "Choose this if you want to walk through maps and let a pack work. Do not choose it for fast boss kills: single-target damage is the weak point, and most of it cannot be checked in Path of Building."
+    "Choose this if you want to walk through maps and let a pack work. Do not choose it for fast boss kills: single-target damage is the weak point. What Path of Building can model adds up to about 50,000 damage per second against a pinnacle boss at the last stage and about 6,000 at level 65. The Magus, the burn and the explosions come on top and cannot be checked."
   ],
   "how_it_works": [
     {
@@ -23,55 +23,58 @@
     },
     {
       "title": "Burning enemies explode",
-      "text": "Fiery Death on the hounds gives enemies they ignite a 60% chance to explode on death for 10% of their maximum life as fire, in 2 metres. The gem text says the hound does not need to land the kill. Wildfire spreads the ignite to enemies within 1.5 metres, and Fire Exposure lowers fire resistance on whatever the hounds ignite."
+      "text": "Fiery Death on the hounds gives enemies they ignite a 60% chance to explode on death for 10% of their maximum life as fire, in 2 metres. The text asks only that the hound ignited the enemy; anything may land the kill. Wildfire spreads the ignite to enemies that stay within 1.5 metres for half a second. Fire Exposure puts Exposure on whatever the hounds ignite for 8 seconds: by default 30% lower elemental resistances, and half of that on unique enemies."
     },
     {
       "title": "The Demon Magus casts your spells",
-      "text": "Vassal of K'Tash grants Demon Magus, a companion that casts the fire spells you socket in it. You pay their mana cost at 50% less, and it deals 15% more damage per different socketed spell. Since 1.0.1 it follows you and casts while moving. Your mana is its fuel, so mana regeneration is a damage stat here."
+      "text": "Vassal of K'Tash grants Demon Magus, a Companion that casts the fire spells you socket in it. You pay their mana cost at 50% less, and it deals 15% more damage per different socketed spell. Since 1.0.1 it follows you and casts while moving. Your mana is its fuel: one cast of each of the four spells costs you about 178 mana at the last stage (Path of Building's costs, halved), and you regenerate 202 per second. As a Companion it revives on the slow 15-second timer."
     },
     {
       "title": "Fire spells summon Raging Spirits",
-      "text": "With Raging Spirits active (30 Spirit), fire spells cast by the Magus summon short-lived fire skulls, up to 10 at once. The 1.0.0c patch notes confirm that Magus casts count. Detonate Dead also uses the corpses your pack leaves behind, so its damage follows monster life."
+      "text": "With Raging Spirits active (30 Spirit, 40 after Gigantic Following), fire spells cast by the Magus summon fire skulls: up to 2 per cast and 10 at once, each for 5 seconds. The gem names Meta Minions and the 1.0.0c patch notes confirm that Magus casts count. Detonate Dead also uses the corpses your pack leaves behind, so its damage follows monster life."
     },
     {
       "title": "Auras weaken what you walk into",
-      "text": "Blasphemy with Elemental Weakness lowers elemental resistances near you. Withering Presence makes enemies in your Presence take 5% increased damage over time per stack. Ravenous Swarm attacks anything within 4 metres. None of them needs a button."
+      "text": "Blasphemy with Elemental Weakness lowers elemental resistances near you: 58% at gem level 19, less Blasphemy's 41%, so about 34%. Withering Presence adds a Withered stack every 1.4 to 1.6 seconds for 6 seconds. That holds about 4 stacks: 20% increased damage over time taken, which here means the burn and the swarm's poison. Ravenous Swarm attacks anything within 4 metres. None of them needs a button."
     },
     {
       "title": "Spare Spirit becomes Skeletal Arsonists",
-      "text": "Infernal Hounds and the Demon Magus reserve no Spirit in Path of Building. What is left after the auras goes to Skeletal Arsonists, which throw fire bombs on their own. Run as many as your Spirit allows: two in the campaign, up to five in late maps."
+      "text": "Infernal Hounds and the Demon Magus reserve no Spirit in Path of Building. What is left after the auras goes to Skeletal Arsonists, which throw fire bombs on their own. Run as many as your Spirit allows: two or three in the campaign, up to five in late maps."
     },
     {
-      "title": "You stay alive behind the pack",
-      "text": "Energy Shield and life gear with capped resistances from Act 2 on. Altered Flesh takes 15% of physical and 20% of cold and lightning damage as fire, where your resistance is capped. Minions get +8% maximum resistances, life regeneration and recoup from the tree, and revive on their own."
+      "title": "The pack is your armour",
+      "text": "You wear Energy Shield and life gear with capped resistances from Act 2 on: 2,546 life and 4,978 Energy Shield at the last stage, with no armour, evasion or block. Altered Flesh takes 15% of physical and 20% of cold and lightning damage as fire, where your resistance is capped. The minions take the attention, but the burn reaches 2.5 metres and the swarm 4, so you cannot hide far behind them. Minions get +8% maximum resistances, life regeneration and recoup from the tree, and revive on their own."
     }
   ],
   "strengths": [
     "Zero buttons in maps from level 22. Nothing to aim, no cooldown to watch.",
-    "Hounds and Magus cost no Spirit, so 390 Spirit buys four auras and five Arsonists.",
+    "Hounds and Magus cost no Spirit, so 390 Spirit pays for Raging Spirits, Ravenous Swarm, two auras and five Arsonists.",
     "The hound ignite needs no hit, no accuracy and no ignite chance.",
     "Fiery Death and Detonate Dead deal a share of monster life, so pack clear keeps pace with map tier.",
     "No unique item needed. Every key gem is cut from ordinary Uncut gems by level 45."
   ],
   "weaknesses": [
-    "Low single-target damage. Expect long boss fights.",
-    "Path of Building cannot compute the ignite, the explosions or the Magus. Only hound life (22,812) and hound bite damage (1,789 per second) are modelled.",
+    "Low single-target damage. Path of Building's per-minion figures add up to about 50,000 damage per second against a pinnacle boss at the last stage, and about 6,000 at level 65, with every minion attacking. Expect long boss fights.",
+    "Most of the engine cannot be checked. Path of Building does not model the hound ignite, the Fiery Death explosions, the hound's Command explosion or the Demon Magus. The damage line on this page is one hound's bite (1,789 per second at the last stage), not the build.",
+    "Thin defences: 2,546 life and 4,978 Energy Shield at level 90, no armour, evasion or block. The largest physical hit you survive in Path of Building is 8,436. Chaos resistance is 0% until level 65, and chaos damage removes Energy Shield twice as fast.",
     "You must stand close: the ignite reaches 2.5 metres from each hound and the swarm 4 metres from you.",
+    "It rests on interactions nobody has tested: the ignite supports working on the hound's aura, and Fiery Death explosions leaving corpses for Detonate Dead.",
     "The hound ignite does little before Loyal Pack and good minion life; early acts lean on the Magus and Raging Spirits.",
-    "Needs a sceptre with + to Level of all Minion Skills to reach the listed hound life. That modifier is rare."
+    "The listed hound life needs +7 to Level of all Minion Skills from three items (sceptre +3, helmet +2, amulet +2). Those modifiers are rare, and each missing level costs roughly 7% hound life.",
+    "Levels 1-21 are a one-button Flame Wall character."
   ],
-  "originality": "The standard 1.0 Infernalist is an army of Skeletal Warriors, Storm Mages, a Cleric and Vaal Guard spectres with Pain Offering. This build uses none of them as a damage source. Its engine is the hound ignite turned into explosions with Fiery Death, a mana-fed Demon Magus on four fire spells, and rarely used Skeletal Arsonists (36 of 10,422 self-found ladder characters). The only overlap is the pair every Infernalist runs: Demon Magus with Raging Spirits.",
-  "evidence": "Infernalist is 5.4% of the self-found ladder and 6.6% of hardcore self-found. Demon Magus is on 81% of self-found Infernalists, Ravenous Swarm on 70%, Raging Spirits on 50% and Summon Infernal Hound on 48%, so the allies are proven. Using the hounds as the ignite source for Fiery Death is not on the ladder: it rests on the gem text and on the game's own recommended supports for Summon Infernal Hound, which list Searing Flame, Fiery Death and Fire Exposure.",
+  "originality": "This is a variant of the ladder's standard Infernalist, not a new chassis. It shares Demon Magus (81% of self-found Infernalists), Ravenous Swarm (70%), Raging Spirits (50%), Infernal Hounds (48%) and the sceptre's two free Skeletal Warriors, and a published 1.0.1 guide already puts Detonate Dead in the Magus. What it drops is the army: no Storm Mages, Cleric, spectres, Pain Offering or Unearth, which is where that guide's one map button and four boss buttons come from. What it adds is the hound ignite as an engine: minion life stacked for the burn, with Fiery Death, Wildfire and Fire Exposure on the hounds. It also adds an Elemental Weakness aura, and Skeletal Arsonists (36 of 10,422 self-found ladder characters) as the Spirit sink.",
+  "evidence": "Infernalist is 5.4% of the self-found ladder and 6.6% of hardcore self-found. Demon Magus is on 81% of self-found Infernalists, Ravenous Swarm on 70%, Raging Spirits on 50% and Summon Infernal Hound on 48%, so the allies are proven. The ladder data does not show which supports players put on the hounds. Using them as the ignite source for Fiery Death rests on the gem text and on the game's own recommended supports for Summon Infernal Hound, which list Searing Flame, Fiery Death and Fire Exposure.",
   "verify_in_game": [
     {
-      "claim": "The hound ignite is strong enough to matter in tier 15 maps. By the gem text it is 10% of hound life per second with Searing Flame III: about 2,300 per second at 22,812 hound life, against roughly 25,000 life on a normal level 79 monster.",
+      "claim": "The hound ignite is strong enough to matter in tier 15 maps. By the gem text it is 10% of hound life per second with Searing Flame III: about 2,300 per second at 22,812 hound life. A normal level 79 monster has 24,852 life in Path of Building's monster table. The text does not say whether minion damage raises it.",
       "status": "unverified",
-      "if_false": "Treat the hounds as tanks and ignite sources only. Swap Wildfire for Meat Shield II on the hounds, and put spare Spirit into more Skeletal Arsonists. Fiery Death still works with a weak ignite."
+      "if_false": "Treat the hounds as tanks and ignite sources only. Swap Searing Flame III for Meat Shield II on the hounds (both are red, so Strength still fits). Fiery Death still works with a weak ignite."
     },
     {
-      "claim": "Searing Flame, Fiery Death, Wildfire and Fire Exposure apply to the hound's aura ignite, which is not a hit.",
+      "claim": "Searing Flame, Fiery Death, Wildfire and Fire Exposure apply to the hound's aura ignite, which is not a hit. The game recommends the first, second and fourth for this skill; Wildfire is not on its list.",
       "status": "inferred",
-      "if_false": "Use Elemental Army, Meat Shield II and Fire Mastery on the hounds, and move Fiery Death to Flame Wall inside the Demon Magus so the wall's ignite causes the explosions."
+      "if_false": "Use Elemental Army, Meat Shield II and Fire Mastery on the hounds, and put Fiery Death in the Demon Magus in place of Firestorm so that Flame Wall's ignite causes the explosions."
     },
     {
       "claim": "Fiery Death explosions caused by hound ignites scale with minion damage.",
@@ -79,24 +82,44 @@
       "if_false": "Nothing to change. The explosions still deal 10% of monster life; pack clear is slower and Detonate Dead does more of the work."
     },
     {
-      "claim": "Summon Infernal Hound and Demon Magus reserve no Spirit. Path of Building reserves none; no official text says so.",
+      "claim": "A Fiery Death explosion leaves the corpse for Detonate Dead. If it destroys the corpse, six in ten burning kills give Detonate Dead nothing to use.",
+      "status": "unverified",
+      "if_false": "Replace Detonate Dead in the Demon Magus with Fireball. The explosions still clear packs."
+    },
+    {
+      "claim": "Summon Infernal Hound and Demon Magus reserve no Spirit. Path of Building reserves none and poe2db shows no Reservation line for either gem, but no official text says so.",
       "status": "inferred",
       "if_false": "Drop Skeletal Arsonists first, then Withering Presence, until the reservation fits. Keep Raging Spirits and the Elemental Weakness aura."
     },
     {
-      "claim": "Minions survive tier 15 maps with the tree's life, +8% maximum resistances, 3% life regeneration and 20% physical damage reduction.",
-      "status": "unverified",
-      "if_false": "Swap Wildfire for Elemental Army on the hounds and take Silent Guardian (Minions have +20% to all Elemental Resistances). A guildmate's Umbilicus Immortalis makes the Arsonists and sceptre Warriors unkillable and lets your Life Flask heal the hounds and the Magus."
+      "claim": "Supports with a Cost Multiplier (Elemental Armament II on Raging Spirits, Magnified Area II on Blasphemy) do not raise Spirit reservation; only a Reservation Multiplier does. Path of Building reserves the same Spirit with and without them.",
+      "status": "inferred",
+      "if_false": "Take Elemental Armament II out of Raging Spirits and Magnified Area II out of Blasphemy."
     },
     {
-      "claim": "The Demon Magus can cast Detonate Dead, Ember Fusillade, Firestorm and Flame Wall, and keeps casting on your mana regeneration (231 per second at the last stage).",
+      "claim": "Minions survive tier 15 maps with the tree's life, 83% elemental resistances, 50% chaos resistance, 3% life regeneration and 20% physical damage reduction.",
+      "status": "unverified",
+      "if_false": "On the hounds swap Fire Exposure for Meat Shield II (both red), and take Feeding Frenzy II off the Arsonists. A guildmate's Umbilicus Immortalis makes the Arsonists and sceptre Warriors unkillable and lets your Life Flask heal the hounds and the Magus."
+    },
+    {
+      "claim": "The Demon Magus casts Detonate Dead, Ember Fusillade, Firestorm and Flame Wall on its own, and your mana keeps up. One cast of each costs about 178 mana after its 50% less, and you regenerate 202 per second at the last stage.",
       "status": "inferred",
       "if_false": "Replace a spell it will not cast with Fireball or Living Bomb. If your mana runs dry, remove Firestorm first."
     },
     {
-      "claim": "Flame Wall summons Raging Spirits when you cast it yourself in Act 1 (the gem counts fire area spells by radius).",
+      "claim": "Fire spells cast by the Demon Magus summon Raging Spirits. The gem says \"Fire Spells you or your Meta Minions use\" and the 1.0.0c patch notes name the Magus.",
+      "status": "confirmed",
+      "if_false": "Not expected. If no spirits appear, cast Flame Wall yourself as in Act 1."
+    },
+    {
+      "claim": "Flame Wall summons Raging Spirits when you cast it yourself in Act 1 (the gem counts fire area spells by radius, and a wall has a length).",
       "status": "inferred",
       "if_false": "Cast Fireball instead from level 6, or Ember Fusillade from level 14. Projectile fire spells summon a spirit on hit."
+    },
+    {
+      "claim": "Command on Summon Infernal Hound is worth pressing on bosses. poe2db lists the explosion at 8,412 to 12,617 fire damage for a level 68 hound, before minion damage. Path of Building does not model it, and that hound is gone until it revives.",
+      "status": "unverified",
+      "if_false": "Do not press it. Bosses are then 0 buttons and no slower than the figures on this page."
     },
     {
       "claim": "Hulking Minions costs nothing extra on a hound, because the hound reserves no Spirit. Not used in this guide.",
@@ -107,11 +130,11 @@
   "guild_handoffs": [
     {
       "item": "Enfolding Dawn",
-      "why": "Body armour with +100 Spirit: room for two more Skeletal Arsonists. Optional. It removes the mana you get from Intelligence, which the Demon Magus spends, and it has less Energy Shield than a rare robe."
+      "why": "Body armour with +100 Spirit, against 55 on the listed robe: room for one more Skeletal Arsonist. Optional. It removes the mana you get from Intelligence, which the Demon Magus spends, and it has less Energy Shield than a rare robe."
     },
     {
       "item": "Umbilicus Immortalis",
-      "why": "Belt: Minions have 20-30% increased maximum Life (hounds included), your Life Flask also heals minions, and Undead Minions cannot be killed (Arsonists and sceptre Warriors). Optional."
+      "why": "Belt: Minions have 20-30% increased maximum Life (hounds included), your Life Flask also heals minions, and Undead Minions cannot be killed (Arsonists and sceptre Warriors), though they deal less damage while hurt. Optional."
     }
   ],
   "crafting": [
@@ -127,7 +150,7 @@
     {
       "slot": "Body Armour",
       "steps": [
-        "Take the highest Energy Shield robe you can wear. Vile Robe (level 65) has the most.",
+        "Take the highest Energy Shield robe you can wear: Vile Robe from level 65.",
         "You want + to Spirit, + to maximum Life and increased Energy Shield as prefixes. Regal and Exalt a robe that starts with Spirit.",
         "Fill suffixes with whichever resistance you are missing, using a Greater resistance essence if you have one."
       ]
@@ -154,12 +177,12 @@
     "upgrades": [
       "Sceptre with +4 to Level of all Minion Skills (item level 78).",
       "Amulet with +3 to Level of all Minion Skills (item level 75).",
-      "A Perfect Jeweller's Orb for a fifth support on Raging Spirits (Rapid Attacks II needs 5 Dexterity; you have 7).",
-      "More Minions have increased maximum Life: jewels in the two free sockets near your tree.",
+      "A second Perfect Jeweller's Orb, for the Skeletal Arsonists: add Muster (7% more damage per type of Reviving Undead Minion; you have two, the Arsonists and the sceptre's Warriors).",
+      "The jewel socket one point from the final tree, at level 91: a jewel with Minions have increased maximum Life.",
       "Enfolding Dawn or more Spirit on gear for a sixth Skeletal Arsonist.",
       "Chaos resistance from 60% toward 75%."
     ],
-    "pinnacle": "Expect slow but safe fights on the quest Arbiters, which give unlimited revives. A lone boss leaves no corpses for Detonate Dead and nothing for Fiery Death, so damage falls to Ember Fusillade, Firestorm, Raging Spirits, the Arsonists and the burn. Press Command on the hounds for extra hits and stay out of the telegraphed attacks. Repeatable pinnacle versions are a stretch for this build."
+    "pinnacle": "Expect slow fights on the quest Arbiters, which give unlimited revives. A lone boss leaves no corpses for Detonate Dead and nothing for Fiery Death. Damage falls to Raging Spirits, the swarm, the Arsonists, Ember Fusillade, Firestorm and the burn. That is about 50,000 per second in Path of Building's per-minion figures, plus what it cannot model. Stay within 4 metres of the boss so the swarm and Withering Presence reach it, press Command on the hounds, and walk out of telegraphed attacks: 7,500 life and Energy Shield with no armour will not take them. Repeatable pinnacle versions are a stretch for this build."
   },
   "config": {},
   "stages": [
@@ -275,11 +298,12 @@
       ],
       "gear_priorities": [
         "Any sceptre, as soon as you see one: 100 Spirit.",
-        "Increased Spirit on the sceptre, so two Arsonists and Raging Spirits fit (124 Spirit needed, 159 listed).",
+        "Spirit: two Arsonists and Raging Spirits need 124. A plain sceptre and the Gembloom Skull give 130, so increased Spirit on the sceptre is spare room (159 listed).",
         "Life on every piece.",
         "Cold resistance before Count Geonor."
       ],
       "notes": [
+        "Buttons: 1 in maps and on bosses. Cast Flame Wall at each pack; on a boss, cast it again when the wall ends, about every 5 seconds.",
         "Levels 1-5: cast Flame Wall and let the sceptre's Skeletal Warriors fight. Level 6: add Skeletal Arsonists.",
         "The Gembloom Skull (+30 Spirit) comes from the King in the Mists. Use it at once, then turn on Raging Spirits.",
         "The compiler shows 6.69 damage per second for one Arsonist against a pinnacle boss. That figure is not useful this early; Act 1 monsters die to the bombs and spirits together.",
@@ -398,7 +422,7 @@
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 26\nImplicits: 1\n+25% to Fire Resistance\n+16% to Fire Resistance\n+14% to Lightning Resistance",
+          "item": "Rarity: RARE\nBrand Loop\nRuby Ring\nItem Level: 26\nImplicits: 1\n+25% to Fire Resistance\n+16% to Fire Resistance\n+14% to Lightning Resistance",
           "advice": "Ruby Ring for the fire resistance implicit. Add life and whichever resistance is low."
         },
         {
@@ -419,9 +443,10 @@
         "Life."
       ],
       "notes": [
+        "Buttons: 1 until level 22 (Flame Wall), then 0 in maps and on bosses.",
         "Levels 16-21: play as in Act 1 and cast Flame Wall yourself. Do the Trial of the Sekhemas as soon as it opens.",
         "At level 22 move Flame Wall into Demon Magus and add Ember Fusillade. You stop casting.",
-        "If your mana sits empty, the Magus is casting faster than you regenerate. That is fine: it waits for mana.",
+        "If your mana sits empty, the Magus is spending it as fast as you regenerate (30 per second here). Look for more mana regeneration.",
         "Blasphemy unlocks at level 26 but needs 60 Spirit. It joins in Act 3 with the Gemrot Skull.",
         "The compiler's 33.08 damage per second is one Raging Spirit against a pinnacle boss. Up to 10 are out at once."
       ],
@@ -488,9 +513,10 @@
           "level": 11,
           "supports": [
             "Feeding Frenzy I",
-            "Elemental Armament II"
+            "Elemental Armament II",
+            "Elemental Focus"
           ],
-          "note": "Automatic. Summoned by the Magus's fire spells."
+          "note": "Automatic. Summoned by the Magus's fire spells. 40 Spirit after Gigantic Following. Third socket: Elemental Focus (25% more elemental damage)."
         },
         {
           "gem": "Blasphemy",
@@ -499,32 +525,34 @@
             {
               "gem": "Elemental Weakness",
               "level": 11
-            }
+            },
+            "Magnified Area II"
           ],
           "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you."
+          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 11,
           "supports": [],
-          "note": "Automatic. 30 Spirit. Swarms attack and poison anything within 4 metres of you."
+          "note": "Automatic. 40 Spirit after Gigantic Following. Swarms attack and poison anything within 4 metres of you."
         },
         {
           "gem": "Withering Presence",
           "level": 11,
           "supports": [],
-          "note": "Automatic aura, 30 Spirit. Withers enemies in your Presence so they take more damage over time. First to drop if Spirit is short."
+          "note": "Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
         },
         {
           "gem": "Skeletal Arsonist",
           "level": 11,
           "supports": [
             "Last Gasp",
-            "Elemental Army"
+            "Elemental Army",
+            "Elemental Focus"
           ],
           "count": 2,
-          "note": "Automatic. Two Arsonists."
+          "note": "Automatic. Two Arsonists, 56 Spirit each after Gigantic Following. Third socket: Elemental Focus. Their bombs stop igniting, which the hounds do anyway."
         },
         {
           "granted": "Skeletal Warrior",
@@ -589,9 +617,10 @@
         "Spirit: 282 of 291 is reserved. You need increased Spirit on the sceptre, and + to Spirit on amulet and body armour.",
         "Resistances at 75% with the Act 3 penalty of 20%.",
         "+1 to Level of all Minion Skills on the sceptre if a vendor shows one.",
-        "Mana regeneration (68 per second listed)."
+        "Mana regeneration (64 per second listed)."
       ],
       "notes": [
+        "Buttons: 0 in maps. Bosses: 0, or 1 if you press Command once the hound arrives at level 38.",
         "Use the Gemrot Skull (+30 Spirit) and The Flame Core (+10% fire resistance) as soon as you get them. Pick Venom Draught of Clarity for mana regeneration.",
         "If you are short of Spirit, leave out Withering Presence, then one Arsonist. Keep Raging Spirits and the curse aura.",
         "Hound life is 3,689 here. The burn is weak with one hound; its job now is to mark enemies for Fiery Death.",
@@ -666,9 +695,11 @@
           "level": 13,
           "supports": [
             "Feeding Frenzy II",
-            "Elemental Armament II"
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Rapid Attacks II"
           ],
-          "note": "Automatic. Feeding Frenzy II from level 45."
+          "note": "Automatic. Feeding Frenzy II from level 45. Fourth socket: Rapid Attacks II, a green support. It needs 5 Dexterity and you have 7."
         },
         {
           "gem": "Blasphemy",
@@ -677,32 +708,34 @@
             {
               "gem": "Elemental Weakness",
               "level": 13
-            }
+            },
+            "Magnified Area II"
           ],
           "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you."
+          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 13,
           "supports": [],
-          "note": "Automatic. 30 Spirit. Swarms attack and poison anything within 4 metres of you."
+          "note": "Automatic. 40 Spirit. Swarms attack and poison anything within 4 metres of you."
         },
         {
           "gem": "Withering Presence",
           "level": 13,
           "supports": [],
-          "note": "Automatic aura, 30 Spirit. Withers enemies in your Presence so they take more damage over time. First to drop if Spirit is short."
+          "note": "Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
         },
         {
           "gem": "Skeletal Arsonist",
           "level": 13,
           "supports": [
             "Last Gasp",
-            "Elemental Army"
+            "Elemental Army",
+            "Elemental Focus"
           ],
           "count": 2,
-          "note": "Automatic. Two Arsonists."
+          "note": "Automatic. Two Arsonists with Last Gasp, Elemental Army and Elemental Focus."
         },
         {
           "granted": "Skeletal Warrior",
@@ -770,6 +803,7 @@
         "Mana regeneration."
       ],
       "notes": [
+        "Buttons: 0 in maps, 0-1 on bosses (Command).",
         "Take the Strength tattoo from Ngamahu (17 Strength covers a third red support later) and the cold and lightning resistance tattoos.",
         "Pick Kaom's Lesson for 30% increased Energy Shield.",
         "Hound life is 5,801."
@@ -829,9 +863,11 @@
           "level": 14,
           "supports": [
             "Feeding Frenzy II",
-            "Elemental Armament II"
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Rapid Attacks II"
           ],
-          "note": "Automatic."
+          "note": "Automatic. Feeding Frenzy II, Elemental Armament II, Elemental Focus, Rapid Attacks II."
         },
         {
           "gem": "Blasphemy",
@@ -840,29 +876,33 @@
             {
               "gem": "Elemental Weakness",
               "level": 14
-            }
+            },
+            "Magnified Area II"
           ],
           "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you."
+          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 14,
-          "supports": [],
-          "note": "Automatic. 30 Spirit. Swarms attack and poison anything within 4 metres of you."
+          "supports": [
+            "Minion Mastery"
+          ],
+          "note": "Automatic. 40 Spirit. Minion Mastery from level 55 gives the swarm one more level."
         },
         {
           "gem": "Withering Presence",
           "level": 14,
           "supports": [],
-          "note": "Automatic aura, 30 Spirit. Withers enemies in your Presence so they take more damage over time. First to drop if Spirit is short."
+          "note": "Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
         },
         {
           "gem": "Skeletal Arsonist",
           "level": 14,
           "supports": [
             "Last Gasp",
-            "Elemental Army"
+            "Elemental Army",
+            "Elemental Focus"
           ],
           "count": 3,
           "note": "Automatic. Three Arsonists with the Gemcrust Skull's Spirit."
@@ -933,6 +973,7 @@
         "Spirit: 329 of 354 reserved."
       ],
       "notes": [
+        "Buttons: 0 in maps, 0-1 on bosses (Command).",
         "Use the Gemcrust Skull (+40 Spirit) from the Blighted Crypt, then summon the third Arsonist.",
         "Hound life is 7,192.",
         "Buy a level 60 or higher Djinn Barya now. You need it for the third ascendancy set."
@@ -995,9 +1036,11 @@
           "level": 15,
           "supports": [
             "Feeding Frenzy II",
-            "Elemental Armament II"
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Rapid Attacks II"
           ],
-          "note": "Automatic."
+          "note": "Automatic. Feeding Frenzy II, Elemental Armament II, Elemental Focus, Rapid Attacks II."
         },
         {
           "gem": "Blasphemy",
@@ -1006,29 +1049,33 @@
             {
               "gem": "Elemental Weakness",
               "level": 15
-            }
+            },
+            "Magnified Area II"
           ],
           "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you."
+          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 15,
-          "supports": [],
-          "note": "Automatic. 30 Spirit. Swarms attack and poison anything within 4 metres of you."
+          "supports": [
+            "Minion Mastery"
+          ],
+          "note": "Automatic. 40 Spirit, with Minion Mastery."
         },
         {
           "gem": "Withering Presence",
           "level": 15,
           "supports": [],
-          "note": "Automatic aura, 30 Spirit. Withers enemies in your Presence so they take more damage over time. First to drop if Spirit is short."
+          "note": "Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
         },
         {
           "gem": "Skeletal Arsonist",
           "level": 15,
           "supports": [
             "Last Gasp",
-            "Elemental Army"
+            "Elemental Army",
+            "Elemental Focus"
           ],
           "count": 3,
           "note": "Automatic. Three Arsonists."
@@ -1059,7 +1106,7 @@
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nSoot Shroud\nVile Robe\nItem Level: 65\n+52 to Spirit\n+150 to maximum Life\n+30% to Cold Resistance",
-          "advice": "Vile Robe (level 65) has the highest Energy Shield of any robe."
+          "advice": "Vile Robe (level 65) or any later pure Energy Shield robe. + to Spirit and life first, then increased Energy Shield."
         },
         {
           "slot": "Gloves",
@@ -1099,10 +1146,13 @@
         "Spirit: 326 of 365 reserved."
       ],
       "notes": [
+        "Buttons: 0 in maps, 0-1 on bosses (Command).",
         "Run the three-floor Trial of the Sekhemas with a level 60+ Djinn Barya for Loyal Pack. Do it before your first map.",
         "With three hounds the pack starts to chain explosions. Hound life is 8,397.",
         "Fire Exposure is a third red support: you need 15 Strength and have 17.",
-        "Chaos resistance is 17%. Avoid chaos-heavy maps for now."
+        "Chaos resistance is 17%. Avoid chaos-heavy maps for now.",
+        "A level 15 Elemental Weakness does not curse enemies above level 74. Level 18, at character level 78, has no limit: reach it before maps above tier 10.",
+        "Path of Building's per-minion figures against a pinnacle boss here, each read with that skill selected: 380 per Raging Spirit (up to 10), 197 per Arsonist (3), 300 per Ravenous Swarm (4) and 118 per hound bite (3). About 6,000 in all, before the Magus and the burn. Act 6 and first-map bosses are slow."
       ],
       "config": {}
     },
@@ -1114,8 +1164,8 @@
       "passives": [
         "Patient Barrier",
         "Profane Commander",
-        "Efficient Casting",
-        "Ingenuity",
+        "Melding",
+        "#15408",
         "#28544",
         "#31238",
         "#48552"
@@ -1124,7 +1174,7 @@
         "Altered Flesh"
       ],
       "quest": [],
-      "passive_notes": "Patient Barrier and Ingenuity are for you. Profane Commander adds 4% Spirit, Efficient Casting keeps the Magus fed, and one jewel socket opens. The last two points start the road to Lord of Horrors.",
+      "passive_notes": "Patient Barrier, Melding and the Energy Shield nodes beside them are for you: 150% increased maximum Energy Shield in this stage. Profane Commander adds 4% Spirit and one jewel socket opens. The last two points start the road to Lord of Horrors.",
       "skills": [
         {
           "granted": "Summon Infernal Hound",
@@ -1166,9 +1216,11 @@
           "level": 18,
           "supports": [
             "Feeding Frenzy II",
-            "Elemental Armament II"
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Rapid Attacks II"
           ],
-          "note": "Automatic."
+          "note": "Automatic. Feeding Frenzy II, Elemental Armament II, Elemental Focus, Rapid Attacks II."
         },
         {
           "gem": "Blasphemy",
@@ -1177,32 +1229,37 @@
             {
               "gem": "Elemental Weakness",
               "level": 18
-            }
+            },
+            "Magnified Area II"
           ],
           "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you."
+          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 18,
-          "supports": [],
-          "note": "Automatic. 30 Spirit. Swarms attack and poison anything within 4 metres of you."
+          "supports": [
+            "Minion Mastery"
+          ],
+          "note": "Automatic. 40 Spirit, with Minion Mastery."
         },
         {
           "gem": "Withering Presence",
           "level": 18,
           "supports": [],
-          "note": "Automatic aura, 30 Spirit. Withers enemies in your Presence so they take more damage over time. First to drop if Spirit is short."
+          "note": "Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
         },
         {
           "gem": "Skeletal Arsonist",
           "level": 18,
           "supports": [
             "Last Gasp",
-            "Elemental Army"
+            "Elemental Army",
+            "Elemental Focus",
+            "Feeding Frenzy II"
           ],
           "count": 4,
-          "note": "Automatic. Four Arsonists."
+          "note": "Automatic. Four Arsonists. Fourth socket: Feeding Frenzy II (35% more damage dealt, 30% more taken)."
         },
         {
           "granted": "Skeletal Warrior",
@@ -1275,10 +1332,12 @@
         "Spirit: 374 of 384 reserved. Drop to three Arsonists if you fall short."
       ],
       "notes": [
+        "Buttons: 0 in maps, 0-1 on bosses (Command).",
         "Altered Flesh needs the fourth ascendancy set: a four-floor Trial of the Sekhemas with a level 75+ Djinn Barya.",
         "Hound life is 15,536. Each minion skill level on gear is worth roughly 7% hound life.",
         "Keep walking. The pack follows you, and the Magus casts while moving.",
-        "Listed defences: 2,054 life, 2,644 Energy Shield, 52% chaos resistance."
+        "Listed defences: 2,054 life, 3,446 Energy Shield, 52% chaos resistance. Largest physical hit you survive in Path of Building: 6,166.",
+        "Path of Building's per-minion figures against a pinnacle boss here, each read with that skill selected: 927 per Raging Spirit (up to 10), 646 per Arsonist (4), 976 per Ravenous Swarm (5) and 478 per hound bite (3). About 18,000 in all, before the Magus and the burn."
       ],
       "config": {}
     },
@@ -1311,7 +1370,7 @@
             "Fire Mastery"
           ],
           "main": true,
-          "note": "Automatic. Fifth socket at level 90: Fire Mastery for one more level. Command is your optional boss button."
+          "note": "Automatic. Fifth socket at level 90: Fire Mastery for one more level. Command (8 mana) is your optional boss button."
         },
         {
           "granted": "Demon Magus",
@@ -1342,9 +1401,12 @@
           "level": 19,
           "supports": [
             "Feeding Frenzy II",
-            "Elemental Armament II"
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Rapid Attacks II",
+            "Minion Mastery"
           ],
-          "note": "Automatic. Path of Building shows 1,397 damage per second for each spirit against a pinnacle boss."
+          "note": "Automatic. Fifth socket, opened with a Perfect Jeweller's Orb: Minion Mastery. Path of Building shows 2,237 damage per second for each spirit against a pinnacle boss."
         },
         {
           "gem": "Blasphemy",
@@ -1353,32 +1415,37 @@
             {
               "gem": "Elemental Weakness",
               "level": 19
-            }
+            },
+            "Magnified Area II"
           ],
           "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you."
+          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it."
         },
         {
           "gem": "Ravenous Swarm",
           "level": 19,
-          "supports": [],
-          "note": "Automatic. 30 Spirit. Swarms attack and poison anything within 4 metres of you."
+          "supports": [
+            "Minion Mastery"
+          ],
+          "note": "Automatic. 34 Spirit with Lord of Horrors, with Minion Mastery."
         },
         {
           "gem": "Withering Presence",
           "level": 19,
           "supports": [],
-          "note": "Automatic aura, 30 Spirit. Withers enemies in your Presence so they take more damage over time. First to drop if Spirit is short."
+          "note": "Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
         },
         {
           "gem": "Skeletal Arsonist",
           "level": 19,
           "supports": [
             "Last Gasp",
-            "Elemental Army"
+            "Feeding Frenzy II",
+            "Elemental Focus",
+            "Minion Mastery"
           ],
           "count": 5,
-          "note": "Automatic. Five Arsonists."
+          "note": "Automatic. Five Arsonists. Minion Mastery replaces Elemental Army: gear and tree already hold their resistances at 83%."
         },
         {
           "granted": "Skeletal Warrior",
@@ -1447,17 +1514,19 @@
       "gear_priorities": [
         "Minion skill levels: +3 sceptre, +2 helmet, +2 amulet. Hound life is 22,812 with these.",
         "Minions have increased maximum Life on the sceptre and jewels.",
-        "Energy Shield and life: 3,834 and 2,546 listed.",
-        "Mana and mana regeneration for the Magus: 1,519 mana, 231 per second.",
+        "Energy Shield and life: 4,978 and 2,546 listed.",
+        "Mana regeneration only until the Magus stops running dry: 202 per second is listed, and one round of its four spells costs about 178.",
         "Chaos resistance to 60%."
       ],
       "notes": [
+        "Buttons: 0 in maps, 0-1 on bosses (Command).",
         "Spirit is 390 with 373 reserved: Raging Spirits, Ravenous Swarm, Withering Presence, the Elemental Weakness aura and five Arsonists.",
-        "Path of Building's damage figure for this build (1,789 per second) is one hound's bite. The ignite, the explosions and the Magus are not modelled.",
-        "For scale, Path of Building's other per-minion figures against a pinnacle boss at this stage: 1,397 per Raging Spirit (up to 10), 833 per Skeletal Arsonist (5) and about 2,100 per Ravenous Swarm with its poison (up to 5).",
+        "Path of Building's damage figure for this build (1,789 per second) is one hound's bite. The ignite, the explosions, Command and the Magus are not modelled.",
+        "For scale, Path of Building's other per-minion figures against a pinnacle boss at this stage, each read with that skill selected. Raging Spirit: 2,237 (up to 10). Skeletal Arsonist: 1,575 (5). Ravenous Swarm with its poison: 2,444 (5). Sceptre Warrior: 910 (2). With three hound bites that is about 50,000 if every minion is attacking.",
         "By the gem text the hound ignite is 22,812 x 20% x 20% x 2.5, about 2,300 fire damage per second before resistances, Elemental Weakness, Fire Exposure and Withered.",
-        "On a boss, press Command on Summon Infernal Hound if you want to help. Otherwise keep moving and let the pack work.",
-        "Minion resistances are 83% to all three elements and 50% chaos."
+        "On a boss, stay within 4 metres and press Command on Summon Infernal Hound. The hound that explodes revives in a few seconds. Nothing else you can press helps.",
+        "Minion resistances are 83% to all three elements and 50% chaos.",
+        "Listed defences: 2,546 life, 4,978 Energy Shield, 60% chaos resistance. Largest physical hit you survive in Path of Building: 8,436."
       ],
       "config": {}
     }

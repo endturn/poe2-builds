@@ -692,6 +692,13 @@ def build_page(spec, result):
 
 def index_page(specs):
     by_asc = {spec.get("ascendancy"): spec for spec in specs}
+    index_file = DOCS / "index.html"
+    old_rows = {}
+    if index_file.exists():
+        for line in index_file.read_text(encoding="utf-8").split("\n"):
+            found = re.match(r"<tr><td>([^<]+)</td><td><a class=\"build-name\"", line)
+            if found:
+                old_rows[html.unescape(found.group(1))] = line
     body = ['<main class="wrap">', f"""<section class="hero">
 <h1>Builds that play themselves, mostly</h1>
 <p class="lede">Path of Exile 2 builds for patch {GAME_VERSION} that need as few buttons as the game allows: none or one while mapping, one or two on bosses. Each has a level-by-level passive path, a gearing path you can follow self-found, a Path of Building code and a file for the in-game Build Planner.</p>
@@ -711,6 +718,9 @@ def index_page(specs):
             spec = by_asc.get(asc)
             if not spec:
                 body.append(f'<tr class="pending"><td>{esc(asc)}</td><td colspan="3">Not written yet</td></tr>')
+                continue
+            if spec.get("_keep_row") and asc in old_rows:
+                body.append(old_rows[asc])
                 continue
             buttons = spec.get("buttons", {})
             maps_keys, maps_label = keys_html(buttons.get("maps"))
@@ -757,8 +767,10 @@ def main():
         spec = json.loads(path.read_text(encoding="utf-8"))
         slug = spec.setdefault("slug", path.stem)
         if args and slug not in args:
-            # still listed on the index if an earlier run wrote its page
+            # still listed on the index if an earlier run wrote its page; its row is kept
+            # as that run wrote it, so text edited since does not reach the index early
             if (DOCS / "builds" / f"{slug}.html").exists():
+                spec["_keep_row"] = True
                 specs.append(spec)
             continue
         if not no_compile or not (OUT / slug / f"{slug}.json").exists():

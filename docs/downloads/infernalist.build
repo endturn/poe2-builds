@@ -835,7 +835,7 @@
    ]
   },
   {
-   "id": "mana_regeneration46",
+   "id": "energy_shield12",
    "weapon_set": 0,
    "level_interval": [
     72,
@@ -843,7 +843,7 @@
    ]
   },
   {
-   "id": "mana_regeneration45",
+   "id": "energy_shield16",
    "weapon_set": 0,
    "level_interval": [
     73,
@@ -851,7 +851,7 @@
    ]
   },
   {
-   "id": "mana_regeneration50_",
+   "id": "energy_shield35",
    "weapon_set": 0,
    "level_interval": [
     74,
@@ -859,7 +859,7 @@
    ]
   },
   {
-   "id": "intelligence101_",
+   "id": "energy_shield27",
    "weapon_set": 0,
    "level_interval": [
     75,
@@ -1038,7 +1038,7 @@
     1,
     100
    ],
-   "additional_text": "Level 19. Automatic. Five Arsonists.",
+   "additional_text": "Level 19. Automatic. Five Arsonists. Minion Mastery replaces Elemental Army: gear and tree already hold their resistances at 83%.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gem/SupportGemLastGasp",
@@ -1051,6 +1051,27 @@
      "id": "Metadata/Items/Gems/SupportGemElementalArmy",
      "level_interval": [
       16,
+      78
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemElementalFocus",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+     "level_interval": [
+      66,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMinionMastery",
+     "level_interval": [
+      79,
       100
      ]
     }
@@ -1062,7 +1083,7 @@
     1,
     100
    ],
-   "additional_text": "Level 19. Automatic. Path of Building shows 1,397 damage per second for each spirit against a pinnacle boss.",
+   "additional_text": "Level 19. Automatic. Fifth socket, opened with a Perfect Jeweller's Orb: Minion Mastery. Path of Building shows 2,237 damage per second for each spirit against a pinnacle boss.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
@@ -1079,9 +1100,30 @@
      ]
     },
     {
+     "id": "Metadata/Items/Gems/SupportGemElementalFocus",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
      "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
      "level_interval": [
       46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMinionMastery",
+     "level_interval": [
+      79,
       100
      ]
     }
@@ -1093,7 +1135,16 @@
     16,
     100
    ],
-   "additional_text": "Level 19. Automatic. 30 Spirit. Swarms attack and poison anything within 4 metres of you."
+   "additional_text": "Level 19. Automatic. 34 Spirit with Lord of Horrors, with Minion Mastery.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMinionMastery",
+     "level_interval": [
+      54,
+      100
+     ]
+    }
+   ]
   },
   {
    "id": "Metadata/Items/Gems/SkillGemBlasphemy",
@@ -1101,7 +1152,16 @@
     32,
     100
    ],
-   "additional_text": "Level 19. Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you."
+   "additional_text": "Level 19. Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "level_interval": [
+      32,
+      100
+     ]
+    }
+   ]
   },
   {
    "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
@@ -1109,7 +1169,7 @@
     32,
     100
    ],
-   "additional_text": "Level 19. Automatic aura, 30 Spirit. Withers enemies in your Presence so they take more damage over time. First to drop if Spirit is short."
+   "additional_text": "Level 19. Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
   }
  ],
  "inventory_slots": [
@@ -1251,7 +1311,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<blue>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+16% to Fire Resistance}\n<grey>{+14% to Lightning Resistance}\n\nRuby Ring for the fire resistance implicit. Add life and whichever resistance is low.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+16% to Fire Resistance}\n<grey>{+14% to Lightning Resistance}\n\nRuby Ring for the fire resistance implicit. Add life and whichever resistance is low.",
    "level_interval": [
     16,
     31
@@ -1539,7 +1599,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+52 to Spirit}\n<grey>{+150 to maximum Life}\n<grey>{+30% to Cold Resistance}\n\nVile Robe (level 65) has the highest Energy Shield of any robe.",
+   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+52 to Spirit}\n<grey>{+150 to maximum Life}\n<grey>{+30% to Cold Resistance}\n\nVile Robe (level 65) or any later pure Energy Shield robe. + to Spirit and life first, then increased Energy Shield.",
    "level_interval": [
     61,
     65
