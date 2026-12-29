@@ -148,6 +148,8 @@ Leave out `Uhtred's Boon`, `Vorana's Boon` and `Medved's Boon`: where they come 
 - Expect about 2 support sockets early, 3 from around level 30, 4 from the low 50s and 5 only in late maps. Ascendancy-granted skills get 3 at level 36, 4 at 64 and 5 at 90. Each support needs 5 points of its colour's attribute (the compiler checks this).
 - Lineage supports are endgame boss drops. Do not require one.
 - In `note`, say whether the skill is automatic, held or pressed, and when.
+- `"enabled": false` keeps a skill out of the computed numbers while still showing it to the player, marked optional. Use it for an optional press whose buff should not inflate the stats (for example an offering used only on bosses).
+- `"full_dps": true` adds a skill to Path of Building's Full DPS. The compiler cannot select a skill socketed inside a meta gem as `main`; to print its numbers, list the same gem a second time as its own skill with `"main": true, "enabled": false, "calc_only": true`. A `calc_only` skill is never shown on the page or written to the Build Planner file.
 
 ### Gear
 

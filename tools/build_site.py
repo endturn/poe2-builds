@@ -212,6 +212,12 @@ def merge_runs(entries):
     return runs
 
 
+def calc_only_names(authored_stage):
+    """Skills listed only so Path of Building prints their numbers: never shown to the player."""
+    return {(s.get("gem") or s.get("granted") or "").lower()
+            for s in authored_stage.get("skills", []) if s.get("calc_only")}
+
+
 def skill_entries(spec, result, only_last=False):
     ranges = stage_ranges(result["stages"])
     collected = []
@@ -221,9 +227,10 @@ def skill_entries(spec, result, only_last=False):
         notes = {}
         for skill in authored.get("skills", []):
             notes[(skill.get("gem") or skill.get("granted") or "").lower()] = skill.get("note")
+        hidden = calc_only_names(authored)
         for group in stage.get("skills", []):
             gems = [g for g in group.get("gems", []) if g.get("name")]
-            if not gems or not group.get("enabled", True):
+            if not gems or (not group.get("enabled", True) and gems[0]["name"].lower() in hidden):
                 continue
             active = gems[0]
             if not active.get("game_id") or active.get("from_tree") or active.get("from_item") or group.get("source"):
@@ -389,18 +396,25 @@ def skills_table(authored_stage, compiled_stage):
         notes[key] = skill.get("note")
         labels[key] = skill.get("label")
     rows = []
+    hidden = calc_only_names(authored_stage)
     for group in compiled_stage.get("skills", []):
         gems = [g for g in group.get("gems", []) if g.get("name")]
-        if not gems or not group.get("enabled", True):
+        if not gems:
             continue
         active = gems[0]
         key = active["name"].lower()
         if key not in notes:
             continue  # generated groups the author did not list (default attack and so on)
+        enabled = group.get("enabled", True)
+        if not enabled and key in hidden:
+            continue
         note = notes.get(key) or ""
         source = ""
+        if not enabled:
+            # an optional skill the author kept out of the computed numbers
+            source = ' <span class="muted small">(optional, not in the numbers)</span>'
         if group.get("source") or active.get("from_tree") or active.get("from_item"):
-            source = ' <span class="muted small">(granted)</span>'
+            source = ' <span class="muted small">(granted)</span>' + source
         inside = [g for g in gems[1:] if not g.get("support")]
         supports = [g for g in gems[1:] if g.get("support")]
         detail = ""

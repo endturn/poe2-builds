@@ -1,51 +1,44 @@
-# Status on 2026-12-29, 16:50
+# Status on 2026-12-29, 22:15
 
-Saved because the session was about to run out of usage. Delete this file once the ten builds are published.
+Working notes for whoever picks this up next. Delete this file once every ascendancy has a published guide.
 
 ## Where things are
 
-- Worktree: `/home/ziglef/dev/endturn/poe2-builds-site`, branch `builds-site`. **Nothing is committed.**
-- Main checkout: `/home/ziglef/dev/endturn/poe2` (research report in `reports/`, notes in `research_notes/`).
+- This checkout: `/home/ziglef/dev/endturn/poe2-builds-site`, branch `master`, pushed to `github.com/endturn/poe2-builds`.
+- GitHub Pages serves `docs/` from `master`: https://endturn.github.io/poe2-builds/
+- Research: `/home/ziglef/dev/endturn/poe2/reports/` and `research_notes/` (a separate checkout).
 - Path of Building PoE 2 v0.28.0 lives in `.cache/pob/` (ignored by git; rebuild with `tools/pob/setup.sh`).
 
-## Done
+## Builds
 
-- Research report: `reports/PoE2 low button build mechanics.md` in the main checkout.
-- Headless Path of Building tooling: `tools/compile`, `tools/q`, `tools/pob/*.lua` (see `README.md`, `tools/AUTHORING.md`).
-- Site generator `tools/build_site.py` with `tools/site/style.css` and `tools/site/app.js`: index page, one guide page per build, passive tree viewer, `.build` downloads (leveling and final-only), Path of Building codes.
-- Round-trip check `tools/pob/verify.lua` (run through `tools/build_site.py --verify`). Passes on the sample in `tools/examples/sample.json`.
-- Pages checked by screenshot at desktop and phone widths, using the sample build only.
+"Published" means: every guide field written, reviewed by someone other than its author, compiles `RESULT: OK`, files round-trip through Path of Building (`tools/build_site.py --verify <slug>`), page looked at in a browser, pushed.
 
-## The ten builds (specs in `builds/`)
+| Build | State |
+|---|---|
+| infiltrator (Clockwork Minefield) | Published |
+| lich (Curse Walker) | Published |
+| martial-artist (Bell Ringer) | Published |
+| acolyte-of-chayula | Being written; target is zero buttons while mapping |
+| infernalist (Ember Pack) | Text complete, under independent review. An unreviewed page from the first commit is live |
+| oracle (Totem Grove Oracle) | Compiles; guide text being written. An unreviewed page from the first commit is live |
+| knight (Shield and squire) | Compiles; not reviewed; text not checked. An unreviewed page is live |
+| spirit-walker (Beast pack) | Compiles; no guide text. An unreviewed page is live |
+| invoker (Auto-caster) | Compile errors |
+| witchhunter (Chain-reaction inquisitor) | Compile errors |
+| smith-of-kitava (Living forge) | 3 of 8 stages; compile errors |
+| deadeye (Auto-marked archer) | No spec; scratch notes in `out/deadeye/` |
 
-| Build | Spec | Last compile |
-|---|---|---|
-| infernalist (Ember pack) | 8 stages | OK |
-| infiltrator (Self-arming traps) | 8 stages | OK |
-| spirit-walker (Beast pack) | 8 stages | OK |
-| lich (Curse walker) | 8 stages | errors |
-| knight (Shield and squire) | 8 stages | errors |
-| invoker (Auto-caster) | 8 stages | errors |
-| witchhunter (Chain-reaction inquisitor) | 8 stages | errors |
-| oracle (Totem grove) | 8 stages | not compiled yet |
-| smith-of-kitava (Living forge) | 3 of 8 stages | errors |
-| deadeye (Auto-marked archer) | no spec yet | only scratch notes in `out/deadeye/` |
+The other 14 ascendancies have nothing yet; the index lists them as not written.
 
-"OK" means the compiler's checks pass. It does not mean the guide text is complete or that I have reviewed the build: none of the ten has been reviewed yet. Each author was also keeping working notes under `out/<slug>/scratch`.
+## How a build gets finished
 
-## Next steps
-
-1. For each build: `tools/compile <slug>`, fix what it reports, and fill in any missing guide text (fields listed in `tools/AUTHORING.md`). Finish `smith-of-kitava` and write `deadeye`.
-2. Review each build for sense: button count honest, gear obtainable self-found, `verify_in_game` list filled in.
-3. `tools/build_site.py --verify` to write `docs/` and check every file loads back into Path of Building.
-4. Look at the real pages in a browser (the index has only been seen with one build).
-5. Ask before committing, before merging `builds-site`, and before uploading anything to pobb.in.
+1. `tools/compile <slug>` and fix what it reports. It reuses its saved result while nothing the compiler reads has changed.
+2. Fill in every guide text field (`tools/AUTHORING.md`), with numbers taken from the compiler output.
+3. Review for sense: honest button count per stage, gear obtainable self-found, supports that really apply, `verify_in_game` filled in with fallbacks.
+4. `tools/build_site.py --verify <slug>` rebuilds that build's page, downloads and the index.
+5. Look at the page in a browser, then commit and push. Ask before pushing a build nobody has agreed to publish.
 
 ## Not yet tested
 
 - Whether the game's Build Planner honours `level_interval` on passives. The final-only `.build` file is the fallback.
-- No build has been played in game.
-
-## Later
-
-Builds for the other 16 ascendancies (the index already lists them as not written).
+- No build has been played in game. Each guide lists what to check first.
