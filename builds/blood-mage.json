@@ -1,0 +1,1491 @@
+{
+  "slug": "blood-mage",
+  "name": "Blood for Bones",
+  "class": "Witch",
+  "ascendancy": "Blood Mage",
+  "default_attribute": "Intelligence",
+  "config": {},
+  "tagline": "Hold Detonate Dead and blow up your own skeletons, then the corpses they leave. Every cast costs Life, and the damage leeches it back.",
+  "buttons": {
+    "maps": "1",
+    "bosses": "1",
+    "maps_detail": "One held key: Unearth to level 57, Detonate Dead from 58. Skeletons, Life Remnants and leech are automatic. Zero is not sound here: eleven skeletons alone need about 5 seconds for one normal Tier 15 monster (our arithmetic).",
+    "bosses_detail": "The same key. The skeletons are the ammunition when no corpse lies around, and they revive by themselves. You also dodge and use flasks."
+  },
+  "summary": [
+    "Blood for Bones is a corpse exploder that brings its own corpses. A sceptre in the off hand gives you eleven Skeletal Warriors. The Spirit gem Sacrifice lets Detonate Dead use a living skeleton in place of a corpse. You hold one key: a skeleton explodes inside the pack, the pack dies, and its corpses explode next.",
+    "The Blood Mage pays for spells with Life as well as mana. That sounds dangerous, and in Act 2 it is. In return the damage leeches Life, spells critically hit almost twice as often, and the Energy Shield on your robe also counts as Life.",
+    "Path of Building shows 88,106 damage per second against a pinnacle boss at level 90, with a skeleton exploding on every cast. You have eleven, so over a long fight we estimate about 56,000. Defence is 16,645 effective hit pool. Choose it if you like explosions and one key. Do not choose it if you want zero buttons or an easy Act 2."
+  ],
+  "how_it_works": [
+    {
+      "title": "A skeleton is a bomb",
+      "text": "Detonate Dead deals fire damage plus physical damage equal to about a tenth of the corpse's maximum Life (gem text: 10.7% at level 20). A Skeletal Warrior has 13,126 Life at level 90, so minion levels and minion life are spell damage for you."
+    },
+    {
+      "title": "Then the pack is the bomb",
+      "text": "At Tier 15 one skeleton hits for 48,872 and a normal monster has 24,852 Life. The explosion of that monster hits for 89,861. All three figures are in Path of Building, read with our own script. The radius is 2.6 metres, so one explosion clears a tight pack."
+    },
+    {
+      "title": "How long the skeletons last on a boss",
+      "text": "Dead minions share one revive timer. With Sacrifice's penalty and the tree it is about 6 seconds at level 90. We simulated it: eleven skeletons give about 1.2 explosions per second with Corpse Conservation and 1.0 without, while you can cast 1.8 times. That is why the long-fight figure is lower than the printed one. Any corpse on the floor closes the gap."
+    },
+    {
+      "title": "What the Blood Mage adds",
+      "text": "On the level 90 gear, in Path of Building, read with our own script: Sunder the Flesh raises the damage from 73,611 to 87,587. Vitality Siphon is all of the leech, 553 Life per second on a pinnacle boss. Grasping Wounds raises the largest physical hit from about 6,600 to 7,635 and Crimson Power from about 7,000. Sacrificial Blood on the tree works only for spells that cost Life."
+    },
+    {
+      "title": "What Life costs and what comes back",
+      "text": "Holding the key costs 50 Life per second in Act 2, 58 in Act 3, 92 in Act 4, 104 at level 65, 153 at 78 and 220 at 90. Leech from an ordinary boss returns 108, 104, 131, 626, 637 and 444. Remnants come on top. The danger is holding Unearth with nothing in front of you before level 58: there is no leech and you lose Life. Detonate Dead needs a corpse or skeleton, so it should stop by itself."
+    },
+    {
+      "title": "Why Unearth first",
+      "text": "Unearth works from level 1, and both physical spell levels and minion levels raise it. Its Bone Constructs hold monsters away, and on bosses your Warriors do most of the work. It uses the same passives as Detonate Dead, so the switch at level 58 costs one gem and one wand. Do not keep both keys: they compete for the same corpses."
+    },
+    {
+      "title": "Why not zero buttons",
+      "text": "We looked for a version that kills by itself. The skeletons deal about 5,300 damage per second together at Tier 15, and the ascendancy's minion passives add 15% increased damage each. A damage curse in an aura is around 4,500 by our hand estimate, and players report that it does nothing there. Leech and Remnants need your own hits."
+    }
+  ],
+  "strengths": [
+    "One key from level 1 to Tier 15, on bosses too.",
+    "One skeleton kills a normal monster at every map stage, and the corpse kills the next.",
+    "Effective hit pool of 9,398 at level 65, 14,902 at 78 and 16,645 at 90.",
+    "75% chaos resistance at level 90.",
+    "From level 58 leech returns more Life than the key costs, even on a pinnacle boss.",
+    "Every item is an ordinary rare; no unique is needed.",
+    "Skeletons stand between you and the enemy."
+  ],
+  "weaknesses": [
+    "Act 2 is fragile: 1,849 effective hit pool, no chaos resistance, and the key costs 50 Life per second.",
+    "Before level 58 you must let go of the key between packs.",
+    "Act 3 and 4 bosses are slow. We add up about 4,200 damage per second at level 45 and 6,900 at 53, and three quarters of it needs the Warriors to reach the boss.",
+    "On a lone boss the damage comes in bursts. When all skeletons are gone you wait for the timer.",
+    "No Armour, Evasion or block. The largest physical hit you survive is 5,053 at level 65, 7,109 at 78 and 7,635 at 90.",
+    "Leech needs a hit. If you are forced to run from a boss, only Remnants, flasks and the Energy Shield recharge heal you.",
+    "The explosion radius is small. Spread packs take several casts.",
+    "Exploding living skeletons rests on gem text that we have not tested in 1.0."
+  ],
+  "originality": "This is not a new idea. Detonate Dead with Sacrifice was a published Blood Mage build in earlier leagues, for example on Maxroll and Mobalytics, usually with Skeletal Brutes. Patch 1.0 cut the damage from corpse Life by about half, and we found no published 1.0 guide for it. The Blood Mages on the current self-found ladder play Exsanguinate (88%) and Bonestorm (87%). Ours differs from the old version in the off-hand sceptre with cheap Skeletal Warriors, the single key and the Unearth campaign.",
+  "evidence": "From game data: all passive, gem and support texts. From Path of Building: every printed figure, with corpse Life set to that of your own skeleton. From our own simulation: the long-fight figures. On the same level 90 gear, with four shared supports each, Unearth shows 19,825 damage per second and Bone Cage 20,204, against 87,587 for Detonate Dead with its five, in Path of Building, read with our own script. Not proven on the ladder: this combination.",
+  "verify_in_game": [
+    {
+      "claim": "A sceptre can sit in the off hand beside a wand. The poe2db text says sceptres can be equipped in either hand, and Path of Building accepts it. The whole build stands on this. Check it in the first minutes of Act 1, with any wand and any sceptre.",
+      "status": "inferred",
+      "if_false": "Use the sceptre in the main hand and a focus in the off hand. On an unfinished level 90 test tree that cost about 30% of the boss damage and added about 400 Energy Shield, in Path of Building, read with our own script."
+    },
+    {
+      "claim": "With Sacrifice active, Detonate Dead can target a living Skeletal Warrior when no corpse is near. The gem text says Undead Reviving Minions can be used in place of corpses.",
+      "status": "inferred",
+      "if_false": "Keep Detonate Dead for maps, where one Unearth cast or the skeletons make the first corpse. On a lone boss hold Unearth instead: 19,825 damage per second on the level 90 gear, in Path of Building, read with our own script, plus its constructs."
+    },
+    {
+      "claim": "The explosion uses the skeleton's full maximum Life, with minion levels, minion life and Hulking Minions included.",
+      "status": "inferred",
+      "if_false": "Bosses take less, but monster corpses still work. Replace Hulking Minions with Crazed Minions or leave it out, and spend the Spirit on more skeletons."
+    },
+    {
+      "claim": "A skeleton used this way dies and joins the normal revive timer, and all dead skeletons revive together when it ends. The shared timer is poe2db text; the rest is our reading.",
+      "status": "inferred",
+      "if_false": "If each skeleton has its own timer the explosions come more evenly, which is better. If they revive more slowly, put Concentrated Area in place of Heft for bosses: fewer, larger explosions."
+    },
+    {
+      "claim": "Corpse Conservation also spares a living skeleton 25% of the time.",
+      "status": "unverified",
+      "if_false": "The long-fight figure falls from about 56,000 to about 47,000 by our simulation. Use Rapid Casting II in that socket for maps or Concentrated Area for bosses."
+    },
+    {
+      "claim": "Detonate Dead does not cast, and costs nothing, when there is no corpse and no skeleton.",
+      "status": "unverified",
+      "if_false": "Release the key when nothing is left to explode. At level 90 an idle second would cost about 220 Life of your 3,220."
+    },
+    {
+      "claim": "Essence Harvest returns mana when you explode a skeleton.",
+      "status": "unverified",
+      "if_false": "Nothing depends on it. Regeneration covers the listed mana cost from level 65. In Act 5 use the mana flask."
+    },
+    {
+      "claim": "Sanguimancy costs no ascendancy point. Path of Building allocates it without counting one.",
+      "status": "inferred",
+      "if_false": "You are one point short at each trial. Take Sunder the Flesh and Grasping Wounds one trial later and leave out the small Life passive and Crimson Power."
+    },
+    {
+      "claim": "Life Remnants accepts the listed supports. Path of Building applies them and poe2db lists them.",
+      "status": "inferred",
+      "if_false": "Leave its sockets empty. Leech alone covers the Life cost from level 58."
+    },
+    {
+      "claim": "Vitality Siphon leeches from Detonate Dead's physical part and Path of Building's leech resistance for monsters is right.",
+      "status": "inferred",
+      "if_false": "Put Vitality II on Life Remnants for 2% Life per second and accept two skeletons fewer."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "Sceptre that grants Skeletal Warrior, with + to Level of all Minion Skills, increased Spirit and minion life",
+      "why": "It sets the number of bombs and the size of each. Optional."
+    },
+    {
+      "item": "Solar Amulet with + to Level of all Minion Skills and Spirit",
+      "why": "It adds skeleton Life and another skeleton. Optional."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Weapon 1",
+      "steps": [
+        "To level 57 use a Bone Wand (level 1) or an Offering Wand (level 38). They roll no spell levels of other elements.",
+        "Look for + to Level of all Physical Spell Skills: +2 from item level 24, +3 from 48. Then more Spell Damage.",
+        "From level 58 use a Critical Wand (level 54), which can roll extra damage of every element.",
+        "Now take more Spell Damage (42-46% from item level 60, 47-51% from 70) and Gain Damage as Extra Fire Damage (25-27% from 60). Cast speed and Critical Hit Chance for Spells are suffixes.",
+        "Avoid + to Level of spell skills here. In our test four levels nearly doubled the cost, 98 to 191 per cast, and did less boss damage than two extra damage modifiers in the same places."
+      ]
+    },
+    {
+      "slot": "Weapon 2",
+      "steps": [
+        "Bases that grant Skeletal Warrior: Rattling (level 1), Lupine (12), Ochre (21), Devouring (33), Aromatic (54), Hallowed (61).",
+        "Prefixes: + to Level of all Minion Skills (+2 from item level 25, +3 from 55) and increased Spirit (45-50% from 46, 51-55% from 60).",
+        "To level 57 the third prefix is Allies in your Presence deal increased Damage (45-54% from item level 16, 55-64% from 33, 65-74% from 46).",
+        "From level 58 take the suffix minion maximum Life instead (36-40% from item level 48, 41-45% from 64). It sets the size of the explosion.",
+        "Use an Orb of Transmutation and an Orb of Augmentation on white sceptres, and a Regal Orb when one of the prefixes shows."
+      ]
+    },
+    {
+      "slot": "Amulet",
+      "steps": [
+        "Solar Amulet (level 30) for its Spirit.",
+        "+ to Level of all Minion Skills is a suffix: +1 from item level 5, +2 from 41, +3 from 75.",
+        "Then Spirit (47-50 from item level 54), Life and Spell Damage as prefixes."
+      ]
+    },
+    {
+      "slot": "Body Armour",
+      "steps": [
+        "Take the robe with the most Energy Shield. From the fourth trial Crimson Power adds the same amount to your maximum Life.",
+        "Flat and increased Energy Shield, then Life. Those are the three prefixes.",
+        "Suffixes and runes: resistances."
+      ]
+    },
+    {
+      "slot": "Helmet, gloves, boots, rings, belt",
+      "steps": [
+        "Helmet, gloves and belt: Life and a resistance first, then Energy Shield.",
+        "Helmet: + to Level of all Minion Skills is a suffix, +2 from item level 41.",
+        "Gloves: Mana gained per enemy killed from maps on.",
+        "Rings: mana, resistances and chaos resistance.",
+        "A Greater resistance essence guarantees one resistance on a magic item; follow with a Regal Orb."
+      ]
+    },
+    {
+      "slot": "Gems",
+      "steps": [
+        "Jeweller's Orbs go to the held skill first.",
+        "Cut Detonate Dead and Sacrifice before level 58 so the switch takes one minute.",
+        "Quality on Detonate Dead turns physical into fire damage and widens the radius. It is optional."
+      ]
+    }
+  ],
+  "endgame": {
+    "atlas": "Favour dense maps and content that throws monsters at you, such as Breach and Ritual: more corpses, more bombs. Avoid reduced Life recovery and monster physical damage reduction. Extra monster Life is not all bad: the corpses hit harder.",
+    "upgrades": [
+      "Mind Over Matter is two points away. It raises the largest physical hit from 7,635 to about 8,800, in Path of Building, read with our own script, but halves mana recovery. Take it once your mana regeneration is far above 131.",
+      "Patient Barrier (eight points) raises the largest physical hit to about 8,300, in Path of Building, read with our own script.",
+      "Vile Mending or Dead can Dance after level 90: 20-25% more skeleton Life.",
+      "Concentrated Area in place of Heft for bosses: more damage per skeleton in half the area.",
+      "A fifth modifier on sceptre, helmet or amulet. The listed ones have four.",
+      "+4 to Level of all Minion Skills on the sceptre (item level 78)."
+    ],
+    "pinnacle": "Bring all eleven skeletons. Hold the key while the boss stands still and stop when you must dodge. Stay close enough to collect the Remnants. When the skeletons are gone, walk until they return, about 6 seconds later. Dodge every slam you see coming: 7,635 is the largest physical hit you survive."
+  },
+  "stages": [
+    {
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "goal": "Hold Unearth behind a wall of skeletons.",
+      "passives": [
+        "#4739",
+        "#22419",
+        "#18407",
+        "#47555",
+        "Raw Destruction",
+        "#22314",
+        "#51968",
+        "Jagged Shards",
+        "#29502",
+        "Practiced Signs",
+        "#39886",
+        "#56935",
+        "#57710",
+        "#53975",
+        "#33254",
+        "#55104",
+        "Potent Incantation",
+        "#47307"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "passive_notes": "Raw Destruction and Jagged Shards raise you and your skeletons together. Potent Incantation is plain spell damage. Practiced Signs gives cast speed.",
+      "skills": [
+        {
+          "gem": "Unearth",
+          "level": 5,
+          "supports": [
+            "Brutality I",
+            "Efficiency I"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Bone spikes in a 6 metre cone. Corpses and dead skeletons in the area stand up as Bone Constructs that fight for 15 seconds."
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 5,
+          "supports": [
+            "Brutality I",
+            "Last Gasp"
+          ],
+          "spirit": 138,
+          "label": "Automatic",
+          "note": "Automatic. Two are free with the sceptre; put all remaining Spirit into more. Eight at level 15: two free, six paid."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Song\nBone Wand\nItem Level: 14\nImplicits: 1\nGrants Skill: Level 5 Bone Blast\n+1 to Level of all Physical Spell Skills\n25% more Spell Damage\n14% increased Mana Regeneration Rate",
+          "advice": "Bone Wand: it only rolls physical spell levels, so your odds are better. + to Level of all Physical Spell Skills first, then more Spell Damage, then Mana Regeneration."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nEmber Call\nRattling Sceptre\nItem Level: 14\nImplicits: 1\nGrants Skill: Level 5 Skeletal Warrior Minion\n+1 to Level of all Minion Skills\n30% increased Spirit\nMinions have 23% increased maximum Life",
+          "advice": "Off hand. Always a base that grants Skeletal Warrior. +1 to Level of all Minion Skills raises Unearth too."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nHexer's Robe\nItem Level: 14\n+21 to maximum Energy Shield\n+25 to maximum Life\n+12% to Cold Resistance",
+          "advice": "Life, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nWicker Tiara\nItem Level: 14\n+24 to maximum Life\n+9% to Fire Resistance",
+          "advice": "Life and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 14\n+22 to maximum Life\n+9% to Fire Resistance",
+          "advice": "Life and a resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 14\n10% increased Movement Speed\n+12% to Lightning Resistance",
+          "advice": "Movement speed first, then resistances and Life."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nLunar Amulet\nItem Level: 14\nImplicits: 1\n+22 to maximum Energy Shield\n+25 to maximum Life\n+1 to Level of all Minion Skills",
+          "advice": "+1 to Level of all Minion Skills and Life."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 14\nImplicits: 1\n+24% to Fire Resistance\n+20 to maximum Mana\n14% increased Mana Regeneration Rate",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 14\nImplicits: 1\n+25 to maximum Mana\n+20 to maximum Mana\n+9% to Lightning Resistance",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 14\nImplicits: 2\nHas 1 Charm Slot\n32% increased Life Recovery from Flasks\n+24 to maximum Life\n+8% to Cold Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
+          "advice": "Life flask. It also covers the Life your skill spends."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
+          "advice": "Mana flask. Use it when you hold the key for long."
+        }
+      ],
+      "gear_priorities": [
+        "A sceptre that grants Skeletal Warrior.",
+        "+1 to Level of all Physical Spell Skills on a wand.",
+        "+1 to Level of all Minion Skills on the sceptre and amulet.",
+        "Movement speed and Life."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "The sceptre goes in the off hand, the wand in the main hand.",
+        "Spirit: eight Skeletal Warriors. Two are free, six cost 23 each, 138 together. 22 of 160 is left, one short of another.",
+        "Mana: Unearth held costs 20 per second and you regenerate 12, so a full pool lasts about 30 seconds.",
+        "Printed: 32 damage per second against a pinnacle boss, for the spikes alone. Against a normal level 15 monster it is 122, in Path of Building, read with our own script. Skeletons and constructs are extra.",
+        "You have no Life cost yet: that starts with the ascendancy."
+      ]
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "goal": "Become a Blood Mage without bleeding dry.",
+      "passives": [
+        "Pure Energy",
+        "#39037",
+        "#22691",
+        "Mana Blessing",
+        "#34058",
+        "#59376",
+        "#46358",
+        "#30979",
+        "#44733",
+        "#1433",
+        "#48530",
+        "#39130",
+        "Sacrificial Blood",
+        "#22290",
+        "#32404",
+        "Critical Overload",
+        "#14666",
+        "Dampening Shield",
+        "#11672",
+        "#48030"
+      ],
+      "ascendancy": [
+        "Vitality Siphon"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "passive_notes": "Sacrificial Blood is the reason to be here: 40% increased Spell Damage with spells that cost Life. The Energy Shield nodes at the end soften the Life cost.",
+      "skills": [
+        {
+          "gem": "Unearth",
+          "level": 9,
+          "supports": [
+            "Brutality II",
+            "Considered Casting",
+            "Efficiency I"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Bone spikes in a 6 metre cone. Corpses and dead skeletons in the area stand up as Bone Constructs that fight for 15 seconds."
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 9,
+          "supports": [
+            "Brutality II",
+            "Rapid Attacks I"
+          ],
+          "spirit": 176,
+          "label": "Automatic",
+          "note": "Automatic. Two are free with the sceptre; put all remaining Spirit into more. Ten at level 31: two free, eight paid. They deal most of your damage on a boss."
+        },
+        {
+          "granted": "Life Remnants",
+          "level": 9,
+          "supports": [
+            "Vitality I",
+            "Abundant Remnants I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. Comes with Sanguimancy. Hits and kills drop Life Remnants. Walk over them."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Song\nBone Wand\nItem Level: 30\nImplicits: 1\nGrants Skill: Level 9 Bone Blast\n+2 to Level of all Physical Spell Skills\n29% more Spell Damage\n24% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Physical Spell Skills first, then more Spell Damage, then Mana Regeneration."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nEmber Call\nOchre Sceptre\nItem Level: 30\nImplicits: 1\nGrants Skill: Level 9 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\n36% increased Spirit\nAllies in your Presence deal 49% increased Damage",
+          "advice": "Off hand. Always a base that grants Skeletal Warrior. +2 to Level of all Minion Skills, increased Spirit, and increased Damage for Allies in your Presence."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nKeth Raiment\nItem Level: 30\nSockets: S\nRune: Lesser Desert Rune\n+33 to maximum Energy Shield\n+48 to maximum Life\n+18% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, plus Life. Runes for the resistances you lack."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nChain Tiara\nItem Level: 30\n+48 to maximum Life\n35% increased Energy Shield\n+20% to Cold Resistance",
+          "advice": "Life, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nJewelled Gloves\nItem Level: 30\n+46 to maximum Life\n+18% to Fire Resistance\n+18% to Lightning Resistance",
+          "advice": "Life, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nSilk Slippers\nItem Level: 30\n15% increased Movement Speed\n+18% to Lightning Resistance\n+20% to Cold Resistance",
+          "advice": "Movement speed first, then resistances and Life."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nLunar Amulet\nItem Level: 30\nImplicits: 1\n+25 to maximum Energy Shield\n+1 to Level of all Minion Skills\n+48 to maximum Life\n+35 to Spirit",
+          "advice": "+ to Level of all Minion Skills, Life and Spirit."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 30\nImplicits: 1\n+25% to Fire Resistance\n+42 to maximum Mana\n+17% to Cold Resistance\n25% increased Mana Regeneration Rate",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 30\nImplicits: 1\n+25% to Lightning Resistance\n+46 to maximum Life\n+42 to maximum Mana\n+19% to Cold Resistance",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nWide Belt\nItem Level: 30\nImplicits: 2\nHas 1 Charm Slot\n25% increased Flask Charges gained\n+48 to maximum Life\n+18% to Fire Resistance\n+18% to Lightning Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
+          "advice": "Life flask. It also covers the Life your skill spends."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
+          "advice": "Mana flask. Use it when you hold the key for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        }
+      ],
+      "gear_priorities": [
+        "Life on every piece: it is ammunition now.",
+        "+2 to Level of all Physical Spell Skills (item level 24).",
+        "75% resistances.",
+        "A Spirit amulet."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "Sanguimancy comes free with the ascendancy: every skill now costs its base mana cost in Life as well. Your two points buy Vitality Siphon, the leech that pays it back.",
+        "Life per second while you hold: 50 spent. Back come 7 from regeneration, about 40 from Remnants (gem text, one every 3 seconds) and 108 from leech on a normal monster, in Path of Building, read with our own script. On a heavily protected boss the leech is only 3.",
+        "With nothing to hit, holding Unearth empties your Life in about 17 seconds. Let go between packs. This is the weakest stage of the build.",
+        "Mana: 37 per second against 30 regenerated.",
+        "Spirit: ten Skeletal Warriors. Two are free, eight cost 22 each, 176 together. Vitality I takes 20. 5 of 201 is left.",
+        "Printed: 210 damage per second, spikes alone, against a pinnacle boss. An act boss is softer: spikes 500 and each Warrior 115, in Path of Building, read with our own script. Ten Warriors make the total about 1,650 (our addition, everyone hitting)."
+      ]
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "goal": "Add the second layer of defence and stop worrying about mana.",
+      "passives": [
+        "#62436",
+        "Melding",
+        "#40783",
+        "#15358",
+        "#10320",
+        "#14548",
+        "#3443",
+        "Relentless Fallen",
+        "#28544",
+        "Ruin",
+        "#29432",
+        "#4061",
+        "Heavy Buffer",
+        "#17973",
+        "#65393",
+        "#2732",
+        "Efficient Casting",
+        "#34520"
+      ],
+      "ascendancy": [
+        "Grasping Wounds"
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of Clarity"
+        }
+      ],
+      "passive_notes": "Ruin and Heavy Buffer finish their clusters. Living Death starts the skeleton life you will explode later. Efficient Casting cuts the mana cost. The jewel socket stays empty until maps.",
+      "skills": [
+        {
+          "gem": "Unearth",
+          "level": 11,
+          "supports": [
+            "Brutality II",
+            "Considered Casting",
+            "Efficiency II"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Bone spikes in a 6 metre cone. Corpses and dead skeletons in the area stand up as Bone Constructs that fight for 15 seconds."
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 11,
+          "supports": [
+            "Brutality II",
+            "Feeding Frenzy I",
+            "Rapid Attacks I"
+          ],
+          "spirit": 210,
+          "label": "Automatic",
+          "note": "Automatic. Two are free with the sceptre; put all remaining Spirit into more. Twelve at level 45: two free, ten paid. They deal most of your damage on a boss. Feeding Frenzy makes them hit harder and die sooner."
+        },
+        {
+          "granted": "Life Remnants",
+          "level": 11,
+          "supports": [
+            "Vitality II",
+            "Abundant Remnants I",
+            "Harmonic Remnants I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. Vitality II here regenerates 2% of your Life per second for 40 Spirit."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Song\nOffering Wand\nItem Level: 44\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Level 11 Exsanguinate\n+2 to Level of all Physical Spell Skills\n34% more Spell Damage\n45% increased Mana Regeneration Rate",
+          "advice": "Offering Wand from level 38: only physical spell levels. + to Level of all Physical Spell Skills first, then more Spell Damage, then Mana Regeneration."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nEmber Call\nDevouring Sceptre\nItem Level: 44\nImplicits: 1\nGrants Skill: Level 11 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\n41% increased Spirit\nAllies in your Presence deal 59% increased Damage",
+          "advice": "Off hand. Always a base that grants Skeletal Warrior. Minion levels, increased Spirit, and increased Damage for Allies in your Presence: your Warriors and constructs both gain it."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nAltar Robe\nItem Level: 44\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n49% increased Energy Shield\n+90 to maximum Life\n+23% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, plus Life. Runes for the resistances you lack."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nGold Circlet\nItem Level: 44\nSockets: S\nRune: Desert Rune\n+88 to maximum Life\n49% increased Energy Shield\n+23% to Cold Resistance",
+          "advice": "Life, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nIntricate Gloves\nItem Level: 44\nSockets: S\nRune: Glacial Rune\n+88 to maximum Life\n+23% to Lightning Resistance\n+23% to Fire Resistance",
+          "advice": "Life, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nFeathered Sandals\nItem Level: 44\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+86 to maximum Life\n+23% to Lightning Resistance",
+          "advice": "Movement speed first, then resistances and Life."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 44\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Minion Skills\n+88 to maximum Life\n+40 to Spirit",
+          "advice": "+ to Level of all Minion Skills, Life and Spirit."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 44\nImplicits: 1\n+25% to Fire Resistance\n+70 to maximum Mana\n+23% to Cold Resistance\n+80 to maximum Life",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 44\nImplicits: 1\n+25% to Lightning Resistance\n+80 to maximum Life\n+70 to maximum Mana\n+13% to Chaos Resistance",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 44\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+90 to maximum Life\n+23% to Cold Resistance\n+13% to Chaos Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 42",
+          "advice": "Life flask. It also covers the Life your skill spends."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 42",
+          "advice": "Mana flask. Use it when you hold the key for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: helps against Stun by itself."
+        }
+      ],
+      "gear_priorities": [
+        "Life on every piece.",
+        "Increased Spirit and ally damage on the sceptre.",
+        "75% resistances.",
+        "Mana on both rings."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "Grasping Wounds: a quarter of the Life a hit would take is lost over 4 seconds instead.",
+        "Life per second while you hold: 58 spent. Back come 27 from regeneration, about 55 from Remnants (gem text) and 104 from leech on a boss without special protection, in Path of Building, read with our own script.",
+        "With nothing to hit you lose about 31 per second, so a full pool lasts over 40 seconds.",
+        "Mana: 33 per second against 41 regenerated.",
+        "Spirit: twelve Skeletal Warriors. Two are free, ten cost 21 each, 210 together. Vitality II takes 40. 3 of 253 is left.",
+        "Printed: 608 damage per second, spikes alone, against a pinnacle boss. An act boss is softer: spikes 1,004 and each Warrior 267, in Path of Building, read with our own script. Twelve Warriors make the total about 4,200 (our addition, everyone hitting).",
+        "Bone Constructs are not in that total. With no corpses they come only from your own dead Warriors, one each, for 15 seconds at 343 damage per second, in Path of Building, read with our own script. So a fallen Warrior is replaced, not lost.",
+        "Boss fights: the Warriors deal about three quarters. Keep the spikes on the boss and yourself behind them. Each 100,000 boss Life takes about 25 seconds with every Warrior hitting, and we would plan for 35. We have no reliable Life figure for act bosses."
+      ]
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "goal": "Grow the skeletons for the switch at level 58.",
+      "passives": [
+        "Madness in the Bones",
+        "#58090",
+        "#34367",
+        "Taut Flesh",
+        "Gravedigger",
+        "#10742",
+        "#8357",
+        "Restless Dead",
+        "Necrotised Flesh",
+        "#63009",
+        "#37593",
+        "Vigorous Remnants"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Fire Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Lightning Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Cold Tattoo of Tasalio"
+        },
+        {
+          "node": "Karui Lesson",
+          "choice": "Kaom's Lesson"
+        }
+      ],
+      "passive_notes": "Restless Dead, Gravedigger and Necrotised Flesh make skeletons revive faster and live larger. Taut Flesh returns 20% of physical damage taken as Life over time. Vigorous Remnants gives 2% Life per second after a Remnant.",
+      "skills": [
+        {
+          "gem": "Unearth",
+          "level": 13,
+          "supports": [
+            "Brutality II",
+            "Considered Casting",
+            "Efficiency II",
+            "Rapid Casting II"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Bone spikes in a 6 metre cone. Corpses and dead skeletons in the area stand up as Bone Constructs that fight for 15 seconds."
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 14,
+          "supports": [
+            "Brutality II",
+            "Feeding Frenzy II",
+            "Rapid Attacks II"
+          ],
+          "spirit": 220,
+          "label": "Automatic",
+          "note": "Automatic. Two are free with the sceptre; put all remaining Spirit into more. Thirteen at level 53: two free, eleven paid. They deal most of your damage on a boss."
+        },
+        {
+          "granted": "Life Remnants",
+          "level": 14,
+          "supports": [
+            "Vitality II",
+            "Abundant Remnants II",
+            "Harmonic Remnants I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. Pick the Remnants up as you walk."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Song\nOffering Wand\nItem Level: 52\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Level 14 Exsanguinate\n+3 to Level of all Physical Spell Skills\n39% more Spell Damage\n45% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Physical Spell Skills first, then more Spell Damage, then Mana Regeneration."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nEmber Call\nDevouring Sceptre\nItem Level: 52\nImplicits: 1\nGrants Skill: Level 14 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\n47% increased Spirit\nAllies in your Presence deal 69% increased Damage",
+          "advice": "Off hand. Always a base that grants Skeletal Warrior. Minion levels, increased Spirit, and increased Damage for Allies in your Presence: your Warriors and constructs both gain it."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nMystic Raiment\nItem Level: 52\nSockets: S S\nRune: Desert Rune\nRune: Desert Rune\n62% increased Energy Shield\n+110 to maximum Life\n+28% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, plus Life. Runes for the resistances you lack."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nJade Tiara\nItem Level: 52\nSockets: S\nRune: Iron Rune\n+108 to maximum Life\n60% increased Energy Shield\n+28% to Cold Resistance",
+          "advice": "Life, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nPauascale Gloves\nItem Level: 52\nSockets: S\nRune: Glacial Rune\n+108 to maximum Life\n58% increased Energy Shield\n+28% to Lightning Resistance",
+          "advice": "Life, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nFlax Sandals\nItem Level: 52\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+106 to maximum Life\n+28% to Lightning Resistance",
+          "advice": "Movement speed first, then resistances and Life."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 52\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Minion Skills\n+108 to maximum Life\n+44 to Spirit",
+          "advice": "+ to Level of all Minion Skills, Life and Spirit."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 52\nImplicits: 1\n+25% to Fire Resistance\n+85 to maximum Mana\n+28% to Cold Resistance\n+106 to maximum Life",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 52\nImplicits: 1\n+25% to Lightning Resistance\n+106 to maximum Life\n+85 to maximum Mana\n+28% to Fire Resistance",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 52\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+110 to maximum Life\n+28% to Cold Resistance\n+13% to Chaos Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
+          "advice": "Life flask. It also covers the Life your skill spends."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
+          "advice": "Mana flask. Use it when you hold the key for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: helps against Stun by itself."
+        }
+      ],
+      "gear_priorities": [
+        "Life and Energy Shield.",
+        "Allies in your Presence deal increased Damage on the sceptre.",
+        "75% resistances.",
+        "Put aside a sceptre with minion life and a wand with extra Fire Damage for level 58."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "Life per second while you hold: 92 spent. Back come 32 from regeneration, about 79 from Remnants (gem text) and 131 from leech on a boss without special protection, in Path of Building, read with our own script.",
+        "With nothing to hit you lose about 60 per second. Let go between packs.",
+        "Mana: 50 per second against 48 regenerated.",
+        "Spirit: thirteen Skeletal Warriors. Two are free, eleven cost 20 each, 220 together. Vitality II takes 40. 3 of 263 is left.",
+        "Printed: 1,384 damage per second, spikes alone, against a pinnacle boss. An act boss is softer: spikes 1,904 and each Warrior 388, in Path of Building, read with our own script. Thirteen Warriors make the total about 6,900 (our addition, everyone hitting).",
+        "Bone Constructs are not in that total. Each dead Warrior in the cone gives one, for 15 seconds at 525 damage per second, in Path of Building, read with our own script.",
+        "Boss fights: the Warriors deal about three quarters. Each 100,000 boss Life takes about 15 seconds with every Warrior hitting, and we would plan for 20.",
+        "Concentrated Area in place of Rapid Casting II is a good swap for a boss: spikes 2,139 instead of 1,904 and a lower cost, in Path of Building, read with our own script, but half the area."
+      ]
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "goal": "At level 58 swap Unearth for Detonate Dead and Sacrifice.",
+      "passives": [
+        "Arcane Remnants",
+        "#15782",
+        "#46628",
+        "#44872",
+        "#3363",
+        "#38433",
+        "Licking Wounds",
+        "#8631",
+        "#32660",
+        "Direct Approach",
+        "#22949"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "passive_notes": "Licking Wounds is more skeleton life. Arcane Remnants regenerates 2% mana per second after a Life Remnant. Direct Approach is critical damage against bosses.",
+      "skills": [
+        {
+          "gem": "Detonate Dead",
+          "level": 14,
+          "supports": [
+            "Brutality II",
+            "Considered Casting",
+            "Efficiency II",
+            "Heft"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Explodes a corpse, or one of your skeletons when there is no corpse. It needs one of the two to do anything."
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 16,
+          "supports": [
+            "Essence Harvest",
+            "Sacrificial Lamb II",
+            "Hulking Minions"
+          ],
+          "spirit": 232,
+          "label": "Automatic",
+          "note": "Automatic. Two are free with the sceptre; put all remaining Spirit into more. Ten at level 60: two free, eight paid. They are the ammunition. Sacrificial Lamb II makes them the first target and always detonatable."
+        },
+        {
+          "granted": "Life Remnants",
+          "level": 16,
+          "supports": [
+            "Remnant Potency",
+            "Abundant Remnants II",
+            "Harmonic Remnants II"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. Remnants fall near what you hit."
+        },
+        {
+          "gem": "Sacrifice",
+          "level": 14,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 60 Spirit, from level 58. Lets Detonate Dead use living skeletons as corpses."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Song\nCritical Wand\nItem Level: 59\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Level 16 Chaos Bolt\n39% more Spell Damage\nGain 23% of Damage as Extra Fire Damage\n20% increased Cast Speed",
+          "advice": "No spell levels any more: they raise the cost faster than the damage. More Spell Damage, extra Fire Damage, cast speed."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nEmber Call\nAromatic Sceptre\nItem Level: 59\nImplicits: 1\nGrants Skill: Level 16 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n47% increased Spirit\nMinions have 38% increased maximum Life",
+          "advice": "Off hand. Always a base that grants Skeletal Warrior. Change to one with minion life at level 58: minion levels and minion life are your damage now."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nScholar's Raiment\nItem Level: 59\nSockets: S S\nRune: Desert Rune\nRune: Storm Rune\n+54 to maximum Energy Shield\n74% increased Energy Shield\n+130 to maximum Life",
+          "advice": "The robe with the most Energy Shield, plus Life. Runes for the resistances you lack."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nNoble Circlet\nItem Level: 59\nSockets: S\nRune: Glacial Rune\n+130 to maximum Life\n73% increased Energy Shield\n+28% to Cold Resistance",
+          "advice": "Life, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nEmbroidered Gloves\nItem Level: 59\nSockets: S\nRune: Glacial Rune\n+128 to maximum Life\n73% increased Energy Shield\n+28% to Lightning Resistance",
+          "advice": "Life, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nStudded Sandals\nItem Level: 59\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+128 to maximum Life\n+28% to Lightning Resistance",
+          "advice": "Movement speed first, then resistances and Life."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 59\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Minion Skills\n+130 to maximum Life\n+48 to Spirit",
+          "advice": "+ to Level of all Minion Skills, Life and Spirit."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 59\nImplicits: 1\n+25% to Fire Resistance\n+97 to maximum Mana\n+28% to Cold Resistance\n+128 to maximum Life",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 59\nImplicits: 1\n+25% to Lightning Resistance\n+17% to Chaos Resistance\n+97 to maximum Mana\n+32% to Fire Resistance",
+          "advice": "Mana, chaos resistance and fire resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 59\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+130 to maximum Life\n+28% to Cold Resistance\n+32% to Fire Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 58",
+          "advice": "Life flask. It also covers the Life your skill spends."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 58",
+          "advice": "Mana flask. Use it when you hold the key for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: helps against Stun by itself."
+        }
+      ],
+      "gear_priorities": [
+        "+3 to Level of all Minion Skills on the sceptre (item level 55).",
+        "Extra Fire Damage and more Spell Damage on the wand.",
+        "Life and Energy Shield.",
+        "Chaos resistance."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "Stay on Unearth until level 58, when Sacrifice becomes usable. Before that a lone boss leaves Detonate Dead without a corpse.",
+        "Life per second at full casting speed: 93 spent, 483 leeched from a boss without special protection and 112 from a pinnacle boss, in Path of Building, read with our own script. With no corpse and no skeleton there should be nothing to cast, so nothing to pay.",
+        "Mana: 50 per second at full speed against 43 regenerated, plus 8% of your mana for each skeleton that dies.",
+        "Spirit: ten Skeletal Warriors. Two are free, eight cost 29 each, 232 together. Sacrifice takes 60. 15 of 307 is left, too little for another.",
+        "Printed: 9,732 damage per second against a pinnacle boss, exploding a skeleton every cast. You run out of skeletons: over a long fight we estimate about 5,100."
+      ],
+      "config": {
+        "detonateDeadCorpseLife": 5934
+      }
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "goal": "Enter maps with critical hits and a real hit pool.",
+      "passives": [
+        "#44783",
+        "#19277",
+        "Repulsion",
+        "#41372",
+        "#6715",
+        "Insightfulness",
+        "#55575",
+        "#58002",
+        "#55668"
+      ],
+      "ascendancy": [
+        "Sunder the Flesh"
+      ],
+      "quest": [],
+      "passive_notes": "Repulsion adds area damage. Insightfulness adds Energy Shield and mana. The last two points start the next cluster.",
+      "skills": [
+        {
+          "gem": "Detonate Dead",
+          "level": 15,
+          "supports": [
+            "Brutality II",
+            "Considered Casting",
+            "Efficiency II",
+            "Heft"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Explodes a corpse, or one of your skeletons when there is no corpse. It needs one of the two to do anything."
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 17,
+          "supports": [
+            "Essence Harvest",
+            "Sacrificial Lamb II",
+            "Hulking Minions",
+            "Crazed Minions"
+          ],
+          "spirit": 232,
+          "label": "Automatic",
+          "note": "Automatic. Two are free with the sceptre; put all remaining Spirit into more. Ten at level 65: two free, eight paid."
+        },
+        {
+          "granted": "Life Remnants",
+          "level": 17,
+          "supports": [
+            "Abundant Remnants II",
+            "Harmonic Remnants II",
+            "Clarity II"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. Clarity II sits here for 50% increased mana regeneration."
+        },
+        {
+          "gem": "Sacrifice",
+          "level": 15,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 60 Spirit. Lets Detonate Dead use living skeletons as corpses."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Song\nCritical Wand\nItem Level: 64\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Level 17 Chaos Bolt\n44% more Spell Damage\nGain 26% of Damage as Extra Fire Damage\n23% increased Cast Speed",
+          "advice": "No spell levels any more: they raise the cost faster than the damage. More Spell Damage, extra Fire Damage, cast speed."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nEmber Call\nHallowed Sceptre\nItem Level: 64\nImplicits: 1\nGrants Skill: Level 17 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n53% increased Spirit\nMinions have 42% increased maximum Life",
+          "advice": "Off hand. Always a base that grants Skeletal Warrior. Hallowed Sceptre from level 61."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nVile Robe\nItem Level: 64\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+67 to maximum Energy Shield\n86% increased Energy Shield\n+150 to maximum Life",
+          "advice": "The robe with the most Energy Shield, plus Life. Runes for the resistances you lack."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nMagus Tiara\nItem Level: 64\nSockets: S\nRune: Storm Rune\n+150 to maximum Life\n86% increased Energy Shield\n+33% to Cold Resistance",
+          "advice": "Life, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nAdorned Gloves\nItem Level: 64\nSockets: S\nRune: Glacial Rune\n+150 to maximum Life\n86% increased Energy Shield\n+33% to Lightning Resistance",
+          "advice": "Life, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nElaborate Sandals\nItem Level: 64\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+33% to Fire Resistance\n+33% to Lightning Resistance",
+          "advice": "Movement speed first, then two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 64\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Minion Skills\n+150 to maximum Life\n+48 to Spirit",
+          "advice": "+ to Level of all Minion Skills, Life and Spirit."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 64\nImplicits: 1\n+25% to Fire Resistance\n+115 to maximum Mana\n+33% to Cold Resistance\n+17% to Chaos Resistance",
+          "advice": "Mana, chaos resistance and cold resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 64\nImplicits: 1\n+25% to Lightning Resistance\n+17% to Chaos Resistance\n+115 to maximum Mana\n+33% to Fire Resistance",
+          "advice": "Mana, chaos resistance and fire resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 64\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.25 charges per Second\n+150 to maximum Life\n+33% to Cold Resistance\n+33% to Fire Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 63",
+          "advice": "Life flask. It also covers the Life your skill spends."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 63",
+          "advice": "Mana flask. Use it when you hold the key for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: helps against Stun by itself."
+        }
+      ],
+      "gear_priorities": [
+        "Life and Energy Shield on body, helmet and gloves.",
+        "Chaos resistance on both rings.",
+        "Increased Spirit above 50%.",
+        "Minion life on the sceptre."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "Sunder the Flesh sets the base critical chance of your spells to 15%. Detonate Dead has 8%.",
+        "One exploded skeleton hits for 11,682, and a normal level 65 monster has 6,555 Life, in Path of Building, read with our own script.",
+        "Life per second at full speed: 104 spent, 626 leeched from an ordinary boss, 189 from a pinnacle boss, in Path of Building, read with our own script.",
+        "Mana: 57 per second against 70 regenerated.",
+        "Defence: 9,398 effective hit pool, largest physical hit 5,053, 34% chaos resistance.",
+        "Spirit: ten Skeletal Warriors. Two are free, eight cost 29 each, 232 together. Sacrifice takes 60 and Clarity II 20. 1 of 313 is left.",
+        "Printed: 16,098 damage per second. Over a long boss fight we estimate about 8,500."
+      ],
+      "config": {
+        "detonateDeadCorpseLife": 6573
+      }
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "goal": "Take Crimson Power and let the packs explode.",
+      "passives": [
+        "#29240",
+        "#31977",
+        "#4828",
+        "Arcane Intensity",
+        "#11248",
+        "#48387",
+        "#34415",
+        "#55422",
+        "Constricting",
+        "#20848",
+        "#16721",
+        "#34187",
+        "Dangerous Blossom"
+      ],
+      "ascendancy": [
+        "Crimson Power"
+      ],
+      "quest": [],
+      "passive_notes": "Arcane Intensity turns mana into spell damage. Constricting is physical damage. Dangerous Blossom adds 10% of damage as extra physical.",
+      "skills": [
+        {
+          "gem": "Detonate Dead",
+          "level": 18,
+          "supports": [
+            "Brutality II",
+            "Considered Casting",
+            "Efficiency II",
+            "Heft"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Explodes a corpse, or one of your skeletons when there is no corpse. It needs one of the two to do anything."
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 19,
+          "supports": [
+            "Essence Harvest",
+            "Sacrificial Lamb II",
+            "Hulking Minions",
+            "Minion Mastery"
+          ],
+          "spirit": 234,
+          "label": "Automatic",
+          "note": "Automatic. Two are free with the sceptre; put all remaining Spirit into more. Eleven at level 78: two free, nine paid."
+        },
+        {
+          "granted": "Life Remnants",
+          "level": 19,
+          "supports": [
+            "Remnant Resonance",
+            "Abundant Remnants II",
+            "Harmonic Remnants II",
+            "Clarity II"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. Remnant Resonance: 40% more healing, 5 seconds after pickup."
+        },
+        {
+          "gem": "Sacrifice",
+          "level": 18,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 60 Spirit. Lets Detonate Dead use living skeletons as corpses."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Song\nCritical Wand\nItem Level: 77\nSockets: S\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 19 Chaos Bolt\n48% more Spell Damage\nGain 26% of Damage as Extra Fire Damage\n26% increased Cast Speed\n66% increased Critical Hit Chance for Spells",
+          "advice": "No spell levels any more: they raise the cost faster than the damage. More Spell Damage, extra Fire Damage, cast speed. Critical Hit Chance for Spells as the fourth."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nEmber Call\nHallowed Sceptre\nItem Level: 77\nImplicits: 1\nGrants Skill: Level 19 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n53% increased Spirit\nMinions have 43% increased maximum Life\n+28 to Intelligence",
+          "advice": "Off hand. Always a base that grants Skeletal Warrior. Minion levels, Spirit, minion life, Intelligence."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 77\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\n+84 to maximum Energy Shield\n95% increased Energy Shield\n+185 to maximum Life\n+37% to Fire Resistance",
+          "advice": "Energy Shield here counts twice: Crimson Power adds the same amount to your maximum Life."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nKamasan Tiara\nItem Level: 77\nSockets: S\nRune: Greater Desert Rune\n+165 to maximum Life\n94% increased Energy Shield\n+2 to Level of all Minion Skills\n+37% to Cold Resistance",
+          "advice": "+2 to Level of all Minion Skills, Life, Energy Shield, a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nVaal Gloves\nItem Level: 77\nSockets: S\nRune: Greater Iron Rune\n+150 to maximum Life\n94% increased Energy Shield\n+37% to Lightning Resistance\nGain 31 Mana per enemy killed",
+          "advice": "Mana per enemy killed keeps the key held in maps. Life, Energy Shield and a resistance too."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nSandsworn Sandals\nItem Level: 77\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+150 to maximum Life\n+37% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "Movement speed first, then resistances and Life."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 77\nImplicits: 1\n+13 to Spirit\n+3 to Level of all Minion Skills\n+150 to maximum Life\n+48 to Spirit\n38% increased Spell Damage",
+          "advice": "+3 to Level of all Minion Skills (item level 75), Spirit, Life, Spell Damage."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 77\nImplicits: 1\n+26% to Fire Resistance\n+155 to maximum Mana\n+130 to maximum Life\n+37% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 77\nImplicits: 1\n+26% to Lightning Resistance\n+130 to maximum Life\n+155 to maximum Mana\n+37% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 77\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.28 charges per Second\n+168 to maximum Life\n+37% to Cold Resistance\n+37% to Fire Resistance\n+114 to maximum Mana",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 70",
+          "advice": "Life flask. It also covers the Life your skill spends."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 70",
+          "advice": "Mana flask. Use it when you hold the key for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+          "advice": "Stone Charm: helps against Stun by itself."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: MAGIC\nTopaz Charm\nItem Level: 60",
+          "advice": "Topaz Charm: lightning protection by itself."
+        },
+        {
+          "slot": "Jewel 28544",
+          "item": "Rarity: RARE\nBone Mote\nSapphire\nItem Level: 77\n10% increased Spell Damage\n15% increased Damage if you have Consumed a Corpse Recently\n3% increased Cast Speed",
+          "advice": "Spell Damage and Damage if you have Consumed a Corpse Recently."
+        }
+      ],
+      "gear_priorities": [
+        "Energy Shield on the body armour.",
+        "+ to Level of all Minion Skills on sceptre, helmet and amulet.",
+        "Chaos resistance.",
+        "Mana per enemy killed."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "One exploded skeleton hits for 35,864, and a normal level 74 monster has 14,887 Life, in Path of Building, read with our own script. Its corpse is the next bomb.",
+        "Life per second at full speed: 153 spent, 637 leeched from an ordinary boss, 466 from a pinnacle boss, in Path of Building, read with our own script.",
+        "Mana: 84 per second against 107 regenerated.",
+        "Defence: 14,902 effective hit pool, largest physical hit 7,109, 63% chaos resistance.",
+        "Spirit: eleven Skeletal Warriors. Two are free, nine cost 26 each, 234 together. Sacrifice takes 60 and Clarity II 20. Nothing is left, so replace no Spirit piece with a weaker one.",
+        "Printed: 55,976 damage per second. Over a long boss fight we estimate about 32,000."
+      ],
+      "config": {
+        "detonateDeadCorpseLife": 11391
+      }
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "goal": "Cast faster and keep some corpses.",
+      "passives": [
+        "#19240",
+        "#4847",
+        "#6294",
+        "#52429",
+        "#58930",
+        "Spiral into Mania",
+        "#27900",
+        "#60028",
+        "#3242",
+        "Open Mind",
+        "#26804"
+      ],
+      "ascendancy": [],
+      "quest": [],
+      "passive_notes": "Spiral into Mania is cast speed and chaos resistance. Open Mind is mana regeneration. The last point gives 15% increased damage after you have consumed a corpse. The second jewel socket is worth its two points.",
+      "skills": [
+        {
+          "gem": "Detonate Dead",
+          "level": 20,
+          "supports": [
+            "Brutality II",
+            "Considered Casting",
+            "Efficiency II",
+            "Heft",
+            "Corpse Conservation"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Explodes a corpse, or one of your skeletons when there is no corpse. It needs one of the two to do anything. Corpse Conservation: a 25% chance not to use the corpse up."
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 20,
+          "supports": [
+            "Essence Harvest",
+            "Sacrificial Lamb II",
+            "Hulking Minions",
+            "Minion Mastery",
+            "Crazed Minions"
+          ],
+          "spirit": 234,
+          "label": "Automatic",
+          "note": "Automatic. Two are free with the sceptre; put all remaining Spirit into more. Eleven at level 90: two free, nine paid."
+        },
+        {
+          "granted": "Life Remnants",
+          "level": 20,
+          "supports": [
+            "Remnant Resonance",
+            "Abundant Remnants II",
+            "Harmonic Remnants II",
+            "Clarity II"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. The fifth socket stays empty: what is left to add costs Spirit that a skeleton uses better."
+        },
+        {
+          "gem": "Sacrifice",
+          "level": 20,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 60 Spirit. Lets Detonate Dead use living skeletons as corpses."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Song\nCritical Wand\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 20 Chaos Bolt\n49% more Spell Damage\nGain 27% of Damage as Extra Fire Damage\nGain 26% of Damage as Extra Cold Damage\n27% increased Cast Speed\n66% increased Critical Hit Chance for Spells",
+          "advice": "No spell levels any more: they raise the cost faster than the damage. More Spell Damage, extra Fire Damage, cast speed. This wand and the robe are the only pieces with five modifiers."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nEmber Call\nHallowed Sceptre\nItem Level: 82\nImplicits: 1\nGrants Skill: Level 20 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n57% increased Spirit\nMinions have 43% increased maximum Life\n+30 to Intelligence",
+          "advice": "Off hand. Always a base that grants Skeletal Warrior. Minion levels, Spirit, minion life, Intelligence."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 82\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\n+86 to maximum Energy Shield\n102% increased Energy Shield\n+210 to maximum Life\n+38% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Energy Shield here counts twice: Crimson Power adds the same amount to your maximum Life."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nAncestral Tiara\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\n+168 to maximum Life\n95% increased Energy Shield\n+2 to Level of all Minion Skills\n+38% to Cold Resistance",
+          "advice": "+2 to Level of all Minion Skills, Life, Energy Shield, a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nSirenscale Gloves\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\n+150 to maximum Life\n95% increased Energy Shield\n+38% to Lightning Resistance\nGain 39 Mana per enemy killed",
+          "advice": "Mana per enemy killed, Life, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nSekhema Sandals\nItem Level: 82\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+150 to maximum Life\n+38% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "Movement speed first, then resistances and Life."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+14 to Spirit\n+3 to Level of all Minion Skills\n+150 to maximum Life\n+48 to Spirit\n44% increased Spell Damage",
+          "advice": "+3 to Level of all Minion Skills, Spirit, Life, Spell Damage."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\n+158 to maximum Mana\n+130 to maximum Life\n+38% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+27% to Lightning Resistance\n+130 to maximum Life\n+158 to maximum Mana\n+38% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Mana and resistances."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+170 to maximum Life\n+38% to Cold Resistance\n+38% to Fire Resistance\n+116 to maximum Mana",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
+          "advice": "Life flask. It also covers the Life your skill spends."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
+          "advice": "Mana flask. Use it when you hold the key for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
+          "advice": "Stone Charm: helps against Stun by itself."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: MAGIC\nTopaz Charm\nItem Level: 70",
+          "advice": "Topaz Charm: lightning protection by itself."
+        },
+        {
+          "slot": "Jewel 28544",
+          "item": "Rarity: RARE\nBone Mote\nSapphire\nItem Level: 77\n10% increased Spell Damage\n15% increased Damage if you have Consumed a Corpse Recently\n3% increased Cast Speed",
+          "advice": "Spell Damage and Damage if you have Consumed a Corpse Recently."
+        },
+        {
+          "slot": "Jewel 60028",
+          "item": "Rarity: RARE\nAsh Mote\nSapphire\nItem Level: 77\n10% increased Spell Damage\n15% increased Damage if you have Consumed a Corpse Recently\n3% increased Cast Speed",
+          "advice": "A second one like the first."
+        }
+      ],
+      "gear_priorities": [
+        "More Spell Damage and extra elemental damage on the wand.",
+        "Energy Shield on the body armour.",
+        "+3 to Level of all Minion Skills on the amulet.",
+        "Increased Spirit: about 26 buys a skeleton."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "One exploded skeleton hits for 48,872 and a normal Tier 15 monster has 24,852 Life. Exploding that monster hits for 89,861. All three in Path of Building, read with our own script.",
+        "Life per second at full speed: 220 spent, 444 leeched from an ordinary boss, 553 from a pinnacle boss, in Path of Building, read with our own script. Remnants add about 258 (gem text).",
+        "Mana: 119 per second against 131 regenerated.",
+        "Defence: 16,645 effective hit pool, largest physical hit 7,635, 75% chaos resistance.",
+        "Spirit: eleven Skeletal Warriors. Two are free, nine cost 26 each, 234 together. Sacrifice takes 60 and Clarity II 20. 5 of 319 is left.",
+        "Printed: 88,106 damage per second, exploding a skeleton on every cast. Over a long boss fight we estimate about 56,000."
+      ],
+      "config": {
+        "detonateDeadCorpseLife": 13126
+      }
+    }
+  ]
+}

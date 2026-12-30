@@ -1,4 +1,4 @@
-# Status on 2026-12-30, 14:00
+# Status on 2026-12-30, 14:20
 
 Working notes for whoever picks this up next. Delete this file once every ascendancy has a published guide.
 
@@ -29,9 +29,10 @@ Working notes for whoever picks this up next. Delete this file once every ascend
 | smith-of-kitava (Living Forge) | Published. One held key. Fire Spell on Hit was tested and left out |
 | stormweaver (Three Storms) | Published. One held key |
 | titan (Hungry Bear) | Published. One held key. A cut-down variant of the published Ancestral Bear; deals less than a mace Titan and says so |
+| blood-mage (Blood for Bones) | Published. One held key. A pre-1.0 published idea rebuilt for 1.0; the page figure assumes a skeleton to explode on every cast, and the guide gives the lower long-fight estimate |
 | pathfinder (The Regiment) | Published. Nothing pressed from early Act 1. A skeleton army; the ascendancy adds points and defence, not damage. Nobody has confirmed it clears tier 15 |
 
-The other 11 ascendancies are being written three at a time (blood-mage, tactician and amazon at the time of writing); the index lists them as not written until each is published.
+The other 10 ascendancies are being written three at a time (tactician, amazon and chronomancer at the time of writing); the index lists them as not written until each is published.
 
 ## How a build gets finished
 

@@ -1,0 +1,602 @@
+{
+ "name": "Blood for Bones (endgame)",
+ "author": "Low-button builds",
+ "description": "Hold Detonate Dead and blow up your own skeletons, then the corpses they leave. Every cast costs Life, and the damage leeches it back.",
+ "ascendancy": "Witch2",
+ "passives": [
+  {
+   "id": "spells18",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence11",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence12",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence13",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "witch_sorceress_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental14",
+   "weapon_set": 0
+  },
+  {
+   "id": "fire3",
+   "weapon_set": 0
+  },
+  {
+   "id": "fire32",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed10",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed36_",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence14",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence15",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence16",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "spells1",
+   "weapon_set": 0
+  },
+  {
+   "id": "spells3",
+   "weapon_set": 0
+  },
+  {
+   "id": "spells12",
+   "weapon_set": 0
+  },
+  {
+   "id": "spells33",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed15_",
+   "weapon_set": 0
+  },
+  {
+   "id": "witch_sorceress_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence17",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "energy_shield_recovery29",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana18",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence35_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence83",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence37",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence38",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence2",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence49",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "life_costs4",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_costs7",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_costs10",
+   "weapon_set": 0
+  },
+  {
+   "id": "spell_criticals10",
+   "weapon_set": 0
+  },
+  {
+   "id": "spell_criticals9",
+   "weapon_set": 0
+  },
+  {
+   "id": "spell_criticals14",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield10_",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield37",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence84",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "energy_shield12",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch2Notable3",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch2Small6",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch2Notable6",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield16",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield35",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence86",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_defence20",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence18",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence13",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence25",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence21_",
+   "weapon_set": 0
+  },
+  {
+   "id": "jewel_slot2006",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_spells28",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield42__",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield43",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield38",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_recovery14",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration46",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration45",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration50_",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical13",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch2Small7",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch2Notable7",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical33",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_recoup1",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_recoup2",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_recoup14",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence9",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence18",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence17",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence39",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence15",
+   "weapon_set": 0
+  },
+  {
+   "id": "remnant6",
+   "weapon_set": 0
+  },
+  {
+   "id": "remnant7",
+   "weapon_set": 0
+  },
+  {
+   "id": "remnant9",
+   "weapon_set": 0
+  },
+  {
+   "id": "remnant10",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes53",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence76",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes79",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "companions43",
+   "weapon_set": 0
+  },
+  {
+   "id": "companions44",
+   "weapon_set": 0
+  },
+  {
+   "id": "companions50",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals5_",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals4",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals27",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_spells4_",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_spells1",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_spells16",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_spells25",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield7",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield13",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield34_",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical11",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical10",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence63__",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancyWitch2Small1",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch2Notable2_",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes61",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "mana34",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana30",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana37",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence75_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "physical53",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical52",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical51",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical54",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical64",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical66",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical63",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical68__",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch2Small8",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch2Notable8",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence27",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "cast_speed28__",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed27",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed26",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed25",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed34",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical55_",
+   "weapon_set": 0
+  },
+  {
+   "id": "jewel_slot2013",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration14",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration22_",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence62",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "corpses5",
+   "weapon_set": 0
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemDetonateDead",
+   "additional_text": "Level 20. Held. Explodes a corpse, or one of your skeletons when there is no corpse. It needs one of the two to do anything. Corpse Conservation: a 25% chance not to use the corpse up.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemBrutalityTwo",
+    "Metadata/Items/Gem/SupportGemConsideredCasting",
+    "Metadata/Items/Gems/SupportGemInspirationTwo",
+    "Metadata/Items/Gem/SupportGemHeft",
+    "Metadata/Items/Gem/SupportGemCorpseConservation"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemSacrifice",
+   "additional_text": "Level 20. Automatic, 60 Spirit. Lets Detonate Dead use living skeletons as corpses."
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Critical Wand}}\n<grey>{Grants Skill: Level 20 Chaos Bolt}\n<grey>{49% more Spell Damage}\n<grey>{Gain 27% of Damage as Extra Fire Damage}\n<grey>{Gain 26% of Damage as Extra Cold Damage}\n<grey>{27% increased Cast Speed}\n<grey>{66% increased Critical Hit Chance for Spells}\n\nNo spell levels any more: they raise the cost faster than the damage. More Spell Damage, extra Fire Damage, cast speed. This wand and the robe are the only pieces with five modifiers."
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 20 Skeletal Warrior Minion}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{57% increased Spirit}\n<grey>{Minions have 43% increased maximum Life}\n<grey>{+30 to Intelligence}\n\nOff hand. Always a base that grants Skeletal Warrior. Minion levels, Spirit, minion life, Intelligence."
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{+86 to maximum Energy Shield}\n<grey>{102% increased Energy Shield}\n<grey>{+210 to maximum Life}\n<grey>{+38% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nEnergy Shield here counts twice: Crimson Power adds the same amount to your maximum Life."
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+168 to maximum Life}\n<grey>{95% increased Energy Shield}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+38% to Cold Resistance}\n\n+2 to Level of all Minion Skills, Life, Energy Shield, a resistance."
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+150 to maximum Life}\n<grey>{95% increased Energy Shield}\n<grey>{+38% to Lightning Resistance}\n<grey>{Gain 39 Mana per enemy killed}\n\nMana per enemy killed, Life, Energy Shield and a resistance."
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+150 to maximum Life}\n<grey>{+38% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nMovement speed first, then resistances and Life."
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+14 to Spirit}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{+150 to maximum Life}\n<grey>{+48 to Spirit}\n<grey>{44% increased Spell Damage}\n\n+3 to Level of all Minion Skills, Spirit, Life, Spell Damage."
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+158 to maximum Mana}\n<grey>{+130 to maximum Life}\n<grey>{+38% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nMana and resistances."
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+27% to Lightning Resistance}\n<grey>{+130 to maximum Life}\n<grey>{+158 to maximum Mana}\n<grey>{+38% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nMana and resistances."
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+170 to maximum Life}\n<grey>{+38% to Cold Resistance}\n<grey>{+38% to Fire Resistance}\n<grey>{+116 to maximum Mana}\n\nLife and resistances."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nLife flask. It also covers the Life your skill spends."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Ultimate Mana Flask}}\n\nMana flask. Use it when you hold the key for long.",
+   "slot_x": 1
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Thawing Charm}}\n\nThawing Charm: removes Freeze by itself.",
+   "slot_x": 2
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Stone Charm}}\n\nStone Charm: helps against Stun by itself.",
+   "slot_x": 3
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Topaz Charm}}\n\nTopaz Charm: lightning protection by itself.",
+   "slot_x": 4
+  }
+ ]
+}
