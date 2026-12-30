@@ -3,19 +3,274 @@
   "name": "Beast Pack",
   "class": "Huntress",
   "ascendancy": "Spirit Walker",
-  "default_attribute": "Dexterity",
+  "default_attribute": "Strength",
+  "tagline": "A bear spirit and two tamed beasts do all the fighting. You carry a sceptre and a spear, socket Idols, and walk. From level 22 you press nothing.",
+  "buttons": {
+    "maps": "0",
+    "bosses": "0",
+    "maps_detail": "From level 22: nothing. The Wild Protector bear and your tamed beasts attack on their own, and every other skill is an aura or a buff that stays on. Levels 1-21: hold one attack, Lightning Spear. Taming a beast takes a few presses of Tame Beast, done a handful of times in the whole life of the character; it is setup, not part of play.",
+    "bosses_detail": "Nothing. Stay within about a screen of the pack, dodge, and drink your life flask when you need it. We looked for an optional press worth adding and found none that helps the beasts enough (see \"Why there is no boss button\")."
+  },
+  "summary": [
+    "Beast Pack is a companion build with three bodies: the Wild Protector bear from the Spirit Walker ascendancy, which does not count toward the Companion limit, and two beasts you tame yourself. In the campaign those are a Drudge Osseodon and a Quadrilla. After the third ascendancy the unique boss Mighty Silverfist takes the Osseodon's place.",
+    "You are the pack's equipment rack. A sceptre in the off hand gives 100 Spirit, minion levels, ally damage and a free resistance aura. The spear lends the pack 60% of its damage. Idols in your sockets add companion damage once you find them; the build works without. The passive tree is almost entirely the Companion clusters at the Huntress start.",
+    "Tamed beasts were nerfed in 1.0 and the pure Companion Spirit Walker was dropped by the best known guide site. By Path of Building's numbers this version carries tier 15: 191,495 damage per second for the three together at level 90 with seven Idols (144,285 with none), and even the weakest beast's basic hit (38,386) is above the 24,852 life of a normal level 79 monster. Nobody on the ladder has shown this exact setup clearing tier 15, so read \"Verify in game\". Choose it if you want to walk and watch. Do not choose it if you want to control what gets hit first."
+  ],
+  "how_it_works": [
+    {
+      "title": "Three beasts, two slots",
+      "text": "Wild Protector (first ascendancy, level 22) grants a Bear Spirit that costs no Spirit and does not count toward your Companion limit. It leaps at enemies to Maim them, leeches life with its slam and roars to Intimidate. The Trusted Kinship passive then lets you have two Companions of different types and gives 30% more Reservation Efficiency of Companion Skills. That makes three."
+    },
+    {
+      "title": "How to tame a beast, step by step",
+      "text": "1. At level 22 cut Tame Beast from an Uncut Skill Gem of level 7 or higher (41 Dexterity). Each beast needs its own Tame Beast gem. 2. Find a Rare beast of the right type. While the gem is socketed you can see monster categories on enemies. A Magic or Normal one does not count. 3. Switch off your companions in the skills panel, or they may kill it too early. 4. Wear the target down with Lightning Spear. 5. When it is nearly dead cast Tame Beast. The wisps engulf it for 9 to 12 seconds and Hinder it. 6. Kill it while it is engulfed. The gem turns into that beast. 7. Switch the pack back on and socket the supports. The beast keeps up to four of the monster modifiers it had. If you do not like them, use Respawn at Checkpoint and look again, before you kill it."
+    },
+    {
+      "title": "What a good specimen looks like",
+      "text": "Look for Extra Physical Damage Aura or Haste Aura (they should help the whole pack), Hasted (30% attack and movement speed), Extra Fire, Cold, Lightning or Chaos Damage (40% of damage as extra), Extra Crits on Mighty Silverfist, Increased Life (50% more to live on) and Regenerates Life. Do not hold out for a perfect one: every figure on this page is for a beast with no modifiers at all. Skip a specimen whose modifiers do nothing for a pet, such as Avarice's Grasp or Siphons Flask Charges, only if another is close by."
+    },
+    {
+      "title": "The beasts and where they live",
+      "text": "Drudge Osseodon: The Bone Pits, Act 2. Sun Clan Scavenger: The Bone Pits and Vastiri Outskirts, Act 2. Quadrilla: Jungle Ruins, Foreboding Village and Menacing Ritual Site in Act 3, and maps such as Riverside. Mighty Silverfist: the boss of Jungle Ruins, only with The Natural Order. Fallbacks: a Plague Harvester (Mawdun Quarry, Act 2) deals the same base damage as a Quadrilla for the same reservation, and a Bramble Burrower (Hunting Grounds, Act 1) is a little below the Osseodon. A Diretusk Boar (Infested Barrens, Act 3) is weaker but reserves less. Locations and base values are from Path of Building's monster data."
+    },
+    {
+      "title": "What the beasts scale with",
+      "text": "The gem level first. + to Level of all Minion Skills on the sceptre, helmet and amulet and the Minion Mastery support raise all three. One minion level less on the sceptre costs about 10% of the pack's damage in Path of Building. Then Allies in your Presence deal increased Damage on the sceptre, and Idols. The Mórrigan's Balance (second ascendancy) adds 60% of your main hand weapon's damage to every companion attack. In 1.0 tamed beasts lost part of their added damage, but heavy hitters got it back: Quadrillas gain 100% more added damage and Mighty Silverfist 363% more. That is why these two are in the pack."
+    },
+    {
+      "title": "Why a sceptre in the off hand",
+      "text": "A one-handed spear leaves the off hand free. The sceptre there gives more than a two-handed weapon would: in our level 90 comparison on this tree the pack shows 191,495 damage per second with spear and sceptre and 107,996 with a two-handed Greatsword of equal quality, and the sword leaves too little Spirit for the defensive buffs. The sceptre also pays for the defensive buffs. Take a Shrine Sceptre: its implicit is a free Purity aura for you and your allies. Avoid the bases that grant Skeletal Warriors, because skeletons are Minions but not Companions and would switch off Lifelong Friend."
+    },
+    {
+      "title": "Idolatry: take it when you have three Idols",
+      "text": "The fourth ascendancy gives, per Idol in your equipment, 10% increased companion damage and 2% increased Reservation Efficiency, and takes 4% from all elemental resistances for each socketed augment that is not an Idol. The level 78 gear holds three basic Idols (two Primate Idols and a Cat Idol) and three Runes. Level 90 assumes seven Idols and no Runes. According to the poe2wiki Idol page, basic Idols can drop from any monster possessed by an Azmeri spirit, from the campaign on; the ones that need level 50 drop only from possessed monsters in areas of level 65 and above. No page states a drop rate. Until you have three: put the first of the two points into the +10 Spirit node, which leads to Idolatry anyway, and the second into 2% increased Movement Speed. Swapping that second point later is one ascendancy refund, paid in gold. The passive refund table on the wiki gives 2,502 gold per normal point at level 75 and 2,904 at 80; guides say an ascendancy point costs five times as much, and you see the price before you pay."
+    },
+    {
+      "title": "What keeps you alive",
+      "text": "You are always moving and rarely the closest target. Behind that, at level 90: 2,662 life and 779 Energy Shield, 5,691 Evasion (38% chance to evade), 32% chance to deflect, 75% to all four resistances, and an effective hit pool of 17,847. The largest physical hit you survive is 4,198. The armour is Evasion and Energy Shield on purpose: pure Evasion bases give a larger average hit pool (19,687) but only 3,249 against one big hit, and big hits are what kills. Loyalty on the Quadrilla sends 10% of the damage you take from hits to it, and Captivating Companionship another 5% to a companion. Time of Need heals you about every 8 seconds and removes curses and elemental ailments. Ghost Dance restores Energy Shield when you are hit; Path of Building does not count that in the hit pool. These figures assume you are standing still with no Wind Dancer stages; moving adds more Evasion."
+    },
+    {
+      "title": "What keeps the pack alive",
+      "text": "The three have about 19,600 to 34,800 life and 70 to 75% elemental resistances at level 90 (54 to 75% at level 78). With Emergency Aid your companions drink your life flask when they reach Low Life, and with Nurturing Guardian your own flask also heals them. A dead companion comes back by itself after 15 seconds, sooner with Lifelong Friend, which makes minions revive 35% faster while all your minions are Companions."
+    },
+    {
+      "title": "Why there is no boss button",
+      "text": "We checked the presses that could help. Pain Offering needs a Skeleton to skewer and this build has none. Freezing Mark and Voltaic Mark give their buff to you. Sniper's Mark works on one critical hit every six seconds, and only Mighty Silverfist has a critical chance above 5%. War Banner needs Glory from your own attacks. A curse such as Vulnerability has to be cast again every 8 to 9 seconds, needs 157 Intelligence at gem level 20 where this build has 69, and only helps the physical part of the pack's damage. Vivid Stampede needs you to attack and Primal Bounty needs you to dodge, so neither ascendancy branch fits a character that only walks."
+    }
+  ],
+  "strengths": [
+    "Zero skills pressed from level 22, in maps and on bosses, with no curse, mark or offering to keep up.",
+    "191,495 damage per second in Path of Building for the three beasts together at level 90, against its default boss. 144,285 without a single Idol.",
+    "Largest physical hit survived: 3,536 at level 65, 4,063 at 78 and 4,198 at 90. Capped elemental resistances from Act 3 with the listed gear.",
+    "Two or three separate targets for enemies to hit before you.",
+    "No unique item, and the main weapon barely matters: with a poor spear (40% increased Physical Damage and small flat rolls) the level 90 pack still shows 162,863.",
+    "Losing one beast does not stop the build. The bear alone is 74,277 of the total."
+  ],
+  "weaknesses": [
+    "You do not choose targets. The pack attacks what it likes, and a boss phase that moves away wastes time.",
+    "Thin for tier 15: 2,662 life and 779 Energy Shield at level 90, and one physical hit of more than 4,198 kills you. We tried what is in reach. Better Life rolls on three items add about 60 to that number, a Strength tattoo 13, two Life Runes in the body armour instead of Idols 188. Deflection does not change it. Only The Greatwolf's Rune of Willpower moves it much, to 4,770, and that is a lucky find. Step out of slams.",
+    "Damage over time ignores Evasion. Keep the flask for it.",
+    "Chaos resistance is only 34% at levels 60 and 65 with the listed gear.",
+    "Taming is work. You need a Rare Quadrilla, a trip back to Act 3 for Mighty Silverfist, and one gem per beast.",
+    "Your flask is shared. Emergency Aid lets the beasts use the same charges you need.",
+    "The pack follows you. If you run far ahead it falls behind, outside your Presence and the sceptre's bonuses.",
+    "Damage jumps late. The third ascendancy, minion levels and the Idols are worth more than anything before them.",
+    "Path of Building's boss does not move, dodge or kill beasts. Real boss damage will be lower."
+  ],
+  "originality": "The core is not new. The bear with Mighty Silverfist, a spear with a sceptre, and Loyalty with Captivating Companionship are all in Maxroll's Minion Army Spirit Walker, and 63% of self-found Spirit Walkers use Mighty Silverfist. With its dead predecessor, the Companion Spirit Walker, this build shares the whole idea of living off companions alone. What is different: the Minion Army version adds Skeletal Snipers, Warriors and Clerics and Ravenous Swarm, and presses Pain Offering, Despair and a mark. Here there are no skeletons and nothing is pressed. The points go into the Companion clusters, and Idolatry with Idols where others socket Runes. Seven of them are worth about a third more damage. It takes The Mórrigan's Balance before The Natural Order because the pack is stronger that way in Acts 3 to 5. Call it a simplified variant of a known build, not an invention.",
+  "evidence": "On the self-found ladder, of 262 Spirit Walkers 97% use Wild Protector, 63% Mighty Silverfist and 23% Zekoa, the Headcrusher. So the bear and the unique beast are proven. Those characters mostly run an army or press skills next to them; we found none that is this build. The 1.0 patch notes confirm the losses (tamed beasts deal roughly 25%, 55% and 70% less with spells and flat added attack damage at gem level 10, 20 and 30) and the refunds for heavy attackers. Path of Building models both, and all damage figures here come from it, without any monster modifiers on the beasts. Its default enemy is a boss. Monster life is from its tables: 6,555 at level 65, 23,118 at 78 and 24,852 at 79, before map modifiers.",
+  "verify_in_game": [
+    {
+      "claim": "The pack clears tier 15 at walking pace. In Path of Building every beast's basic hit at level 90 (bear 38,386, Mighty Silverfist 131,295, Quadrilla 39,680) is above a normal level 79 monster's 24,852 life.",
+      "status": "unverified",
+      "if_false": "Stay in tiers 8 to 12, then add minion levels in this order: sceptre, amulet, helmet. Each is worth about 10%."
+    },
+    {
+      "claim": "The Mórrigan's Balance passes 60% of the spear's damage to the bear as well as to the tamed beasts. The passive says Companions and the bear's gem is tagged Companion; Path of Building applies it.",
+      "status": "inferred",
+      "if_false": "Nothing to change in play. The tamed beasts still gain it."
+    },
+    {
+      "claim": "Mighty Silverfist can be tamed at the end of the campaign by going back to Jungle Ruins, and its strength follows the gem's level, not the area's.",
+      "status": "inferred",
+      "if_false": "Tame Zekoa, the Headcrusher in Riverside or Rupture maps. It has the same base values. Until then keep the Drudge Osseodon: 168,335 for the pack at level 90."
+    },
+    {
+      "claim": "A Tame Beast gem that holds a beast can be raised with higher Uncut Skill Gems like any other skill gem.",
+      "status": "unverified",
+      "if_false": "Tame the beast again with a higher gem. All of them can be found in maps except Mighty Silverfist, which is always in Jungle Ruins."
+    },
+    {
+      "claim": "Brutality II, Heavy Swing, Heft and Rapid Attacks work on a companion's attacks. Path of Building accepts each one and the pack's damage drops when it is removed.",
+      "status": "inferred",
+      "if_false": "Look at the supported skill in the game's skill details. Replace any that does nothing with Feeding Frenzy II, or Last Gasp on the bear."
+    },
+    {
+      "claim": "Minion Splash makes the beasts' basic attacks splash. The support says Strikes; Path of Building shows no damage change for it because it only counts one target.",
+      "status": "unverified",
+      "if_false": "Use Heft on the Quadrilla."
+    },
+    {
+      "claim": "Loyalty's 10% and Captivating Companionship's 5% add together. Path of Building counts one Loyalty only, so it is on one beast.",
+      "status": "inferred",
+      "if_false": "Keep Loyalty and spend the passive points of Captivating Companionship on nearby companion life."
+    },
+    {
+      "claim": "You find seven Idols by level 90. The wiki says possessed monsters drop them but gives no rate. An atlas passive, Spirit-Touched Spoils, gives Possessed Monsters 50% increased chance to drop them.",
+      "status": "unverified",
+      "if_false": "Skip Idolatry and socket Life Runes. In Path of Building that gives 80,738 damage per second at level 78 and 144,285 at 90, with 2,748 and 3,056 life. All buffs still fit, with 4 Spirit to spare."
+    },
+    {
+      "claim": "Ghost Dance keeps restoring Energy Shield in packs. Each of up to three shrouds is used when you are hit, and a new one comes every 10 to 12 seconds.",
+      "status": "unverified",
+      "if_false": "Leave it off. No figure in this guide counts it."
+    },
+    {
+      "claim": "Two Primate Idols can be worn, one in the helmet and one in the sceptre. The page lists no limit for it, while Hawk Idol and the named Idols say Limited to: 1.",
+      "status": "inferred",
+      "if_false": "Use another basic Idol that fits the slot, such as Bear Idol in the helmet."
+    },
+    {
+      "claim": "Lifelong Friend counts the bear as a Companion, so the 35% faster revive is active.",
+      "status": "inferred",
+      "if_false": "Nothing to change; the node is on the way to the second jewel socket."
+    },
+    {
+      "claim": "The Purity aura of the sceptre reaches the pack. Its description covers allies in your Presence, and Path of Building applies it.",
+      "status": "inferred",
+      "if_false": "Swap Heft on the bear and Heavy Swing on the others for Elemental Army until beasts stop dying to elements."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "Shrine Sceptre with +3 or +4 to Level of all Minion Skills",
+      "why": "The build's largest single upgrade. +3 rolls from item level 55 and +4 from 78. Optional: any sceptre with ally damage works."
+    },
+    {
+      "item": "Spare Idols, above all Primate Idols",
+      "why": "The build wants three at first and seven in the end, and a guildmate who does not use them loses nothing. Optional: Idolatry can wait until you have found them."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Weapon 2 (sceptre)",
+      "steps": [
+        "Base: Shrine Sceptre (level 26). Fire, Cold and Lightning versions of the Purity aura exist; take the one for your lowest resistance.",
+        "Prefixes: + to Level of all Minion Skills (+2 from item level 25, +3 from 55, +4 from 78), Allies in your Presence deal increased Damage (55-64% from item level 33, 75-89% from 60, 90-104% from 70), then increased Spirit. Aim for the first two on any sceptre; add Spirit from Act 5.",
+        "Suffixes: Allies in your Presence have increased Attack Speed, Allies in your Presence have + to all Elemental Resistances, Minions have increased maximum Life.",
+        "A Greater Essence of Command guarantees ally damage on a magic sceptre. Then use a Regal Orb and Exalted Orbs.",
+        "Check vendor sceptres after every level. Minion levels cannot be forced as easily as damage."
+      ]
+    },
+    {
+      "slot": "Weapon 1 (spear)",
+      "steps": [
+        "Any spear with the highest damage per hit. Attack speed and critical chance on it do nothing for the pack.",
+        "Prefixes: increased Physical Damage, flat physical, flat fire, cold or lightning.",
+        "Do not spend your best currency here. The sceptre, amulet and helmet come first."
+      ]
+    },
+    {
+      "slot": "Amulet and helmet",
+      "steps": [
+        "+ to Level of all Minion Skills is a suffix on both: +1 from item level 5, +2 from 41, and +3 on amulets from 75.",
+        "Solar Amulet for its Spirit implicit. Then life, and Evasion as the second prefix.",
+        "The helmet also carries life and a resistance."
+      ]
+    },
+    {
+      "slot": "Body Armour, gloves, boots",
+      "steps": [
+        "Bases with both Evasion and Energy Shield from Act 3. Prefixes: life first, then increased Evasion and Energy Shield. Movement speed takes that place on boots.",
+        "Suffixes: missing elemental resistances first, then chaos resistance. Chaos is the first thing cut when a piece has only three good modifiers.",
+        "Use Greater resistance essences on magic items to fill a gap, then a Regal Orb.",
+        "Boots need movement speed before anything else."
+      ]
+    },
+    {
+      "slot": "Sockets",
+      "steps": [
+        "Campaign: Body Runes (+60 to maximum Life on armour) in helmet, body armour, gloves and boots from Act 3 or 4, Greater Body Runes (+75) when they drop. Three Body Runes reforge into one Greater. Each Rune costs less effort than a better item.",
+        "First three Idols: Primate Idol in the sceptre and the helmet, Cat Idol in the gloves. Then in maps: Hawk Idol and Idol of Maxarius (+1 Charm Slot) in the body armour, Idol of Grold in the boots, Idol of Thruldana in the spear.",
+        "The named Idols and Hawk Idol need level 50 and are limited to one each. Any Idol that fits the slot gives the same Idolatry bonus."
+      ]
+    },
+    {
+      "slot": "Jewels",
+      "steps": [
+        "Emeralds with Companions deal increased Damage (12-18%) and Companions have increased maximum Life (12-18%)."
+      ]
+    }
+  ],
+  "endgame": {
+    "atlas": "Favour open maps such as Riverside, where the pack can reach things and Quadrillas can be found. Take the passives for Azmeri Spirits: Spirit-Touched Spoils says Possessed Monsters have 50% increased chance to drop Idols. Avoid modifiers that give monsters extra damage over time or strong elemental penetration. Be careful with damage on death, because your beasts stand in it. Skip maps with several bosses, and maps where monsters gain extra physical damage, until the sceptre is finished.",
+    "upgrades": [
+      "Sceptre with +4 to Level of all Minion Skills (item level 78): 212,136 for the pack instead of 191,495.",
+      "A fifth good modifier on helmet, gloves and boots: chaos resistance on the helmet, Dexterity on the gloves, a second resistance on the boots.",
+      "The Greatwolf's Rune of Willpower in the body armour in place of Idol of Maxarius: 15% of damage is taken from Mana, which nothing here uses. The largest physical hit survived goes from 4,198 to 4,770, for 2% less pack damage and 4% elemental resistance.",
+      "A better Mighty Silverfist: Hasted, Extra Crits or one of the 40% extra damage modifiers.",
+      "A Quadrilla with Haste Aura or Extra Physical Damage Aura.",
+      "Rune of the Hunt (Companions deal 30% increased Damage) in the sceptre while you have no Primate Idol.",
+      "20% quality on Wild Protector: the gem says up to 20% more damage and 20% more life."
+    ],
+    "pinnacle": "The quest versions of the Arbiters allow unlimited revives, and the plan does not change: stay near the pack, dodge, drink. Path of Building's 191,495 is against a boss that stands still and never kills a beast. Expect a real fight to give much less, because beasts chase and die. Repeatable pinnacle versions are not a goal for this build."
+  },
   "config": {},
   "stages": [
     {
       "id": "act1",
       "label": "Act 1",
       "level": 15,
+      "goal": "Hold Lightning Spear and collect Spirit for Ravenous Swarm.",
       "passives": [
         "Primal Instinct",
         "Catalysis",
         "Escape Velocity",
-        "#54984",
-        "#34702"
+        "#34702",
+        {
+          "node": 38143,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 43746,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 16460,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 6772,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 60505,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 28050,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 63888,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 35901,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 27500,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 54984,
+          "attr": "Strength"
+        },
+        {
+          "node": 11825,
+          "attr": "Intelligence"
+        }
       ],
       "ascendancy": [],
       "quest": [
@@ -23,6 +278,7 @@
         "Head of the Winter Wolf",
         "Candlemass' Essence"
       ],
+      "passive_notes": "Travel toward the Companion clusters, with attack speed, Evasion and the first companion node on the way. Every point here stays in the final tree. Set nine of the eleven travel points to Dexterity, one to Strength and one to Intelligence: Dexterity is also accuracy for your spear.",
       "skills": [
         {
           "gem": "Lightning Spear",
@@ -38,7 +294,7 @@
           "gem": "Ravenous Swarm",
           "level": 4,
           "supports": [],
-          "note": "Automatic. Costs the 30 Spirit from the Gembloom Skull. Swarms attack anything within 4 metres."
+          "note": "Automatic. Costs the 30 Spirit from the Gembloom Skull. The swarm bites anything close."
         }
       ],
       "gear": [
@@ -59,7 +315,7 @@
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nHunt Hide\nPathfinder Coat\nItem Level: 13\n+25 to maximum Life\n+13% to Cold Resistance",
+          "item": "Rarity: RARE\nHunt Hide\nPathfinder Coat\nItem Level: 13\n+25 to maximum Life\n+10% to Cold Resistance",
           "advice": "Evasion body armour with life. Cold resistance helps against Count Geonor at the end of the act."
         },
         {
@@ -69,23 +325,23 @@
         },
         {
           "slot": "Boots",
-          "item": "Rarity: MAGIC\nLaced Boots\nItem Level: 12\n10% increased Movement Speed\n+20 to maximum Life",
-          "advice": "Movement speed first. Check the vendor after every level; a Transmutation and Augmentation on white boots also works."
+          "item": "Rarity: MAGIC\nLaced Boots\nItem Level: 12\n10% increased Movement Speed\n+10% to Fire Resistance",
+          "advice": "Movement speed first. Check the vendor after every level."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 10\nImplicits: 1\n+12 to Intelligence\n+20 to maximum Life",
-          "advice": "A Lapis Amulet covers the Intelligence that Ravenous Swarm needs."
+          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 10\nImplicits: 1\n+12 to Intelligence\n+20 to maximum Life\n15% increased Mana Regeneration Rate",
+          "advice": "A Lapis Amulet covers the Intelligence that Ravenous Swarm needs. Increased Mana Regeneration Rate as the second modifier: the spear needs it."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 13\nImplicits: 1\n+25% to Cold Resistance\n+22 to maximum Life",
-          "advice": "Sapphire Ring for Count Geonor."
+          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 13\nImplicits: 1\n+25% to Cold Resistance\n+22 to maximum Life\n15% increased Mana Regeneration Rate",
+          "advice": "Sapphire Ring for Count Geonor. Increased Mana Regeneration Rate as the second modifier: the spear needs it."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 10\nImplicits: 1\n+24% to Fire Resistance\n+21 to maximum Life",
-          "advice": "Any ring with life or a resistance."
+          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 10\nImplicits: 1\n+24% to Fire Resistance\n+21 to maximum Life\n15% increased Mana Regeneration Rate",
+          "advice": "Any ring with life or a resistance. Increased Mana Regeneration Rate as the second modifier: the spear needs it."
         },
         {
           "slot": "Belt",
@@ -102,12 +358,26 @@
           "item": "Rarity: NORMAL\nGreater Mana Flask\nItem Level: 10",
           "advice": "Lightning Spear drinks mana in Act 1."
         }
-      ]
+      ],
+      "gear_priorities": [
+        "Movement speed on boots.",
+        "A better spear every few levels: Lightning Spear uses its damage.",
+        "Life on every slot.",
+        "Cold resistance for Count Geonor."
+      ],
+      "notes": [
+        "One held button. Ravenous Swarm runs by itself.",
+        "33 damage per second for Lightning Spear alone at level 15, against 134 life on a normal monster of that level. This is the slowest part of the build.",
+        "A throw costs 11 mana with these supports. Path of Building gives 1.14 throws and 8 mana regenerated per second with the listed jewellery, so holding the key empties the pool in roughly 30 seconds. It was 20 seconds without Increased Mana Regeneration Rate on the amulet and rings. Between packs it refills; on bosses use the mana flask.",
+        "Use the Gembloom Skull at once: its 30 Spirit is the swarm."
+      ],
+      "config": {}
     },
     {
       "id": "act2",
       "label": "Act 2",
       "level": 31,
+      "goal": "Reach level 22, take Wild Protector, tame two beasts in The Bone Pits and stop attacking.",
       "passives": [
         "Bond of the Cat",
         "Nurturing Guardian",
@@ -115,7 +385,26 @@
         "Trusted Kinship",
         "Bond of the Owl",
         "Bond of the Mamba",
-        "#24287"
+        {
+          "node": 24287,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 34015,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 48116,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 2582,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 26432,
+          "attr": "Intelligence"
+        }
       ],
       "ascendancy": [
         "Wild Protector"
@@ -127,26 +416,46 @@
           "choice": "Kabala Clan Relic"
         }
       ],
+      "passive_notes": "Nurturing Guardian, Unspoken Bond (+30% to all resistances for companions) and Trusted Kinship, which allows the second beast. Bond of the Owl and Bond of the Mamba add 12% extra cold and 12% extra chaos damage to companions. The five new travel points are Intelligence.",
       "skills": [
         {
           "granted": "Wild Protector",
           "level": 9,
           "supports": [
             "Rapid Attacks I",
-            "Elemental Army"
+            "Minion Splash I"
           ],
-          "note": "Automatic, from level 22. Costs no Spirit and does not use a Companion slot. Its roar taunts."
+          "full_dps": true,
+          "note": "Automatic, from level 22. No Spirit cost, no Companion slot. Minion Splash I makes its strikes splash."
         },
         {
           "gem": "Companion: Drudge Osseodon",
           "level": 9,
           "supports": [
             "Rapid Attacks I",
-            "Elemental Army"
+            "Brutality II"
           ],
-          "note": "Automatic. Tame a Rare one in The Bone Pits at level 22. Reserves 47.4% of your Spirit.",
           "main": true,
-          "label": "Tamed beast (fallback)"
+          "full_dps": true,
+          "note": "Automatic. Tame a Rare one in The Bone Pits. A slow, heavy hitter.",
+          "label": "Tamed beast 1"
+        },
+        {
+          "gem": "Companion: Sun Clan Scavenger",
+          "level": 9,
+          "supports": [
+            "Rapid Attacks I",
+            "Loyalty"
+          ],
+          "full_dps": true,
+          "note": "Automatic. Tame a Rare one in the same zone. Needs Trusted Kinship. Carries Loyalty, which takes 10% of hit damage for you.",
+          "label": "Tamed beast 2"
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "level": 7,
+          "supports": [],
+          "note": "Automatic. The rest of your Spirit. Drop it in Act 3 for Time of Need."
         },
         {
           "gem": "Lightning Spear",
@@ -155,84 +464,132 @@
             "Lightning Attunement",
             "Rapid Attacks I"
           ],
-          "note": "Optional. Hold it on bosses while the pack is small."
+          "enabled": false,
+          "note": "Your held button up to level 22, and the way you weaken beasts for taming. After that leave it alone. Switched off in the figures."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nStorm Fang\nForked Spear\nItem Level: 28\nImplicits: 1\nGrants Skill: Spear Throw\n72% increased Physical Damage\nAdds 8 to 15 Fire Damage\nAdds 1 to 24 Lightning Damage",
-          "advice": "Still a spear, for Lightning Spear on bosses. From level 22 the bear and the beast do most of the work, so do not spend currency here."
+          "item": "Rarity: RARE\nStorm Fang\nForked Spear\nItem Level: 28\nImplicits: 1\nGrants Skill: Spear Throw\n72% increased Physical Damage\nAdds 7 to 13 Physical Damage\nAdds 1 to 24 Lightning Damage",
+          "advice": "Any spear with good damage. You throw it until level 22; after that it only has to be held."
         },
         {
           "slot": "Weapon 2",
-          "item": "Rarity: RARE\nHunt Ward\nRidged Buckler\nItem Level: 26\nImplicits: 1\nGrants Skill: Parry\n+46 to maximum Life\n+18% to Lightning Resistance",
-          "advice": "Life and a resistance. You drop the off-hand in Act 3."
+          "item": "Rarity: RARE\nPack Call\nShrine Sceptre\nItem Level: 28\nImplicits: 1\nGrants Skill: Level 9 Purity of Fire\n+2 to Level of all Minion Skills\nAllies in your Presence deal 48% increased Damage\nAllies in your Presence have 9% increased Attack Speed",
+          "advice": "Replace the buckler with a Shrine Sceptre at level 26: 100 Spirit and a free Purity aura. Before that any sceptre will do. Minion levels first, then ally damage."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nPack Crown\nLace Hood\nItem Level: 28\n+47 to maximum Life\n+18% to Fire Resistance\n+1 to Level of all Minion Skills",
-          "advice": "Helmets and amulets can roll +1 to Level of all Minion Skills from item level 5. It raises the bear and every beast. Check every vendor helmet."
+          "item": "Rarity: RARE\nPack Crown\nLace Hood\nItem Level: 28\n+47 to maximum Life\n+18% to Cold Resistance\n+1 to Level of all Minion Skills",
+          "advice": "+ to Level of all Minion Skills first, then life, then a resistance."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nHunt Hide\nRhoahide Coat\nItem Level: 28\n+50 to maximum Life\n+18% to Cold Resistance\n+18% to Fire Resistance",
-          "advice": "Life and two resistances. A Spirit modifier here is a bonus, not needed yet."
+          "item": "Rarity: RARE\nHunt Hide\nRhoahide Coat\nItem Level: 28\n+50 to maximum Life\n34% increased Evasion Rating\n+18% to Cold Resistance",
+          "advice": "Life, then Evasion, then a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nPack Grip\nBound Bracers\nItem Level: 26\n+44 to maximum Life\n+17% to Lightning Resistance",
-          "advice": "Life and a resistance."
+          "item": "Rarity: RARE\nPack Grip\nBound Bracers\nItem Level: 26\n+44 to maximum Life\n+17% to Lightning Resistance\n+14 to Dexterity",
+          "advice": "Life, a resistance and some Dexterity."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nTrail Step\nStudded Boots\nItem Level: 30\n15% increased Movement Speed\n+42 to maximum Life\n+17% to Cold Resistance",
-          "advice": "15% movement speed is available from item level 16. You only walk, so boots are your best upgrade."
+          "advice": "Movement speed first, then life, then a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 31\nImplicits: 1\n+12 to Spirit\n+44 to maximum Life\n+17% to Fire Resistance",
-          "advice": "Solar Amulets drop from level 30 and add 10–15 Spirit. Until then keep the Lapis Amulet."
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 31\nImplicits: 1\n+12 to Spirit\n+44 to maximum Life\n+1 to Level of all Minion Skills\n+17% to Fire Resistance",
+          "advice": "Solar Amulet for the Spirit implicit (drops from level 30). + to Level of all Minion Skills first, then life, then a resistance."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n+42 to maximum Life\n+17% to Lightning Resistance",
-          "advice": "Ruby Ring: fire resistance for Rudja and the Act 2 fire areas."
+          "advice": "Life first, then resistance, then anything useful."
         },
         {
           "slot": "Ring 2",
           "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+41 to maximum Life\n+17% to Cold Resistance",
-          "advice": "Topaz Ring for Jamanra's lightning."
+          "advice": "Life first, then resistance, then anything useful."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 28\nImplicits: 1\n25% increased Flask Charges gained\n+48 to maximum Life\n+18% to Lightning Resistance",
-          "advice": "Wide Belt: more flask charges. Your life flask also heals the pack once Nurturing Guardian is allocated."
+          "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 28\nImplicits: 1\n25% increased Flask Charges gained\n+48 to maximum Life\n+18% to Lightning Resistance\n+14 to Strength",
+          "advice": "Life first, then resistances. Wide Belt gives more flask charges."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: NORMAL\nColossal Life Flask\nItem Level: 30",
-          "advice": "Highest life flask base you have."
+          "item": "Rarity: NORMAL\nColossal Life Flask",
+          "advice": "The best life flask your level allows. With Nurturing Guardian it heals the pack too."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: NORMAL\nColossal Mana Flask\nItem Level: 30",
-          "advice": "Only needed while you still throw spears."
+          "item": "Rarity: NORMAL\nColossal Mana Flask",
+          "advice": "Nothing in the pack costs mana. Useful only while you throw spears or tame."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Being frozen is how a walking character dies."
         }
-      ]
+      ],
+      "gear_priorities": [
+        "A sceptre at level 26. Until then one tamed beast is all your Spirit pays for.",
+        "+1 to Level of all Minion Skills on helmet and amulet.",
+        "Fire and cold resistance: 62% and 70% listed.",
+        "Intelligence 41 for Ravenous Swarm and Dexterity 57 for the companion gems."
+      ],
+      "notes": [
+        "Zero buttons once the bear and one beast are out. Until level 22 keep holding Lightning Spear.",
+        "Tame Beast needs a Rare beast. If The Bone Pits shows none, reset the zone and look again, or take a Rare Plague Harvester in Mawdun Quarry.",
+        "The damage line on this page belongs to the Drudge Osseodon alone. The compiler's total of 2,134 damage per second is the bear and both beasts together. A normal level 31 monster has 637 life.",
+        "The Kabala Clan Relic and the Sisters of Garukhan are the listed quest choices."
+      ],
+      "config": {}
     },
     {
       "id": "act3",
       "label": "Act 3",
       "level": 45,
+      "goal": "Take The Mórrigan's Balance and swap the Scavenger for a Quadrilla.",
       "passives": [
-        "Bond of the Ape",
-        "Long Distance Relationship",
-        "#13828",
-        "Blur",
-        "#18923",
         "#8789",
-        "#16938"
+        "#16938",
+        "Nourishing Ally",
+        "Sic 'Em",
+        "Bond of the Wolf",
+        "#32943",
+        "#44684",
+        {
+          "node": 18923,
+          "attr": "Strength"
+        },
+        {
+          "node": 20952,
+          "attr": "Strength"
+        },
+        {
+          "node": 24922,
+          "attr": "Strength"
+        },
+        {
+          "node": 34201,
+          "attr": "Strength"
+        },
+        {
+          "node": 43044,
+          "attr": "Strength"
+        },
+        {
+          "node": 7526,
+          "attr": "Strength"
+        },
+        {
+          "node": 61976,
+          "attr": "Strength"
+        }
       ],
       "ascendancy": [
         "The Mórrigan's Balance"
@@ -245,28 +602,18 @@
           "choice": "Venom Draught of the Veil"
         }
       ],
+      "passive_notes": "Companion damage and life around Nourishing Ally and Sic 'Em, then Bond of the Wolf: a 50% chance of Onslaught on kill for companions. The new travel points are Strength.",
       "skills": [
         {
           "granted": "Wild Protector",
           "level": 11,
           "supports": [
             "Rapid Attacks I",
-            "Elemental Armament I",
-            "Elemental Army"
+            "Brutality II",
+            "Minion Splash I"
           ],
-          "note": "Automatic. Now hits with 60% of your weapon's damage on top of its own."
-        },
-        {
-          "gem": "Companion: Quadrilla",
-          "level": 11,
-          "supports": [
-            "Rapid Attacks I",
-            "Feeding Frenzy I",
-            "Elemental Army"
-          ],
-          "note": "Automatic. Tame a Rare Quadrilla in Jungle Ruins. Reserves 42.3% of Spirit before Trusted Kinship.",
-          "main": true,
-          "label": "Tamed beast 1"
+          "full_dps": true,
+          "note": "Automatic. No Spirit cost and no Companion slot."
         },
         {
           "gem": "Companion: Drudge Osseodon",
@@ -274,79 +621,135 @@
           "supports": [
             "Rapid Attacks I",
             "Feeding Frenzy I",
-            "Elemental Army"
+            "Brutality II"
           ],
-          "note": "Automatic. Second Companion, allowed by Trusted Kinship.",
+          "main": true,
+          "full_dps": true,
+          "note": "Automatic. Your heavy hitter until Mighty Silverfist.",
+          "label": "Tamed beast 1"
+        },
+        {
+          "gem": "Companion: Quadrilla",
+          "level": 11,
+          "supports": [
+            "Rapid Attacks I",
+            "Feeding Frenzy I",
+            "Loyalty"
+          ],
+          "full_dps": true,
+          "note": "Automatic. Tame a Rare one in Jungle Ruins. Replaces the Sun Clan Scavenger and carries Loyalty.",
           "label": "Tamed beast 2"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 10,
+          "supports": [],
+          "note": "Automatic buff, 38 Spirit with Trusted Kinship. Heals you and removes curses and elemental ailments every 8 to 9 seconds."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nBeast Fang\nHefty Quarterstaff\nItem Level: 44\n96% increased Physical Damage\nAdds 12 to 22 Physical Damage\nAdds 20 to 33 Fire Damage",
-          "advice": "From The Mórrigan's Balance on, your weapon is a stat stick: the pack adds 60% of its damage to every attack. Equip the two-handed weapon with the biggest damage numbers you own. Attack speed and critical chance do not matter. Quarterstaves need Dexterity, which you have; a two-handed mace or bow is fine if you meet its requirements."
+          "item": "Rarity: RARE\nBeast Fang\nBroad Spear\nItem Level: 44\nImplicits: 1\nGrants Skill: Spear Throw\n92% increased Physical Damage\nAdds 9 to 17 Physical Damage",
+          "advice": "The Mórrigan's Balance adds 60% of its damage to every beast's attack. Look at damage per hit, not attack speed."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPack Call\nShrine Sceptre\nItem Level: 44\nImplicits: 1\nGrants Skill: Level 11 Purity of Fire\n+2 to Level of all Minion Skills\nAllies in your Presence deal 58% increased Damage\nAllies in your Presence have 12% increased Attack Speed",
+          "advice": "Minion levels first, then ally damage, then ally attack speed."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nPack Crown\nHunter Hood\nItem Level: 42\n+84 to maximum Life\n+23% to Fire Resistance\n+1 to Level of all Minion Skills",
-          "advice": "Life, a resistance and +1 to Level of all Minion Skills (+2 exists from item level 41)."
+          "item": "Rarity: RARE\nPack Crown\nTribal Mask\nItem Level: 44\nSockets: S\nRune: Body Rune\n+84 to maximum Life\n+1 to Level of all Minion Skills\n+23% to Cold Resistance",
+          "advice": "+ to Level of all Minion Skills first, then life, then a resistance. A Body Rune in each socket."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nHunt Hide\nScout's Vest\nItem Level: 42\n+88 to maximum Life\n+23% to Cold Resistance\n+23% to Lightning Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nHunt Hide\nScalper's Jacket\nItem Level: 44\nSockets: S\nRune: Body Rune\n+88 to maximum Life\n+23% to Cold Resistance\n+22% to Lightning Resistance",
+          "advice": "Life first, then two resistances. An Evasion and Energy Shield base from here on. A Body Rune in the socket."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nPack Grip\nSpined Bracers\nItem Level: 42\n+82 to maximum Life\n+22% to Fire Resistance\n+22% to Lightning Resistance",
+          "item": "Rarity: RARE\nPack Grip\nSpiral Wraps\nItem Level: 44\n+82 to maximum Life\n+22% to Fire Resistance\n+22% to Lightning Resistance",
           "advice": "Life and two resistances."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nTrail Step\nBound Boots\nItem Level: 45\n20% increased Movement Speed\n+80 to maximum Life\n+23% to Cold Resistance",
-          "advice": "20% movement speed from item level 33."
+          "item": "Rarity: RARE\nTrail Step\nHunting Shoes\nItem Level: 44\n20% increased Movement Speed\n+80 to maximum Life\n+23% to Cold Resistance",
+          "advice": "Movement speed first, then life, then a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 44\nImplicits: 1\n+12 to Spirit\n+82 to maximum Life\n+22% to Lightning Resistance\n+1 to Level of all Minion Skills",
-          "advice": "Solar Amulet with life and +1 to Level of all Minion Skills."
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 44\nImplicits: 1\n+12 to Spirit\n+82 to maximum Life\n+1 to Level of all Minion Skills\n+22% to Lightning Resistance",
+          "advice": "Solar Amulet for the Spirit implicit (drops from level 30). + to Level of all Minion Skills first, then life, then a resistance."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n+80 to maximum Life\n+22% to Cold Resistance",
-          "advice": "Resistance ring with life."
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 44\nImplicits: 1\n+25% to Fire Resistance\n+80 to maximum Life\n+18 to Dexterity\n+22% to Cold Resistance",
+          "advice": "Life first, then resistance, then Dexterity if the companion gems need it."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+80 to maximum Life\n+22% to Fire Resistance",
-          "advice": "Resistance ring with life."
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 44\nImplicits: 1\n+25% to Lightning Resistance\n+80 to maximum Life\n+22% to Fire Resistance\n+9% to Chaos Resistance",
+          "advice": "Life first, then resistance, then chaos resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 42\nImplicits: 1\n25% increased Flask Charges gained\n+85 to maximum Life\n+23% to Cold Resistance",
-          "advice": "Life and a resistance."
+          "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 44\nImplicits: 1\n25% increased Flask Charges gained\n+85 to maximum Life\n+18 to Strength\n+23% to Cold Resistance",
+          "advice": "Life first, then resistances. Wide Belt gives more flask charges."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: NORMAL\nGargantuan Life Flask\nItem Level: 40",
-          "advice": "Your flask is the pack's heal. Keep it at the best base."
+          "item": "Rarity: NORMAL\nGargantuan Life Flask",
+          "advice": "The best life flask your level allows. With Nurturing Guardian it heals the pack too."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: NORMAL\nGargantuan Mana Flask\nItem Level: 40",
-          "advice": "Nothing costs mana now. Carry it only for the slot."
+          "item": "Rarity: NORMAL\nGargantuan Mana Flask",
+          "advice": "Nothing in the pack costs mana. Useful only while you throw spears or tame."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Being frozen is how a walking character dies."
         }
-      ]
+      ],
+      "gear_priorities": [
+        "Sceptre with ally damage and +2 minion levels.",
+        "A spear with real damage now that the beasts borrow 60% of it.",
+        "Elemental resistances at 75%: done with the listed gear.",
+        "Evasion on the body armour."
+      ],
+      "notes": [
+        "Tame the Quadrilla in Jungle Ruins. Mighty Silverfist is in the same zone but cannot be tamed yet.",
+        "Ravenous Swarm goes because Time of Need needs its Spirit, and because the swarm is a Minion that is not a Companion.",
+        "The damage line on this page belongs to the Drudge Osseodon alone. The total is 9,213 damage per second for the three together. A normal level 45 monster has 1,841 life.",
+        "The effective hit pool is 3,756. Body Runes in helmet and body armour are 120 of your 1,487 life. Let the pack go first."
+      ],
+      "config": {}
     },
     {
       "id": "act4",
       "label": "Act 4",
       "level": 53,
+      "goal": "Tier 4 supports: Rapid Attacks II, Heavy Swing and Feeding Frenzy II.",
       "passives": [
-        "Nourishing Ally",
-        "Sic 'Em",
-        "Emergency Aid",
-        "Bond of the Wolf"
+        "Bond of the Ape",
+        "Sturdy Ally",
+        "Captivating Companionship",
+        "#22368",
+        {
+          "node": 17702,
+          "attr": "Strength"
+        },
+        {
+          "node": 24786,
+          "attr": "Strength"
+        },
+        {
+          "node": 51048,
+          "attr": "Strength"
+        }
       ],
       "ascendancy": [],
       "quest": [
@@ -369,9 +772,10 @@
         },
         {
           "node": "Karui Lesson",
-          "choice": "Rakiata's Lesson"
+          "choice": "Kaom's Lesson"
         }
       ],
+      "passive_notes": "Bond of the Ape gives companions 30% more reach on area attacks. Sturdy Ally gives them your Strength. Captivating Companionship moves 5% of hit damage to them and raises your Evasion.",
       "skills": [
         {
           "granted": "Wild Protector",
@@ -379,22 +783,10 @@
           "supports": [
             "Rapid Attacks II",
             "Heavy Swing",
-            "Elemental Army"
+            "Brutality II"
           ],
-          "note": "Automatic."
-        },
-        {
-          "gem": "Companion: Quadrilla",
-          "level": 13,
-          "supports": [
-            "Rapid Attacks II",
-            "Feeding Frenzy II",
-            "Heavy Swing",
-            "Elemental Army"
-          ],
-          "note": "Automatic.",
-          "main": true,
-          "label": "Tamed beast 1"
+          "full_dps": true,
+          "note": "Automatic. No Spirit cost and no Companion slot."
         },
         {
           "gem": "Companion: Drudge Osseodon",
@@ -403,85 +795,138 @@
             "Rapid Attacks II",
             "Feeding Frenzy II",
             "Heavy Swing",
-            "Elemental Army"
+            "Brutality II"
           ],
-          "note": "Automatic.",
+          "main": true,
+          "full_dps": true,
+          "note": "Automatic. Your heavy hitter until Mighty Silverfist.",
+          "label": "Tamed beast 1"
+        },
+        {
+          "gem": "Companion: Quadrilla",
+          "level": 13,
+          "supports": [
+            "Rapid Attacks II",
+            "Heavy Swing",
+            "Minion Splash I",
+            "Loyalty"
+          ],
+          "full_dps": true,
+          "note": "Automatic. Carries Loyalty, which sends 10% of the damage you take from hits to it.",
           "label": "Tamed beast 2"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 13,
+          "supports": [],
+          "note": "Automatic buff, 38 Spirit with Trusted Kinship. Heals you and removes curses and elemental ailments every 8 to 9 seconds."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nBeast Fang\nArcing Quarterstaff\nItem Level: 52\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\nAdds 30 to 46 Fire Damage",
-          "advice": "Biggest two-handed damage you can find. Greater Essences of Flames, Ice or Electricity put a guaranteed flat elemental damage modifier on a magic weapon; that damage counts for the pack too."
+          "item": "Rarity: RARE\nBeast Fang\nSwift Spear\nItem Level: 52\nImplicits: 1\nGrants Skill: Spear Throw\n118% increased Physical Damage\nAdds 13 to 22 Physical Damage\nAdds 22 to 34 Fire Damage",
+          "advice": "First increased Physical Damage, then flat physical, then flat fire, cold or lightning. Do not spend your best currency here."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPack Call\nShrine Sceptre\nItem Level: 52\nImplicits: 1\nGrants Skill: Level 13 Purity of Fire\n+2 to Level of all Minion Skills\nAllies in your Presence deal 68% increased Damage\nAllies in your Presence have 12% increased Attack Speed",
+          "advice": "Minion levels first, then ally damage, then ally attack speed."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nPack Crown\nNarrow Hood\nItem Level: 52\n+104 to maximum Life\n+28% to Fire Resistance\n+2 to Level of all Minion Skills",
-          "advice": "+2 to Level of all Minion Skills rolls from item level 41. This is the best helmet modifier for the build."
+          "item": "Rarity: RARE\nPack Crown\nSkulking Mask\nItem Level: 52\nSockets: S\nRune: Body Rune\n+102 to maximum Life\n+2 to Level of all Minion Skills\n+28% to Fire Resistance",
+          "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance. A Body Rune in each socket."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nHunt Hide\nSmuggler Coat\nItem Level: 52\n+108 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nHunt Hide\nEvangelist Garb\nItem Level: 52\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+110 to maximum Life\n60% increased Evasion and Energy Shield\n+28% to Lightning Resistance",
+          "advice": "Life first, then increased Evasion and Energy Shield, then a resistance. A Body Rune in each socket."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nPack Grip\nHunting Bracers\nItem Level: 50\n+102 to maximum Life\n+27% to Fire Resistance\n+27% to Lightning Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nPack Grip\nCambric Wraps\nItem Level: 52\nSockets: S\nRune: Body Rune\n+100 to maximum Life\n+28% to Fire Resistance\n+13% to Chaos Resistance",
+          "advice": "Life first, then the resistance you miss, then chaos resistance. A Body Rune in each socket."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nTrail Step\nSleek Boots\nItem Level: 52\n25% increased Movement Speed\n+100 to maximum Life\n+28% to Cold Resistance",
-          "advice": "25% movement speed from item level 46."
+          "item": "Rarity: RARE\nTrail Step\nSilverbuckled Shoes\nItem Level: 52\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+100 to maximum Life\n+28% to Cold Resistance",
+          "advice": "Movement speed first, then life, then a resistance. A Body Rune in each socket."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 52\nImplicits: 1\n+12 to Spirit\n+100 to maximum Life\n+27% to Lightning Resistance\n+1 to Level of all Minion Skills",
-          "advice": "Start looking for a Solar Amulet with a Spirit prefix (+43 to 46 from item level 46). You need it in Act 5."
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 52\nImplicits: 1\n+12 to Spirit\n+102 to maximum Life\n+1 to Level of all Minion Skills\n+28% to Lightning Resistance",
+          "advice": "Solar Amulet for the Spirit implicit (drops from level 30). + to Level of all Minion Skills first, then life, then a resistance."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+100 to maximum Life\n+27% to Cold Resistance",
-          "advice": "Resistance ring with life."
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 52\nImplicits: 1\n+25% to Fire Resistance\n+97 to maximum Life\n+22 to Dexterity\n+28% to Cold Resistance",
+          "advice": "Life first, then resistance, then Dexterity if the companion gems need it."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+100 to maximum Life\n+27% to Fire Resistance",
-          "advice": "Resistance ring with life."
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 52\nImplicits: 1\n+25% to Lightning Resistance\n+97 to maximum Life\n+28% to Cold Resistance\n+13% to Chaos Resistance",
+          "advice": "Life first, then resistance, then chaos resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 50\nImplicits: 1\n25% increased Flask Charges gained\n+105 to maximum Life\n+28% to Cold Resistance",
-          "advice": "Life and a resistance."
+          "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 52\nImplicits: 1\n25% increased Flask Charges gained\n+107 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+          "advice": "Life first, then resistances. Wide Belt gives more flask charges."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: NORMAL\nTranscendent Life Flask\nItem Level: 50",
-          "advice": "Best life flask base. Emergency Aid makes the pack drink it."
+          "item": "Rarity: NORMAL\nTranscendent Life Flask",
+          "advice": "The best life flask your level allows. With Nurturing Guardian it heals the pack too."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: NORMAL\nTranscendent Mana Flask\nItem Level: 50",
-          "advice": "Filler."
+          "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+          "advice": "Nothing in the pack costs mana. Useful only while you throw spears or tame."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Being frozen is how a walking character dies."
         }
-      ]
+      ],
+      "gear_priorities": [
+        "+2 to Level of all Minion Skills on the helmet.",
+        "About 100 life on each armour piece.",
+        "A Body Rune in every armour socket: +60 life each.",
+        "Chaos resistance once the elements are at 75%: 26% listed."
+      ],
+      "notes": [
+        "The damage line on this page belongs to the Drudge Osseodon alone. The total is 20,220 damage per second for the three together. A normal level 53 monster has 3,102 life.",
+        "Travel points from here on are Strength: 2 life each, and with Sturdy Ally the beasts gain it too. One in Act 5 is Intelligence, for the gems. Take Kaom's Lesson as the Karui reward: 30% increased Armour, Evasion and Energy Shield is worth more here than Rakiata's deflection.",
+        "Use the tattoos and other quest rewards as you get them; the picks are listed with the stage."
+      ],
+      "config": {}
     },
     {
       "id": "act5",
       "label": "Act 5",
       "level": 60,
+      "goal": "Add Wind Dancer and let the beasts drink your flask.",
       "passives": [
-        "Staunching",
-        "Refills",
-        "Sturdy Ally",
-        "Captivating Companionship"
+        "Emergency Aid",
+        "The Wild Cat",
+        "Beastial Skin",
+        "#24269",
+        {
+          "node": 27705,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 48773,
+          "attr": "Strength"
+        }
       ],
       "ascendancy": [],
       "quest": [
         "Gemcrust Skull",
         "Mysterious Vial"
       ],
+      "passive_notes": "Emergency Aid (one point) makes companions use your life flask at Low Life. The Wild Cat adds deflection. Beastial Skin gives 100% increased Evasion from the body armour.",
       "skills": [
         {
           "granted": "Wild Protector",
@@ -489,22 +934,10 @@
           "supports": [
             "Rapid Attacks II",
             "Heavy Swing",
-            "Elemental Army"
+            "Brutality II"
           ],
-          "note": "Automatic."
-        },
-        {
-          "gem": "Companion: Quadrilla",
-          "level": 14,
-          "supports": [
-            "Rapid Attacks II",
-            "Feeding Frenzy II",
-            "Heavy Swing",
-            "Elemental Army"
-          ],
-          "note": "Automatic.",
-          "main": true,
-          "label": "Tamed beast 1"
+          "full_dps": true,
+          "note": "Automatic. No Spirit cost and no Companion slot."
         },
         {
           "gem": "Companion: Drudge Osseodon",
@@ -513,90 +946,139 @@
             "Rapid Attacks II",
             "Feeding Frenzy II",
             "Heavy Swing",
-            "Elemental Army"
+            "Brutality II"
           ],
-          "note": "Automatic.",
+          "main": true,
+          "full_dps": true,
+          "note": "Automatic. Your heavy hitter until Mighty Silverfist.",
+          "label": "Tamed beast 1"
+        },
+        {
+          "gem": "Companion: Quadrilla",
+          "level": 14,
+          "supports": [
+            "Rapid Attacks II",
+            "Heavy Swing",
+            "Minion Splash II",
+            "Loyalty"
+          ],
+          "full_dps": true,
+          "note": "Automatic. Carries Loyalty, which sends 10% of the damage you take from hits to it.",
           "label": "Tamed beast 2"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 14,
+          "supports": [],
+          "note": "Automatic buff, 38 Spirit with Trusted Kinship. Heals you and removes curses and elemental ailments every 8 to 9 seconds."
         },
         {
           "gem": "Wind Dancer",
           "level": 14,
           "supports": [],
-          "note": "Automatic. More Evasion in stages; a hit triggers Gale Force and knocks enemies back. Needs the Spirit from your amulet."
+          "note": "Automatic buff, 38 Spirit. Gains stages of Evasion; a hit on you spends them to knock enemies back."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nBeast Fang\nArcing Quarterstaff\nItem Level: 58\n125% increased Physical Damage\nAdds 17 to 30 Physical Damage\nAdds 31 to 48 Fire Damage",
-          "advice": "Keep upgrading total damage. A third damage modifier (cold or lightning) beats any suffix."
+          "item": "Rarity: RARE\nBeast Fang\nSwift Spear\nItem Level: 59\nImplicits: 1\nGrants Skill: Spear Throw\n120% increased Physical Damage\nAdds 15 to 27 Physical Damage\nAdds 23 to 35 Fire Damage",
+          "advice": "First increased Physical Damage, then flat physical, then flat fire, cold or lightning. Do not spend your best currency here."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPack Call\nShrine Sceptre\nItem Level: 59\nImplicits: 1\nGrants Skill: Level 14 Purity of Fire\n+3 to Level of all Minion Skills\nAllies in your Presence deal 70% increased Damage\n47% increased Spirit",
+          "advice": "Minion levels first, ally damage second, increased Spirit third: it pays for Wind Dancer."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nPack Crown\nDeerstalker Hood\nItem Level: 59\n+115 to maximum Life\n+29% to Fire Resistance\n+2 to Level of all Minion Skills",
-          "advice": "Life, resistance, +2 to Level of all Minion Skills."
+          "item": "Rarity: RARE\nPack Crown\nAvian Mask\nItem Level: 59\nSockets: S\nRune: Body Rune\n+112 to maximum Life\n+2 to Level of all Minion Skills\n+29% to Fire Resistance",
+          "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance. A Body Rune in each socket."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nHunt Hide\nRunner Vest\nItem Level: 59\n+118 to maximum Life\n+29% to Cold Resistance\n+29% to Lightning Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nHunt Hide\nHatungo Garb\nItem Level: 59\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+120 to maximum Life\n72% increased Evasion and Energy Shield\n+29% to Lightning Resistance",
+          "advice": "Life first, then increased Evasion and Energy Shield, then a resistance. A Body Rune in each socket."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nPack Grip\nSpiked Bracers\nItem Level: 59\n+112 to maximum Life\n+29% to Fire Resistance\n+29% to Lightning Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nPack Grip\nAdorned Wraps\nItem Level: 59\nSockets: S\nRune: Body Rune\n+110 to maximum Life\n+29% to Fire Resistance\n+17% to Chaos Resistance",
+          "advice": "Life first, then the resistance you miss, then chaos resistance. A Body Rune in each socket."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nTrail Step\nStudded Boots\nItem Level: 58\n25% increased Movement Speed\n+110 to maximum Life\n+29% to Cold Resistance",
-          "advice": "Movement speed, life, resistance."
+          "item": "Rarity: RARE\nTrail Step\nTreerunner Shoes\nItem Level: 59\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+110 to maximum Life\n+29% to Cold Resistance",
+          "advice": "Movement speed first, then life, then a resistance. A Body Rune in each socket."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+44 to Spirit\n+29% to Lightning Resistance\n+1 to Level of all Minion Skills",
-          "advice": "The Spirit prefix pays for Wind Dancer. Without it, leave Wind Dancer off: the pack does not need it."
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 59\nImplicits: 1\n+12 to Spirit\n+112 to maximum Life\n+2 to Level of all Minion Skills\n+29% to Lightning Resistance",
+          "advice": "Solar Amulet for the Spirit implicit (drops from level 30). + to Level of all Minion Skills first, then life, then a resistance."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+26% to Fire Resistance\n+112 to maximum Life\n+29% to Cold Resistance",
-          "advice": "Resistance ring with life. Lumerius and the other Act 5 bosses punish low fire and lightning resistance."
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 59\nImplicits: 1\n+25% to Fire Resistance\n+107 to maximum Life\n+26 to Dexterity\n+29% to Cold Resistance",
+          "advice": "Life first, then resistance, then Dexterity if the companion gems need it."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+26% to Lightning Resistance\n+112 to maximum Life\n+29% to Fire Resistance",
-          "advice": "Resistance ring with life."
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 59\nImplicits: 1\n+25% to Lightning Resistance\n+107 to maximum Life\n+29% to Cold Resistance\n+17% to Chaos Resistance",
+          "advice": "Life first, then resistance, then chaos resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTrail Cord\nUtility Belt\nItem Level: 58\nImplicits: 1\n20% of Flask Recovery applied Instantly\n+118 to maximum Life\n+29% to Cold Resistance\n+28% to Fire Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 59\nImplicits: 1\n25% increased Flask Charges gained\n+117 to maximum Life\n+29% to Cold Resistance\n+29% to Lightning Resistance",
+          "advice": "Life first, then resistances. Wide Belt gives more flask charges."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: NORMAL\nTranscendent Life Flask\nItem Level: 55",
-          "advice": "Best life flask base."
+          "item": "Rarity: NORMAL\nTranscendent Life Flask",
+          "advice": "The best life flask your level allows. With Nurturing Guardian it heals the pack too."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: NORMAL\nTranscendent Mana Flask\nItem Level: 55",
-          "advice": "Filler."
+          "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+          "advice": "Nothing in the pack costs mana. Useful only while you throw spears or tame."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Being frozen is how a walking character dies."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Breaks stuns."
         }
-      ]
+      ],
+      "gear_priorities": [
+        "Increased Spirit on the sceptre: Wind Dancer does not fit without it.",
+        "A body armour with both Evasion and Energy Shield.",
+        "+3 to Level of all Minion Skills on the sceptre (item level 55)."
+      ],
+      "notes": [
+        "Spirit is 259 with 4 free. If your sceptre has no Spirit modifier, leave Wind Dancer off.",
+        "The damage line on this page belongs to the Drudge Osseodon alone. The total is 26,766 damage per second for the three together. The effective hit pool is 8,349.",
+        "Chaos resistance is 34%: with three good modifiers per item, elemental resistances and life come first. When a resistance goes over 75%, trade that modifier for chaos.",
+        "If the flask is always empty, the beasts are drinking it. Fight fewer packs at once or get a better flask."
+      ],
+      "config": {}
     },
     {
       "id": "act6",
       "label": "Act 6 and first maps",
       "level": 65,
+      "goal": "Third ascendancy: The Natural Order. Go back to Jungle Ruins and tame Mighty Silverfist.",
       "passives": [
-        "The Wild Cat",
-        "Hunter's Talisman",
-        "Freedom of Movement",
-        "#3775"
+        "Staunch Deflection",
+        "#23788",
+        "#43064"
       ],
       "ascendancy": [
         "The Natural Order"
       ],
       "quest": [],
+      "passive_notes": "Staunch Deflection and the first jewel socket.",
       "skills": [
         {
           "granted": "Wild Protector",
@@ -604,10 +1086,11 @@
           "supports": [
             "Rapid Attacks II",
             "Heavy Swing",
-            "Heft",
-            "Elemental Army"
+            "Brutality II",
+            "Heft"
           ],
-          "note": "Automatic."
+          "full_dps": true,
+          "note": "Automatic. No Spirit cost and no Companion slot."
         },
         {
           "gem": "Companion: Mighty Silverfist",
@@ -616,10 +1099,11 @@
             "Rapid Attacks II",
             "Feeding Frenzy II",
             "Heavy Swing",
-            "Elemental Army"
+            "Brutality II"
           ],
-          "note": "Automatic. Tame it in Jungle Ruins (Act 3) once you have The Natural Order. Replaces the Drudge Osseodon.",
           "main": true,
+          "full_dps": true,
+          "note": "Automatic. Tame the boss of Jungle Ruins once you have The Natural Order. Replaces the Drudge Osseodon.",
           "label": "Unique beast"
         },
         {
@@ -627,105 +1111,140 @@
           "level": 15,
           "supports": [
             "Rapid Attacks II",
-            "Feeding Frenzy II",
             "Heavy Swing",
-            "Elemental Army"
+            "Minion Splash II",
+            "Loyalty"
           ],
-          "note": "Automatic.",
+          "full_dps": true,
+          "note": "Automatic. Carries Loyalty, which sends 10% of the damage you take from hits to it.",
           "label": "Tamed beast 2"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 14,
+          "supports": [],
+          "note": "Automatic buff, 38 Spirit with Trusted Kinship. Heals you and removes curses and elemental ailments every 8 to 9 seconds."
         },
         {
           "gem": "Wind Dancer",
           "level": 15,
           "supports": [],
-          "note": "Automatic."
+          "note": "Automatic buff, 38 Spirit. Gains stages of Evasion; a hit on you spends them to knock enemies back."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nBeast Fang\nGuardian Quarterstaff\nItem Level: 64\n142% increased Physical Damage\nAdds 26 to 45 Physical Damage\nAdds 57 to 88 Fire Damage",
-          "advice": "Guardian Quarterstaff (level 62) or any stronger two-hander. Item level 60 unlocks much larger flat damage tiers, so re-roll or replace the Act 4 weapon now."
+          "item": "Rarity: RARE\nBeast Fang\nMassive Spear\nItem Level: 65\nImplicits: 1\nGrants Skill: Spear Throw\n142% increased Physical Damage\nAdds 18 to 34 Physical Damage\nAdds 40 to 62 Fire Damage",
+          "advice": "First increased Physical Damage, then flat physical, then flat fire, cold or lightning. Do not spend your best currency here."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPack Call\nShrine Sceptre\nItem Level: 65\nImplicits: 1\nGrants Skill: Level 15 Purity of Fire\n+3 to Level of all Minion Skills\nAllies in your Presence deal 80% increased Damage\n52% increased Spirit",
+          "advice": "Minion levels first, ally damage second, increased Spirit third. Give up ally attack speed for it."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nPack Crown\nWoven Cap\nItem Level: 64\n+140 to maximum Life\n+33% to Fire Resistance\n+2 to Level of all Minion Skills",
-          "advice": "Life, resistance, +2 to Level of all Minion Skills."
+          "item": "Rarity: RARE\nPack Crown\nBrigand Mask\nItem Level: 65\nSockets: S\nRune: Greater Body Rune\n+135 to maximum Life\n+2 to Level of all Minion Skills\n+32% to Fire Resistance",
+          "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance. Greater Body Rune in the socket."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nHunt Hide\nLizardscale Coat\nItem Level: 64\n+150 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
-          "advice": "Life and two resistances at the item level 60 tier (31–35%)."
+          "item": "Rarity: RARE\nHunt Hide\nHatungo Garb\nItem Level: 65\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Body Rune\n+143 to maximum Life\n84% increased Evasion and Energy Shield\n+32% to Lightning Resistance",
+          "advice": "Life first, then increased Evasion and Energy Shield, then a resistance. Greater Body Rune in the socket."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nPack Grip\nStalking Bracers\nItem Level: 65\n+142 to maximum Life\n+33% to Fire Resistance\n+33% to Lightning Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nPack Grip\nWar Wraps\nItem Level: 65\nSockets: S\nRune: Greater Adept Rune\n+135 to maximum Life\n+32% to Fire Resistance\n+17% to Chaos Resistance",
+          "advice": "Life, a resistance and chaos resistance. The Greater Adept Rune (+12 to Dexterity) covers Mighty Silverfist's gem."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nTrail Step\nEmbroidered Boots\nItem Level: 65\n30% increased Movement Speed\n+140 to maximum Life\n+33% to Cold Resistance",
-          "advice": "30% movement speed from item level 65."
+          "item": "Rarity: RARE\nTrail Step\nWanderer Shoes\nItem Level: 65\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+135 to maximum Life\n+32% to Cold Resistance",
+          "advice": "Movement speed first, then life, then a resistance. Greater Body Rune in the socket."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 62\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+33% to Lightning Resistance\n+2 to Level of all Minion Skills",
-          "advice": "Spirit prefix (+47 to 50 from item level 54) and +2 to Level of all Minion Skills."
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 65\nImplicits: 1\n+12 to Spirit\n+135 to maximum Life\n+2 to Level of all Minion Skills\n+32% to Lightning Resistance",
+          "advice": "Solar Amulet for the Spirit implicit (drops from level 30). + to Level of all Minion Skills first, then life, then a resistance."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 62\nImplicits: 1\n+26% to Fire Resistance\n+125 to maximum Life\n+33% to Cold Resistance\n+13% to all Elemental Resistances",
-          "advice": "Two resistance modifiers and life. Use Greater resistance Essences to fill a missing element."
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 65\nImplicits: 1\n+25% to Fire Resistance\n+118 to maximum Life\n+26 to Dexterity\n+32% to Cold Resistance",
+          "advice": "Life first, then resistance, then Dexterity if the companion gems need it."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 62\nImplicits: 1\n+26% to Lightning Resistance\n+125 to maximum Life\n+33% to Fire Resistance\n+13% to all Elemental Resistances",
-          "advice": "Two resistance modifiers and life."
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 65\nImplicits: 1\n+25% to Lightning Resistance\n+118 to maximum Life\n+32% to Cold Resistance\n+17% to Chaos Resistance",
+          "advice": "Life first, then resistance, then chaos resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTrail Cord\nFine Belt\nItem Level: 64\nImplicits: 1\nFlasks gain 0.29 charges per Second\n+150 to maximum Life\n+33% to Cold Resistance\n+32% to Fire Resistance",
-          "advice": "Fine Belt (level 62): flasks refill on their own, which keeps Emergency Aid supplied on bosses."
+          "item": "Rarity: RARE\nTrail Cord\nFine Belt\nItem Level: 65\nImplicits: 1\nFlasks gain 0.29 charges per Second\n+140 to maximum Life\n+32% to Cold Resistance\n+32% to Lightning Resistance",
+          "advice": "Life and resistances. Fine Belt refills flasks on its own, which matters when beasts share them."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: NORMAL\nUltimate Life Flask\nItem Level: 60",
-          "advice": "Ultimate Life Flask from level 60. Look for increased charges or recovery on a magic one."
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "The best life flask your level allows. With Nurturing Guardian it heals the pack too."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: NORMAL\nUltimate Mana Flask\nItem Level: 60",
-          "advice": "Filler."
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "Nothing in the pack costs mana. Useful only while you throw spears or tame."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: NORMAL\nThawing Charm\nItem Level: 30",
-          "advice": "Freeze is what kills a character that only walks."
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Being frozen is how a walking character dies."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 30",
+          "item": "Rarity: NORMAL\nStone Charm",
           "advice": "Breaks stuns."
+        },
+        {
+          "slot": "Jewel 23788",
+          "item": "Rarity: RARE\nPack Heart\nEmerald\nItem Level: 60\nCompanions deal 14% increased Damage\nCompanions have 14% increased maximum Life",
+          "advice": "Companion damage and companion life are the two modifiers to look for."
         }
-      ]
+      ],
+      "gear_priorities": [
+        "Elemental resistances at 75% after the last campaign penalty: done with the listed gear.",
+        "Minion levels: +3 sceptre, +2 helmet, +2 amulet.",
+        "30% movement speed on boots.",
+        "Greater Body Runes, and chaos resistance wherever an element is over 75%.",
+        "An Emerald with companion damage and life."
+      ],
+      "notes": [
+        "The tame itself: switch the pack off, wear Mighty Silverfist down with Lightning Spear, cast Tame Beast near the end, kill it inside the wisps. Keep a spear gem for this one fight.",
+        "It may take several tries. Until then the Drudge Osseodon stays; nothing else changes.",
+        "The damage line on this page belongs to Mighty Silverfist alone. The total is 45,541 damage per second for the three together. A normal level 65 monster has 6,555 life.",
+        "Effective hit pool 9,644; the largest physical hit you survive is 3,536. Chaos resistance is still 34%.",
+        "Start keeping every Idol you find."
+      ],
+      "config": {}
     },
     {
       "id": "maps-early",
       "label": "Maps, tiers 1–10",
       "level": 78,
+      "goal": "Add Ghost Dance. Take Idolatry once you own three Idols, not before.",
       "passives": [
-        "#23788",
-        "Lifelong Friend",
+        "Long Distance Relationship",
         "#28475",
         "Easy Going",
-        "Catlike Agility",
-        "#38966",
-        "#30210"
+        "Enduring Deflection",
+        {
+          "node": 30657,
+          "attr": "Strength"
+        }
       ],
       "ascendancy": [
         "Idolatry"
       ],
       "quest": [],
+      "passive_notes": "Lifelong Friend on the way to the second jewel socket, Easy Going (25% Reservation Efficiency for companions), Long Distance Relationship for a larger Presence, and Enduring Deflection.",
       "skills": [
         {
           "granted": "Wild Protector",
@@ -733,10 +1252,11 @@
           "supports": [
             "Rapid Attacks II",
             "Heavy Swing",
-            "Heft",
-            "Elemental Army"
+            "Brutality II",
+            "Heft"
           ],
-          "note": "Automatic."
+          "full_dps": true,
+          "note": "Automatic. No Spirit cost and no Companion slot."
         },
         {
           "gem": "Companion: Mighty Silverfist",
@@ -745,10 +1265,11 @@
             "Rapid Attacks II",
             "Feeding Frenzy II",
             "Heavy Swing",
-            "Elemental Army"
+            "Brutality II"
           ],
-          "note": "Automatic.",
           "main": true,
+          "full_dps": true,
+          "note": "Automatic. About half of the pack's damage.",
           "label": "Unique beast"
         },
         {
@@ -757,105 +1278,154 @@
           "supports": [
             "Rapid Attacks II",
             "Heavy Swing",
-            "Heft",
-            "Elemental Army"
+            "Minion Splash II",
+            "Loyalty"
           ],
-          "note": "Automatic.",
+          "full_dps": true,
+          "note": "Automatic. Carries Loyalty, which sends 10% of the damage you take from hits to it.",
           "label": "Tamed beast 2"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 17,
+          "supports": [],
+          "note": "Automatic buff, 38 Spirit with Trusted Kinship. Heals you and removes curses and elemental ailments every 8 to 9 seconds."
         },
         {
           "gem": "Wind Dancer",
           "level": 18,
           "supports": [],
-          "note": "Automatic."
+          "note": "Automatic buff, 38 Spirit. Gains stages of Evasion; a hit on you spends them to knock enemies back."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 12,
+          "supports": [],
+          "note": "Automatic buff, 30 Spirit before Trusted Kinship. When you are hit a shroud is used up to restore Energy Shield. Gem level 12 keeps the Intelligence need low."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nBeast Fang\nSkullcrusher Quarterstaff\nItem Level: 76\n148% increased Physical Damage\nAdds 30 to 52 Physical Damage\nAdds 76 to 118 Fire Damage\nAdds 62 to 96 Cold Damage",
-          "advice": "Four damage modifiers. Craft it: a white or magic high-level quarterstaff, a Greater Essence for flat elemental damage, Regal, then Exalted Orbs. Forgemark the modifiers that are not damage before you reforge."
+          "item": "Rarity: RARE\nBeast Fang\nMassive Spear\nItem Level: 76\nImplicits: 1\nGrants Skill: Spear Throw\n146% increased Physical Damage\nAdds 24 to 42 Physical Damage\nAdds 52 to 84 Fire Damage",
+          "advice": "First increased Physical Damage, then flat physical, then flat fire, cold or lightning. Do not spend your best currency here. Leave the socket empty until you have a spare Idol."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPack Call\nShrine Sceptre\nItem Level: 76\nSockets: S\nRune: Primate Idol\nImplicits: 1\nGrants Skill: Level 18 Purity of Fire\n+3 to Level of all Minion Skills\nAllies in your Presence deal 84% increased Damage\n42% increased Spirit\nAllies in your Presence have 15% increased Attack Speed",
+          "advice": "The most important item. Aim for minion levels, then ally damage, then Spirit, then ally attack speed. Primate Idol in the socket."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nPack Crown\nTrapper Hood\nItem Level: 76\n+150 to maximum Life\n+36% to Fire Resistance\n+34% to Cold Resistance\n+2 to Level of all Minion Skills",
-          "advice": "Life, two resistances, +2 to Level of all Minion Skills."
+          "item": "Rarity: RARE\nPack Crown\nSoaring Mask\nItem Level: 76\nSockets: S\nRune: Primate Idol\n+145 to maximum Life\n84% increased Evasion and Energy Shield\n+2 to Level of all Minion Skills\n+33% to Cold Resistance",
+          "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance. Defences come last. Primate Idol in the socket."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nHunt Hide\nAdorned Coat\nItem Level: 76\nImplicits: 1\nYou are Immune to Bleeding\n+175 to maximum Life\n+50 to Spirit\n+36% to Cold Resistance\n+36% to Lightning Resistance",
-          "advice": "A Spirit prefix on the body armour (+51 to 53 from item level 60) frees the amulet for life. Adorned Coat is immune to bleeding."
+          "item": "Rarity: RARE\nHunt Hide\nAssassin Garb\nItem Level: 76\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Glacial Rune\n+175 to maximum Life\n84% increased Evasion and Energy Shield\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+          "advice": "Life first, then increased Evasion and Energy Shield, then two resistances. A Greater Body Rune and a Greater Glacial Rune in the sockets."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nPack Grip\nBarbed Bracers\nItem Level: 76\n+145 to maximum Life\n+36% to Fire Resistance\n+36% to Lightning Resistance\n+26 to Dexterity",
-          "advice": "Life, two resistances, Dexterity for the level 18–20 companion gems."
+          "item": "Rarity: RARE\nPack Grip\nVaal Wraps\nItem Level: 76\nSockets: S\nRune: Cat Idol\n+140 to maximum Life\n84% increased Evasion and Energy Shield\n+33% to Fire Resistance\n+18% to Chaos Resistance",
+          "advice": "Life first, then the resistance you miss, then chaos resistance. Cat Idol in the socket."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nTrail Step\nCavalry Boots\nItem Level: 76\n30% increased Movement Speed\n+145 to maximum Life\n+36% to Cold Resistance\n+34% to Lightning Resistance",
-          "advice": "30% movement speed, life, two resistances."
+          "item": "Rarity: RARE\nTrail Step\nQuickslip Shoes\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+140 to maximum Life\n+33% to Fire Resistance\n+18% to Chaos Resistance",
+          "advice": "Movement speed first, then life, then a resistance, then chaos resistance. Greater Body Rune in the socket."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+140 to maximum Life\n+34% to Fire Resistance\n+2 to Level of all Minion Skills",
-          "advice": "Spirit, life, +2 to Level of all Minion Skills (+3 exists from item level 75)."
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+12 to Spirit\n+135 to maximum Life\n+2 to Level of all Minion Skills\n+20 to all Attributes\n+33% to Lightning Resistance",
+          "advice": "Solar Amulet for the Spirit implicit (drops from level 30). + to Level of all Minion Skills first, then life, all attributes and a resistance."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nPrismatic Ring\nItem Level: 75\nImplicits: 1\n+8% to all Elemental Resistances\n+125 to maximum Life\n+36% to Fire Resistance\n+18% to Chaos Resistance\n+26 to Intelligence",
-          "advice": "Prismatic Ring. Start adding chaos resistance; Intelligence covers the blue supports."
+          "item": "Rarity: RARE\nEmber Loop\nPrismatic Ring\nItem Level: 76\nImplicits: 1\n+9% to all Elemental Resistances\n+118 to maximum Life\n+27 to Dexterity\n+33% to Fire Resistance\n+18% to Chaos Resistance",
+          "advice": "Life first, then resistance, then chaos resistance and Dexterity for the companion gems."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 75\nImplicits: 1\n+8% to all Elemental Resistances\n+125 to maximum Life\n+36% to Lightning Resistance\n+18% to Chaos Resistance\n+26 to Strength",
-          "advice": "Prismatic Ring. Strength covers the red supports."
+          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 76\nImplicits: 1\n+9% to all Elemental Resistances\n+118 to maximum Life\n+27 to Dexterity\n+33% to Lightning Resistance\n+18% to Chaos Resistance",
+          "advice": "Life first, then resistance, then chaos resistance and Dexterity for the companion gems."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTrail Cord\nFine Belt\nItem Level: 76\nImplicits: 1\nFlasks gain 0.29 charges per Second\n+165 to maximum Life\nFlasks gain 0.42 charges per Second\n+36% to Cold Resistance\n+34% to Fire Resistance",
-          "advice": "Fine Belt with a second flask-charge modifier. With Staunching and Refills your life flask gains over 1.2 charges a second."
+          "item": "Rarity: RARE\nTrail Cord\nFine Belt\nItem Level: 76\nImplicits: 1\nFlasks gain 0.29 charges per Second\n+160 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance\n+18% to Chaos Resistance",
+          "advice": "Life and resistances. Fine Belt refills flasks on its own, which matters when beasts share them."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: NORMAL\nUltimate Life Flask\nItem Level: 70",
-          "advice": "Magic Ultimate Life Flask with more recovery or charges."
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "The best life flask your level allows. With Nurturing Guardian it heals the pack too."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: NORMAL\nUltimate Mana Flask\nItem Level: 70",
-          "advice": "Filler."
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "Nothing in the pack costs mana. Useful only while you throw spears or tame."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: NORMAL\nThawing Charm\nItem Level: 60",
-          "advice": "Automatic freeze removal."
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Being frozen is how a walking character dies."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 60",
-          "advice": "Automatic stun removal."
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Breaks stuns."
         },
         {
           "slot": "Charm 3",
-          "item": "Rarity: NORMAL\nStaunching Charm\nItem Level: 60",
-          "advice": "Swap for an Antidote or Dousing Charm by map modifier."
+          "item": "Rarity: NORMAL\nAntidote Charm",
+          "advice": "Removes poison, the damage your Evasion does not stop."
+        },
+        {
+          "slot": "Jewel 23788",
+          "item": "Rarity: RARE\nPack Heart\nEmerald\nItem Level: 70\nCompanions deal 15% increased Damage\nCompanions have 15% increased maximum Life",
+          "advice": "Companion damage and companion life are the two modifiers to look for."
+        },
+        {
+          "slot": "Jewel 28475",
+          "item": "Rarity: RARE\nPack Eye\nEmerald\nItem Level: 70\nCompanions deal 15% increased Damage\nCompanions have 15% increased maximum Life",
+          "advice": "Companion damage and companion life are the two modifiers to look for."
         }
-      ]
+      ],
+      "gear_priorities": [
+        "Sceptre with minion levels, ally damage and Spirit.",
+        "Life on every piece, and 75% to all four resistances: done with the listed gear.",
+        "Three basic Idols: Primate, Primate, Cat.",
+        "Strength 98 and Dexterity 137 for the gems."
+      ],
+      "notes": [
+        "Fourth ascendancy: the +10 Spirit node first. If you do not have three Idols, put the last point into 2% increased Movement Speed and refund it for gold later.",
+        "The damage line on this page belongs to Mighty Silverfist alone. The total is 99,037 damage per second for the three together with three Idols, and 80,738 with none, no Idolatry and Life Runes instead.",
+        "Spirit is 264 with 19 free. Without Idols it is 264 with 4 free, so every buff still fits.",
+        "Effective hit pool 15,534; the largest physical hit you survive is 4,063.",
+        "The Quadrilla's basic hit of 20,104 is more than the 14,887 life of a normal level 74 monster (tier 10).",
+        "With Idolatry each Rune costs 4% to all elemental resistances. The listed gear has three Runes and still reaches 75%."
+      ],
+      "config": {}
     },
     {
       "id": "maps-late",
       "label": "Maps, tier 15",
       "level": 90,
+      "goal": "Tier 15 with a fifth support on each beast, and Idols in the remaining sockets.",
       "passives": [
-        "Wary Dodging",
-        "Spring Well",
-        "Primal Protection",
-        "Combat Alchemy",
-        "Shedding Skin"
+        "Hunter's Talisman",
+        "Freedom of Movement",
+        "Trained Deflection",
+        "#46386",
+        "Bond of the Viper",
+        {
+          "node": 38463,
+          "attr": "Strength"
+        }
       ],
       "ascendancy": [],
       "quest": [],
+      "passive_notes": "Trained Deflection prevents 6% more damage from deflected hits. Hunter's Talisman is a charm slot. Bond of the Viper adds chaos damage and poison to companions. All 113 points are used.",
       "skills": [
         {
           "granted": "Wild Protector",
@@ -863,11 +1433,12 @@
           "supports": [
             "Rapid Attacks II",
             "Heavy Swing",
+            "Brutality II",
             "Heft",
-            "Minion Mastery",
-            "Elemental Army"
+            "Minion Mastery"
           ],
-          "note": "Automatic."
+          "full_dps": true,
+          "note": "Automatic. No Spirit cost and no Companion slot."
         },
         {
           "gem": "Companion: Mighty Silverfist",
@@ -876,11 +1447,12 @@
             "Rapid Attacks II",
             "Feeding Frenzy II",
             "Heavy Swing",
-            "Minion Mastery",
-            "Elemental Army"
+            "Brutality II",
+            "Minion Mastery"
           ],
-          "note": "Automatic.",
           "main": true,
+          "full_dps": true,
+          "note": "Automatic. About half of the pack's damage.",
           "label": "Unique beast"
         },
         {
@@ -889,97 +1461,137 @@
           "supports": [
             "Rapid Attacks II",
             "Heavy Swing",
-            "Heft",
-            "Minion Mastery",
-            "Elemental Army"
+            "Minion Splash II",
+            "Loyalty",
+            "Minion Mastery"
           ],
-          "note": "Automatic.",
+          "full_dps": true,
+          "note": "Automatic. Carries Loyalty, which sends 10% of the damage you take from hits to it.",
           "label": "Tamed beast 2"
+        },
+        {
+          "gem": "Time of Need",
+          "level": 17,
+          "supports": [],
+          "note": "Automatic buff, 38 Spirit with Trusted Kinship. Heals you and removes curses and elemental ailments every 8 to 9 seconds."
         },
         {
           "gem": "Wind Dancer",
           "level": 20,
           "supports": [],
-          "note": "Automatic."
+          "note": "Automatic buff, 38 Spirit. Gains stages of Evasion; a hit on you spends them to knock enemies back."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 12,
+          "supports": [],
+          "note": "Automatic buff, 30 Spirit before Trusted Kinship. When you are hit a shroud is used up to restore Energy Shield. Gem level 12 keeps the Intelligence need low."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nBeast Fang\nDreaming Quarterstaff\nItem Level: 80\n152% increased Physical Damage\nAdds 35 to 60 Physical Damage\nAdds 80 to 122 Fire Damage\nAdds 64 to 98 Cold Damage\n+28 to Dexterity",
-          "advice": "Dreaming Quarterstaff (level 78) has the highest base damage of the Dexterity two-handers. Aim for physical %, flat physical and two flat elemental prefixes... three prefixes fit, so keep the three biggest. This is the item to spend your best currency on."
+          "item": "Rarity: RARE\nBeast Fang\nGrand Spear\nItem Level: 81\nSockets: S\nRune: Idol of Thruldana\nImplicits: 2\nGrants Skill: Spear Throw\n25% increased Melee Strike Range with this weapon\n158% increased Physical Damage\nAdds 29 to 50 Physical Damage\nAdds 70 to 112 Fire Damage",
+          "advice": "First increased Physical Damage, then flat physical, then flat fire, cold or lightning. Do not spend your best currency here. Idol of Thruldana in the socket."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPack Call\nShrine Sceptre\nItem Level: 81\nSockets: S\nRune: Primate Idol\nImplicits: 1\nGrants Skill: Level 20 Purity of Fire\n+3 to Level of all Minion Skills\nAllies in your Presence deal 96% increased Damage\n42% increased Spirit\nAllies in your Presence have 15% increased Attack Speed\nAllies in your Presence have +16% to all Elemental Resistances",
+          "advice": "One of three pieces worth five good modifiers. Same order as before, then ally resistances. +4 to Level of all Minion Skills rolls from item level 78. Primate Idol in the socket."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nPack Crown\nTrapper Hood\nItem Level: 80\n+160 to maximum Life\n+38% to Fire Resistance\n+37% to Cold Resistance\n+2 to Level of all Minion Skills\n+27 to Intelligence",
-          "advice": "Life, two resistances, +2 to Level of all Minion Skills, Intelligence."
+          "item": "Rarity: RARE\nPack Crown\nGrinning Mask\nItem Level: 81\nSockets: S\nRune: Primate Idol\n+155 to maximum Life\n90% increased Evasion and Energy Shield\n+2 to Level of all Minion Skills\n+34% to Cold Resistance",
+          "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance. Defences come last. Primate Idol in the socket."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nHunt Hide\nCorsair Coat\nItem Level: 81\nImplicits: 1\n5% increased Movement Speed\n+200 to maximum Life\n+52 to Spirit\n38% increased Evasion Rating\n+38% to Cold Resistance\n+38% to Lightning Resistance",
-          "advice": "Corsair Coat (level 80) for the movement speed implicit. Life, Spirit, two resistances."
+          "item": "Rarity: RARE\nHunt Hide\nAssassin Garb\nItem Level: 81\nSockets: S S\nRune: Hawk Idol\nRune: Idol of Maxarius\n+185 to maximum Life\n90% increased Evasion and Energy Shield\n+34% to Cold Resistance\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "The second piece worth five good modifiers: life, defences, two resistances, chaos resistance. Hawk Idol and Idol of Maxarius in the sockets."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nPack Grip\nBarbed Bracers\nItem Level: 80\n+148 to maximum Life\n+38% to Fire Resistance\n+38% to Lightning Resistance\n+29 to Dexterity\n+20% to Chaos Resistance",
-          "advice": "Life, resistances, Dexterity."
+          "item": "Rarity: RARE\nPack Grip\nSecured Wraps\nItem Level: 81\nSockets: S\nRune: Cat Idol\n+150 to maximum Life\n90% increased Evasion and Energy Shield\n+34% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Life first, then the resistance you miss, then chaos resistance. Cat Idol in the socket."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nTrail Step\nDrakeskin Boots\nItem Level: 81\n30% increased Movement Speed\n+148 to maximum Life\n+38% to Cold Resistance\n+37% to Lightning Resistance\n+20% to Chaos Resistance",
-          "advice": "30% movement speed (35% exists at item level 82), life, resistances."
+          "item": "Rarity: RARE\nTrail Step\nDaggerfoot Shoes\nItem Level: 81\nSockets: S\nRune: Idol of Grold\n30% increased Movement Speed\n+150 to maximum Life\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Movement speed first, then life, then a resistance, then chaos resistance. Idol of Grold in the socket."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 80\nImplicits: 1\n+13 to Spirit\n+48 to Spirit\n+145 to maximum Life\n+37% to Fire Resistance\n+3 to Level of all Minion Skills\n+17 to all Attributes",
-          "advice": "+3 to Level of all Minion Skills rolls on amulets from item level 75. Best single upgrade after the weapon."
+          "item": "Rarity: RARE\nPack Charm\nSolar Amulet\nItem Level: 81\nImplicits: 1\n+12 to Spirit\n+145 to maximum Life\n+3 to Level of all Minion Skills\n+22 to all Attributes\n+34% to Lightning Resistance",
+          "advice": "Solar Amulet for the Spirit implicit (drops from level 30). + to Level of all Minion Skills first, then life, all attributes and a resistance. +3 rolls from item level 75. The third piece worth five good modifiers."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nPrismatic Ring\nItem Level: 80\nImplicits: 1\n+9% to all Elemental Resistances\n+130 to maximum Life\n+38% to Fire Resistance\n+21% to Chaos Resistance\n+28 to Intelligence",
-          "advice": "Life, resistances, Intelligence."
+          "item": "Rarity: RARE\nEmber Loop\nPrismatic Ring\nItem Level: 81\nImplicits: 1\n+9% to all Elemental Resistances\n+118 to maximum Life\n+29 to Dexterity\n+34% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Life first, then resistance, then chaos resistance and Dexterity for the companion gems."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 80\nImplicits: 1\n+9% to all Elemental Resistances\n+130 to maximum Life\n+38% to Lightning Resistance\n+21% to Chaos Resistance\n+28 to Strength",
-          "advice": "Life, resistances, Strength."
+          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 81\nImplicits: 1\n+9% to all Elemental Resistances\n+118 to maximum Life\n+29 to Dexterity\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "Life first, then resistance, then chaos resistance and Dexterity for the companion gems."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTrail Cord\nFine Belt\nItem Level: 80\nImplicits: 1\nFlasks gain 0.3 charges per Second\n+170 to maximum Life\nFlasks gain 0.5 charges per Second\n+38% to Cold Resistance\n+37% to Fire Resistance\n+21% to Chaos Resistance",
-          "advice": "Fine Belt with flask charges per second, life and resistances."
+          "item": "Rarity: RARE\nTrail Cord\nFine Belt\nItem Level: 81\nImplicits: 1\nFlasks gain 0.29 charges per Second\n+170 to maximum Life\n+34% to Fire Resistance\n+34% to Cold Resistance",
+          "advice": "Life and resistances. Fine Belt refills flasks on its own, which matters when beasts share them."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: NORMAL\nUltimate Life Flask\nItem Level: 80",
-          "advice": "Magic Ultimate Life Flask. Recovery amount matters more than speed: one use has to refill a companion."
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "The best life flask your level allows. With Nurturing Guardian it heals the pack too."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: NORMAL\nUltimate Mana Flask\nItem Level: 80",
-          "advice": "Filler."
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "Nothing in the pack costs mana. Useful only while you throw spears or tame."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: NORMAL\nThawing Charm\nItem Level: 80",
-          "advice": "Automatic freeze removal."
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Being frozen is how a walking character dies."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: NORMAL\nStone Charm\nItem Level: 80",
-          "advice": "Automatic stun removal."
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Breaks stuns."
         },
         {
           "slot": "Charm 3",
-          "item": "Rarity: NORMAL\nStaunching Charm\nItem Level: 80",
-          "advice": "Not needed with an Adorned Coat; use Antidote or Dousing instead."
+          "item": "Rarity: NORMAL\nAntidote Charm",
+          "advice": "Removes poison, the damage your Evasion does not stop."
         },
         {
-          "slot": "Charm 4",
-          "item": "Rarity: NORMAL\nSilver Charm\nItem Level: 80",
-          "advice": "Removes slows. You have the slots from Hunter's Talisman and the Kabala Clan Relic."
+          "slot": "Jewel 23788",
+          "item": "Rarity: RARE\nPack Heart\nEmerald\nItem Level: 70\nCompanions deal 15% increased Damage\nCompanions have 15% increased maximum Life",
+          "advice": "Companion damage and companion life are the two modifiers to look for."
+        },
+        {
+          "slot": "Jewel 28475",
+          "item": "Rarity: RARE\nPack Eye\nEmerald\nItem Level: 70\nCompanions deal 15% increased Damage\nCompanions have 15% increased maximum Life",
+          "advice": "Companion damage and companion life are the two modifiers to look for."
         }
-      ]
+      ],
+      "gear_priorities": [
+        "+3 or +4 sceptre and +3 amulet.",
+        "Life and Energy Shield before more Evasion: one big hit is what kills you.",
+        "Strength 98, Dexterity 157 and Intelligence 67 for the gems.",
+        "All four resistances at 75%: done with the listed gear.",
+        "Better specimens of both beasts."
+      ],
+      "notes": [
+        "The damage line on this page belongs to Mighty Silverfist alone. The total is 191,495 damage per second for the three together against Path of Building's default boss: 74,277 from the bear, 25,658 from the Quadrilla and the rest from Mighty Silverfist.",
+        "That assumes seven Idols. With none, no Idolatry and Life Runes instead, the total is 144,285, life rises to 3,056 and the largest physical hit survived to 4,679. That is a fair trade if you die often.",
+        "Only the sceptre, body armour and amulet are listed with five good modifiers.",
+        "Mighty Silverfist also has a Pillar Slam. Path of Building shows it far above its basic attack; it is not in the total.",
+        "Effective hit pool 17,847. The largest single physical hit you survive is 4,198, so still step out of slams.",
+        "Spirit is 264 with 33 free: room for a worse sceptre roll.",
+        "Time of Need stays at gem level 17: level 20 needs 122 Strength."
+      ],
+      "config": {}
     }
   ]
 }
