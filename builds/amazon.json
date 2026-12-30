@@ -1,0 +1,1457 @@
+{
+  "slug": "amazon",
+  "name": "Weak Point Javelin",
+  "class": "Huntress",
+  "ascendancy": "Amazon",
+  "default_attribute": "Dexterity",
+  "config": {
+    "enemyDistance": 40
+  },
+  "stages": [
+    {
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "passives": [
+        56651,
+        38143,
+        43746,
+        16460,
+        "Primal Instinct",
+        24825,
+        29479,
+        50469,
+        32701,
+        26598,
+        14658,
+        12253,
+        41017,
+        45012,
+        64462,
+        "Honed Blade",
+        21746,
+        46782
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "skills": [
+        {
+          "granted": "Spear Throw",
+          "level": 5,
+          "supports": [
+            "Cold Attunement",
+            "Chain I"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Cold Attunement adds a quarter of your damage as cold, the best early gain. Chain I sends the spear to a second enemy."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 5,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: MAGIC\nHunting Spear\nItem Level: 14\nImplicits: 2\nGrants Skill: Spear Throw\n20% chance to Maim on Hit\n55% increased Physical Damage\n6% increased Attack Speed",
+          "advice": "Hunting Spear (level 10). Increased Physical Damage first. Its chance to Maim slows what you hit."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: MAGIC\nPelage Targe\nItem Level: 12\nImplicits: 1\nGrants Skill: Parry\n+24 to maximum Life\n+8% to Cold Resistance",
+          "advice": "Life and cold resistance. A targe: 25% block. Leave Parry unused."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: MAGIC\nPathfinder Coat\nItem Level: 12\n+25 to maximum Life\n+8% to Fire Resistance",
+          "advice": "Life and fire resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nFelt Cap\nItem Level: 11\n+24 to maximum Life\n+8% to Lightning Resistance",
+          "advice": "Life and lightning resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: MAGIC\nFirm Bracers\nItem Level: 12\nAdds 2 to 5 Physical Damage to Attacks\n6% increased Attack Speed",
+          "advice": "Added Physical Damage and attack speed."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: MAGIC\nLaced Boots\nItem Level: 12\n10% increased Movement Speed\n+8% to Fire Resistance",
+          "advice": "Movement speed and fire resistance."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 2 to 5 Physical Damage to Attacks\n+8% to Lightning Resistance",
+          "advice": "Added Physical Damage and lightning resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 2 to 5 Physical Damage to Attacks\n+8% to Cold Resistance",
+          "advice": "Added Physical Damage and cold resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nAmber Amulet\nItem Level: 9\nImplicits: 1\n+13 to Strength\n+22 to maximum Life\n+1 to Level of all Projectile Skills",
+          "advice": "Life and Level of all Projectile Skills. The skill levels raise Spear Throw."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 8\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+22 to maximum Life",
+          "advice": "Life."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGreater Life Flask",
+          "advice": "Your one recovery button."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGreater Mana Flask",
+          "advice": "Hardly used: nothing on the main key costs mana."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Used by itself when you are frozen."
+        }
+      ],
+      "goal": "Hold one key, take Primal Instinct and walk to Honed Blade.",
+      "passive_notes": "Primal Instinct gives attack speed. Honed Blade gives 50% increased damage against rares and bosses.",
+      "gear_priorities": [
+        "Hunting Spear (level 10).",
+        "Physical damage on rings and gloves.",
+        "Life."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "Printed: 50 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 161.",
+        "Hit chance: 74% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 104 mana stays full with or without a target.",
+        "Defence: 373 life, 256 Evasion, 25% block, 0% chaos resistance, 569 effective hit pool. Largest physical hit survived: 375.",
+        "Wind Dancer can be used from level 10.",
+        "You have no chaos resistance yet. Dodge poison and chaos ground instead of standing in it."
+      ]
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "passives": [
+        53698,
+        "Blinding Strike",
+        7294,
+        39307,
+        37026,
+        "Material Solidification",
+        {
+          "node": 43691,
+          "attr": "Strength"
+        },
+        {
+          "node": 24647,
+          "attr": "Strength"
+        },
+        56045,
+        38676,
+        27910,
+        53938,
+        "Concussive Attack",
+        14262,
+        15671,
+        48773,
+        27705,
+        2582,
+        48116,
+        {
+          "node": 34015,
+          "attr": "Strength"
+        }
+      ],
+      "ascendancy": [
+        "Critical Strike"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "skills": [
+        {
+          "granted": "Spear Throw",
+          "level": 8,
+          "supports": [
+            "Brutality II",
+            "Pin"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Brutality II adds 30% of the damage as physical. Pin replaces Chain I: a pinned enemy cannot move, and the pin feeds Combat Frenzy."
+        },
+        {
+          "gem": "Combat Frenzy",
+          "level": 8,
+          "supports": [
+            "Charge Profusion I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion I gives a 30% chance for a second one."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Point\nWar Spear\nItem Level: 29\nSockets: S\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n75% increased Physical Damage\n+105 to Accuracy Rating\n12% increased Attack Speed",
+          "advice": "War Spear (level 21). Accuracy raises your hit chance here."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Ward\nCrescent Targe\nItem Level: 29\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Parry\n+48 to maximum Life\n+18% to Fire Resistance\n+18% to Cold Resistance",
+          "advice": "Life and fire and cold resistance. A targe: 25% block. Leave Parry unused."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Hide\nStudded Vest\nItem Level: 29\nSockets: S\nRune: Body Rune\n+50 to maximum Life\n+18% to Fire Resistance\n+18% to Lightning Resistance",
+          "advice": "Life and fire and lightning resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crown\nSwathed Cap\nItem Level: 29\nSockets: S\nRune: Body Rune\n+48 to maximum Life\n+18% to Fire Resistance\n+18% to Cold Resistance",
+          "advice": "Life and fire and cold resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nSectioned Bracers\nItem Level: 29\nSockets: S\nRune: Body Rune\n+48 to maximum Life\nAdds 3 to 6 Physical Damage to Attacks\n9% increased Attack Speed",
+          "advice": "Life, added Physical Damage and attack speed."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Stride\nEmbossed Boots\nItem Level: 29\nSockets: S\nRune: Body Rune\n15% increased Movement Speed\n+48 to maximum Life\n+18% to Lightning Resistance",
+          "advice": "Movement speed, life and lightning resistance."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 29\nImplicits: 1\n+25% to Lightning Resistance\n+48 to maximum Life\nAdds 3 to 6 Physical Damage to Attacks\n+18% to Cold Resistance",
+          "advice": "Life, added Physical Damage and cold resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDusk Band\nRuby Ring\nItem Level: 29\nImplicits: 1\n+25% to Fire Resistance\n+48 to maximum Life\nAdds 3 to 6 Physical Damage to Attacks\nLeech 6.4% of Physical Attack Damage as Life",
+          "advice": "Life, added Physical Damage and life leech. The leech is your steady recovery."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDusk Locket\nAmber Amulet\nItem Level: 29\nImplicits: 1\n+13 to Strength\n+48 to maximum Life\n+1 to Level of all Projectile Skills\n+7% to all Elemental Resistances",
+          "advice": "Life, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDusk Cord\nRawhide Belt\nItem Level: 29\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+48 to maximum Life\n+18% to Cold Resistance\n+18% to Lightning Resistance",
+          "advice": "Life and cold and lightning resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGiant Life Flask",
+          "advice": "Your one recovery button."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGiant Mana Flask",
+          "advice": "Hardly used: nothing on the main key costs mana."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Used by itself when you are frozen."
+        }
+      ],
+      "goal": "Take Critical Strike, start pinning and get your first Frenzy Charges.",
+      "passive_notes": "Attack and physical damage on the way north of Honed Blade.",
+      "gear_priorities": [
+        "War Spear with increased Physical Damage.",
+        "Accuracy on the spear.",
+        "Life and resistances."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "First ascendancy: Critical Strike. It does nothing until your hit chance passes 100%, but Penetrate needs it.",
+        "Printed: 304 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 666.",
+        "Hit chance: 91% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 168 mana stays full with or without a target.",
+        "Defence: 1,212 life, 503 Evasion, 25% block, 0% chaos resistance, 3,309 effective hit pool. Largest physical hit survived: 1,216.",
+        "Until level 26 keep Wind Dancer. Then swap it for Combat Frenzy, which needs the same 30 Spirit.",
+        "You have no chaos resistance yet. Dodge poison and chaos ground instead of standing in it."
+      ]
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "passives": [
+        {
+          "node": 24287,
+          "attr": "Strength"
+        },
+        {
+          "node": 24786,
+          "attr": "Strength"
+        },
+        21225,
+        9240,
+        36677,
+        "Focused Thrust",
+        35223,
+        19767,
+        "Precise Point",
+        46882,
+        "Roll and Strike",
+        {
+          "node": 54984,
+          "attr": "Strength"
+        },
+        36576,
+        25055,
+        "Maiming Strike",
+        43877,
+        47895,
+        "Agile Succession"
+      ],
+      "ascendancy": [
+        "Penetrate"
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of Stone"
+        }
+      ],
+      "skills": [
+        {
+          "granted": "Spear Throw",
+          "level": 11,
+          "supports": [
+            "Pin",
+            "Brutality II",
+            "Chain II"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. The third socket opens at level 36: Chain II, two more enemies."
+        },
+        {
+          "gem": "Combat Frenzy",
+          "level": 11,
+          "supports": [
+            "Charge Profusion I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion I gives a 30% chance for a second one."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 11,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Point\nCrossblade Spear\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\nPrevent +5% of Damage from Deflected Hits\n97% increased Physical Damage\n+146 to Accuracy Rating\n+2 to Level of all Projectile Skills",
+          "advice": "Crossblade Spear (level 45). Accuracy is now damage through Penetrate."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Ward\nStratified Targe\nItem Level: 45\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Parry\n+90 to maximum Life\n+23% to Fire Resistance\n+13% to Chaos Resistance",
+          "advice": "Life and fire and chaos resistance. A targe: 25% block. Leave Parry unused."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Hide\nCorsair Vest\nItem Level: 45\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+90 to maximum Life\n+23% to Fire Resistance\n+23% to Cold Resistance",
+          "advice": "Life and fire and cold resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crown\nCorsair Cap\nItem Level: 45\nSockets: S\nRune: Body Rune\n+90 to maximum Life\n50% increased Evasion Rating\n+23% to Lightning Resistance",
+          "advice": "Life, increased Evasion and lightning resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nFine Bracers\nItem Level: 45\nSockets: S\nRune: Body Rune\n+90 to maximum Life\nAdds 5 to 9 Physical Damage to Attacks\n12% increased Attack Speed",
+          "advice": "Life, added Physical Damage and attack speed."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Stride\nFlared Boots\nItem Level: 45\nSockets: S\nRune: Body Rune\n20% increased Movement Speed\n+90 to maximum Life\n+23% to Cold Resistance",
+          "advice": "Movement speed, life and cold resistance."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 45\nImplicits: 1\n+25% to Lightning Resistance\n+88 to maximum Life\nAdds 5 to 9 Physical Damage to Attacks\n+13% to Chaos Resistance",
+          "advice": "Life, added Physical Damage and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDusk Band\nRuby Ring\nItem Level: 45\nImplicits: 1\n+25% to Fire Resistance\n+88 to maximum Life\nAdds 5 to 9 Physical Damage to Attacks\nLeech 7.4% of Physical Attack Damage as Life",
+          "advice": "Life, added Physical Damage and life leech. The leech is your steady recovery."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDusk Locket\nPearlescent Amulet\nItem Level: 45\nImplicits: 1\n+8% to all Elemental Resistances\n+88 to maximum Life\n+2 to Level of all Projectile Skills\n+10% to all Elemental Resistances",
+          "advice": "Life, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDusk Cord\nOrnate Belt\nItem Level: 45\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+90 to maximum Life\n+23% to Cold Resistance\n+23% to Lightning Resistance",
+          "advice": "Life and cold and lightning resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGargantuan Life Flask",
+          "advice": "Your one recovery button."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGargantuan Mana Flask",
+          "advice": "Hardly used: nothing on the main key costs mana."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Used by itself when you are frozen."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Used by itself when you are stunned."
+        },
+        {
+          "slot": "Jewel 46882",
+          "item": "Rarity: MAGIC\nEmerald\nItem Level: 45\n10% increased Damage with Spears\n15% increased Pin Buildup",
+          "advice": "The socket is on the path to Roll and Strike. Spear damage first."
+        }
+      ],
+      "goal": "Take Penetrate and find accuracy on your spear.",
+      "passive_notes": "Focused Thrust works while no enemy is within 3 metres. A jewel socket opens on the way.",
+      "gear_priorities": [
+        "Crossblade Spear with accuracy.",
+        "+2 to Level of all Projectile Skills.",
+        "Life and resistances."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "Second ascendancy: Penetrate.",
+        "Printed: 3,559 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 4,080.",
+        "Hit chance: 100% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 224 mana stays full with or without a target.",
+        "Defence: 1,814 life, 1,464 Evasion, 25% block, 26% chaos resistance, 5,746 effective hit pool. Largest physical hit survived: 1,821.",
+        "The shield and Ring 1 carry chaos resistance. An Amethyst Ring adds more if your other resistances allow it."
+      ]
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "passives": [
+        39495,
+        46386,
+        39986,
+        57933,
+        "Inspiring Ally",
+        {
+          "node": 11604,
+          "attr": "Strength"
+        },
+        {
+          "node": 17088,
+          "attr": "Strength"
+        },
+        {
+          "node": 16387,
+          "attr": "Strength"
+        },
+        {
+          "node": 16705,
+          "attr": "Strength"
+        },
+        {
+          "node": 42379,
+          "attr": "Strength"
+        },
+        4552,
+        17215
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Strength Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Lightning Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Cold Tattoo of Tasalio"
+        },
+        "Goddess of Justice",
+        {
+          "node": "Karui Lesson",
+          "choice": "Kaom's Lesson"
+        }
+      ],
+      "skills": [
+        {
+          "granted": "Spear Throw",
+          "level": 13,
+          "supports": [
+            "Pin",
+            "Brutality II",
+            "Chain II"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. No change to the supports; the new spear does the work."
+        },
+        {
+          "gem": "Combat Frenzy",
+          "level": 13,
+          "supports": [
+            "Charge Profusion I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion I gives a 30% chance for a second one."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 13,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Point\nSwift Spear\nItem Level: 53\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n122% increased Physical Damage\n+200 to Accuracy Rating\n+2 to Level of all Projectile Skills",
+          "advice": "Swift Spear (level 51). Accuracy next to physical damage; an Essence of Battle guarantees 124 to 167."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Ward\nCarved Targe\nItem Level: 53\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Parry\n+108 to maximum Life\n+28% to Fire Resistance\n+14% to Chaos Resistance",
+          "advice": "Life and fire and chaos resistance. A targe: 25% block. Leave Parry unused."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Hide\nRuneforged Smuggler Coat\nItem Level: 53\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+110 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance",
+          "advice": "Life and fire and cold resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Smuggler Coat unforged."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crown\nRuneforged Leatherbound Hood\nItem Level: 53\nSockets: S\nRune: Body Rune\n+108 to maximum Life\n60% increased Evasion Rating\n+28% to Lightning Resistance",
+          "advice": "Life, increased Evasion and lightning resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Leatherbound Hood unforged."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nRuneforged Fine Bracers\nItem Level: 53\nSockets: S\nRune: Body Rune\n+108 to maximum Life\nAdds 6 to 11 Physical Damage to Attacks\n12% increased Attack Speed",
+          "advice": "Life, added Physical Damage and attack speed. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Fine Bracers unforged."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Stride\nRuneforged Flared Boots\nItem Level: 53\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+108 to maximum Life\n+28% to Cold Resistance",
+          "advice": "Movement speed, life and cold resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Flared Boots unforged."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 53\nImplicits: 1\n+25% to Lightning Resistance\n+108 to maximum Life\nAdds 6 to 11 Physical Damage to Attacks\n+14% to Chaos Resistance",
+          "advice": "Life, added Physical Damage and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDusk Band\nRuby Ring\nItem Level: 53\nImplicits: 1\n+25% to Fire Resistance\n+108 to maximum Life\nAdds 6 to 11 Physical Damage to Attacks\nLeech 7.4% of Physical Attack Damage as Life",
+          "advice": "Life, added Physical Damage and life leech. The leech is your steady recovery."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDusk Locket\nPearlescent Amulet\nItem Level: 53\nImplicits: 1\n+8% to all Elemental Resistances\n+108 to maximum Life\n+2 to Level of all Projectile Skills\n+10% to all Elemental Resistances",
+          "advice": "Life, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDusk Cord\nOrnate Belt\nItem Level: 53\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+108 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+          "advice": "Life and cold and lightning resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGargantuan Life Flask",
+          "advice": "Your one recovery button."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGargantuan Mana Flask",
+          "advice": "Hardly used: nothing on the main key costs mana."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Used by itself when you are frozen."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Used by itself when you are stunned."
+        },
+        {
+          "slot": "Jewel 46882",
+          "item": "Rarity: MAGIC\nEmerald\nItem Level: 45\n10% increased Damage with Spears\n15% increased Pin Buildup",
+          "advice": "The socket is on the path to Roll and Strike. Spear damage first."
+        }
+      ],
+      "goal": "Keep the spear current and hold resistances at 75%.",
+      "passive_notes": "Take Strength on the travel points of this act: the tower shield in Act 5 needs it. Inspiring Ally makes the companion damage on its path count for you. You need no companion.",
+      "gear_priorities": [
+        "Swift Spear (level 51).",
+        "Life.",
+        "Resistances at 75%."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "Printed: 6,046 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 6,444.",
+        "Hit chance: 100% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 269 mana stays full with or without a target.",
+        "Defence: 2,140 life, 191 Runic Ward, 1,942 Evasion, 25% block, 28% chaos resistance, 7,778 effective hit pool. Largest physical hit survived: 2,342.",
+        "Rewards: Strength tattoo from Ngamahu for the shield, which is a tower shield from Act 5, lightning and cold resistance from the other two, Goddess of Justice for life flasks, Kaom's Lesson for 30% increased Evasion.",
+        "The shield and Ring 1 carry chaos resistance. An Amethyst Ring adds more if your other resistances allow it.",
+        "The four armour pieces are Runeforged: at this level that is free or nearly free. Before you reach the Verisium Anvil in Act 4, wear the same pieces unforged."
+      ]
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "passives": [
+        17668,
+        "Chakra of Thought",
+        25851,
+        52695,
+        "Stylebender",
+        42750,
+        50635,
+        "Tenfold Attacks",
+        18055,
+        62438,
+        3597
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "skills": [
+        {
+          "granted": "Spear Throw",
+          "level": 14,
+          "supports": [
+            "Pin",
+            "Brutality II",
+            "Chain III"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Chain III replaces Chain II from level 55: chained hits lose less damage."
+        },
+        {
+          "gem": "Combat Frenzy",
+          "level": 14,
+          "supports": [
+            "Charge Profusion II"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion II gives a 30% chance for a second one."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 14,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
+        },
+        {
+          "gem": "Attrition",
+          "level": 4,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. More damage the longer a rare or boss stays near you. Level 4 is enough and needs little Strength."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Point\nBladed Spear\nItem Level: 60\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n17% of Blood Loss on enemies Leeched as Life on Killing Blow\n142% increased Physical Damage\n+290 to Accuracy Rating\n+3 to Level of all Projectile Skills",
+          "advice": "Bladed Spear (level 54). +3 to Level of all Projectile Skills rolls from item level 55."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Ward\nDefiant Tower Shield\nItem Level: 60\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+145 to maximum Life\n+33% to Fire Resistance\n6% additional Physical Damage Reduction",
+          "advice": "Life, additional Physical Damage Reduction and fire resistance. A tower shield: 26% block. Leave Raise Shield unused."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Hide\nRuneforged Layered Vest\nItem Level: 60\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+145 to maximum Life\n+33% to Cold Resistance\n+17% to Chaos Resistance",
+          "advice": "Life and cold and chaos resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Layered Vest unforged."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crown\nRuneforged Velvet Cap\nItem Level: 60\nSockets: S\nRune: Body Rune\n+145 to maximum Life\n85% increased Evasion Rating\n+33% to Lightning Resistance",
+          "advice": "Life, increased Evasion and lightning resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Velvet Cap unforged."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nRuneforged Hardened Bracers\nItem Level: 60\nSockets: S\nRune: Body Rune\n+145 to maximum Life\nAdds 9 to 17 Physical Damage to Attacks\n+33% to Fire Resistance",
+          "advice": "Life, added Physical Damage and fire resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Hardened Bracers unforged."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Stride\nRuneforged Leatherplate Boots\nItem Level: 60\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+145 to maximum Life\n+33% to Cold Resistance",
+          "advice": "Movement speed, life and cold resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Leatherplate Boots unforged."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 60\nImplicits: 1\n+25% to Lightning Resistance\n+128 to maximum Life\nAdds 9 to 17 Physical Damage to Attacks\n+17% to Chaos Resistance",
+          "advice": "Life, added Physical Damage and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDusk Band\nRuby Ring\nItem Level: 60\nImplicits: 1\n+25% to Fire Resistance\n+128 to maximum Life\nAdds 9 to 17 Physical Damage to Attacks\nLeech 7.4% of Physical Attack Damage as Life",
+          "advice": "Life, added Physical Damage and life leech. The leech is your steady recovery."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDusk Locket\nPearlescent Amulet\nItem Level: 60\nImplicits: 1\n+8% to all Elemental Resistances\n+128 to maximum Life\n+2 to Level of all Projectile Skills\n+13% to all Elemental Resistances",
+          "advice": "Life, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDusk Cord\nOrnate Belt\nItem Level: 60\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+145 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+          "advice": "Life and cold and lightning resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "Your one recovery button."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "Hardly used: nothing on the main key costs mana."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Used by itself when you are frozen."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Used by itself when you are stunned."
+        },
+        {
+          "slot": "Jewel 46882",
+          "item": "Rarity: MAGIC\nEmerald\nItem Level: 45\n10% increased Damage with Spears\n15% increased Pin Buildup",
+          "advice": "The socket is on the path to Roll and Strike. Spear damage first."
+        }
+      ],
+      "goal": "Attack speed, a new spear, and the first chaos resistance.",
+      "passive_notes": "Chakra of Thought needs you above low mana, which is always true: nothing spends it.",
+      "gear_priorities": [
+        "Bladed Spear with accuracy.",
+        "Life on every piece.",
+        "Chaos resistance on two pieces."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "Printed: 10,768 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 10,898.",
+        "Hit chance: 100% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 298 mana stays full with or without a target.",
+        "Defence: 2,671 life, 212 Runic Ward, 2,052 Evasion, 26% block, 34% chaos resistance, 11,163 effective hit pool. Largest physical hit survived: 3,339.",
+        "10 Spirit is left over; nothing useful costs that little."
+      ]
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "passives": [
+        "Autumn Forest",
+        44776,
+        1841,
+        9405,
+        "Beastial Skin",
+        {
+          "node": 14267,
+          "attr": "Strength"
+        },
+        3640,
+        17724,
+        17101
+      ],
+      "ascendancy": [
+        "Predatory Instinct"
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "granted": "Spear Throw",
+          "level": 15,
+          "supports": [
+            "Pin",
+            "Brutality II",
+            "Chain III",
+            "Rapid Attacks II"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. The fourth socket opens at level 64: Rapid Attacks II."
+        },
+        {
+          "gem": "Combat Frenzy",
+          "level": 15,
+          "supports": [
+            "Charge Profusion II"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion II gives a 30% chance for a second one."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 15,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
+        },
+        {
+          "gem": "Attrition",
+          "level": 4,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. More damage the longer a rare or boss stays near you. Level 4 is enough and needs little Strength."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Point\nMassive Spear\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n25% increased Melee Strike Range with this weapon\n145% increased Physical Damage\n+300 to Accuracy Rating\n+3 to Level of all Projectile Skills",
+          "advice": "Massive Spear (level 62). Highest physical base here, slower attacks."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Ward\nRoyal Tower Shield\nItem Level: 65\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+165 to maximum Life\n+33% to Fire Resistance\n6% additional Physical Damage Reduction",
+          "advice": "Life, additional Physical Damage Reduction and fire resistance. A tower shield: 26% block. Leave Raise Shield unused."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Hide\nLizardscale Coat\nItem Level: 65\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+168 to maximum Life\n+33% to Cold Resistance\n+18% to Chaos Resistance",
+          "advice": "Life and cold and chaos resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crown\nRuneforged Plumed Cap\nItem Level: 65\nSockets: S\nRune: Body Rune\n+150 to maximum Life\n+33% to Fire Resistance\n+33% to Lightning Resistance",
+          "advice": "Life and fire and lightning resistance. Runeforged for 280 Verisium, from Expedition Remnants. Until you have it, wear Plumed Cap unforged."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nRuneforged Engraved Bracers\nItem Level: 65\nSockets: S\nRune: Body Rune\n+148 to maximum Life\nAdds 9 to 17 Physical Damage to Attacks\n+33% to Fire Resistance",
+          "advice": "Life, added Physical Damage and fire resistance. Runeforged for 165 Verisium, from Expedition Remnants. Until you have it, wear Engraved Bracers unforged."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Stride\nRuneforged Embroidered Boots\nItem Level: 65\nSockets: S\nRune: Body Rune\n30% increased Movement Speed\n+148 to maximum Life\n+33% to Cold Resistance",
+          "advice": "Movement speed, life and cold resistance. Runeforged for 180 Verisium, from Expedition Remnants. Until you have it, wear Embroidered Boots unforged."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 60\nImplicits: 1\n+25% to Lightning Resistance\n+128 to maximum Life\nAdds 9 to 17 Physical Damage to Attacks\n+17% to Chaos Resistance",
+          "advice": "Life, added Physical Damage and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDusk Band\nPrismatic Ring\nItem Level: 65\nImplicits: 1\n+9% to all Elemental Resistances\n+128 to maximum Life\nAdds 9 to 17 Physical Damage to Attacks\nLeech 7.4% of Physical Attack Damage as Life",
+          "advice": "Life, added Physical Damage and life leech. The leech is your steady recovery. The base gives resistance to all three elements, which frees the shield for Physical Damage Reduction."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDusk Locket\nPearlescent Amulet\nItem Level: 65\nImplicits: 1\n+8% to all Elemental Resistances\n+145 to maximum Life\n+2 to Level of all Projectile Skills\n+13% to all Elemental Resistances",
+          "advice": "Life, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDusk Cord\nFine Belt\nItem Level: 65\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.3 charges per Second\n+148 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+          "advice": "Life and cold and lightning resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "Your one recovery button."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "Hardly used: nothing on the main key costs mana."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Used by itself when you are frozen."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Used by itself when you are stunned."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nStaunching Charm",
+          "advice": "Used by itself when you start bleeding."
+        },
+        {
+          "slot": "Jewel 46882",
+          "item": "Rarity: MAGIC\nEmerald\nItem Level: 45\n10% increased Damage with Spears\n15% increased Pin Buildup",
+          "advice": "The socket is on the path to Roll and Strike. Spear damage first."
+        }
+      ],
+      "goal": "Take Predatory Instinct and Beastial Skin, and enter maps with a real hit pool.",
+      "passive_notes": "Beastial Skin gives 100% increased Evasion Rating from the body armour.",
+      "gear_priorities": [
+        "Massive Spear (level 62).",
+        "Life and high Evasion on the body armour.",
+        "Resistances at 75%."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "Third ascendancy: Predatory Instinct. Rares and bosses now show weak points.",
+        "Printed: 15,233 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 15,103.",
+        "Hit chance: 100% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 319 mana stays full with or without a target.",
+        "Defence: 2,822 life, 251 Runic Ward, 2,633 Evasion, 26% block, 35% chaos resistance, 12,604 effective hit pool. Largest physical hit survived: 3,558.",
+        "10 Spirit is left over; nothing useful costs that little.",
+        "Without Runeforged armour the largest physical hit is 3,291 and the hit pool 11,805."
+      ]
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "passives": [
+        "Chakra of Impact",
+        7888,
+        "Chakra of Rhythm",
+        14539,
+        38728,
+        "Enhanced Reflexes",
+        30657,
+        {
+          "node": 38463,
+          "attr": "Strength"
+        },
+        {
+          "node": 20952,
+          "attr": "Strength"
+        },
+        {
+          "node": 17702,
+          "attr": "Strength"
+        },
+        "Catalysis"
+      ],
+      "ascendancy": [
+        "In for the Kill"
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "granted": "Spear Throw",
+          "level": 18,
+          "supports": [
+            "Pin",
+            "Brutality II",
+            "Chain III",
+            "Rapid Attacks II"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. No change to the supports."
+        },
+        {
+          "gem": "Combat Frenzy",
+          "level": 18,
+          "supports": [
+            "Charge Profusion II"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion II gives a 30% chance for a second one."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 18,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
+        },
+        {
+          "gem": "Sniper's Mark",
+          "level": 18,
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "enabled": false,
+          "label": "Optional boss press",
+          "note": "Optional. Press it on a boss when it is ready, every 6 seconds. It is the only thing that costs mana: 94 per press at level 20, which regeneration covers."
+        },
+        {
+          "gem": "Attrition",
+          "level": 4,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. More damage the longer a rare or boss stays near you. Level 4 is enough and needs little Strength."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Point\nFlying Spear\nItem Level: 78\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n145% increased Physical Damage\nAdds 24 to 42 Physical Damage\n+400 to Accuracy Rating\n+3 to Level of all Projectile Skills",
+          "advice": "Flying Spear (level 78). Before that, keep the Massive Spear. Next line: attack speed."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Ward\nFortress Tower Shield\nItem Level: 78\nSockets: S\nRune: Greater Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+170 to maximum Life\n95% increased Armour\n+34% to Fire Resistance\n7% additional Physical Damage Reduction",
+          "advice": "Life, increased Armour, additional Physical Damage Reduction and fire resistance. A tower shield: 26% block. Leave Raise Shield unused."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Hide\nSlipstrike Vest\nItem Level: 78\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Body Rune\n+185 to maximum Life\n95% increased Evasion Rating\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Life, increased Evasion and cold and chaos resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crown\nRuneforged Desert Cap\nItem Level: 78\nSockets: S\nRune: Greater Body Rune\n+150 to maximum Life\n85% increased Evasion Rating\n+34% to Fire Resistance\n+34% to Lightning Resistance",
+          "advice": "Life, increased Evasion and fire and lightning resistance. Runeforged for 375 Verisium, from Expedition Remnants. Until you have it, wear Desert Cap unforged."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nRuneforged Grand Bracers\nItem Level: 78\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n15% increased Attack Speed\n+34% to Fire Resistance",
+          "advice": "Life, added Physical Damage, attack speed and fire resistance. Runeforged for 275 Verisium, from Expedition Remnants. Until you have it, wear Grand Bracers unforged."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Stride\nRuneforged Cavalry Boots\nItem Level: 78\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+145 to maximum Life\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Movement speed, life and cold and chaos resistance. Runeforged for 335 Verisium, from Expedition Remnants. Until you have it, wear Cavalry Boots unforged."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 78\nImplicits: 1\n+25% to Lightning Resistance\n+125 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Life, added Physical Damage and cold and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDusk Band\nRuby Ring\nItem Level: 78\nImplicits: 1\n+25% to Fire Resistance\n+125 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\nLeech 7.4% of Physical Attack Damage as Life\n+34% to Lightning Resistance",
+          "advice": "Life, added Physical Damage, life leech and lightning resistance. The leech is your steady recovery."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDusk Locket\nPearlescent Amulet\nItem Level: 78\nImplicits: 1\n+8% to all Elemental Resistances\n+145 to maximum Life\n6% increased maximum Life\n+2 to Level of all Projectile Skills\n+13% to all Elemental Resistances",
+          "advice": "Life, increased maximum life, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDusk Cord\nFine Belt\nItem Level: 78\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+150 to maximum Life\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "Life and lightning and chaos resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "Your one recovery button."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "Hardly used: nothing on the main key costs mana."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Used by itself when you are frozen."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Used by itself when you are stunned."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nStaunching Charm",
+          "advice": "Used by itself when you start bleeding."
+        },
+        {
+          "slot": "Jewel 46882",
+          "item": "Rarity: RARE\nDusk Eye\nEmerald\nItem Level: 78\n11% increased Damage with Spears\n10% increased Attack Damage\n3% increased Attack Speed\n15% increased Pin Buildup",
+          "advice": "The socket is on the path to Roll and Strike. Spear damage first."
+        }
+      ],
+      "goal": "Finish the ascendancy and raise Evasion.",
+      "passive_notes": "Enhanced Reflexes adds Evasion and Deflection. Catalysis takes 5% of physical hits as another element, which your resistances reduce.",
+      "gear_priorities": [
+        "Flying Spear with four good lines.",
+        "Slipstrike Vest with increased Evasion.",
+        "Chaos resistance."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "Fourth ascendancy: In for the Kill. 40% increased Skill Speed and 20% increased Movement Speed while a weak point is open.",
+        "Printed: 37,935 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 35,939.",
+        "Hit chance: 100% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 374 mana stays full with or without a target.",
+        "Defence: 3,303 life, 278 Runic Ward, 5,512 Evasion, 26% block, 75% chaos resistance, 20,813 effective hit pool. Largest physical hit survived: 4,374.",
+        "10 Spirit is left over; nothing useful costs that little."
+      ]
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "passives": [
+        51048,
+        58814,
+        244,
+        63731,
+        37767,
+        "Giantslayer",
+        15625,
+        23253,
+        "The Wild Cat",
+        32891,
+        331,
+        "Enduring Deflection"
+      ],
+      "ascendancy": [],
+      "quest": [],
+      "skills": [
+        {
+          "granted": "Spear Throw",
+          "level": 20,
+          "supports": [
+            "Pin",
+            "Brutality II",
+            "Chain III",
+            "Rapid Attacks II",
+            "Heft"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. The fifth socket opens at level 90: Heft, 30% more maximum physical damage."
+        },
+        {
+          "gem": "Combat Frenzy",
+          "level": 20,
+          "supports": [
+            "Charge Profusion II"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion II gives a 30% chance for a second one."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 20,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
+        },
+        {
+          "gem": "Sniper's Mark",
+          "level": 20,
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "enabled": false,
+          "label": "Optional boss press",
+          "note": "Optional. Press it on a boss when it is ready, every 6 seconds. It is the only thing that costs mana: 94 per press at level 20, which regeneration covers."
+        },
+        {
+          "gem": "Attrition",
+          "level": 4,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. More damage the longer a rare or boss stays near you. Level 4 is enough and needs little Strength."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGale Point\nFlying Spear\nItem Level: 82\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n158% increased Physical Damage\nAdds 32 to 54 Physical Damage\n+480 to Accuracy Rating\n+3 to Level of all Projectile Skills\n24% increased Attack Speed",
+          "advice": "Flying Spear with five good lines. This is the piece to spend on."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Ward\nVaal Tower Shield\nItem Level: 82\nSockets: S\nRune: Greater Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+185 to maximum Life\n97% increased Armour\n+34% to Fire Resistance\n7% additional Physical Damage Reduction",
+          "advice": "Life, increased Armour, additional Physical Damage Reduction and fire resistance. A tower shield: 26% block. Leave Raise Shield unused."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Hide\nSlipstrike Vest\nItem Level: 82\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Body Rune\n+205 to maximum Life\n97% increased Evasion Rating\n+34% to Cold Resistance\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "Life, increased Evasion and cold, lightning and chaos resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Crown\nRuneforged Freebooter Cap\nItem Level: 82\nSockets: S\nRune: Greater Body Rune\n+165 to maximum Life\n95% increased Evasion Rating\n+34% to Fire Resistance\n+34% to Lightning Resistance",
+          "advice": "Life, increased Evasion and fire and lightning resistance. Runeforged for 470 Verisium, from Expedition Remnants. Until you have it, wear Freebooter Cap unforged."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nRuneforged Polished Bracers\nItem Level: 82\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n15% increased Attack Speed\n+34% to Fire Resistance",
+          "advice": "Life, added Physical Damage, attack speed and fire resistance. Runeforged for 335 Verisium, from Expedition Remnants. Until you have it, wear Polished Bracers unforged."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Stride\nRuneforged Drakeskin Boots\nItem Level: 82\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+145 to maximum Life\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Movement speed, life and cold and chaos resistance. Runeforged for 415 Verisium, from Expedition Remnants. Until you have it, wear Drakeskin Boots unforged."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 78\nImplicits: 1\n+25% to Lightning Resistance\n+125 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Life, added Physical Damage and cold and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDusk Band\nRuby Ring\nItem Level: 78\nImplicits: 1\n+25% to Fire Resistance\n+125 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\nLeech 7.4% of Physical Attack Damage as Life\n+34% to Lightning Resistance",
+          "advice": "Life, added Physical Damage, life leech and lightning resistance. The leech is your steady recovery."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDusk Locket\nPearlescent Amulet\nItem Level: 78\nImplicits: 1\n+8% to all Elemental Resistances\n+145 to maximum Life\n6% increased maximum Life\n+2 to Level of all Projectile Skills\n+13% to all Elemental Resistances",
+          "advice": "Life, increased maximum life, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDusk Cord\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+165 to maximum Life\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Life and cold and chaos resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "Your one recovery button."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "Hardly used: nothing on the main key costs mana."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Used by itself when you are frozen."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Used by itself when you are stunned."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nStaunching Charm",
+          "advice": "Used by itself when you start bleeding."
+        },
+        {
+          "slot": "Jewel 46882",
+          "item": "Rarity: RARE\nDusk Eye\nEmerald\nItem Level: 78\n11% increased Damage with Spears\n10% increased Attack Damage\n3% increased Attack Speed\n15% increased Pin Buildup",
+          "advice": "The socket is on the path to Roll and Strike. Spear damage first."
+        }
+      ],
+      "goal": "Fill the fifth socket and finish the tree.",
+      "passive_notes": "Giantslayer for rares and bosses, The Wild Cat and Enduring Deflection for defence.",
+      "gear_priorities": [
+        "Fifth line on the spear.",
+        "Better rolls on the body armour.",
+        "Chaos resistance at 75%."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "Printed: 80,255 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 66,476.",
+        "Hit chance: 100% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 424 mana stays full with or without a target.",
+        "Defence: 3,535 life, 529 Runic Ward, 6,025 Evasion, 26% block, 75% chaos resistance, 25,777 effective hit pool. Largest physical hit survived: 4,939.",
+        "10 Spirit is left over; nothing useful costs that little."
+      ]
+    }
+  ],
+  "tagline": "Hold the free spear throw. The Amazon turns the accuracy on your spear into damage, then hits rares and bosses harder and faster while a weak point is open.",
+  "buttons": {
+    "maps": "1",
+    "bosses": "1-2",
+    "maps_detail": "Hold Spear Throw, the attack every spear comes with. It costs 0 mana and works while you walk. Wind Dancer, Combat Frenzy and the revealed weaknesses need no key. The count is 1 from level 1.",
+    "bosses_detail": "The same held key. Sniper's Mark is an optional second press from level 78: it gives three charged throws when the marked boss takes a critical hit. You still aim, dodge and use a life flask."
+  },
+  "summary": [
+    "Weak Point Javelin is a physical spear thrower with one key. The held attack is Spear Throw, granted by any spear. It costs 0 mana, grows with your character (125% attack damage at gem level 1, 390% at 20 in the gem text) and takes support gems.",
+    "The Amazon supplies the damage. Penetrate adds physical damage equal to 25% of the accuracy written on your spear, a modifier most attackers skip. Critical Strike turns spare hit chance into critical chance. Predatory Instinct and In for the Kill reveal weak points on rares and bosses: more damage and 40% increased skill speed while one is open.",
+    "Path of Building shows 80,255 damage per second against a pinnacle boss at level 90, for the thrown spear alone. It leaves out weak points, charged throws, Attrition's ramp and Wind Dancer. Defence at level 90 is 3,535 life, 529 Runic Ward, 6,025 Evasion, 26% block and an effective hit pool of 25,777."
+  ],
+  "how_it_works": [
+    {
+      "title": "Can it kill with nothing pressed? No",
+      "text": "No Amazon passive deals damage by itself, reacts to being hit or helps companions. Elemental Surge only fires when you use a projectile attack. What Spirit buys on this character at level 90 is too small in Path of Building: Ravenous Swarm shows 154 damage per second for each of up to five swarms, and Wind Dancer's Gale Force shows an average hit of 2,526, only when an enemy hits you. Companions gain nothing here, so that is the Spirit Walker's job. One held key is the honest floor."
+    },
+    {
+      "title": "Why Spear Throw",
+      "text": "We compared held spear attacks on the level 90 character. With five damage supports each, Path of Building shows 111,582 for Spear Throw and 86,934 for Spear Stab, the free melee attack. Lightning Spear, Storm Lance and Whirlwind Lance would cost about 232 mana per second and Glacial Lance about 281, against about 21 regenerated. The listed setup gives up two damage supports for Pin and Chain III."
+    },
+    {
+      "title": "Accuracy is damage",
+      "text": "Penetrate reads the accuracy on the weapon only, not on rings or gloves. The level 90 spear has +480, worth 120 added physical damage. Take that one line off and the page figure drops from 80,255 to 59,553 in our test. Critical Strike asks for a hit chance above 100%: you have 109% against a pinnacle boss at level 90, so 2.25% is added to your critical chance."
+    },
+    {
+      "title": "Weak points",
+      "text": "The game text says weaknesses cover 45% of an enemy's maximum life, in random segments. While the life bar is inside one, the weakness is open, and then two bonuses apply. The keyword text says 'Enemies with an Open Weakness you can see take 20% more damage from you'. Predatory Instinct adds '25% more damage against enemies with an Open Weakness'. Together that is 1.25 times 1.2, or 1.5 times the damage. In for the Kill adds 40% increased skill speed, which is 1.19 times the attacks on this character. Averaged over a whole boss fight we estimate 1.25 times, or about 100,000 damage per second at level 90. No printed figure includes this. It works on rare and unique enemies only."
+    },
+    {
+      "title": "What makes and spends charges",
+      "text": "Pin lets your physical hits pin enemies. Combat Frenzy gives a Frenzy Charge when you pin something, at most once every 7.3 seconds at gem level 8 and 6.1 at level 20. The next throw spends it and explodes in a 2 metre radius. At level 90 a throw fills about 57% of a normal monster's pin bar, so maps feed this; we estimate up to one charge every 5 seconds, or about 14% more damage. A pinnacle boss takes about 1.4% per throw, so expect one charge in 25 seconds at best."
+    },
+    {
+      "title": "Why not Elemental Surge",
+      "text": "It is the Amazon's best known passive, and we tested it. With both Surge passives a charge is worth about 108,000 damage at level 90 instead of 53,000. But charges are capped at one per 6.1 seconds and nearly absent on bosses. The weak point pair comes to about 100,000 damage per second on a boss by our estimate; the Surge pair stays at 77,227 plus its rare charges. Surge is only ahead against packs of weak monsters, by about 9% in our estimate, and those already die in two throws."
+    }
+  ],
+  "strengths": [
+    "One held key from level 1 to Tier 15, on bosses too.",
+    "No mana cost at any stage, so no mana problem in the campaign or against bosses.",
+    "Full hit chance against a pinnacle boss from Act 3 on.",
+    "Effective hit pool of 12,604 at level 65, 20,813 at 78 and 25,777 at 90, with 75% in all four resistances from level 78.",
+    "A tower shield and Runic Ward for large physical hits: you survive 3,558 at level 65, 4,374 at 78 and 4,939 at 90.",
+    "Normal monsters in the campaign are pinned by a single hit from Act 2.",
+    "No unique item needed. Accuracy on a spear is often cheap."
+  ],
+  "weaknesses": [
+    "A physical hit above 4,939 at level 90 kills you. That figure needs full Runic Ward, which takes about 20 seconds to refill. Without Runeforged armour it is 4,350, and 3,291 at level 65.",
+    "We left these out for their price at level 90: a Runeforged body armour (largest hit 5,360, hit pool down to 22,672), a hybrid Armour and Evasion body, Death Mail (5,027 and 22,833), and the Iron Reflexes keystone, which turns Evasion into Armour (5,147, but the hit pool falls to 15,725 and it needs four more points).",
+    "Chakra of Life in place of Chakra of Rhythm and The Wild Cat gives 5,054 and 3,631 life, but costs damage (77,984) and hit pool (24,848). Deflection on the body armour instead of chaos resistance does not change the largest hit.",
+    "Clear is a chaining spear, not an explosion on every throw. Wide packs take several throws.",
+    "Damage follows the spear. An old one is felt at once.",
+    "Act 1 is slow: 50 damage per second in Path of Building and 74% hit chance, both measured against a pinnacle boss.",
+    "Weak points and Honed Blade do nothing against normal and magic monsters.",
+    "No chaos resistance in Acts 1 and 2, 26% at level 45 and 35% at level 65.",
+    "Life is modest: 3,535 at level 90. Damage over time ignores Evasion and block."
+  ],
+  "originality": "We compared it with the published guides in our research report: none is a held Spear Throw. The report has no ladder share for the Amazon, so we cannot say how rare this is among players. The engine is accuracy on the spear turned into physical damage by Penetrate, weak points on rares and bosses, and pins that pay for exploding throws. Treat it as an untested variant of a spear thrower.",
+  "evidence": "The passive, gem and modifier texts were read in Path of Building 1.0 data and on poe2db. The 45% weakness rule is the game's own keyword text. Damage, hit chance and defence are Path of Building figures. Nobody has played this exact build to our knowledge; pin rate, weak point uptime and charge rate are our estimates.",
+  "verify_in_game": [
+    {
+      "claim": "Spear Throw takes support gems and costs 0 mana at every level.",
+      "status": "inferred",
+      "if_false": "Use Explosive Spear with the same damage supports and Mana Leech on a ring, and release the key when mana runs out."
+    },
+    {
+      "claim": "Penetrate counts only the flat accuracy written on the spear. Path of Building does it this way.",
+      "status": "inferred",
+      "if_false": "If it counts all your accuracy, you simply deal more. If it counts none, take the added physical line first; our test without accuracy on the spear still shows 59,553."
+    },
+    {
+      "claim": "A chaining, pinning Spear Throw keeps normal packs under control at Tier 15 with one key.",
+      "status": "unverified",
+      "if_false": "Swap Heft for Fork in dense maps, run maps two tiers lower, and buy the next spear first."
+    },
+    {
+      "claim": "Weak points stay open for the whole life segment and raise damage by 1.25 and 1.2 multiplied.",
+      "status": "inferred",
+      "if_false": "You still have the printed 80,255 on bosses. Swap the pair for Elemental Surge and Surging Avatar at a respec: each charge is then worth about twice as much."
+    },
+    {
+      "claim": "Combat Frenzy triggers from pins caused by Spear Throw with the Pin support.",
+      "status": "inferred",
+      "if_false": "Remove Combat Frenzy and Pin. Put Heavy Projectiles II in the free socket and Trail of Caltrops on the free Spirit."
+    },
+    {
+      "claim": "A spear that chains still explodes when it carries a charge.",
+      "status": "unverified",
+      "if_false": "Swap Chain III for Heavy Projectiles II on bosses. The mapping plan does not change."
+    },
+    {
+      "claim": "A pinnacle boss can be pinned about once in 25 seconds while you attack without a break.",
+      "status": "unverified",
+      "if_false": "Nothing printed depends on it. Use Sniper's Mark if you want charges on bosses."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "A spear with high physical damage and accuracy together",
+      "why": "The spear is most of your damage at every stage. Optional."
+    },
+    {
+      "item": "Valako's Roar (unique Topaz Charm)",
+      "why": "Used by itself when lightning damage hits you, and it grants a Frenzy Charge: one free exploding throw. Optional."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Weapon 1",
+      "steps": [
+        "Pick up a white or magic spear whenever a better base unlocks: Hunting Spear (level 10), War Spear (21), Crossblade Spear (45), Swift Spear (51), Bladed Spear (54), Massive Spear (62), Flying Spear (78).",
+        "Use an Orb of Transmutation, then an Orb of Augmentation. Keep it if you see increased Physical Damage.",
+        "Make it rare with an Essence of Battle, which guarantees +124 to 167 accuracy on the spear. Do not rely on the Greater one: in the game data its accuracy line is the kind found on armour, and Penetrate may not count it. From level 58 look for +237 or more with Exalted Orbs.",
+        "Fill the open slots with Exalted Orbs. You want increased Physical Damage, added Physical Damage and accuracy as prefixes, then Level of all Projectile Skills and attack speed as suffixes.",
+        "Socket two Iron Runes, Greater Iron Runes in maps."
+      ]
+    },
+    {
+      "slot": "Body Armour, helmet, gloves and boots",
+      "steps": [
+        "Buy Evasion bases for the body, helmet, gloves and boots. Beastial Skin doubles the Evasion of the body armour base from level 65, so take a high one: Lizardscale Coat (62), Slipstrike Vest (70).",
+        "Life first, then the resistance you miss. Essences can fill a missing resistance."
+      ]
+    },
+    {
+      "slot": "Runeforging",
+      "steps": [
+        "Finish The Runeseeker in Act 4 to use the Verisium Anvil in Kingsmarch. Verisium drops from Expedition Remnants; Expeditions appear from Act 4 on.",
+        "Runeforging adds Runic Ward. On armour below level 55 it costs nothing or nearly nothing, so forge all four pieces in Acts 4 and 5.",
+        "Level 65: Plumed Cap 280, Embroidered Boots 180, Engraved Bracers 165 Verisium.",
+        "Level 78: Desert Cap 375, Cavalry Boots 335, Grand Bracers 275. Level 90: Freebooter Cap 470, Drakeskin Boots 415, Polished Bracers 335.",
+        "Short of Verisium? Wear the same piece unforged. At level 65 the largest physical hit is then 3,291 with a hit pool of 11,805; at level 90 it is 4,350 with 25,668."
+      ]
+    },
+    {
+      "slot": "Weapon 2",
+      "steps": [
+        "A targe until Act 4: it needs little Strength.",
+        "From Act 5 a tower shield: Defiant (level 58), Royal (65), Fortress (70), Vaal (75). Five Strength choices on the Act 4 travel points pay for it.",
+        "Look for additional Physical Damage Reduction as a suffix. It rolls only on Armour shields: 6% from item level 53, 7% from 66, 8% from 77."
+      ]
+    },
+    {
+      "slot": "Rings",
+      "steps": [
+        "Life and added Physical Damage on both.",
+        "One ring carries Leech of Physical Attack Damage as Life. That is your steady recovery."
+      ]
+    }
+  ],
+  "endgame": {
+    "atlas": "Take dense maps with room to stand back. Avoid modifiers that add extra physical damage or lower your resistances, and modifiers that make monsters hard to hit.",
+    "upgrades": [
+      "+545 accuracy on the spear instead of +480: the page figure rises from 80,255 to 83,304.",
+      "Adds 38 to 64 Physical Damage on the spear: 84,316.",
+      "+4 to Level of all Projectile Skills on the spear, or +3 on the amulet: 84,226 each.",
+      "Soul Core of Jiquani in the body armour instead of one Greater Body Rune: life 3,608, largest physical hit 5,028, hit pool 26,245, no damage lost.",
+      "Rune of Vitality in the spear instead of one Greater Iron Rune: life 3,624, largest hit 5,045, hit pool 26,347, page figure 76,957.",
+      "At level 65, Runeforge the body armour as well if you have the Verisium: largest hit 3,711 and hit pool 12,814.",
+      "For a pinnacle boss only, swap Pin and Chain III for Heavy Projectiles II and Deliberation: 111,582, with a slower walk while attacking and no charges from Combat Frenzy."
+    ],
+    "pinnacle": "Stay 3 to 5 metres away and hold the key. The page figure of 80,255 assumes a rare or unique target and no enemy within 3 metres of you; with an enemy that close it is 75,512. It includes nothing you have to keep up by hand. Attrition adds 1% more damage per 2 seconds, up to 43% at gem level 4 by the gem text, and is not in it. With Sniper's Mark, each mark that a critical hit activates gives three charged throws, about 159,000 extra damage by our estimate. Dodge telegraphed physical slams: anything above 4,939 kills you."
+  }
+}

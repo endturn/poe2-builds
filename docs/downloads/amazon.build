@@ -1,0 +1,1786 @@
+{
+ "name": "Weak Point Javelin",
+ "author": "Low-button builds",
+ "description": "Hold the free spear throw. The Amazon turns the accuracy on your spear into damage, then hits rares and bosses harder and faster while a weak point is open.",
+ "ascendancy": "Huntress1",
+ "passives": [
+  {
+   "id": "projectiles15",
+   "weapon_set": 0,
+   "level_interval": [
+    2,
+    100
+   ]
+  },
+  {
+   "id": "dexterity17",
+   "weapon_set": 0,
+   "level_interval": [
+    3,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity16",
+   "weapon_set": 0,
+   "level_interval": [
+    4,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity15",
+   "weapon_set": 0,
+   "level_interval": [
+    5,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "ranger_huntress_notable2",
+   "weapon_set": 0,
+   "level_interval": [
+    6,
+    100
+   ]
+  },
+  {
+   "id": "dexterity14",
+   "weapon_set": 0,
+   "level_interval": [
+    7,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity87",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes66",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity39",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity40",
+   "weapon_set": 0,
+   "level_interval": [
+    9,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity42",
+   "weapon_set": 0,
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity41",
+   "weapon_set": 0,
+   "level_interval": [
+    11,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes26",
+   "weapon_set": 0,
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack18",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "mana_leech2",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "accuracy30",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "dexterity11",
+   "weapon_set": 0,
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack13_",
+   "weapon_set": 0,
+   "level_interval": [
+    15,
+    100
+   ]
+  },
+  {
+   "id": "attack14",
+   "weapon_set": 0,
+   "level_interval": [
+    16,
+    100
+   ]
+  },
+  {
+   "id": "attack16",
+   "weapon_set": 0,
+   "level_interval": [
+    17,
+    100
+   ]
+  },
+  {
+   "id": "physical47",
+   "weapon_set": 0,
+   "level_interval": [
+    18,
+    100
+   ]
+  },
+  {
+   "id": "physical46",
+   "weapon_set": 0,
+   "level_interval": [
+    19,
+    100
+   ]
+  },
+  {
+   "id": "physical49",
+   "weapon_set": 0,
+   "level_interval": [
+    20,
+    100
+   ]
+  },
+  {
+   "id": "physical40",
+   "weapon_set": 0,
+   "level_interval": [
+    21,
+    100
+   ]
+  },
+  {
+   "id": "dexterity10",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity5",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity6",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack41__",
+   "weapon_set": 0,
+   "level_interval": [
+    23,
+    100
+   ]
+  },
+  {
+   "id": "attack42",
+   "weapon_set": 0,
+   "level_interval": [
+    24,
+    100
+   ]
+  },
+  {
+   "id": "attack43",
+   "weapon_set": 0,
+   "level_interval": [
+    25,
+    100
+   ]
+  },
+  {
+   "id": "attack45",
+   "weapon_set": 0,
+   "level_interval": [
+    26,
+    100
+   ]
+  },
+  {
+   "id": "attributes27",
+   "weapon_set": 0,
+   "level_interval": [
+    27,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes34",
+   "weapon_set": 0,
+   "level_interval": [
+    28,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity50",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes10",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity51",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity52",
+   "weapon_set": 0,
+   "level_interval": [
+    30,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity55",
+   "weapon_set": 0,
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "AscendancyHuntress1Small1",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyHuntress1Notable1",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "dexterity82_",
+   "weapon_set": 0,
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity81",
+   "weapon_set": 0,
+   "level_interval": [
+    33,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "spear3",
+   "weapon_set": 0,
+   "level_interval": [
+    34,
+    100
+   ]
+  },
+  {
+   "id": "spear5",
+   "weapon_set": 0,
+   "level_interval": [
+    35,
+    100
+   ]
+  },
+  {
+   "id": "spear12",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "spear9",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "spear11",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "spear6",
+   "weapon_set": 0,
+   "level_interval": [
+    37,
+    100
+   ]
+  },
+  {
+   "id": "spear13",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "jewel_slot1970",
+   "weapon_set": 0,
+   "level_interval": [
+    39,
+    100
+   ]
+  },
+  {
+   "id": "spear18",
+   "weapon_set": 0,
+   "level_interval": [
+    40,
+    100
+   ]
+  },
+  {
+   "id": "dexterity54",
+   "weapon_set": 0,
+   "level_interval": [
+    41,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attack6",
+   "weapon_set": 0,
+   "level_interval": [
+    42,
+    100
+   ]
+  },
+  {
+   "id": "attack2",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "attack5",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed57",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed59",
+   "weapon_set": 0,
+   "level_interval": [
+    44,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed60_",
+   "weapon_set": 0,
+   "level_interval": [
+    45,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyHuntress1Small2",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyHuntress1Notable2",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "companions10",
+   "weapon_set": 0,
+   "level_interval": [
+    46,
+    100
+   ]
+  },
+  {
+   "id": "companions11",
+   "weapon_set": 0,
+   "level_interval": [
+    47,
+    100
+   ]
+  },
+  {
+   "id": "companions9",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "companions18",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "companions2",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "attributes28",
+   "weapon_set": 0,
+   "level_interval": [
+    49,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence7",
+   "weapon_set": 0,
+   "level_interval": [
+    50,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes41",
+   "weapon_set": 0,
+   "level_interval": [
+    51,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence66",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes25",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "monkchakra1",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "monkchakra2_",
+   "weapon_set": 0,
+   "level_interval": [
+    53,
+    100
+   ]
+  },
+  {
+   "id": "monkchakra3",
+   "weapon_set": 0,
+   "level_interval": [
+    54,
+    100
+   ]
+  },
+  {
+   "id": "monkchakra6",
+   "weapon_set": 0,
+   "level_interval": [
+    55,
+    100
+   ]
+  },
+  {
+   "id": "chaos4",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "chaos6",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "chaos35",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "attack22",
+   "weapon_set": 0,
+   "level_interval": [
+    57,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed5",
+   "weapon_set": 0,
+   "level_interval": [
+    58,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed30",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "flasks27",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "flasks11",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "flasks38",
+   "weapon_set": 0,
+   "level_interval": [
+    60,
+    100
+   ]
+  },
+  {
+   "id": "flasks6",
+   "weapon_set": 0,
+   "level_interval": [
+    61,
+    100
+   ]
+  },
+  {
+   "id": "evasion24_",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "evasion21",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "evasion28",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "evasion33",
+   "weapon_set": 0,
+   "level_interval": [
+    63,
+    100
+   ]
+  },
+  {
+   "id": "dexterity48",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "unarmed1",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "unarmed3",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "unarmed4_",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyHuntress1Small3",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyHuntress1Notable3",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "unarmed5",
+   "weapon_set": 0,
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "id": "unarmed2",
+   "weapon_set": 0,
+   "level_interval": [
+    67,
+    100
+   ]
+  },
+  {
+   "id": "unarmed11",
+   "weapon_set": 0,
+   "level_interval": [
+    68,
+    100
+   ]
+  },
+  {
+   "id": "evasion27",
+   "weapon_set": 0,
+   "level_interval": [
+    69,
+    100
+   ]
+  },
+  {
+   "id": "evasion22",
+   "weapon_set": 0,
+   "level_interval": [
+    70,
+    100
+   ]
+  },
+  {
+   "id": "evasion32",
+   "weapon_set": 0,
+   "level_interval": [
+    71,
+    100
+   ]
+  },
+  {
+   "id": "attributes9",
+   "weapon_set": 0,
+   "level_interval": [
+    72,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity80",
+   "weapon_set": 0,
+   "level_interval": [
+    73,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes37",
+   "weapon_set": 0,
+   "level_interval": [
+    74,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity75",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity12_",
+   "weapon_set": 0,
+   "level_interval": [
+    76,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "elemental_attacks6",
+   "weapon_set": 0,
+   "level_interval": [
+    77,
+    100
+   ]
+  },
+  {
+   "id": "elemental_attacks8",
+   "weapon_set": 0,
+   "level_interval": [
+    78,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyHuntress1Small4_",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyHuntress1Notable4",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "dexterity76",
+   "weapon_set": 0,
+   "level_interval": [
+    79,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes8_",
+   "weapon_set": 0,
+   "level_interval": [
+    80,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "boss_slaying2_",
+   "weapon_set": 0,
+   "level_interval": [
+    81,
+    100
+   ]
+  },
+  {
+   "id": "boss_slaying7",
+   "weapon_set": 0,
+   "level_interval": [
+    82,
+    100
+   ]
+  },
+  {
+   "id": "boss_slaying4",
+   "weapon_set": 0,
+   "level_interval": [
+    83,
+    100
+   ]
+  },
+  {
+   "id": "boss_slaying10",
+   "weapon_set": 0,
+   "level_interval": [
+    84,
+    100
+   ]
+  },
+  {
+   "id": "azmerianimals38",
+   "weapon_set": 0,
+   "level_interval": [
+    85,
+    100
+   ]
+  },
+  {
+   "id": "azmerianimals39",
+   "weapon_set": 0,
+   "level_interval": [
+    86,
+    100
+   ]
+  },
+  {
+   "id": "azmerianimals42",
+   "weapon_set": 0,
+   "level_interval": [
+    87,
+    100
+   ]
+  },
+  {
+   "id": "deflect39",
+   "weapon_set": 0,
+   "level_interval": [
+    88,
+    100
+   ]
+  },
+  {
+   "id": "deflect38",
+   "weapon_set": 0,
+   "level_interval": [
+    89,
+    100
+   ]
+  },
+  {
+   "id": "deflect41",
+   "weapon_set": 0,
+   "level_interval": [
+    90,
+    100
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "level_interval": [
+    1,
+    15
+   ],
+   "additional_text": "Level 5. Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemCombatFrenzy",
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Level 20. Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion II gives a 30% chance for a second one.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemProfusion",
+     "level_interval": [
+      16,
+      53
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemProfusionTwo",
+     "level_interval": [
+      54,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Level 20. Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemAttrition",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Level 4. Automatic. More damage the longer a rare or boss stays near you. Level 4 is enough and needs little Strength."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSnipersMark",
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "Level 20. Optional. Press it on a boss when it is ready, every 6 seconds. It is the only thing that costs mana: 94 per press at level 20, which regeneration covers.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "level_interval": [
+      66,
+      100
+     ]
+    }
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<blue>{<b>{Hunting Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{20% chance to Maim on Hit}\n<grey>{55% increased Physical Damage}\n<grey>{6% increased Attack Speed}\n\nHunting Spear (level 10). Increased Physical Damage first. Its chance to Maim slows what you hit.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<blue>{<b>{Pelage Targe}}\n<grey>{Grants Skill: Parry}\n<grey>{+24 to maximum Life}\n<grey>{+8% to Cold Resistance}\n\nLife and cold resistance. A targe: 25% block. Leave Parry unused.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<blue>{<b>{Pathfinder Coat}}\n<grey>{+25 to maximum Life}\n<grey>{+8% to Fire Resistance}\n\nLife and fire resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<blue>{<b>{Felt Cap}}\n<grey>{+24 to maximum Life}\n<grey>{+8% to Lightning Resistance}\n\nLife and lightning resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<blue>{<b>{Firm Bracers}}\n<grey>{Adds 2 to 5 Physical Damage to Attacks}\n<grey>{6% increased Attack Speed}\n\nAdded Physical Damage and attack speed.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<blue>{<b>{Laced Boots}}\n<grey>{10% increased Movement Speed}\n<grey>{+8% to Fire Resistance}\n\nMovement speed and fire resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{Adds 2 to 5 Physical Damage to Attacks}\n<grey>{+8% to Lightning Resistance}\n\nAdded Physical Damage and lightning resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{Adds 2 to 5 Physical Damage to Attacks}\n<grey>{+8% to Cold Resistance}\n\nAdded Physical Damage and cold resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<blue>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+22 to maximum Life}\n<grey>{+1 to Level of all Projectile Skills}\n\nLife and Level of all Projectile Skills. The skill levels raise Spear Throw.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{35% increased Life Recovery from Flasks}\n<grey>{+22 to maximum Life}\n\nLife.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Greater Life Flask}}\n\nYour one recovery button.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Greater Mana Flask}}\n\nHardly used: nothing on the main key costs mana.",
+   "slot_x": 1,
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Thawing Charm}}\n\nUsed by itself when you are frozen.",
+   "slot_x": 2,
+   "level_interval": [
+    1,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{War Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{30% increased Projectile Speed with this Weapon}\n<grey>{75% increased Physical Damage}\n<grey>{+105 to Accuracy Rating}\n<grey>{12% increased Attack Speed}\n\nWar Spear (level 21). Accuracy raises your hit chance here.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Crescent Targe}}\n<grey>{Grants Skill: Parry}\n<grey>{+48 to maximum Life}\n<grey>{+18% to Fire Resistance}\n<grey>{+18% to Cold Resistance}\n\nLife and fire and cold resistance. A targe: 25% block. Leave Parry unused.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Studded Vest}}\n<grey>{+50 to maximum Life}\n<grey>{+18% to Fire Resistance}\n<grey>{+18% to Lightning Resistance}\n\nLife and fire and lightning resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Swathed Cap}}\n<grey>{+48 to maximum Life}\n<grey>{+18% to Fire Resistance}\n<grey>{+18% to Cold Resistance}\n\nLife and fire and cold resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Sectioned Bracers}}\n<grey>{+48 to maximum Life}\n<grey>{Adds 3 to 6 Physical Damage to Attacks}\n<grey>{9% increased Attack Speed}\n\nLife, added Physical Damage and attack speed.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Embossed Boots}}\n<grey>{15% increased Movement Speed}\n<grey>{+48 to maximum Life}\n<grey>{+18% to Lightning Resistance}\n\nMovement speed, life and lightning resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+48 to maximum Life}\n<grey>{Adds 3 to 6 Physical Damage to Attacks}\n<grey>{+18% to Cold Resistance}\n\nLife, added Physical Damage and cold resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+48 to maximum Life}\n<grey>{Adds 3 to 6 Physical Damage to Attacks}\n<grey>{Leech 6.4% of Physical Attack Damage as Life}\n\nLife, added Physical Damage and life leech. The leech is your steady recovery.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+48 to maximum Life}\n<grey>{+1 to Level of all Projectile Skills}\n<grey>{+7% to all Elemental Resistances}\n\nLife, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Rawhide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{35% increased Life Recovery from Flasks}\n<grey>{+48 to maximum Life}\n<grey>{+18% to Cold Resistance}\n<grey>{+18% to Lightning Resistance}\n\nLife and cold and lightning resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Giant Life Flask}}\n\nYour one recovery button.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Giant Mana Flask}}\n\nHardly used: nothing on the main key costs mana.",
+   "slot_x": 1,
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Crossblade Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{Prevent +5% of Damage from Deflected Hits}\n<grey>{97% increased Physical Damage}\n<grey>{+146 to Accuracy Rating}\n<grey>{+2 to Level of all Projectile Skills}\n\nCrossblade Spear (level 45). Accuracy is now damage through Penetrate.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Stratified Targe}}\n<grey>{Grants Skill: Parry}\n<grey>{+90 to maximum Life}\n<grey>{+23% to Fire Resistance}\n<grey>{+13% to Chaos Resistance}\n\nLife and fire and chaos resistance. A targe: 25% block. Leave Parry unused.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Corsair Vest}}\n<grey>{+90 to maximum Life}\n<grey>{+23% to Fire Resistance}\n<grey>{+23% to Cold Resistance}\n\nLife and fire and cold resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Corsair Cap}}\n<grey>{+90 to maximum Life}\n<grey>{50% increased Evasion Rating}\n<grey>{+23% to Lightning Resistance}\n\nLife, increased Evasion and lightning resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Fine Bracers}}\n<grey>{+90 to maximum Life}\n<grey>{Adds 5 to 9 Physical Damage to Attacks}\n<grey>{12% increased Attack Speed}\n\nLife, added Physical Damage and attack speed.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Flared Boots}}\n<grey>{20% increased Movement Speed}\n<grey>{+90 to maximum Life}\n<grey>{+23% to Cold Resistance}\n\nMovement speed, life and cold resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+88 to maximum Life}\n<grey>{Adds 5 to 9 Physical Damage to Attacks}\n<grey>{+13% to Chaos Resistance}\n\nLife, added Physical Damage and chaos resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+88 to maximum Life}\n<grey>{Adds 5 to 9 Physical Damage to Attacks}\n<grey>{Leech 7.4% of Physical Attack Damage as Life}\n\nLife, added Physical Damage and life leech. The leech is your steady recovery.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+88 to maximum Life}\n<grey>{+2 to Level of all Projectile Skills}\n<grey>{+10% to all Elemental Resistances}\n\nLife, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+90 to maximum Life}\n<grey>{+23% to Cold Resistance}\n<grey>{+23% to Lightning Resistance}\n\nLife and cold and lightning resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Gargantuan Life Flask}}\n\nYour one recovery button.",
+   "level_interval": [
+    32,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Gargantuan Mana Flask}}\n\nHardly used: nothing on the main key costs mana.",
+   "slot_x": 1,
+   "level_interval": [
+    32,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Stone Charm}}\n\nUsed by itself when you are stunned.",
+   "slot_x": 3,
+   "level_interval": [
+    32,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Swift Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{30% increased Projectile Speed with this Weapon}\n<grey>{122% increased Physical Damage}\n<grey>{+200 to Accuracy Rating}\n<grey>{+2 to Level of all Projectile Skills}\n\nSwift Spear (level 51). Accuracy next to physical damage; an Essence of Battle guarantees 124 to 167.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Carved Targe}}\n<grey>{Grants Skill: Parry}\n<grey>{+108 to maximum Life}\n<grey>{+28% to Fire Resistance}\n<grey>{+14% to Chaos Resistance}\n\nLife and fire and chaos resistance. A targe: 25% block. Leave Parry unused.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Runeforged Smuggler Coat}}\n<grey>{+110 to maximum Life}\n<grey>{+28% to Fire Resistance}\n<grey>{+28% to Cold Resistance}\n\nLife and fire and cold resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Smuggler Coat unforged.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Runeforged Leatherbound Hood}}\n<grey>{+108 to maximum Life}\n<grey>{60% increased Evasion Rating}\n<grey>{+28% to Lightning Resistance}\n\nLife, increased Evasion and lightning resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Leatherbound Hood unforged.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Runeforged Fine Bracers}}\n<grey>{+108 to maximum Life}\n<grey>{Adds 6 to 11 Physical Damage to Attacks}\n<grey>{12% increased Attack Speed}\n\nLife, added Physical Damage and attack speed. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Fine Bracers unforged.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Runeforged Flared Boots}}\n<grey>{25% increased Movement Speed}\n<grey>{+108 to maximum Life}\n<grey>{+28% to Cold Resistance}\n\nMovement speed, life and cold resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Flared Boots unforged.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+108 to maximum Life}\n<grey>{Adds 6 to 11 Physical Damage to Attacks}\n<grey>{+14% to Chaos Resistance}\n\nLife, added Physical Damage and chaos resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+108 to maximum Life}\n<grey>{Adds 6 to 11 Physical Damage to Attacks}\n<grey>{Leech 7.4% of Physical Attack Damage as Life}\n\nLife, added Physical Damage and life leech. The leech is your steady recovery.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+108 to maximum Life}\n<grey>{+2 to Level of all Projectile Skills}\n<grey>{+10% to all Elemental Resistances}\n\nLife, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+108 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+28% to Lightning Resistance}\n\nLife and cold and lightning resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Bladed Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{17% of Blood Loss on enemies Leeched as Life on Killing Blow}\n<grey>{142% increased Physical Damage}\n<grey>{+290 to Accuracy Rating}\n<grey>{+3 to Level of all Projectile Skills}\n\nBladed Spear (level 54). +3 to Level of all Projectile Skills rolls from item level 55.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Defiant Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+145 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{6% additional Physical Damage Reduction}\n\nLife, additional Physical Damage Reduction and fire resistance. A tower shield: 26% block. Leave Raise Shield unused.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Runeforged Layered Vest}}\n<grey>{+145 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+17% to Chaos Resistance}\n\nLife and cold and chaos resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Layered Vest unforged.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Runeforged Velvet Cap}}\n<grey>{+145 to maximum Life}\n<grey>{85% increased Evasion Rating}\n<grey>{+33% to Lightning Resistance}\n\nLife, increased Evasion and lightning resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Velvet Cap unforged.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Runeforged Hardened Bracers}}\n<grey>{+145 to maximum Life}\n<grey>{Adds 9 to 17 Physical Damage to Attacks}\n<grey>{+33% to Fire Resistance}\n\nLife, added Physical Damage and fire resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Hardened Bracers unforged.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Runeforged Leatherplate Boots}}\n<grey>{25% increased Movement Speed}\n<grey>{+145 to maximum Life}\n<grey>{+33% to Cold Resistance}\n\nMovement speed, life and cold resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Leatherplate Boots unforged.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+128 to maximum Life}\n<grey>{Adds 9 to 17 Physical Damage to Attacks}\n<grey>{+17% to Chaos Resistance}\n\nLife, added Physical Damage and chaos resistance.",
+   "level_interval": [
+    54,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+128 to maximum Life}\n<grey>{Adds 9 to 17 Physical Damage to Attacks}\n<grey>{Leech 7.4% of Physical Attack Damage as Life}\n\nLife, added Physical Damage and life leech. The leech is your steady recovery.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+128 to maximum Life}\n<grey>{+2 to Level of all Projectile Skills}\n<grey>{+13% to all Elemental Resistances}\n\nLife, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+145 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+33% to Lightning Resistance}\n\nLife and cold and lightning resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nYour one recovery button.",
+   "level_interval": [
+    54,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nHardly used: nothing on the main key costs mana.",
+   "slot_x": 1,
+   "level_interval": [
+    54,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Massive Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{25% increased Melee Strike Range with this weapon}\n<grey>{145% increased Physical Damage}\n<grey>{+300 to Accuracy Rating}\n<grey>{+3 to Level of all Projectile Skills}\n\nMassive Spear (level 62). Highest physical base here, slower attacks.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Royal Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+165 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{6% additional Physical Damage Reduction}\n\nLife, additional Physical Damage Reduction and fire resistance. A tower shield: 26% block. Leave Raise Shield unused.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Lizardscale Coat}}\n<grey>{+168 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+18% to Chaos Resistance}\n\nLife and cold and chaos resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Runeforged Plumed Cap}}\n<grey>{+150 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{+33% to Lightning Resistance}\n\nLife and fire and lightning resistance. Runeforged for 280 Verisium, from Expedition Remnants. Until you have it, wear Plumed Cap unforged.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Runeforged Engraved Bracers}}\n<grey>{+148 to maximum Life}\n<grey>{Adds 9 to 17 Physical Damage to Attacks}\n<grey>{+33% to Fire Resistance}\n\nLife, added Physical Damage and fire resistance. Runeforged for 165 Verisium, from Expedition Remnants. Until you have it, wear Engraved Bracers unforged.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Runeforged Embroidered Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{+33% to Cold Resistance}\n\nMovement speed, life and cold resistance. Runeforged for 180 Verisium, from Expedition Remnants. Until you have it, wear Embroidered Boots unforged.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+128 to maximum Life}\n<grey>{Adds 9 to 17 Physical Damage to Attacks}\n<grey>{Leech 7.4% of Physical Attack Damage as Life}\n\nLife, added Physical Damage and life leech. The leech is your steady recovery. The base gives resistance to all three elements, which frees the shield for Physical Damage Reduction.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+145 to maximum Life}\n<grey>{+2 to Level of all Projectile Skills}\n<grey>{+13% to all Elemental Resistances}\n\nLife, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+148 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+33% to Lightning Resistance}\n\nLife and cold and lightning resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Staunching Charm}}\n\nUsed by itself when you start bleeding.",
+   "slot_x": 4,
+   "level_interval": [
+    61,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Flying Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{30% increased Projectile Speed with this Weapon}\n<grey>{145% increased Physical Damage}\n<grey>{Adds 24 to 42 Physical Damage}\n<grey>{+400 to Accuracy Rating}\n<grey>{+3 to Level of all Projectile Skills}\n\nFlying Spear (level 78). Before that, keep the Massive Spear. Next line: attack speed.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Fortress Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+170 to maximum Life}\n<grey>{95% increased Armour}\n<grey>{+34% to Fire Resistance}\n<grey>{7% additional Physical Damage Reduction}\n\nLife, increased Armour, additional Physical Damage Reduction and fire resistance. A tower shield: 26% block. Leave Raise Shield unused.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Slipstrike Vest}}\n<grey>{+185 to maximum Life}\n<grey>{95% increased Evasion Rating}\n<grey>{+34% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife, increased Evasion and cold and chaos resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Runeforged Desert Cap}}\n<grey>{+150 to maximum Life}\n<grey>{85% increased Evasion Rating}\n<grey>{+34% to Fire Resistance}\n<grey>{+34% to Lightning Resistance}\n\nLife, increased Evasion and fire and lightning resistance. Runeforged for 375 Verisium, from Expedition Remnants. Until you have it, wear Desert Cap unforged.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Runeforged Grand Bracers}}\n<grey>{+145 to maximum Life}\n<grey>{Adds 12 to 20 Physical Damage to Attacks}\n<grey>{15% increased Attack Speed}\n<grey>{+34% to Fire Resistance}\n\nLife, added Physical Damage, attack speed and fire resistance. Runeforged for 275 Verisium, from Expedition Remnants. Until you have it, wear Grand Bracers unforged.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Runeforged Cavalry Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+145 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nMovement speed, life and cold and chaos resistance. Runeforged for 335 Verisium, from Expedition Remnants. Until you have it, wear Cavalry Boots unforged.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+125 to maximum Life}\n<grey>{Adds 12 to 20 Physical Damage to Attacks}\n<grey>{+34% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife, added Physical Damage and cold and chaos resistance.",
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+125 to maximum Life}\n<grey>{Adds 12 to 20 Physical Damage to Attacks}\n<grey>{Leech 7.4% of Physical Attack Damage as Life}\n<grey>{+34% to Lightning Resistance}\n\nLife, added Physical Damage, life leech and lightning resistance. The leech is your steady recovery.",
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+145 to maximum Life}\n<grey>{6% increased maximum Life}\n<grey>{+2 to Level of all Projectile Skills}\n<grey>{+13% to all Elemental Resistances}\n\nLife, increased maximum life, Level of all Projectile Skills and all elemental resistances. The skill levels raise Spear Throw.",
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+150 to maximum Life}\n<grey>{+34% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife and lightning and chaos resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Flying Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{30% increased Projectile Speed with this Weapon}\n<grey>{158% increased Physical Damage}\n<grey>{Adds 32 to 54 Physical Damage}\n<grey>{+480 to Accuracy Rating}\n<grey>{+3 to Level of all Projectile Skills}\n<grey>{24% increased Attack Speed}\n\nFlying Spear with five good lines. This is the piece to spend on.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Vaal Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+185 to maximum Life}\n<grey>{97% increased Armour}\n<grey>{+34% to Fire Resistance}\n<grey>{7% additional Physical Damage Reduction}\n\nLife, increased Armour, additional Physical Damage Reduction and fire resistance. A tower shield: 26% block. Leave Raise Shield unused.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Slipstrike Vest}}\n<grey>{+205 to maximum Life}\n<grey>{97% increased Evasion Rating}\n<grey>{+34% to Cold Resistance}\n<grey>{+34% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife, increased Evasion and cold, lightning and chaos resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Runeforged Freebooter Cap}}\n<grey>{+165 to maximum Life}\n<grey>{95% increased Evasion Rating}\n<grey>{+34% to Fire Resistance}\n<grey>{+34% to Lightning Resistance}\n\nLife, increased Evasion and fire and lightning resistance. Runeforged for 470 Verisium, from Expedition Remnants. Until you have it, wear Freebooter Cap unforged.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Runeforged Polished Bracers}}\n<grey>{+145 to maximum Life}\n<grey>{Adds 12 to 20 Physical Damage to Attacks}\n<grey>{15% increased Attack Speed}\n<grey>{+34% to Fire Resistance}\n\nLife, added Physical Damage, attack speed and fire resistance. Runeforged for 335 Verisium, from Expedition Remnants. Until you have it, wear Polished Bracers unforged.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Runeforged Drakeskin Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+145 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nMovement speed, life and cold and chaos resistance. Runeforged for 415 Verisium, from Expedition Remnants. Until you have it, wear Drakeskin Boots unforged.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+165 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife and cold and chaos resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  }
+ ]
+}
