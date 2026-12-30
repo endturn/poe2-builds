@@ -121,6 +121,7 @@ Your ascendancy skill does not exist before level 22, so `act1` (and the first p
 - A passive is a name (`"Raw Destruction"`) or an id (`"#17973"` or `17973`). Path of Building allocates the shortest path to it, so list the notables, keystones and jewel sockets you want, in the order you want them taken. That order becomes the level-by-level order in the guide.
 - If a name is ambiguous or the automatic path is not the one you want, the compiler tells you; use ids, and list intermediate nodes to force a route.
 - `ascendancy` takes names from `tools/q <Class> <Ascendancy> ascendancy`.
+- An ascendancy passive that grants passive points ("Grants 4 Passive Skill Point") raises the points available from its stage on. The compiler and the page count them; do not set a total yourself.
 - Attribute travel nodes are chosen for you: first to cover unmet gem and gear requirements, the rest as `default_attribute`. To force one, use `{ "node": <id>, "attr": "Dexterity" }`.
 - Choice nodes take `{ "node": "Venom Draught", "choice": "Venom Draught of the Veil" }`.
 - Do not use weapon-set passive points.

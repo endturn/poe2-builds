@@ -328,7 +328,9 @@ local function applyStage(stageIndex, record)
 	local output = build.calcsTab.mainOutput or {}
 	local used, ascUsed = lib.countPoints(spec)
 	res.points = {
-		used = used, available = stage.passive_points or lib.pointsAtLevel(stage.level),
+		-- Some ascendancy passives grant passive points (Pathfinder's Path Seeker): Path of
+		-- Building adds them up as ExtraPoints.
+		used = used, available = stage.passive_points or (lib.pointsAtLevel(stage.level) + (output.ExtraPoints or 0)),
 		ascendancy_used = ascUsed, ascendancy_available = stage.ascendancy_points or lib.ascendancyPointsAtLevel(stage.level),
 	}
 	if res.points.used > res.points.available then
@@ -340,6 +342,13 @@ local function applyStage(stageIndex, record)
 			res.points.ascendancy_used, res.points.ascendancy_available, stage.level))
 	end
 
+	local function choiceParent(node)
+		if not node.isMultipleChoiceOption then return nil end
+		for _, other in ipairs(node.linked or {}) do
+			if other.isMultipleChoice and other.alloc then return other.dn end
+		end
+		return nil
+	end
 	res.nodes = {}
 	for id, node in pairs(spec.allocNodes) do
 		if node.type ~= "ClassStart" and node.type ~= "AscendClassStart" then
@@ -351,6 +360,9 @@ local function applyStage(stageIndex, record)
 				-- costs no point (Smith's Masterwork) is still on the tree: others connect through it.
 				free = (node.isFreeAllocate and not node.ascendancyName) or nil,
 				no_cost = (node.isFreeAllocate and node.ascendancyName and true) or nil,
+				-- choice_of: this passive is the option picked on a passive that offers several
+				-- (Path of the Sorceress on Path Seeker). It costs no point of its own.
+				choice_of = choiceParent(node),
 				stage = allocationStage[id],
 			})
 		end

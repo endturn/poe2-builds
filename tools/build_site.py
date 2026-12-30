@@ -71,11 +71,43 @@ def points_at_level(level):
     return level - 1 + 2 * sum(1 for q in QUEST_POINT_LEVELS if level >= q)
 
 
-def level_for_point(n):
-    for level in range(1, 101):
-        if points_at_level(level) >= n:
-            return level
-    return 100
+GRANTED_POINTS = re.compile(r"Grants (\d+) Passive Skill Points?")
+
+
+def allocation_levels(result, node_index):
+    """The level at which each passive is taken, following the allocation order.
+
+    Ascendancy passives come at the levels of the trials. An option picked on a passive that
+    offers several (choice_of) comes with that passive. Passive points that an ascendancy
+    passive grants are there to spend from its level on."""
+    order = [n for n in result.get("allocation_order", [])
+             if node_index.get(n) and not node_index[n].get("free")]
+    levels, grants = {}, []
+    asc_point, last = 0, ASCENDANCY_LEVELS[0]
+    for node_id in order:
+        node = node_index[node_id]
+        if not node.get("ascendancy"):
+            continue
+        if node.get("choice_of"):
+            level = last
+        else:
+            level = ASCENDANCY_LEVELS[min(asc_point, len(ASCENDANCY_LEVELS) - 1)]
+            if not node.get("no_cost"):
+                asc_point += 1
+        levels[node_id] = last = level
+        for stat in node.get("stats") or []:
+            found = GRANTED_POINTS.search(stat)
+            if found:
+                grants.append((level, int(found.group(1))))
+    point = 0
+    for node_id in order:
+        if node_index[node_id].get("ascendancy"):
+            continue
+        point += 1
+        levels[node_id] = next(
+            (level for level in range(1, 101)
+             if points_at_level(level) + sum(n for at, n in grants if at <= level) >= point), 100)
+    return levels
 
 
 def pob_code(xml_text):
@@ -282,19 +314,13 @@ def planner_file(spec, result, node_index, only_last=False):
     if internal:
         data["ascendancy"] = internal
     passives = []
-    point, asc_point = 0, 0
+    levels = allocation_levels(result, node_index)
     for node_id in result.get("allocation_order", []):
         node = node_index.get(node_id)
         if not node or node.get("free") or not node.get("string_id"):
             continue
         entry = {"id": node["string_id"], "weapon_set": 0}
-        if node.get("ascendancy"):
-            level = ASCENDANCY_LEVELS[min(asc_point, len(ASCENDANCY_LEVELS) - 1)]
-            if not node.get("no_cost"):
-                asc_point += 1
-        else:
-            point += 1
-            level = level_for_point(point)
+        level = levels[node_id]
         if not only_last:
             entry["level_interval"] = [level, 100]
         if node.get("attribute"):
@@ -512,18 +538,7 @@ def build_page(spec, result):
             if node.get("attribute"):
                 node_index[node["id"]] = node
     # level at which each passive point is taken
-    levels, point, asc_point = {}, 0, 0
-    for node_id in result.get("allocation_order", []):
-        node = node_index.get(node_id)
-        if not node or node.get("free"):
-            continue
-        if node.get("ascendancy"):
-            levels[node_id] = ASCENDANCY_LEVELS[min(asc_point, 7)]
-            if not node.get("no_cost"):
-                asc_point += 1
-        else:
-            point += 1
-            levels[node_id] = level_for_point(point)
+    levels = allocation_levels(result, node_index)
 
     buttons = spec.get("buttons", {})
     maps_keys, maps_label = keys_html(buttons.get("maps"), big=True)
@@ -599,8 +614,10 @@ def build_page(spec, result):
         xml_path = OUT / slug / (stage.get("xml_file") or "")
         code = pob_code(xml_path.read_text(encoding="utf-8")) if stage.get("xml_file") and xml_path.exists() else ""
         points = stage.get("points", {})
-        asc_new = [node_index[n] for n in stage.get("new_nodes", []) if node_index.get(n, {}).get("ascendancy") and node_index[n].get("type") != "Normal"]
-        asc_small = [node_index[n] for n in stage.get("new_nodes", []) if node_index.get(n, {}).get("ascendancy") and node_index[n].get("type") == "Normal"]
+        asc_all = [node_index[n] for n in stage.get("new_nodes", []) if node_index.get(n, {}).get("ascendancy")]
+        asc_new = [n for n in asc_all if n.get("type") != "Normal"]
+        asc_small = [n for n in asc_all if n.get("type") == "Normal" and not n.get("choice_of")]
+        asc_choice = {n["choice_of"]: n for n in asc_all if n.get("choice_of")}
         quest_new = [node_index[n] for n in stage.get("new_nodes", []) if node_index.get(n, {}).get("free")]
         body.append(f'<article class="stage" id="stage-{esc(stage["id"])}" data-stage="{esc(stage["id"])}">')
         body.append(f'<header><h3 tabindex="-1">{esc(stage.get("label"))}: levels {prev_level} to {stage["level"]}</h3>'
@@ -613,7 +630,13 @@ def build_page(spec, result):
             names = ", ".join(f"<b>{esc(n['name'])}</b>" for n in asc_new)
             small = f" (through {len(asc_small)} small ascendancy passive{'s' if len(asc_small) != 1 else ''})" if asc_small else ""
             body.append(f'<p>Ascendancy: {names or "small passives only"}{small}.</p>')
-            body.append("<ul>" + "".join(f"<li><b>{esc(n['name'])}</b>: {esc(' / '.join(n.get('stats') or []))}</li>" for n in asc_new) + "</ul>")
+            lines = []
+            for n in asc_new:
+                picked = asc_choice.get(n["name"])
+                stats = esc(" / ".join((n.get("stats") or []) + ((picked.get("stats") or []) if picked else [])))
+                choose = f" Choose <b>{esc(picked['name'])}</b>." if picked else ""
+                lines.append(f"<li><b>{esc(n['name'])}</b>:{choose} {stats}</li>")
+            body.append("<ul>" + "".join(lines) + "</ul>")
         if quest_new:
             body.append("<p>Campaign rewards to pick up: " + ", ".join(
                 f"{esc(n['name'])} ({esc(' / '.join(n.get('stats') or []))})" for n in quest_new) + ".</p>")
