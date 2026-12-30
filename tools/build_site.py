@@ -290,7 +290,8 @@ def planner_file(spec, result, node_index, only_last=False):
         entry = {"id": node["string_id"], "weapon_set": 0}
         if node.get("ascendancy"):
             level = ASCENDANCY_LEVELS[min(asc_point, len(ASCENDANCY_LEVELS) - 1)]
-            asc_point += 1
+            if not node.get("no_cost"):
+                asc_point += 1
         else:
             point += 1
             level = level_for_point(point)
@@ -517,7 +518,8 @@ def build_page(spec, result):
             continue
         if node.get("ascendancy"):
             levels[node_id] = ASCENDANCY_LEVELS[min(asc_point, 7)]
-            asc_point += 1
+            if not node.get("no_cost"):
+                asc_point += 1
         else:
             point += 1
             levels[node_id] = level_for_point(point)

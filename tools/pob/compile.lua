@@ -325,7 +325,11 @@ local function applyStage(stageIndex, record)
 			push(res.nodes, {
 				id = id, string_id = node.stringId, name = node.dn, type = node.type,
 				stats = lib.nodeStats(node), ascendancy = node.ascendancyName,
-				attribute = node.isAttribute or nil, free = node.isFreeAllocate or nil,
+				attribute = node.isAttribute or nil,
+				-- free: a quest reward, which is not a point on the tree. An ascendancy passive that
+				-- costs no point (Smith's Masterwork) is still on the tree: others connect through it.
+				free = (node.isFreeAllocate and not node.ascendancyName) or nil,
+				no_cost = (node.isFreeAllocate and node.ascendancyName and true) or nil,
 				stage = allocationStage[id],
 			})
 		end
