@@ -1,0 +1,1661 @@
+{
+ "slug": "tactician",
+ "name": "Rank and File",
+ "class": "Mercenary",
+ "ascendancy": "Tactician",
+ "default_attribute": "Strength",
+ "tagline": "Insect swarms and a wolf pack fight with a quarter of your mace's damage while you stand behind a tower shield. From level 26 you press nothing.",
+ "buttons": {
+  "maps": "0",
+  "bosses": "0",
+  "maps_detail": "From level 26: nothing. Ravenous Swarm, Wolf Pack, the Brutes and the curse aura all work while you walk. Levels 1 to 25: hold one attack, Armour Piercing Rounds; the same held key reloads the crossbow.",
+  "bosses_detail": "Nothing. Stand within 4 metres of the boss so the swarms reach it, step out of slams, and drink your life flask when you need it. An optional War Banner is priced under \"The banner question\"."
+ },
+ "summary": [
+  "Rank and File is a minion build without a sceptre. You carry a one-handed mace and a tower shield and never swing. The Tactician passive Watch How I Do It gives every ally near you added attack damage equal to 25% of your mace's damage.",
+  "The allies are chosen to use that: up to five insect swarms and six wolves that attack often, and one or two Skeletal Brutes with the Spirit that is left. A Solid Plan halves the cost of Persistent Buffs, so the swarms, a curse aura and one to three defensive buffs fit next to them.",
+  "By Path of Building's numbers the minions deal 112,809 damage per second together at level 90, and you have an effective hit pool of 45,891. The swarms reach only 4 metres, so you play it by standing close. Choose it if you want to walk into things and watch them die. Do not choose it if you like to keep your distance or want the highest damage: the same character with a sceptre deals more than twice as much and is far easier to kill."
+ ],
+ "how_it_works": [
+  {
+   "title": "Your mace, their hands",
+   "text": "Watch How I Do It adds 25% of the main hand weapon's damage to the attacks of allies in your Presence, a circle of 4 metres that Warlord Leader widens. Small, fast minions gain the most. At level 90 the minions deal 112,809 damage per second with the passive and 83,287 without it. At level 65 it is 23,091 against 15,949."
+  },
+  {
+   "title": "What half-price Spirit buys",
+   "text": "A Solid Plan halves the reservation of Persistent Buffs: Ravenous Swarm, Blasphemy, Time of Need, Magma Barrier and Wind Dancer. It does not touch Wolf Pack or skeletons. At level 65 and 78 all five are on for 75 Spirit instead of 150. At level 90 three are on for 45 instead of 90, and the difference pays for most of the second Brute, which is 11% of the damage."
+  },
+  {
+   "title": "The curse aura",
+   "text": "Vulnerability inside Blasphemy makes hits ignore part of the target's armour. It is a small layer and worth its 30 Spirit, not more: 10% more damage on a normal monster at level 90, 17% at level 31, and 7% on Path of Building's boss."
+  },
+  {
+   "title": "How you stay alive",
+   "text": "You stand in the crowd, so the defence comes first. The tower shield is the largest part: without it the hit pool at level 65 is 6,677 instead of 17,033. Loyalty sends 10% of hit damage to the wolves. Stay Light, Use Cover defends with 200% of your armour, at the price of a 50% cap on physical damage reduction and on evasion. Time of Need heals in the background."
+  },
+  {
+   "title": "The banner question",
+   "text": "A Tactician can have banners that fill by themselves at 5 Glory per second (Whoever Pays Best). A banner still has to be placed with a key press: one press every 20 seconds for 10 seconds of War Banner. While it stands, damage at level 90 goes from 112,809 to 169,734, so about 25% more on average. It would cost the pair that gives Stay Light, Use Cover, and 15 Spirit. This guide does not take it."
+  }
+ ],
+ "strengths": [
+  "Nothing is pressed from level 26, in maps and on bosses.",
+  "Hit pool 17,033 at level 65, 31,012 at level 78 and 45,891 at level 90. Largest physical hit survived: 3,181, 4,261 and 4,885.",
+  "112,809 damage per second for all minions together at level 90 on Path of Building's default boss.",
+  "Almost half of the damage comes from swarms that cannot be targeted or hurt.",
+  "One damage item. A better mace improves every minion at once, and no unique item is needed.",
+  "No mana cost from level 26."
+ ],
+ "weaknesses": [
+  "Short reach. The swarms attack only within 4 metres of you. You have to walk up to everything, bosses included.",
+  "Slow before level 38. Watch How I Do It is the build's engine, and acts 1 to 3 are played without it.",
+  "One physical hit above 4,885 still kills you at level 90. We tried the layers in reach. Iron Reflexes raises that to 5,483 but costs eight points and lowers the hit pool to 36,603. Polish That Gear is worth almost nothing against big hits.",
+  "Chaos resistance is 34% at level 60 and 51% at level 65 with the listed gear; 75% comes only at level 90.",
+  "The wolves can die, and Loyalty costs them 30% of their life. A dead wolf returns by itself.",
+  "You do not choose targets.",
+  "Path of Building assumes that every minion is in your Presence and that the boss stands still. Real boss damage will be lower."
+ ],
+ "originality": "The parts are known; this combination is our own. Ravenous Swarm (1,004 of 10,422 characters on the self-found ladder) and Blasphemy (1,492) are common. Wolf Pack (111) and Skeletal Brute (87) are rare. The engine here is the Tactician's own: a mace you never swing, lent to fast attackers through Watch How I Do It, with half-price Persistent Buffs filling the Spirit around them. The published Supporting Fire Tactician was moved to the dead builds by Maxroll in 1.0, and this guide shares nothing with it. We know of no published version of this build and have not checked every site, so treat it as untested.",
+ "evidence": "The passive and gem texts are from the 1.0 game data. All damage and defence figures come from Path of Building. Totals for all minions are its Full DPS, which counts one poison on a target however many swarms bite it. Its default enemy is a pinnacle boss; where a figure is for a normal monster the text says so. Monster life is from its tables: 6,555 at level 65, 23,118 at level 78 and 24,852 at level 79, before map modifiers. The ladder shows that Ravenous Swarm and Blasphemy are played on self-found characters. It does not show this build at tier 15. We count swarms and wolves at the level of the gem itself. + to Level of all Minion Skills should raise the gem past the next step in some stages, which would give one more of them; that is not in the figures.",
+ "verify_in_game": [
+  {
+   "claim": "The build clears tier 15 with nothing pressed. On paper the minions deal 118,522 damage per second to a normal monster, about five times its life.",
+   "status": "unverified",
+   "if_false": "Stay in tiers 8 to 12 and improve the mace. If damage is the problem, use the sceptre swap described under upgrades."
+  },
+  {
+   "claim": "Watch How I Do It adds its damage to wolves and swarms in full proportion. The passive says Allies, and Path of Building applies it to every minion, scaled by each minion's own damage.",
+   "status": "inferred",
+   "if_false": "At worst the minions deal 83,287 instead of 112,809 at level 90. The play stays the same. Then take minion levels before mace damage."
+  },
+  {
+   "claim": "Swarms and wolves stay in your Presence. The swarms attack within 4 metres of you, which is the base Presence radius. Wolves may chase further.",
+   "status": "inferred",
+   "if_false": "Walk closer to the wolves' target, or put a jewel with increased Presence Area of Effect in a socket."
+  },
+  {
+   "claim": "A Solid Plan halves Blasphemy, Ravenous Swarm, Time of Need, Magma Barrier and Wind Dancer. All are Persistent Buffs by their tags, and Path of Building halves them.",
+   "status": "inferred",
+   "if_false": "Look at the reservation in the skills panel. Leave out Wind Dancer, then Magma Barrier, then the Brute."
+  },
+  {
+   "claim": "Loyalty on Wolf Pack sends 10% of the damage you take from hits to the wolves. Path of Building counts it once.",
+   "status": "inferred",
+   "if_false": "Use Heft in its place. The largest physical hit survived at level 90 is then 4,486 instead of 4,885."
+  },
+  {
+   "claim": "Concentrated Area, Heavy Swing and Heft work on the swarms' attacks. Path of Building accepts each one.",
+   "status": "inferred",
+   "if_false": "Look at the supported skill in the game's skill details. Replace one that does nothing with Escalating Poison."
+  },
+  {
+   "claim": "Magma Barrier's block and Wind Dancer's evasion work without raising the shield or attacking. The gem texts say so. They are not in our figures: at level 78 they would add up to 1,654 and 2,331 to the hit pool.",
+   "status": "inferred",
+   "if_false": "Leave them out; every figure in this guide stands without them."
+  }
+ ],
+ "guild_handoffs": [
+  {
+   "item": "One-handed maces with high physical damage",
+   "why": "The one damage item of the build. Attack speed and critical chance on it do not matter here, so a mace that is slow or plain for others is fine."
+  },
+  {
+   "item": "Solar Amulets with + to Level of all Minion Skills or + to Spirit",
+   "why": "The build uses one from Act 2 to the end."
+  },
+  {
+   "item": "Tower shields with life and increased Armour",
+   "why": "This build lives behind one, and a better one is felt at once."
+  }
+ ],
+ "crafting": [
+  {
+   "slot": "Weapon 1 (one-handed mace)",
+   "steps": [
+    "Bases: Construct Hammer (level 36), Bandit Mace (59), Structured Hammer (62), Flanged Mace (67), Fortified Hammer (79). Take the highest average damage; ignore attack speed.",
+    "Prefixes: increased Physical Damage (110-134% from item level 46, 135-154% from 60, 155-169% from 75), flat physical damage, then the hybrid of physical damage and accuracy.",
+    "Strength is the only suffix that helps. Do not add elemental damage: Brutality halves it.",
+    "Fill the sockets with Iron Runes, Greater ones from level 30."
+   ]
+  },
+  {
+   "slot": "Weapon 2 (tower shield)",
+   "steps": [
+    "Any tower shield base of your level has 26% block.",
+    "Prefixes: life, then increased Armour. Suffixes: fire or cold resistance, then chaos resistance."
+   ]
+  },
+  {
+   "slot": "Amulet and helmet",
+   "steps": [
+    "+ to Level of all Minion Skills is a suffix on both: +1 from item level 5, +2 from 41, and +3 on amulets from 75.",
+    "The amulet base is a Solar Amulet. Then + to Spirit and life as prefixes.",
+    "Intelligence rolls on amulets, rings and helmets, not on Armour and Evasion gloves or boots."
+   ]
+  },
+  {
+   "slot": "Body Armour",
+   "steps": [
+    "Bases with both Armour and Evasion. + to Spirit and life are the first two prefixes: Spirit 47-50 from item level 54, 54-56 from 65, 57-61 from 78.",
+    "Then increased Armour and Evasion, the missing resistance and chaos resistance."
+   ]
+  },
+  {
+   "slot": "Gloves, boots, rings and belt",
+   "steps": [
+    "Life first, then resistances. Boots need movement speed before anything else.",
+    "Put a resistance rune in a spare socket before you replace a good piece."
+   ]
+  }
+ ],
+ "endgame": {
+  "atlas": "Favour maps with narrow or medium layouts, where monsters come to you. Avoid modifiers that give monsters extra physical damage or penetration, and be careful with ground effects: you stand in the crowd. Take what you like on the Atlas; the build has no special need.",
+  "upgrades": [
+   "The sceptre swap, for damage: a Hallowed Sceptre with minion levels, ally damage and Spirit in place of the shield, and five Brutes. All minions together go from 112,809 to 269,338. The hit pool falls from 45,891 to 16,627 and the largest physical hit survived from 4,885 to 4,328. You also have to find the lost fire resistance elsewhere. Try it when a boss takes too long, not as a first step.",
+   "A Fortified Hammer with better rolls on all three physical prefixes.",
+   "A fifth good modifier on helmet, gloves and boots: elemental or chaos resistance on suffixes.",
+   "20% quality on Wolf Pack: the gem gives up to one more wolf and up to 20% more wolf attack speed.",
+   "Iron Reflexes, eight points away, if single large physical hits are what kills you: 5,483 instead of 4,885, for a smaller hit pool."
+  ],
+  "pinnacle": "Path of Building's 112,809 is against a boss that stands still. In a real fight you have to stay within 4 metres for almost half of the damage, so expect much less. Nothing changes in the plan: stay close, walk out of slams, drink. The sceptre swap is the version to bring if the fight takes too long. We do not claim more than the first pinnacle fights."
+ },
+ "config": {},
+ "stages": [
+  {
+   "id": "act1",
+   "label": "Act 1",
+   "level": 15,
+   "goal": "Hold a crossbow. Add Ravenous Swarm at level 10. Walk the tree to Warlord Leader.",
+   "passives": [
+    "Warlord Leader",
+    "Battle-hardened",
+    "#28693",
+    {
+     "node": 51299,
+     "attr": "Strength"
+    },
+    {
+     "node": 25374,
+     "attr": "Dexterity"
+    },
+    {
+     "node": 28510,
+     "attr": "Dexterity"
+    },
+    {
+     "node": 31903,
+     "attr": "Dexterity"
+    },
+    {
+     "node": 35265,
+     "attr": "Dexterity"
+    },
+    {
+     "node": 38876,
+     "attr": "Dexterity"
+    },
+    {
+     "node": 42350,
+     "attr": "Dexterity"
+    },
+    {
+     "node": 45969,
+     "attr": "Dexterity"
+    },
+    {
+     "node": 48670,
+     "attr": "Dexterity"
+    },
+    {
+     "node": 53589,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 61438,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 61490,
+     "attr": "Intelligence"
+    }
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gembloom Skull",
+    "Head of the Winter Wolf",
+    "Candlemass' Essence"
+   ],
+   "passive_notes": "Go to Warlord Leader (Allies in your Presence deal 40% increased Damage), then Battle-hardened. Attribute nodes: eight Dexterity (accuracy for the crossbow), three Intelligence, one Strength.",
+   "skills": [
+    {
+     "gem": "Armour Piercing Rounds",
+     "level": 5,
+     "supports": [
+      "Rapid Attacks I",
+      "Lightning Attunement"
+     ],
+     "main": true,
+     "note": "Held. Your only button until level 26. When the clip is empty the same held key reloads it; that pause is normal. 2 Mana per clip against 6.3 Mana regenerated per second. Hit chance 71% against Path of Building's default boss, 100% against normal monsters. Rapid Attacks I fires faster, Lightning Attunement adds lightning damage."
+    },
+    {
+     "gem": "Ravenous Swarm",
+     "level": 5,
+     "supports": [
+      "Brutality I",
+      "Concentrated Area"
+     ],
+     "count": 3,
+     "full_dps": true,
+     "note": "Automatic. Up to 3 insect swarms appear when enemies are near and attack anything within 4 metres of you. Nothing can target or hurt them. Their hits poison and break armour. From level 10, with the 30 Spirit from the King in the Mists."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nFirst Command\nSturdy Crossbow\nItem Level: 14\nAdds 1 to 15 Lightning Damage\n56% increased Physical Damage\n+40 to Accuracy Rating",
+     "advice": "Any crossbow with increased Physical Damage. Sturdy Crossbow from level 10. Accuracy helps more than it looks. Check the vendor after every level-up."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: MAGIC\nGuarded Helm\nItem Level: 12\n+22 to maximum Life\n+8% to Lightning Resistance",
+     "advice": "Any helmet with life."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: MAGIC\nRogue Armour\nItem Level: 13\n+24 to maximum Life\n+8% to Lightning Resistance",
+     "advice": "Armour and Evasion body armour with life."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: MAGIC\nRingmail Gauntlets\nItem Level: 10\n+20 to maximum Life",
+     "advice": "Any gloves with life."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: MAGIC\nMail Sabatons\nItem Level: 12\n10% increased Movement Speed\n+8% to Fire Resistance",
+     "advice": "Movement speed first."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 10\nImplicits: 1\n+12 to Intelligence\n+20 to maximum Life",
+     "advice": "Intelligence for Ravenous Swarm: a Lapis Amulet covers it."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 13\nImplicits: 1\n+24% to Cold Resistance\n+20 to maximum Life",
+     "advice": "Cold resistance for Count Geonor."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+20 to maximum Life\n+8% to Fire Resistance",
+     "advice": "Life or a resistance. An Iron Ring helps the crossbow."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 10\n+22 to maximum Life",
+     "advice": "Any belt with life."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGreater Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGreater Mana Flask",
+     "advice": "The best mana flask your level allows. You need it only while you hold the crossbow."
+    }
+   ],
+   "gear_priorities": [
+    "Physical damage on the crossbow.",
+    "28 Intelligence for Ravenous Swarm.",
+    "Movement speed on boots.",
+    "Life."
+   ],
+   "notes": [
+    "Buttons: 1. Hold Armour Piercing Rounds. Ravenous Swarm runs by itself from level 10.",
+    "The page figure, 23, is the crossbow alone against Path of Building's default boss. On a normal monster of your level the crossbow is 76 and the three swarms together 167.",
+    "406 Life and no shield: keep moving while you shoot.",
+    "Spirit left over: 0."
+   ],
+   "config": {}
+  },
+  {
+   "id": "act2",
+   "label": "Act 2",
+   "level": 31,
+   "goal": "Take A Solid Plan at level 22. At level 26 swap the crossbow for a mace and a tower shield, add Wolf Pack and the curse aura, and stop pressing buttons.",
+   "passives": [
+    "#4725",
+    {
+     "node": 1200,
+     "attr": "Strength"
+    },
+    {
+     "node": 4140,
+     "attr": "Strength"
+    },
+    {
+     "node": 8600,
+     "attr": "Strength"
+    },
+    {
+     "node": 16845,
+     "attr": "Strength"
+    },
+    {
+     "node": 20874,
+     "attr": "Strength"
+    },
+    {
+     "node": 21387,
+     "attr": "Strength"
+    },
+    {
+     "node": 22975,
+     "attr": "Strength"
+    },
+    {
+     "node": 27296,
+     "attr": "Strength"
+    },
+    {
+     "node": 27439,
+     "attr": "Strength"
+    },
+    {
+     "node": 28982,
+     "attr": "Strength"
+    },
+    {
+     "node": 29611,
+     "attr": "Dexterity"
+    },
+    {
+     "node": 32474,
+     "attr": "Dexterity"
+    },
+    {
+     "node": 33722,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 41768,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 47931,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 53719,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 59777,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 59785,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 63114,
+     "attr": "Intelligence"
+    }
+   ],
+   "ascendancy": [
+    "#29162",
+    "A Solid Plan"
+   ],
+   "quest": [
+    "Sisters of Garukhan",
+    {
+     "node": "Clan Relics",
+     "choice": "Kabala Clan Relic"
+    }
+   ],
+   "passive_notes": "This is the long walk: 19 attribute nodes on the way to the minion clusters, and they pay for every gem and item later. Ten Strength, seven Intelligence, two Dexterity. At level 22 take A Solid Plan. Your damage comes from gems and gear in this act, not from the tree.",
+   "skills": [
+    {
+     "gem": "Ravenous Swarm",
+     "level": 9,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Rapid Attacks I"
+     ],
+     "count": 4,
+     "full_dps": true,
+     "main": true,
+     "note": "Automatic. Up to 4 insect swarms appear when enemies are near and attack anything within 4 metres of you. Nothing can target or hurt them. Their hits poison and break armour. 15 Spirit instead of 30."
+    },
+    {
+     "gem": "Wolf Pack",
+     "level": 9,
+     "supports": [
+      "Brutality II",
+      "Rapid Attacks I",
+      "Loyalty"
+     ],
+     "count": 4,
+     "full_dps": true,
+     "note": "Automatic. 4 wolves; a dead one comes back by itself. Costs the full 60 Spirit: A Solid Plan does not cover it. Loyalty: 10% of the damage you take from hits goes to the wolves first."
+    },
+    {
+     "gem": "Blasphemy",
+     "level": 9,
+     "supports": [
+      {
+       "gem": "Vulnerability",
+       "level": 9
+      }
+     ],
+     "label": "Vulnerability aura",
+     "note": "Automatic. Turns Vulnerability into an aura around you: hits ignore part of the armour of every enemy in it. 30 Spirit instead of 60. A curse does not affect monsters far above its gem level, so level Vulnerability with every Uncut Skill Gem you can spare."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 9,
+     "supports": [],
+     "note": "Automatic. Every 8 to 9 seconds it heals you and removes curses and elemental ailments. The heal grows from 117 Life at gem level 8 to 628 at level 20. 15 Spirit instead of 30."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nDrill Order\nPlated Mace\nItem Level: 30\n74% increased Physical Damage\nAdds 8 to 14 Physical Damage\n+15 to Strength",
+     "advice": "Buy it before level 26. Until Watch How I Do It at level 38 its damage does nothing, so any one-handed mace with Strength on it will do."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nShield Wall\nRampart Tower Shield\nItem Level: 29\n+48 to maximum Life\n+18% to Cold Resistance\n+18% to Fire Resistance",
+     "advice": "A tower shield, never a sceptre by default: it supplies more than half of your effective hit pool. Life, then the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nField Cap\nCowled Helm\nItem Level: 28\n+46 to maximum Life\n+1 to Level of all Minion Skills\n+18% to Lightning Resistance",
+     "advice": "+ to Level of all Minion Skills first (+1), then life, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nPay Chest\nCloaked Mail\nItem Level: 29\n+48 to maximum Life\n+35 to Spirit\n+18% to Cold Resistance",
+     "advice": "+ to Spirit and life are both needed, then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRough Grip\nLayered Gauntlets\nItem Level: 27\n+44 to maximum Life\n+18% to Fire Resistance\n+17% to Cold Resistance",
+     "advice": "Life and resistances."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nLong March\nBraced Sabatons\nItem Level: 26\n15% increased Movement Speed\n+44 to maximum Life\n+17% to Cold Resistance",
+     "advice": "Movement speed first, then life, then resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nMuster Roll\nSolar Amulet\nItem Level: 31\nImplicits: 1\n+12 to Spirit\n+35 to Spirit\n+44 to maximum Life\n+1 to Level of all Minion Skills",
+     "advice": "Solar Amulet for the 12 Spirit on its base (drops from level 30). Then minion levels, + to Spirit and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n+42 to maximum Life\n+17% to Lightning Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+42 to maximum Life\n+17% to Fire Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nKit Strap\nWide Belt\nItem Level: 28\nImplicits: 1\n25% increased Flask Charges gained\n+46 to maximum Life\n+17% to Fire Resistance\n+17% to Lightning Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nColossal Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nColossal Mana Flask",
+     "advice": "The best mana flask your level allows. You need it only while you hold the crossbow."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is dangerous for a character that stands close."
+    }
+   ],
+   "gear_priorities": [
+    "Spirit: body armour and Solar Amulet. The build needs 120 at level 26 to 31; until you have it, leave out Time of Need.",
+    "A tower shield with life.",
+    "Resistances. The listed gear is a little short on cold (70%).",
+    "Minion levels on helmet and amulet."
+   ],
+   "notes": [
+    "Buttons: 1 until level 26 (the crossbow), then 0.",
+    "Wolf Pack, Blasphemy and Time of Need all need level 26. Swap to mace and tower shield on the day all of them are in. If the Spirit is short, take Ravenous Swarm, Wolf Pack and Blasphemy first.",
+    "Early on this is slow. All minions together show 1,600 damage per second on a normal level 31 monster and 436 on the default boss. If a campaign boss drags, use the crossbow again for that fight; it costs you the shield.",
+    "No skill costs mana from here on.",
+    "Hit pool 3,132; largest physical hit survived 1,140. Loyalty counts in these two figures.",
+    "The page figure is one swarm. Spirit left over: 1."
+   ],
+   "config": {}
+  },
+  {
+   "id": "act3",
+   "label": "Act 3",
+   "level": 45,
+   "goal": "Watch How I Do It at level 38 is the turning point: from then on the mace matters.",
+   "passives": [
+    "Bringer of Order",
+    "Holy Protector",
+    "#17229",
+    "Backup Plan",
+    "Prism Guard",
+    "Core of the Guardian",
+    "#47150",
+    "#44836"
+   ],
+   "ascendancy": [
+    "#32560",
+    "Watch How I Do It"
+   ],
+   "quest": [
+    "Gemrot Skull",
+    "The Flame Core",
+    {
+     "node": "Venom Draught",
+     "choice": "Venom Draught of the Veil"
+    }
+   ],
+   "passive_notes": "Bringer of Order and Holy Protector are the minion clusters. Core of the Guardian and Prism Guard are block and elemental defence. At level 38 take Watch How I Do It.",
+   "skills": [
+    {
+     "gem": "Ravenous Swarm",
+     "level": 11,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Chaos Attunement"
+     ],
+     "count": 4,
+     "full_dps": true,
+     "main": true,
+     "note": "Automatic. Up to 4 insect swarms appear when enemies are near and attack anything within 4 metres of you. Nothing can target or hurt them. Their hits poison and break armour. 15 Spirit instead of 30."
+    },
+    {
+     "gem": "Wolf Pack",
+     "level": 11,
+     "supports": [
+      "Brutality II",
+      "Feeding Frenzy I",
+      "Loyalty"
+     ],
+     "count": 4,
+     "full_dps": true,
+     "note": "Automatic. 4 wolves; a dead one comes back by itself. Costs the full 60 Spirit: A Solid Plan does not cover it. Loyalty: 10% of the damage you take from hits goes to the wolves first."
+    },
+    {
+     "gem": "Blasphemy",
+     "level": 11,
+     "supports": [
+      {
+       "gem": "Vulnerability",
+       "level": 11
+      }
+     ],
+     "label": "Vulnerability aura",
+     "note": "Automatic. Turns Vulnerability into an aura around you: hits ignore part of the armour of every enemy in it. 30 Spirit instead of 60. A curse does not affect monsters far above its gem level, so level Vulnerability with every Uncut Skill Gem you can spare."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 11,
+     "supports": [],
+     "note": "Automatic. Every 8 to 9 seconds it heals you and removes curses and elemental ailments. The heal grows from 117 Life at gem level 8 to 628 at level 20. 15 Spirit instead of 30."
+    },
+    {
+     "gem": "Magma Barrier",
+     "level": 4,
+     "supports": [],
+     "note": "Automatic. 25% increased Block chance while you carry a shield. 15 Spirit instead of 30. Never raise the shield for its eruption. Gem level 4 is enough: the block does not grow with level. Path of Building does not count the block."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 4,
+     "supports": [],
+     "note": "Automatic. Up to 30% more Evasion until something hits you, then it knocks enemies back. 15 Spirit instead of 30. Gem level 4 is enough. Path of Building does not count the evasion."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nDrill Order\nConstruct Hammer\nItem Level: 44\nSockets: S\nRune: Iron Rune\n98% increased Physical Damage\nAdds 10 to 18 Physical Damage\n+18 to Strength",
+     "advice": "Your minions swing with a quarter of this mace's damage. Highest physical damage per hit wins; its attack speed and critical chance do nothing for them. Only physical damage: Brutality halves elemental."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nShield Wall\nStone Tower Shield\nItem Level: 44\nSockets: S\nRune: Body Rune\n+88 to maximum Life\n+23% to Lightning Resistance\n+23% to Fire Resistance",
+     "advice": "A tower shield, never a sceptre by default: it supplies more than half of your effective hit pool. Life, then the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nField Cap\nShielded Helm\nItem Level: 44\nSockets: S\nRune: Body Rune\n+84 to maximum Life\n+2 to Level of all Minion Skills\n+23% to Lightning Resistance",
+     "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nPay Chest\nScale Mail\nItem Level: 44\nSockets: S\nRune: Body Rune\n+88 to maximum Life\n+40 to Spirit\n+23% to Cold Resistance",
+     "advice": "+ to Spirit and life are both needed, then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRough Grip\nDoubled Gauntlets\nItem Level: 44\nSockets: S\nRune: Body Rune\n+82 to maximum Life\n+23% to Fire Resistance\n+23% to Lightning Resistance",
+     "advice": "Life and resistances."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nLong March\nStacked Sabatons\nItem Level: 44\nSockets: S\nRune: Body Rune\n20% increased Movement Speed\n+82 to maximum Life\n+23% to Cold Resistance",
+     "advice": "Movement speed first, then life, then resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nMuster Roll\nSolar Amulet\nItem Level: 44\nImplicits: 1\n+12 to Spirit\n+40 to Spirit\n+84 to maximum Life\n+2 to Level of all Minion Skills",
+     "advice": "Solar Amulet for the 12 Spirit on its base (drops from level 30). Then minion levels, + to Spirit and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 44\nImplicits: 1\n+25% to Fire Resistance\n+82 to maximum Life\n+18 to Intelligence\n+23% to Cold Resistance",
+     "advice": "Life and the resistances you lack. Intelligence here pays for the gem levels."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 44\nImplicits: 1\n+25% to Lightning Resistance\n+82 to maximum Life\n+23% to Cold Resistance\n+10% to Chaos Resistance",
+     "advice": "Life and the resistances you lack. Then chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nKit Strap\nWide Belt\nItem Level: 44\nImplicits: 1\n25% increased Flask Charges gained\n+85 to maximum Life\n+23% to Fire Resistance\n+23% to Lightning Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGargantuan Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGargantuan Mana Flask",
+     "advice": "Nothing here costs mana. Any mana flask will do."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is dangerous for a character that stands close."
+    }
+   ],
+   "gear_priorities": [
+    "Physical damage on the mace, from level 38.",
+    "Spirit on body armour and amulet.",
+    "75% elemental resistances: done with the listed gear.",
+    "Life on every piece."
+   ],
+   "notes": [
+    "Buttons: 0.",
+    "No skill costs mana from here on.",
+    "The page figure is one swarm; four are out. All minions together: 5,239 on a normal monster, 2,296 on the default boss. Without Watch How I Do It the boss figure is 1,589.",
+    "Hit pool 7,712; largest physical hit survived 2,137.",
+    "Spirit left over: 14, less than anything costs."
+   ],
+   "config": {}
+  },
+  {
+   "id": "act4",
+   "label": "Act 4",
+   "level": 53,
+   "goal": "One Skeletal Brute from level 52, and a fourth support in every main skill.",
+   "passives": [
+    "#5695",
+    "#43842",
+    "#28092",
+    "#37594",
+    "#8983",
+    "#22331",
+    {
+     "node": 23382,
+     "attr": "Strength"
+    },
+    {
+     "node": 44344,
+     "attr": "Strength"
+    },
+    {
+     "node": 44495,
+     "attr": "Strength"
+    },
+    {
+     "node": 50104,
+     "attr": "Strength"
+    },
+    {
+     "node": 59093,
+     "attr": "Strength"
+    },
+    {
+     "node": 61042,
+     "attr": "Strength"
+    }
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Eye of Hinekora",
+    {
+     "node": "Tattoo of Ngamahu",
+     "choice": "Strength Tattoo of Ngamahu"
+    },
+    {
+     "node": "Tattoo of Tawhoa",
+     "choice": "Dexterity Tattoo of Tawhoa"
+    },
+    {
+     "node": "Tattoo of Tasalio",
+     "choice": "Cold Tattoo of Tasalio"
+    },
+    {
+     "node": "Goddess of Justice",
+     "choice": "Goddess of Justice"
+    },
+    {
+     "node": "Karui Lesson",
+     "choice": "Kaom's Lesson"
+    }
+   ],
+   "passive_notes": "Mostly travel to the next minion cluster: six Strength nodes, then the first Minion Damage nodes.",
+   "skills": [
+    {
+     "gem": "Ravenous Swarm",
+     "level": 13,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Heavy Swing",
+      "Rapid Attacks II"
+     ],
+     "count": 4,
+     "full_dps": true,
+     "main": true,
+     "note": "Automatic. Up to 4 insect swarms appear when enemies are near and attack anything within 4 metres of you. Nothing can target or hurt them. Their hits poison and break armour. 15 Spirit instead of 30."
+    },
+    {
+     "gem": "Wolf Pack",
+     "level": 13,
+     "supports": [
+      "Brutality II",
+      "Heavy Swing",
+      "Feeding Frenzy II",
+      "Loyalty"
+     ],
+     "count": 5,
+     "full_dps": true,
+     "note": "Automatic. 5 wolves; a dead one comes back by itself. Costs the full 60 Spirit: A Solid Plan does not cover it. Loyalty: 10% of the damage you take from hits goes to the wolves first."
+    },
+    {
+     "gem": "Skeletal Brute",
+     "level": 13,
+     "supports": [
+      "Brutality II",
+      "Heavy Swing",
+      "Feeding Frenzy II",
+      "Rapid Attacks II"
+     ],
+     "count": 1,
+     "full_dps": true,
+     "note": "Automatic. One Brute with whatever Spirit is left. Slow, heavy hits. Not halved by A Solid Plan. Its Warcry is a Command; leave it alone."
+    },
+    {
+     "gem": "Blasphemy",
+     "level": 13,
+     "supports": [
+      {
+       "gem": "Vulnerability",
+       "level": 13
+      }
+     ],
+     "label": "Vulnerability aura",
+     "note": "Automatic. Turns Vulnerability into an aura around you: hits ignore part of the armour of every enemy in it. 30 Spirit instead of 60. A curse does not affect monsters far above its gem level, so level Vulnerability with every Uncut Skill Gem you can spare."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 13,
+     "supports": [],
+     "note": "Automatic. Every 8 to 9 seconds it heals you and removes curses and elemental ailments. The heal grows from 117 Life at gem level 8 to 628 at level 20. 15 Spirit instead of 30."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nDrill Order\nJade Club\nItem Level: 52\nSockets: S\nRune: Greater Iron Rune\n122% increased Physical Damage\nAdds 12 to 22 Physical Damage\n+22 to Strength",
+     "advice": "Your minions swing with a quarter of this mace's damage. Highest physical damage per hit wins; its attack speed and critical chance do nothing for them. Only physical damage: Brutality halves elemental."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nShield Wall\nAncestor Tower Shield\nItem Level: 52\nSockets: S\nRune: Body Rune\n+105 to maximum Life\n+28% to Lightning Resistance\n+28% to Fire Resistance",
+     "advice": "A tower shield, never a sceptre by default: it supplies more than half of your effective hit pool. Life, then the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nField Cap\nSoldier Helm\nItem Level: 52\nSockets: S\nRune: Body Rune\n+103 to maximum Life\n+2 to Level of all Minion Skills\n+28% to Lightning Resistance",
+     "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nPay Chest\nWanderer Armour\nItem Level: 52\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+108 to maximum Life\n+44 to Spirit\n+28% to Cold Resistance",
+     "advice": "+ to Spirit and life are both needed, then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRough Grip\nCaptain Gauntlets\nItem Level: 52\nSockets: S\nRune: Body Rune\n+103 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance",
+     "advice": "Life and resistances."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nLong March\nGoldwork Sabatons\nItem Level: 52\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+103 to maximum Life\n+28% to Cold Resistance",
+     "advice": "Movement speed first, then life, then resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nMuster Roll\nSolar Amulet\nItem Level: 52\nImplicits: 1\n+12 to Spirit\n+44 to Spirit\n+103 to maximum Life\n+2 to Level of all Minion Skills",
+     "advice": "Solar Amulet for the 12 Spirit on its base (drops from level 30). Then minion levels, + to Spirit and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 52\nImplicits: 1\n+25% to Fire Resistance\n+103 to maximum Life\n+22 to Intelligence\n+28% to Cold Resistance",
+     "advice": "Life and the resistances you lack. Intelligence here pays for the gem levels."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 52\nImplicits: 1\n+25% to Lightning Resistance\n+103 to maximum Life\n+22 to Intelligence\n+13% to Chaos Resistance",
+     "advice": "Life and the resistances you lack. Intelligence here pays for the gem levels. Then chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nKit Strap\nWide Belt\nItem Level: 52\nImplicits: 1\n25% increased Flask Charges gained\n+107 to maximum Life\n+28% to Fire Resistance\n+28% to Lightning Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nTranscendent Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+     "advice": "Nothing here costs mana. Any mana flask will do."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is dangerous for a character that stands close."
+    }
+   ],
+   "gear_priorities": [
+    "Spirit for the Brute: it costs about 54.",
+    "Physical damage on the mace.",
+    "+2 to Level of all Minion Skills on helmet and amulet (item level 41).",
+    "Life."
+   ],
+   "notes": [
+    "Buttons: 0.",
+    "No skill costs mana from here on.",
+    "All minions together: 11,997 on a normal monster, 7,104 on the default boss.",
+    "The Brute needs level 52. Magma Barrier and Wind Dancer make room for it.",
+    "Hit pool 10,540; largest physical hit survived 2,664.",
+    "Spirit left over: 5."
+   ],
+   "config": {}
+  },
+  {
+   "id": "act5",
+   "label": "Act 5",
+   "level": 60,
+   "goal": "Lord of Horrors makes the minions cheaper, Entropic Incarnation adds chaos damage.",
+   "passives": [
+    "Lord of Horrors",
+    "Entropic Incarnation",
+    "#18746",
+    "#33612",
+    {
+     "node": 11679,
+     "attr": "Strength"
+    },
+    {
+     "node": 15885,
+     "attr": "Intelligence"
+    }
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gemcrust Skull",
+    "Mysterious Vial"
+   ],
+   "passive_notes": "Lord of Horrors makes minions reserve about 11% less Spirit. Entropic Incarnation adds 10% of physical damage as chaos.",
+   "skills": [
+    {
+     "gem": "Ravenous Swarm",
+     "level": 14,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Heavy Swing",
+      "Heft"
+     ],
+     "count": 4,
+     "full_dps": true,
+     "main": true,
+     "note": "Automatic. Up to 4 insect swarms appear when enemies are near and attack anything within 4 metres of you. Nothing can target or hurt them. Their hits poison and break armour. 15 Spirit instead of 30."
+    },
+    {
+     "gem": "Wolf Pack",
+     "level": 14,
+     "supports": [
+      "Brutality II",
+      "Heavy Swing",
+      "Feeding Frenzy II",
+      "Loyalty"
+     ],
+     "count": 5,
+     "full_dps": true,
+     "note": "Automatic. 5 wolves; a dead one comes back by itself. Costs the full 60 Spirit: A Solid Plan does not cover it. Loyalty: 10% of the damage you take from hits goes to the wolves first."
+    },
+    {
+     "gem": "Skeletal Brute",
+     "level": 14,
+     "supports": [
+      "Brutality II",
+      "Heavy Swing",
+      "Feeding Frenzy II",
+      "Heft"
+     ],
+     "count": 1,
+     "full_dps": true,
+     "note": "Automatic. One Brute with whatever Spirit is left. Slow, heavy hits. Not halved by A Solid Plan. Its Warcry is a Command; leave it alone."
+    },
+    {
+     "gem": "Blasphemy",
+     "level": 14,
+     "supports": [
+      {
+       "gem": "Vulnerability",
+       "level": 14
+      }
+     ],
+     "label": "Vulnerability aura",
+     "note": "Automatic. Turns Vulnerability into an aura around you: hits ignore part of the armour of every enemy in it. 30 Spirit instead of 60. A curse does not affect monsters far above its gem level, so level Vulnerability with every Uncut Skill Gem you can spare."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 14,
+     "supports": [],
+     "note": "Automatic. Every 8 to 9 seconds it heals you and removes curses and elemental ailments. The heal grows from 117 Life at gem level 8 to 628 at level 20. 15 Spirit instead of 30."
+    },
+    {
+     "gem": "Magma Barrier",
+     "level": 4,
+     "supports": [],
+     "note": "Automatic. 25% increased Block chance while you carry a shield. 15 Spirit instead of 30. Never raise the shield for its eruption. Gem level 4 is enough: the block does not grow with level. Path of Building does not count the block."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nDrill Order\nBandit Mace\nItem Level: 59\nSockets: S\nRune: Greater Iron Rune\n124% increased Physical Damage\nAdds 16 to 28 Physical Damage\n+26 to Strength",
+     "advice": "Your minions swing with a quarter of this mace's damage. Highest physical damage per hit wins; its attack speed and critical chance do nothing for them. Only physical damage: Brutality halves elemental."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nShield Wall\nNoble Tower Shield\nItem Level: 59\nSockets: S\nRune: Greater Body Rune\n+125 to maximum Life\n+29% to Fire Resistance\n+17% to Chaos Resistance",
+     "advice": "A tower shield, never a sceptre by default: it supplies more than half of your effective hit pool. Life, chaos resistance, then the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nField Cap\nCassis Helm\nItem Level: 59\nSockets: S\nRune: Greater Body Rune\n+125 to maximum Life\n+2 to Level of all Minion Skills\n+29% to Lightning Resistance",
+     "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nPay Chest\nTrailblazer Armour\nItem Level: 59\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Body Rune\n+125 to maximum Life\n+48 to Spirit\n+29% to Cold Resistance",
+     "advice": "+ to Spirit and life are both needed, then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRough Grip\nZealot Gauntlets\nItem Level: 59\nSockets: S\nRune: Greater Body Rune\n+125 to maximum Life\n+29% to Lightning Resistance\n+29% to Cold Resistance",
+     "advice": "Life and resistances."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nLong March\nBastion Sabatons\nItem Level: 59\nSockets: S\nRune: Greater Body Rune\n25% increased Movement Speed\n+125 to maximum Life\n+29% to Cold Resistance",
+     "advice": "Movement speed first, then life, then resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nMuster Roll\nSolar Amulet\nItem Level: 59\nImplicits: 1\n+12 to Spirit\n+125 to maximum Life\n+2 to Level of all Minion Skills\n+29% to Fire Resistance",
+     "advice": "Solar Amulet for the 12 Spirit on its base (drops from level 30). Then minion levels and life; Spirit comes from the body armour at this level."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 59\nImplicits: 1\n+25% to Fire Resistance\n+123 to maximum Life\n+26 to Intelligence\n+29% to Cold Resistance",
+     "advice": "Life and the resistances you lack. Intelligence here pays for the gem levels."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 59\nImplicits: 1\n+25% to Lightning Resistance\n+123 to maximum Life\n+26 to Intelligence\n+17% to Chaos Resistance",
+     "advice": "Life and the resistances you lack. Intelligence here pays for the gem levels. Then chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nKit Strap\nWide Belt\nItem Level: 59\nImplicits: 1\n25% increased Flask Charges gained\n+125 to maximum Life\n+29% to Fire Resistance\n+29% to Lightning Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nTranscendent Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+     "advice": "Nothing here costs mana. Any mana flask will do."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is dangerous for a character that stands close."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Breaks stuns."
+    }
+   ],
+   "gear_priorities": [
+    "Physical damage on the mace.",
+    "Life on every piece.",
+    "Chaos resistance on the shield and a ring.",
+    "75% elemental resistances."
+   ],
+   "notes": [
+    "Buttons: 0.",
+    "No skill costs mana from here on.",
+    "All minions together: 18,428 on a normal monster, 13,335 on the default boss.",
+    "Hit pool 13,653; largest physical hit survived 3,254. Chaos resistance 34%.",
+    "Magma Barrier comes back. Spirit left over: 3."
+   ],
+   "config": {}
+  },
+  {
+   "id": "act6",
+   "label": "Act 6 and first maps",
+   "level": 65,
+   "goal": "Gigantic minions, and Polish That Gear as the step towards the last ascendancy pair.",
+   "passives": [
+    "Gigantic Following",
+    "Wide Barrier",
+    "#62640",
+    "#38501",
+    "#24880"
+   ],
+   "ascendancy": [
+    "#54892",
+    "Polish That Gear"
+   ],
+   "quest": [],
+   "passive_notes": "Gigantic Following: your minions are Gigantic, with 20% more life and 20% more damage, but they cost more Spirit. Wide Barrier trades 20% armour for block. Polish That Gear is a weak pair on its own (4% more hit pool), but it is the only road to Stay Light, Use Cover.",
+   "skills": [
+    {
+     "gem": "Ravenous Swarm",
+     "level": 15,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Heavy Swing",
+      "Heft"
+     ],
+     "count": 4,
+     "full_dps": true,
+     "main": true,
+     "note": "Automatic. Up to 4 insect swarms appear when enemies are near and attack anything within 4 metres of you. Nothing can target or hurt them. Their hits poison and break armour. 15 Spirit instead of 30."
+    },
+    {
+     "gem": "Wolf Pack",
+     "level": 15,
+     "supports": [
+      "Brutality II",
+      "Heavy Swing",
+      "Feeding Frenzy II",
+      "Loyalty"
+     ],
+     "count": 5,
+     "full_dps": true,
+     "note": "Automatic. 5 wolves; a dead one comes back by itself. Costs the full 60 Spirit: A Solid Plan does not cover it. Loyalty: 10% of the damage you take from hits goes to the wolves first."
+    },
+    {
+     "gem": "Skeletal Brute",
+     "level": 15,
+     "supports": [
+      "Brutality II",
+      "Heavy Swing",
+      "Feeding Frenzy II",
+      "Heft"
+     ],
+     "count": 1,
+     "full_dps": true,
+     "note": "Automatic. One Brute with whatever Spirit is left. Slow, heavy hits. Not halved by A Solid Plan. Its Warcry is a Command; leave it alone."
+    },
+    {
+     "gem": "Blasphemy",
+     "level": 15,
+     "supports": [
+      {
+       "gem": "Vulnerability",
+       "level": 15
+      }
+     ],
+     "label": "Vulnerability aura",
+     "note": "Automatic. Turns Vulnerability into an aura around you: hits ignore part of the armour of every enemy in it. 30 Spirit instead of 60. A curse does not affect monsters far above its gem level, so level Vulnerability with every Uncut Skill Gem you can spare."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 15,
+     "supports": [],
+     "note": "Automatic. Every 8 to 9 seconds it heals you and removes curses and elemental ailments. The heal grows from 117 Life at gem level 8 to 628 at level 20. 15 Spirit instead of 30."
+    },
+    {
+     "gem": "Magma Barrier",
+     "level": 4,
+     "supports": [],
+     "note": "Automatic. 25% increased Block chance while you carry a shield. 15 Spirit instead of 30. Never raise the shield for its eruption. Gem level 4 is enough: the block does not grow with level. Path of Building does not count the block."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 4,
+     "supports": [],
+     "note": "Automatic. Up to 30% more Evasion until something hits you, then it knocks enemies back. 15 Spirit instead of 30. Gem level 4 is enough. Path of Building does not count the evasion."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nDrill Order\nStructured Hammer\nItem Level: 65\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\n142% increased Physical Damage\nAdds 24 to 42 Physical Damage\n+26 to Strength",
+     "advice": "Your minions swing with a quarter of this mace's damage. Highest physical damage per hit wins; its attack speed and critical chance do nothing for them. Only physical damage: Brutality halves elemental. Two Greater Iron Runes."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nShield Wall\nRoyal Tower Shield\nItem Level: 65\nSockets: S\nRune: Greater Desert Rune\n+145 to maximum Life\n+32% to Fire Resistance\n+17% to Chaos Resistance",
+     "advice": "A tower shield, never a sceptre by default: it supplies more than half of your effective hit pool. Life, chaos resistance, then the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nField Cap\nWarded Helm\nItem Level: 65\nSockets: S\nRune: Greater Glacial Rune\n+145 to maximum Life\n+2 to Level of all Minion Skills\n+33% to Lightning Resistance",
+     "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nPay Chest\nGolden Mail\nItem Level: 65\nSockets: S S\nRune: Greater Desert Rune\nRune: Greater Glacial Rune\n+145 to maximum Life\n+52 to Spirit\n+32% to Cold Resistance",
+     "advice": "+ to Spirit and life are both needed, then a resistance. The runes here (one Greater Desert, one Greater Glacial) cover fire and cold, so the rings have room for Intelligence and chaos resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRough Grip\nSteelmail Gauntlets\nItem Level: 65\nSockets: S\nRune: Greater Body Rune\n+143 to maximum Life\n+33% to Lightning Resistance\n+32% to Cold Resistance",
+     "advice": "Life and resistances."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nLong March\nVeteran Sabatons\nItem Level: 65\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+143 to maximum Life\n+32% to Cold Resistance",
+     "advice": "Movement speed first, then life, then resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nMuster Roll\nSolar Amulet\nItem Level: 65\nImplicits: 1\n+12 to Spirit\n+143 to maximum Life\n+2 to Level of all Minion Skills\n+48 to Spirit",
+     "advice": "Solar Amulet for the 12 Spirit on its base (drops from level 30). Then minion levels, + to Spirit and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 65\nImplicits: 1\n+25% to Fire Resistance\n+123 to maximum Life\n+26 to Intelligence\n+17% to Chaos Resistance",
+     "advice": "Life and the resistances you lack. Intelligence here pays for the gem levels. Then chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 65\nImplicits: 1\n+25% to Lightning Resistance\n+123 to maximum Life\n+26 to Intelligence\n+17% to Chaos Resistance",
+     "advice": "Life and the resistances you lack. Intelligence here pays for the gem levels. Then chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nKit Strap\nPlate Belt\nItem Level: 65\nImplicits: 1\n+160 to Armour\n+145 to maximum Life\n+32% to Fire Resistance\n+34% to Lightning Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Nothing here costs mana. Any mana flask will do."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is dangerous for a character that stands close."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Breaks stuns."
+    }
+   ],
+   "gear_priorities": [
+    "75% elemental resistances after the last penalty: done with the listed gear.",
+    "Spirit on body armour and amulet.",
+    "Physical damage on the mace.",
+    "Chaos resistance: 51% here, from the shield and both rings. More comes in maps."
+   ],
+   "notes": [
+    "Buttons: 0.",
+    "No skill costs mana from here on.",
+    "All minions together: 28,437 on a normal monster and 23,091 on the default boss. A normal level 65 monster has 6,555 life.",
+    "Hit pool 17,033; largest physical hit survived 3,181; chaos resistance 51%.",
+    "Wind Dancer comes back. Spirit left over: 13."
+   ],
+   "config": {}
+  },
+  {
+   "id": "maps-early",
+   "label": "Maps, tiers 1–10",
+   "level": 78,
+   "goal": "Stay Light, Use Cover doubles your armour against every hit. Chaos resistance starts to count.",
+   "passives": [
+    "Mass Hysteria",
+    "Relentless Fallen",
+    "Armed Force",
+    {
+     "node": 3025,
+     "attr": "Strength"
+    },
+    {
+     "node": 14543,
+     "attr": "Strength"
+    },
+    {
+     "node": 17672,
+     "attr": "Strength"
+    },
+    {
+     "node": 35896,
+     "attr": "Strength"
+    },
+    {
+     "node": 38732,
+     "attr": "Strength"
+    },
+    {
+     "node": 49512,
+     "attr": "Intelligence"
+    }
+   ],
+   "ascendancy": [
+    "#30151",
+    "Stay Light, Use Cover"
+   ],
+   "quest": [],
+   "passive_notes": "Relentless Fallen, Armed Force and Mass Hysteria are minion speed and damage. The last ascendancy pair is Stay Light, Use Cover.",
+   "skills": [
+    {
+     "gem": "Ravenous Swarm",
+     "level": 18,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Heavy Swing",
+      "Heft"
+     ],
+     "count": 5,
+     "full_dps": true,
+     "main": true,
+     "note": "Automatic. Up to 5 insect swarms appear when enemies are near and attack anything within 4 metres of you. Nothing can target or hurt them. Their hits poison and break armour. 15 Spirit instead of 30."
+    },
+    {
+     "gem": "Wolf Pack",
+     "level": 18,
+     "supports": [
+      "Brutality II",
+      "Heavy Swing",
+      "Feeding Frenzy II",
+      "Loyalty"
+     ],
+     "count": 5,
+     "full_dps": true,
+     "note": "Automatic. 5 wolves; a dead one comes back by itself. Costs the full 60 Spirit: A Solid Plan does not cover it. Loyalty: 10% of the damage you take from hits goes to the wolves first."
+    },
+    {
+     "gem": "Skeletal Brute",
+     "level": 18,
+     "supports": [
+      "Brutality II",
+      "Heavy Swing",
+      "Feeding Frenzy II",
+      "Heft"
+     ],
+     "count": 1,
+     "full_dps": true,
+     "note": "Automatic. One Brute with whatever Spirit is left. Slow, heavy hits. Not halved by A Solid Plan. Its Warcry is a Command; leave it alone."
+    },
+    {
+     "gem": "Blasphemy",
+     "level": 18,
+     "supports": [
+      {
+       "gem": "Vulnerability",
+       "level": 18
+      }
+     ],
+     "label": "Vulnerability aura",
+     "note": "Automatic. Turns Vulnerability into an aura around you: hits ignore part of the armour of every enemy in it. 30 Spirit instead of 60."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 18,
+     "supports": [],
+     "note": "Automatic. Every 8 to 9 seconds it heals you and removes curses and elemental ailments. The heal grows from 117 Life at gem level 8 to 628 at level 20. 15 Spirit instead of 30."
+    },
+    {
+     "gem": "Magma Barrier",
+     "level": 4,
+     "supports": [],
+     "note": "Automatic. 25% increased Block chance while you carry a shield. 15 Spirit instead of 30. Never raise the shield for its eruption. Gem level 4 is enough: the block does not grow with level. Path of Building does not count the block."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 4,
+     "supports": [],
+     "note": "Automatic. Up to 30% more Evasion until something hits you, then it knocks enemies back. 15 Spirit instead of 30. Gem level 4 is enough. Path of Building does not count the evasion."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nDrill Order\nFlanged Mace\nItem Level: 77\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\n158% increased Physical Damage\nAdds 28 to 48 Physical Damage\n67% increased Physical Damage\n+160 to Accuracy Rating",
+     "advice": "Your minions swing with a quarter of this mace's damage. Highest physical damage per hit wins; its attack speed and critical chance do nothing for them. Only physical damage: Brutality halves elemental. Two Greater Iron Runes. The hybrid modifier (physical damage with accuracy) is the third prefix."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nShield Wall\nVaal Tower Shield\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n+170 to maximum Life\n94% increased Armour\n+33% to Fire Resistance\n+18% to Chaos Resistance",
+     "advice": "A tower shield, never a sceptre by default: it supplies more than half of your effective hit pool. Life, increased Armour, then the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nField Cap\nChampion Helm\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n+150 to maximum Life\n84% increased Armour and Evasion\n+2 to Level of all Minion Skills\n+28 to Intelligence",
+     "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, Armour and Evasion, and Intelligence for the gems."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nPay Chest\nDeath Mail\nItem Level: 76\nSockets: S S\nRune: Greater Desert Rune\nRune: Greater Glacial Rune\n+170 to maximum Life\n+55 to Spirit\n84% increased Armour and Evasion\n+33% to Cold Resistance",
+     "advice": "+ to Spirit and life are both needed, then a resistance and increased Armour and Evasion."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRough Grip\nCultist Gauntlets\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n+143 to maximum Life\n84% increased Armour and Evasion\n+33% to Lightning Resistance\n+18% to Chaos Resistance",
+     "advice": "Life and resistances. Increased Armour and Evasion as the second prefix."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nLong March\nFortress Sabatons\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+143 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+     "advice": "Movement speed first, then life, then resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nMuster Roll\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+12 to Spirit\n+145 to maximum Life\n+3 to Level of all Minion Skills\n+48 to Spirit\n+28 to Intelligence",
+     "advice": "Solar Amulet for the 12 Spirit on its base (drops from level 30). Then minion levels, + to Spirit and life. Intelligence is the fourth."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nPrismatic Ring\nItem Level: 76\nImplicits: 1\n+9% to all Elemental Resistances\n+123 to maximum Life\n+33% to Fire Resistance\n+18% to Chaos Resistance\n+28 to Intelligence",
+     "advice": "Life and the resistances you lack. Intelligence here pays for the gem levels. Then chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 76\nImplicits: 1\n+9% to all Elemental Resistances\n+123 to maximum Life\n+33% to Lightning Resistance\n+33% to Cold Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nKit Strap\nPlate Belt\nItem Level: 76\nImplicits: 1\n+170 to Armour\n+165 to maximum Life\n+33% to Fire Resistance\n+33% to Lightning Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Nothing here costs mana. Any mana flask will do."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is dangerous for a character that stands close."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Breaks stuns."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: NORMAL\nGrounding Charm",
+     "advice": "Protects against shock, which raises the damage you take."
+    }
+   ],
+   "gear_priorities": [
+    "Physical damage on the mace: three prefixes.",
+    "+3 to Level of all Minion Skills on the amulet (item level 75).",
+    "Chaos resistance on shield, gloves and a ring.",
+    "Increased Armour and Evasion on armour pieces."
+   ],
+   "notes": [
+    "Buttons: 0.",
+    "No skill costs mana from here on.",
+    "All minions together: 65,708 on a normal monster and 60,132 on the default boss. A normal level 78 monster has 23,118 life.",
+    "Hit pool 31,012; largest physical hit survived 4,261; chaos resistance 54%.",
+    "Spirit left over: 18, less than another minion costs."
+   ],
+   "config": {}
+  },
+  {
+   "id": "maps-late",
+   "label": "Maps, tier 15",
+   "level": 90,
+   "goal": "A second Brute, a fifth support, two jewels, and 75% chaos resistance.",
+   "passives": [
+    "Grip of Evil",
+    "Vigilance",
+    "Defiance",
+    "Necrotised Flesh",
+    "#28544",
+    "#29123"
+   ],
+   "ascendancy": [],
+   "quest": [],
+   "passive_notes": "Grip of Evil, Vigilance (2% more maximum block), Defiance, Necrotised Flesh and two jewel sockets.",
+   "skills": [
+    {
+     "gem": "Ravenous Swarm",
+     "level": 19,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Heavy Swing",
+      "Heft",
+      "Rapid Attacks II"
+     ],
+     "count": 5,
+     "full_dps": true,
+     "main": true,
+     "note": "Automatic. Up to 5 insect swarms appear when enemies are near and attack anything within 4 metres of you. Nothing can target or hurt them. Their hits poison and break armour. 15 Spirit instead of 30."
+    },
+    {
+     "gem": "Wolf Pack",
+     "level": 19,
+     "supports": [
+      "Brutality II",
+      "Heavy Swing",
+      "Feeding Frenzy II",
+      "Heft",
+      "Loyalty"
+     ],
+     "count": 6,
+     "full_dps": true,
+     "note": "Automatic. 6 wolves; a dead one comes back by itself. Costs the full 60 Spirit: A Solid Plan does not cover it. Loyalty: 10% of the damage you take from hits goes to the wolves first."
+    },
+    {
+     "gem": "Skeletal Brute",
+     "level": 19,
+     "supports": [
+      "Brutality II",
+      "Heavy Swing",
+      "Feeding Frenzy II",
+      "Heft",
+      "Rapid Attacks II"
+     ],
+     "count": 2,
+     "full_dps": true,
+     "note": "Automatic. Two Brutes with whatever Spirit is left. Slow, heavy hits. Not halved by A Solid Plan. Its Warcry is a Command; leave it alone. Set the gem to 2 in the skills panel."
+    },
+    {
+     "gem": "Blasphemy",
+     "level": 19,
+     "supports": [
+      {
+       "gem": "Vulnerability",
+       "level": 19
+      }
+     ],
+     "label": "Vulnerability aura",
+     "note": "Automatic. Turns Vulnerability into an aura around you: hits ignore part of the armour of every enemy in it. 30 Spirit instead of 60."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 19,
+     "supports": [],
+     "note": "Automatic. Every 8 to 9 seconds it heals you and removes curses and elemental ailments. The heal grows from 117 Life at gem level 8 to 628 at level 20. 15 Spirit instead of 30."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nDrill Order\nFortified Hammer\nItem Level: 81\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\n160% increased Physical Damage\nAdds 32 to 54 Physical Damage\n69% increased Physical Damage\n+165 to Accuracy Rating\n+31 to Strength",
+     "advice": "Your minions swing with a quarter of this mace's damage. Highest physical damage per hit wins; its attack speed and critical chance do nothing for them. Only physical damage: Brutality halves elemental. Two Greater Iron Runes. The hybrid modifier (physical damage with accuracy) is the third prefix."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nShield Wall\nTawhoan Tower Shield\nItem Level: 81\nSockets: S\nRune: Greater Body Rune\n+185 to maximum Life\n104% increased Armour\n+34% to Fire Resistance\n+21% to Chaos Resistance",
+     "advice": "A tower shield, never a sceptre by default: it supplies more than half of your effective hit pool. Life, increased Armour, then the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nField Cap\nGladiatorial Helm\nItem Level: 81\nSockets: S\nRune: Greater Body Rune\n+165 to maximum Life\n94% increased Armour and Evasion\n+2 to Level of all Minion Skills\n+30 to Intelligence",
+     "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, Armour and Evasion, and Intelligence for the gems."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nPay Chest\nDeath Mail\nItem Level: 81\nSockets: S S\nRune: Greater Desert Rune\nRune: Greater Body Rune\n+185 to maximum Life\n+59 to Spirit\n102% increased Armour and Evasion\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+     "advice": "+ to Spirit and life are both needed, then a resistance and increased Armour and Evasion."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRough Grip\nBlacksteel Gauntlets\nItem Level: 81\nSockets: S\nRune: Greater Body Rune\n+150 to maximum Life\n94% increased Armour and Evasion\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
+     "advice": "Life and resistances. Increased Armour and Evasion as the second prefix."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nLong March\nBlacksteel Sabatons\nItem Level: 81\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+150 to maximum Life\n+34% to Cold Resistance\n+34% to Lightning Resistance",
+     "advice": "Movement speed first, then life, then resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nMuster Roll\nSolar Amulet\nItem Level: 81\nImplicits: 1\n+12 to Spirit\n+150 to maximum Life\n+3 to Level of all Minion Skills\n+49 to Spirit\n+30 to Intelligence",
+     "advice": "Solar Amulet for the 12 Spirit on its base (drops from level 30). Then minion levels, + to Spirit and life. Intelligence is the fourth."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nPrismatic Ring\nItem Level: 81\nImplicits: 1\n+9% to all Elemental Resistances\n+125 to maximum Life\n+34% to Fire Resistance\n+21% to Chaos Resistance\n+30 to Intelligence",
+     "advice": "Life and the resistances you lack. Intelligence here pays for the gem levels. Then chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 81\nImplicits: 1\n+9% to all Elemental Resistances\n+125 to maximum Life\n+34% to Lightning Resistance\n+34% to Cold Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nKit Strap\nPlate Belt\nItem Level: 81\nImplicits: 1\n+170 to Armour\n+170 to maximum Life\n+34% to Fire Resistance\n+34% to Lightning Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Jewel 28544",
+     "item": "Rarity: RARE\nStanding Orders\nSapphire\nItem Level: 70\nMinions deal 10% increased Damage\nMinions have 3% increased Attack and Cast Speed",
+     "advice": "Minion damage and minion attack speed. Minion life is a fine third."
+    },
+    {
+     "slot": "Jewel 29123",
+     "item": "Rarity: RARE\nField Orders\nSapphire\nItem Level: 70\nMinions deal 10% increased Damage\nMinions have 3% increased Attack and Cast Speed",
+     "advice": "Minion damage and minion attack speed. Minion life is a fine third."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Nothing here costs mana. Any mana flask will do."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is dangerous for a character that stands close."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Breaks stuns."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: NORMAL\nGrounding Charm",
+     "advice": "Protects against shock, which raises the damage you take."
+    }
+   ],
+   "gear_priorities": [
+    "Fortified Hammer with three physical prefixes.",
+    "Minion levels: +3 amulet, +2 helmet.",
+    "Spirit: 237 of 238 is in use.",
+    "75% chaos resistance."
+   ],
+   "notes": [
+    "Buttons: 0.",
+    "No skill costs mana from here on.",
+    "The page figure, 11,850, is one swarm. All minions together are 112,809 on the default boss: five swarms 45%, six wolves 33%, two Brutes 21%. On a normal monster it is 118,522, and a level 79 monster has 24,852 life.",
+    "Magma Barrier and Wind Dancer give up their Spirit to the second Brute. Block sits at its 52% cap by now, so Magma Barrier would do nothing. Wind Dancer would add about 9% hit pool at best; the second Brute adds about 12% damage.",
+    "Hit pool 45,891; largest physical hit survived 4,885; chaos resistance 75%.",
+    "Spirit left over: 1."
+   ],
+   "config": {}
+  }
+ ]
+}
