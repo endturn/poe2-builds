@@ -1,0 +1,1312 @@
+{
+ "slug": "master-at-arms",
+ "name": "Blade Garden",
+ "class": "Duelist",
+ "ascendancy": "Master at Arms",
+ "default_attribute": "Strength",
+ "tagline": "Hold one mace slam. Every slam plants blades in the ground, chained lightning charges them, and the charged blades keep zapping whatever stands near.",
+ "buttons": {
+  "maps": "1",
+  "bosses": "1",
+  "maps_detail": "Hold one attack: Mace Strike until about level 22, then Earthquake to Tier 15. Release it to walk. It is not zero because every Master at Arms trigger waits for your own slam, strike, projectile or stun.",
+  "bosses_detail": "The same held key. Release it to dodge or to change position. Nothing else to press."
+ },
+ "summary": [
+  "Blade Garden is a Master at Arms with a two-hand mace. You hold Earthquake. Each slam triggers Blades of the Blackguard, which plants up to four blades that stay for 8 seconds. Living Lightning on Earthquake sends out chaining beams that should charge the blades, and a charged blade zaps up to three enemies every 0.8 seconds. Until about level 22 you hold the plain mace attack instead.",
+  "The damage on this page is only a part of the build. It is the Aftershock of Earthquake against a pinnacle boss that stands still: 55,260 per second at level 90. The first impact and all the blades come on top. By our count of 16 charged blades the whole build reaches about 177,000, and about 124,000 with half of them charged. The floor needs no charged blade at all: Earthquake and the blade eruptions alone, with physical supports, give about 21,200 at level 65, 36,900 at 78 and 90,400 at 90. Path of Building gives the damage of one blade or one slam, and the sums are ours.",
+  "In Path of Building the effective hit pool is 10,647 at level 65, 14,706 at 78 and 21,034 at 90. The largest single physical hit you survive is 3,925, 4,151 and 4,859 at the same levels. All three figures leave out Restraint, which Path of Building does not calculate."
+ ],
+ "how_it_works": [
+  {
+   "title": "One held key",
+   "text": "Earthquake hits 1.8 metres around the impact and leaves a patch that bursts later in an Aftershock. At gem level 20 the impact deals 125% of weapon damage and the Aftershock 666% (gem text). Short Fuse cuts the 4 second wait to 2.4. It has no cooldown, no combo and no wind-up beyond 0.2 seconds of extra attack time."
+  },
+  {
+   "title": "Blades from every slam",
+   "text": "Blades of the Blackguard comes from Formative Years at your first ascension. It costs no Mana and no key. A slam plants one blade per 2.5 square metres, so Earthquake's area of about 10 square metres gives four. The skill can trigger twice per second on average. If that limit counts single blades, two per second for 8 seconds still keeps 16 alive, which is the limit with the passives listed here."
+  },
+  {
+   "title": "Charging them",
+   "text": "Blades charge for 4 seconds when a lightning beam hits them (gem text). Living Lightning makes such beams: any Earthquake hit with some lightning damage summons a bolt that attacks by turning into a chaining lightning beam. That is why the mace carries a storm rune from Act 2 on. A charged blade deals 43% of weapon damage per zap at gem level 20, all lightning, to three targets within 3.5 metres."
+  },
+  {
+   "title": "What the blades are worth",
+   "text": "With 16 charged blades, and counting half of the blade eruptions, the blades are about 62% of all damage at level 65, 65% at 78 and 64% at 90. With only half of them charged they are 47%, 50% and 48%. These shares are our sums from Path of Building's figures per blade and per slam against the page enemy. The bolts of Living Lightning are not counted."
+  },
+  {
+   "title": "The same slam on a plain Duelist",
+   "text": "We took the blades and the Rage away and kept tree, gear and supports. Earthquake alone then gives about 7,200 per second at level 65, 13,000 at 78 and 33,800 at 90, impact and Aftershock together in Path of Building. With the blades and the Rage they bring it is about 37,900, 71,400 and 177,300. A plain Duelist would spend the blade passives elsewhere, so the real gap is smaller."
+  },
+  {
+   "title": "Rage without a Rage skill",
+   "text": "Three small passives give 1 Rage each on a melee hit while a blade is near. Rageforged spends 10 Rage for 35% more damage and skips the cost 30% of the time (gem text). By our estimate a boss fight gives about 8 Rage per second if blade eruptions count as your melee hits, and costs about 6.5. The page assumes 20 Rage. From level 65 the Path of Building file is set to 14 Rage, because Restraint makes Rage 30% weaker and Path of Building does not apply that."
+  },
+  {
+   "title": "Automatic defence",
+   "text": "Restraint prevents 0.5% of the Life lost to a hit per Rage and takes it over 4 seconds instead. By hand that is 10% at 20 Rage, so the largest physical hit rises to about 4,360 at level 65, 4,610 at 78 and 5,400 at 90. Time of Need heals and cleans you about every 8 seconds, and Vitality II regenerates 2% of Life per second. Most Armour passives make Armour work against the elements too."
+  },
+  {
+   "title": "Why not zero buttons",
+   "text": "We checked every trigger. The Warband is not a group of allies: Lessons in War gives three thrown-weapon skills, each a key with a 6 second cooldown. Sand Disk needs a Heavy Stun. Blood of the Arena deals no damage. The ignite passive spreads fires you lit, and nothing on the ascendancy lights the first one. The third weapon set only turns 6 passive points into weapon set points. Being hit or blocking triggers nothing. That leaves general automatics: on this gear at level 90 Path of Building gives 197 per second for a Wolf Pack wolf and 116 for a Ravenous Swarm. A normal Tier 15 monster has 24,852 Life."
+  },
+  {
+   "title": "Why this slam",
+   "text": "The trigger needs a slam you can hold. Rolling Slam moves you and costs more Mana at low level. Supercharged Slam wants a release, Boneshatter a stunned target, Earthshatter a warcry. Earthquake covers enough ground for four blades and its Aftershock gives the lightning a second hit."
+  }
+ ],
+ "strengths": [
+  "One held key in maps and on bosses. It changes once, at about level 22.",
+  "Up to 16 blades keep zapping for some seconds after you stop to dodge or walk.",
+  "An effective hit pool of 10,647 at level 65, 14,706 at 78 and 21,034 at 90 in Path of Building. The largest physical hit you survive is 3,925, 4,151 and 4,859. All four resistances are at 75% from level 78.",
+  "No unique item in the main path. One good two-hand mace carries the damage.",
+  "In Path of Building you survive a single elemental hit of about 13,250 and a chaos hit of 13,252 at level 90.",
+  "Earthquake costs only 18 to 33 Mana up to level 78."
+ ],
+ "weaknesses": [
+  "The best part is not proven: nobody has checked for us that Living Lightning's beams charge the blades. Without it the build drops to about 90,400 per second at level 90, half of our full sum.",
+  "The blades stay where you slammed. A boss that walks off leaves the garden and the Aftershock behind.",
+  "You stand still in melee range while you slam, and there is no ranged answer.",
+  "The page figure hides most of the build, because Path of Building shows one blade at a time.",
+  "Big physical hits are the limit: 4,859 at level 90 before Restraint. Armour does least against the largest hits.",
+  "Tested against physical hits at level 90 in Path of Building on an earlier version of the final tree, which survived 4,745. Scavenged Plating with ten stacks in place of Herald of Ash: 5,160, but nothing here reliably Breaks Armour. Mind Over Matter: 5,474, but it is 16 points too far and hits would drain the Mana you slam with. Prism Guard, Made to Last and Blade Catcher in place of the lightning passives: 4,897, for 18% less damage by our sum. Without Karui Artefacts: 4,499. Without Restraint and its Armour passive as well: 4,467. Iron Reflexes adds nothing, and 15% Block chance leaves the largest hit as it is.",
+  "The campaign is the fragile part: a hit pool of 2,094 at level 31 and 4,729 at 45 in Path of Building. We tested a one-hand mace and a tower shield for it. At level 45 the hit pool rises to 7,286, but the Aftershock falls from 1,770 to 672. At level 65, with the two-hand passives swapped for defence, it is 22,568 against 10,647, and the Aftershock falls from 12,176 to 4,750. We kept the two-hand mace. The shield is there if you die too often.",
+  "With nothing to hit, the Mana pool lasts about 14 seconds at level 90. Release the key between packs."
+ ],
+ "originality": "Partly original. Master at Arms is one of the most played self-found ascendancies, and the published 1.0 guides we know use Eviscerate or Cyclone. Slams with Blades of the Blackguard are an obvious pairing in the ascendancy itself, so others surely play it. We found no published guide that holds Earthquake and charges the blades with Living Lightning.",
+ "evidence": "Master at Arms is 21.7% of self-found and 15.6% of hardcore self-found ladder characters in our research report. That supports the class, not this skill choice. The exact combination on this page is untested. Damage and defence figures come from Path of Building unless the text says otherwise, and gem figures come from the gem text on poe2db.",
+ "verify_in_game": [
+  {
+   "claim": "The chaining beams of Living Lightning charge the blades. The gem texts match: blades charge from chaining lightning beams, and a Living Bolt becomes a chaining beam that deals lightning damage. You can test it from about level 22, when you have both the blades and Living Lightning I (a level 16 support). Find a rare monster, hold Earthquake for about 5 seconds until blades stand around it, and keep holding. By the gem text a charged blade fires its own chain lightning at nearby enemies every 0.8 seconds, and an uncharged blade does nothing after it erupts. Watch one blade and count its flashes for the 8 seconds it lives: up to 10 means always charged, about 5 means half the time, 0 means never. Over 10 seconds of holding, count how many blades flash at all. Then take Living Lightning out and repeat: the flashes from the blades should stop. The gem text does not say what a charged blade looks like.",
+   "status": "inferred",
+   "if_false": "Put Brutality II in place of Living Lightning. Give the blades Brutality II, Close Combat II, Heft and Rapid Attacks II, and Magnified Area I in the fifth socket. Earthquake and the blade eruptions then give about 21,200 per second at level 65, 36,900 at 78 and 90,400 at 90 by our sum of Path of Building's figures. At level 90, 71,851 of that is the Aftershock."
+  },
+  {
+   "claim": "About 16 blades stay alive while you hold the key. The text does not say whether the cooldown counts slams or single blades. Both readings give 16 by our sum.",
+   "status": "inferred",
+   "if_false": "Each missing charged blade costs about 6,600 per second at level 90. Move the points of Blademaster and the limit passive to Prism Guard."
+  },
+  {
+   "claim": "Most blades are charged most of the time on a single target. We could not simulate how the beams choose their path.",
+   "status": "unverified",
+   "if_false": "With half of them charged the build gives about 124,000 per second at level 90 by our sum. If fewer are, use the setup without Living Lightning above."
+  },
+  {
+   "claim": "Blade eruptions count as your melee hits and give Rage.",
+   "status": "inferred",
+   "if_false": "Rage runs short on single targets. Replace Rageforged II with Brutality II: 53,040 on the page figure instead of 55,260 at level 90, for 12 more Mana per slam."
+  },
+  {
+   "claim": "Holding the key repeats Earthquake without a new press.",
+   "status": "inferred",
+   "if_false": "The build becomes one key pressed about once per second. Nothing on the tree or gear changes."
+  },
+  {
+   "claim": "Blades of the Blackguard and Mace Strike accept support gems like cut skills. Path of Building allows it.",
+   "status": "inferred",
+   "if_false": "Leave the blades without supports and move the best ones to Earthquake. In Act 1 cut Earthquake at once and hold it with Efficiency I."
+  },
+  {
+   "claim": "Block chance from the Consideration mastery works with a two-hand mace and no shield.",
+   "status": "inferred",
+   "if_false": "Choose Conviction instead: about 2% more damage by a Path of Building test."
+  },
+  {
+   "claim": "The build holds up on a pinnacle boss. Nobody has tested it there.",
+   "status": "unverified",
+   "if_false": "Move the points of Flash Storm and Blade Capacitor to Prism Guard and Blade Catcher, and keep the Mana flask full."
+  }
+ ],
+ "guild_handoffs": [
+  {
+   "item": "A rare two-hand mace with high physical damage",
+   "why": "It is the one slot that decides the slam and the blades alike. The first one matters most around level 22 to 28: a Cultist Greathammer or a Temple Maul."
+  },
+  {
+   "item": "An Azure Amulet and a Lazuli Ring",
+   "why": "They let you hold Earthquake through Act 2 without a pause. Optional: drops cover it too."
+  }
+ ],
+ "crafting": [
+  {
+   "slot": "Weapon 1",
+   "steps": [
+    "Always a two-hand mace. Bases by level: Forge Maul 11, Studded Greatclub 16, Cultist Greathammer 22, Temple Maul 28, Pointed Maul 45, Totemic Greatclub 50, Greatmace 54, Giant Maul 61, Massive Greathammer 77.",
+    "Prefixes: increased Physical Damage (110-134% from item level 46, 135-154% from 60) and added Physical Damage.",
+    "Suffixes: leeches Physical Damage as Mana (5-5.9% from item level 21, 6-6.9% from 38, 7-7.9% from 54, 8-8.9% from 65), then + to Level of all Melee Skills (+4 from 55).",
+    "One storm rune from Act 2 on, always. Without lightning damage on the slam there is no Living Lightning. The other socket holds a vision rune for Accuracy until Act 3 and an Iron Rune later.",
+    "On a white base: Orb of Transmutation, Orb of Augmentation, Regal Orb, then Exalted Orbs."
+   ]
+  },
+  {
+   "slot": "Body Armour",
+   "steps": [
+    "The Strength base with the most Armour you can wear: Iron Cuirass 11, Steel Plate 27, Vaal Cuirass 37, Chieftain Cuirass 50, Heavy Plate 59, Stone Cuirass 62, Abyssal Cuirass 73.",
+    "Life and increased Armour first, then a resistance. From item level 66 look for +38-43% of Armour also applies to Elemental Damage.",
+    "Armourer's Scraps to 20% quality. In the campaign socket Body Runes (+60 Life each) in every piece that does not need a resistance rune. In maps use a cold and a lightning rune."
+   ]
+  },
+  {
+   "slot": "Rings and amulet",
+   "steps": [
+    "Act 1: Iron Rings with added Physical Damage. Act 2: an Azure Amulet and a Lazuli Ring for Mana. Act 3: keep the Azure Amulet.",
+    "Then an Amber Amulet with Life and Intelligence: the supports ask for 48 at level 90.",
+    "Ruby, Topaz and Sapphire Rings for resistances, with chaos resistance from Act 3."
+   ]
+  },
+  {
+   "slot": "Helmet, gloves, boots, belt",
+   "steps": [
+    "Strength bases with Life and two resistances. Add chaos resistance (16-19% from item level 56) and Armour in maps.",
+    "Boots need movement speed. Gloves carry Accuracy from Act 1 to Act 5 and attack speed at the end. The belt is a Plate Belt."
+   ]
+  },
+  {
+   "slot": "Gems",
+   "steps": [
+    "Earthquake gets every Uncut Skill Gem first. Blades of the Blackguard levels by itself with your character.",
+    "First Jeweller's Orbs on Earthquake. The sockets of the blades come with levels.",
+    "Gemcutter's Prisms on Earthquake."
+   ]
+  }
+ ],
+ "endgame": {
+  "atlas": "Content that brings enemies to you suits a garden that stays in place: Breach and Ritual. Avoid map modifiers that cut Mana leech or recovery, and be careful with extra physical damage.",
+  "upgrades": [
+   "A better mace: with 165% increased Physical Damage, 42 to 72 added and +5 Melee levels the Aftershock rises to 63,928 per second and the whole build by about 15%, in Path of Building.",
+   "Aftershock II in place of Efficiency II once your Mana holds: 74,601 on the page figure in Path of Building. The cost rises from 57 to 94 Mana per second.",
+   "20% quality on Earthquake.",
+   "Levels 91 to 100: Prism Guard for more hit pool, 5 points from here, then Split the Earth for more Aftershocks."
+  ],
+  "pinnacle": "Hold the key and release it to dodge. The blades keep working for a few seconds without you. If the boss leaves the patch before it bursts, the Aftershock is lost: that is 55,260 of the summed damage at level 90. What is left by our sum of Path of Building's figures is the impact and the eruptions, about 16,100 per second, plus 6,619 for each charged blade still within 3.5 metres of the boss. With all 16 in reach that is about 122,000, with the four blades of one slam about 42,600, and with none about 16,100. So do not chase. Slam between yourself and the boss, let it come to you, and keep every slam on the same spot so the blades overlap. When the boss moves for good, follow it and start a new garden after its big attack, when it stands still. The largest physical hit you survive is 4,859, or about 5,400 with 20 Rage and Restraint by hand, so dodge the marked slams. Nobody has tested this build on a pinnacle boss."
+ },
+ "config": {},
+ "stages": [
+  {
+   "id": "act1",
+   "label": "Act 1",
+   "level": 15,
+   "goal": "Hold the free mace attack and collect two-hand damage.",
+   "passives": [
+    "Guts and Glory",
+    "Overwhelm",
+    "Curved Weapon",
+    "#7628"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gembloom Skull",
+    "Head of the Winter Wolf",
+    "Candlemass' Essence"
+   ],
+   "passive_notes": "Guts and Glory first, then through the Strength nodes to Overwhelm and Curved Weapon. The last point starts the walk to the blade passives.",
+   "skills": [
+    {
+     "granted": "Mace Strike",
+     "level": 5,
+     "supports": [
+      "Brutality I",
+      "Rage I"
+     ],
+     "main": true,
+     "note": "Held: your one button. It is the free attack of the mace and costs no Mana."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 4,
+     "note": "Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nGrim Bane\nForge Maul\nItem Level: 15\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Iron Rune\nImplicits: 1\nCrushes Enemies on Hit\n50% increased Physical Damage\nAdds 6 to 11 Physical Damage\n+45 to Accuracy Rating",
+     "advice": "Forge Maul (level 11) with increased and added Physical Damage and Accuracy. Two Lesser Iron Runes."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nIron Cuirass\nItem Level: 13\n+25 to maximum Life\n20% increased Armour\n+12% to Fire Resistance",
+     "advice": "Iron Cuirass: Life, Armour, a resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: MAGIC\nSoldier Greathelm\nItem Level: 12\n+25 to maximum Life\n+9% to Cold Resistance",
+     "advice": "Life and a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nRiveted Mitts\nItem Level: 13\nAdds 3 to 5 Physical Damage to Attacks\n+24 to maximum Life\n+45 to Accuracy Rating",
+     "advice": "Added Physical Damage, Life, Accuracy."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nIron Greaves\nItem Level: 12\n10% increased Movement Speed\n+24 to maximum Life\n+9% to Lightning Resistance",
+     "advice": "Movement speed and Life."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\n+25 to maximum Life\n+10 to Strength",
+     "advice": "Life and Strength."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 12\nImplicits: 1\n+13 to Strength\n+24 to maximum Life\n+1 to Level of all Melee Skills\n+45 to Accuracy Rating",
+     "advice": "Amber Amulet: Life, Accuracy, + to Level of all Melee Skills."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nIron Ring\nItem Level: 12\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 3 to 5 Physical Damage to Attacks\n+24 to maximum Life\n+45 to Accuracy Rating",
+     "advice": "Iron Ring: added Physical Damage, Life, Accuracy."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nIron Ring\nItem Level: 12\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 3 to 5 Physical Damage to Attacks\n+24 to maximum Life\n+9% to Fire Resistance",
+     "advice": "Iron Ring: added Physical Damage, Life, a resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
+     "advice": "Life flask. Upgrade the base when you can."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
+     "advice": "Mana flask. Upgrade the base each act."
+    }
+   ],
+   "gear_priorities": [
+    "The mace. Replace it every few levels.",
+    "Added Physical Damage on rings and gloves.",
+    "Accuracy on two pieces.",
+    "Life everywhere."
+   ],
+   "notes": [
+    "Buttons: 1. Hold Mace Strike.",
+    "The page figure, 147 per second, is against a level 82 pinnacle boss, which you hit 72% of the time. Against a level 15 boss Path of Building gives 501. A normal level 15 monster has 134 Life.",
+    "Both figures assume 20 Rage, which Rage I builds while you keep hitting. With none it is 416 against the level 15 boss.",
+    "Why not Earthquake yet: on a similar test tree it costs 18 Mana per second at level 15 and you regenerate 4.2. The pool of 104 is empty in about 8 seconds."
+   ],
+   "config": {
+    "multiplierRage": 20
+   }
+  },
+  {
+   "id": "act2",
+   "label": "Act 2",
+   "level": 31,
+   "goal": "First ascension, the first blades, and the switch to Earthquake at about level 22.",
+   "passives": [
+    "Throne of Blades",
+    "Blademaster",
+    "#19245",
+    "Bladekeeper",
+    "Untouchable",
+    "Backup Plan"
+   ],
+   "ascendancy": [
+    {
+     "node": "Formative Years",
+     "choice": "Blackguard Training"
+    }
+   ],
+   "quest": [
+    "Sisters of Garukhan",
+    {
+     "node": "Clan Relics",
+     "choice": "Kabala Clan Relic"
+    }
+   ],
+   "passive_notes": "Throne of Blades, Blademaster and one limit passive bring the blade limit to 16. Bladekeeper and the three passives before it turn blades into Rage. Then Untouchable and Backup Plan for Armour. Ascension: Formative Years, Blackguard Training.",
+   "skills": [
+    {
+     "gem": "Earthquake",
+     "level": 9,
+     "mode": "Aftershock",
+     "supports": [
+      "Living Lightning I",
+      "Efficiency I",
+      "Short Fuse I"
+     ],
+     "main": true,
+     "note": "Held from about level 22: your one button. Living Lightning I is a must. Third socket around level 30: Short Fuse I."
+    },
+    {
+     "granted": "Blades of the Blackguard",
+     "level": 9,
+     "mode": "Charged Blades",
+     "supports": [
+      "Elemental Penetration",
+      "Lightning Attunement"
+     ],
+     "note": "Automatic: each slam plants blades. Comes from Formative Years."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 9,
+     "note": "Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nGrim Bane\nTemple Maul\nItem Level: 30\nSockets: S S\nRune: Lesser Storm Rune\nRune: Lesser Vision Rune\n72% increased Physical Damage\nAdds 9 to 17 Physical Damage\nLeeches 5.4% of Physical Damage as Mana",
+     "advice": "Temple Maul (level 28) with physical damage and Mana leech. One Lesser Storm Rune, one Lesser Vision Rune. Before it a Cultist Greathammer (22)."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nSteel Plate\nItem Level: 30\nQuality: 20\nSockets: S S\nRune: Body Rune\nRune: Storm Rune\n+50 to maximum Life\n36% increased Armour\n+88 to Armour",
+     "advice": "Steel Plate (level 27): Life, increased and flat Armour, 20% quality. One Body Rune, one Storm Rune."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nSpired Greathelm\nItem Level: 28\nSockets: S\nRune: Desert Rune\n+50 to maximum Life\n+19% to Fire Resistance\n+19% to Lightning Resistance",
+     "advice": "Life, fire and lightning resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nBolstered Mitts\nItem Level: 28\nSockets: S\nRune: Glacial Rune\n+100 to Accuracy Rating\n+50 to maximum Life\n+18% to Cold Resistance",
+     "advice": "Accuracy, Life and cold resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nTrimmed Greaves\nItem Level: 28\nSockets: S\nRune: Body Rune\n15% increased Movement Speed\n+19% to Fire Resistance\n+18% to Cold Resistance",
+     "advice": "Movement speed, fire and cold resistance. A Body Rune."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 27\nImplicits: 1\n+150 to Armour\n+50 to maximum Life\n+17% to Cold Resistance\n+18% to Lightning Resistance",
+     "advice": "Plate Belt: Life and resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nAzure Amulet\nItem Level: 27\nImplicits: 1\n25% increased Mana Regeneration Rate\n+50 to maximum Life\n+16 to Intelligence\n25% increased Mana Regeneration Rate",
+     "advice": "Azure Amulet: Mana regeneration, Life, Intelligence."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nLazuli Ring\nItem Level: 26\nImplicits: 1\n+25 to maximum Mana\n+50 to maximum Mana\n25% increased Mana Regeneration Rate\n+17% to Fire Resistance",
+     "advice": "Lazuli Ring: Mana, Mana regeneration and a resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 26\nImplicits: 1\n+25% to Lightning Resistance\n+50 to maximum Life\n+16% to Cold Resistance\n+17% to Fire Resistance",
+     "advice": "Topaz Ring with Life and resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
+     "advice": "Life flask. Upgrade the base when you can."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
+     "advice": "Mana flask. Upgrade the base each act."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
+     "advice": "Thawing Charm: removes Freeze by itself."
+    }
+   ],
+   "gear_priorities": [
+    "A two-hand mace of your level with a storm rune.",
+    "An Azure Amulet and a Lazuli Ring, ready for the switch.",
+    "Resistances to 75% by level 31.",
+    "Accuracy on gloves and as a rune."
+   ],
+   "notes": [
+    "Buttons: 1. Hold Mace Strike, and from about level 22 Earthquake.",
+    "Switch when you have Blades of the Blackguard and Living Lightning I. On one target the mace attack is as strong at first: at level 24 a test in Path of Building gives it 267 per second against 236 for Earthquake without blades. The slam hits groups and the blades come on top.",
+    "The page figure, 670 per second, is the Aftershock alone against the pinnacle boss, with 79% hit chance. Against a level 31 boss it is 1,358 in Path of Building, and one charged blade adds about 137.",
+    "Earthquake costs about 18 Mana per second and you regenerate 19, so you can hold it without end.",
+    "Hit pool 2,094 and no chaos resistance yet. The largest physical hit you survive is 1,174, so walk out of marked attacks."
+   ],
+   "config": {
+    "multiplierBuriedBladesInPresence": 10,
+    "multiplierRage": 20
+   }
+  },
+  {
+   "id": "act3",
+   "label": "Act 3",
+   "level": 45,
+   "goal": "Second ascension, Heavy Armour, and Life on every piece.",
+   "passives": [
+    "Sturdy Metal",
+    "#28304",
+    "#21762",
+    "Heavy Armour"
+   ],
+   "ascendancy": [
+    "Traditions of Combat",
+    "Karui Artefacts"
+   ],
+   "quest": [
+    "Gemrot Skull",
+    "The Flame Core",
+    {
+     "node": "Venom Draught",
+     "choice": "Venom Draught of Stone"
+    }
+   ],
+   "passive_notes": "Defence first: Sturdy Metal, then the Strength nodes to Heavy Armour. Ascension: Traditions of Combat and Karui Artefacts, 200 Life.",
+   "skills": [
+    {
+     "gem": "Earthquake",
+     "level": 11,
+     "mode": "Aftershock",
+     "supports": [
+      "Living Lightning II",
+      "Efficiency II",
+      "Short Fuse I"
+     ],
+     "main": true,
+     "note": "Held: your one button. Living Lightning II allows 8 bolts instead of 5, and Efficiency II replaces version I."
+    },
+    {
+     "granted": "Blades of the Blackguard",
+     "level": 11,
+     "mode": "Charged Blades",
+     "supports": [
+      "Elemental Penetration",
+      "Lightning Attunement",
+      "Elemental Armament II"
+     ],
+     "note": "Automatic. Third socket: Elemental Armament II."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 11,
+     "note": "Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 11,
+     "note": "Automatic. 30 Spirit. Heals you and removes curses and ailments every few seconds."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nGrim Bane\nPointed Maul\nItem Level: 45\nSockets: S S\nRune: Storm Rune\nRune: Vision Rune\n96% increased Physical Damage\nAdds 13 to 23 Physical Damage\nLeeches 6.4% of Physical Damage as Mana",
+     "advice": "Pointed Maul (level 45) with physical damage and Mana leech. One Storm Rune, one Vision Rune. Any good mace from 33 on works before it."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nVaal Cuirass\nItem Level: 42\nQuality: 20\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+88 to maximum Life\n50% increased Armour\n+24% to Fire Resistance",
+     "advice": "Vaal Cuirass: Life, increased Armour, fire resistance. Two Body Runes."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nWarrior Greathelm\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+88 to maximum Life\n+23% to Cold Resistance\n+24% to Lightning Resistance",
+     "advice": "Life, cold and lightning resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nMoulded Mitts\nItem Level: 45\nSockets: S\nRune: Body Rune\n+145 to Accuracy Rating\n+85 to maximum Life\n+13% to Chaos Resistance",
+     "advice": "Accuracy, Life, chaos resistance. A Body Rune."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nStone Greaves\nItem Level: 45\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+85 to maximum Life\n+13% to Chaos Resistance",
+     "advice": "Movement speed, Life, chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 42\nImplicits: 1\n+160 to Armour\n+88 to maximum Life\n+23% to Cold Resistance\n+24% to Lightning Resistance",
+     "advice": "Plate Belt: Life and resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nAzure Amulet\nItem Level: 45\nImplicits: 1\n25% increased Mana Regeneration Rate\n+85 to maximum Life\n+24 to Intelligence\n25% increased Mana Regeneration Rate",
+     "advice": "Azure Amulet: Mana regeneration, Life, Intelligence."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 45\nImplicits: 1\n+25% to Fire Resistance\n+85 to maximum Life\n+13% to Chaos Resistance\n+23% to Cold Resistance",
+     "advice": "Ruby Ring: Life, chaos and cold resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+85 to maximum Life\n+23% to Cold Resistance\n+24% to Fire Resistance",
+     "advice": "Topaz Ring: Life, cold and fire resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 40",
+     "advice": "Life flask. Upgrade the base when you can."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 40",
+     "advice": "Mana flask. Upgrade the base each act."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+     "advice": "Thawing Charm: removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+     "advice": "Stone Charm: breaks Stun by itself."
+    }
+   ],
+   "gear_priorities": [
+    "The mace.",
+    "Life on every piece that can have it.",
+    "Resistances at 75%.",
+    "Chaos resistance on gloves, boots and a ring: 39% listed."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "The page figure, 1,770 per second, is the Aftershock alone. Against a level 45 boss it is 2,646 in Path of Building, and one charged blade adds about 364.",
+    "The slam costs about 17 Mana per second and you regenerate 16.",
+    "The Aftershock assumes a target that stands still for 2.4 seconds. Slam where enemies come to you.",
+    "Hit pool 4,729, chaos resistance 39%. The largest physical hit you survive is 2,293. The Armour passives come before the damage passives here on purpose. The other order, with added Physical Damage on a ring, gives about 40% more damage but a hit pool of 3,281."
+   ],
+   "config": {
+    "multiplierBuriedBladesInPresence": 12,
+    "multiplierRage": 20
+   }
+  },
+  {
+   "id": "act4",
+   "label": "Act 4",
+   "level": 53,
+   "goal": "More Armour, a fourth socket and more chaos resistance.",
+   "passives": [
+    "Tempered Defences",
+    "#26532",
+    "#46023",
+    "Polished Iron",
+    "#43461",
+    "#25990"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Eye of Hinekora",
+    {
+     "node": "Tattoo of Ngamahu",
+     "choice": "Strength Tattoo of Ngamahu"
+    },
+    {
+     "node": "Tattoo of Tawhoa",
+     "choice": "Lightning Tattoo of Tawhoa"
+    },
+    {
+     "node": "Tattoo of Tasalio",
+     "choice": "Cold Tattoo of Tasalio"
+    },
+    {
+     "node": "Karui Lesson",
+     "choice": "Kaom's Lesson"
+    }
+   ],
+   "passive_notes": "Tempered Defences and Polished Iron for Armour, then the two small passives before Blazing Arms.",
+   "skills": [
+    {
+     "gem": "Earthquake",
+     "level": 13,
+     "mode": "Aftershock",
+     "supports": [
+      "Living Lightning II",
+      "Efficiency II",
+      "Short Fuse I",
+      "Heavy Swing"
+     ],
+     "main": true,
+     "note": "Held: your one button. Fourth socket from about level 52: Heavy Swing."
+    },
+    {
+     "granted": "Blades of the Blackguard",
+     "level": 13,
+     "mode": "Charged Blades",
+     "supports": [
+      "Elemental Penetration",
+      "Lightning Attunement",
+      "Elemental Armament II"
+     ],
+     "note": "Automatic."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 13,
+     "note": "Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 13,
+     "note": "Automatic. 30 Spirit. Heals you and removes curses and ailments every few seconds."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nGrim Bane\nTotemic Greatclub\nItem Level: 52\nSockets: S S\nRune: Iron Rune\nRune: Storm Rune\nImplicits: 1\nWarcries Empower an additional Attack\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\nLeeches 6.6% of Physical Damage as Mana",
+     "advice": "Totemic Greatclub (level 50) with physical damage and Mana leech. One Iron Rune, one Storm Rune."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nChieftain Cuirass\nItem Level: 52\nQuality: 20\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+110 to maximum Life\n62% increased Armour\n+28% to Fire Resistance",
+     "advice": "Chieftain Cuirass: Life, increased Armour, fire resistance. Two Body Runes."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nCommander Greathelm\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+110 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+     "advice": "Life, cold and lightning resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nPlated Mitts\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+200 to Accuracy Rating\n+108 to maximum Life\n61% increased Armour",
+     "advice": "Accuracy, Life, increased Armour."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nPlated Greaves\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+108 to maximum Life\n+13% to Chaos Resistance",
+     "advice": "Movement speed, Life, chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 50\nImplicits: 1\n+160 to Armour\n+110 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+     "advice": "Plate Belt: Life and resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 50\nImplicits: 1\n+13 to Strength\n+108 to maximum Life\n+13% to Chaos Resistance\n+22 to Intelligence",
+     "advice": "Amber Amulet: Life, chaos resistance, Intelligence."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+108 to maximum Life\n+13% to Chaos Resistance\n+28% to Cold Resistance",
+     "advice": "Ruby Ring: Life, chaos and cold resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+108 to maximum Life\n+29% to Fire Resistance\n+13% to Chaos Resistance",
+     "advice": "Topaz Ring: Life, fire and chaos resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
+     "advice": "Life flask. Upgrade the base when you can."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
+     "advice": "Mana flask. Upgrade the base each act."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
+     "advice": "Thawing Charm: removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
+     "advice": "Stone Charm: breaks Stun by itself."
+    }
+   ],
+   "gear_priorities": [
+    "The mace.",
+    "Life.",
+    "Chaos resistance on rings and amulet.",
+    "Intelligence for the supports."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "The page figure, 3,770 per second, is the Aftershock alone. One charged blade adds about 386 against the same enemy in Path of Building.",
+    "The slam costs about 19 Mana per second. You regenerate 13 and leech a little, so the pool of 315 lasts about 50 seconds with nothing to hit.",
+    "Hit pool 6,837, Armour 8,133, chaos resistance 52%. The largest physical hit you survive is 2,863.",
+    "From the Karui trials take fire (Strength), cold and lightning tattoos as listed, and Kaom's Lesson for Armour."
+   ],
+   "config": {
+    "multiplierBuriedBladesInPresence": 12,
+    "multiplierRage": 20
+   }
+  },
+  {
+   "id": "act5",
+   "label": "Act 5",
+   "level": 60,
+   "goal": "Rageforged and enough Spirit for Vitality.",
+   "passives": [
+    "Blazing Arms",
+    "Greatsword",
+    "#36629",
+    "#16725",
+    "#34210",
+    "#64939",
+    "#30123"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gemcrust Skull",
+    "Mysterious Vial"
+   ],
+   "passive_notes": "Damage now: Blazing Arms, Greatsword, and most of the way to Singular Purpose.",
+   "skills": [
+    {
+     "gem": "Earthquake",
+     "level": 14,
+     "mode": "Aftershock",
+     "supports": [
+      "Living Lightning II",
+      "Efficiency II",
+      "Short Fuse I",
+      "Rageforged II"
+     ],
+     "main": true,
+     "note": "Held: your one button. Rageforged II replaces Heavy Swing and spends the Rage your blades bring."
+    },
+    {
+     "granted": "Blades of the Blackguard",
+     "level": 14,
+     "mode": "Charged Blades",
+     "supports": [
+      "Elemental Penetration",
+      "Lightning Attunement",
+      "Elemental Armament II"
+     ],
+     "note": "Automatic."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 14,
+     "note": "Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 14,
+     "supports": [
+      "Vitality II"
+     ],
+     "note": "Automatic. 70 Spirit with Vitality II, which regenerates 2% of Life per second. Time of Need heals and removes curses and ailments."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nGrim Bane\nGreatmace\nItem Level: 60\nSockets: S S\nRune: Iron Rune\nRune: Storm Rune\n140% increased Physical Damage\nAdds 24 to 42 Physical Damage\nLeeches 7.4% of Physical Damage as Mana",
+     "advice": "Greatmace with physical damage and Mana leech. One Iron Rune, one Storm Rune."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nHeavy Plate\nItem Level: 59\nQuality: 20\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+130 to maximum Life\n74% increased Armour\n+29% to Fire Resistance",
+     "advice": "Heavy Plate: Life, increased Armour, fire resistance. Two Body Runes."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nSentinel Greathelm\nItem Level: 58\nSockets: S\nRune: Glacial Rune\n+130 to maximum Life\n+29% to Cold Resistance\n+29% to Lightning Resistance",
+     "advice": "Life, cold and lightning resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nTitan Mitts\nItem Level: 58\nSockets: S\nRune: Body Rune\n+290 to Accuracy Rating\n+128 to maximum Life\n+29% to Lightning Resistance",
+     "advice": "Accuracy, Life, lightning resistance. A Body Rune."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nMonument Greaves\nItem Level: 58\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+128 to maximum Life\n+29% to Fire Resistance",
+     "advice": "Movement speed, Life, fire resistance. A Body Rune."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 58\nImplicits: 1\n+160 to Armour\n+130 to maximum Life\n+29% to Cold Resistance\n+29% to Lightning Resistance",
+     "advice": "Plate Belt: Life and resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 58\nImplicits: 1\n+13 to Strength\n+128 to maximum Life\n+17% to Chaos Resistance\n+26 to Intelligence",
+     "advice": "Amber Amulet: Life, chaos resistance, Intelligence."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+128 to maximum Life\n+17% to Chaos Resistance\n+29% to Cold Resistance",
+     "advice": "Ruby Ring: Life, chaos and cold resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+128 to maximum Life\n+29% to Fire Resistance\n+17% to Chaos Resistance",
+     "advice": "Topaz Ring: Life, fire and chaos resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
+     "advice": "Life flask. Upgrade the base when you can."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
+     "advice": "Mana flask. Upgrade the base each act."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
+     "advice": "Thawing Charm: removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
+     "advice": "Stone Charm: breaks Stun by itself."
+    }
+   ],
+   "gear_priorities": [
+    "The mace.",
+    "Life and Armour.",
+    "Chaos resistance.",
+    "Accuracy on the gloves."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "The page figure, 8,625 per second, is the Aftershock with 20 Rage. With no Rage it is lower, because Rageforged then does nothing.",
+    "The slam costs about 23 Mana per second. You regenerate 14 and leech about 7 on a pinnacle boss.",
+    "The hit pool is 8,707, chaos resistance 51%, and the largest physical hit you survive is 3,473. Take the third ascension before you enter maps."
+   ],
+   "config": {
+    "multiplierBuriedBladesInPresence": 12,
+    "multiplierRage": 20
+   }
+  },
+  {
+   "id": "act6",
+   "label": "Act 6 and first maps",
+   "level": 65,
+   "goal": "Third ascension, Restraint, and the first maps.",
+   "passives": [
+    "Singular Purpose",
+    "Nimble Strength"
+   ],
+   "ascendancy": [
+    {
+     "node": "Defensive Styles",
+     "choice": "Restraint"
+    }
+   ],
+   "quest": [],
+   "passive_notes": "Singular Purpose, then Nimble Strength for Accuracy and attack damage. Ascension: Defensive Styles, Restraint.",
+   "skills": [
+    {
+     "gem": "Earthquake",
+     "level": 15,
+     "mode": "Aftershock",
+     "supports": [
+      "Living Lightning II",
+      "Efficiency II",
+      "Short Fuse I",
+      "Rageforged II"
+     ],
+     "main": true,
+     "note": "Held: your one button."
+    },
+    {
+     "granted": "Blades of the Blackguard",
+     "level": 15,
+     "mode": "Charged Blades",
+     "supports": [
+      "Elemental Penetration",
+      "Lightning Attunement",
+      "Elemental Armament II",
+      "Chaos Attunement"
+     ],
+     "note": "Automatic. Fourth socket from level 64: Chaos Attunement."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 15,
+     "note": "Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 15,
+     "supports": [
+      "Vitality II"
+     ],
+     "note": "Automatic. 70 Spirit with Vitality II, which regenerates 2% of Life per second. Time of Need heals and removes curses and ailments."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nGrim Bane\nGiant Maul\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Storm Rune\n142% increased Physical Damage\nAdds 26 to 45 Physical Damage\nLeeches 8.2% of Physical Damage as Mana",
+     "advice": "Giant Maul (level 61): slow with big hits, which suits blades that zap at their own pace. One Iron Rune, one Storm Rune."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nStone Cuirass\nItem Level: 65\nQuality: 20\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+168 to maximum Life\n95% increased Armour\n+232 to Armour",
+     "advice": "Stone Cuirass: Life, increased and flat Armour. Two Body Runes."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nGuardian Greathelm\nItem Level: 63\nSockets: S\nRune: Glacial Rune\n+148 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+     "advice": "Life, cold and lightning resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nDestroyer Mitts\nItem Level: 63\nSockets: S\nRune: Glacial Rune\n+148 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+     "advice": "Life, cold and lightning resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nTotemic Greaves\nItem Level: 63\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+148 to maximum Life\n+33% to Fire Resistance",
+     "advice": "Movement speed, Life, fire resistance. A Body Rune."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 63\nImplicits: 1\n+160 to Armour\n+148 to maximum Life\n+34% to Fire Resistance\n+33% to Lightning Resistance",
+     "advice": "Plate Belt: Life and resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 63\nImplicits: 1\n+13 to Strength\n+145 to maximum Life\n+18% to Chaos Resistance\n+26 to Intelligence",
+     "advice": "Amber Amulet: Life, chaos resistance, Intelligence."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+128 to maximum Life\n+18% to Chaos Resistance\n+33% to Fire Resistance",
+     "advice": "Ruby Ring: Life, chaos and fire resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+128 to maximum Life\n+33% to Cold Resistance\n+18% to Chaos Resistance",
+     "advice": "Topaz Ring: Life, cold and chaos resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
+     "advice": "Life flask. Upgrade the base when you can."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
+     "advice": "Mana flask. Upgrade the base each act."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+     "advice": "Thawing Charm: removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+     "advice": "Stone Charm: breaks Stun by itself."
+    }
+   ],
+   "gear_priorities": [
+    "The mace.",
+    "Life on every piece.",
+    "Armour on the body armour.",
+    "Chaos resistance: 54% listed."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "The page figure, 12,176 per second, is the Aftershock alone. Our sum is about 37,900 with 16 charged blades, about 27,100 with half of them charged, and about 21,200 with none, on the physical supports.",
+    "Hit pool 10,647, Armour 13,832, chaos resistance 54%. The largest physical hit you survive is 3,925, or about 4,360 with 20 Rage and Restraint by hand.",
+    "The slam costs about 22 Mana per second. You regenerate 15 and leech about 11 on a pinnacle boss. With nothing to hit, 384 Mana lasts about 55 seconds.",
+    "The Path of Building file is set to 14 Rage from here on. That stands for 20 Rage with Restraint's 30% weaker effect."
+   ],
+   "config": {
+    "multiplierBuriedBladesInPresence": 12,
+    "multiplierRage": 14
+   }
+  },
+  {
+   "id": "maps-early",
+   "label": "Maps, tiers 1–10",
+   "level": 78,
+   "goal": "Fourth ascension, all resistances at 75%, and Flash Storm for the blades.",
+   "passives": [
+    "Flash Storm",
+    {
+     "node": 16845,
+     "attr": "Intelligence"
+    },
+    "Unwavering Stance"
+   ],
+   "ascendancy": [
+    "Manifold Master"
+   ],
+   "quest": [],
+   "passive_notes": "Flash Storm gives lightning penetration, which only the blades use. Unwavering Stance stops Light Stuns. Ascension: Manifold Master. The small passive before it gives one more point, already counted here.",
+   "skills": [
+    {
+     "gem": "Earthquake",
+     "level": 18,
+     "mode": "Aftershock",
+     "supports": [
+      "Living Lightning II",
+      "Efficiency II",
+      "Short Fuse I",
+      "Rageforged II"
+     ],
+     "main": true,
+     "note": "Held: your one button."
+    },
+    {
+     "granted": "Blades of the Blackguard",
+     "level": 18,
+     "mode": "Charged Blades",
+     "supports": [
+      "Elemental Penetration",
+      "Lightning Attunement",
+      "Elemental Armament II",
+      "Chaos Attunement"
+     ],
+     "note": "Automatic."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 18,
+     "note": "Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 17,
+     "supports": [
+      "Vitality II"
+     ],
+     "note": "Automatic. 70 Spirit with Vitality II, which regenerates 2% of Life per second. Time of Need heals and removes curses and ailments."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nGrim Bane\nMassive Greathammer\nItem Level: 78\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Storm Rune\n145% increased Physical Damage\nAdds 30 to 55 Physical Damage\nLeeches 8.4% of Physical Damage as Mana",
+     "advice": "Massive Greathammer (level 77) with physical damage and Mana leech, 20% quality."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nAbyssal Cuirass\nItem Level: 76\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+165 to maximum Life\n95% increased Armour\n+33% to Fire Resistance\n+40% of Armour also applies to Elemental Damage",
+     "advice": "Abyssal Cuirass: Life, increased Armour, fire resistance, Armour also applies to Elemental Damage."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 76\nSockets: S\nRune: Glacial Rune\n+150 to maximum Life\n80% increased Armour\n+34% to Cold Resistance\n+34% to Lightning Resistance",
+     "advice": "Life, increased Armour, cold and lightning resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 76\nSockets: S\nRune: Desert Rune\n+145 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+     "advice": "Life, cold and lightning resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 76\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+120 to maximum Life\n+33% to Fire Resistance\n+18% to Chaos Resistance",
+     "advice": "30% movement speed, Life, fire and chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 76\nImplicits: 1\n+160 to Armour\n+145 to maximum Life\n+240 to Armour\n+33% to Fire Resistance\n+18% to Chaos Resistance",
+     "advice": "Plate Belt: Life, added Armour, fire and chaos resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 76\nImplicits: 1\n+13 to Strength\n+125 to maximum Life\n6% increased maximum Life\n+18% to Chaos Resistance\n+27 to Intelligence",
+     "advice": "Amber Amulet: Life, increased maximum Life, chaos resistance, Intelligence."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 76\nImplicits: 1\n+25% to Cold Resistance\n+110 to maximum Life\n+18% to Chaos Resistance\n+28% to Fire Resistance",
+     "advice": "Sapphire Ring: Life, chaos and fire resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+25% to Lightning Resistance\n+110 to maximum Life\n+18% to Chaos Resistance\nAdds 10 to 18 Physical Damage to Attacks",
+     "advice": "Topaz Ring: Life, chaos resistance, added Physical Damage."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 75",
+     "advice": "Life flask. Upgrade the base when you can."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 75",
+     "advice": "Mana flask. Upgrade the base each act."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+     "advice": "Thawing Charm: removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+     "advice": "Stone Charm: breaks Stun by itself."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
+     "advice": "Amethyst Charm: fires when you take a chaos hit."
+    }
+   ],
+   "gear_priorities": [
+    "The mace.",
+    "Body armour with the elemental modifier.",
+    "Chaos resistance to 75%.",
+    "Life."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "Manifold Master lets you choose one Weapon Mastery. Take Consideration: a Path of Building test with its 15% Block chance raises the hit pool from 14,706 to 17,718. It is not in the listed figures.",
+    "Manifold Master also turns 6 of your passive points into weapon set points. Put your last 6 points into the first weapon set, and keep only that set in use. Neither the mastery nor the weapon set points are in the downloaded files, so do both by hand in the game.",
+    "The page figure, 21,438 per second, is the Aftershock alone. Our sum is about 71,400 with 16 charged blades, about 50,000 with half of them charged, and about 36,900 with none, on the physical supports.",
+    "Hit pool 14,706, Armour 15,370. The largest physical hit you survive is 4,151, or about 4,610 with Restraint by hand.",
+    "The slam costs about 30 Mana per second. You regenerate 18 and leech about 21 on a pinnacle boss. With nothing to hit, 452 Mana lasts about 38 seconds."
+   ],
+   "config": {
+    "multiplierBuriedBladesInPresence": 12,
+    "multiplierRage": 14
+   }
+  },
+  {
+   "id": "maps-late",
+   "label": "Maps, tier 15",
+   "level": 90,
+   "goal": "Fifth sockets, +4 Melee levels, and Tier 15 with one key.",
+   "passives": [
+    "Blade Capacitor",
+    "Shockproof",
+    "Made to Last",
+    "Colossal Weapon",
+    "#27296"
+   ],
+   "ascendancy": [],
+   "quest": [],
+   "passive_notes": "Blade Capacitor is 35% increased lightning damage with five blades near you. Shockproof and Made to Last are Armour. Colossal Weapon and one Strength node take the last two points.",
+   "skills": [
+    {
+     "gem": "Earthquake",
+     "level": 20,
+     "mode": "Aftershock",
+     "supports": [
+      "Living Lightning II",
+      "Efficiency II",
+      "Short Fuse I",
+      "Rageforged II",
+      "Heavy Swing"
+     ],
+     "main": true,
+     "note": "Held: your one button. Fifth socket with a Perfect Jeweller's Orb: Heavy Swing."
+    },
+    {
+     "granted": "Blades of the Blackguard",
+     "level": 20,
+     "mode": "Charged Blades",
+     "supports": [
+      "Elemental Penetration",
+      "Lightning Attunement",
+      "Elemental Armament II",
+      "Chaos Attunement",
+      "Close Combat II"
+     ],
+     "note": "Automatic. Fifth socket at level 90: Close Combat II."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 20,
+     "note": "Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 20,
+     "supports": [
+      "Vitality II"
+     ],
+     "note": "Automatic. 70 Spirit with Vitality II, which regenerates 2% of Life per second. Time of Need heals and removes curses and ailments."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nGrim Bane\nMassive Greathammer\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Storm Rune\n150% increased Physical Damage\nAdds 38 to 66 Physical Damage\n+4 to Level of all Melee Skills\nLeeches 8.4% of Physical Damage as Mana",
+     "advice": "Massive Greathammer with increased and added Physical Damage, + to Level of all Melee Skills and Mana leech."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nAbyssal Cuirass\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+185 to maximum Life\n95% increased Armour\n+235 to Armour\n+35% to Fire Resistance\n+40% of Armour also applies to Elemental Damage",
+     "advice": "Abyssal Cuirass: Life, increased and flat Armour, fire resistance, Armour also applies to Elemental Damage."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 82\nSockets: S\nRune: Glacial Rune\n+162 to maximum Life\n88% increased Armour\n+36% to Cold Resistance\n+35% to Lightning Resistance\n+18% to Chaos Resistance",
+     "advice": "Life, increased Armour, cold, lightning and chaos resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 82\nSockets: S\nRune: Desert Rune\n+135 to maximum Life\n88% increased Armour\n14% increased Attack Speed\n+35% to Lightning Resistance",
+     "advice": "Life, increased Armour, attack speed, lightning resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 82\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+148 to maximum Life\n+33% to Fire Resistance\n+18% to Chaos Resistance",
+     "advice": "30% movement speed, Life, fire and chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 82\nImplicits: 1\n+160 to Armour\n+150 to maximum Life\n+265 to Armour\n+33% to Fire Resistance\n+21% to Chaos Resistance",
+     "advice": "Plate Belt: Life, added Armour, fire and chaos resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 82\nImplicits: 1\n+13 to Strength\n+135 to maximum Life\n6% increased maximum Life\n+2 to Level of all Melee Skills\n+18% to Chaos Resistance\n+32 to Intelligence",
+     "advice": "Amber Amulet: Life, increased maximum Life, + to Level of all Melee Skills, chaos resistance, Intelligence."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+25% to Cold Resistance\n+118 to maximum Life\n+28% to Fire Resistance\n+21% to Chaos Resistance\n+16% to Cold Resistance",
+     "advice": "Sapphire Ring: Life, fire, cold and chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+25% to Lightning Resistance\n+118 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n+21% to Chaos Resistance\n+28% to Cold Resistance",
+     "advice": "Topaz Ring: Life, added Physical Damage, chaos and cold resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
+     "advice": "Life flask. Upgrade the base when you can."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
+     "advice": "Mana flask. Upgrade the base each act."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
+     "advice": "Thawing Charm: removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
+     "advice": "Stone Charm: breaks Stun by itself."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 70",
+     "advice": "Amethyst Charm: fires when you take a chaos hit."
+    }
+   ],
+   "gear_priorities": [
+    "The mace, physical damage first.",
+    "Body armour: Armour, Life and the elemental modifier.",
+    "All four resistances at 75%.",
+    "Life: 3,313 listed.",
+    "48 Intelligence."
+   ],
+   "notes": [
+    "Buttons: 1 in maps and on bosses.",
+    "The page figure, 55,260 per second, is the Aftershock alone at 97% hit chance. The impact adds 8,857, eruptions about 7,200 and one charged blade 6,619 in Path of Building. Our sum is about 177,000 with 16 charged blades, about 124,000 with half of them charged, and about 90,400 with none, on the physical supports.",
+    "A normal Tier 15 monster has 24,852 Life. In Path of Building the impact deals about 10,000 to a level 90 boss, the Aftershock about 61,700 and one zap 5,469. A pack should die within a few zaps or at the first Aftershock.",
+    "The slam costs about 57 Mana per second. You regenerate 20 and leech about 50 on a pinnacle boss. With nothing to hit, 512 Mana lasts about 14 seconds: release the key between packs.",
+    "Hit pool 21,034, Armour 22,683, chaos resistance 75%. The largest physical hit you survive is 4,859, or about 5,400 with 20 Rage and Restraint by hand. The Consideration mastery raises the hit pool to about 25,300 in a Path of Building test.",
+    "Not counted anywhere: Shock. In Path of Building one zap has a chance of about 1.3% to Shock a pinnacle boss, and a Shocked boss takes 20% more damage.",
+    "Spirit: all 100 used."
+   ],
+   "config": {
+    "multiplierBuriedBladesInPresence": 12,
+    "multiplierRage": 14
+   }
+  }
+ ]
+}
