@@ -1,4 +1,4 @@
-# Status on 2026-12-30, 15:05
+# Status on 2026-12-30, 15:15
 
 Working notes for whoever picks this up next. Delete this file once every ascendancy has a published guide.
 
@@ -32,9 +32,10 @@ Working notes for whoever picks this up next. Delete this file once every ascend
 | blood-mage (Blood for Bones) | Published. One held key. A pre-1.0 published idea rebuilt for 1.0; the page figure assumes a skeleton to explode on every cast, and the guide gives the lower long-fight estimate |
 | amazon (Weak Point Javelin) | Published. One held key; an optional mark on bosses. Elemental Surge was tested and left out |
 | tactician (Rank and File) | Published. Nothing pressed from level 26. The swarms reach only 4 metres, so the character stands in the crowd. Nobody has confirmed it clears tier 15 |
+| chronomancer (Slow Thunder) | Published. One held key. The page figure counts one orb; whether several orbs strike the same boss is untested |
 | pathfinder (The Regiment) | Published. Nothing pressed from early Act 1. A skeleton army; the ascendancy adds points and defence, not damage. Nobody has confirmed it clears tier 15 |
 
-The other 8 ascendancies are being written three at a time (chronomancer, warbringer and ritualist at the time of writing); the index lists them as not written until each is published.
+The other 7 ascendancies are being written three at a time (warbringer, ritualist and gemling-legionnaire at the time of writing); the index lists them as not written until each is published.
 
 ## How a build gets finished
 
