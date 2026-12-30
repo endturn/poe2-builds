@@ -1,0 +1,628 @@
+{
+ "name": "Chain-Reaction Inquisitor (endgame)",
+ "author": "Low-button builds",
+ "description": "Hold one key: a crossbow sprays lightning bolts, and enemies you kill have a chance to explode for their whole life and take the pack with them.",
+ "ascendancy": "Mercenary2",
+ "passives": [
+  {
+   "id": "armour_and_evasion2",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed2_",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed14",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectiles21_",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist_mercenary_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity28",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity29",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity30_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "strength37",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "crossbow27",
+   "weapon_set": 0
+  },
+  {
+   "id": "crossbow29",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectiles4__",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectiles28_",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion27",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion28",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion26",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist_mercenary_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_regeneration24",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_regeneration17_",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity69",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity70",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity66",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity65_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "strength87",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity64",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes47",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "elemental_attacks1",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental_attacks7",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental_attacks5",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning27",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning35",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental_attacks4",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental_attacks10",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning26_",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning25",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning_penetration14",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning_penetration16",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning_penetration28",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary2Small7",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary2Notable7",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning24",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes8_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "boss_slaying2_",
+   "weapon_set": 0
+  },
+  {
+   "id": "boss_slaying7",
+   "weapon_set": 0
+  },
+  {
+   "id": "boss_slaying4",
+   "weapon_set": 0
+  },
+  {
+   "id": "boss_slaying10",
+   "weapon_set": 0
+  },
+  {
+   "id": "strength36",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "two_handed7",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed5_",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed6",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed20",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed17",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed18",
+   "weapon_set": 0
+  },
+  {
+   "id": "strength38",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "armour_and_evasion4",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion13",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity71",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes60",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "AscendancyMercenary2Small5",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary2Notable5",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes46",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "armour_and_evasion5",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion7",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion11",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion6",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion14__",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes30_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity13",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "armour_and_evasion19",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion25",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion36",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion35",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion30_",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion31",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion34",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion32",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion29",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion18",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion12",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity68",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity67_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity21",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "evasion23_",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion9",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion39",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion16",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion40",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion4",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranger_huntress_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity76",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity75",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "slaying1",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary2Small6",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary2Notable6",
+   "weapon_set": 0
+  },
+  {
+   "id": "slaying2_",
+   "weapon_set": 0
+  },
+  {
+   "id": "slaying3",
+   "weapon_set": 0
+  },
+  {
+   "id": "slaying11",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity23_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity31",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "ranged1",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged2",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged4",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged31",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged3",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged32",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged42",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged41",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary2Small1",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary2Notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged37",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity73",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack34",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack31",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack32_",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack33_",
+   "weapon_set": 0
+  },
+  {
+   "id": "crossbow11",
+   "weapon_set": 0
+  },
+  {
+   "id": "crossbow12",
+   "weapon_set": 0
+  },
+  {
+   "id": "crossbow13",
+   "weapon_set": 0
+  },
+  {
+   "id": "movement_speed6",
+   "weapon_set": 0
+  },
+  {
+   "id": "movement_speed11",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental_attacks11",
+   "weapon_set": 0
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gem/SkillGemShockburstRounds",
+   "additional_text": "Level 20. Held. Fifth socket: Heavy Projectiles II, 15% more damage for slower bolts. If you want more clear and less boss damage, use Thrill of the Kill II there. 22 bolts per clip, 0.32 second reload.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemLightningInfusion",
+    "Metadata/Items/Gem/SupportGemFreshClipTwo",
+    "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+    "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+    "Metadata/Items/Gems/SupportGemDecelerationTwo"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemHeraldOfThunder",
+   "additional_text": "Level 20. Automatic. Gem level 20 needs 157 Dexterity; the tree and gear give exactly 157, so replace any attribute modifier you give up.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemDeadlyHeralds",
+    "Metadata/Items/Gems/SupportGemLightningInfusion",
+    "Metadata/Items/Gems/SupportGemPrimalArmament"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "additional_text": "Level 20. Automatic. Host for Cannibalism I. Gale Force is your own attack, so its kills can explode, but it needs you to be hit first.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemCannibalism"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+   "additional_text": "Level 16. Automatic. Gem level 16. No support, because the last 2 Spirit buys none."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemAttrition",
+   "additional_text": "Level 20. Automatic. Up to 59% more hit damage at gem level 20, reached after about two minutes with one boss. Swap for Ravenous Swarm if you try Gravebind."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemStormblastBolts",
+   "additional_text": "Level 20. Optional, pressed on bosses. 86 Mana per clip of 6. Each shot drops 3 bolts, and each explosion is 347% of attack damage at gem level 20.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemLightningInfusion",
+    "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+    "Metadata/Items/Gems/SupportGemElementalFocus",
+    "Metadata/Items/Gems/SupportGemConcentratedEffect"
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Engraved Crossbow}}\n<grey>{Loads an additional bolt}\n<grey>{150% increased Physical Damage}\n<grey>{Adds 8 to 225 Lightning Damage}\n<grey>{+4 to Level of all Projectile Skills}\n<grey>{15% increased Attack Speed}\n\nEngraved Crossbow: increased Physical Damage, Adds Lightning Damage, +4 projectile levels, attack speed. The same four modifiers as at level 78, with higher physical and lightning rolls."
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Death Mail}}\n<grey>{+185 to maximum Life}\n<grey>{94% increased Armour and Evasion}\n<grey>{+138 to Armour}\n<grey>{+130 to Evasion Rating}\n<grey>{+21% to Chaos Resistance}\n\nLife, both Armour and Evasion modifiers, chaos resistance. The largest single part of the barrier."
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Gladiatorial Helm}}\n<grey>{+150 to maximum Life}\n<grey>{86% increased Armour and Evasion}\n<grey>{+33% to Lightning Resistance}\n<grey>{+18% to Chaos Resistance}\n<grey>{+26 to Strength}\n\nLife, increased Armour and Evasion, lightning and chaos resistance, Strength."
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Blacksteel Gauntlets}}\n<grey>{+135 to maximum Life}\n<grey>{84% increased Armour and Evasion}\n<grey>{10% increased Attack Speed}\n<grey>{+33% to Cold Resistance}\n\nLife, increased Armour and Evasion, attack speed, cold resistance. Gravebind would go here."
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Blacksteel Sabatons}}\n<grey>{30% increased Movement Speed}\n<grey>{+145 to maximum Life}\n<grey>{86% increased Armour and Evasion}\n<grey>{+34% to Lightning Resistance}\n\n30% movement speed, life, increased Armour and Evasion, lightning resistance."
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+112 to maximum Life}\n<grey>{+220 to Accuracy Rating}\n<grey>{+33% to Fire Resistance}\n<grey>{+13% to all Elemental Resistances}\n<grey>{+9 to all Attributes}\n\nLife, accuracy, fire and all resistances, attributes for the gem requirements."
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+112 to maximum Life}\n<grey>{27% increased Lightning Damage}\n<grey>{+33% to Cold Resistance}\n<grey>{+13% to all Elemental Resistances}\n\nLife, increased Lightning Damage, cold and all resistances."
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+45 to Spirit}\n<grey>{+135 to maximum Life}\n<grey>{+17 to all Attributes}\n<grey>{+13% to all Elemental Resistances}\n\nSolar Amulet: Spirit, life, attributes, all resistances. The implicit is listed at +12 Spirit (it rolls 10 to 15). Implicit and modifier together must reach 55."
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+170 to Armour}\n<grey>{Has 3 Charm Slots}\n<grey>{+145 to maximum Life}\n<grey>{+240 to Armour}\n<grey>{+33% to Fire Resistance}\n<grey>{+17% to Chaos Resistance}\n<grey>{+26 to Strength}\n\nLife, Armour, fire and chaos resistance, Strength."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Thawing Charm}}\n\nThawing Charm against Freeze.",
+   "slot_x": 2
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Stone Charm}}\n\nStone Charm against Stun.",
+   "slot_x": 3
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Grounding Charm}}\n\nGrounding Charm against Shock.",
+   "slot_x": 4
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nUltimate Life Flask with quality."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nUltimate Mana Flask with quality.",
+   "slot_x": 1
+  }
+ ]
+}
