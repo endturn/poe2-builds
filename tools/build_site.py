@@ -453,7 +453,8 @@ def stats_block(compiled_stage):
     damage = []
     dps = max(stats.get("CombinedDPS", 0), stats.get("TotalDPS", 0), stats.get("TotalDot", 0))
     if dps > 0 and compiled_stage.get("main_skill"):
-        damage.append(f'{compiled_stage["main_skill"]}: about {dps:,.0f} damage per second against a pinnacle boss')
+        mode = f' ({compiled_stage["main_mode"]})' if compiled_stage.get("main_mode") else ""
+        damage.append(f'{compiled_stage["main_skill"]}{mode}: about {dps:,.0f} damage per second against a pinnacle boss')
     minion = compiled_stage.get("minion") or {}
     minion_dps = max(minion.get("CombinedDPS", 0), minion.get("TotalDPS", 0))
     if minion_dps > 0:

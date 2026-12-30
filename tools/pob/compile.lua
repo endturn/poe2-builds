@@ -198,6 +198,25 @@ local function applyStage(stageIndex, record)
 
 
 	-- Skills
+	-- "mode" picks which of a skill's stat sets Path of Building calculates: the label
+	-- the skill's own dropdown shows ("Enraged"), or its position in that list.
+	local function setMode(gem, mode, what)
+		local effect = gem and gem.gemData and gem.gemData.grantedEffect
+		local index
+		for i, set in ipairs(effect and effect.statSets or {}) do
+			if i == mode or (set.label and set.label:lower() == tostring(mode):lower()) then index = i end
+		end
+		if not index then
+			local labels = {}
+			for _, set in ipairs(effect and effect.statSets or {}) do push(labels, tostring(set.label)) end
+			push(res.errors, string.format("skill '%s': mode '%s' is not one of: %s", tostring(what), tostring(mode), table.concat(labels, ", ")))
+			return
+		end
+		gem.statSet = gem.statSet or {}
+		gem.statSet[effect.id] = index
+		gem.statSetCalcs = gem.statSetCalcs or {}
+		gem.statSetCalcs[effect.id] = index
+	end
 	local skillsTab = build.skillsTab
 	local mainGroupIndex
 	local grantedRequests = {}
@@ -226,6 +245,7 @@ local function applyStage(stageIndex, record)
 				group.enabled = skill.enabled ~= false
 				group.includeInFullDPS = skill.full_dps or false
 				if skill.count then group.gemList[1].count = skill.count end
+				if skill.mode then setMode(group.gemList[1], skill.mode, skill.gem) end
 				if skill.main then mainGroupIndex = #skillsTab.socketGroupList end
 			end
 		end
@@ -248,6 +268,7 @@ local function applyStage(stageIndex, record)
 					})
 				end
 				skillsTab:ProcessSocketGroup(group)
+				if skill.mode then setMode(first, skill.mode, skill.granted) end
 				group.includeInFullDPS = skill.full_dps or false
 				if skill.main then mainGroupIndex = index end
 				break
@@ -420,6 +441,10 @@ local function applyStage(stageIndex, record)
 		if gem and type(gem.nameSpec) == "string" and gem.nameSpec:match("^Companion: ") then
 			res.main_skill = gem.nameSpec
 		end
+		local set = mainSkill.activeEffect.statSet
+		local label = set and set.index and set.index > 1 and mainSkill.activeEffect.grantedEffect.statSets[set.index]
+			and mainSkill.activeEffect.grantedEffect.statSets[set.index].label
+		if label then res.main_mode = label end
 	end
 
 	local stats = res.stats
