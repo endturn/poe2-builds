@@ -1,0 +1,1904 @@
+{
+ "name": "Silent Volley",
+ "author": "Low-button builds",
+ "description": "Nineteen skeleton archers shoot everything you walk towards. You leave your charm slots empty, walk with them, and dodge. No skill is pressed, in maps or on bosses.",
+ "ascendancy": "Druid2",
+ "passives": [
+  {
+   "id": "placeholder1",
+   "weapon_set": 0,
+   "level_interval": [
+    2,
+    100
+   ]
+  },
+  {
+   "id": "intelligence31",
+   "weapon_set": 0,
+   "level_interval": [
+    3,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence30",
+   "weapon_set": 0,
+   "level_interval": [
+    4,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence29",
+   "weapon_set": 0,
+   "level_interval": [
+    5,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "strength95",
+   "weapon_set": 0,
+   "level_interval": [
+    6,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes2",
+   "weapon_set": 0,
+   "level_interval": [
+    7,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence27",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence37",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence83",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence35_",
+   "weapon_set": 0,
+   "level_interval": [
+    9,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "spells53",
+   "weapon_set": 0,
+   "level_interval": [
+    10,
+    100
+   ]
+  },
+  {
+   "id": "spells57",
+   "weapon_set": 0,
+   "level_interval": [
+    11,
+    100
+   ]
+  },
+  {
+   "id": "spells55",
+   "weapon_set": 0,
+   "level_interval": [
+    12,
+    100
+   ]
+  },
+  {
+   "id": "intelligence38",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence2",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence49",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes14",
+   "weapon_set": 0,
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes13",
+   "weapon_set": 0,
+   "level_interval": [
+    15,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes83",
+   "weapon_set": 0,
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence51",
+   "weapon_set": 0,
+   "level_interval": [
+    17,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "minion_offence7",
+   "weapon_set": 0,
+   "level_interval": [
+    18,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence9",
+   "weapon_set": 0,
+   "level_interval": [
+    19,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence11__",
+   "weapon_set": 0,
+   "level_interval": [
+    20,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence11",
+   "weapon_set": 0,
+   "level_interval": [
+    21,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence12_",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence14",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence10_",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence41",
+   "weapon_set": 0,
+   "level_interval": [
+    23,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence42",
+   "weapon_set": 0,
+   "level_interval": [
+    24,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence46",
+   "weapon_set": 0,
+   "level_interval": [
+    25,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence48",
+   "weapon_set": 0,
+   "level_interval": [
+    26,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield42__",
+   "weapon_set": 0,
+   "level_interval": [
+    27,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield43",
+   "weapon_set": 0,
+   "level_interval": [
+    28,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield38",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "intelligence41__",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence71",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes3",
+   "weapon_set": 0,
+   "level_interval": [
+    30,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "passive_keystone_mind_over_matter",
+   "weapon_set": 0,
+   "level_interval": [
+    31,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDruid2Small7",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDruid2Notable7",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "sentinels5",
+   "weapon_set": 0,
+   "level_interval": [
+    32,
+    100
+   ]
+  },
+  {
+   "id": "sentinels4",
+   "weapon_set": 0,
+   "level_interval": [
+    33,
+    100
+   ]
+  },
+  {
+   "id": "sentinels1",
+   "weapon_set": 0,
+   "level_interval": [
+    34,
+    100
+   ]
+  },
+  {
+   "id": "sentinels2",
+   "weapon_set": 0,
+   "level_interval": [
+    35,
+    100
+   ]
+  },
+  {
+   "id": "sentinels10",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation6",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "sentinels3",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "intelligence52",
+   "weapon_set": 0,
+   "level_interval": [
+    37,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "energy_shield9",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield22",
+   "weapon_set": 0,
+   "level_interval": [
+    39,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield36",
+   "weapon_set": 0,
+   "level_interval": [
+    40,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation7_",
+   "weapon_set": 0,
+   "level_interval": [
+    41,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation2___",
+   "weapon_set": 0,
+   "level_interval": [
+    42,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation8",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation10",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "sentinels11",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "intelligence88",
+   "weapon_set": 0,
+   "level_interval": [
+    44,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence16",
+   "weapon_set": 0,
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancyDruid2Small8",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDruid2Notable8",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "intelligence17",
+   "weapon_set": 0,
+   "level_interval": [
+    46,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "energy_shield11",
+   "weapon_set": 0,
+   "level_interval": [
+    47,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield37",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "stun_threshold_from_energy_shield8",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "stun_threshold_from_energy_shield12",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "attributes33",
+   "weapon_set": 0,
+   "level_interval": [
+    49,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence48",
+   "weapon_set": 0,
+   "level_interval": [
+    50,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes78",
+   "weapon_set": 0,
+   "level_interval": [
+    51,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence47",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_reservation1",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation5",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation4",
+   "weapon_set": 0,
+   "level_interval": [
+    53,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation14",
+   "weapon_set": 0,
+   "level_interval": [
+    54,
+    100
+   ]
+  },
+  {
+   "id": "attributes62",
+   "weapon_set": 0,
+   "level_interval": [
+    55,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_reservation11",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation12",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation13_",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "minion_reservation15_",
+   "weapon_set": 0,
+   "level_interval": [
+    57,
+    100
+   ]
+  },
+  {
+   "id": "intelligence86",
+   "weapon_set": 0,
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_defence20",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence12",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence19",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence15",
+   "weapon_set": 0,
+   "level_interval": [
+    60,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence13",
+   "weapon_set": 0,
+   "level_interval": [
+    61,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence25",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence21_",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence26",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence20",
+   "weapon_set": 0,
+   "level_interval": [
+    63,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield_and_armour30",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "intelligence39",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence40",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "energy_shield_and_armour20",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDruid2Small4_",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDruid2Notable4",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield_and_armour19",
+   "weapon_set": 0,
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield_and_armour18",
+   "weapon_set": 0,
+   "level_interval": [
+    67,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield_and_armour17",
+   "weapon_set": 0,
+   "level_interval": [
+    68,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield_and_armour14",
+   "weapon_set": 0,
+   "level_interval": [
+    69,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield_and_armour31",
+   "weapon_set": 0,
+   "level_interval": [
+    70,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield_and_armour33",
+   "weapon_set": 0,
+   "level_interval": [
+    71,
+    100
+   ]
+  },
+  {
+   "id": "attributes53",
+   "weapon_set": 0,
+   "level_interval": [
+    72,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "auras8",
+   "weapon_set": 0,
+   "level_interval": [
+    73,
+    100
+   ]
+  },
+  {
+   "id": "auras6",
+   "weapon_set": 0,
+   "level_interval": [
+    74,
+    100
+   ]
+  },
+  {
+   "id": "auras19",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "intelligence53_",
+   "weapon_set": 0,
+   "level_interval": [
+    76,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence54",
+   "weapon_set": 0,
+   "level_interval": [
+    77,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "archon19",
+   "weapon_set": 0,
+   "level_interval": [
+    78,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDruid2Small5",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDruid2Notable5",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "archon20_",
+   "weapon_set": 0,
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "id": "archon21",
+   "weapon_set": 0,
+   "level_interval": [
+    80,
+    100
+   ]
+  },
+  {
+   "id": "archon22__",
+   "weapon_set": 0,
+   "level_interval": [
+    81,
+    100
+   ]
+  },
+  {
+   "id": "intelligence45",
+   "weapon_set": 0,
+   "level_interval": [
+    82,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_offence35",
+   "weapon_set": 0,
+   "level_interval": [
+    83,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence16",
+   "weapon_set": 0,
+   "level_interval": [
+    84,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence37_",
+   "weapon_set": 0,
+   "level_interval": [
+    85,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence30_",
+   "weapon_set": 0,
+   "level_interval": [
+    86,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence31",
+   "weapon_set": 0,
+   "level_interval": [
+    87,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence29",
+   "weapon_set": 0,
+   "level_interval": [
+    88,
+    100
+   ]
+  },
+  {
+   "id": "minion_offence36",
+   "weapon_set": 0,
+   "level_interval": [
+    89,
+    100
+   ]
+  },
+  {
+   "id": "minion_defence8",
+   "weapon_set": 0,
+   "level_interval": [
+    90,
+    100
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalSniper",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Level 19. Automatic. They shoot arrows from up to 8 metres. The main damage. Each arrow hits one target. Set the gem to 19 in the skills panel. Leave Gas Arrow, the Command skill, off your bar.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "level_interval": [
+      1,
+      15
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemDeceleration",
+     "level_interval": [
+      1,
+      31
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      16,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+     "level_interval": [
+      16,
+      31
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzy",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemDecelerationTwo",
+     "level_interval": [
+      32,
+      53
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemMuster",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemHeft",
+     "level_interval": [
+      54,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemDecelerationTwo",
+     "level_interval": [
+      79,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Level 19. Automatic. 5 swarms that bite whatever is within 4 metres of you and cannot be targeted. They do nothing to an enemy further off.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "level_interval": [
+      1,
+      15
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+     "level_interval": [
+      1,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      16,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+     "level_interval": [
+      32,
+      45
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemHeavySwing",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+     "level_interval": [
+      46,
+      53
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemHeft",
+     "level_interval": [
+      54,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+     "level_interval": [
+      79,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Level 8. Automatic. A blessing every 9.3 seconds heals 117 life and removes Curses, Freeze, Ignite and Shock. This stands in for a Thawing Charm. Leave it at level 8: higher levels need more Strength than you have."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalCleric",
+   "level_interval": [
+    46,
+    100
+   ],
+   "additional_text": "Level 19. Automatic. Heals the skeletons and brings a dead one back every few seconds. It is also the third kind of skeleton for Muster.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemLastGasp",
+     "level_interval": [
+      46,
+      100
+     ]
+    }
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Lupine Sceptre}}\n<grey>{Grants Skill: Level 5 Skeletal Warrior Minion}\n<grey>{+1 to Level of all Minion Skills}\n<grey>{30% increased Spirit}\n<grey>{Allies in your Presence deal 40% increased Damage}\n\nAny sceptre that grants Skeletal Warrior: the two Warriors are free. + to Level of all Minion Skills first, then increased Spirit, then ally damage.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<blue>{<b>{Antler Focus}}\n<grey>{+20 to maximum Energy Shield}\n<grey>{+12% to Fire Resistance}\n\nEnergy Shield and the resistance you lack.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<blue>{<b>{Wicker Tiara}}\n<grey>{+24 to maximum Life}\n<grey>{+1 to Level of all Minion Skills}\n\n+1 to Level of all Minion Skills (from item level 5), then life.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<blue>{<b>{Hexer's Robe}}\n<grey>{+25 to maximum Life}\n<grey>{+10% to Cold Resistance}\n\nLife and a resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<blue>{<b>{Sombre Gloves}}\n<grey>{+21 to maximum Life}\n<grey>{+12% to Lightning Resistance}\n\nLife and lightning resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<blue>{<b>{Wrapped Sandals}}\n<grey>{10% increased Movement Speed}\n<grey>{+10% to Fire Resistance}\n\nMovement speed first, then life, then a resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<blue>{<b>{Lapis Amulet}}\n<grey>{+12 to Intelligence}\n<grey>{+20 to maximum Life}\n<grey>{+1 to Level of all Minion Skills}\n\n+1 to Level of all Minion Skills (from item level 5), then life.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<blue>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{+22 to maximum Life}\n\nLife. The base gives the resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<blue>{<b>{Ruby Ring}}\n<grey>{+24% to Fire Resistance}\n<grey>{+21 to maximum Life}\n\nLife. The base gives the resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{33% increased Life Recovery from Flasks}\n<grey>{+24 to maximum Life}\n\nLife. Wear any charm in its slot for now. It comes out when you take Sacred Flow in Act 2.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Greater Life Flask}}\n\nThe best life flask your level allows.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Greater Mana Flask}}\n\nNothing here costs mana yet. The slot has to hold something.",
+   "slot_x": 1,
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Ochre Sceptre}}\n<grey>{Grants Skill: Level 9 Skeletal Warrior Minion}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{35% increased Spirit}\n<grey>{Minions have 28% increased maximum Life}\n\nMinion levels first, then increased Spirit, then ally damage. Any base that grants Skeletal Warrior works.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Crystal Focus}}\n<grey>{+33 to maximum Energy Shield}\n<grey>{+18% to Cold Resistance}\n<grey>{+18% to Fire Resistance}\n\nEnergy Shield and the resistance you lack.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Chain Tiara}}\n<grey>{+51 to maximum Life}\n<grey>{+1 to Level of all Minion Skills}\n<grey>{+18% to Fire Resistance}\n\nLife, + to Level of all Minion Skills, then a resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Keth Raiment}}\n<grey>{+52 to maximum Life}\n<grey>{+35 to Spirit}\n<grey>{+20% to Cold Resistance}\n\n+ to Spirit is the one you cannot skip. Then life, then a resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Jewelled Gloves}}\n<grey>{+51 to maximum Life}\n<grey>{+17% to Lightning Resistance}\n<grey>{+17% to Fire Resistance}\n\nLife, then resistances.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Silk Slippers}}\n<grey>{15% increased Movement Speed}\n<grey>{+50 to maximum Life}\n<grey>{+17% to Cold Resistance}\n\nMovement speed first, then life, then a resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+35 to Spirit}\n<grey>{+50 to maximum Life}\n<grey>{+1 to Level of all Minion Skills}\n\nSolar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+50 to maximum Life}\n<grey>{+17% to Lightning Resistance}\n\nLife and the resistances you lack.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+50 to maximum Life}\n<grey>{+17% to Cold Resistance}\n\nLife and the resistances you lack.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Wide Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{25% increased Flask Charges gained}\n<grey>{+51 to maximum Life}\n<grey>{+18% to Lightning Resistance}\n<grey>{+17% to Fire Resistance}\n\nTwo charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Colossal Life Flask}}\n\nThe best life flask your level allows.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Colossal Mana Flask}}\n\nFrom the point where you take Mind Over Matter this is a second life flask: drink it when mana is low.",
+   "slot_x": 1,
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Devouring Sceptre}}\n<grey>{Grants Skill: Level 11 Skeletal Warrior Minion}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{41% increased Spirit}\n<grey>{Allies in your Presence deal 60% increased Damage}\n\nMinion levels first, then increased Spirit, then ally damage. Any base that grants Skeletal Warrior works.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Plumed Focus}}\n<grey>{+38 to maximum Energy Shield}\n<grey>{+23% to Fire Resistance}\n<grey>{+22% to Lightning Resistance}\n\nEnergy Shield and the resistance you lack.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Gold Circlet}}\n<grey>{+90 to maximum Life}\n<grey>{+1 to Level of all Minion Skills}\n<grey>{+23% to Cold Resistance}\n\nLife, + to Level of all Minion Skills, then a resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Altar Robe}}\n<grey>{+92 to maximum Life}\n<grey>{+40 to Spirit}\n<grey>{+23% to Cold Resistance}\n\n+ to Spirit is the one you cannot skip. Then life, then a resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Intricate Gloves}}\n<grey>{+90 to maximum Life}\n<grey>{+23% to Fire Resistance}\n<grey>{+13% to Chaos Resistance}\n\nLife, then resistances.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Feathered Sandals}}\n<grey>{20% increased Movement Speed}\n<grey>{+90 to maximum Life}\n<grey>{+23% to Cold Resistance}\n\nMovement speed first, then life, then a resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+39 to Spirit}\n<grey>{+90 to maximum Life}\n<grey>{+1 to Level of all Minion Skills}\n\nSolar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+90 to maximum Life}\n<grey>{+22% to Lightning Resistance}\n<grey>{+13% to Chaos Resistance}\n\nLife and the resistances you lack.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+90 to maximum Life}\n<grey>{+22% to Cold Resistance}\n<grey>{+13% to Chaos Resistance}\n\nLife and the resistances you lack.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Wide Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{25% increased Flask Charges gained}\n<grey>{+90 to maximum Life}\n<grey>{+22% to Fire Resistance}\n<grey>{+23% to Lightning Resistance}\n\nTwo charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Gargantuan Life Flask}}\n\nThe best life flask your level allows.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Gargantuan Mana Flask}}\n\nFrom the point where you take Mind Over Matter this is a second life flask: drink it when mana is low.",
+   "slot_x": 1,
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Devouring Sceptre}}\n<grey>{Grants Skill: Level 13 Skeletal Warrior Minion}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{41% increased Spirit}\n<grey>{Allies in your Presence deal 60% increased Damage}\n\nMinion levels first, then increased Spirit, then ally damage. Any base that grants Skeletal Warrior works.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Whorl Focus}}\n<grey>{+45 to maximum Energy Shield}\n<grey>{+28% to Fire Resistance}\n<grey>{+28% to Lightning Resistance}\n\nEnergy Shield and the resistance you lack.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Jade Tiara}}\n<grey>{+102 to maximum Life}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+28% to Cold Resistance}\n\nLife, + to Level of all Minion Skills, then a resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Mystic Raiment}}\n<grey>{+110 to maximum Life}\n<grey>{+44 to Spirit}\n<grey>{+28% to Lightning Resistance}\n\n+ to Spirit is the one you cannot skip. Then life, then a resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Pauascale Gloves}}\n<grey>{+100 to maximum Life}\n<grey>{+28% to Fire Resistance}\n<grey>{+13% to Chaos Resistance}\n\nLife and a resistance, then chaos resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Flax Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+100 to maximum Life}\n<grey>{+28% to Cold Resistance}\n\nMovement speed first, then life, then a resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+44 to Spirit}\n<grey>{+102 to maximum Life}\n<grey>{+2 to Level of all Minion Skills}\n\nSolar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+97 to maximum Life}\n<grey>{+28% to Lightning Resistance}\n<grey>{+28% to Cold Resistance}\n\nLife and the resistances you lack. Chaos resistance once the other three are at 75%.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+97 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+13% to Chaos Resistance}\n\nLife and the resistances you lack. Chaos resistance once the other three are at 75%.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{25% increased Stun Threshold}\n<grey>{+107 to maximum Life}\n<grey>{+28% to Fire Resistance}\n<grey>{+13% to Chaos Resistance}\n\nTwo charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts. Heavy Belt for its Stun Threshold.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Transcendent Life Flask}}\n\nThe best life flask your level allows.",
+   "level_interval": [
+    46,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Transcendent Mana Flask}}\n\nFrom the point where you take Mind Over Matter this is a second life flask: drink it when mana is low.",
+   "slot_x": 1,
+   "level_interval": [
+    46,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Aromatic Sceptre}}\n<grey>{Grants Skill: Level 14 Skeletal Warrior Minion}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{47% increased Spirit}\n<grey>{Allies in your Presence deal 68% increased Damage}\n\nMinion levels first, then increased Spirit, then ally damage. Any base that grants Skeletal Warrior works.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Radiant Focus}}\n<grey>{+52 to maximum Energy Shield}\n<grey>{+29% to Fire Resistance}\n<grey>{+29% to Lightning Resistance}\n\nEnergy Shield and the resistance you lack.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Twilight Tiara}}\n<grey>{+112 to maximum Life}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+29% to Cold Resistance}\n\nLife, + to Level of all Minion Skills, then a resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Scholar's Raiment}}\n<grey>{+120 to maximum Life}\n<grey>{+48 to Spirit}\n<grey>{+29% to Lightning Resistance}\n\n+ to Spirit is the one you cannot skip. Then life, then a resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Gold Gloves}}\n<grey>{+110 to maximum Life}\n<grey>{+29% to Fire Resistance}\n<grey>{+17% to Chaos Resistance}\n\nLife and a resistance, then chaos resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Dunerunner Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+110 to maximum Life}\n<grey>{+29% to Cold Resistance}\n\nMovement speed first, then life, then a resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+48 to Spirit}\n<grey>{+112 to maximum Life}\n<grey>{+2 to Level of all Minion Skills}\n\nSolar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+107 to maximum Life}\n<grey>{+29% to Lightning Resistance}\n<grey>{+29% to Cold Resistance}\n\nLife and the resistances you lack. Chaos resistance once the other three are at 75%.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+107 to maximum Life}\n<grey>{+29% to Cold Resistance}\n<grey>{+17% to Chaos Resistance}\n\nLife and the resistances you lack. Chaos resistance once the other three are at 75%.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{25% increased Stun Threshold}\n<grey>{+117 to maximum Life}\n<grey>{+29% to Fire Resistance}\n<grey>{+16% to Chaos Resistance}\n\nThree charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts. Heavy Belt for its Stun Threshold.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 15 Skeletal Warrior Minion}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{52% increased Spirit}\n<grey>{Allies in your Presence deal 80% increased Damage}\n\nMinion levels first, then increased Spirit, then ally damage. Any base that grants Skeletal Warrior works.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Druidic Focus}}\n<grey>{+66 to maximum Energy Shield}\n<grey>{76% increased Energy Shield}\n<grey>{+32% to Lightning Resistance}\n\nEnergy Shield and the resistance you lack.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Skycrown Tiara}}\n<grey>{+135 to maximum Life}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+32% to Fire Resistance}\n\nLife, + to Level of all Minion Skills, then a resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+143 to maximum Life}\n<grey>{+52 to Spirit}\n<grey>{+32% to Lightning Resistance}\n\n+ to Spirit is the one you cannot skip. Then life, then a resistance. Vile Robe from level 65: its Intelligence need of 121 is what the attribute points pay for.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Grim Gloves}}\n<grey>{+135 to maximum Life}\n<grey>{+32% to Fire Resistance}\n<grey>{+17% to Chaos Resistance}\n\nLife and a resistance, then chaos resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Bound Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+135 to maximum Life}\n<grey>{+32% to Cold Resistance}\n\nMovement speed first, then life, then a resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+48 to Spirit}\n<grey>{+135 to maximum Life}\n<grey>{+2 to Level of all Minion Skills}\n\nSolar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+118 to maximum Life}\n<grey>{+32% to Lightning Resistance}\n<grey>{+32% to Cold Resistance}\n\nLife and the resistances you lack. Chaos resistance once the other three are at 75%.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+118 to maximum Life}\n<grey>{+32% to Cold Resistance}\n<grey>{+17% to Chaos Resistance}\n\nLife and the resistances you lack. Chaos resistance once the other three are at 75%.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{25% increased Stun Threshold}\n<grey>{+140 to maximum Life}\n<grey>{+32% to Fire Resistance}\n<grey>{+32% to Cold Resistance}\n\nThree charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts. Heavy Belt for its Stun Threshold.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nThe best life flask your level allows.",
+   "level_interval": [
+    61,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nFrom the point where you take Mind Over Matter this is a second life flask: drink it when mana is low.",
+   "slot_x": 1,
+   "level_interval": [
+    61,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 18 Skeletal Warrior Minion}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{53% increased Spirit}\n<grey>{Allies in your Presence deal 92% increased Damage}\n<grey>{Allies in your Presence have +15% to all Elemental Resistances}\n\nMinion levels first, then increased Spirit, then ally damage. Ally resistances are the next one.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Sacred Focus}}\n<grey>{+75 to maximum Energy Shield}\n<grey>{84% increased Energy Shield}\n<grey>{+33% to Lightning Resistance}\n<grey>{+17 to Intelligence}\n\nEnergy Shield and the resistance you lack. One modifier with Intelligence covers the level 18 gems.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Kamasan Tiara}}\n<grey>{+145 to maximum Life}\n<grey>{84% increased Energy Shield}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+33% to Cold Resistance}\n\nLife, + to Level of all Minion Skills, then a resistance. Increased Energy Shield is the fourth.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+175 to maximum Life}\n<grey>{+54 to Spirit}\n<grey>{86% increased Energy Shield}\n<grey>{+33% to Lightning Resistance}\n\n+ to Spirit is the one you cannot skip. Then life, then a resistance. Vile Robe from level 65: its Intelligence need of 121 is what the attribute points pay for.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Vaal Gloves}}\n<grey>{+140 to maximum Life}\n<grey>{82% increased Energy Shield}\n<grey>{+37% to Fire Resistance}\n<grey>{+18% to Chaos Resistance}\n\nLife and a resistance, then chaos resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Sandsworn Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+140 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+18% to Chaos Resistance}\n\nMovement speed first, then life, then a resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+48 to Spirit}\n<grey>{+135 to maximum Life}\n<grey>{+3 to Level of all Minion Skills}\n\nSolar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+118 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+18% to Chaos Resistance}\n\nLife and the resistances you lack. Chaos resistance once the other three are at 75%.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+118 to maximum Life}\n<grey>{+37% to Lightning Resistance}\n<grey>{+18% to Chaos Resistance}\n\nLife and the resistances you lack. Chaos resistance once the other three are at 75%.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{25% increased Stun Threshold}\n<grey>{+160 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{+33% to Cold Resistance}\n\nThree charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts. Heavy Belt for its Stun Threshold.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 19 Skeletal Warrior Minion}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{57% increased Spirit}\n<grey>{Allies in your Presence deal 96% increased Damage}\n<grey>{Allies in your Presence have 15% increased Attack Speed}\n<grey>{Allies in your Presence have +15% to all Elemental Resistances}\n\nMinion levels first, then increased Spirit, then ally damage. Ally resistances are the next one, attack speed the fifth and the last to look for.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Tasalian Focus}}\n<grey>{+84 to maximum Energy Shield}\n<grey>{92% increased Energy Shield}\n<grey>{+34% to Lightning Resistance}\n\nEnergy Shield and the resistance you lack.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+155 to maximum Life}\n<grey>{90% increased Energy Shield}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+34% to Cold Resistance}\n\nLife, + to Level of all Minion Skills, then a resistance. Increased Energy Shield is the fourth.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+185 to maximum Life}\n<grey>{+55 to Spirit}\n<grey>{95% increased Energy Shield}\n<grey>{+34% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\n+ to Spirit is the one you cannot skip. Then life, then a resistance. Vile Robe from level 65: its Intelligence need of 121 is what the attribute points pay for.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+150 to maximum Life}\n<grey>{88% increased Energy Shield}\n<grey>{+37% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife and a resistance, then chaos resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{86% increased Energy Shield}\n<grey>{+34% to Cold Resistance}\n\nMovement speed first, then life, then a resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+48 to Spirit}\n<grey>{+145 to maximum Life}\n<grey>{+3 to Level of all Minion Skills}\n\nSolar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+118 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife and the resistances you lack. Chaos resistance once the other three are at 75%.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+118 to maximum Life}\n<grey>{+34% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife and the resistances you lack. Chaos resistance once the other three are at 75%.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{25% increased Stun Threshold}\n<grey>{+170 to maximum Life}\n<grey>{+34% to Fire Resistance}\n<grey>{+34% to Cold Resistance}\n\nThree charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts. Heavy Belt for its Stun Threshold.",
+   "level_interval": [
+    79,
+    100
+   ]
+  }
+ ]
+}

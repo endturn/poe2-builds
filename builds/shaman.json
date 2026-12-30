@@ -1,0 +1,1411 @@
+{
+ "slug": "shaman",
+ "name": "Silent Volley",
+ "class": "Druid",
+ "ascendancy": "Shaman",
+ "default_attribute": "Intelligence",
+ "config": {},
+ "stages": [
+  {
+   "id": "act1",
+   "label": "Act 1",
+   "level": 15,
+   "passives": [
+    "#36286",
+    "#41130",
+    "#14033",
+    {
+     "node": "#30979",
+     "attr": "Strength"
+    },
+    {
+     "node": "#44733",
+     "attr": "Strength"
+    },
+    "#1433",
+    "#31238",
+    "#48552"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gembloom Skull",
+    "Head of the Winter Wolf",
+    "Candlemass' Essence"
+   ],
+   "skills": [
+    {
+     "gem": "Skeletal Sniper",
+     "level": 5,
+     "supports": [
+      "Brutality I",
+      "Heavy Projectiles I"
+     ],
+     "full_dps": true,
+     "count": 3,
+     "main": true,
+     "note": "Automatic. They shoot arrows from up to 8 metres. The main damage. Each arrow hits one target. Set the gem to 3 in the skills panel. Leave Gas Arrow, the Command skill, off your bar."
+    },
+    {
+     "gem": "Ravenous Swarm",
+     "level": 5,
+     "supports": [
+      "Brutality I",
+      "Concentrated Area"
+     ],
+     "full_dps": true,
+     "count": 3,
+     "note": "Automatic. 3 swarms that bite whatever is within 4 metres of you and cannot be targeted. They do nothing to an enemy further off."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 5,
+     "supports": [
+      "Brutality I",
+      "Last Gasp"
+     ],
+     "full_dps": true,
+     "note": "Automatic. Two of them, free with the sceptre. They stand in front and keep monsters busy."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nVolley Call\nLupine Sceptre\nItem Level: 13\nImplicits: 1\nGrants Skill: Level 5 Skeletal Warrior Minion\n+1 to Level of all Minion Skills\n30% increased Spirit\nAllies in your Presence deal 40% increased Damage",
+     "advice": "Any sceptre that grants Skeletal Warrior: the two Warriors are free. + to Level of all Minion Skills first, then increased Spirit, then ally damage."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: MAGIC\nAntler Focus\nItem Level: 12\n+20 to maximum Energy Shield\n+12% to Fire Resistance",
+     "advice": "Energy Shield and the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: MAGIC\nWicker Tiara\nItem Level: 13\n+24 to maximum Life\n+1 to Level of all Minion Skills",
+     "advice": "+1 to Level of all Minion Skills (from item level 5), then life."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: MAGIC\nHexer's Robe\nItem Level: 13\n+25 to maximum Life\n+10% to Cold Resistance",
+     "advice": "Life and a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 13\n+21 to maximum Life\n+12% to Lightning Resistance",
+     "advice": "Life and lightning resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 13\n10% increased Movement Speed\n+10% to Fire Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 13\nImplicits: 1\n+12 to Intelligence\n+20 to maximum Life\n+1 to Level of all Minion Skills",
+     "advice": "+1 to Level of all Minion Skills (from item level 5), then life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 13\nImplicits: 1\n+25% to Cold Resistance\n+22 to maximum Life",
+     "advice": "Life. The base gives the resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 10\nImplicits: 1\n+24% to Fire Resistance\n+21 to maximum Life",
+     "advice": "Life. The base gives the resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 10\nImplicits: 2\nHas 1 Charm Slot\n33% increased Life Recovery from Flasks\n+24 to maximum Life",
+     "advice": "Life. Wear any charm in its slot for now. It comes out when you take Sacred Flow in Act 2."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGreater Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGreater Mana Flask",
+     "advice": "Nothing here costs mana yet. The slot has to hold something."
+    }
+   ],
+   "config": {},
+   "goal": "Get your first Sniper at once, three by level 14, and stop pressing anything.",
+   "passive_notes": "Straight to the minion damage cluster near the start, then travel towards Lord of Horrors.",
+   "gear_priorities": [
+    "A sceptre that grants Skeletal Warrior, as early as you can. Its 100 Spirit holds one Sniper from the first gem.",
+    "+1 to Level of all Minion Skills on sceptre (from item level 2), helmet and amulet (from item level 5). Together with ally damage on the sceptre they take the group from 224 to 646 damage per second on a close boss of your own level.",
+    "Increased Spirit on the sceptre. You have 160 with the listed one."
+   ],
+   "notes": [
+    "The Sniper gem has no level requirement. One Sniper reserves 90 Spirit at gem level 1, 50 at gem level 3 (character level 6) and 37 at gem level 5 (level 14), so raise the gem before you add a second and third. The three minion levels on the listed gear lower that to 35.",
+    "At level 15 the group does 190 damage per second on a close pinnacle boss, which is what this page measures, and 646 on a close boss of your own level. From further off, without the Swarm, it is about 75 and 284. A normal level 15 monster has 134 life and an arrow does 93: two arrows.",
+    "Count Geonor, the act boss, should take about 35 seconds if you stay close and 75 seconds from further off, and longer when he moves or kills Snipers. This is our estimate: about 21,000 life over both forms, from poe2db's level 15 values and its 2,800% more life for unique monsters, against the figures for your own level.",
+    "The Swarm is 47% of the pinnacle figure, the three Snipers 26%, the Warriors and the Swarm's poison the rest.",
+    "Effective hit pool 616. That is little, so keep moving on bosses. 25 Spirit is free; a fourth Sniper needs 35."
+   ]
+  },
+  {
+   "id": "act2",
+   "label": "Act 2",
+   "level": 31,
+   "passives": [
+    "#44495",
+    "#50104",
+    "#37594",
+    "#8983",
+    "#22331",
+    "#40200",
+    "#61842",
+    "#33240",
+    "#33612",
+    "#95",
+    "#8737",
+    "#56284",
+    "#1928",
+    "#27491",
+    "#23382",
+    "#59093",
+    "#4140",
+    "#45918"
+   ],
+   "ascendancy": [
+    "Sacred Flow"
+   ],
+   "quest": [
+    "Sisters of Garukhan",
+    {
+     "node": "Clan Relics",
+     "choice": "Kabala Clan Relic"
+    }
+   ],
+   "skills": [
+    {
+     "gem": "Skeletal Sniper",
+     "level": 9,
+     "supports": [
+      "Brutality II",
+      "Heavy Projectiles I",
+      "Rapid Attacks I"
+     ],
+     "full_dps": true,
+     "count": 11,
+     "main": true,
+     "note": "Automatic. They shoot arrows from up to 8 metres. The main damage. Each arrow hits one target. Set the gem to 11 in the skills panel. Leave Gas Arrow, the Command skill, off your bar."
+    },
+    {
+     "gem": "Ravenous Swarm",
+     "level": 9,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area"
+     ],
+     "full_dps": true,
+     "count": 3,
+     "note": "Automatic. 3 swarms that bite whatever is within 4 metres of you and cannot be targeted. They do nothing to an enemy further off."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 9,
+     "supports": [
+      "Brutality II",
+      "Last Gasp"
+     ],
+     "full_dps": true,
+     "note": "Automatic. Two of them, free with the sceptre. They stand in front and keep monsters busy."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 8,
+     "supports": [],
+     "note": "Automatic. A blessing every 9.3 seconds heals 117 life and removes Curses, Freeze, Ignite and Shock. This stands in for a Thawing Charm. Leave it at level 8: higher levels need more Strength than you have."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nVolley Call\nOchre Sceptre\nItem Level: 28\nImplicits: 1\nGrants Skill: Level 9 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\n35% increased Spirit\nMinions have 28% increased maximum Life",
+     "advice": "Minion levels first, then increased Spirit, then ally damage. Any base that grants Skeletal Warrior works."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nQuiet Ward\nCrystal Focus\nItem Level: 28\nSockets: S\nRune: Lesser Body Rune\n+33 to maximum Energy Shield\n+18% to Cold Resistance\n+18% to Fire Resistance",
+     "advice": "Energy Shield and the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nQuiet Crown\nChain Tiara\nItem Level: 28\nSockets: S\nRune: Lesser Body Rune\n+51 to maximum Life\n+1 to Level of all Minion Skills\n+18% to Fire Resistance",
+     "advice": "Life, + to Level of all Minion Skills, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nQuiet Shroud\nKeth Raiment\nItem Level: 30\nSockets: S S\nRune: Lesser Body Rune\nRune: Lesser Glacial Rune\n+52 to maximum Life\n+35 to Spirit\n+20% to Cold Resistance",
+     "advice": "+ to Spirit is the one you cannot skip. Then life, then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nQuiet Grip\nJewelled Gloves\nItem Level: 28\nSockets: S\nRune: Lesser Body Rune\n+51 to maximum Life\n+17% to Lightning Resistance\n+17% to Fire Resistance",
+     "advice": "Life, then resistances."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nQuiet Step\nSilk Slippers\nItem Level: 30\nSockets: S\nRune: Lesser Body Rune\n15% increased Movement Speed\n+50 to maximum Life\n+17% to Cold Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nQuiet Charm\nSolar Amulet\nItem Level: 31\nImplicits: 1\n+12 to Spirit\n+35 to Spirit\n+50 to maximum Life\n+1 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n+50 to maximum Life\n+17% to Lightning Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+50 to maximum Life\n+17% to Cold Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nQuiet Cord\nWide Belt\nItem Level: 28\nImplicits: 2\nHas 2 Charm Slot\n25% increased Flask Charges gained\n+51 to maximum Life\n+18% to Lightning Resistance\n+17% to Fire Resistance",
+     "advice": "Two charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nColossal Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nColossal Mana Flask",
+     "advice": "From the point where you take Mind Over Matter this is a second life flask: drink it when mana is low."
+    }
+   ],
+   "config": {},
+   "goal": "Take Sacred Flow and empty your charm slots.",
+   "passive_notes": "Lord of Horrors makes every minion cheaper. Then minion speed, Heavy Buffer for Energy Shield, and Mind Over Matter, which puts your unused mana in front of your life.",
+   "gear_priorities": [
+    "A belt with 2 charm slots. Empty, they are worth 80 Spirit; the slot from Clan Relics is 40 more.",
+    "+ to Spirit on body armour and amulet.",
+    "Life on every piece and a Lesser Body Rune in every armour socket."
+   ],
+   "notes": [
+    "First ascendancy: Sacred Flow. Take the charms out of the belt the same moment, or it gives nothing.",
+    "Three empty slots carry four of the eleven Snipers.",
+    "At level 31 the group does 1,179 damage per second on a close pinnacle boss and 3,919 on a close boss of your own level. From further off it is about 790 and 2,760. A normal level 31 monster has 637 life. Snipers are 60% of the pinnacle figure and the Swarm 26%.",
+    "Effective hit pool 3,002, with fire, cold and lightning resistance at 75%.",
+    "2 Spirit is free."
+   ]
+  },
+  {
+   "id": "act3",
+   "label": "Act 3",
+   "level": 45,
+   "passives": [
+    "#4725",
+    "#48565",
+    "#9065",
+    "#54964",
+    "#44299",
+    "#752",
+    "#47420",
+    "#64653",
+    "#11048",
+    "#23078",
+    "#4456",
+    "#57710"
+   ],
+   "ascendancy": [
+    "Wisdom of the Maji"
+   ],
+   "quest": [
+    "Gemrot Skull",
+    "The Flame Core",
+    {
+     "node": "Venom Draught",
+     "choice": "Venom Draught of the Veil"
+    }
+   ],
+   "skills": [
+    {
+     "gem": "Skeletal Sniper",
+     "level": 11,
+     "supports": [
+      "Feeding Frenzy I",
+      "Brutality II",
+      "Heavy Projectiles II"
+     ],
+     "full_dps": true,
+     "count": 12,
+     "main": true,
+     "note": "Automatic. They shoot arrows from up to 8 metres. The main damage. Each arrow hits one target. Set the gem to 12 in the skills panel. Leave Gas Arrow, the Command skill, off your bar."
+    },
+    {
+     "gem": "Ravenous Swarm",
+     "level": 11,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Rapid Attacks I"
+     ],
+     "full_dps": true,
+     "count": 3,
+     "note": "Automatic. 3 swarms that bite whatever is within 4 metres of you and cannot be targeted. They do nothing to an enemy further off."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 11,
+     "supports": [
+      "Brutality II",
+      "Last Gasp",
+      "Muster"
+     ],
+     "full_dps": true,
+     "note": "Automatic. Two of them, free with the sceptre. They stand in front and keep monsters busy."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 8,
+     "supports": [],
+     "note": "Automatic. A blessing every 9.3 seconds heals 117 life and removes Curses, Freeze, Ignite and Shock. This stands in for a Thawing Charm. Leave it at level 8: higher levels need more Strength than you have."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nVolley Call\nDevouring Sceptre\nItem Level: 44\nImplicits: 1\nGrants Skill: Level 11 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\n41% increased Spirit\nAllies in your Presence deal 60% increased Damage",
+     "advice": "Minion levels first, then increased Spirit, then ally damage. Any base that grants Skeletal Warrior works."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nQuiet Ward\nPlumed Focus\nItem Level: 42\nSockets: S\nRune: Body Rune\n+38 to maximum Energy Shield\n+23% to Fire Resistance\n+22% to Lightning Resistance",
+     "advice": "Energy Shield and the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nQuiet Crown\nGold Circlet\nItem Level: 43\nSockets: S\nRune: Body Rune\n+90 to maximum Life\n+1 to Level of all Minion Skills\n+23% to Cold Resistance",
+     "advice": "Life, + to Level of all Minion Skills, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nQuiet Shroud\nAltar Robe\nItem Level: 44\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+92 to maximum Life\n+40 to Spirit\n+23% to Cold Resistance",
+     "advice": "+ to Spirit is the one you cannot skip. Then life, then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nQuiet Grip\nIntricate Gloves\nItem Level: 44\nSockets: S\nRune: Body Rune\n+90 to maximum Life\n+23% to Fire Resistance\n+13% to Chaos Resistance",
+     "advice": "Life, then resistances."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nQuiet Step\nFeathered Sandals\nItem Level: 44\nSockets: S\nRune: Body Rune\n20% increased Movement Speed\n+90 to maximum Life\n+23% to Cold Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nQuiet Charm\nSolar Amulet\nItem Level: 44\nImplicits: 1\n+12 to Spirit\n+39 to Spirit\n+90 to maximum Life\n+1 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 44\nImplicits: 1\n+25% to Fire Resistance\n+90 to maximum Life\n+22% to Lightning Resistance\n+13% to Chaos Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 44\nImplicits: 1\n+25% to Lightning Resistance\n+90 to maximum Life\n+22% to Cold Resistance\n+13% to Chaos Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nQuiet Cord\nWide Belt\nItem Level: 44\nImplicits: 2\nHas 2 Charm Slot\n25% increased Flask Charges gained\n+90 to maximum Life\n+22% to Fire Resistance\n+23% to Lightning Resistance",
+     "advice": "Two charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGargantuan Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGargantuan Mana Flask",
+     "advice": "From the point where you take Mind Over Matter this is a second life flask: drink it when mana is low."
+    }
+   ],
+   "config": {},
+   "goal": "Take Wisdom of the Maji and twelve Snipers.",
+   "passive_notes": "Bringer of Order, Enhanced Barrier and the way towards Hallowed.",
+   "gear_priorities": [
+    "Resistances to 75%, then chaos resistance on gloves and both rings.",
+    "Life on every piece and a Body Rune in every armour socket.",
+    "Minion levels on sceptre, helmet and amulet."
+   ],
+   "notes": [
+    "Second ascendancy: Wisdom of the Maji. Runes give their Bonded bonus, which on a Body Rune is 5% increased maximum Life.",
+    "At level 45 the group does 6,394 damage per second on a close pinnacle boss and 11,747 on a close boss of your own level. From further off it is about 4,840 and 8,660. A normal level 45 monster has 1,841 life.",
+    "Snipers are 70% of the pinnacle figure and the Swarm 21%.",
+    "Effective hit pool 6,188 and chaos resistance 39%. Chaos damage counts double against Energy Shield, so this matters from here on.",
+    "19 Spirit is free; a thirteenth Sniper needs 28."
+   ]
+  },
+  {
+   "id": "act4",
+   "label": "Act 4",
+   "level": 53,
+   "passives": [
+    "#39037",
+    "#517",
+    "#9642",
+    "#44098",
+    "#34531",
+    "#34840",
+    "#29148",
+    "#11679",
+    "#15885",
+    "#22783",
+    "#17501",
+    "#54036"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Eye of Hinekora",
+    {
+     "node": "Tattoo of Ngamahu",
+     "choice": "Strength Tattoo of Ngamahu"
+    },
+    {
+     "node": "Tattoo of Tawhoa",
+     "choice": "Lightning Tattoo of Tawhoa"
+    },
+    {
+     "node": "Tattoo of Tasalio",
+     "choice": "Cold Tattoo of Tasalio"
+    },
+    {
+     "node": "Goddess of Justice",
+     "choice": "Goddess of Justice"
+    },
+    {
+     "node": "Karui Lesson",
+     "choice": "Rakiata's Lesson"
+    }
+   ],
+   "skills": [
+    {
+     "gem": "Skeletal Sniper",
+     "level": 13,
+     "supports": [
+      "Feeding Frenzy I",
+      "Brutality II",
+      "Heavy Projectiles II",
+      "Muster"
+     ],
+     "full_dps": true,
+     "count": 12,
+     "main": true,
+     "note": "Automatic. They shoot arrows from up to 8 metres. The main damage. Each arrow hits one target. Set the gem to 12 in the skills panel. Leave Gas Arrow, the Command skill, off your bar."
+    },
+    {
+     "gem": "Ravenous Swarm",
+     "level": 13,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Heavy Swing",
+      "Rapid Attacks II"
+     ],
+     "full_dps": true,
+     "count": 4,
+     "note": "Automatic. 4 swarms that bite whatever is within 4 metres of you and cannot be targeted. They do nothing to an enemy further off."
+    },
+    {
+     "gem": "Skeletal Cleric",
+     "level": 13,
+     "supports": [
+      "Last Gasp"
+     ],
+     "count": 1,
+     "note": "Automatic. Heals the skeletons and brings a dead one back every few seconds. It is also the third kind of skeleton for Muster."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 13,
+     "supports": [
+      "Brutality II",
+      "Muster",
+      "Heavy Swing"
+     ],
+     "full_dps": true,
+     "note": "Automatic. Two of them, free with the sceptre. They stand in front and keep monsters busy."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 8,
+     "supports": [],
+     "note": "Automatic. A blessing every 9.3 seconds heals 117 life and removes Curses, Freeze, Ignite and Shock. This stands in for a Thawing Charm. Leave it at level 8: higher levels need more Strength than you have."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nVolley Call\nDevouring Sceptre\nItem Level: 44\nImplicits: 1\nGrants Skill: Level 13 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\n41% increased Spirit\nAllies in your Presence deal 60% increased Damage",
+     "advice": "Minion levels first, then increased Spirit, then ally damage. Any base that grants Skeletal Warrior works."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nQuiet Ward\nWhorl Focus\nItem Level: 52\nSockets: S\nRune: Body Rune\n+45 to maximum Energy Shield\n+28% to Fire Resistance\n+28% to Lightning Resistance",
+     "advice": "Energy Shield and the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nQuiet Crown\nJade Tiara\nItem Level: 52\nSockets: S\nRune: Body Rune\n+102 to maximum Life\n+2 to Level of all Minion Skills\n+28% to Cold Resistance",
+     "advice": "Life, + to Level of all Minion Skills, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nQuiet Shroud\nMystic Raiment\nItem Level: 52\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+110 to maximum Life\n+44 to Spirit\n+28% to Lightning Resistance",
+     "advice": "+ to Spirit is the one you cannot skip. Then life, then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nQuiet Grip\nPauascale Gloves\nItem Level: 52\nSockets: S\nRune: Body Rune\n+100 to maximum Life\n+28% to Fire Resistance\n+13% to Chaos Resistance",
+     "advice": "Life and a resistance, then chaos resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nQuiet Step\nFlax Sandals\nItem Level: 52\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+100 to maximum Life\n+28% to Cold Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nQuiet Charm\nSolar Amulet\nItem Level: 52\nImplicits: 1\n+12 to Spirit\n+44 to Spirit\n+102 to maximum Life\n+2 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 52\nImplicits: 1\n+25% to Fire Resistance\n+97 to maximum Life\n+28% to Lightning Resistance\n+28% to Cold Resistance",
+     "advice": "Life and the resistances you lack. Chaos resistance once the other three are at 75%."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 52\nImplicits: 1\n+25% to Lightning Resistance\n+97 to maximum Life\n+28% to Cold Resistance\n+13% to Chaos Resistance",
+     "advice": "Life and the resistances you lack. Chaos resistance once the other three are at 75%."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nQuiet Cord\nHeavy Belt\nItem Level: 52\nImplicits: 2\nHas 2 Charm Slot\n25% increased Stun Threshold\n+107 to maximum Life\n+28% to Fire Resistance\n+13% to Chaos Resistance",
+     "advice": "Two charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts. Heavy Belt for its Stun Threshold."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nTranscendent Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+     "advice": "From the point where you take Mind Over Matter this is a second life flask: drink it when mana is low."
+    }
+   ],
+   "config": {},
+   "goal": "Add the Cleric and build up Stun Threshold.",
+   "passive_notes": "Dampening Shield and Hallowed turn Energy Shield into Stun Threshold. Entropic Incarnation adds chaos damage to every arrow.",
+   "gear_priorities": [
+    "Life and Energy Shield.",
+    "A Heavy Belt with 2 charm slots.",
+    "Chaos resistance on gloves, belt and a ring."
+   ],
+   "notes": [
+    "The group does 21,474 damage per second on a close pinnacle boss and 29,352 on a normal level 53 monster, which has 3,102 life. Snipers are 62% of the boss figure and the Swarm 30%.",
+    "Stun Threshold is 3,182 against 1,956 life. This is what replaces a Stone Charm.",
+    "Effective hit pool 7,432; the largest physical hit you survive is 3,801; chaos resistance 39%.",
+    "22 Spirit is free; the next Sniper needs 27."
+   ]
+  },
+  {
+   "id": "act5",
+   "label": "Act 5",
+   "level": 60,
+   "passives": [
+    "#30720",
+    "#61042",
+    "#54453",
+    "#19006",
+    "#39461",
+    "#229",
+    "#40783",
+    "#15358",
+    "#44255",
+    "#28573",
+    "#59541"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gemcrust Skull",
+    "Mysterious Vial"
+   ],
+   "skills": [
+    {
+     "gem": "Skeletal Sniper",
+     "level": 14,
+     "supports": [
+      "Feeding Frenzy I",
+      "Brutality II",
+      "Heft",
+      "Muster"
+     ],
+     "full_dps": true,
+     "count": 16,
+     "main": true,
+     "note": "Automatic. They shoot arrows from up to 8 metres. The main damage. Each arrow hits one target. Set the gem to 16 in the skills panel. Leave Gas Arrow, the Command skill, off your bar."
+    },
+    {
+     "gem": "Ravenous Swarm",
+     "level": 14,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Heavy Swing",
+      "Heft"
+     ],
+     "full_dps": true,
+     "count": 4,
+     "note": "Automatic. 4 swarms that bite whatever is within 4 metres of you and cannot be targeted. They do nothing to an enemy further off."
+    },
+    {
+     "gem": "Skeletal Cleric",
+     "level": 14,
+     "supports": [
+      "Last Gasp"
+     ],
+     "count": 1,
+     "note": "Automatic. Heals the skeletons and brings a dead one back every few seconds. It is also the third kind of skeleton for Muster."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 14,
+     "supports": [
+      "Brutality II",
+      "Muster",
+      "Heavy Swing"
+     ],
+     "full_dps": true,
+     "note": "Automatic. Two of them, free with the sceptre. They stand in front and keep monsters busy."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 8,
+     "supports": [],
+     "note": "Automatic. A blessing every 9.3 seconds heals 117 life and removes Curses, Freeze, Ignite and Shock. This stands in for a Thawing Charm. Leave it at level 8: higher levels need more Strength than you have."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nVolley Call\nAromatic Sceptre\nItem Level: 59\nImplicits: 1\nGrants Skill: Level 14 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n47% increased Spirit\nAllies in your Presence deal 68% increased Damage",
+     "advice": "Minion levels first, then increased Spirit, then ally damage. Any base that grants Skeletal Warrior works."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nQuiet Ward\nRadiant Focus\nItem Level: 59\nSockets: S\nRune: Body Rune\n+52 to maximum Energy Shield\n+29% to Fire Resistance\n+29% to Lightning Resistance",
+     "advice": "Energy Shield and the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nQuiet Crown\nTwilight Tiara\nItem Level: 59\nSockets: S\nRune: Body Rune\n+112 to maximum Life\n+2 to Level of all Minion Skills\n+29% to Cold Resistance",
+     "advice": "Life, + to Level of all Minion Skills, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nQuiet Shroud\nScholar's Raiment\nItem Level: 59\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+120 to maximum Life\n+48 to Spirit\n+29% to Lightning Resistance",
+     "advice": "+ to Spirit is the one you cannot skip. Then life, then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nQuiet Grip\nGold Gloves\nItem Level: 59\nSockets: S\nRune: Body Rune\n+110 to maximum Life\n+29% to Fire Resistance\n+17% to Chaos Resistance",
+     "advice": "Life and a resistance, then chaos resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nQuiet Step\nDunerunner Sandals\nItem Level: 59\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+110 to maximum Life\n+29% to Cold Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nQuiet Charm\nSolar Amulet\nItem Level: 59\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+112 to maximum Life\n+2 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 59\nImplicits: 1\n+25% to Fire Resistance\n+107 to maximum Life\n+29% to Lightning Resistance\n+29% to Cold Resistance",
+     "advice": "Life and the resistances you lack. Chaos resistance once the other three are at 75%."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 59\nImplicits: 1\n+25% to Lightning Resistance\n+107 to maximum Life\n+29% to Cold Resistance\n+17% to Chaos Resistance",
+     "advice": "Life and the resistances you lack. Chaos resistance once the other three are at 75%."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nQuiet Cord\nHeavy Belt\nItem Level: 59\nImplicits: 2\nHas 3 Charm Slot\n25% increased Stun Threshold\n+117 to maximum Life\n+29% to Fire Resistance\n+16% to Chaos Resistance",
+     "advice": "Three charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts. Heavy Belt for its Stun Threshold."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nTranscendent Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+     "advice": "From the point where you take Mind Over Matter this is a second life flask: drink it when mana is low."
+    }
+   ],
+   "config": {},
+   "goal": "Find a belt with three charm slots and grow the line to sixteen.",
+   "passive_notes": "Minion damage and life, then Necrotised Flesh (40% minion life).",
+   "gear_priorities": [
+    "A belt with 3 charm slots: 40 more Spirit than one with 2.",
+    "+3 minion levels on the sceptre (from item level 55).",
+    "Chaos resistance on gloves, belt and a ring."
+   ],
+   "notes": [
+    "The group does 44,005 damage per second on a close pinnacle boss and 53,142 on a normal level 60 monster, which has 4,834 life. Snipers are 68% of the boss figure and the Swarm 25%.",
+    "Effective hit pool 8,710; largest physical hit 4,286; chaos resistance 50%.",
+    "25 Spirit is free; the next Sniper needs 26. One better Spirit roll buys it."
+   ]
+  },
+  {
+   "id": "act6",
+   "label": "Act 6 and first maps",
+   "level": 65,
+   "passives": [
+    "#14548",
+    "#3443",
+    "#55180",
+    "#63545",
+    "#47155",
+    "#10452",
+    "#50423",
+    "#38856",
+    "#21081"
+   ],
+   "ascendancy": [
+    "Reactive Growth"
+   ],
+   "quest": [],
+   "skills": [
+    {
+     "gem": "Skeletal Sniper",
+     "level": 15,
+     "supports": [
+      "Feeding Frenzy I",
+      "Brutality II",
+      "Heft",
+      "Muster"
+     ],
+     "full_dps": true,
+     "count": 17,
+     "main": true,
+     "note": "Automatic. They shoot arrows from up to 8 metres. The main damage. Each arrow hits one target. Set the gem to 17 in the skills panel. Leave Gas Arrow, the Command skill, off your bar."
+    },
+    {
+     "gem": "Ravenous Swarm",
+     "level": 15,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Heavy Swing",
+      "Heft"
+     ],
+     "full_dps": true,
+     "count": 4,
+     "note": "Automatic. 4 swarms that bite whatever is within 4 metres of you and cannot be targeted. They do nothing to an enemy further off."
+    },
+    {
+     "gem": "Skeletal Cleric",
+     "level": 15,
+     "supports": [
+      "Last Gasp"
+     ],
+     "count": 1,
+     "note": "Automatic. Heals the skeletons and brings a dead one back every few seconds. It is also the third kind of skeleton for Muster."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 15,
+     "supports": [
+      "Brutality II",
+      "Muster",
+      "Heavy Swing",
+      "Heft"
+     ],
+     "full_dps": true,
+     "note": "Automatic. Two of them, free with the sceptre. They stand in front and keep monsters busy."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 8,
+     "supports": [],
+     "note": "Automatic. A blessing every 9.3 seconds heals 117 life and removes Curses, Freeze, Ignite and Shock. This stands in for a Thawing Charm. Leave it at level 8: higher levels need more Strength than you have."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nVolley Call\nHallowed Sceptre\nItem Level: 65\nImplicits: 1\nGrants Skill: Level 15 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n52% increased Spirit\nAllies in your Presence deal 80% increased Damage",
+     "advice": "Minion levels first, then increased Spirit, then ally damage. Any base that grants Skeletal Warrior works."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nQuiet Ward\nDruidic Focus\nItem Level: 65\nSockets: S\nRune: Greater Body Rune\n+66 to maximum Energy Shield\n76% increased Energy Shield\n+32% to Lightning Resistance",
+     "advice": "Energy Shield and the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nQuiet Crown\nSkycrown Tiara\nItem Level: 65\nSockets: S\nRune: Greater Body Rune\n+135 to maximum Life\n+2 to Level of all Minion Skills\n+32% to Fire Resistance",
+     "advice": "Life, + to Level of all Minion Skills, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nQuiet Shroud\nVile Robe\nItem Level: 65\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Desert Rune\n+143 to maximum Life\n+52 to Spirit\n+32% to Lightning Resistance",
+     "advice": "+ to Spirit is the one you cannot skip. Then life, then a resistance. Vile Robe from level 65: its Intelligence need of 121 is what the attribute points pay for."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nQuiet Grip\nGrim Gloves\nItem Level: 65\nSockets: S\nRune: Greater Body Rune\n+135 to maximum Life\n+32% to Fire Resistance\n+17% to Chaos Resistance",
+     "advice": "Life and a resistance, then chaos resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nQuiet Step\nBound Sandals\nItem Level: 65\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+135 to maximum Life\n+32% to Cold Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nQuiet Charm\nSolar Amulet\nItem Level: 65\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+135 to maximum Life\n+2 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 65\nImplicits: 1\n+25% to Fire Resistance\n+118 to maximum Life\n+32% to Lightning Resistance\n+32% to Cold Resistance",
+     "advice": "Life and the resistances you lack. Chaos resistance once the other three are at 75%."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 65\nImplicits: 1\n+25% to Lightning Resistance\n+118 to maximum Life\n+32% to Cold Resistance\n+17% to Chaos Resistance",
+     "advice": "Life and the resistances you lack. Chaos resistance once the other three are at 75%."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nQuiet Cord\nHeavy Belt\nItem Level: 65\nImplicits: 2\nHas 3 Charm Slot\n25% increased Stun Threshold\n+140 to maximum Life\n+32% to Fire Resistance\n+32% to Cold Resistance",
+     "advice": "Three charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts. Heavy Belt for its Stun Threshold."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "From the point where you take Mind Over Matter this is a second life flask: drink it when mana is low."
+    }
+   ],
+   "config": {},
+   "goal": "Third ascendancy, seventeen Snipers, first maps.",
+   "passive_notes": "Relentless Fallen (faster minions), then towards Spiral into Depression for Energy Shield.",
+   "gear_priorities": [
+    "Life on every piece.",
+    "All three elemental resistances at 75% and chaos at 34% or more.",
+    "Greater Body Runes."
+   ],
+   "notes": [
+    "Third ascendancy: Reactive Growth, 10% less Elemental Damage taken plus adaptation. Path of Building counts only the flat 10%.",
+    "Effective hit pool 10,705 and chaos resistance 34%. The largest physical hit you survive is 5,235.",
+    "Pinnacle boss, damage per second: 47,581 while you walk with the line and the boss is further off, 63,815 when it is within 4 metres of you, 38,425 when you have left the line and the boss is far away.",
+    "Normal level 65 monster: 54,707 further off, 73,626 close, 45,206 away from the line. One arrow averages 3,734 and the monster has 6,555 life: two arrows.",
+    "Spirit is 524 with 8 free. 160 of it comes from the four empty charm slots."
+   ]
+  },
+  {
+   "id": "maps-early",
+   "label": "Maps, tiers 1–10",
+   "level": 78,
+   "passives": [
+    "#25745",
+    "#31890",
+    "#38827",
+    "#1546",
+    "#1878",
+    "#14328",
+    "#15782",
+    "#53675",
+    "#59498",
+    "#54814",
+    "#54521",
+    "#45885",
+    "#4345"
+   ],
+   "ascendancy": [
+    "Avatar of Evolution"
+   ],
+   "quest": [],
+   "skills": [
+    {
+     "gem": "Skeletal Sniper",
+     "level": 18,
+     "supports": [
+      "Feeding Frenzy I",
+      "Brutality II",
+      "Heft",
+      "Muster"
+     ],
+     "full_dps": true,
+     "count": 18,
+     "main": true,
+     "note": "Automatic. They shoot arrows from up to 8 metres. The main damage. Each arrow hits one target. Set the gem to 18 in the skills panel. Leave Gas Arrow, the Command skill, off your bar."
+    },
+    {
+     "gem": "Ravenous Swarm",
+     "level": 18,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Heavy Swing",
+      "Heft"
+     ],
+     "full_dps": true,
+     "count": 5,
+     "note": "Automatic. 5 swarms that bite whatever is within 4 metres of you and cannot be targeted. They do nothing to an enemy further off."
+    },
+    {
+     "gem": "Skeletal Cleric",
+     "level": 18,
+     "supports": [
+      "Last Gasp"
+     ],
+     "count": 1,
+     "note": "Automatic. Heals the skeletons and brings a dead one back every few seconds. It is also the third kind of skeleton for Muster."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 18,
+     "supports": [
+      "Brutality II",
+      "Muster",
+      "Heavy Swing",
+      "Heft"
+     ],
+     "full_dps": true,
+     "note": "Automatic. Two of them, free with the sceptre. They stand in front and keep monsters busy."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 8,
+     "supports": [],
+     "note": "Automatic. A blessing every 9.3 seconds heals 117 life and removes Curses, Freeze, Ignite and Shock. This stands in for a Thawing Charm. Leave it at level 8: higher levels need more Strength than you have."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nVolley Call\nHallowed Sceptre\nItem Level: 76\nImplicits: 1\nGrants Skill: Level 18 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n53% increased Spirit\nAllies in your Presence deal 92% increased Damage\nAllies in your Presence have +15% to all Elemental Resistances",
+     "advice": "Minion levels first, then increased Spirit, then ally damage. Ally resistances are the next one."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nQuiet Ward\nSacred Focus\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n+75 to maximum Energy Shield\n84% increased Energy Shield\n+33% to Lightning Resistance\n+17 to Intelligence",
+     "advice": "Energy Shield and the resistance you lack. One modifier with Intelligence covers the level 18 gems."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nQuiet Crown\nKamasan Tiara\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\n84% increased Energy Shield\n+2 to Level of all Minion Skills\n+33% to Cold Resistance",
+     "advice": "Life, + to Level of all Minion Skills, then a resistance. Increased Energy Shield is the fourth."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nQuiet Shroud\nVile Robe\nItem Level: 76\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Glacial Rune\n+175 to maximum Life\n+54 to Spirit\n86% increased Energy Shield\n+33% to Lightning Resistance",
+     "advice": "+ to Spirit is the one you cannot skip. Then life, then a resistance. Vile Robe from level 65: its Intelligence need of 121 is what the attribute points pay for."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nQuiet Grip\nVaal Gloves\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n+140 to maximum Life\n82% increased Energy Shield\n+37% to Fire Resistance\n+18% to Chaos Resistance",
+     "advice": "Life and a resistance, then chaos resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nQuiet Step\nSandsworn Sandals\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+140 to maximum Life\n+33% to Cold Resistance\n+18% to Chaos Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nQuiet Charm\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+135 to maximum Life\n+3 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nPrismatic Ring\nItem Level: 76\nImplicits: 1\n+9% to all Elemental Resistances\n+118 to maximum Life\n+37% to Fire Resistance\n+18% to Chaos Resistance",
+     "advice": "Life and the resistances you lack. Chaos resistance once the other three are at 75%."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 76\nImplicits: 1\n+9% to all Elemental Resistances\n+118 to maximum Life\n+37% to Lightning Resistance\n+18% to Chaos Resistance",
+     "advice": "Life and the resistances you lack. Chaos resistance once the other three are at 75%."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nQuiet Cord\nHeavy Belt\nItem Level: 76\nImplicits: 2\nHas 3 Charm Slot\n25% increased Stun Threshold\n+160 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance",
+     "advice": "Three charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts. Heavy Belt for its Stun Threshold."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "From the point where you take Mind Over Matter this is a second life flask: drink it when mana is low."
+    }
+   ],
+   "config": {},
+   "goal": "Finish the ascendancy and put Energy Shield on every piece.",
+   "passive_notes": "Spiral into Depression adds Energy Shield and movement speed. Profane Commander adds 4% Spirit and widens your Presence.",
+   "gear_priorities": [
+    "Increased Energy Shield on focus, helmet, body and gloves.",
+    "Chaos resistance towards 75%.",
+    "+3 minion levels on the amulet (from item level 75)."
+   ],
+   "notes": [
+    "Fourth ascendancy: Avatar of Evolution. 15% of physical damage is taken as fire, lightning and cold instead.",
+    "Effective hit pool 17,997; largest physical hit 8,564; chaos resistance 72%.",
+    "Pinnacle boss, damage per second: 88,548 while you walk with the line and the boss is further off, 124,197 when it is within 4 metres of you, 70,530 when you have left the line and the boss is far away.",
+    "Normal level 78 monster: 93,514 further off, 131,426 close, 75,282 away from the line. One arrow averages 6,059 and the monster has 23,118 life before map modifiers: four arrows.",
+    "Spirit is 548 with 25 free, just too little for another Sniper."
+   ]
+  },
+  {
+   "id": "maps-late",
+   "label": "Maps, tier 15",
+   "level": 90,
+   "passives": [
+    "#14598",
+    "#50837",
+    "#43979",
+    "#59362",
+    "#50720",
+    "#30523",
+    "#43557",
+    "#15809",
+    "#26945",
+    "#18160",
+    "#34199",
+    "#14712"
+   ],
+   "ascendancy": [],
+   "quest": [],
+   "skills": [
+    {
+     "gem": "Skeletal Sniper",
+     "level": 19,
+     "supports": [
+      "Feeding Frenzy I",
+      "Brutality II",
+      "Heft",
+      "Muster",
+      "Heavy Projectiles II"
+     ],
+     "full_dps": true,
+     "count": 19,
+     "main": true,
+     "note": "Automatic. They shoot arrows from up to 8 metres. The main damage. Each arrow hits one target. Set the gem to 19 in the skills panel. Leave Gas Arrow, the Command skill, off your bar."
+    },
+    {
+     "gem": "Ravenous Swarm",
+     "level": 19,
+     "supports": [
+      "Brutality II",
+      "Concentrated Area",
+      "Heavy Swing",
+      "Heft",
+      "Rapid Attacks II"
+     ],
+     "full_dps": true,
+     "count": 5,
+     "note": "Automatic. 5 swarms that bite whatever is within 4 metres of you and cannot be targeted. They do nothing to an enemy further off."
+    },
+    {
+     "gem": "Skeletal Cleric",
+     "level": 19,
+     "supports": [
+      "Last Gasp"
+     ],
+     "count": 1,
+     "note": "Automatic. Heals the skeletons and brings a dead one back every few seconds. It is also the third kind of skeleton for Muster."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 19,
+     "supports": [
+      "Brutality II",
+      "Muster",
+      "Heavy Swing",
+      "Heft",
+      "Last Gasp"
+     ],
+     "full_dps": true,
+     "note": "Automatic. Two of them, free with the sceptre. They stand in front and keep monsters busy."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 8,
+     "supports": [],
+     "note": "Automatic. A blessing every 9.3 seconds heals 117 life and removes Curses, Freeze, Ignite and Shock. This stands in for a Thawing Charm. Leave it at level 8: higher levels need more Strength than you have."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nVolley Call\nHallowed Sceptre\nItem Level: 81\nImplicits: 1\nGrants Skill: Level 19 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n57% increased Spirit\nAllies in your Presence deal 96% increased Damage\nAllies in your Presence have 15% increased Attack Speed\nAllies in your Presence have +15% to all Elemental Resistances",
+     "advice": "Minion levels first, then increased Spirit, then ally damage. Ally resistances are the next one, attack speed the fifth and the last to look for."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nQuiet Ward\nTasalian Focus\nItem Level: 81\nSockets: S\nRune: Greater Body Rune\n+84 to maximum Energy Shield\n92% increased Energy Shield\n+34% to Lightning Resistance",
+     "advice": "Energy Shield and the resistance you lack."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nQuiet Crown\nAncestral Tiara\nItem Level: 81\nSockets: S\nRune: Greater Body Rune\n+155 to maximum Life\n90% increased Energy Shield\n+2 to Level of all Minion Skills\n+34% to Cold Resistance",
+     "advice": "Life, + to Level of all Minion Skills, then a resistance. Increased Energy Shield is the fourth."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nQuiet Shroud\nVile Robe\nItem Level: 81\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Glacial Rune\n+185 to maximum Life\n+55 to Spirit\n95% increased Energy Shield\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
+     "advice": "+ to Spirit is the one you cannot skip. Then life, then a resistance. Vile Robe from level 65: its Intelligence need of 121 is what the attribute points pay for."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nQuiet Grip\nSirenscale Gloves\nItem Level: 81\nSockets: S\nRune: Greater Body Rune\n+150 to maximum Life\n88% increased Energy Shield\n+37% to Fire Resistance\n+21% to Chaos Resistance",
+     "advice": "Life and a resistance, then chaos resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nQuiet Step\nSekhema Sandals\nItem Level: 81\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+148 to maximum Life\n86% increased Energy Shield\n+34% to Cold Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nQuiet Charm\nSolar Amulet\nItem Level: 81\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+145 to maximum Life\n+3 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nPrismatic Ring\nItem Level: 81\nImplicits: 1\n+9% to all Elemental Resistances\n+118 to maximum Life\n+37% to Fire Resistance\n+21% to Chaos Resistance",
+     "advice": "Life and the resistances you lack. Chaos resistance once the other three are at 75%."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 81\nImplicits: 1\n+9% to all Elemental Resistances\n+118 to maximum Life\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
+     "advice": "Life and the resistances you lack. Chaos resistance once the other three are at 75%."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nQuiet Cord\nHeavy Belt\nItem Level: 81\nImplicits: 2\nHas 3 Charm Slot\n25% increased Stun Threshold\n+170 to maximum Life\n+34% to Fire Resistance\n+34% to Cold Resistance",
+     "advice": "Three charm slots on the belt, all left empty: each is worth 40 Spirit. Check the number of charm slots before you swap belts. Heavy Belt for its Stun Threshold."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "The best life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "From the point where you take Mind Over Matter this is a second life flask: drink it when mana is low."
+    }
+   ],
+   "config": {},
+   "goal": "Nineteen Snipers, tier 15.",
+   "passive_notes": "Minion damage, Dead can Dance and minion critical hits.",
+   "gear_priorities": [
+    "+ to Spirit on body armour and amulet, and increased Spirit on the sceptre.",
+    "Minion levels: +3 sceptre, +2 helmet, +3 amulet.",
+    "A belt with 3 charm slots, life and two resistances."
+   ],
+   "notes": [
+    "Pinnacle boss, damage per second: 151,957 while you walk with the line and the boss is further off, 210,381 when it is within 4 metres of you (Snipers 67%, Swarm 27%, Warriors 5%, poison 1%), 108,567 when you have left the line and the boss is far away.",
+    "Normal level 79 monster: 157,720 further off, 218,980 close, 113,521 away from the line. One arrow averages 8,716 and the monster has 24,852 life before map modifiers: three arrows.",
+    "The damage line on this page belongs to one Sniper (7,459). The figures here are for the whole group.",
+    "Effective hit pool 20,389; largest physical hit 9,556; all resistances 75%.",
+    "Spirit is 553 with 5 free."
+   ]
+  }
+ ],
+ "tagline": "Nineteen skeleton archers shoot everything you walk towards. You leave your charm slots empty, walk with them, and dodge. No skill is pressed, in maps or on bosses.",
+ "buttons": {
+  "maps": "0",
+  "bosses": "0",
+  "maps_detail": "Nothing, once you own a sceptre and the Sniper gem at the start of Act 1. Every minion is a Spirit reservation, attacks on its own and comes back on its own. Before that you press a starting attack or spell.",
+  "bosses_detail": "Nothing. Walk with the Snipers, who shoot from up to 8 metres, and let the boss be as far off as you like. When it is safe, or when the boss comes to you, the Swarm adds its share within 4 metres. Dodge, and drink the life and mana flasks. Apocalypse and the Snipers' Gas Arrow would each be a press; this build uses neither and no figure on this page includes them."
+ },
+ "summary": [
+  "Sacred Flow gives a Shaman 40 Spirit for every empty charm slot. Four empty slots are 160 Spirit, and this build spends all of it on Skeletal Snipers. At level 90 nineteen of them shoot from up to 8 metres while you walk beside them.",
+  "In Path of Building the line does 151,957 damage per second on a pinnacle boss at level 90 while you walk with it and keep your distance. On a normal level 79 monster it is 157,720. Nothing is pressed.",
+  "Closing in is optional. Ravenous Swarm bites everything within 4 metres of you, which brings the boss figure to 210,381 and the normal monster to 218,980. In maps the packs come to you, so this happens by itself.",
+  "You have an effective hit pool of 20,389 at level 90. We have not seen this character clear tier 15 in the game, so read \"Verify in game\"."
+ ],
+ "how_it_works": [
+  {
+   "title": "Empty charm slots",
+   "text": "Three slots on the belt and one from the Clan Relics quest, all empty. Without that Spirit there is room for twelve Snipers, not nineteen, and the level 90 group does 99,744 on a pinnacle boss further off in place of 151,957. The price is four charms: Thawing, Stone, Amethyst and Antidote. The last part of this section says what replaces them."
+  },
+  {
+   "title": "How a pack dies",
+   "text": "A Sniper's arrow hits one target: the game data gives it no pierce, fork, chain or area. The number of archers does the work. A normal level 79 monster has 24,852 life before map modifiers and an average arrow does 8,716, so three arrows kill it. Nineteen Snipers shoot about 17 arrows per second. Ten monsters are 30 arrows, or about 2 seconds, and about 4 if half the arrows go to waste. Path of Building's minion data gives the Sniper an attack range of 80, which is 8 metres at its scale of ten units per metre. How early the line really opens fire is our estimate: if it uses the full range, most of a pack dies on the way to you. The Warriors and the Swarm hold what arrives."
+  },
+  {
+   "title": "The Swarm",
+   "text": "Ravenous Swarm costs about as much Spirit as one more Sniper. That Sniper would bring the figure at a distance from 151,957 to 159,407. The Swarm brings the figure up close from 159,407 to 210,381. It is the better choice if the enemy is within 4 metres of you for more than about one second in eight, and in maps it nearly always is."
+  },
+  {
+   "title": "Three distances",
+   "text": "Presence reaches 4 metres, and 5.1 with Profane Commander at level 90. The sceptre's damage, speed and resistances need the minions inside it, so walk with the line. Only the Swarm needs the enemy close. Damage per second on a pinnacle boss at level 65, 78 and 90: with the line and the boss further off 47,581, 88,548 and 151,957; with the boss close as well 63,815, 124,197 and 210,381; with the line left behind and the boss far away 38,425, 70,530 and 108,567."
+  },
+  {
+   "title": "When Snipers die",
+   "text": "A dead Sniper comes back by itself 6.4 seconds later (7.5 seconds in the game data, shortened by two nodes in this tree). The Cleric can raise one sooner. With six of the nineteen down the group does 107,203 on a boss further off and 165,627 on a close one. Each Sniper has 6,002 life, an effective hit pool of 6,398, and 23% fire, 23% cold, 23% lightning and 13% chaos resistance. The largest single hits one survives are 6,252 fire, cold or lightning, 5,749 chaos and 5,103 physical."
+  },
+  {
+   "title": "How you stay alive",
+   "text": "Energy Shield, mana and life act as one pool, because nothing here spends mana and Mind Over Matter puts it in front of life (20,389 effective hit pool with it, 18,236 without). Avatar of Evolution takes 15% of physical hits as elemental: the largest physical hit you survive is 9,556. Wisdom of the Maji is worth about 1,000 hit pool. In place of a Stone Charm you have a Stun Threshold of 6,451 at level 90, from Hallowed, Dampening Shield and a Heavy Belt. In place of a Thawing Charm, Time of Need clears Freeze every 9.3 seconds, and Hallowed raises the Ailment Threshold to 4,834. In place of Amethyst you have 75% chaos resistance. Nothing replaces the Antidote Charm."
+  }
+ ],
+ "strengths": [
+  "Zero buttons in maps and on bosses, from the start of Act 1 to the end.",
+  "151,957 damage per second on Path of Building's pinnacle boss at level 90 while you keep your distance, and 210,381 while it is close to you. Nothing is pressed in either case.",
+  "The arrows come from range and nobody has to aim them, so walking does not cost damage.",
+  "One main gem that you use from level 1. Every point of Spirit you find means the same thing: another Sniper.",
+  "Effective hit pool 10,705 at level 65, 17,997 at 78 and 20,389 at 90.",
+  "No unique item, no Idol and no jewel in the listed gear."
+ ],
+ "weaknesses": [
+  "Each arrow hits one target. A very large pack dies one monster after another, not all at once.",
+  "Freeze is removed only when the next blessing comes, up to 9.3 seconds later. Poison and bleeding have no answer beyond your resistances and flasks.",
+  "The Snipers have 6,002 life at level 90, only 23% elemental resistance, and take 20% more damage from Feeding Frenzy. A large hit can remove several at once for 6.4 seconds.",
+  "All damage is physical and chaos. Monsters with much armour blunt it.",
+  "A belt with one charm slot costs you 80 Spirit. Check the number of charm slots before you swap belts.",
+  "Act 1 leans on + to Level of all Minion Skills on sceptre, helmet and amulet, and on the sceptre's ally damage. Without those four modifiers the level 15 group does 224 damage per second on a close boss of that level in place of 646, and Count Geonor takes about a minute and a half at best, or over three minutes if you keep your distance."
+ ],
+ "originality": "Minion Shamans exist: Maxroll has a \"Minion Army Shaman\" and a \"Lightning Minion Shaman\". So minions on this ascendancy are a known idea. What we did not find is a guide that puts the Spirit of the empty charm slots into one line of Skeletal Snipers. This line multiplies a single gem, shoots from range and needs no press, no offering and no Command skill.",
+ "evidence": "All damage and defence figures come from Path of Building for patch 1.0.1. The pinnacle boss in it is level 82. For a boss of your own level we set its ordinary boss to that level: it has the armour of a normal monster and no physical or chaos resistance, so this group does the same to both. Figures for normal monsters use its own life tables: 6,555 at level 65, 23,118 at 78 and 24,852 at 79, before map modifiers. Figures for an enemy further off leave out the Swarm. We compared four teams at level 90 with the same Spirit, on a pinnacle boss further off and close: fourteen Skeletal Arsonists 59,924 and 134,497, fourteen Storm Mages 83,696 and 157,672, nineteen Snipers 151,957 and 210,381. Fifteen Snipers with one Storm Mage, one Arsonist and one Frost Mage reach 158,419 and 216,844 through Muster, at the price of three more gems with their supports. We left that out of the main plan for 4%. Storm Mages and Arsonists hit several monsters at once and clear a pack of ten in about 1 second on paper against about 2 for the Snipers; both are fast enough to walk. Skeletal Brutes do more to a boss but have to walk up and hit one or two targets. Heralds, Raging Spirits and invocations all need your own hits, kills or casts, so they do nothing for a character that only walks. Apocalypse needs 100 Glory, which comes from your own elemental hits, and then a press. Turning of the Seasons, the Shaman's Exposure, does nothing for arrows, so this build does not take it. No ladder character we found proves this exact build.",
+ "verify_in_game": [
+  {
+   "claim": "The line clears tier 15 at walking pace. In Path of Building three average arrows of 8,716 kill a normal level 79 monster (24,852 life before map modifiers), so a pack of ten takes about 2 seconds, or 4 if half the arrows are wasted. This counts on the Snipers using their range of 8 metres. Watch it on day one with your first Sniper: does it start shooting before a pack reaches the Warriors? Yes is right. If it waits until the Warriors are fighting, the range is shorter in practice.",
+   "status": "unverified",
+   "if_false": "If the line opens fire late, walk a step behind the Warriors so that they meet the pack first. If single targets die but packs do not, put Pierce II in place of Heavy Projectiles II: 190,447 on a close boss in place of 210,381, and each arrow hits a second monster. If that is not enough, replace four Snipers with three Skeletal Storm Mages, whose Arc chains (202,071 on a close boss). Until then stay in tiers 8 to 12."
+  },
+  {
+   "claim": "Snipers live long enough at tier 15. One has 6,002 life and an effective hit pool of 6,398, and comes back after 6.4 seconds.",
+   "status": "unverified",
+   "if_false": "With six of nineteen down the group still does 107,203 on a boss further off. If it is worse than that, swap Feeding Frenzy I for Minion Mastery: 188,950 on a close boss with all alive, 6,449 life each and no extra damage taken."
+  },
+  {
+   "claim": "Sacred Flow counts every empty slot, also the ones from the belt and from Clan Relics. Path of Building applies it that way.",
+   "status": "inferred",
+   "if_false": "Each slot that does not count costs one or two Snipers, about 5% to 10% of the damage at a distance."
+  },
+  {
+   "claim": "Time of Need removes Freeze while you are frozen. Its text says it removes Elemental Ailments on every blessing.",
+   "status": "inferred",
+   "if_false": "Put one Thawing Charm back in. It costs 40 Spirit, so two Snipers: about 10% of the damage at a distance."
+  },
+  {
+   "claim": "The Bonded bonus of Body Runes, 5% increased maximum Life, counts once however many you wear. That is how Path of Building counts it.",
+   "status": "inferred",
+   "if_false": "If every rune counts you have more life than this page says. If none does, the hit pool at level 90 is 19,397."
+  },
+  {
+   "claim": "Reactive Growth's adaptation lowers repeated elemental hits further. Path of Building does not count it.",
+   "status": "unverified",
+   "if_false": "Nothing changes: no figure on this page includes it."
+  },
+  {
+   "claim": "Muster counts the sceptre's Warriors and the Cleric, so three kinds with the Snipers. Path of Building does.",
+   "status": "inferred",
+   "if_false": "Use Rapid Attacks II in that socket. Each kind that does not count costs about 6% of the Snipers' damage."
+  }
+ ],
+ "guild_handoffs": [
+  {
+   "item": "Belts with 3 charm slots, life and resistances",
+   "why": "Each slot is 40 Spirit here, which is more than one Sniper. Other characters only get a charm out of it."
+  },
+  {
+   "item": "Sceptre that grants Skeletal Warrior, with +3 or +4 to Level of all Minion Skills",
+   "why": "+4 (item level 78) is the largest single upgrade: 236,961 on a close boss in place of 210,381. Optional: +3 does the job."
+  },
+  {
+   "item": "Rune of Liberation or Idol of Maxarius",
+   "why": "One more charm slot to leave empty, so a twentieth Sniper. Optional, and we do not know how rare they are."
+  }
+ ],
+ "crafting": [
+  {
+   "slot": "Weapon 1 (sceptre)",
+   "steps": [
+    "Base: a sceptre that grants Skeletal Warrior: Lupine (level 12), Ochre (21), Devouring (33), Aromatic (54), Hallowed (61).",
+    "Prefixes: + to Level of all Minion Skills (+2 from item level 25, +3 from 55, +4 from 78), increased Spirit, Allies in your Presence deal increased Damage (75-89% from item level 60, 90-104% from 70).",
+    "Suffixes: Allies in your Presence have + to all Elemental Resistances, then increased Attack Speed."
+   ]
+  },
+  {
+   "slot": "Belt",
+   "steps": [
+    "Check the number of charm slots first: \"Has 3 Charm Slot\" is the goal. Skip belts with one.",
+    "Heavy Belt (level 50) for its Stun Threshold. Before that any base.",
+    "Then life and two resistances."
+   ]
+  },
+  {
+   "slot": "Body armour and amulet",
+   "steps": [
+    "+ to Spirit on both. On the amulet use the Solar base.",
+    "Life next. On the amulet + to Level of all Minion Skills: +2 from item level 41, +3 from 75.",
+    "Body armour from level 65: Vile Robe, with increased Energy Shield and a resistance."
+   ]
+  },
+  {
+   "slot": "Helmet, gloves, boots, focus, rings",
+   "steps": [
+    "Helmet: minion levels, life, a resistance.",
+    "Life and resistances on the rest. Movement speed on boots.",
+    "From level 65 add chaos resistance on gloves, boots and both rings, and increased Energy Shield on armour."
+   ]
+  },
+  {
+   "slot": "Sockets",
+   "steps": [
+    "Lesser Body Runes from Act 2, Body Runes from Act 3, Greater Body Runes from Act 6.",
+    "A Greater Desert or Greater Glacial Rune in the body armour closes the last resistance gap."
+   ]
+  }
+ ],
+ "endgame": {
+  "atlas": "Pick open maps where the Snipers can see far. Avoid narrow, winding layouts, where walls stop arrows. These modifiers kill the line: monsters deal extra fire, cold, lightning or chaos damage, monster damage penetrates elemental resistances, increased monster damage or critical hits, and burning, chilled or shocked ground where the line stands. A Sniper dies to one hit of 6,252 fire, cold or lightning, 5,749 chaos or 5,103 physical. Also skip armoured monsters and anything that reduces minion or ally effects. Be careful with freezing and poisoning monsters, because you carry no charms.",
+  "upgrades": [
+   "All damage figures in this list are for level 90 with a pinnacle boss close to you. The listed gear does 210,381.",
+   "Sceptre with +4 to Level of all Minion Skills (item level 78): 236,961.",
+   "Primate Idol in the sceptre: 227,551.",
+   "Rune of Liberation in the sceptre or Idol of Maxarius in the body armour: one more charm slot, a twentieth Sniper, 217,840. The Idol takes the place of the cold resistance rune.",
+   "+4 sceptre, Primate Idol, Rune of Liberation and twenty Snipers together: 265,228.",
+   "Feeding Frenzy II in place of Feeding Frenzy I: 216,231, and the Snipers take 30% more damage in place of 20%. Only if they never die.",
+   "One Storm Mage, one Arsonist and one Frost Mage in place of four Snipers: 216,844, because Muster counts more kinds.",
+   "Energy Shield in place of life on the body armour: effective hit pool 21,104 in place of 20,389."
+  ],
+  "pinnacle": "Keep your distance and walk with the line: 151,957 damage per second. There is no need to step in. When the boss comes to you the Swarm brings it to 210,381. Both figures are against a boss that stands still and never kills a Sniper, so expect less. Finish the sceptre and have 75% chaos resistance before you try."
+ }
+}

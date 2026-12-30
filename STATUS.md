@@ -1,4 +1,4 @@
-# Status on 2026-12-30, 18:30
+# Status on 2026-12-30, 19:40
 
 Working notes for whoever picks this up next. Delete this file once every ascendancy has a published guide.
 
@@ -38,9 +38,10 @@ Working notes for whoever picks this up next. Delete this file once every ascend
 | assassin (Shade Chorus) | Published. One held key. The page figure is the character's own strikes; the total with seven Shades is a hand estimate and rests on a dagger modifier Path of Building does not count |
 | gemling-legionnaire (Tar Wyvern) | Published. One held key. The page figure (89,266) assumes a volley pace nobody has timed; the worst case is about 28,000, and the guide gives a level 31 test and a crossbow fallback (47,096) |
 | master-at-arms (Blade Garden) | Published. One held key. Whether Living Lightning charges the blades is inferred; without it the level 90 sum is about 90,000 instead of 177,000. The Weapon Mastery and weapon set points are not in the files |
+| shaman (Silent Volley) | Published. Zero buttons in maps and on bosses. Tier 15 clear speed and Sniper survival are unverified; the page line shows one Sniper, the group figures are in the notes |
 | pathfinder (The Regiment) | Published. Nothing pressed from early Act 1. A skeleton army; the ascendancy adds points and defence, not damage. Nobody has confirmed it clears tier 15 |
 
-The other 2 ascendancies are being written (shaman and disciple-of-varashta at the time of writing); the index lists them as not written until each is published.
+The last ascendancy is being written (disciple-of-varashta at the time of writing); the index lists them as not written until each is published.
 
 ## How a build gets finished
 
