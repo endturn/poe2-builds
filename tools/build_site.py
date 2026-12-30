@@ -477,9 +477,20 @@ def stats_block(compiled_stage):
         rows.append(f"<div><dt>{label}</dt><dd{cls}>{shown}</dd></div>")
     note = "Computed by Path of Building at this level with the gear listed below, including the act's resistance penalty."
     damage = []
-    dps = max(stats.get("CombinedDPS", 0), stats.get("TotalDPS", 0), stats.get("TotalDot", 0))
-    if dps > 0 and compiled_stage.get("main_skill"):
-        mode = f' ({compiled_stage["main_mode"]})' if compiled_stage.get("main_mode") else ""
+    combined, hits, average = stats.get("CombinedDPS", 0), stats.get("TotalDPS", 0), stats.get("AverageDamage", 0)
+    dps = max(combined, hits, stats.get("TotalDot", 0))
+    mode = f' ({compiled_stage["main_mode"]})' if compiled_stage.get("main_mode") else ""
+    # For some skills Path of Building reports the damage of one use as the combined figure and
+    # keeps damaging ailments out of it. That is not a per-second number, so print the two parts.
+    per_use = average > 0 and abs(combined - average) < 1 and abs(hits - average) > 1
+    ailments = [(name, stats[key]) for key, name in (("BleedDPS", "bleeding"), ("IgniteDPS", "ignite"), ("PoisonDPS", "poison"))
+                if stats.get(key, 0) > 0]
+    if per_use and ailments and hits > 0 and compiled_stage.get("main_skill"):
+        text = f'{compiled_stage["main_skill"]}{mode}: about {hits:,.0f} damage per second from hits'
+        for name, value in ailments:
+            text += f" and about {value:,.0f} per second from {name}"
+        damage.append(text + " against a pinnacle boss")
+    elif dps > 0 and compiled_stage.get("main_skill"):
         damage.append(f'{compiled_stage["main_skill"]}{mode}: about {dps:,.0f} damage per second against a pinnacle boss')
     minion = compiled_stage.get("minion") or {}
     minion_dps = max(minion.get("CombinedDPS", 0), minion.get("TotalDPS", 0))
