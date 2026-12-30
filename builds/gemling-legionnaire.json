@@ -1,0 +1,1289 @@
+{
+ "slug": "gemling-legionnaire",
+ "name": "Tar Wyvern",
+ "class": "Mercenary",
+ "ascendancy": "Gemling Legionnaire",
+ "default_attribute": "Strength",
+ "tagline": "You hold one key. A wyvern spits oil, three splashes at a time, and constant Rage, bonus gem quality and five supports do the rest.",
+ "buttons": {
+  "maps": "1",
+  "bosses": "1",
+  "maps_detail": "Hold Oil Barrage. Eternal Rage, Herald of Ash, Time of Need and Virtuous Barrier run by themselves. The count is 1 from level 1: a crossbow first (Armour Piercing Rounds, then Rapid Shot from level 14), Oil Barrage from level 31.",
+  "bosses_detail": "The same held key. You still aim, walk, dodge and use flasks. Oil Barrage can also spend Power Charges on a stronger channel. This build makes none, and no figure here counts it."
+ },
+ "summary": [
+  "Tar Wyvern is a Mercenary with a two-handed talisman who turns into a wyvern and holds Oil Barrage. Each volley is three oil splashes of 2.1 metres that can all hit the same enemy. The oil on the ground slows enemies by 20% and lowers their elemental resistances by 30% (gem text).",
+  "The Gemling is why it works. Its passives make gem quality add 30% of the damage as Lightning, and every support socketed next to Oil Barrage adds damage, speed or critical chance of its own. With the same tree and gear Path of Building gives 57,749 damage per second without the ascendancy and 89,266 with it.",
+  "The damage on this page is a cautious figure. Path of Building counts one splash for every attack, but the game data shows a volley of three taking about 4.5 attacks. It is the figure for the plain skill, which uses no Power Charges. We lowered the result by a third to match. From Act 2 on the Path of Building file therefore carries a custom line, \"33% less Attack Damage\"; remove it and you see the uncut figure, 135,923 at level 90. If each volley also ends in a full recovery the real figure is about 28,000. Nobody has timed it in game. The figure counts the oil's 30% lower elemental resistance: without it the level 90 figure is 84,251. From Act 5 it also includes full Rage."
+ ],
+ "how_it_works": [
+  {
+   "title": "One held key",
+   "text": "Holding Oil Barrage keeps you in wyvern form and fires volley after volley. At gem level 20 each splash deals 281% of weapon damage at three times the weapon's attack speed (gem text). You stand and shoot, let go to walk or dodge, then hold again."
+  },
+  {
+   "title": "What the Gemling adds",
+   "text": "All figures are Path of Building at level 90, on the finished build. Taking away Advanced Thaumaturgy, so that quality no longer adds Lightning damage, drops 89,266 to 69,929. Taking away Integrated Efficiency drops it to 73,947. Bolstering Implants (+2 to the level of Strength skills) in place of Integrated Efficiency gives 83,131, and in place of Advanced Thaumaturgy 77,298. So quality adds most, then the supports, then the levels. The levels are the part we leave out."
+  },
+  {
+   "title": "Rage without hitting anything",
+   "text": "Eternal Rage regenerates 3.5 to 5 Rage per second for 100 Spirit (gem text). Each point of Rage is 1% more attack damage. With a talisman that raises the maximum you hold 44 Rage, reached in about 10 seconds. In Path of Building that is 61,147 damage per second without it and 89,266 with it."
+  },
+  {
+   "title": "Three colours of support",
+   "text": "Gem Studded gives a bonus for the colour of support you have most of, and Path of Building gives every tied colour its bonus. From Act 6 blue ties with green: skills cost 30% less, and using skills slows your walk 40% less. In late maps red ties too: critical hits against you have no extra damage. That is why Herald of Ash and Time of Need carry the supports they do."
+  },
+  {
+   "title": "Virtuous Barrier",
+   "text": "Motes gather around you, one every 2 seconds or faster, and a hit removes one. Strength motes raise Life, Dexterity motes Armour and Evasion, Intelligence motes regeneration. Path of Building assumes they are all there. Without any ascendancy, so with no motes, the hit pool is 9,110 at level 65 and 22,461 at level 90."
+  },
+  {
+   "title": "Armour does the defending",
+   "text": "The tree starts among Armour and Evasion passives and ends at 23,101 Armour. Tempered Defences, Shockproof, Rakiata's Lesson and a body armour modifier make much of it work against fire, cold and lightning. Chaos resistance reaches 75% in maps."
+  },
+  {
+   "title": "Herald of Ash and Time of Need",
+   "text": "Herald of Ash sets fire to the neighbours of what you overkill: by a hand estimate about 40% of a normal Tier 15 monster's Life in late maps. It adds nothing on a boss. Time of Need heals 117 to 628 Life about every 8 to 9 seconds and removes curses and elemental ailments (gem text)."
+  },
+  {
+   "title": "Why not zero buttons",
+   "text": "No Gemling passive deals damage or casts anything. The one automatic team with real numbers is Ravenous Swarm and Wolf Pack. On a level 90 test with a +3 sceptre and five supports each, Path of Building gives 6,921 per second for one swarm and 5,114 for one wolf, 1.29 and 1.65 times the plain Mercenary. Five swarms and six wolves would be about 65,000. It is a minion team that gets nothing from the Gemling's support passive, the swarm gets nothing from quality either, and its own passives start 28 points from this tree. If you want zero buttons on a Gemling you can build it, but this guide does not cover it. Skeletal Arsonists give 2,538 per bomb. Barrier Invocation with Ritual Cadence casts by itself, but only from Energy Shield you lose: by a hand estimate about 290 for one Comet. With nothing hitting you it does nothing."
+  },
+  {
+   "title": "Why this skill",
+   "text": "We compared held attacks on one level 90 test character per weapon, with and without the Gemling passives. Oil Barrage gives 78,701 in Path of Building, about 52,700 after our cut by a third, and 1.42 times the plain Mercenary. In this build it gains 1.55 times, because the other supports let quality count. It is not the top figure. Rain of Arrows (119,941) appears to count all of its arrows, which really fall across a 3.6 metre circle. Earthshatter (96,121) needs a warcry, Earthquake (95,285) hits after a delay. Furious Slam (59,068) needs 10 Rage per big slam. Explosive Spear (50,211) gains the most, 1.87 times, but explodes on a fuse. Oil Barrage needs no second press, works from range and slows what it hits. With Power Charges Oil Barrage becomes an empowered channel that eats one charge every 1.5 seconds: Path of Building gives it 146,812 at level 90, against 135,923 for the plain skill before our cut. You gain no charges while it runs, and we found no way to keep it fed without a second key, so this guide counts only the plain version."
+  }
+ ],
+ "strengths": [
+  "One held key at every level, in maps and on bosses.",
+  "89,266 damage per second at level 90 in Path of Building, after our cut by a third.",
+  "An effective hit pool of 8,835 at level 60, 10,873 at level 65, 19,939 at level 78 and 27,761 at level 90.",
+  "54% chaos resistance at level 65 and 75% from level 78, with fire, cold and lightning at 75% from Act 2.",
+  "Attacks from range, and the oil slows what walks towards you.",
+  "Regenerates 106 Life per second at level 90.",
+  "No unique item, no Lineage support, no rare drop needed."
+ ],
+ "weaknesses": [
+  "The volley speed is the weak point of our numbers. If each volley also ends in a full recovery, damage could be as low as 28,000 at level 90 (hand estimate). Test it on day one of Oil Barrage, and keep your crossbow until you have.",
+  "Mana with nothing to hit: at level 90, in our worst case, you can hold the key for about 7 seconds.",
+  "You must find a talisman by about level 31. Oil Barrage works with nothing else.",
+  "Damage hangs on one weapon. An old one is felt at once.",
+  "Big physical hits are the limit: 3,422 at level 65, 4,258 at 78 and 5,109 at 90, because Armour does least against the largest hits.",
+  "Life is modest at 3,295. There is no block after Act 2, no Energy Shield and little Evasion.",
+  "Rage starts empty after you die or log in. The first 10 seconds are weaker.",
+  "Layers we tried against large physical hits at level 90 in Path of Building. Mind Over Matter: 6,003, but it costs 17 more points and hits would drain the Mana your skill needs. Unwavering Stance: 5,153 for 4 more points. Blade Catcher: 5,266 for 6 more. Kaom's Lesson: 5,165, with a smaller hit pool. Scavenged Plating in place of Herald of Ash: no change without Broken Armour."
+ ],
+ "originality": "The Gemling is popular, about 4% of the ladder, but the published versions are Oil Grenade with Incendiary Shot, Flameblast with Oil Grenade and the Twister build that 1.0 ended. Oil Barrage is a known skill, on 49 self-found characters, and those we saw described are mostly Druids. We found no published Gemling with it. The pieces are standard; using quality and support bonuses on a held wyvern skill is what is new.",
+ "evidence": "Oil Barrage reaches level 96 on the self-found ladder, and the Gemling is about 4% of characters. That supports the skill and the ascendancy separately. The combination is untested. The published Oil Barrage builds use the empowered version, and we found no account of the plain version held as a main skill. Damage and defence figures come from Path of Building unless the text says otherwise.",
+ "verify_in_game": [
+  {
+   "claim": "Holding the key repeats volleys at about the pace we assume: three splashes in the time of 4.5 attacks, with no long recovery between volleys. We looked at the poe2db page and its patch history, Path of Building's data and the published Oil Barrage guides we could open. None gives a pace without Power Charges.",
+   "status": "unverified",
+   "if_false": "Test it at level 31, with the talisman and supports listed there and no Power Charges. Hold the key on a rare monster for 10 seconds and count volleys; one volley is three splashes. 8 or 9 volleys: the listed figures hold. Each volley fewer is about 12% less damage. 2 or 3 volleys: the worst case, about a fifth of the uncut figure. With fewer than 5, stay on the crossbow for good: even at level 45 it is then ahead. At level 90 the listed figure needs 13 volleys in 10 seconds, the worst case is 4, and the crossbow wins below 7. To stay on the crossbow, or go back to it, use an equal crossbow with Rapid Shot held, on the same tree, armour and Rage, with the travel passives set to Dexterity. Supports: Elemental Penetration, Chaos Attunement, Rapid Attacks II, Elemental Armament II, and Heavy Projectiles II fifth. Path of Building gives 8,298 at level 65, 24,571 at level 78 and 47,096 at level 90, for almost no Mana. No talisman skill you can simply hold does better: the best is Furious Slam at 34,120. Flame Breath has a cooldown, Devour needs a corpse and the Wing Blast shockwave a stunned enemy."
+  },
+  {
+   "claim": "All three splashes of a volley can hit the same enemy. The gem text says so; large bosses are easy, small moving monsters less so.",
+   "status": "inferred",
+   "if_false": "Boss damage falls by up to two thirds. Use the crossbow as above."
+  },
+  {
+   "claim": "Gem quality gives Oil Barrage 30% of its damage as extra Lightning through Advanced Thaumaturgy.",
+   "status": "inferred",
+   "if_false": "Take Implanted Gems (Bolstering Implants) in its place. Path of Building gives 77,298 at level 90."
+  },
+  {
+   "claim": "Eternal Rage keeps Rage at its maximum while you walk between packs, because regenerating Rage stops the decay.",
+   "status": "inferred",
+   "if_false": "Expect 61,147 at the start of a fight and full damage after about 10 seconds."
+  },
+  {
+   "claim": "Gem Studded gives its bonus to every colour that ties for most numerous. Path of Building does it that way.",
+   "status": "inferred",
+   "if_false": "Put Wildfire in a third Herald of Ash socket so that blue leads alone. The cost discount matters more than the other two bonuses."
+  },
+  {
+   "claim": "Mana keeps up. Path of Building charges 41 per second at level 90 against 41 regenerated and 80 leeched. The patch notes on poe2db speak of a cost per second only for the version that spends Power Charges, which would mean 53 per second, paid per volley. Our worst case, both costs plus attack speed, is 125.",
+   "status": "unverified",
+   "if_false": "Swap Heft for Efficiency II. Page damage falls from 89,266 to 79,910. Path of Building then charges 21 per second, which you can hold for ever. Our worst case falls from 125 to 64: with nothing to hit your Mana lasts about 25 seconds instead of 7."
+  },
+  {
+   "claim": "Virtuous Barrier holds most of its motes in normal play. Every hit removes one.",
+   "status": "unverified",
+   "if_false": "Read the hit pool as 9,110 at level 65, 17,015 at level 78 and 22,461 at level 90."
+  },
+  {
+   "claim": "You find a talisman of level 28 or higher by about level 31. Any class can equip one, but we could not confirm which vendor sells them to a Mercenary.",
+   "status": "unverified",
+   "if_false": "Stay on the crossbow with Rapid Shot. At level 31 Path of Building gives it 1,041, more than Oil Barrage. At level 45 it gives 1,880, less than Oil Barrage."
+  }
+ ],
+ "guild_handoffs": [
+  {
+   "item": "A rare talisman with high physical damage",
+   "why": "It decides your damage at every stage. The first one matters most: a Primal Talisman at level 28. Later a Jade Talisman (level 78)."
+  },
+  {
+   "item": "Two Lazuli Rings and an Azure Amulet",
+   "why": "They pay for the first Oil Barrage at level 31. Optional: drops cover it too."
+  }
+ ],
+ "crafting": [
+  {
+   "slot": "Weapon 1",
+   "steps": [
+    "Until level 31 a crossbow. Bases by level: Makeshift 1, Tense 5, Sturdy 10, Varnished 16, Dyad 20, Alloy 26.",
+    "Then always a talisman. Keep every good one that drops from level 22 on. Bases by level: Frenzied 22, Primal 28, Vicious 40, Lumbering 52, Fury 59, Cruel 63, Jade 78.",
+    "Prefixes: increased Physical Damage and added Physical Damage; on the early crossbow added Lightning Damage too. Most of your Lightning damage is a share of them.",
+    "Suffixes: leeches Physical Damage as Mana first (from Act 3), then Maximum Rage, then attack speed. + to Level of all Melee Skills does nothing: Oil Barrage is not a melee skill.",
+    "On a white base: Orb of Transmutation, Orb of Augmentation, Regal Orb, then Exalted Orbs. Two sockets with Artificer's Orbs, Iron Runes in both from Act 4.",
+    "A Fury Talisman (level 59) has up to 10 Maximum Rage on the base."
+   ]
+  },
+  {
+   "slot": "Body Armour",
+   "steps": [
+    "Strength bases. Bases by level: Iron Cuirass 11, Steel Plate 27, Vaal Cuirass 37, Chieftain Cuirass 50, Heavy Plate 59, Stone Cuirass 62, Abyssal Cuirass 73.",
+    "From Act 5 it must have Spirit: Eternal Rage takes 100. Without it, drop Herald of Ash first.",
+    "From item level 66 look for +38-43% of Armour also applies to Elemental Damage.",
+    "Armourer's Scraps to 20% quality, and a cold and a lightning rune."
+   ]
+  },
+  {
+   "slot": "Helmet, gloves, boots, belt",
+   "steps": [
+    "Strength bases with Life and two resistances. Heavy Armour turns the Strength requirement of helmet, gloves and boots into Armour, so take the highest base you can wear.",
+    "Boots need movement speed. Gloves carry Accuracy until Act 3.",
+    "From Act 3 increased Armour on helmet and gloves and added Armour on the belt, as soon as the resistances allow it. Body Runes add Life where no resistance is missing. In maps add chaos resistance."
+   ]
+  },
+  {
+   "slot": "Rings and amulet",
+   "steps": [
+    "Act 1: Iron Rings with added Lightning damage. From level 31: two Lazuli Rings and an Azure Amulet for Mana.",
+    "From Act 3: Ruby, Topaz and Sapphire Rings with Life and chaos resistance.",
+    "From Act 5: a Solar Amulet for its Spirit, with Life, Intelligence and chaos resistance. Oil Barrage needs the Intelligence."
+   ]
+  },
+  {
+   "slot": "Gems",
+   "steps": [
+    "Your held skill gets every Uncut Skill Gem first, and the first Jeweller's Orbs: third socket around level 30, fourth in Act 4, fifth in late maps.",
+    "Gemcutter's Prisms on Oil Barrage from Act 3, before anything else: each point of quality is damage once you have Advanced Thaumaturgy. At level 90 no quality gives 72,643 instead of 89,266."
+   ]
+  }
+ ],
+ "endgame": {
+  "atlas": "Content that brings packs to you suits a build that stands and shoots: Breach and Ritual. Avoid map modifiers that cut Mana leech or recovery, and be careful with extra physical damage and Armour-breaking modifiers.",
+  "upgrades": [
+   "For bosses, Concentrated Area in place of Elemental Penetration: 104,573 in Path of Building. It halves the area, so swap it back for maps.",
+   "A better talisman: with 162% increased Physical Damage and 42 to 72 added, 96,003.",
+   "88% increased Armour as a fifth modifier on the boots: largest physical hit 5,189, hit pool 28,594.",
+   "Level 92: Made to Last is 2 points away. Largest physical hit 5,198, hit pool 28,730.",
+   "Levels 93 to 100: Blade Catcher or Unwavering Stance.",
+   "Optional second button on bosses: Wing Blast. Used on a boss that is primed for Heavy Stun, it should give 3 Power Charges, which is 4.5 seconds of the empowered channel at 146,812 per second. By a hand estimate one press is worth about 2 seconds of the page figure. Used at any other time it is a loss.",
+   "Optional unique, untested: Redflare Conduit, a body armour with 20% chance to gain a Power Charge on Hit. No extra key. By a hand estimate the empowered channel would run about 45% of the time on a boss, for about 102,000 damage per second. The price is high: you lose Time of Need or Herald of Ash for lack of Spirit, the hit pool falls from 27,761 to about 17,000, and you must find 35% fire resistance elsewhere."
+  ],
+  "pinnacle": "Keep some distance, hold the key and release it to dodge. The page figure is against a pinnacle boss: 89,266 per second with full Rage, less while you move. The largest physical hit you survive is 5,109, so dodge every marked slam. Nobody has tested this build on a pinnacle boss."
+ },
+ "config": {},
+ "stages": [
+  {
+   "id": "act1",
+   "label": "Act 1",
+   "level": 15,
+   "goal": "Hold a crossbow, take Rapid Shot at level 14 and reach Overwhelm.",
+   "passives": [
+    "Remorseless",
+    "Ricochet",
+    "Overwhelm"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gembloom Skull",
+    "Head of the Winter Wolf",
+    "Candlemass' Essence"
+   ],
+   "passive_notes": "Remorseless and Ricochet raise projectile damage, Overwhelm damage with two-handed weapons. All of it works for the crossbow now and for Oil Barrage later. Travel points go where the gems need them.",
+   "skills": [
+    {
+     "gem": "Rapid Shot",
+     "level": 5,
+     "supports": [
+      "Heightened Accuracy I",
+      "Elemental Armament I"
+     ],
+     "main": true,
+     "note": "Held, from level 14. Your only button. A stream of heated bolts, 100 to a clip; the same held key reloads. Heightened Accuracy I fixes the hit chance (71% against the default boss, 100% against a boss of your level). Elemental Armament I raises the fire and lightning part."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 4,
+     "note": "Automatic, from level 10, with the 30 Spirit of Gembloom Skull. Enemies you overkill set fire to their neighbours."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nTar Maw\nSturdy Crossbow\nItem Level: 14\nSockets: S\nRune: Lesser Vision Rune\n56% increased Physical Damage\nAdds 6 to 11 Physical Damage\nAdds 2 to 21 Lightning Damage",
+     "advice": "Any crossbow with increased Physical Damage. Sturdy Crossbow from level 10. Added Lightning Damage is as good as added Physical. Check the vendor after every level. One Lesser Vision Rune for Accuracy."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nIron Cuirass\nItem Level: 13\n+25 to maximum Life\n+12% to Fire Resistance",
+     "advice": "Life. Any Strength base."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: MAGIC\nSoldier Greathelm\nItem Level: 12\n+22 to maximum Life",
+     "advice": "Life."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: MAGIC\nRiveted Mitts\nItem Level: 12\nAdds 2 to 5 Physical Damage to Attacks\n6% increased Attack Speed",
+     "advice": "Added Physical damage, then attack speed."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: MAGIC\nIron Greaves\nItem Level: 12\n10% increased Movement Speed\n+9% to Lightning Resistance",
+     "advice": "Movement speed first."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\n+24 to maximum Life",
+     "advice": "Life."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: MAGIC\nJade Amulet\nItem Level: 12\nImplicits: 1\n+12 to Dexterity\n+24 to maximum Life",
+     "advice": "A Jade Amulet covers the Dexterity for your gems."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: MAGIC\nIron Ring\nItem Level: 12\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 1 to 12 Lightning damage to Attacks\n+9% to Cold Resistance",
+     "advice": "An Iron Ring with added Lightning damage. A fast attack gains most from added damage."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: MAGIC\nIron Ring\nItem Level: 12\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 1 to 12 Lightning damage to Attacks\n+9% to Fire Resistance",
+     "advice": "A second Iron Ring of the same kind."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
+     "advice": "The newest Life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
+     "advice": "The newest Mana flask your level allows. This build uses it."
+    }
+   ],
+   "gear_priorities": [
+    "A crossbow with physical damage.",
+    "Added damage on rings and gloves.",
+    "Accuracy from a rune.",
+    "Life and movement speed."
+   ],
+   "notes": [
+    "Buttons: 1. Levels 1 to 13: hold Armour Piercing Rounds, with Lightning Attunement and Heightened Accuracy I. Then Rapid Shot, up to level 31.",
+    "Page figure 211 against the pinnacle boss the page uses. Against a boss of level 15 it is 501.",
+    "What we tested at level 15 on equal rares, in Path of Building, page enemy first and level 15 boss second. Galvanic Rounds 139 and 326, Armour Piercing Rounds 108 and 360, the free Crossbow Shot 97 and 428. With a talisman: Rolling Magma 101 and 329, and the free Rend 74 and 359.",
+    "The talisman alternative: if a good one drops, hold Rolling Magma from level 6 with Efficiency I. It hits packs harder because the ball bounces, but costs 16 Mana per second.",
+    "Mana: Path of Building charges 0.1 per second and you regenerate 4. If every bolt were paid it would be about 8 per second, 25 seconds of holding.",
+    "Defence: 373 Life and a hit pool of 407. Shoot from range and keep moving. Spirit left over: 0."
+   ],
+   "config": {}
+  },
+  {
+   "id": "act2",
+   "label": "Act 2",
+   "level": 31,
+   "goal": "Take Essence of Virtue at level 22, then swap to Oil Barrage at level 31.",
+   "passives": [
+    "Curved Weapon",
+    "Feel no Pain",
+    "Battle-hardened",
+    "Backup Plan",
+    "Careful Aim",
+    "Heavy Ammunition",
+    "#59281"
+   ],
+   "ascendancy": [
+    "Essence of Virtue"
+   ],
+   "quest": [
+    "Sisters of Garukhan",
+    {
+     "node": "Clan Relics",
+     "choice": "Kabala Clan Relic"
+    }
+   ],
+   "passive_notes": "Feel no Pain, Battle-hardened and Backup Plan are cheap Armour. Careful Aim and Heavy Ammunition are projectile damage, Curved Weapon and Careful Aim Accuracy.",
+   "skills": [
+    {
+     "gem": "Oil Barrage",
+     "mode": "Base",
+     "level": 9,
+     "quality": 0,
+     "supports": [
+      "Lightning Attunement",
+      "Heavy Projectiles I",
+      "Efficiency I"
+     ],
+     "main": true,
+     "note": "Held, from level 31. Your only button. Until then keep the crossbow and Rapid Shot. Lightning Attunement adds 25% of the damage as Lightning, Heavy Projectiles I deals 10% more, Efficiency I cuts the cost."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 8,
+     "note": "Automatic. Keep it at gem level 8: level 9 asks for more Strength than you have."
+    },
+    {
+     "granted": "Virtuous Barrier",
+     "level": 1,
+     "note": "Automatic, free. From Essence of Virtue. Motes gather by themselves and add Life, Armour and regeneration; each hit you take removes one."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nTar Maw\nPrimal Talisman\nItem Level: 30\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Vision Rune\nImplicits: 1\n+16% to Block chance\n72% increased Physical Damage\nAdds 9 to 17 Physical Damage\n+100 to Accuracy Rating",
+     "advice": "A Primal Talisman from level 28; its block is a bonus. Physical damage first, then Accuracy."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nSteel Plate\nItem Level: 28\nSockets: S S\nRune: Lesser Glacial Rune\nRune: Lesser Storm Rune\n+46 to maximum Life\n32% increased Armour\n+18% to Fire Resistance",
+     "advice": "Life, Armour and a resistance. A cold and a lightning rune."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nSpired Greathelm\nItem Level: 28\nSockets: S\nRune: Lesser Desert Rune\n+45 to maximum Life\n+20% to Fire Resistance\n+20% to Lightning Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nBolstered Mitts\nItem Level: 28\nSockets: S\nRune: Lesser Glacial Rune\n+100 to Accuracy Rating\n+42 to maximum Life\n+20% to Cold Resistance",
+     "advice": "Accuracy, Life, cold resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nTrimmed Greaves\nItem Level: 28\nSockets: S\nRune: Lesser Storm Rune\n15% increased Movement Speed\n+18% to Fire Resistance\n+18% to Cold Resistance",
+     "advice": "Movement speed and two resistances."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 27\nImplicits: 1\n+150 to Armour\n+45 to maximum Life\n+17% to Cold Resistance\n+18% to Lightning Resistance",
+     "advice": "Plate Belt with Life and two resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nAzure Amulet\nItem Level: 27\nImplicits: 1\n25% increased Mana Regeneration Rate\n+42 to maximum Life\n+16 to Intelligence\n25% increased Mana Regeneration Rate",
+     "advice": "An Azure Amulet for Mana regeneration, with Life and Intelligence."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nLazuli Ring\nItem Level: 26\nImplicits: 1\n+25 to maximum Mana\n+50 to maximum Mana\n25% increased Mana Regeneration Rate\n+19% to Fire Resistance",
+     "advice": "A Lazuli Ring with Mana and Mana regeneration."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nLazuli Ring\nItem Level: 26\nImplicits: 1\n+25 to maximum Mana\n+50 to maximum Mana\n25% increased Mana Regeneration Rate\n+17% to Lightning Resistance",
+     "advice": "A second Lazuli Ring of the same kind."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
+     "advice": "The newest Life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
+     "advice": "The newest Mana flask your level allows. This build uses it."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
+     "advice": "Removes Freeze by itself."
+    }
+   ],
+   "gear_priorities": [
+    "A Primal Talisman.",
+    "Mana regeneration on the amulet and rings.",
+    "Fire, cold and lightning resistance.",
+    "Accuracy."
+   ],
+   "notes": [
+    "Buttons: 1. The first ascendancy trial opens at level 22.",
+    "Test the volley speed as soon as you have Oil Barrage. Hold it on a rare monster for 10 seconds and count volleys of three splashes. 8 or 9 is the listed pace, 2 or 3 the worst case. With fewer than 5, stay on the crossbow. There is no hurry to swap: at level 31 Rapid Shot on an equal crossbow gives 1,041 in Path of Building against 756, but it hits one enemy at a time. By level 45 Oil Barrage is ahead.",
+    "Mana: Path of Building charges 11 per second and you regenerate 33. Our worst case, with the cost paid again for every volley, is 20. You can hold the key all day, with or without a target.",
+    "Hit chance 87%. Page figure 756.",
+    "Clan Relics: Kabala Clan Relic. Hit pool 2,083, largest physical hit 1,002, no chaos resistance yet. Spirit left over: 0."
+   ],
+   "config": {
+    "customMods": "33% less Attack Damage"
+   }
+  },
+  {
+   "id": "act3",
+   "label": "Act 3",
+   "level": 45,
+   "goal": "Take Advanced Thaumaturgy and start raising the quality of Oil Barrage.",
+   "passives": [
+    "Saqawal's Talon",
+    "Saqawal's Hide",
+    "Locked On",
+    "Defiance",
+    "Prolonged Assault"
+   ],
+   "ascendancy": [
+    "Advanced Thaumaturgy"
+   ],
+   "quest": [
+    "Gemrot Skull",
+    "The Flame Core",
+    {
+     "node": "Venom Draught",
+     "choice": "Venom Draught of Clarity"
+    }
+   ],
+   "passive_notes": "Saqawal's Talon, Saqawal's Hide and Defiance are Armour with two small resistances. Locked On and Prolonged Assault are damage, most of it on rares and bosses.",
+   "skills": [
+    {
+     "gem": "Oil Barrage",
+     "mode": "Base",
+     "level": 11,
+     "quality": 5,
+     "supports": [
+      "Lightning Attunement",
+      "Heavy Projectiles II",
+      "Efficiency I"
+     ],
+     "main": true,
+     "note": "Held. Heavy Projectiles II replaces I (15% more). With Advanced Thaumaturgy every point of quality adds Lightning damage: put your Gemcutter's Prisms here."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 11,
+     "note": "Automatic."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 11,
+     "note": "Automatic, from level 26 with the 30 Spirit of Gemrot Skull. Heals you about every 9 seconds and removes curses and elemental ailments."
+    },
+    {
+     "granted": "Virtuous Barrier",
+     "level": 1,
+     "note": "Automatic, free. From Essence of Virtue. Motes gather by themselves and add Life, Armour and regeneration; each hit you take removes one."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nTar Maw\nVicious Talisman\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Vision Rune\n96% increased Physical Damage\nAdds 13 to 23 Physical Damage\nLeeches 6.4% of Physical Damage as Mana",
+     "advice": "A Vicious Talisman (level 40) with physical damage and Mana leech. The leech lets you give up the Mana rings."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nVaal Cuirass\nItem Level: 42\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+90 to maximum Life\n50% increased Armour\n+23% to Fire Resistance",
+     "advice": "Vaal Cuirass with Life and Armour. Use Armourer's Scraps."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nWarrior Greathelm\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+88 to maximum Life\n48% increased Armour\n+23% to Lightning Resistance",
+     "advice": "Life, increased Armour, lightning resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nMoulded Mitts\nItem Level: 42\nSockets: S\nRune: Body Rune\n+145 to Accuracy Rating\n+82 to maximum Life\n48% increased Armour",
+     "advice": "Accuracy, Life and increased Armour. A Body Rune."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nStone Greaves\nItem Level: 42\nSockets: S\nRune: Body Rune\n20% increased Movement Speed\n+23% to Fire Resistance\n+22% to Cold Resistance",
+     "advice": "20% movement speed and two resistances. A Body Rune."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 42\nImplicits: 1\n+160 to Armour\n+88 to maximum Life\n+125 to Armour\n+23% to Lightning Resistance",
+     "advice": "Plate Belt with Life, added Armour and lightning resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nAzure Amulet\nItem Level: 45\nImplicits: 1\n25% increased Mana Regeneration Rate\n+85 to maximum Life\n+24 to Intelligence\n25% increased Mana Regeneration Rate",
+     "advice": "Keep an Azure Amulet, with Life and Intelligence."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n+82 to maximum Life\n+10% to Chaos Resistance\n+22% to Cold Resistance",
+     "advice": "Ruby Ring with Life, cold and the first chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+82 to maximum Life\n+22% to Cold Resistance\n+10% to Chaos Resistance",
+     "advice": "Topaz Ring with Life, cold and chaos resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 40",
+     "advice": "The newest Life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 40",
+     "advice": "The newest Mana flask your level allows. This build uses it."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+     "advice": "Removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+     "advice": "Helps when you are Stunned."
+    }
+   ],
+   "gear_priorities": [
+    "Talisman with physical damage and Mana leech.",
+    "75% fire, cold and lightning resistance.",
+    "Life.",
+    "Quality on Oil Barrage."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "Mana: 14 per second in Path of Building against 23 regenerated and 3 leeched on a boss. Our worst case is 26 per second: about even on a boss, and nearly two minutes of holding with nothing to hit.",
+    "Venom Draught: take Clarity, 25% increased Mana regeneration.",
+    "Hit chance 97%. Page figure 2,754.",
+    "1,659 Life, 5,089 Armour, hit pool 4,004, largest physical hit 2,067, chaos resistance 20%. Spirit left over: 0."
+   ],
+   "config": {
+    "customMods": "33% less Attack Damage"
+   }
+  },
+  {
+   "id": "act4",
+   "label": "Act 4",
+   "level": 53,
+   "goal": "Fourth socket and Rapid Attacks II.",
+   "passives": [
+    "Leather Bound Gauntlets",
+    "#45037"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Eye of Hinekora",
+    {
+     "node": "Tattoo of Ngamahu",
+     "choice": "Fire Tattoo of Ngamahu"
+    },
+    {
+     "node": "Tattoo of Tawhoa",
+     "choice": "Lightning Tattoo of Tawhoa"
+    },
+    {
+     "node": "Tattoo of Tasalio",
+     "choice": "Cold Tattoo of Tasalio"
+    },
+    "Goddess of Justice",
+    {
+     "node": "Karui Lesson",
+     "choice": "Rakiata's Lesson"
+    }
+   ],
+   "passive_notes": "Leather Bound Gauntlets turns the Armour of your gloves into Evasion. The points on the way are Armour and Evasion.",
+   "skills": [
+    {
+     "gem": "Oil Barrage",
+     "mode": "Base",
+     "level": 13,
+     "quality": 10,
+     "supports": [
+      "Lightning Attunement",
+      "Heavy Projectiles II",
+      "Rapid Attacks II",
+      "Efficiency II"
+     ],
+     "main": true,
+     "note": "Held. Fourth socket at level 52: Rapid Attacks II, 20% increased attack speed. Efficiency II replaces I and cuts the cost by 40%."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 13,
+     "note": "Automatic."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 13,
+     "note": "Automatic."
+    },
+    {
+     "granted": "Virtuous Barrier",
+     "level": 1,
+     "note": "Automatic, free. From Essence of Virtue. Motes gather by themselves and add Life, Armour and regeneration; each hit you take removes one."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nTar Maw\nLumbering Talisman\nItem Level: 52\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\nLeeches 6.6% of Physical Damage as Mana",
+     "advice": "A Lumbering Talisman (level 52) with physical damage and Mana leech. Two Iron Runes."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nChieftain Cuirass\nItem Level: 52\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+112 to maximum Life\n62% increased Armour\n+28% to Fire Resistance",
+     "advice": "Chieftain Cuirass with Life, Armour and fire resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nCommander Greathelm\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+110 to maximum Life\n62% increased Armour\n+28% to Lightning Resistance",
+     "advice": "Life, increased Armour, lightning resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nPlated Mitts\nItem Level: 50\nSockets: S\nRune: Body Rune\n62% increased Armour\n+108 to maximum Life\n+28% to Fire Resistance",
+     "advice": "Life, increased Armour, fire resistance. A Body Rune."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nPlated Greaves\nItem Level: 50\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+108 to maximum Life\n+28% to Cold Resistance",
+     "advice": "25% movement speed, Life, cold resistance. A Body Rune."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 50\nImplicits: 1\n+160 to Armour\n+110 to maximum Life\n+165 to Armour\n+28% to Lightning Resistance",
+     "advice": "Plate Belt with Life, added Armour and lightning resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nAzure Amulet\nItem Level: 50\nImplicits: 1\n25% increased Mana Regeneration Rate\n+108 to maximum Life\n+13% to Chaos Resistance\n+24 to Intelligence",
+     "advice": "Azure Amulet with Life, Intelligence and chaos resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+108 to maximum Life\n+13% to Chaos Resistance\n+28% to Cold Resistance",
+     "advice": "Ruby Ring with Life, cold and chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+108 to maximum Life\n+20% to Cold Resistance\n+13% to Chaos Resistance",
+     "advice": "Topaz Ring with Life, cold and chaos resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
+     "advice": "The newest Life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
+     "advice": "The newest Mana flask your level allows. This build uses it."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
+     "advice": "Removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
+     "advice": "Helps when you are Stunned."
+    }
+   ],
+   "gear_priorities": [
+    "Lumbering Talisman.",
+    "Life on every piece.",
+    "Resistances at 75%, then chaos resistance.",
+    "Quality on Oil Barrage."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "Mana: 14 per second in Path of Building against 25 regenerated and 6 leeched on a boss. Our worst case is 29: covered on a boss, and more than a minute and a half with nothing to hit.",
+    "Tattoos: the three resistances. Goddess of Justice: either flask bonus. Karui Lesson: Rakiata's Lesson, which makes 15% of your Armour work against elemental damage.",
+    "Hit chance 89%. Page figure 5,680.",
+    "2,139 Life, 7,639 Armour, hit pool 6,547, largest physical hit 2,736, chaos resistance 39%. Spirit left over: 0."
+   ],
+   "config": {
+    "customMods": "33% less Attack Damage"
+   }
+  },
+  {
+   "id": "act5",
+   "label": "Act 5",
+   "level": 60,
+   "goal": "Add Eternal Rage at level 58 and find Spirit for it.",
+   "passives": [
+    "Insulated Treads",
+    "Strong Chin",
+    "#11786"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gemcrust Skull",
+    "Mysterious Vial"
+   ],
+   "passive_notes": "Insulated Treads and Strong Chin are Armour and Evasion plus protection from ailments and Stun.",
+   "skills": [
+    {
+     "gem": "Oil Barrage",
+     "mode": "Base",
+     "level": 14,
+     "quality": 15,
+     "supports": [
+      "Lightning Attunement",
+      "Heavy Projectiles II",
+      "Rapid Attacks II",
+      "Efficiency II"
+     ],
+     "main": true,
+     "note": "Held. The same four supports."
+    },
+    {
+     "gem": "Eternal Rage",
+     "level": 14,
+     "note": "Automatic, from level 58, 100 Spirit. Fills your Rage without a hit; each point is 1% more attack damage. No supports: those that fit cost Spirit you do not have."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 14,
+     "supports": [
+      "Magnified Area I"
+     ],
+     "note": "Automatic. Magnified Area I makes the explosion wider."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 14,
+     "note": "Automatic."
+    },
+    {
+     "granted": "Virtuous Barrier",
+     "level": 1,
+     "note": "Automatic, free. From Essence of Virtue. Motes gather by themselves and add Life, Armour and regeneration; each hit you take removes one."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nTar Maw\nFury Talisman\nItem Level: 60\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\n+8 to Maximum Rage\n140% increased Physical Damage\nAdds 24 to 42 Physical Damage\nLeeches 7.4% of Physical Damage as Mana",
+     "advice": "A Fury Talisman (level 59): 7 to 10 Maximum Rage on the base. Physical damage and Mana leech."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nHeavy Plate\nItem Level: 59\nQuality: 20\nSockets: S S\nRune: Body Rune\nRune: Storm Rune\n+130 to maximum Life\n+48 to Spirit\n+29% to Fire Resistance",
+     "advice": "Heavy Plate with Life and Spirit. The Spirit pays for Eternal Rage beside the other two buffs."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nSentinel Greathelm\nItem Level: 58\nSockets: S\nRune: Body Rune\n+130 to maximum Life\n74% increased Armour\n+29% to Cold Resistance",
+     "advice": "Life, increased Armour, cold resistance. A Body Rune."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nTitan Mitts\nItem Level: 58\nSockets: S\nRune: Storm Rune\n+130 to maximum Life\n74% increased Armour\n+29% to Fire Resistance",
+     "advice": "Life, increased Armour, fire resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nMonument Greaves\nItem Level: 58\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+29% to Fire Resistance\n+29% to Cold Resistance",
+     "advice": "25% movement speed and two resistances."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 58\nImplicits: 1\n+160 to Armour\n+130 to maximum Life\n+205 to Armour\n+29% to Lightning Resistance",
+     "advice": "Plate Belt with Life, added Armour and lightning resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+128 to maximum Life\n+17% to Chaos Resistance\n+26 to Intelligence",
+     "advice": "A Solar Amulet for 12 Spirit, with Life, Intelligence and chaos resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+128 to maximum Life\n+17% to Chaos Resistance\n+29% to Cold Resistance",
+     "advice": "Ruby Ring with Life, chaos and cold resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+128 to maximum Life\n+20% to Cold Resistance\n+17% to Chaos Resistance",
+     "advice": "Life, cold and chaos resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
+     "advice": "The newest Life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
+     "advice": "The newest Mana flask your level allows. This build uses it."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
+     "advice": "Removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
+     "advice": "Helps when you are Stunned."
+    }
+   ],
+   "gear_priorities": [
+    "160 Spirit in total: 100 from quests, the rest from body armour and amulet.",
+    "Fury Talisman.",
+    "Life and 75% resistances.",
+    "Chaos resistance."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "Short on Spirit? Drop Herald of Ash first, then Time of Need. Never Eternal Rage.",
+    "Mana: 15 per second in Path of Building against 24 regenerated and 14 leeched on a boss. Our worst case is 33: covered on a boss, and about 45 seconds with nothing to hit.",
+    "Hit chance 91%. Page figure 12,282, with 38 Rage. It takes about 11 seconds to fill.",
+    "2,512 Life, 9,182 Armour, hit pool 8,835, largest physical hit 3,226, chaos resistance 51%. Spirit left over: 3."
+   ],
+   "config": {
+    "customMods": "33% less Attack Damage",
+    "multiplierRage": 100
+   }
+  },
+  {
+   "id": "act6",
+   "label": "Act 6 and first maps",
+   "level": 65,
+   "goal": "Take Gem Studded, cap resistances and enter maps.",
+   "passives": [
+    "Tempered Defences",
+    "Heavy Armour"
+   ],
+   "ascendancy": [
+    "Gem Studded"
+   ],
+   "quest": [],
+   "passive_notes": "Tempered Defences makes Armour work against the elements. Heavy Armour turns the Strength requirements of helmet, gloves and boots into Armour.",
+   "skills": [
+    {
+     "gem": "Oil Barrage",
+     "mode": "Base",
+     "level": 15,
+     "quality": 20,
+     "supports": [
+      "Lightning Attunement",
+      "Heavy Projectiles II",
+      "Rapid Attacks II",
+      "Elemental Penetration"
+     ],
+     "main": true,
+     "note": "Held. Elemental Penetration replaces Efficiency II: Gem Studded now gives 30% less cost, as long as you have as many blue supports as green."
+    },
+    {
+     "gem": "Eternal Rage",
+     "level": 15,
+     "note": "Automatic. Its sockets stay empty: supports that fit cost Spirit."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 15,
+     "supports": [
+      "Magnified Area II",
+      "Wildfire"
+     ],
+     "note": "Automatic. Magnified Area II and Wildfire spread the fire. Both are blue and make three with Elemental Penetration."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 15,
+     "note": "Automatic."
+    },
+    {
+     "granted": "Virtuous Barrier",
+     "level": 1,
+     "note": "Automatic, free. From Essence of Virtue. Motes gather by themselves and add Life, Armour and regeneration; each hit you take removes one."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nTar Maw\nCruel Talisman\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n142% increased Physical Damage\nAdds 26 to 45 Physical Damage\nLeeches 8.2% of Physical Damage as Mana",
+     "advice": "A Cruel Talisman (level 63) with physical damage and Mana leech."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nStone Cuirass\nItem Level: 64\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+148 to maximum Life\n+52 to Spirit\n+33% to Fire Resistance",
+     "advice": "Stone Cuirass with Life, Spirit and fire resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nGuardian Greathelm\nItem Level: 63\nSockets: S\nRune: Glacial Rune\n+145 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+     "advice": "Life, cold and lightning resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nDestroyer Mitts\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+148 to maximum Life\n86% increased Armour\n+32% to Cold Resistance",
+     "advice": "Life, increased Armour, cold resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nTotemic Greaves\nItem Level: 63\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+33% to Fire Resistance\n+32% to Cold Resistance",
+     "advice": "25% movement speed, fire and cold resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 63\nImplicits: 1\n+160 to Armour\n+148 to maximum Life\n+206 to Armour\n+32% to Fire Resistance",
+     "advice": "Plate Belt with Life, added Armour and fire resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nSolar Amulet\nItem Level: 63\nImplicits: 1\n+12 to Spirit\n+120 to maximum Life\n+18% to Chaos Resistance\n+26 to Intelligence",
+     "advice": "Solar Amulet with Life, Intelligence and chaos resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+122 to maximum Life\n+18% to Chaos Resistance\n+30% to Lightning Resistance",
+     "advice": "Ruby Ring with Life, lightning and chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+122 to maximum Life\n+20% to Cold Resistance\n+18% to Chaos Resistance",
+     "advice": "Topaz Ring with Life, cold and chaos resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
+     "advice": "The newest Life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
+     "advice": "The newest Mana flask your level allows. This build uses it."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+     "advice": "Removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+     "advice": "Helps when you are Stunned."
+    }
+   ],
+   "gear_priorities": [
+    "75% fire, cold and lightning resistance after the last penalty.",
+    "Spirit on the body armour.",
+    "Life on every piece.",
+    "Cruel Talisman.",
+    "20% quality on Oil Barrage."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "Defence: 2,535 Life, 11,981 Armour, 54% chaos resistance, hit pool 10,873. The largest physical hit you survive is 3,422. With no motes from Virtuous Barrier the hit pool is about 9,110 and the physical hit 3,009. No block and no Energy Shield.",
+    "Mana: 23 per second in Path of Building against 26 regenerated and 19 leeched on a boss. Our worst case is 49: a slow drain on a boss, and about 19 seconds with nothing to hit. Go back to Efficiency II if you run dry.",
+    "Hit chance 92%. Page figure 17,623, with 30 Rage. It takes about 8 seconds to fill.",
+    "Spirit left over: 7."
+   ],
+   "config": {
+    "customMods": "33% less Attack Damage",
+    "multiplierRage": 100
+   }
+  },
+  {
+   "id": "maps-early",
+   "label": "Maps, tiers 1–10",
+   "level": 78,
+   "goal": "Finish the ascendancy with Integrated Efficiency and climb to Tier 10.",
+   "passives": [
+    "Giantslayer",
+    "Shockproof",
+    "#61976"
+   ],
+   "ascendancy": [
+    "Integrated Efficiency"
+   ],
+   "quest": [],
+   "passive_notes": "Giantslayer is 30% increased damage on rares and bosses. Shockproof makes more Armour work against lightning.",
+   "skills": [
+    {
+     "gem": "Oil Barrage",
+     "mode": "Base",
+     "level": 18,
+     "quality": 20,
+     "supports": [
+      "Lightning Attunement",
+      "Heavy Projectiles II",
+      "Rapid Attacks II",
+      "Heft"
+     ],
+     "main": true,
+     "note": "Held. Heft (30% more maximum physical damage) replaces Elemental Penetration. With Integrated Efficiency each green support adds 6% speed and each red one 20% damage."
+    },
+    {
+     "gem": "Eternal Rage",
+     "level": 18,
+     "note": "Automatic. Sockets stay empty: supports that fit cost Spirit."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 18,
+     "supports": [
+      "Magnified Area II",
+      "Wildfire",
+      "Searing Flame II"
+     ],
+     "note": "Automatic. Searing Flame II makes the fire stronger. Keep Magnified Area II and Wildfire: with Clarity I they hold the 30% cost discount."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 17,
+     "supports": [
+      "Clarity I"
+     ],
+     "note": "Automatic. Clarity I: 30% increased Mana regeneration for 10 Spirit."
+    },
+    {
+     "granted": "Virtuous Barrier",
+     "level": 1,
+     "note": "Automatic, free. From Essence of Virtue. Motes gather by themselves and add Life, Armour and regeneration; each hit you take removes one."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nTar Maw\nJade Talisman\nItem Level: 78\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n145% increased Physical Damage\nAdds 30 to 55 Physical Damage\nLeeches 8.4% of Physical Damage as Mana\n+14 to Maximum Rage",
+     "advice": "A Jade Talisman (level 78). Physical damage, Mana leech, then Maximum Rage. Whetstones to 20%."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nAbyssal Cuirass\nItem Level: 76\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+165 to maximum Life\n+55 to Spirit\n+33% to Fire Resistance\n+40% of Armour also applies to Elemental Damage",
+     "advice": "Abyssal Cuirass with Life, Spirit, and Armour that applies to elemental damage."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 76\nSockets: S\nRune: Glacial Rune\n+150 to maximum Life\n80% increased Armour\n+34% to Cold Resistance\n+34% to Lightning Resistance",
+     "advice": "Life, Armour and two resistances."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 76\nSockets: S\nRune: Desert Rune\n+145 to maximum Life\n80% increased Armour\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+     "advice": "Life, Armour and two resistances."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 76\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+120 to maximum Life\n+33% to Fire Resistance\n+18% to Chaos Resistance",
+     "advice": "30% movement speed, Life, chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 76\nImplicits: 1\n+160 to Armour\n+145 to maximum Life\n+240 to Armour\n+33% to Fire Resistance\n+18% to Chaos Resistance",
+     "advice": "Plate Belt with Life, Armour and chaos resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+12 to Spirit\n+125 to maximum Life\n6% increased maximum Life\n+18% to Chaos Resistance\n+27 to Intelligence",
+     "advice": "Solar Amulet with Life, increased maximum Life, Intelligence and chaos resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 76\nImplicits: 1\n+25% to Cold Resistance\n+110 to maximum Life\n+18% to Chaos Resistance\n+28% to Fire Resistance",
+     "advice": "Sapphire Ring with Life and chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+25% to Lightning Resistance\n+110 to maximum Life\n+18% to Chaos Resistance\nAdds 10 to 18 Physical Damage to Attacks",
+     "advice": "Topaz Ring with Life, chaos resistance and added physical damage."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 75",
+     "advice": "The newest Life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 75",
+     "advice": "The newest Mana flask your level allows. This build uses it."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+     "advice": "Removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+     "advice": "Helps when you are Stunned."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
+     "advice": "Chaos resistance against a big chaos hit."
+    }
+   ],
+   "gear_priorities": [
+    "Jade Talisman with physical damage.",
+    "Life and increased Armour.",
+    "Chaos resistance to 75%.",
+    "Maximum Rage on the talisman."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "Defence: 3,062 Life, 16,638 Armour, 75% chaos resistance, hit pool 19,939. Largest physical hit 4,258. With no motes: about 17,015 and 3,757.",
+    "Mana: 29 per second in Path of Building against 36 regenerated and 62 leeched on a boss. Our worst case is 72: covered on a boss, and about 14 seconds with nothing to hit.",
+    "Hit chance 95%. Page figure 50,591, with 44 Rage. It takes about 10 seconds to fill.",
+    "Spirit left over: 0."
+   ],
+   "config": {
+    "customMods": "33% less Attack Damage",
+    "multiplierRage": 100
+   }
+  },
+  {
+   "id": "maps-late",
+   "label": "Maps, tier 15",
+   "level": 90,
+   "goal": "Fifth socket, better rares and Tier 15.",
+   "passives": [
+    "Catalysis",
+    "Relentless",
+    "Sturdy Metal"
+   ],
+   "ascendancy": [],
+   "quest": [],
+   "passive_notes": "Catalysis turns 5% of physical hits into an element and adds damage. Relentless regenerates Life. Sturdy Metal gives 80% increased Armour from the body armour.",
+   "skills": [
+    {
+     "gem": "Oil Barrage",
+     "mode": "Base",
+     "level": 20,
+     "quality": 20,
+     "supports": [
+      "Lightning Attunement",
+      "Heavy Projectiles II",
+      "Rapid Attacks II",
+      "Heft",
+      "Elemental Penetration"
+     ],
+     "main": true,
+     "note": "Held. Fifth socket: Elemental Penetration comes back beside Heft."
+    },
+    {
+     "gem": "Eternal Rage",
+     "level": 20,
+     "note": "Automatic. Sockets stay empty: supports that fit cost Spirit."
+    },
+    {
+     "gem": "Herald of Ash",
+     "level": 20,
+     "supports": [
+      "Magnified Area II",
+      "Searing Flame II"
+     ],
+     "note": "Automatic. Two supports keep the colours at three each."
+    },
+    {
+     "gem": "Time of Need",
+     "level": 20,
+     "supports": [
+      "Vitality II",
+      "Clarity I"
+     ],
+     "note": "Automatic. Vitality II regenerates 2% of Life per second for 40 Spirit. Clarity I stays."
+    },
+    {
+     "granted": "Virtuous Barrier",
+     "level": 1,
+     "note": "Automatic, free. From Essence of Virtue. Motes gather by themselves and add Life, Armour and regeneration; each hit you take removes one."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nTar Maw\nJade Talisman\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n150% increased Physical Damage\nAdds 38 to 66 Physical Damage\n23% increased Attack Speed\nLeeches 8.4% of Physical Damage as Mana\n+14 to Maximum Rage",
+     "advice": "Jade Talisman with two physical modifiers, attack speed, Mana leech and Maximum Rage. The one item to spend currency on."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nEmber Shell\nAbyssal Cuirass\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+185 to maximum Life\n+58 to Spirit\n95% increased Armour\n+35% to Fire Resistance\n+40% of Armour also applies to Elemental Damage",
+     "advice": "Abyssal Cuirass with Life, Spirit, Armour and Armour that applies to elemental damage."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 82\nSockets: S\nRune: Glacial Rune\n+162 to maximum Life\n88% increased Armour\n+36% to Cold Resistance\n+35% to Lightning Resistance",
+     "advice": "Life, Armour, cold and lightning resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 82\nSockets: S\nRune: Desert Rune\n+135 to maximum Life\n88% increased Armour\n+33% to Cold Resistance\n+35% to Lightning Resistance",
+     "advice": "Life, Armour, cold and lightning resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 82\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+148 to maximum Life\n+33% to Fire Resistance\n+18% to Chaos Resistance",
+     "advice": "30% movement speed, Life, fire and chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 82\nImplicits: 1\n+160 to Armour\n+150 to maximum Life\n+265 to Armour\n+33% to Fire Resistance\n+21% to Chaos Resistance",
+     "advice": "Plate Belt with Life, Armour, fire and chaos resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nDoom Chain\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+12 to Spirit\n+135 to maximum Life\n+48 to Spirit\n+18% to Chaos Resistance\n+32 to Intelligence",
+     "advice": "Solar Amulet with Life, Spirit, Intelligence and chaos resistance. The Spirit pays for Vitality II."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+25% to Cold Resistance\n+118 to maximum Life\n+28% to Fire Resistance\n+21% to Chaos Resistance",
+     "advice": "Sapphire Ring with Life, fire and chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+25% to Lightning Resistance\n+118 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n+21% to Chaos Resistance\n+28% to Cold Resistance",
+     "advice": "Topaz Ring with Life, added physical damage, chaos and cold resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
+     "advice": "The newest Life flask your level allows."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
+     "advice": "The newest Mana flask your level allows. This build uses it."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
+     "advice": "Removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
+     "advice": "Helps when you are Stunned."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 70",
+     "advice": "Chaos resistance against a big chaos hit."
+    }
+   ],
+   "gear_priorities": [
+    "Physical damage and attack speed on the talisman.",
+    "Spirit on body armour and amulet.",
+    "Life and increased Armour.",
+    "75% in all four resistances."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "Defence: 3,295 Life, 23,101 Armour, 75% in all four resistances, hit pool 27,761. Largest physical hit 5,109, about 13,500 fire or cold, 14,488 lightning and 13,180 chaos. With no motes: about 22,461 and 4,500.",
+    "Mana: 41 per second in Path of Building against 41 regenerated and 80 leeched on a boss. Our worst case is 125: about even on a boss, and about 7 seconds with nothing to hit. So let go of the key between packs, or swap Heft for Efficiency II: 64 per second and about 25 seconds, for 79,910 damage.",
+    "Hit chance 98%. Page figure 89,266, with 44 Rage.",
+    "Support colours are three green, three blue and three red. If you change one, change it for the same colour.",
+    "Spirit left over: 11."
+   ],
+   "config": {
+    "customMods": "33% less Attack Damage",
+    "multiplierRage": 100
+   }
+  }
+ ]
+}
