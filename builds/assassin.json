@@ -1,0 +1,1503 @@
+{
+  "slug": "assassin",
+  "name": "Shade Chorus",
+  "class": "Shadow",
+  "ascendancy": "Assassin",
+  "default_attribute": "Strength",
+  "tagline": "Hold one dagger skill. Every Final Strike sends all your Shades dashing through the enemy, and gear and tree raise them from three to seven.",
+  "buttons": {
+    "maps": "1",
+    "bosses": "1",
+    "maps_detail": "Hold Shadow Assault and walk to the next pack. The Shades, Into the Shadows, Wind Dancer, Ghost Dance and Time of Need work by themselves. Until about level 28 the held key is Dagger Stab, the free attack every dagger comes with. The count is 1 at every stage.",
+    "bosses_detail": "The same held key. You still walk, dodge and use flasks. Release the key when the boss is out of reach: attacks that hit nothing cost Mana and leech none."
+  },
+  "summary": [
+    "Shade Chorus is a dual-dagger Assassin with one held key. Shadow Assault strikes three times; the third blow, the Final Strike, creates a Shade that dashes through enemies. Every other Shade you have teleports to the target and repeats the dash. So the build stacks Shades: 3 by default, 5 in Act 2, 7 in maps.",
+    "The page figure is 11,219 damage per second at level 90 against a pinnacle boss. It covers your own dagger strikes only, because Path of Building cannot count Shades. It gives one Shade's dash 9,168 damage. With seven Shades we estimate about 100,000 per second in total, with three about 49,000, and with one about 24,000 (hand estimates, worked out below).",
+    "Defence at level 90 is 3,064 Life, 2,306 Energy Shield, 6,025 Evasion and 68% chaos resistance: an effective hit pool of 20,267. The largest physical hit you survive is 5,370."
+  ],
+  "how_it_works": [
+    {
+      "title": "Shades are the damage",
+      "text": "Shadow Assault hits for 57% to 125% of attack damage per strike. Each Shade Dash hits for 128% to 281%, with both daggers separately. The gem text says every other Shade repeats the dash on each Final Strike, and damage by Shades counts as dealt by you. Seven Shades mean seven dashes. Our estimate at level 90: 9,168 per dash x 7 Shades x 1.38 Final Strikes per second = about 88,600, plus 11,219 from your own strikes = about 99,800. The dash and the strikes are Path of Building's figures; the count of dashes is ours."
+    },
+    {
+      "title": "How to reach seven",
+      "text": "The base limit is 3 and a Shade lasts 6 seconds. Dissimulation and Deceptive Coin on the tree add one each. The dagger suffix '+1 to Shade Limit' (item level 55) adds one per dagger. Each Final Strike makes one Shade, and at level 90 you make about 1.4 per second, enough for eight in 6 seconds, so the limit is what counts."
+    },
+    {
+      "title": "Crescendo doubles the Final Strikes",
+      "text": "With Crescendo the Final Strike is performed twice in succession: two in every four attacks instead of one in three. Crescendo II also makes the other strikes 25% faster."
+    },
+    {
+      "title": "Where 1.38 comes from",
+      "text": "Path of Building shows 3.01 attacks per second. That is single strikes, not whole three-strike uses: the gem page calls each blow an Attack. It also includes Crescendo II's 25% speed, which the Final Strike does not get; without it the figure is 2.55. A round is two strikes at 3.01 and two Final Strikes at 2.55 per second: 1.45 seconds, so 1.38 Final Strikes per second."
+    },
+    {
+      "title": "Mana",
+      "text": "Shadow Assault costs 38 Mana per attack at level 90, 114 per second. You regenerate 66 and the strikes leech about 63 on a boss, so it pays for itself. Efficiency II (40% less cost) makes this work. With nothing to hit you lose about 48 per second and the pool of 543 lasts about 11 seconds. Cost and return for each stage are in the stage notes."
+    },
+    {
+      "title": "Reaper's Touch",
+      "text": "15% more damage against rares and uniques, always on: it is in the page figure, which would be 9,248 without this node and the ones leading from it. Each rare or unique you kill also grants Reaper's Touch equal to its Power (5 for an ordinary rare, 20 for a unique). Each charge makes one hit on a normal or magic monster kill it. All charges go after 15 seconds without gaining any."
+    },
+    {
+      "title": "Soul Collector: the killstreak",
+      "text": "Each kill adds the monster's Power (normal 1, magic 2, rare 5, unique 20). Milestones: at 25, 15% more Evasion and Energy Shield; at 150, 30% increased damage; at 250, 8% increased skill speed; at 450, 10% movement speed. A milestone stays for the whole area. After 8 seconds without a kill the count only falls back to the last milestone. No printed number includes any of it."
+    },
+    {
+      "title": "Into the Shadows",
+      "text": "Triggers when you are Hit, at most every 8 seconds. You enter Stealth, a Shade appears, enemies within 10 metres have dulled senses for 4 seconds. It deals no damage itself. You are still holding the key, so your next attack leaves Stealth as an Ambush: Shadow Assault dashes to the target and goes straight to the Final Strike. Elusive Shade deflects all Hits while you are in Stealth, which for you is only a moment."
+    },
+    {
+      "title": "Prospero's Coins",
+      "text": "Prospero's Blade lets you wear two Coins; unique bosses drop them. A Coin has one prefix and one suffix, and the suffix is a reduced version of another ascendancy's notable, never the whole of it. Path of Building reads most of them. We list one Coin with only 5% increased maximum Life. Without it the hit pool at level 90 is about 19,700."
+    },
+    {
+      "title": "Why not zero buttons",
+      "text": "Nothing the Assassin has kills by itself. An ordinary Tier 15 monster has 24,852 Life. Into the Shadows deals nothing; with Volatile Shades its Shade explodes for 2,644, only if it is killed, once per 8 seconds. Wind Dancer's Gale Force hits back for 285, about 710 with three stages lost. A Ravenous Swarm insect does 154 per second and its poison is not yours, so it spreads nothing. Coins borrow no automatic engine: the nearest is a 12% chance for Cursed enemies to explode, and something must kill them first. Each monster would take many seconds, and nothing starts a chain."
+    }
+  ],
+  "strengths": [
+    "One held key from level 1 to Tier 15 and on bosses.",
+    "Damage reaches the whole pack: every dash goes through enemies.",
+    "No unique item. The key modifier, +1 to Shade Limit, is an ordinary dagger suffix.",
+    "At level 65: hit pool of 10,575, 39% chaos resistance, 75% fire, cold and lightning resistance.",
+    "Enemies cannot tell Shades from you, so they spend many attacks on them.",
+    "The fallback is strong: Dagger Stab, free of Mana, shows 42,339 per second at level 90 in Path of Building."
+  ],
+  "weaknesses": [
+    "Most of the damage is an estimate. Path of Building counts neither the Shade limit nor how many Shades dash.",
+    "Shades can die (1,533 Life at gem level 20, before the tree's 25%). When a boss slam clears them you fall back to one to three dashes for a few seconds.",
+    "Melee range. You stand next to what you kill.",
+    "No Armour and no block. Evasion does nothing for the one hit that lands; the largest physical hit you survive is 3,605 at level 65, 4,951 at 78 and 5,370 at 90.",
+    "The killstreak does nothing on a pinnacle boss.",
+    "With nothing to hit, holding the key at level 90 empties your Mana in about 11 seconds. Let go between packs.",
+    "Two daggers with +1 to Shade Limit are hard to get self-found. With one, the estimate at level 90 is about 87,000; with none, about 74,000.",
+    "Thin before Act 5: hit pool of 2,334 at level 31 and 4,146 at level 45, with no chaos resistance until Act 3."
+  ],
+  "originality": "Shadow daggers are not new: Blade of Night and Viper Strike are the common dagger skills in the ladder notes we have, and Whirling Blades and Eviscerate have published guides on other ascendancies. We found no guide or ladder entry for Shadow Assault with a raised Shade limit, but the ladder site could not be read for the Assassin, so somebody may be playing it.",
+  "evidence": "The Assassin is 5.8% of the self-found ladder in our research notes. The Shade text, the dash and the limits are from poe2db and Path of Building's 1.0 data. Nobody has tested this build, and we have no ladder evidence for Shadow Assault as a main skill.",
+  "verify_in_game": [
+    {
+      "claim": "On each Final Strike, every Shade you have repeats the dash at full damage. The gem says so; the data carries a flag that removes the usual penalty for copies.",
+      "status": "inferred",
+      "if_false": "Hold Dagger Stab instead, with the supports listed under it. It costs no Mana and shows 42,339 at level 90. Nothing else changes."
+    },
+    {
+      "claim": "Crescendo's second Final Strike also creates a Shade and sets off all the dashes.",
+      "status": "inferred",
+      "if_false": "You make one Final Strike per three attacks: about 72,000 in total at level 90 with seven Shades instead of 100,000. Try Rapid Attacks II in Crescendo II's place."
+    },
+    {
+      "claim": "Path of Building's 3.01 attacks per second counts single strikes. The gem page speaks of a first and a third Attack, and the Mana cost is per attack.",
+      "status": "inferred",
+      "if_false": "The other reading, 3.01 whole three-strike uses, would mean more Final Strikes, not fewer. Our total uses the slower one."
+    },
+    {
+      "claim": "'+1 to Shade Limit' on two daggers adds up to two.",
+      "status": "inferred",
+      "if_false": "You have six Shades, about 87,000 instead of 100,000 by the same estimate. Put attack speed or critical hit chance on the second dagger."
+    },
+    {
+      "claim": "Shades live long enough beside a boss to stay at seven.",
+      "status": "unverified",
+      "if_false": "Three Shades still give about 49,000. In a fight with constant area damage, swap to Dagger Stab."
+    },
+    {
+      "claim": "Shade Dash leeches Mana to you. The page counts leech from your own strikes only and we count none from dashes.",
+      "status": "unverified",
+      "if_false": "Nothing to change: the Mana figures already leave it out."
+    },
+    {
+      "claim": "Into the Shadows does not interrupt a held attack, and the next attack is an Ambush.",
+      "status": "inferred",
+      "if_false": "Press again after the trigger, or leave the skill switched off in the Skills Panel. No printed number depends on it."
+    },
+    {
+      "claim": "Supports in Into the Shadows work: Resilient Shades II, Deatheater and Cooldown Recovery II match its tags.",
+      "status": "inferred",
+      "if_false": "They cost no Spirit. Leave the sockets as they are."
+    },
+    {
+      "claim": "The quest Prospero's Offer gives a Coin. poe2db lists three item level 22 Coins as its reward; we do not know their modifiers.",
+      "status": "unverified",
+      "if_false": "Play without a Coin until a boss drops one: hit pool about 16,800 at level 78 and about 19,700 at level 90."
+    },
+    {
+      "claim": "Dagger Stab takes support gems and gains levels with you, like other default attacks.",
+      "status": "inferred",
+      "if_false": "In Act 1 use the attack without supports; Shadow Assault opens at level 14 and costs 7 Mana per attack."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "A dagger with '+1 to Shade Limit' and high physical damage",
+      "why": "It is the one modifier the build is named for, and it rolls only from item level 55. Worth more than any other gift. Optional."
+    },
+    {
+      "item": "Sorrowshroud (Ascetic Garb, level 51)",
+      "why": "Shades cannot be damaged while you wear no helmet, and they never expire. That removes the build's main doubt on bosses. You give up the helmet's Life and resistance, so make those up elsewhere first. Optional."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Weapon 1 and Weapon 2",
+      "steps": [
+        "Buy a white or magic dagger when a better base unlocks: Engraved Knife (level 27), Mail Breaker (45), Cinquedea (61), Honed Dagger (72, the best base for this build: 22 to 51 damage at 1.9 attacks per second).",
+        "Transmute and augment it. Keep it if you see increased Physical Damage or added Physical Damage.",
+        "Make it rare with an Essence of Abrasion for added Physical Damage, then fill the open slots with Exalted Orbs.",
+        "You want two physical prefixes, then suffixes in this order: +1 to Shade Limit (item level 55), Mana leech on at least one dagger, + to Level of all Melee Skills.",
+        "Never take elemental damage: Brutality removes it.",
+        "Socket Iron Runes, Greater Iron Runes in maps."
+      ]
+    },
+    {
+      "slot": "A dagger with +1 to Shade Limit",
+      "steps": [
+        "It is a suffix. As an ordinary modifier it needs item level 55 and is rare: by poe2db's weights about 1 in 120 suffix rolls at item level 75, and about 1 in 36 with a Perfect Exalted Orb, which skips modifiers below level 50. Take it if it comes; do not chase it that way.",
+        "The better route is Desecration, which needs item level 65. Kurgal's dagger suffixes are only three: +1 to Shade Limit, Shade duration, and Cost Efficiency of Attacks.",
+        "Start with a Honed Dagger of item level 65 or more. Transmute and augment until it has increased Physical Damage, then use an Essence of Abrasion or a Greater one: it becomes rare with added Physical Damage. Both physical prefixes are now in place.",
+        "Leave one suffix open. On a full item the bone first removes a random modifier.",
+        "Carry an Omen of the Blackblooded (guarantees a Kurgal modifier on a weapon) and an Omen of Dextral Necromancy (suffixes only), both active. Then use a Preserved or Ancient Jawbone on the dagger.",
+        "Reveal it at the Well of Souls and pick one of three. We expect +1 to Shade Limit at least one time in three. An Omen of Abyssal Echoes rerolls the choice once.",
+        "An item takes one Desecration, so a miss means another dagger or an Omen of Light with an Orb of Annulment. Bones and these omens come from Abyss; we have no drop rates.",
+        "Fill the open slots with Exalted Orbs last: Mana leech, then + to Level of all Melee Skills.",
+        "Our estimates by number of such daggers. Level 78: two about 63,800, one about 55,700, none about 47,600. Level 90: about 99,800, 87,100 and 74,500. Nothing else in the build depends on them."
+      ]
+    },
+    {
+      "slot": "Armour",
+      "steps": [
+        "Buy Evasion and Energy Shield bases; the tree raises both together.",
+        "Life first, then increased Evasion and Energy Shield, then resistances.",
+        "Do not Runeforge this armour. In Path of Building, at level 90 the hit pool falls from 20,267 to about 16,900."
+      ]
+    },
+    {
+      "slot": "Rings",
+      "steps": [
+        "Kinetic Ring (level 40) has added Physical Damage built in. Iron Ring before that.",
+        "Add Life, a resistance and Mana regeneration."
+      ]
+    }
+  ],
+  "endgame": {
+    "atlas": "Favour dense maps: the killstreak grows by monster Power, and Shades dash through packs. Avoid modifiers that add extra physical damage, reduce recovery or drain Mana. Long gaps between packs reset nothing you have already earned.",
+    "upgrades": [
+      "Sorrowshroud, if a guildmate has one.",
+      "162% increased Physical Damage on the first dagger and +3 to Level of all Melee Skills on the second: the page figure rises from 11,219 to about 13,600 and the dash from 9,168 to about 11,000. The cost rises to 144 Mana per second, so do it with better Mana regeneration.",
+      "Added Physical Damage (16 to 27) on the gloves: page figure about 12,300.",
+      "+3 instead of +2 to Level of all Melee Skills on the amulet: about 11,900.",
+      "Chaos resistance on the helmet: 75%.",
+      "Coins. Best suffixes: +1 to Shade Limit (an eighth Shade), 8-10% of Physical Damage from Hits taken as Fire (largest physical hit from 5,370 to about 5,740), 10-12% increased maximum Life (about 5,680)."
+    ],
+    "pinnacle": "There are no kills, so no killstreak and no Reaper's Touch. You keep the 15% more damage, Into the Shadows and Attrition. Expect the page figure for your own strikes plus the dashes: about 100,000 while seven Shades live, about 49,000 with three. Shades draw some of the boss's attacks. Do not count on that for telegraphed slams: walk out, let go of the key, come back. The first 5 seconds are slow, because the Shades have to be built up. Attrition adds 1% more damage per 2 seconds in the boss's presence, which no figure here includes."
+  },
+  "config": {},
+  "stages": [
+    {
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "goal": "Hold the free dagger attack and collect the first passives.",
+      "passives": [
+        "Nimble Hands",
+        "Concussive Attack",
+        "Mindful Awareness",
+        "Siphon"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "passive_notes": "Attack speed and attack damage first. Mindful Awareness starts the Evasion and Energy Shield. Siphon returns 2% of Mana per kill and strengthens Mana leech.",
+      "skills": [
+        {
+          "granted": "Dagger Stab",
+          "level": 5,
+          "supports": [
+            "Rapid Attacks I",
+            "Brutality I"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. The default attack of any dagger: no Mana, 100% to 312% of attack damage. Rapid Attacks I and Brutality I."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 4,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic from level 10, with the 30 Spirit from Gembloom Skull. 10% more Evasion per stage, up to three; a hit removes them and Gale Force strikes back. The printed Evasion leaves the stages out."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: MAGIC\nSimple Dagger\nItem Level: 12\n57% increased Physical Damage\n9% increased Attack Speed",
+          "advice": "Simple Dagger (level 10). Increased Physical Damage matters most."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: MAGIC\nSimple Dagger\nItem Level: 12\nAdds 5 to 9 Physical Damage\nGain 4 Mana per enemy killed",
+          "advice": "Always carry a second dagger; you strike with both."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: MAGIC\nWaxed Jacket\nItem Level: 12\n+25 to maximum Life\n+13% to Fire Resistance",
+          "advice": "Life and any resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nFace Mask\nItem Level: 13\n+22 to maximum Life\n+13% to Lightning Resistance",
+          "advice": "Life and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: MAGIC\nGauze Wraps\nItem Level: 12\nAdds 2 to 5 Physical Damage to Attacks\n6% increased Attack Speed",
+          "advice": "Added Physical Damage or attack speed."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: MAGIC\nFrayed Shoes\nItem Level: 12\n10% increased Movement Speed\n+8% to Cold Resistance",
+          "advice": "Movement speed first."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 12\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 2 to 5 Physical Damage to Attacks\n15% increased Mana Regeneration Rate",
+          "advice": "Iron Ring: added Physical Damage is built in."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 12\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 2 to 5 Physical Damage to Attacks\n15% increased Mana Regeneration Rate",
+          "advice": "A second Iron Ring."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 12\nImplicits: 1\n+12 to Intelligence\n+22 to maximum Life\n+1 to Level of all Melee Skills",
+          "advice": "Life, and +1 to Level of all Melee Skills if a vendor shows it."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nLinen Belt\nItem Level: 12\nImplicits: 2\nHas 1 Charm Slot\n35% increased Mana Recovery from Flasks\n+24 to maximum Life\n+8% to Fire Resistance",
+          "advice": "Linen Belt or Rawhide Belt with Life."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGreater Life Flask",
+          "advice": "Life flask. Upgrade it whenever the vendor sells a better one."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGreater Mana Flask",
+          "advice": "Mana flask. You need it only for boss fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Thawing Charm ends a freeze."
+        }
+      ],
+      "gear_priorities": [
+        "Two daggers with physical damage.",
+        "Movement speed on boots.",
+        "Life.",
+        "Resistances."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "The page figure, 42 damage per second, is measured against a level 82 pinnacle boss with a 47% hit chance. Against a boss of level 15 Path of Building gives 358 with a 100% hit chance.",
+        "Dagger Stab costs no Mana.",
+        "Shadow Assault unlocks at level 14, but do not switch yet. With three Shades our estimate against the same level 15 boss is about 360: no better, and it costs 17 Mana per second against 8 regenerated.",
+        "Hit pool 481. Rewards: Gembloom Skull (30 Spirit), Head of the Winter Wolf, Candlemass' Essence."
+      ],
+      "config": {}
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "goal": "Take both Shade nodes, then swap to Shadow Assault.",
+      "passives": [
+        "Deceptive Coin",
+        "Dissimulation",
+        "Stylebender"
+      ],
+      "ascendancy": [
+        "Reaper's Touch"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "passive_notes": "Deceptive Coin and Dissimulation each add one Shade. They sit close together and make Shadow Assault overtake Dagger Stab. Stylebender adds 25% physical damage.",
+      "skills": [
+        {
+          "gem": "Shadow Assault",
+          "level": 8,
+          "supports": [
+            "Efficiency I",
+            "Brutality II",
+            "Crescendo I"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held, from about level 28, when both Shade nodes are taken. Efficiency I cuts the cost by 30%. Crescendo I repeats the Final Strike. Third socket: Brutality II."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 8,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. 10% more Evasion per stage, up to three; a hit removes them and Gale Force strikes back. The printed Evasion leaves the stages out."
+        },
+        {
+          "granted": "Dagger Stab",
+          "level": 8,
+          "supports": [
+            "Rapid Attacks I",
+            "Brutality II"
+          ],
+          "enabled": false,
+          "label": "Fallback",
+          "note": "Held until about level 28, then retired. No Mana cost. It shows 312 damage per second here against a level 82 pinnacle boss, 1,135 against a level 31 boss (Path of Building)."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nHush Fang\nEngraved Knife\nItem Level: 30\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\n75% increased Physical Damage\nAdds 7 to 13 Physical Damage\nLeeches 5.4% of Physical Damage as Mana",
+          "advice": "Engraved Knife (level 27). Physical damage twice, then Mana leech (from level 21)."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Fang\nEngraved Knife\nItem Level: 30\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\n75% increased Physical Damage\nAdds 7 to 13 Physical Damage\nLeeches 5.4% of Physical Damage as Mana",
+          "advice": "The same. Mana leech on both daggers adds up."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nVeil Shell\nWayfarer Jacket\nItem Level: 30\nSockets: S S\nRune: Glacial Rune\nRune: Desert Rune\n+54 to maximum Life\n+18% to Fire Resistance\n+18% to Cold Resistance",
+          "advice": "Life, fire and cold resistance. Runes: Glacial and Desert."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nVeil Crest\nVeiled Mask\nItem Level: 30\nSockets: S\nRune: Glacial Rune\n+54 to maximum Life\n+18% to Cold Resistance\n+18% to Fire Resistance",
+          "advice": "Life, fire and cold resistance. Glacial Rune."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nLinen Wraps\nItem Level: 30\nSockets: S\nRune: Body Rune\n+54 to maximum Life\nAdds 3 to 6 Physical Damage to Attacks\n+18% to Lightning Resistance",
+          "advice": "Life, added Physical Damage, lightning resistance. Body Rune."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Tread\nThreaded Shoes\nItem Level: 30\nSockets: S\nRune: Body Rune\n15% increased Movement Speed\n+54 to maximum Life\n+18% to Cold Resistance",
+          "advice": "Movement speed, Life, cold resistance. Body Rune."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nVeil Loop\nRuby Ring\nItem Level: 30\nImplicits: 1\n+25% to Fire Resistance\n+54 to maximum Life\nAdds 3 to 6 Physical Damage to Attacks\n+18% to Lightning Resistance",
+          "advice": "Ruby Ring for fire resistance, with Life, added Physical Damage and lightning resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nVeil Band\nTopaz Ring\nItem Level: 30\nImplicits: 1\n+24% to Lightning Resistance\n+54 to maximum Life\nAdds 3 to 6 Physical Damage to Attacks\n34% increased Mana Regeneration Rate",
+          "advice": "Topaz Ring for lightning resistance, with Mana regeneration."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHush Locket\nLapis Amulet\nItem Level: 30\nImplicits: 1\n+12 to Intelligence\n+54 to maximum Life\n+1 to Level of all Melee Skills\n34% increased Mana Regeneration Rate",
+          "advice": "Life, +1 to Level of all Melee Skills, Mana regeneration."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHush Cord\nLinen Belt\nItem Level: 30\nImplicits: 2\nHas 1 Charm Slot\n35% increased Mana Recovery from Flasks\n+54 to maximum Life\n+18% to Fire Resistance\n+18% to Lightning Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nColossal Life Flask",
+          "advice": "Colossal Life Flask at level 30."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nColossal Mana Flask",
+          "advice": "Mana flask. You need it only for boss fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Thawing and Stone Charm: freeze and stun."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Thawing and Stone Charm: freeze and stun."
+        }
+      ],
+      "gear_priorities": [
+        "75% fire, cold and lightning resistance. Runes fill the gaps.",
+        "Life on every piece.",
+        "Mana leech on both daggers.",
+        "Physical damage on both daggers."
+      ],
+      "notes": [
+        "Buttons: 1. First ascendancy: Reaper's Touch.",
+        "The page figure, 62, is your own strikes against a level 82 pinnacle boss at 72% hit chance. Against a level 31 boss they do 292, and one Shade's dash 377. With five Shades we estimate about 2,080, against 1,135 for Dagger Stab.",
+        "Mana on a level 31 boss: costs 23 per second, returns 14 by regeneration and 11 by leech. With nothing to hit you lose 9 per second from a pool of 210, so about 24 seconds.",
+        "Defence: 1,094 Life, 75% fire, cold and lightning resistance, no chaos resistance. Hit pool 2,334, largest physical hit 1,220. Eight pieces already carry Life, one modifier each, so only better rolls add more.",
+        "The Engraved Knife's own Ambush bonus is not modelled by Path of Building. Nothing here counts it."
+      ],
+      "config": {}
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "goal": "Reach 75% resistances and start the killstreak.",
+      "passives": [
+        "First Principle of the Hollow",
+        "Honed Blade",
+        "Immaterial",
+        "Shimmering",
+        "Shadewalk"
+      ],
+      "ascendancy": [
+        "Soul Collector"
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of Clarity"
+        }
+      ],
+      "passive_notes": "First Principle of the Hollow and Immaterial build Evasion and Energy Shield. Honed Blade gives 50% increased damage against rares and uniques. Shadewalk adds Mana regeneration.",
+      "skills": [
+        {
+          "gem": "Shadow Assault",
+          "level": 11,
+          "supports": [
+            "Efficiency I",
+            "Brutality II",
+            "Crescendo I"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Five Shades."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 8,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. 10% more Evasion per stage, up to three; a hit removes them and Gale Force strikes back. The printed Evasion leaves the stages out."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 10,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, with the 30 Spirit from Gemrot Skull. Being hit spends a Ghost Shroud and returns Energy Shield based on your Evasion. No printed number includes it."
+        },
+        {
+          "granted": "Dagger Stab",
+          "level": 11,
+          "supports": [
+            "Rapid Attacks I",
+            "Brutality II",
+            "Mana Leech"
+          ],
+          "enabled": false,
+          "label": "Fallback",
+          "note": "Not needed, and not a second button: a replacement for the main key if the Shades disappoint or Mana runs out. No Mana cost. Path of Building shows 1,849 damage per second here against a level 82 pinnacle boss."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nHush Fang\nMail Breaker\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nAmbushing Hits with this weapon Break 450 Armour\n97% increased Physical Damage\nAdds 10 to 17 Physical Damage\nLeeches 6.4% of Physical Damage as Mana",
+          "advice": "Mail Breaker (level 45). Physical damage twice and Mana leech. Two Iron Runes."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Fang\nMail Breaker\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nAmbushing Hits with this weapon Break 450 Armour\n97% increased Physical Damage\nAdds 10 to 17 Physical Damage\nLeeches 6.4% of Physical Damage as Mana",
+          "advice": "A second Mail Breaker like the first."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nVeil Shell\nScoundrel Jacket\nItem Level: 45\nSockets: S S\nRune: Desert Rune\nRune: Storm Rune\n+94 to maximum Life\n50% increased Evasion and Energy Shield\n+23% to Fire Resistance",
+          "advice": "Life, increased Evasion and Energy Shield, fire resistance. Runes: Desert and Storm."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nVeil Crest\nSolid Mask\nItem Level: 45\nSockets: S\nRune: Glacial Rune\n+94 to maximum Life\n+23% to Lightning Resistance\n+23% to Cold Resistance",
+          "advice": "Life, lightning and cold resistance. Glacial Rune."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nSpiral Wraps\nItem Level: 45\nSockets: S\nRune: Body Rune\n+94 to maximum Life\nAdds 5 to 9 Physical Damage to Attacks\n+23% to Fire Resistance",
+          "advice": "Life, added Physical Damage, a resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Tread\nHunting Shoes\nItem Level: 45\nSockets: S\nRune: Body Rune\n20% increased Movement Speed\n+94 to maximum Life\n+23% to Cold Resistance",
+          "advice": "20% movement speed, Life, cold resistance."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nVeil Loop\nKinetic Ring\nItem Level: 45\nImplicits: 1\nAdds 7 to 13 Physical Damage to Attacks\n+94 to maximum Life\n+23% to Lightning Resistance\n+13% to Chaos Resistance",
+          "advice": "Kinetic Ring (level 40): added Physical Damage built in. Life, lightning and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nVeil Band\nKinetic Ring\nItem Level: 45\nImplicits: 1\nAdds 7 to 13 Physical Damage to Attacks\n+94 to maximum Life\n+23% to Cold Resistance\n+13% to Chaos Resistance",
+          "advice": "A second Kinetic Ring: Life, cold and chaos resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHush Locket\nPearlescent Amulet\nItem Level: 45\nImplicits: 1\n+8% to all Elemental Resistances\n+94 to maximum Life\n+2 to Level of all Melee Skills\n44% increased Mana Regeneration Rate",
+          "advice": "Pearlescent Amulet for all resistances. Life, +2 to Level of all Melee Skills, Mana regeneration."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHush Cord\nMail Belt\nItem Level: 45\nImplicits: 2\n12% reduced Flask Charges used\nHas 1 Charm Slot\n+94 to maximum Life\n+23% to Fire Resistance\n+23% to Lightning Resistance",
+          "advice": "Mail Belt with Life and two resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGargantuan Life Flask",
+          "advice": "Gargantuan Life Flask at level 40."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGargantuan Mana Flask",
+          "advice": "Mana flask. You need it only for boss fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Thawing and Stone Charm."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Thawing and Stone Charm."
+        }
+      ],
+      "gear_priorities": [
+        "75% fire, cold and lightning resistance.",
+        "Life on every piece.",
+        "Chaos resistance on both rings.",
+        "Mail Breakers with Mana leech."
+      ],
+      "notes": [
+        "Buttons: 1. Second ascendancy: Soul Collector.",
+        "The page figure, 356, is your own strikes against a level 82 pinnacle boss at 83% hit chance; one dash does 552. Against a level 45 boss: 946 and 1,074, about 6,700 with five Shades (estimate).",
+        "Mana on a level 45 boss: costs 36 per second, returns 21 by regeneration and 18 by leech. With nothing to hit you lose 15 per second from a pool of 292, about 20 seconds.",
+        "Defence: 1,582 Life, 384 Energy Shield, 75% fire, cold and lightning resistance, 26% chaos. Hit pool 4,146, largest physical hit 1,966. Still thin: let packs come to the Shades.",
+        "The Mail Breaker's own Ambush line is not modelled by Path of Building."
+      ],
+      "config": {}
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "goal": "Fourth socket and second-tier supports.",
+      "passives": [
+        "Spectral Ward",
+        "Material Solidification",
+        "Blinding Strike"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Fire Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Dexterity Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Intelligence Tattoo of Tasalio"
+        },
+        "Goddess of Justice",
+        {
+          "node": "Karui Lesson",
+          "choice": "Kaom's Lesson"
+        }
+      ],
+      "passive_notes": "Spectral Ward turns the body armour's Evasion into Energy Shield. Material Solidification and Blinding Strike are damage.",
+      "skills": [
+        {
+          "gem": "Shadow Assault",
+          "level": 13,
+          "supports": [
+            "Efficiency II",
+            "Brutality II",
+            "Crescendo II",
+            "Heavy Swing"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Efficiency II cuts the cost by 40%. Crescendo II also speeds up the first strikes. Fourth socket: Heavy Swing, 35% more melee physical damage for 10% less attack speed."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 8,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. 10% more Evasion per stage, up to three; a hit removes them and Gale Force strikes back. The printed Evasion leaves the stages out."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 10,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. Being hit spends a Ghost Shroud and returns Energy Shield based on your Evasion. No printed number includes it."
+        },
+        {
+          "granted": "Dagger Stab",
+          "level": 13,
+          "supports": [
+            "Rapid Attacks II",
+            "Brutality II",
+            "Heavy Swing"
+          ],
+          "enabled": false,
+          "label": "Fallback",
+          "note": "Not needed, and not a second button: a replacement for the main key if the Shades disappoint or Mana runs out. No Mana cost. Path of Building shows 4,774 damage per second here against a level 82 pinnacle boss."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nHush Fang\nMail Breaker\nItem Level: 53\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nAmbushing Hits with this weapon Break 450 Armour\n122% increased Physical Damage\nAdds 12 to 22 Physical Damage\nLeeches 6.4% of Physical Damage as Mana",
+          "advice": "The same Mail Breaker base with better rolls."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Fang\nMail Breaker\nItem Level: 53\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nAmbushing Hits with this weapon Break 450 Armour\n122% increased Physical Damage\nAdds 12 to 22 Physical Damage\nLeeches 6.4% of Physical Damage as Mana",
+          "advice": "The same."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nVeil Shell\nOiled Jacket\nItem Level: 53\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+116 to maximum Life\n62% increased Evasion and Energy Shield\n+28% to Fire Resistance",
+          "advice": "Oiled Jacket (level 48). Life, increased Evasion and Energy Shield, fire resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nVeil Crest\nBandit Mask\nItem Level: 53\nSockets: S\nRune: Body Rune\n+116 to maximum Life\n62% increased Evasion and Energy Shield\n+28% to Lightning Resistance",
+          "advice": "Bandit Mask. Life, increased Evasion and Energy Shield, lightning resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nCambric Wraps\nItem Level: 53\nSockets: S\nRune: Body Rune\n+116 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance",
+          "advice": "Life, fire and cold resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Tread\nSilverbuckled Shoes\nItem Level: 53\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+116 to maximum Life\n+28% to Cold Resistance",
+          "advice": "25% movement speed, Life, cold resistance."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nVeil Loop\nKinetic Ring\nItem Level: 53\nImplicits: 1\nAdds 7 to 13 Physical Damage to Attacks\n+116 to maximum Life\n+28% to Lightning Resistance\n+13% to Chaos Resistance",
+          "advice": "Kinetic Ring: Life, lightning and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nVeil Band\nKinetic Ring\nItem Level: 53\nImplicits: 1\nAdds 7 to 13 Physical Damage to Attacks\n+116 to maximum Life\n+28% to Cold Resistance\n+13% to Chaos Resistance",
+          "advice": "Kinetic Ring: Life, cold and chaos resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHush Locket\nPearlescent Amulet\nItem Level: 53\nImplicits: 1\n+8% to all Elemental Resistances\n+116 to maximum Life\n+2 to Level of all Melee Skills\n44% increased Mana Regeneration Rate",
+          "advice": "Pearlescent Amulet: Life, +2 to Level of all Melee Skills, Mana regeneration."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHush Cord\nMail Belt\nItem Level: 53\nImplicits: 2\n12% reduced Flask Charges used\nHas 2 Charm Slot\n+116 to maximum Life\n+28% to Fire Resistance\n+28% to Lightning Resistance",
+          "advice": "Mail Belt: Life, fire and lightning resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nTranscendent Life Flask",
+          "advice": "Transcendent Life Flask at level 50."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+          "advice": "Mana flask. You need it only for boss fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Thawing, Stone and Staunching Charm: freeze, stun and bleeding."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Thawing, Stone and Staunching Charm: freeze, stun and bleeding."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nStaunching Charm",
+          "advice": "Thawing, Stone and Staunching Charm: freeze, stun and bleeding."
+        }
+      ],
+      "gear_priorities": [
+        "Physical damage on both daggers.",
+        "Life and increased Evasion and Energy Shield.",
+        "75% resistances.",
+        "Chaos resistance on both rings."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "The page figure, 1,273, is your own strikes; one dash does 1,561, about 9,600 in total with five Shades (estimate, level 82 pinnacle boss). Against a level 53 boss we estimate about 14,700.",
+        "Mana on a level 53 boss: costs 40 per second, returns 27 by regeneration and 31 by leech. With nothing to hit you lose 13 per second from a pool of 361, about 27 seconds.",
+        "Defence: 1,914 Life, 725 Energy Shield, 26% chaos resistance. Hit pool 5,904, largest physical hit 2,639.",
+        "Choices: Kaom's Lesson (30% increased Evasion and Energy Shield), Fire, Dexterity and Intelligence tattoos."
+      ],
+      "config": {}
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "goal": "The first +1 to Shade Limit dagger: six Shades.",
+      "passives": [
+        "Pure Energy",
+        "First Teachings of the Keeper",
+        "Agile Succession",
+        {
+          "node": 42736,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 60685,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 32701,
+          "attr": "Intelligence"
+        }
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "passive_notes": "More Energy Shield, 5% chaos and fire resistance, and attack speed from Agile Succession. Two attribute points go to Dexterity and Intelligence for the gems.",
+      "skills": [
+        {
+          "gem": "Shadow Assault",
+          "level": 14,
+          "supports": [
+            "Efficiency II",
+            "Pure Brutality",
+            "Crescendo II",
+            "Heavy Swing"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Pure Brutality replaces Brutality II from level 55."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 8,
+          "supports": [
+            "Precision I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. 10% more Evasion per stage, up to three; a hit removes them and Gale Force strikes back. The printed Evasion leaves the stages out."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 14,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. Being hit spends a Ghost Shroud and returns Energy Shield based on your Evasion. No printed number includes it."
+        },
+        {
+          "gem": "Attrition",
+          "level": 4,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, with the 40 Spirit from Gemcrust Skull. Precision I on Wind Dancer takes the other 10. 1% more damage to rares and uniques per 2 seconds in your Presence, then Culling Strike. The page leaves it out."
+        },
+        {
+          "granted": "Dagger Stab",
+          "level": 14,
+          "supports": [
+            "Rapid Attacks II",
+            "Pure Brutality",
+            "Heavy Swing"
+          ],
+          "enabled": false,
+          "label": "Fallback",
+          "note": "Not needed, and not a second button: a replacement for the main key if the Shades disappoint or Mana runs out. No Mana cost. Path of Building shows 8,553 damage per second here against a level 82 pinnacle boss."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nHush Fang\nCharged Dirk\nItem Level: 60\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nImpales inflicted with this Weapon are Electrified\n122% increased Physical Damage\nAdds 16 to 29 Physical Damage\n+1 to Shade Limit",
+          "advice": "Any dagger of item level 55 or more with +1 to Shade Limit and two physical modifiers. Charged Dirk is only an example."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Fang\nMail Breaker\nItem Level: 60\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nAmbushing Hits with this weapon Break 450 Armour\n122% increased Physical Damage\nAdds 16 to 29 Physical Damage\nLeeches 7.4% of Physical Damage as Mana",
+          "advice": "Mail Breaker or better, with physical damage and Mana leech."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nVeil Shell\nMonastic Garb\nItem Level: 60\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+130 to maximum Life\n74% increased Evasion and Energy Shield\n+28% to Fire Resistance",
+          "advice": "Monastic Garb (level 58). Life, increased Evasion and Energy Shield, fire resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nVeil Crest\nAvian Mask\nItem Level: 60\nSockets: S\nRune: Storm Rune\n+130 to maximum Life\n74% increased Evasion and Energy Shield\n+28% to Lightning Resistance",
+          "advice": "Life, increased Evasion and Energy Shield, lightning resistance. Storm Rune."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nAdorned Wraps\nItem Level: 60\nSockets: S\nRune: Body Rune\n+125 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance",
+          "advice": "Life, fire and cold resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Tread\nTreerunner Shoes\nItem Level: 60\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+125 to maximum Life\n+28% to Cold Resistance",
+          "advice": "25% movement speed, Life, cold resistance."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nVeil Loop\nKinetic Ring\nItem Level: 60\nImplicits: 1\nAdds 7 to 13 Physical Damage to Attacks\n+125 to maximum Life\n+28% to Lightning Resistance\n54% increased Mana Regeneration Rate",
+          "advice": "Kinetic Ring: Life, lightning resistance, Mana regeneration."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nVeil Band\nKinetic Ring\nItem Level: 60\nImplicits: 1\nAdds 7 to 13 Physical Damage to Attacks\n+125 to maximum Life\n+28% to Cold Resistance\n+17% to Chaos Resistance",
+          "advice": "Kinetic Ring: Life, cold and chaos resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHush Locket\nPearlescent Amulet\nItem Level: 60\nImplicits: 1\n+8% to all Elemental Resistances\n+130 to maximum Life\n+2 to Level of all Melee Skills\n+13% to all Elemental Resistances",
+          "advice": "Pearlescent Amulet: Life, +2 to Level of all Melee Skills, all resistances."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHush Cord\nUtility Belt\nItem Level: 60\nImplicits: 2\nHas 2 Charm Slot\n20% of Flask Recovery applied Instantly\n+130 to maximum Life\n+28% to Fire Resistance\n+17% to Chaos Resistance",
+          "advice": "Utility Belt (level 55): part of each flask is instant. Life, fire and chaos resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "Ultimate Life Flask at level 60."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "Mana flask. You need it only for boss fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Thawing, Stone and Staunching Charm."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Thawing, Stone and Staunching Charm."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nStaunching Charm",
+          "advice": "Thawing, Stone and Staunching Charm."
+        }
+      ],
+      "gear_priorities": [
+        "+1 to Shade Limit on one dagger.",
+        "Mana leech on the other.",
+        "30% chaos resistance.",
+        "Life, Evasion and Energy Shield."
+      ],
+      "notes": [
+        "Buttons: 1.",
+        "The page figure, 1,941, is your own strikes; one dash does 2,215, about 16,700 in total with six Shades (estimate).",
+        "Mana on a level 60 boss: costs 47 per second, returns 34 by regeneration and 31 by leech. With nothing to hit you lose 13 per second from a pool of 433, about 33 seconds.",
+        "Hit pool 8,251, largest physical hit 3,124, chaos resistance 39%.",
+        "'+1 to Shade Limit' and the daggers' own lines are not modelled by Path of Building: the sixth Shade is real but not in the page figure. At this level that suffix is a lucky find. Without it you have five Shades, about 14,200, and any other suffix will do."
+      ],
+      "config": {}
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "goal": "Third ascendancy and the first maps.",
+      "passives": [
+        "Subterfuge Mask",
+        "Dampening Shield",
+        "Tenfold Attacks"
+      ],
+      "ascendancy": [
+        {
+          "node": "Into the Shadows",
+          "choice": "Elusive Shade"
+        }
+      ],
+      "quest": [],
+      "passive_notes": "Subterfuge Mask turns the helmet's Energy Shield into Evasion. Dampening Shield adds Energy Shield and stun threshold. Tenfold Attacks is attack speed.",
+      "skills": [
+        {
+          "gem": "Shadow Assault",
+          "level": 15,
+          "supports": [
+            "Efficiency II",
+            "Pure Brutality",
+            "Crescendo II",
+            "Heavy Swing"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Six Shades."
+        },
+        {
+          "granted": "Into The Shadows",
+          "level": 15,
+          "supports": [
+            "Resilient Shades II",
+            "Deatheater",
+            "Cooldown Recovery II"
+          ],
+          "label": "Automatic",
+          "note": "Automatic, when you are hit, at most every 8 seconds. Resilient Shades II toughens its Shade, Deatheater turns nearby corpses into Life and Mana."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 10,
+          "supports": [
+            "Precision I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. 10% more Evasion per stage, up to three; a hit removes them and Gale Force strikes back. The printed Evasion leaves the stages out."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 15,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. Being hit spends a Ghost Shroud and returns Energy Shield based on your Evasion. No printed number includes it."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 10,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. It takes Attrition's Spirit while you start maps. A blessing every 8 to 9 seconds heals you and removes Curses and elemental ailments."
+        },
+        {
+          "granted": "Dagger Stab",
+          "level": 15,
+          "supports": [
+            "Rapid Attacks II",
+            "Pure Brutality",
+            "Heavy Swing",
+            "Close Combat II"
+          ],
+          "enabled": false,
+          "label": "Fallback",
+          "note": "Not needed, and not a second button: a replacement for the main key if the Shades disappoint or Mana runs out. No Mana cost. Path of Building shows 12,420 damage per second here against a level 82 pinnacle boss."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nHush Fang\nCinquedea\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nExtracts an additional Impale on Hit\n145% increased Physical Damage\nAdds 20 to 35 Physical Damage\n+1 to Shade Limit",
+          "advice": "Physical damage twice and +1 to Shade Limit. Cinquedea (level 61)."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Fang\nCinquedea\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nExtracts an additional Impale on Hit\n145% increased Physical Damage\nAdds 20 to 35 Physical Damage\nLeeches 7.4% of Physical Damage as Mana",
+          "advice": "Physical damage twice and Mana leech."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nVeil Shell\nSleek Jacket\nItem Level: 65\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+150 to maximum Life\n85% increased Evasion and Energy Shield\n+33% to Fire Resistance",
+          "advice": "Sleek Jacket (level 65). Life, increased Evasion and Energy Shield, fire resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nVeil Crest\nBrigand Mask\nItem Level: 65\nSockets: S\nRune: Storm Rune\n+150 to maximum Life\n85% increased Evasion and Energy Shield\n+33% to Cold Resistance",
+          "advice": "Brigand Mask (level 65). Life, increased Evasion and Energy Shield, cold resistance. Storm Rune."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nWar Wraps\nItem Level: 65\nSockets: S\nRune: Body Rune\n+145 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance",
+          "advice": "War Wraps. Life, fire and cold resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Tread\nWanderer Shoes\nItem Level: 65\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+145 to maximum Life\n+33% to Cold Resistance",
+          "advice": "Wanderer Shoes. Movement speed, Life, cold resistance. Storm Rune."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nVeil Loop\nKinetic Ring\nItem Level: 65\nImplicits: 1\nAdds 7 to 13 Physical Damage to Attacks\n+125 to maximum Life\n+33% to Lightning Resistance\n+17% to Chaos Resistance",
+          "advice": "Kinetic Ring: Life, lightning and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nVeil Band\nKinetic Ring\nItem Level: 65\nImplicits: 1\nAdds 7 to 13 Physical Damage to Attacks\n+125 to maximum Life\n54% increased Mana Regeneration Rate\n+17% to Chaos Resistance",
+          "advice": "Kinetic Ring: Life, Mana regeneration, chaos resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHush Locket\nPearlescent Amulet\nItem Level: 65\nImplicits: 1\n+8% to all Elemental Resistances\n+145 to maximum Life\n+2 to Level of all Melee Skills\n+13% to all Elemental Resistances",
+          "advice": "Pearlescent Amulet: Life, +2 to Level of all Melee Skills, all resistances."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHush Cord\nUtility Belt\nItem Level: 65\nImplicits: 2\nHas 2 Charm Slot\n20% of Flask Recovery applied Instantly\n+150 to maximum Life\n+33% to Lightning Resistance\n+33% to Fire Resistance",
+          "advice": "Utility Belt: Life, lightning and fire resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "Ultimate Life Flask."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "Mana flask. You need it only for boss fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Thawing, Stone and Staunching Charm."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Thawing, Stone and Staunching Charm."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nStaunching Charm",
+          "advice": "Thawing, Stone and Staunching Charm."
+        }
+      ],
+      "gear_priorities": [
+        "75% fire, cold and lightning resistance.",
+        "30% or more chaos resistance.",
+        "Life, Evasion and Energy Shield on body and helmet.",
+        "+1 to Shade Limit."
+      ],
+      "notes": [
+        "Buttons: 1. Third ascendancy: Into the Shadows, choose Elusive Shade.",
+        "Defence: 2,294 Life, 1,311 Energy Shield, 4,308 Evasion, 32% chance to evade a level 82 boss, 39% chaos resistance, no Armour or block. Hit pool 10,575, largest physical hit 3,605.",
+        "Evasion does not help against one large hit that lands. Life and Energy Shield do, and that is why the tree takes so much of the second.",
+        "The page figure, 2,945, is your own strikes; one dash does 3,025, about 24,700 in total with six Shades, about 21,100 with five if you have no +1 to Shade Limit dagger (estimates).",
+        "Mana on a level 65 boss: costs 55 per second, returns 35 by regeneration and 33 by leech. With nothing to hit you lose 20 per second from a pool of 454, about 23 seconds.",
+        "All 100 Spirit is used. '+1 to Shade Limit' and Cinquedea's Impale line are not modelled by Path of Building."
+      ],
+      "config": {}
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "goal": "Seven Shades and the real dagger base.",
+      "passives": [
+        "Insightfulness",
+        "Melding",
+        "#8560"
+      ],
+      "ascendancy": [
+        "Prospero's Blade"
+      ],
+      "quest": [],
+      "passive_notes": "Insightfulness and Melding add Energy Shield. The last points start the way to Reaching Strike.",
+      "skills": [
+        {
+          "gem": "Shadow Assault",
+          "level": 18,
+          "supports": [
+            "Efficiency II",
+            "Pure Brutality",
+            "Crescendo II",
+            "Heavy Swing"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Seven Shades."
+        },
+        {
+          "granted": "Into The Shadows",
+          "level": 18,
+          "supports": [
+            "Resilient Shades II",
+            "Deatheater",
+            "Cooldown Recovery II",
+            "Prolonged Duration II"
+          ],
+          "label": "Automatic",
+          "note": "Automatic, when you are hit, at most every 8 seconds. Resilient Shades II toughens its Shade, Deatheater turns nearby corpses into Life and Mana."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 12,
+          "supports": [
+            "Precision I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. 10% more Evasion per stage, up to three; a hit removes them and Gale Force strikes back. The printed Evasion leaves the stages out."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 18,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. Being hit spends a Ghost Shroud and returns Energy Shield based on your Evasion. No printed number includes it."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 12,
+          "supports": [
+            "Clarity I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. Clarity I beside it adds 30% Mana regeneration for 10 Spirit. A blessing every 8 to 9 seconds heals you and removes Curses and elemental ailments."
+        },
+        {
+          "gem": "Attrition",
+          "level": 4,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. It needs the Spirit on the amulet; without that, turn it off. 1% more damage to rares and uniques per 2 seconds in your Presence, then Culling Strike. The page leaves it out."
+        },
+        {
+          "granted": "Dagger Stab",
+          "level": 18,
+          "supports": [
+            "Rapid Attacks II",
+            "Pure Brutality",
+            "Heavy Swing",
+            "Close Combat II"
+          ],
+          "enabled": false,
+          "label": "Fallback",
+          "note": "Not needed, and not a second button: a replacement for the main key if the Shades disappoint or Mana runs out. No Mana cost. Path of Building shows 27,307 damage per second here against a level 82 pinnacle boss."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nHush Fang\nHoned Dagger\nItem Level: 75\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\n145% increased Physical Damage\nAdds 24 to 45 Physical Damage\n+1 to Shade Limit\nLeeches 8.4% of Physical Damage as Mana",
+          "advice": "Honed Dagger (level 72). Physical damage twice, +1 to Shade Limit, Mana leech. Two Greater Iron Runes."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Fang\nHoned Dagger\nItem Level: 75\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\n145% increased Physical Damage\nAdds 24 to 45 Physical Damage\n+1 to Shade Limit\nLeeches 8.4% of Physical Damage as Mana",
+          "advice": "Honed Dagger. Physical damage twice, +1 to Shade Limit, Mana leech."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nVeil Shell\nAssassin Garb\nItem Level: 75\nSockets: S S\nRune: Greater Storm Rune\nRune: Greater Storm Rune\n+185 to maximum Life\n95% increased Evasion and Energy Shield\n+37% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Assassin Garb (level 73). Life, increased Evasion and Energy Shield, fire and chaos resistance. Two Greater Storm Runes."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nVeil Crest\nSoaring Mask\nItem Level: 75\nSockets: S\nRune: Greater Body Rune\n+165 to maximum Life\n95% increased Evasion and Energy Shield\n+37% to Lightning Resistance\n+37% to Cold Resistance",
+          "advice": "Soaring Mask (level 75). Life, increased Evasion and Energy Shield, lightning and cold resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nVaal Wraps\nItem Level: 75\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\n95% increased Evasion and Energy Shield\n+37% to Cold Resistance\nLeech 9.4% of Physical Attack Damage as Life",
+          "advice": "Vaal Wraps (level 75). Life, increased Evasion and Energy Shield, cold resistance, Life leech."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Tread\nQuickslip Shoes\nItem Level: 75\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+145 to maximum Life\n+37% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Quickslip Shoes (level 75). 30% movement speed, Life, fire and chaos resistance."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nVeil Loop\nKinetic Ring\nItem Level: 75\nImplicits: 1\nAdds 7 to 13 Physical Damage to Attacks\n+125 to maximum Life\nAdds 12 to 21 Physical Damage to Attacks\n+29 to Dexterity\n55% increased Mana Regeneration Rate",
+          "advice": "Kinetic Ring: Life, added Physical Damage, Dexterity, Mana regeneration."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nVeil Band\nKinetic Ring\nItem Level: 75\nImplicits: 1\nAdds 7 to 13 Physical Damage to Attacks\n+125 to maximum Life\nAdds 12 to 21 Physical Damage to Attacks\n+37% to Cold Resistance\n55% increased Mana Regeneration Rate",
+          "advice": "Kinetic Ring: Life, added Physical Damage, cold resistance, Mana regeneration."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHush Locket\nPearlescent Amulet\nItem Level: 75\nImplicits: 1\n+8% to all Elemental Resistances\n+48 to Spirit\n+145 to maximum Life\n+2 to Level of all Melee Skills\n+15% to all Elemental Resistances",
+          "advice": "About +48 Spirit, Life, +2 to Level of all Melee Skills, all resistances. Without Spirit, turn off Attrition."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHush Cord\nUtility Belt\nItem Level: 75\nImplicits: 2\nHas 3 Charm Slot\n20% of Flask Recovery applied Instantly\n+165 to maximum Life\n+37% to Fire Resistance\n+37% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "Utility Belt: Life, fire, lightning and chaos resistance."
+        },
+        {
+          "slot": "Prospero's Coin 1",
+          "item": "Rarity: MAGIC\nProspero's Coin\nItem Level: 22\n5% increased maximum Life\nCorrupted",
+          "advice": "Any Coin. This one has only 5% increased maximum Life. Without it the hit pool is about 16,800."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "Ultimate Life Flask."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "Mana flask. You need it only for boss fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Thawing, Stone, Staunching and Grounding Charm: freeze, stun, bleeding and shock."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Thawing, Stone, Staunching and Grounding Charm: freeze, stun, bleeding and shock."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nStaunching Charm",
+          "advice": "Thawing, Stone, Staunching and Grounding Charm: freeze, stun, bleeding and shock."
+        },
+        {
+          "slot": "Charm 4",
+          "item": "Rarity: NORMAL\nGrounding Charm",
+          "advice": "Thawing, Stone, Staunching and Grounding Charm: freeze, stun, bleeding and shock."
+        }
+      ],
+      "gear_priorities": [
+        "Physical damage on both daggers.",
+        "Mana leech on both daggers.",
+        "+1 to Shade Limit on both daggers.",
+        "Spirit on the amulet.",
+        "Chaos resistance.",
+        "Mana regeneration on both rings."
+      ],
+      "notes": [
+        "Buttons: 1. Fourth ascendancy: Prospero's Blade.",
+        "Defence: 2,883 Life, 2,068 Energy Shield, 5,316 Evasion, 37% chance to evade, 68% chaos resistance, no Armour or block. Hit pool 17,260, largest physical hit 4,951.",
+        "The page figure, 7,053, is your own strikes; one dash does 6,238. Our estimates: about 63,800 in total with seven Shades, 55,700 with one +1 to Shade Limit dagger, 47,600 with none.",
+        "Mana on a boss: costs 77 per second, returns 57 by regeneration and 21 to 30 by leech, so it pays for itself. That needs Mana leech on both daggers. With nothing to hit you lose 20 per second from a pool of 467, about 23 seconds. In maps each kill returns about 3% of your Mana.",
+        "8 Spirit is left over: too little for another support.",
+        "'+1 to Shade Limit' is not modelled by Path of Building."
+      ],
+      "config": {}
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "goal": "Tier 15 maps and the Arbiters.",
+      "passives": [
+        "Reaching Strike",
+        "Rapid Strike",
+        "Inner Faith"
+      ],
+      "ascendancy": [],
+      "quest": [],
+      "passive_notes": "Reaching Strike and Rapid Strike are damage and attack speed. Inner Faith is the last Evasion and Energy Shield, and softens Curses.",
+      "skills": [
+        {
+          "gem": "Shadow Assault",
+          "level": 20,
+          "supports": [
+            "Efficiency II",
+            "Pure Brutality",
+            "Crescendo II",
+            "Heavy Swing",
+            "Mana Leech"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Fifth socket: Mana Leech. It makes the skill pay for itself on a boss."
+        },
+        {
+          "granted": "Into The Shadows",
+          "level": 20,
+          "supports": [
+            "Resilient Shades II",
+            "Deatheater",
+            "Cooldown Recovery II",
+            "Prolonged Duration II",
+            "Volatile Shades"
+          ],
+          "label": "Automatic",
+          "note": "Automatic, when you are hit, at most every 8 seconds. Resilient Shades II toughens its Shade, Deatheater turns nearby corpses into Life and Mana."
+        },
+        {
+          "gem": "Wind Dancer",
+          "level": 12,
+          "supports": [
+            "Precision I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. 10% more Evasion per stage, up to three; a hit removes them and Gale Force strikes back. The printed Evasion leaves the stages out."
+        },
+        {
+          "gem": "Ghost Dance",
+          "level": 20,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. Being hit spends a Ghost Shroud and returns Energy Shield based on your Evasion. No printed number includes it."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 12,
+          "supports": [
+            "Clarity I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. Clarity I beside it adds 30% Mana regeneration for 10 Spirit. A blessing every 8 to 9 seconds heals you and removes Curses and elemental ailments."
+        },
+        {
+          "gem": "Attrition",
+          "level": 18,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic. 1% more damage to rares and uniques per 2 seconds in your Presence, then Culling Strike. The page leaves it out."
+        },
+        {
+          "granted": "Dagger Stab",
+          "level": 20,
+          "supports": [
+            "Rapid Attacks II",
+            "Pure Brutality",
+            "Heavy Swing",
+            "Close Combat II",
+            "Mana Leech"
+          ],
+          "enabled": false,
+          "label": "Fallback",
+          "note": "Not needed, and not a second button: a replacement for the main key if the Shades disappoint or Mana runs out. No Mana cost. Path of Building shows 42,339 damage per second here against a level 82 pinnacle boss."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nHush Fang\nHoned Dagger\nItem Level: 80\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\n145% increased Physical Damage\nAdds 24 to 45 Physical Damage\n+3 to Level of all Melee Skills\n+1 to Shade Limit\nLeeches 8.4% of Physical Damage as Mana",
+          "advice": "Honed Dagger. The four modifiers from before, and + to Level of all Melee Skills as the fifth."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nDusk Fang\nHoned Dagger\nItem Level: 75\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\n145% increased Physical Damage\nAdds 24 to 45 Physical Damage\n+1 to Shade Limit\nLeeches 8.4% of Physical Damage as Mana",
+          "advice": "Honed Dagger. Physical damage twice, +1 to Shade Limit, Mana leech."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nVeil Shell\nAssassin Garb\nItem Level: 80\nSockets: S S\nRune: Greater Storm Rune\nRune: Greater Storm Rune\n+185 to maximum Life\n105% increased Evasion and Energy Shield\n+37% to Fire Resistance\nGain Deflection Rating equal to 22% of Evasion Rating\n+21% to Chaos Resistance",
+          "advice": "Assassin Garb. Life, increased Evasion and Energy Shield, fire and chaos resistance, and Deflection as the fifth."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nVeil Crest\nSoaring Mask\nItem Level: 75\nSockets: S\nRune: Greater Body Rune\n+165 to maximum Life\n95% increased Evasion and Energy Shield\n+37% to Lightning Resistance\n+37% to Cold Resistance",
+          "advice": "Soaring Mask (level 75). Life, increased Evasion and Energy Shield, lightning and cold resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDusk Grip\nVaal Wraps\nItem Level: 75\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\n95% increased Evasion and Energy Shield\n+37% to Cold Resistance\nLeech 9.4% of Physical Attack Damage as Life",
+          "advice": "Vaal Wraps (level 75). Life, increased Evasion and Energy Shield, cold resistance, Life leech."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDusk Tread\nQuickslip Shoes\nItem Level: 75\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+145 to maximum Life\n+37% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Quickslip Shoes (level 75). 30% movement speed, Life, fire and chaos resistance."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nVeil Loop\nKinetic Ring\nItem Level: 75\nImplicits: 1\nAdds 7 to 13 Physical Damage to Attacks\n+125 to maximum Life\nAdds 12 to 21 Physical Damage to Attacks\n+29 to Dexterity\n55% increased Mana Regeneration Rate",
+          "advice": "Kinetic Ring: Life, added Physical Damage, Dexterity, Mana regeneration."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nVeil Band\nKinetic Ring\nItem Level: 75\nImplicits: 1\nAdds 7 to 13 Physical Damage to Attacks\n+125 to maximum Life\nAdds 12 to 21 Physical Damage to Attacks\n+37% to Cold Resistance\n55% increased Mana Regeneration Rate",
+          "advice": "Kinetic Ring: Life, added Physical Damage, cold resistance, Mana regeneration."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHush Locket\nPearlescent Amulet\nItem Level: 75\nImplicits: 1\n+8% to all Elemental Resistances\n+48 to Spirit\n+145 to maximum Life\n+2 to Level of all Melee Skills\n+15% to all Elemental Resistances",
+          "advice": "About +48 Spirit, Life, +2 to Level of all Melee Skills, all resistances. Without Spirit, turn off Attrition."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nHush Cord\nUtility Belt\nItem Level: 75\nImplicits: 2\nHas 3 Charm Slot\n20% of Flask Recovery applied Instantly\n+165 to maximum Life\n+37% to Fire Resistance\n+37% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "Utility Belt: Life, fire, lightning and chaos resistance."
+        },
+        {
+          "slot": "Prospero's Coin 1",
+          "item": "Rarity: MAGIC\nProspero's Coin\nItem Level: 22\n5% increased maximum Life\nCorrupted",
+          "advice": "Any Coin with Life. Without it the hit pool is about 19,700. Better suffixes are in the upgrades list."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nUltimate Life Flask",
+          "advice": "Ultimate Life Flask."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "Mana flask. You need it only for boss fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Thawing, Stone, Staunching and Grounding Charm: freeze, stun, bleeding and shock."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: NORMAL\nStone Charm",
+          "advice": "Thawing, Stone, Staunching and Grounding Charm: freeze, stun, bleeding and shock."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: NORMAL\nStaunching Charm",
+          "advice": "Thawing, Stone, Staunching and Grounding Charm: freeze, stun, bleeding and shock."
+        },
+        {
+          "slot": "Charm 4",
+          "item": "Rarity: NORMAL\nGrounding Charm",
+          "advice": "Thawing, Stone, Staunching and Grounding Charm: freeze, stun, bleeding and shock."
+        }
+      ],
+      "gear_priorities": [
+        "Better physical rolls on both daggers.",
+        "Life, Evasion and Energy Shield.",
+        "Mana leech on both daggers.",
+        "A Coin with a useful suffix."
+      ],
+      "notes": [
+        "Buttons: 1 in maps and on bosses.",
+        "Defence: 3,064 Life, 2,306 Energy Shield, 6,025 Evasion, 40% chance to evade, 16% to deflect, 68% chaos resistance, no Armour or block. Hit pool 20,267, largest physical hit 5,370.",
+        "The page figure, 11,219, is your own strikes against a pinnacle boss; one dash does 9,168. Our estimates: about 99,800 in total with seven Shades, 87,100 with one +1 to Shade Limit dagger, 74,500 with none.",
+        "A normal Tier 15 monster has 24,852 Life. Against it Path of Building gives 2,722 per attack and 6,590 per dash, so from nothing you kill in four attacks, about 1.5 seconds. With seven Shades out, one Final Strike does it.",
+        "Mana on a boss: costs 114 per second, returns 66 by regeneration and 63 by leech. With nothing to hit you lose 48 per second from a pool of 543, about 11 seconds.",
+        "With the first milestones of a killstreak (up to 250) Path of Building gives about 12,700 for your strikes and a hit pool of about 23,000. A pinnacle arena has no kills, so count on neither.",
+        "8 Spirit is left over: too little for another support. '+1 to Shade Limit' is not modelled by Path of Building."
+      ],
+      "config": {}
+    }
+  ]
+}

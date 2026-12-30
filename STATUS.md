@@ -1,4 +1,4 @@
-# Status on 2026-12-30, 16:40
+# Status on 2026-12-30, 17:00
 
 Working notes for whoever picks this up next. Delete this file once every ascendancy has a published guide.
 
@@ -35,9 +35,10 @@ Working notes for whoever picks this up next. Delete this file once every ascend
 | chronomancer (Slow Thunder) | Published. One held key. The page figure counts one orb; whether several orbs strike the same boss is untested |
 | warbringer (Gong Bearer) | Published. One held key. Half of the boss estimate is the slash that answers a hit; whether a blocked hit triggers it is inferred, and the stun bar is untested |
 | ritualist (Stormblood Leaper) | Published. One held key. Nearly all damage is bleeding that counts lightning through one passive; if that fails in game the fallback is well under half |
+| assassin (Shade Chorus) | Published. One held key. The page figure is the character's own strikes; the total with seven Shades is a hand estimate and rests on a dagger modifier Path of Building does not count |
 | pathfinder (The Regiment) | Published. Nothing pressed from early Act 1. A skeleton army; the ascendancy adds points and defence, not damage. Nobody has confirmed it clears tier 15 |
 
-The other 5 ascendancies are being written three at a time (gemling-legionnaire, assassin and shaman at the time of writing); the index lists them as not written until each is published.
+The other 4 ascendancies are being written three at a time (gemling-legionnaire, shaman and master-at-arms at the time of writing); the index lists them as not written until each is published.
 
 ## How a build gets finished
 

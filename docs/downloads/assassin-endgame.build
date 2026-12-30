@@ -1,0 +1,636 @@
+{
+ "name": "Shade Chorus (endgame)",
+ "author": "Low-button builds",
+ "description": "Hold one dagger skill. Every Final Strike sends all your Shades dashing through the enemy, and gear and tree raise them from three to seven.",
+ "ascendancy": "Shadow1",
+ "passives": [
+  {
+   "id": "attack_speed25",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence3",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence4",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence5",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "shadow_monk_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence9",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence10",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity6",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attack41__",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack42",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack43",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack45",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield26",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield35_",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity5",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity10",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "mana_leech10",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_leech18",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes28",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence7",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes41",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity44",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity43",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes75",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "shadow_impale18",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_impale24",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_stealth20",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_stealth5",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence25",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity9",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity7",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "shadow_stealth21",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_stealth19",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_stealth11",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_stealth4",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos8",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos6",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos35",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow1Small1",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow1Notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield30",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield36",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield32",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield31",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes35",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes22_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity41",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes26",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attack18",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_leech2",
+   "weapon_set": 0
+  },
+  {
+   "id": "accuracy30",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield16",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield10",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield9_",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield14",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield15",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield27",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_monk_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow1Small2_",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow1Notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield5",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield8",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield22",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield11",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical47",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical46",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical49",
+   "weapon_set": 0
+  },
+  {
+   "id": "physical40",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity11",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attack13_",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack14",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack16",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes40",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence81",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes39",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence19",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "witch_sorceress_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield34",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield28",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity39",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attack_speed57",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed59",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed60_",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity40",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "evasion_and_energy_shield24",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield23",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield25",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield10_",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield37",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack25",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed5",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed30",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow1Small8",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow1Notable7",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence18",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence17",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence84",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "energy_shield12",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield7",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield13",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield34_",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield16",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield35",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity59",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity58",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "melee27",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee13",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow1Small6_",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyShadow1Notable5",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee14_",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee38",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee15",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee30_",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence66",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes25",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes76",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence64",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes56",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "evasion_and_energy_shield20",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield18",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield12_",
+   "weapon_set": 0
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gem/SkillGemShadowAssault",
+   "additional_text": "Level 20. Held. Fifth socket: Mana Leech. It makes the skill pay for itself on a boss.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemInspirationTwo",
+    "Metadata/Items/Gems/SupportGemBrutalityThree",
+    "Metadata/Items/Gems/SupportGemCrescendoTwo",
+    "Metadata/Items/Gems/SupportGemHeavySwing",
+    "Metadata/Items/Gems/SupportGemSoulThief"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "additional_text": "Level 12. Automatic. 10% more Evasion per stage, up to three; a hit removes them and Gale Force strikes back. The printed Evasion leaves the stages out.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemPrecision"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemGhostDance",
+   "additional_text": "Level 20. Automatic. Being hit spends a Ghost Shroud and returns Energy Shield based on your Evasion. No printed number includes it."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+   "additional_text": "Level 12. Automatic. Clarity I beside it adds 30% Mana regeneration for 10 Spirit. A blessing every 8 to 9 seconds heals you and removes Curses and elemental ailments.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemClarity"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemAttrition",
+   "additional_text": "Level 18. Automatic. 1% more damage to rares and uniques per 2 seconds in your Presence, then Culling Strike. The page leaves it out."
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Honed Dagger}}\n<grey>{145% increased Physical Damage}\n<grey>{Adds 24 to 45 Physical Damage}\n<grey>{+3 to Level of all Melee Skills}\n<grey>{+1 to Shade Limit}\n<grey>{Leeches 8.4% of Physical Damage as Mana}\n\nHoned Dagger. The four modifiers from before, and + to Level of all Melee Skills as the fifth."
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Honed Dagger}}\n<grey>{145% increased Physical Damage}\n<grey>{Adds 24 to 45 Physical Damage}\n<grey>{+1 to Shade Limit}\n<grey>{Leeches 8.4% of Physical Damage as Mana}\n\nHoned Dagger. Physical damage twice, +1 to Shade Limit, Mana leech."
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Assassin Garb}}\n<grey>{+185 to maximum Life}\n<grey>{105% increased Evasion and Energy Shield}\n<grey>{+37% to Fire Resistance}\n<grey>{Gain Deflection Rating equal to 22% of Evasion Rating}\n<grey>{+21% to Chaos Resistance}\n\nAssassin Garb. Life, increased Evasion and Energy Shield, fire and chaos resistance, and Deflection as the fifth."
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Soaring Mask}}\n<grey>{+165 to maximum Life}\n<grey>{95% increased Evasion and Energy Shield}\n<grey>{+37% to Lightning Resistance}\n<grey>{+37% to Cold Resistance}\n\nSoaring Mask (level 75). Life, increased Evasion and Energy Shield, lightning and cold resistance."
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Vaal Wraps}}\n<grey>{+145 to maximum Life}\n<grey>{95% increased Evasion and Energy Shield}\n<grey>{+37% to Cold Resistance}\n<grey>{Leech 9.4% of Physical Attack Damage as Life}\n\nVaal Wraps (level 75). Life, increased Evasion and Energy Shield, cold resistance, Life leech."
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Quickslip Shoes}}\n<grey>{30% increased Movement Speed}\n<grey>{+145 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nQuickslip Shoes (level 75). 30% movement speed, Life, fire and chaos resistance."
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Kinetic Ring}}\n<grey>{Adds 7 to 13 Physical Damage to Attacks}\n<grey>{+125 to maximum Life}\n<grey>{Adds 12 to 21 Physical Damage to Attacks}\n<grey>{+29 to Dexterity}\n<grey>{55% increased Mana Regeneration Rate}\n\nKinetic Ring: Life, added Physical Damage, Dexterity, Mana regeneration."
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Kinetic Ring}}\n<grey>{Adds 7 to 13 Physical Damage to Attacks}\n<grey>{+125 to maximum Life}\n<grey>{Adds 12 to 21 Physical Damage to Attacks}\n<grey>{+37% to Cold Resistance}\n<grey>{55% increased Mana Regeneration Rate}\n\nKinetic Ring: Life, added Physical Damage, cold resistance, Mana regeneration."
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+48 to Spirit}\n<grey>{+145 to maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+15% to all Elemental Resistances}\n\nAbout +48 Spirit, Life, +2 to Level of all Melee Skills, all resistances. Without Spirit, turn off Attrition."
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Utility Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{20% of Flask Recovery applied Instantly}\n<grey>{+165 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+37% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nUtility Belt: Life, fire, lightning and chaos resistance."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nUltimate Life Flask."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nMana flask. You need it only for boss fights.",
+   "slot_x": 1
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Thawing Charm}}\n\nThawing, Stone, Staunching and Grounding Charm: freeze, stun, bleeding and shock.",
+   "slot_x": 2
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Stone Charm}}\n\nThawing, Stone, Staunching and Grounding Charm: freeze, stun, bleeding and shock.",
+   "slot_x": 3
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Staunching Charm}}\n\nThawing, Stone, Staunching and Grounding Charm: freeze, stun, bleeding and shock.",
+   "slot_x": 4
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Grounding Charm}}\n\nThawing, Stone, Staunching and Grounding Charm: freeze, stun, bleeding and shock.",
+   "slot_x": 5
+  }
+ ]
+}
