@@ -1,6 +1,6 @@
-# Status on 2026-12-30, 19:40
+# Status on 2026-12-30, 19:50
 
-Working notes for whoever picks this up next. Delete this file once every ascendancy has a published guide.
+Working notes for whoever picks this up next. Every ascendancy now has a published guide; what is left is under "Not yet tested" and "Known leftovers".
 
 ## Where things are
 
@@ -39,9 +39,10 @@ Working notes for whoever picks this up next. Delete this file once every ascend
 | gemling-legionnaire (Tar Wyvern) | Published. One held key. The page figure (89,266) assumes a volley pace nobody has timed; the worst case is about 28,000, and the guide gives a level 31 test and a crossbow fallback (47,096) |
 | master-at-arms (Blade Garden) | Published. One held key. Whether Living Lightning charges the blades is inferred; without it the level 90 sum is about 90,000 instead of 177,000. The Weapon Mastery and weapon set points are not in the files |
 | shaman (Silent Volley) | Published. Zero buttons in maps and on bosses. Tier 15 clear speed and Sniper survival are unverified; the page line shows one Sniper, the group figures are in the notes |
+| disciple-of-varashta (Free Reaper) | Published. One held key. Rests on the staff's Reap costing no Mana in game (the game data says 0); the fallback is held Firebolt |
 | pathfinder (The Regiment) | Published. Nothing pressed from early Act 1. A skeleton army; the ascendancy adds points and defence, not damage. Nobody has confirmed it clears tier 15 |
 
-The last ascendancy is being written (disciple-of-varashta at the time of writing); the index lists them as not written until each is published.
+All 26 ascendancies have a published guide.
 
 ## How a build gets finished
 
@@ -55,3 +56,11 @@ The last ascendancy is being written (disciple-of-varashta at the time of writin
 
 - Whether the game's Build Planner honours `level_interval` on passives. The final-only `.build` file is the fallback.
 - No build has been played in game. Each guide lists what to check first.
+
+## Known leftovers
+
+- The Invoker page shows a misleading "Spirit left over" figure: its spec lacks the `spirit` skill option the compiler now supports.
+- The guides published before Warbringer give early-act damage only against the pinnacle boss. The later ones also give the figure against a boss of the character's level.
+- Master at Arms: Path of Building cannot take a Weapon Mastery or weapon set points, so neither is in the downloaded files. The guide says to do both by hand.
+- Gemling Legionnaire: a zero-button variant (wolves and swarms, about 65,000 on paper) was found in review and not written.
+- The authors' generator scripts are in the git-ignored `out/<slug>/` folders of the worktree they were written in; a later edit to a build is easier with them.
