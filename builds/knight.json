@@ -4,6 +4,217 @@
   "class": "Duelist",
   "ascendancy": "Knight",
   "default_attribute": "Strength",
+  "tagline": "Your Squire swings a two-hand mace and does the killing. You carry the shield and the auras. From level 22 you press nothing in maps; on bosses you can raise the shield to block and to feed the Squire.",
+  "buttons": {
+    "maps": "0",
+    "bosses": "0-2",
+    "maps_detail": "From level 22: nothing. Walk near the Squire. It attacks on its own with the mace and skills you give it, and your auras are always on. From 22 to about 32 that is slow, because the Squire does not have Sunder yet. Levels 1-21: hold one attack, Rolling Slam.",
+    "bosses_detail": "Nothing is required. Optional first button: hold Resonating Shield. It blocks every blockable hit, breaks the boss's Armour for the Squire's Sunder and builds Glory. Optional second button: place War Banner when its Glory is full, which gives the Squire 25% more Attack damage and 25% increased Attack Speed. You let go of the shield to place it."
+  },
+  "summary": [
+    "Shield and Squire is a one-companion build. Esteemed Mentor grants Summon Squire: a fighter one level below you who wears the weapon and armour you hand down and uses the melee skills and warcries you socket. This one gets a two-hand mace, Sunder, Earthshatter and Infernal Cry. It revives by itself when it dies.",
+    "You are the support. A sceptre and the tree raise the damage and speed of allies in your Presence. Your own gear is almost all Life, Armour and resistances. In maps you walk with the shield down and block 36 to 40% of hits passively. On a boss you may raise it: Resonating Shield blocks every blockable hit while you hold it, and you can still walk at half speed.",
+    "Be clear about what you are choosing. Path of Building cannot compute the Squire, so the damage figure on each stage is only your own shield. We estimated the Squire by building it in Path of Building as an ordinary character with the same mace and bonuses. At the last stage that gives about 47,000 damage per Sunder hit against 24,852 life on a normal tier 15 monster. The estimate has not been tested in game, and nobody controls whom the Squire attacks."
+  ],
+  "how_it_works": [
+    {
+      "title": "The Squire is a second character",
+      "text": "Summon Squire comes from Esteemed Mentor (first ascendancy, level 22). Its text: the Squire can be given equipment in the Skills Panel, uses socketed Melee Attacks, Warcries and Marks, takes 80% less damage and has +30% to all Elemental Resistances. It can only use melee martial weapons, no Talismans. The gem page lists no Spirit reservation, and Path of Building reserves none. Published guides also put a helmet, body armour, gloves and boots on it."
+    },
+    {
+      "title": "Its damage is the mace",
+      "text": "Unlike most minions, the Squire hits with the weapon it holds. A better mace is the largest upgrade in this build. + to Level of all Minion Skills does very little: each level is only +6 to the Squire's attributes. Use a two-hand mace, because Sunder has 0.7 seconds of fixed attack time and rewards one big hit."
+    },
+    {
+      "title": "One level below you",
+      "text": "The Squire is one level lower than you, so a weapon or gem that needs your exact level does not work on it yet. That is why its gems here are level 8 at 31, 17 at 78 and 19 at 90."
+    },
+    {
+      "title": "Three different skills",
+      "text": "The Squire deals 20% more damage for each different skill it used in the past 8 seconds: 60% more with all three. Sunder is the main hit, a fissure with shockwaves from enemies it strikes. Earthshatter leaves pillars, and warcries near a pillar shatter it, so the Squire's own Infernal Cry sets off the explosions. Infernal Cry also makes enemies combust when they die."
+    },
+    {
+      "title": "Sockets",
+      "text": "Two at level 22, three at 36, four at 64 and five at 90, shared between skills and supports. Skills go first: Rolling Slam and Infernal Cry at level 22, Earthshatter in place of Rolling Slam from 23, then Sunder from 32, then Feeding Frenzy II (35% more damage dealt, 30% more taken), then Hulking Minions (20% more damage and life)."
+    },
+    {
+      "title": "Your part: Presence",
+      "text": "The sceptre and Warlord Leader give allies in your Presence increased damage, and Mass Hysteria gives them attack speed. Presence starts at a 4 metre radius; Warlord Leader, Knight of Tarcus and the late sceptre enlarge it. Outside it the Squire loses more than half of its increased damage, so stay close."
+    },
+    {
+      "title": "What raising the shield adds",
+      "text": "Resonating Shield is optional. While held, you block all blockable hits, each shockwave breaks Armour (1,537 per hit at the last stage), and Deadly Resolve answers hits with a slash of about 2,550 damage. Each slash spends a stage, and you gain one stage per second. Sunder applies Sundered Armour to enemies whose Armour is fully broken: 25% additional increased Physical damage taken. Hits also build Glory for War Banner: by the gem text about 10 per hit on a boss, so 100 in about 7 seconds."
+    },
+    {
+      "title": "Why it is not needed in maps",
+      "text": "Holding halves your movement speed and costs mana: 28.2 per second against 26.6 regenerated at the last stage. The mana lasts minutes, but the pace does not. The Squire kills packs without broken Armour. Raise the shield for a rare monster that hurts you, then let go."
+    },
+    {
+      "title": "What keeps you alive with the shield down",
+      "text": "Armour, Life, passive block (36%, 40% at the last stage) and regeneration. Righteous Bastion turns 25% of blocked damage into Guard for 4 seconds. Life regeneration is 217 per second at the last stage, Time of Need heals 628 every 8.1 seconds and removes Curses and Elemental Ailments, and In the Thick of It adds 2.5% of Life per second while you are Surrounded. Unwavering Stance means you cannot be Light Stunned."
+    },
+    {
+      "title": "What block does not stop",
+      "text": "A blocked hit still builds stun, you cannot block while Stunned or Frozen, and boss skills with a red glow cannot be blocked at all: walk or dodge out of those. Ground effects and damage over time also ignore block. A stun threshold of 15,587 and the Stone and Thawing Charms cover the first two."
+    },
+    {
+      "title": "When the Squire dies",
+      "text": "It comes back after 15 seconds. Until then you have the slash and two weak Skeletal Warriors, which will not clear a pack. Raise the shield and wait. Emergency Aid (level 66 to 78) makes the Squire drink your Life Flask at low life, so leave that flask charged for it."
+    },
+    {
+      "title": "Ezomyte Standard",
+      "text": "Bannerlord of the Ezomyte makes your placed War Banner curse enemies inside its area. Socket Enfeeble: by the gem texts a level 20 Standard with a level 20 Enfeeble is about 19% less damage dealt by the enemy. The Standard ignores the curse's Intelligence need, but Path of Building does not, so the curse is missing from the Path of Building file. Add it yourself, at the highest level you can use: a low-level Enfeeble does not affect high-level enemies."
+    }
+  ],
+  "strengths": [
+    "Zero skills pressed from level 22, in maps and on bosses. Both boss buttons are optional.",
+    "The Squire has its own gear, so every old mace and armour piece you replace has a use.",
+    "Tough for a character that presses nothing: 31,637 effective hit pool, 12,745 Armour, 40% block and 75% to all resistances including chaos at the last stage.",
+    "The Squire takes 80% less damage and revives by itself.",
+    "All 200 Spirit is in use, and no unique item or rare gem is needed.",
+    "You kill nothing yourself, so your gear can be all defence."
+  ],
+  "weaknesses": [
+    "One companion does nearly all the damage. While it is dead you cannot clear.",
+    "Path of Building does not compute the Squire. Every Squire figure here is our estimate.",
+    "You cannot aim it. It may chase the wrong target or stand still; patch 1.0.1 improved this but did not promise more.",
+    "Levels 22 to 32 are slow: no Sunder yet.",
+    "You must stay near the Squire. Running ahead leaves it behind and outside your Presence.",
+    "The largest physical hit you survive with the shield down is 4,474 at the last stage. Unblockable boss slams must be dodged.",
+    "Two sets of gear to keep up: yours and the Squire's mace."
+  ],
+  "originality": "This is a variant of a known idea, not a new one. The Squire is on 83% of self-found Knights, Resonating Shield is on about a third of trade Knights, and War Banner is on 93% of self-found Knights. A published Strength-stacking Squire Knight also lets the Squire fight with Earthshatter and Infernal Cry and also uses Sturdy Ally. What is ours: a sceptre in the Knight's hand so that every bonus goes to the Squire, Sunder in a two-hand mace as the main hit, no unique items, no Strength stacking, and a shield that is raised only to protect the Knight and break Armour for the Squire. Most published Knights attack for themselves and treat the Squire as a helper.",
+  "evidence": "Knight is 6.1% of the self-found ladder (poe.ninja, 18 days into the league), and Summon Squire is on 620 of 10,422 self-found characters. That proves the class, not this setup: the ladder does not show who deals the damage. One published guide says its Squire deals little damage compared with the player, but that Squire holds unique weapons chosen for charges, not damage. The mechanics here come from the gem texts on poe2db and Path of Building's data. The Squire's damage is our estimate: an ordinary Path of Building character one level lower, with the mace, gloves, gems and bonuses listed, against a normal monster of the area's level.",
+  "verify_in_game": [
+    {
+      "claim": "The Squire's damage carries tier 15 maps. Estimate at the last stage: about 47,000 per Sunder hit, or about 30,000 without any + to Level of all Melee Skills, against 24,852 life on a normal level 79 monster.",
+      "status": "unverified",
+      "if_false": "Stay in the highest tier where normal monsters die in two hits. Upgrade the mace first, then the sceptre's ally damage. Hold Resonating Shield on rares so that Sunder hits broken Armour."
+    },
+    {
+      "claim": "The Squire uses all three socketed skills often enough to keep the 20% more damage from each. Patch 1.0.1 says it falls back on default attacks less often. We found no text on whether it pays Mana for them.",
+      "status": "unverified",
+      "if_false": "If it ignores Earthshatter or wastes time on it, replace Earthshatter with Rapid Attacks II. You lose 20% more damage and Sunder comes faster."
+    },
+    {
+      "claim": "Increased damage, attack speed and added damage for Allies in your Presence, and Companion passives, all apply to the Squire. Its gem is tagged Minion and Companion.",
+      "status": "inferred",
+      "if_false": "Put a stronger mace first and swap the sceptre's ally modifiers for Life-saving ones such as Presence area and ally resistances."
+    },
+    {
+      "claim": "The Squire wears gloves, helmet, body armour and boots, and modifiers such as + to Level of all Melee Skills on its gear raise its socketed skills. The gem says only that it can be given equipment; two published guides list these slots, and one says those glove modifiers raise its damage.",
+      "status": "inferred",
+      "if_false": "Use maces with Physical Damage instead of melee skill levels. The estimate then falls to about 30,000 per Sunder hit."
+    },
+    {
+      "claim": "Feeding Frenzy II and Hulking Minions work on the Squire. The gem's support list on poe2db includes both.",
+      "status": "inferred",
+      "if_false": "Socket Rapid Attacks II or a fourth attack such as Forge Hammer instead."
+    },
+    {
+      "claim": "Summon Squire reserves no Spirit. The gem page and Path of Building list none.",
+      "status": "inferred",
+      "if_false": "You use all 200 Spirit. Remove Vitality II first (40 Spirit), then Scavenged Plating (30)."
+    },
+    {
+      "claim": "The Squire survives tier 15 often enough with hand-me-down armour. It takes 80% less damage, and 30% more with Feeding Frenzy II.",
+      "status": "unverified",
+      "if_false": "Swap Feeding Frenzy II for Last Gasp (it fights on for 4 seconds after a killing blow), or for Meat Shield II, which costs 40% of its damage."
+    },
+    {
+      "claim": "Emergency Aid makes the Squire use your Life Flask without a press from you.",
+      "status": "inferred",
+      "if_false": "Refund the keystone only. The six points before it are still the road to the companion passives."
+    },
+    {
+      "claim": "Sunder used by the Squire counts Armour that your Resonating Shield broke. Fully Broken Armour is a state of the enemy, and Sunder's text only asks for that.",
+      "status": "inferred",
+      "if_false": "The shield is then for blocking and Glory only. Nothing else changes."
+    },
+    {
+      "claim": "Holding Resonating Shield on a boss builds 100 Glory in about 7 seconds: unique monsters have 20 Power, War Banner gains half from them, and you hit about 1.6 times per second.",
+      "status": "inferred",
+      "if_false": "Place the banner when it lights up. From level 66 Lead the Crusade also fills it in about 67 seconds with no input."
+    },
+    {
+      "claim": "Enfeeble socketed in Ezomyte Standard works at full gem level without its Intelligence. The Standard's text says socketed Curse Skills ignore Attribute Requirements.",
+      "status": "inferred",
+      "if_false": "Leave the Standard empty and take Bannerlord of the Vaal: allies in its Blood Fields recoup 30% of damage taken as Life."
+    },
+    {
+      "claim": "Guard from Righteous Bastion comes from passive blocks as well as from the raised shield. The text only says Damage Blocked.",
+      "status": "inferred",
+      "if_false": "Raise the shield more often against rare monsters."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "Two-hand mace with high Physical Damage",
+      "why": "The Squire's weapon and the largest upgrade in the build. Any mace a guild member has outgrown will do if its required level is below yours. Look for increased Physical Damage, added Physical Damage and + to Level of all Melee Skills. Optional: a vendor or crafted mace works."
+    },
+    {
+      "item": "Strength gloves with added Physical Damage and + to Level of all Melee Skills",
+      "why": "For the Squire, not for you. +2 rolls from item level 41. Optional."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "The Squire's mace",
+      "steps": [
+        "Take a white or magic two-hand mace with a base near your level: Leaden Greathammer (33), Totemic Greatclub (50), Greatmace (54), Giant Maul (61), Massive Greathammer (77).",
+        "Check vendors after every level-up. They sell two-hand maces from Act 1.",
+        "On a good base: Orb of Transmutation, Orb of Augmentation, Regal Orb. Keep it if it shows increased Physical Damage or added Physical Damage.",
+        "Prefixes, best tiers by item level: increased Physical Damage 85-109% from 33, 110-134% from 46, 135-154% from 60, 155-169% from 75. Added Physical Damage improves at 46, 54, 60, 65 and 75.",
+        "Suffixes: + to Level of all Melee Skills (+3 from 36, +4 from 55, +5 from 81), then increased Attack Speed.",
+        "Put runes for increased Physical Damage in its sockets.",
+        "Put Forgemarks on the bad modifiers before the first reforge at Varric's bench, then fill open slots with Exalted Orbs."
+      ]
+    },
+    {
+      "slot": "Weapon 1 (your sceptre)",
+      "steps": [
+        "Any sceptre gives 100 Spirit. Rattling Sceptre has no attribute need and adds two free Skeletal Warriors, which only soak hits.",
+        "First prefix: Allies in your Presence deal increased Damage (55-64% from item level 33, 75-89% from 60, 90-104% from 70, 105-119% from 82).",
+        "Second prefix: Allies in your Presence deal added Attack Physical Damage. A slow, heavy Sunder multiplies it.",
+        "Suffixes: Allies in your Presence have increased Attack Speed (14-16% from 55), increased Presence Area of Effect, ally Elemental Resistances.",
+        "Do not pay for + to Level of all Minion Skills. It adds 6 attributes per level to the Squire."
+      ]
+    },
+    {
+      "slot": "Weapon 2 (your shield)",
+      "steps": [
+        "Tower Shields only need Strength. Pick the newest base for its Armour.",
+        "Prefixes: + to maximum Life, increased Armour, + to Armour. Suffixes: resistance, + to Stun Threshold."
+      ]
+    },
+    {
+      "slot": "Your armour",
+      "steps": [
+        "Strength bases. Prefixes: Life and increased Armour. Suffixes: the resistances you miss.",
+        "Greater resistance essences on a magic item guarantee 31-35% of one resistance; then use a Regal Orb.",
+        "Give each replaced piece to the Squire: Life, Armour and resistances help it, and movement speed on its boots helps it keep up."
+      ]
+    },
+    {
+      "slot": "Rings",
+      "steps": [
+        "Ruby and Sapphire Rings carry fire and cold resistance on the base.",
+        "Add lightning and chaos resistance as suffixes. Chaos starts to matter in Act 4: 12-15% rolls from item level 44, 16-19% from 56, 20-23% from 68, 24-27% from 81."
+      ]
+    }
+  ],
+  "endgame": {
+    "atlas": "Favour open maps with dense packs, where the Squire always has a target and you can stay beside it. Breach and similar content that comes to you is good, because you stand still and the fissures run through the crowd. Avoid monsters that reflect or strongly resist physical damage, extra monster speed, and maps with several bosses. Avoid long corridors of small rooms: the Squire is slow to follow. Wait for it before a boss door.",
+    "upgrades": [
+      "A better mace for the Squire: 170%+ increased Physical Damage needs item level 82, +5 to Level of all Melee Skills item level 81.",
+      "Gloves for the Squire with added Physical Damage, Attack Speed and +2 to Level of all Melee Skills.",
+      "Sceptre with 105-119% Allies in your Presence deal increased Damage and ally added Physical Damage from the top tier (item level 75).",
+      "Level 20 gems in the Squire when you reach level 91.",
+      "Quality on Sunder and Earthshatter.",
+      "Passive points after 90: Cruel Methods and the jewel socket behind it (four points), with an Emerald that has Companions deal increased Damage."
+    ],
+    "pinnacle": "The quest versions of the Arbiters allow unlimited revives and are the target. Hold the shield between the big attacks, dodge everything with a red glow, and place War Banner when it is ready. If the Squire dies, survive 15 seconds and carry on. The repeatable versions are not a goal for this build: arenas full of unblockable and area attacks kill companions, and you have no damage of your own."
+  },
   "config": {},
   "stages": [
     {
@@ -11,10 +222,22 @@
       "label": "Act 1",
       "level": 15,
       "passives": [
+        "#59779",
+        "#11311",
+        "#38057",
+        "#34061",
         "Untouchable",
+        "#14926",
         "Hard to Kill",
+        "#28510",
+        "#45969",
+        "#25374",
+        "#16168",
+        "#54232",
         "Relentless",
+        "#47150",
         "Effortless Grace",
+        "#27726",
         "Sturdy Metal",
         "#18629"
       ],
@@ -26,43 +249,32 @@
       ],
       "skills": [
         {
-          "gem": "Earthquake",
+          "gem": "Rolling Slam",
           "level": 5,
           "supports": [
             "Brutality I",
-            "Fist of War I"
-          ],
-          "main": true
-        },
-        {
-          "gem": "Resonating Shield",
-          "level": 5,
-          "supports": [
-            "Steadfast I",
             "Efficiency I"
-          ]
+          ],
+          "main": true,
+          "note": "Held. Your one button: two slams while you step forward. Efficiency I keeps the mana cost at 18."
         },
         {
-          "gem": "Magma Barrier",
-          "level": 4
+          "gem": "Herald of Ash",
+          "level": 4,
+          "note": "Automatic. 30 Spirit. Enemies you overkill explode and ignite those around them. It needs a martial weapon, so it stops when you switch to the sceptre."
         }
       ],
-      "goal": "",
-      "passive_notes": "",
+      "goal": "Level as a two-hand mace fighter with one held attack. The mace becomes the Squire's first weapon.",
+      "passive_notes": "Armour, Life regeneration and Strength on the road every later stage uses. The Block chance on Untouchable and the last node does nothing until you carry a shield in Act 2. No attack nodes, because they would be refunded.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: MAGIC\nSlim Mace\nItem Level: 12\nAdds 5 to 9 Physical Damage\n9% increased Attack Speed",
-          "advice": "Until the Squire arrives at level 22 you kill with Rolling Slam, so you still need a real weapon. Any one-hand mace with added Physical Damage works. Replace it every few levels from vendors."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nDusk Bastion\nBraced Tower Shield\nItem Level: 13\nImplicits: 1\nGrants Skill: Raise Shield\n+24 to maximum Life\n20% increased Armour\n+9% to Fire Resistance",
-          "advice": "Start using Tower Shields now. Resonating Shield (level 14) and Magma Barrier both need one."
+          "item": "Rarity: MAGIC\nForge Maul\nItem Level: 12\n56% increased Physical Damage\n9% increased Attack Speed",
+          "advice": "The best two-hand mace you can find, for Physical Damage. Forge Maul needs level 11. Check vendors every few levels. At level 22 this mace goes to the Squire."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nStorm Shell\nIron Cuirass\nItem Level: 12\n+25 to maximum Life\n20% increased Armour\n+12% to Lightning Resistance",
+          "item": "Rarity: RARE\nStorm Shell\nIron Cuirass\nItem Level: 13\n+25 to maximum Life\n20% increased Armour\n+12% to Lightning Resistance",
           "advice": "Strength body armour only. Sturdy Metal on the tree raises Armour from this slot by 80%."
         },
         {
@@ -103,16 +315,27 @@
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nGreater Life Flask\nItem Level: 10",
-          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+          "advice": "Keep the best Life Flask base your level allows."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nGreater Mana Flask\nItem Level: 10",
-          "advice": "Rolling Slam and the shield channel both drink mana this early. Keep this flask up to date."
+          "advice": "Rolling Slam drinks mana this early. Keep this flask up to date."
         }
       ],
-      "gear_priorities": [],
-      "notes": [],
+      "gear_priorities": [
+        "A two-hand mace with Physical Damage. It is all your damage.",
+        "Life on every piece.",
+        "Movement speed on boots.",
+        "Cold resistance before Count Geonor."
+      ],
+      "notes": [
+        "1 button: hold Rolling Slam. The ascendancy does not exist before level 22.",
+        "Path of Building shows no damage for Rolling Slam. By hand from the gem text with the listed mace, one full use is about 160 damage; a normal level 15 monster has 134 life.",
+        "Rolling Slam costs 18 mana and you have 104, so about six uses. Drink the mana flask freely.",
+        "The Gembloom Skull (+30 Spirit) from the King in the Mists pays for Herald of Ash.",
+        "Keep any sceptre and Tower Shield that drop. You need both at level 22."
+      ],
       "config": {}
     },
     {
@@ -121,10 +344,25 @@
       "level": 31,
       "passives": [
         "Defender's Resolve",
-        "Perpetual Motion",
+        "#53589",
+        "#48670",
+        "#51299",
+        "#35265",
+        "#31903",
+        "#38876",
+        "#61490",
+        "#10305",
+        "#45586",
         "Warlord Leader",
+        "#62640",
+        "#38501",
+        "#24880",
         "Mass Hysteria",
-        "#17294"
+        "#17294",
+        "#19330",
+        "#27501",
+        "Mass Rejuvenation",
+        "#18742"
       ],
       "ascendancy": [
         "Esteemed Mentor"
@@ -138,62 +376,68 @@
       ],
       "skills": [
         {
-          "gem": "Resonating Shield",
-          "level": 9,
-          "supports": [
-            "Efficiency I",
-            "Steadfast I",
-            "Armour Demolisher I"
-          ],
-          "main": true
-        },
-        {
           "granted": "Summon Squire",
           "level": 9,
           "supports": [
             {
               "gem": "Earthshatter",
-              "level": 9
+              "level": 8
             },
             {
               "gem": "Infernal Cry",
-              "level": 9
+              "level": 8
             }
-          ]
+          ],
+          "note": "Automatic from level 22. Two sockets: Earthshatter (from level 23) and Infernal Cry, at gem level 8 because the Squire is level 30. Give it your old two-hand mace."
+        },
+        {
+          "gem": "Resonating Shield",
+          "level": 9,
+          "supports": [
+            "Efficiency I",
+            "Steadfast I"
+          ],
+          "main": true,
+          "note": "Optional, held. For bosses and dangerous rares, not for maps. Blocks every blockable hit and breaks Armour; you walk at half speed. 12.7 mana per second against 11.8 regenerated."
         },
         {
           "gem": "Magma Barrier",
-          "level": 9
+          "level": 9,
+          "note": "Automatic. 30 Spirit. 25% increased Block chance at all times. Its lava burst and Endurance Charge need a block with the shield raised."
         },
         {
-          "gem": "Scavenged Plating",
-          "level": 9
+          "gem": "Overwhelming Presence",
+          "level": 9,
+          "note": "Automatic aura, 30 Spirit. Enemies near you are easier to stun, for you and for the Squire's slams."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 8,
+          "note": "Automatic. 30 Spirit. Heals you every 8 to 9 seconds and removes Curses and Elemental Ailments. Needs 17 Intelligence at this level; one travel node covers it."
         },
         {
           "gem": "War Banner",
-          "level": 4
-        },
-        {
-          "gem": "Attrition",
-          "level": 4
+          "level": 4,
+          "note": "30 Spirit. 25% more Attack damage and 25% increased Attack Speed for the Squire near it, for 10 seconds. Optional: place it on a boss when Glory is full. Skipping it costs nothing in maps. It stays at level 4 on purpose: higher levels need Dexterity and only widen it."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 9
+          "level": 9,
+          "note": "Automatic and free: the sceptre grants two that reserve no Spirit. They distract enemies. Their damage does not matter."
         }
       ],
-      "goal": "",
-      "passive_notes": "",
+      "goal": "Take Esteemed Mentor at level 22, hand the mace to the Squire and switch to sceptre and shield.",
+      "passive_notes": "Warlord Leader and the nodes before it give allies 64% increased damage and you 40% Presence area. Mass Hysteria is 6% attack speed for allies. Mass Rejuvenation regenerates 1% of your Life per second for the Squire. Take Warlord Leader first.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: MAGIC\nRattling Sceptre\nItem Level: 28\nImplicits: 1\nGrants Skill: Level 9 Skeletal Warrior Minion\nAllies in your Presence deal 49% increased Damage\n32% increased Mana Regeneration Rate",
-          "advice": "Swap the mace for a sceptre as soon as the Squire can kill on its own. Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear."
+          "item": "Rarity: MAGIC\nRattling Sceptre\nItem Level: 29\nImplicits: 1\nGrants Skill: Level 9 Skeletal Warrior Minion\nAllies in your Presence deal 49% increased Damage\n32% increased Mana Regeneration Rate",
+          "advice": "Swap to the sceptre when the Squire arrives at level 22. Any sceptre gives 100 Spirit. Rattling Sceptre has no attribute need and adds two free Skeletal Warriors. Look for the prefix Allies in your Presence deal increased Damage: it is the largest Squire bonus you can wear."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nDusk Bastion\nRampart Tower Shield\nItem Level: 29\nImplicits: 1\nGrants Skill: Raise Shield\n+48 to maximum Life\n34% increased Armour\n+18% to Cold Resistance",
-          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+          "advice": "Must be a Tower Shield or another Strength shield. Armour on it also feeds the shockwave and Magma Spray damage. Give the old one away: the Squire uses a two-hand mace."
         },
         {
           "slot": "Body Armour",
@@ -213,12 +457,12 @@
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nIron Stride\nTrimmed Greaves\nItem Level: 28\n15% increased Movement Speed\n+42 to maximum Life\n+18% to Cold Resistance",
-          "advice": "Movement Speed first. You walk at half speed while the shield is up, so every point counts double."
+          "advice": "Movement Speed first. Walking is all you do in this build."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nCalm Locket\nAzure Amulet\nItem Level: 26\nImplicits: 1\n25% increased Mana Regeneration Rate\n+44 to maximum Life\n+17% to Lightning Resistance",
-          "advice": "The Azure base gives Mana Regeneration, which is what pays for the shield channel."
+          "advice": "The Azure base gives Mana Regeneration, which pays for the shield when you hold it."
         },
         {
           "slot": "Ring 1",
@@ -233,26 +477,37 @@
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nHide Cinch\nPlate Belt\nItem Level: 26\nImplicits: 2\n+150 to Armour\nHas 1 Charm Slot\n+46 to maximum Life\n+17% to Fire Resistance\n+62 to Stun Threshold",
-          "advice": "Belts can roll flat Stun Threshold. Start collecting it: a Heavy Stun is what ends a hold."
+          "advice": "Life and a resistance. Flat Stun Threshold is a good third: a blocked hit still builds stun."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nGiant Life Flask\nItem Level: 24",
-          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+          "advice": "Keep the best Life Flask base your level allows."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nGiant Mana Flask\nItem Level: 24",
-          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+          "advice": "For long holds of the shield. In maps you spend no mana."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
-          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+          "advice": "Fires by itself when you are Stunned and stops further stuns for a moment."
         }
       ],
-      "gear_priorities": [],
-      "notes": [],
+      "gear_priorities": [
+        "For the Squire: a two-hand mace at its level. Temple Maul (level 28) with about 70% increased Physical Damage.",
+        "Sceptre with Allies in your Presence deal increased Damage.",
+        "Tower Shield with Life and Armour.",
+        "Lightning and fire resistance: 69% and 66% listed, slightly under the cap."
+      ],
+      "notes": [
+        "Buttons: 1 until level 22 (Rolling Slam), then 0. If packs take too long before Act 3, keep the mace yourself, hold Rolling Slam and give the Squire a spare one.",
+        "Do the Trial of the Sekhemas at level 22. Give the Squire Rolling Slam and Infernal Cry. Swap Rolling Slam for Earthshatter at level 23: that gem needs level 22, and the Squire is one level below you.",
+        "Our estimate for the Squire at level 30: about 260 per Earthshatter slam, pillar explosions not counted, against 637 life on a normal level 31 monster. This is the slowest part of the build.",
+        "The Squire is one level below you. It cannot use Sunder until you are level 32.",
+        "Path of Building's 11.27 damage per second is your shield alone."
+      ],
       "config": {}
     },
     {
@@ -260,12 +515,24 @@
       "label": "Act 3",
       "level": 45,
       "passives": [
-        "Mass Rejuvenation",
-        "Presence Present",
         "Titan's Determination",
+        "#11916",
+        "#28370",
+        "#63526",
+        "#48635",
+        "#21755",
+        "#9825",
         "Natural Immunity",
-        "#44659",
-        "#36629"
+        "#56608",
+        "#56978",
+        "#21274",
+        "#39298",
+        "#38814",
+        "#17118",
+        "#18923",
+        "#8789",
+        "#16938",
+        "#29930"
       ],
       "ascendancy": [
         "Righteous Bastion"
@@ -280,19 +547,13 @@
       ],
       "skills": [
         {
-          "gem": "Resonating Shield",
-          "level": 11,
-          "supports": [
-            "Deadly Resolve",
-            "Efficiency II",
-            "Steadfast II"
-          ],
-          "main": true
-        },
-        {
           "granted": "Summon Squire",
           "level": 11,
           "supports": [
+            {
+              "gem": "Sunder",
+              "level": 11
+            },
             {
               "gem": "Earthshatter",
               "level": 11
@@ -300,50 +561,64 @@
             {
               "gem": "Infernal Cry",
               "level": 11
-            },
-            {
-              "gem": "Sunder",
-              "level": 11
             }
-          ]
+          ],
+          "note": "Automatic. Sunder from level 32, all three skills from level 36. Mace: Leaden Greathammer. Any Strength gloves with added Physical Damage help."
+        },
+        {
+          "gem": "Resonating Shield",
+          "level": 11,
+          "supports": [
+            "Deadly Resolve",
+            "Efficiency I",
+            "Armour Demolisher II"
+          ],
+          "main": true,
+          "note": "Optional, held. For bosses and dangerous rares, not for maps. Blocks every blockable hit and breaks Armour; you walk at half speed. 14.5 mana per second against 12.8 regenerated. Deadly Resolve slashes at enemies that hit you."
         },
         {
           "gem": "Magma Barrier",
-          "level": 11
-        },
-        {
-          "gem": "Scavenged Plating",
-          "level": 11
-        },
-        {
-          "gem": "War Banner",
-          "level": 4
-        },
-        {
-          "gem": "Attrition",
-          "level": 4
+          "level": 11,
+          "note": "Automatic. 30 Spirit. 25% increased Block chance at all times. Its lava burst and Endurance Charge need a block with the shield raised."
         },
         {
           "gem": "Overwhelming Presence",
-          "level": 11
+          "level": 11,
+          "note": "Automatic aura, 30 Spirit. Enemies near you are easier to stun, for you and for the Squire's slams."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 10,
+          "note": "Automatic. 30 Spirit. Heals you every 8 to 9 seconds and removes Curses and Elemental Ailments. Its level is held down by Intelligence, not by your level."
+        },
+        {
+          "gem": "War Banner",
+          "level": 4,
+          "note": "30 Spirit. 25% more Attack damage and 25% increased Attack Speed for the Squire near it, for 10 seconds. Optional: place it on a boss when Glory is full. Skipping it costs nothing in maps. It stays at level 4 on purpose: higher levels need Dexterity and only widen it."
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 11,
+          "note": "Automatic. 30 Spirit. Works while you hold the shield: each enemy whose Armour you fully break gives stacks of 4% more Armour. A boss gives all 10 at once."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 12
+          "level": 12,
+          "note": "Automatic and free: the sceptre grants two that reserve no Spirit. They distract enemies. Their damage does not matter."
         }
       ],
-      "goal": "",
-      "passive_notes": "",
+      "goal": "Sunder goes into the Squire and packs start to die in one hit.",
+      "passive_notes": "Strength travel, then the first Companion nodes: 36% increased Companion damage and Life for the Squire. Natural Immunity and Titan's Determination give stun threshold.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 42\nImplicits: 1\nGrants Skill: Level 12 Skeletal Warrior Minion\nAllies in your Presence deal 59% increased Damage\nAllies in your Presence have 12% increased Attack Speed\n43% increased Mana Regeneration Rate",
-          "advice": "Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear. The suffix \"Allies in your Presence have % increased Attack Speed\" is the second one to want."
+          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 42\nImplicits: 1\nGrants Skill: Level 12 Skeletal Warrior Minion\nAllies in your Presence deal 59% increased Damage\nAllies in your Presence have 12% increased Attack Speed\nAllies in your Presence deal 5 to 9 added Attack Physical Damage",
+          "advice": "Allies in your Presence deal increased Damage first. Then added Attack Physical Damage for allies and ally Attack Speed. Skip minion levels: they do almost nothing for the Squire."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nDusk Bastion\nStone Tower Shield\nItem Level: 42\nImplicits: 1\nGrants Skill: Raise Shield\n+84 to maximum Life\n48% increased Armour\n+23% to Cold Resistance",
-          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+          "advice": "Must be a Tower Shield or another Strength shield. Armour on it also feeds the shockwave and Magma Spray damage."
         },
         {
           "slot": "Body Armour",
@@ -388,17 +663,17 @@
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nColossal Life Flask\nItem Level: 40",
-          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+          "advice": "Keep the best Life Flask base your level allows."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nColossal Mana Flask\nItem Level: 40",
-          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+          "advice": "For long holds of the shield. In maps you spend no mana."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
-          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+          "advice": "Fires by itself when you are Stunned and stops further stuns for a moment."
         },
         {
           "slot": "Charm 2",
@@ -406,8 +681,19 @@
           "advice": "Fires by itself when you are Frozen. Freeze is the other way a blocker gets locked in place."
         }
       ],
-      "gear_priorities": [],
-      "notes": [],
+      "gear_priorities": [
+        "Squire's mace: Leaden Greathammer (level 33) with increased and added Physical Damage.",
+        "All three elemental resistances at 75%.",
+        "Life: 1,616 listed.",
+        "Sceptre with ally damage and ally attack speed."
+      ],
+      "notes": [
+        "Buttons: 0 in maps, 0-2 on bosses.",
+        "The Squire has two sockets until level 36: use Sunder and Earthshatter from level 32. Infernal Cry returns with the third socket.",
+        "Our estimate: about 2,700 per Sunder hit against 1,841 life on a normal level 45 monster.",
+        "Trial of Chaos at level 38: take Righteous Bastion.",
+        "You have no chaos resistance yet. Leave chaos ground at once."
+      ],
       "config": {}
     },
     {
@@ -415,8 +701,14 @@
       "label": "Act 4",
       "level": 53,
       "passives": [
+        "#32943",
+        "Sic 'Em",
+        "#44659",
+        "#36629",
+        "#26532",
+        "#46023",
+        "#26324",
         "Polished Iron",
-        "Cruel Methods",
         "#37612",
         "#13279",
         "#61657",
@@ -448,20 +740,13 @@
       ],
       "skills": [
         {
-          "gem": "Resonating Shield",
-          "level": 13,
-          "supports": [
-            "Deadly Resolve",
-            "Efficiency II",
-            "Steadfast II",
-            "Armour Demolisher II"
-          ],
-          "main": true
-        },
-        {
           "granted": "Summon Squire",
           "level": 13,
           "supports": [
+            {
+              "gem": "Sunder",
+              "level": 13
+            },
             {
               "gem": "Earthshatter",
               "level": 13
@@ -469,50 +754,65 @@
             {
               "gem": "Infernal Cry",
               "level": 13
-            },
-            {
-              "gem": "Sunder",
-              "level": 13
             }
-          ]
+          ],
+          "note": "Automatic. Keep the three gems one step behind your level. Mace: Totemic Greatclub."
+        },
+        {
+          "gem": "Resonating Shield",
+          "level": 13,
+          "supports": [
+            "Deadly Resolve",
+            "Efficiency II",
+            "Armour Demolisher II",
+            "Steadfast II"
+          ],
+          "main": true,
+          "note": "Optional, held. For bosses and dangerous rares, not for maps. Blocks every blockable hit and breaks Armour; you walk at half speed. 16.4 mana per second against 16.2 regenerated. Deadly Resolve slashes at enemies that hit you."
         },
         {
           "gem": "Magma Barrier",
-          "level": 13
-        },
-        {
-          "gem": "Scavenged Plating",
-          "level": 13
-        },
-        {
-          "gem": "War Banner",
-          "level": 4
-        },
-        {
-          "gem": "Attrition",
-          "level": 4
+          "level": 13,
+          "note": "Automatic. 30 Spirit. 25% increased Block chance at all times. Its lava burst and Endurance Charge need a block with the shield raised."
         },
         {
           "gem": "Overwhelming Presence",
-          "level": 13
+          "level": 13,
+          "note": "Automatic aura, 30 Spirit. Enemies near you are easier to stun, for you and for the Squire's slams."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 13,
+          "note": "Automatic. 30 Spirit. Heals you every 8 to 9 seconds and removes Curses and Elemental Ailments."
+        },
+        {
+          "gem": "War Banner",
+          "level": 4,
+          "note": "30 Spirit. 25% more Attack damage and 25% increased Attack Speed for the Squire near it, for 10 seconds. Optional: place it on a boss when Glory is full. Skipping it costs nothing in maps. It stays at level 4 on purpose: higher levels need Dexterity and only widen it."
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 13,
+          "note": "Automatic. 30 Spirit. Works while you hold the shield: each enemy whose Armour you fully break gives stacks of 4% more Armour. A boss gives all 10 at once."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 13
+          "level": 13,
+          "note": "Automatic and free: the sceptre grants two that reserve no Spirit. They distract enemies. Their damage does not matter."
         }
       ],
-      "goal": "",
-      "passive_notes": "",
+      "goal": "Finish the first Companion cluster and stack Armour.",
+      "passive_notes": "Sic 'Em gives Companions 60% increased damage against Immobilised enemies, which includes Heavy Stunned ones, and slams stun well. Polished Iron and three Armour nodes are 70% increased Armour. The last nodes start applying Armour to elemental damage.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 50\nImplicits: 1\nGrants Skill: Level 13 Skeletal Warrior Minion\nAllies in your Presence deal 69% increased Damage\nAllies in your Presence have 12% increased Attack Speed\n45% increased Mana Regeneration Rate",
-          "advice": "Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear."
+          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 50\nImplicits: 1\nGrants Skill: Level 13 Skeletal Warrior Minion\nAllies in your Presence deal 69% increased Damage\nAllies in your Presence have 12% increased Attack Speed\nAllies in your Presence deal 6 to 11 added Attack Physical Damage",
+          "advice": "Same three modifiers with newer rolls. Ally damage reaches 65-74% from item level 46."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nDusk Bastion\nAncestor Tower Shield\nItem Level: 51\nImplicits: 1\nGrants Skill: Raise Shield\n+108 to maximum Life\n60% increased Armour\n+28% to Cold Resistance",
-          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+          "advice": "Must be a Tower Shield or another Strength shield. Armour on it also feeds the shockwave and Magma Spray damage."
         },
         {
           "slot": "Body Armour",
@@ -536,38 +836,38 @@
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nCalm Locket\nAzure Amulet\nItem Level: 48\nImplicits: 1\n26% increased Mana Regeneration Rate\n+104 to maximum Life\n+28% to Lightning Resistance\n+22 to Strength",
+          "item": "Rarity: RARE\nCalm Locket\nAzure Amulet\nItem Level: 50\nImplicits: 1\n26% increased Mana Regeneration Rate\n+104 to maximum Life\n+28% to Lightning Resistance\n+22 to Strength",
           "advice": "Life, a resistance, Strength."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 48\nImplicits: 1\n+26% to Fire Resistance\n+104 to maximum Life\n+28% to Lightning Resistance",
-          "advice": "Resistance ring with Life."
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+26% to Fire Resistance\n+104 to maximum Life\n+28% to Lightning Resistance\n+14% to Chaos Resistance",
+          "advice": "Resistance ring with Life. Chaos Resistance is worth a suffix from here on."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 48\nImplicits: 1\n+26% to Cold Resistance\n+104 to maximum Life\n+28% to Fire Resistance",
-          "advice": "Resistance ring with Life."
+          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 48\nImplicits: 1\n+26% to Cold Resistance\n+104 to maximum Life\n+28% to Fire Resistance\n+14% to Chaos Resistance",
+          "advice": "Resistance ring with Life. Chaos Resistance is worth a suffix from here on."
         },
         {
           "slot": "Belt",
           "item": "Rarity: RARE\nHide Cinch\nHeavy Belt\nItem Level: 50\nImplicits: 2\nHas 2 Charm Slots\n25% increased Stun Threshold\n+106 to maximum Life\n+28% to Fire Resistance\n+140 to Stun Threshold",
-          "advice": "The Heavy Belt base gives 20–30% increased Stun Threshold. Use it from level 50 to the end."
+          "advice": "Heavy Belt gives 20-30% increased Stun Threshold. Use it from level 50 to the end."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nTranscendent Life Flask\nItem Level: 50",
-          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+          "advice": "Keep the best Life Flask base your level allows."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nTranscendent Mana Flask\nItem Level: 50",
-          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+          "advice": "For long holds of the shield. In maps you spend no mana."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
-          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+          "advice": "Fires by itself when you are Stunned and stops further stuns for a moment."
         },
         {
           "slot": "Charm 2",
@@ -575,8 +875,18 @@
           "advice": "Fires by itself when you are Frozen. Freeze is the other way a blocker gets locked in place."
         }
       ],
-      "gear_priorities": [],
-      "notes": [],
+      "gear_priorities": [
+        "Squire's mace: Totemic Greatclub (level 50). Its base makes Warcries Empower an additional Attack, which suits Infernal Cry.",
+        "Resistances at 75% with the 30% penalty.",
+        "First chaos resistance on both rings: 28% listed.",
+        "Squire's gloves: added Physical Damage and attack speed."
+      ],
+      "notes": [
+        "Buttons: 0 in maps, 0-2 on bosses.",
+        "Our estimate: about 4,800 per Sunder hit against 3,102 life on a normal level 53 monster.",
+        "Quest choices: the fire, lightning and cold resistance Tattoos, Rakiata's Lesson (15% of Armour also applies to Elemental Damage) and Goddess of Justice for 30% Life Flask recovery.",
+        "Sockets on Resonating Shield: a fourth one from the low 50s, for Steadfast II."
+      ],
       "config": {}
     },
     {
@@ -584,10 +894,17 @@
       "label": "Act 5",
       "level": 60,
       "passives": [
+        "#658",
         "Knight of Tarcus",
+        "#65324",
         "Knight of Izaro",
-        "Hefty Unit",
-        "Beef"
+        "#8600",
+        "#27439",
+        "#22975",
+        "#51702",
+        "Beef",
+        "Nourishing Ally",
+        "#49023"
       ],
       "ascendancy": [],
       "quest": [
@@ -596,20 +913,13 @@
       ],
       "skills": [
         {
-          "gem": "Resonating Shield",
-          "level": 14,
-          "supports": [
-            "Deadly Resolve",
-            "Efficiency II",
-            "Steadfast II",
-            "Armour Demolisher II"
-          ],
-          "main": true
-        },
-        {
           "granted": "Summon Squire",
           "level": 14,
           "supports": [
+            {
+              "gem": "Sunder",
+              "level": 14
+            },
             {
               "gem": "Earthshatter",
               "level": 14
@@ -617,50 +927,71 @@
             {
               "gem": "Infernal Cry",
               "level": 14
-            },
-            {
-              "gem": "Sunder",
-              "level": 14
             }
-          ]
+          ],
+          "note": "Automatic. Mace: Greatmace. Look for gloves with +2 to Level of all Melee Skills."
+        },
+        {
+          "gem": "Resonating Shield",
+          "level": 14,
+          "supports": [
+            "Deadly Resolve",
+            "Efficiency II",
+            "Armour Demolisher II",
+            "Steadfast II"
+          ],
+          "main": true,
+          "note": "Optional, held. For bosses and dangerous rares, not for maps. Blocks every blockable hit and breaks Armour; you walk at half speed. 17.3 mana per second against 17.8 regenerated. Deadly Resolve slashes at enemies that hit you."
         },
         {
           "gem": "Magma Barrier",
-          "level": 14
-        },
-        {
-          "gem": "Scavenged Plating",
-          "level": 14
-        },
-        {
-          "gem": "War Banner",
-          "level": 4
-        },
-        {
-          "gem": "Attrition",
-          "level": 4
+          "level": 14,
+          "note": "Automatic. 30 Spirit. 25% increased Block chance at all times. Its lava burst and Endurance Charge need a block with the shield raised."
         },
         {
           "gem": "Overwhelming Presence",
-          "level": 14
+          "level": 14,
+          "supports": [
+            "Vitality II"
+          ],
+          "note": "Automatic aura, 30 Spirit. Enemies near you are easier to stun, for you and for the Squire's slams. Vitality II adds 2% Life regeneration per second for 40 Spirit."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 14,
+          "note": "Automatic. 30 Spirit. Heals you every 8 to 9 seconds and removes Curses and Elemental Ailments."
+        },
+        {
+          "gem": "War Banner",
+          "level": 4,
+          "supports": [
+            "Refraction II"
+          ],
+          "note": "30 Spirit. 25% more Attack damage and 25% increased Attack Speed for the Squire near it, for 10 seconds. Optional: place it on a boss when Glory is full. Skipping it costs nothing in maps. It stays at level 4 on purpose: higher levels need Dexterity and only widen it. Refraction II adds 30% of Armour against elemental hits near the banner, for 10 Spirit."
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 14,
+          "note": "Automatic. 30 Spirit. Works while you hold the shield: each enemy whose Armour you fully break gives stacks of 4% more Armour. A boss gives all 10 at once."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 14
+          "level": 14,
+          "note": "Automatic and free: the sceptre grants two that reserve no Spirit. They distract enemies. Their damage does not matter."
         }
       ],
-      "goal": "",
-      "passive_notes": "",
+      "goal": "Spend the last quest Spirit on Life regeneration and make Armour work against the elements.",
+      "passive_notes": "Knight of Tarcus and Knight of Izaro with their small nodes apply 43% of Armour to elemental damage, and Tarcus adds 30% Presence area. Beef and its path are 48 Strength. Nourishing Ally gives the Squire 20% Life.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 58\nImplicits: 1\nGrants Skill: Level 14 Skeletal Warrior Minion\nAllies in your Presence deal 72% increased Damage\nAllies in your Presence have 15% increased Attack Speed\n52% increased Mana Regeneration Rate",
-          "advice": "Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear."
+          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 58\nImplicits: 1\nGrants Skill: Level 14 Skeletal Warrior Minion\nAllies in your Presence deal 72% increased Damage\nAllies in your Presence have 15% increased Attack Speed\nAllies in your Presence deal 8 to 14 added Attack Physical Damage",
+          "advice": "Ally damage, ally added Physical Damage, ally Attack Speed (14-16% from item level 55)."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nDusk Bastion\nDefiant Tower Shield\nItem Level: 58\nImplicits: 1\nGrants Skill: Raise Shield\n+128 to maximum Life\n72% increased Armour\n+29% to Cold Resistance",
-          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+          "advice": "Must be a Tower Shield or another Strength shield. Armour on it also feeds the shockwave and Magma Spray damage."
         },
         {
           "slot": "Body Armour",
@@ -689,13 +1020,13 @@
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 57\nImplicits: 1\n+27% to Fire Resistance\n+124 to maximum Life\n+29% to Lightning Resistance",
-          "advice": "Resistance ring with Life."
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 57\nImplicits: 1\n+27% to Fire Resistance\n+124 to maximum Life\n+29% to Lightning Resistance\n+18% to Chaos Resistance",
+          "advice": "Resistance ring with Life. Chaos Resistance is worth a suffix from here on."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 57\nImplicits: 1\n+27% to Cold Resistance\n+124 to maximum Life\n+29% to Fire Resistance",
-          "advice": "Resistance ring with Life."
+          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 57\nImplicits: 1\n+27% to Cold Resistance\n+124 to maximum Life\n+29% to Fire Resistance\n+18% to Chaos Resistance",
+          "advice": "Resistance ring with Life. Chaos Resistance is worth a suffix from here on."
         },
         {
           "slot": "Belt",
@@ -705,17 +1036,17 @@
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nTranscendent Life Flask\nItem Level: 57",
-          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+          "advice": "Keep the best Life Flask base your level allows."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nTranscendent Mana Flask\nItem Level: 57",
-          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+          "advice": "For long holds of the shield. In maps you spend no mana."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
-          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+          "advice": "Fires by itself when you are Stunned and stops further stuns for a moment."
         },
         {
           "slot": "Charm 2",
@@ -723,8 +1054,19 @@
           "advice": "Fires by itself when you are Frozen. Freeze is the other way a blocker gets locked in place."
         }
       ],
-      "gear_priorities": [],
-      "notes": [],
+      "gear_priorities": [
+        "Squire's mace: Greatmace (level 54).",
+        "Fire and lightning resistance at 75% before Nero, Magnus and Lumerius.",
+        "Chaos resistance on rings: 36% listed.",
+        "Champion Cuirass: it shares 12% of its Armour with the Squire."
+      ],
+      "notes": [
+        "Buttons: 0 in maps, 0-2 on bosses.",
+        "The Gemcrust Skull (+40 Spirit) pays for Vitality II in Overwhelming Presence. Life regeneration goes to 151 per second.",
+        "Our estimate: about 7,100 per Sunder hit against 4,834 life on a normal level 60 monster.",
+        "Path of Building does not count the Champion Cuirass Armour that the Squire receives.",
+        "Keep a level 60+ Djinn Barya for the third trial."
+      ],
       "config": {}
     },
     {
@@ -732,9 +1074,15 @@
       "label": "Act 6 and first maps",
       "level": 65,
       "passives": [
+        "#24963",
+        "#42169",
         "Redblade Discipline",
+        "#32555",
         "Brinerot Ferocity",
-        "#43431"
+        "#43431",
+        "#20779",
+        "Mutewind Agility",
+        "Path of the Renegade"
       ],
       "ascendancy": [
         {
@@ -745,20 +1093,13 @@
       "quest": [],
       "skills": [
         {
-          "gem": "Resonating Shield",
-          "level": 15,
-          "supports": [
-            "Deadly Resolve",
-            "Efficiency II",
-            "Steadfast II",
-            "Armour Demolisher II"
-          ],
-          "main": true
-        },
-        {
           "granted": "Summon Squire",
           "level": 15,
           "supports": [
+            {
+              "gem": "Sunder",
+              "level": 15
+            },
             {
               "gem": "Earthshatter",
               "level": 15
@@ -767,60 +1108,76 @@
               "gem": "Infernal Cry",
               "level": 15
             },
-            {
-              "gem": "Sunder",
-              "level": 15
-            },
             "Feeding Frenzy II"
-          ]
+          ],
+          "note": "Automatic. Fourth socket at level 64: Feeding Frenzy II, 35% more damage dealt and 30% more taken. Mace: Giant Maul."
+        },
+        {
+          "gem": "Resonating Shield",
+          "level": 15,
+          "supports": [
+            "Deadly Resolve",
+            "Efficiency II",
+            "Armour Demolisher II",
+            "Steadfast II"
+          ],
+          "main": true,
+          "note": "Optional, held. For bosses and dangerous rares, not for maps. Blocks every blockable hit and breaks Armour; you walk at half speed. 19.1 mana per second against 18.9 regenerated. Deadly Resolve slashes at enemies that hit you."
         },
         {
           "gem": "Magma Barrier",
-          "level": 15
-        },
-        {
-          "gem": "Scavenged Plating",
-          "level": 15
-        },
-        {
-          "gem": "War Banner",
-          "level": 4
-        },
-        {
-          "gem": "Attrition",
-          "level": 4
+          "level": 15,
+          "note": "Automatic. 30 Spirit. 25% increased Block chance at all times. Its lava burst and Endurance Charge need a block with the shield raised."
         },
         {
           "gem": "Overwhelming Presence",
-          "level": 15
+          "level": 15,
+          "supports": [
+            "Vitality II"
+          ],
+          "note": "Automatic aura, 30 Spirit. Enemies near you are easier to stun, for you and for the Squire's slams. Vitality II adds 2% Life regeneration per second for 40 Spirit."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 14,
+          "note": "Automatic. 30 Spirit. Heals you every 8 to 9 seconds and removes Curses and Elemental Ailments."
+        },
+        {
+          "gem": "War Banner",
+          "level": 4,
+          "supports": [
+            "Refraction II"
+          ],
+          "note": "30 Spirit. 25% more Attack damage and 25% increased Attack Speed for the Squire near it, for 12.5 seconds. Optional press on bosses. It stays at level 4 on purpose: higher levels need Dexterity and only widen it. Refraction II adds 30% of Armour against elemental hits near the banner, for 10 Spirit."
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 15,
+          "note": "Automatic. 30 Spirit. Works while you hold the shield: each enemy whose Armour you fully break gives stacks of 4% more Armour. A boss gives all 10 at once."
         },
         {
           "granted": "Ezomyte Standard",
           "level": 15,
-          "supports": [
-            {
-              "gem": "Enfeeble",
-              "level": 1
-            }
-          ]
+          "note": "Automatic with War Banner. Socket Enfeeble at the highest level you can use. Path of Building wrongly asks for its Intelligence, so the file leaves it out."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 15
+          "level": 15,
+          "note": "Automatic and free: the sceptre grants two that reserve no Spirit. They distract enemies. Their damage does not matter."
         }
       ],
-      "goal": "",
-      "passive_notes": "",
+      "goal": "Third ascendancy, the Squire's fourth socket and first maps.",
+      "passive_notes": "Redblade Discipline, Brinerot Ferocity and Mutewind Agility each give 8% of one resistance and apply 30% of Armour to that element. Path of the Renegade does the same for chaos: 8% resistance and 20% of Armour. The Deflection nodes between them are only a road.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 63\nImplicits: 1\nGrants Skill: Level 15 Skeletal Warrior Minion\nAllies in your Presence deal 80% increased Damage\nAllies in your Presence have 15% increased Attack Speed\n53% increased Mana Regeneration Rate",
-          "advice": "Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear."
+          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 63\nImplicits: 1\nGrants Skill: Level 15 Skeletal Warrior Minion\nAllies in your Presence deal 80% increased Damage\nAllies in your Presence have 15% increased Attack Speed\nAllies in your Presence deal 9 to 17 added Attack Physical Damage",
+          "advice": "Ally damage reaches 75-89% from item level 60. Keep the other two."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nDusk Bastion\nBlacksteel Tower Shield\nItem Level: 63\nImplicits: 1\nGrants Skill: Raise Shield\n+146 to maximum Life\n84% increased Armour\n+33% to Cold Resistance",
-          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+          "advice": "Must be a Tower Shield or another Strength shield. Armour on it also feeds the shockwave and Magma Spray damage."
         },
         {
           "slot": "Body Armour",
@@ -849,13 +1206,13 @@
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 63\nImplicits: 1\n+27% to Fire Resistance\n+128 to maximum Life\n+33% to Lightning Resistance",
-          "advice": "Resistance ring with Life."
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 63\nImplicits: 1\n+27% to Fire Resistance\n+128 to maximum Life\n+33% to Lightning Resistance\n+18% to Chaos Resistance",
+          "advice": "Resistance ring with Life. Chaos Resistance is worth a suffix from here on."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 63\nImplicits: 1\n+27% to Cold Resistance\n+128 to maximum Life\n+33% to Fire Resistance",
-          "advice": "Resistance ring with Life."
+          "item": "Rarity: RARE\nFrost Loop\nSapphire Ring\nItem Level: 63\nImplicits: 1\n+27% to Cold Resistance\n+128 to maximum Life\n+33% to Fire Resistance\n+18% to Chaos Resistance",
+          "advice": "Resistance ring with Life. Chaos Resistance is worth a suffix from here on."
         },
         {
           "slot": "Belt",
@@ -865,17 +1222,17 @@
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nUltimate Life Flask\nItem Level: 63",
-          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+          "advice": "Keep the best Life Flask base your level allows."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nUltimate Mana Flask\nItem Level: 63",
-          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+          "advice": "For long holds of the shield. In maps you spend no mana."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
-          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+          "advice": "Fires by itself when you are Stunned and stops further stuns for a moment."
         },
         {
           "slot": "Charm 2",
@@ -883,8 +1240,20 @@
           "advice": "Fires by itself when you are Frozen. Freeze is the other way a blocker gets locked in place."
         }
       ],
-      "gear_priorities": [],
-      "notes": [],
+      "gear_priorities": [
+        "Squire's mace: Giant Maul (level 61). Slow and heavy, which is right for Sunder.",
+        "Resistances at 75%, chaos at 44% listed.",
+        "Life: 2,633 listed.",
+        "Sceptre with 75-89% ally damage."
+      ],
+      "notes": [
+        "Buttons: 0 in maps, 0-2 on bosses.",
+        "The Squire's fourth socket opens at level 64: Feeding Frenzy II.",
+        "Our estimate: about 15,400 per Sunder hit against 6,555 life on a normal level 65 monster.",
+        "Bannerlord of the Ezomyte: socket Enfeeble in the Standard yourself. It is not in the Path of Building file.",
+        "Glory comes only from your own hits until Lead the Crusade, so War Banner needs you to hold the shield near the boss for about 7 seconds first.",
+        "Buy or find a mace for tier 1 maps before you replace your own gear."
+      ],
       "config": {}
     },
     {
@@ -892,10 +1261,19 @@
       "label": "Maps, tiers 1–10",
       "level": 78,
       "passives": [
-        "#11753",
+        "#54282",
+        "#52125",
+        "#2847",
+        "#55802",
+        "#58814",
+        "#51048",
         "Emergency Aid",
+        "#30910",
+        "#59647",
         "Sturdy Ally",
-        "Captivating Companionship"
+        "#23961",
+        "Captivating Companionship",
+        "#18519"
       ],
       "ascendancy": [
         "#30474",
@@ -907,87 +1285,96 @@
       "quest": [],
       "skills": [
         {
+          "granted": "Summon Squire",
+          "level": 18,
+          "supports": [
+            {
+              "gem": "Sunder",
+              "level": 17
+            },
+            {
+              "gem": "Earthshatter",
+              "level": 17
+            },
+            {
+              "gem": "Infernal Cry",
+              "level": 17
+            },
+            "Feeding Frenzy II"
+          ],
+          "note": "Automatic. Gems at level 17, because the Squire is level 77. Mace: Giant Maul with +4 to Level of all Melee Skills."
+        },
+        {
           "gem": "Resonating Shield",
           "level": 18,
           "supports": [
             "Deadly Resolve",
             "Efficiency II",
-            "Steadfast II",
-            "Armour Demolisher II"
+            "Armour Demolisher II",
+            "Steadfast II"
           ],
-          "main": true
-        },
-        {
-          "granted": "Summon Squire",
-          "level": 18,
-          "supports": [
-            {
-              "gem": "Earthshatter",
-              "level": 18
-            },
-            {
-              "gem": "Infernal Cry",
-              "level": 18
-            },
-            {
-              "gem": "Sunder",
-              "level": 18
-            },
-            "Feeding Frenzy II"
-          ]
+          "main": true,
+          "note": "Optional, held. For bosses and dangerous rares, not for maps. Blocks every blockable hit and breaks Armour; you walk at half speed. 24.5 mana per second against 22.9 regenerated. Deadly Resolve slashes at enemies that hit you."
         },
         {
           "gem": "Magma Barrier",
-          "level": 18
-        },
-        {
-          "gem": "Scavenged Plating",
-          "level": 18
-        },
-        {
-          "gem": "War Banner",
-          "level": 4
-        },
-        {
-          "gem": "Attrition",
-          "level": 4
+          "level": 18,
+          "note": "Automatic. 30 Spirit. 25% increased Block chance at all times. Its lava burst and Endurance Charge need a block with the shield raised."
         },
         {
           "gem": "Overwhelming Presence",
-          "level": 18
+          "level": 18,
+          "supports": [
+            "Vitality II"
+          ],
+          "note": "Automatic aura, 30 Spirit. Enemies near you are easier to stun, for you and for the Squire's slams. Vitality II adds 2% Life regeneration per second for 40 Spirit."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 18,
+          "note": "Automatic. 30 Spirit. Heals you every 8 to 9 seconds and removes Curses and Elemental Ailments."
+        },
+        {
+          "gem": "War Banner",
+          "level": 4,
+          "supports": [
+            "Refraction II"
+          ],
+          "note": "30 Spirit. 25% more Attack damage and 25% increased Attack Speed for the Squire near it, for 12.5 seconds. Optional press on bosses. It stays at level 4 on purpose: higher levels need Dexterity and only widen it. Refraction II adds 30% of Armour against elemental hits near the banner, for 10 Spirit."
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 18,
+          "note": "Automatic. 30 Spirit. Works while you hold the shield: each enemy whose Armour you fully break gives stacks of 4% more Armour. A boss gives all 10 at once."
         },
         {
           "granted": "Ezomyte Standard",
           "level": 18,
-          "supports": [
-            {
-              "gem": "Enfeeble",
-              "level": 1
-            }
-          ]
+          "note": "Automatic with War Banner. Socket Enfeeble at the highest level you can use. Path of Building wrongly asks for its Intelligence, so the file leaves it out."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 17
+          "level": 17,
+          "note": "Automatic and free: the sceptre grants two that reserve no Spirit. They distract enemies. Their damage does not matter."
         }
       ],
-      "goal": "",
-      "passive_notes": "",
+      "goal": "Reach Emergency Aid and Sturdy Ally so the Squire stays alive in higher tiers.",
+      "passive_notes": "Six Strength nodes lead to Emergency Aid. Behind it, Sturdy Ally gives the Squire your Strength (276 here, about 550 Life at 2 per point). Captivating Companionship is 20% increased Armour for you and sends 5% of hit damage to the Squire. Two more Companion nodes are 24% damage.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 74\nImplicits: 1\nGrants Skill: Level 17 Skeletal Warrior Minion\nAllies in your Presence deal 95% increased Damage\n+3 to Level of all Minion Skills\nAllies in your Presence have 15% increased Attack Speed\n53% increased Mana Regeneration Rate",
-          "advice": "Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear. \"+ to Level of all Minion Skills\" raises the Summon Squire gem, which raises the Squire's attributes."
+          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 74\nImplicits: 1\nGrants Skill: Level 17 Skeletal Warrior Minion\nAllies in your Presence deal 95% increased Damage\nAllies in your Presence deal 12 to 21 added Attack Physical Damage\nAllies in your Presence have 15% increased Attack Speed\n60% increased Presence Area of Effect",
+          "advice": "Ally damage (90-104% from item level 70), ally added Physical Damage, ally Attack Speed, and Presence area so the Squire can roam further."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nDusk Bastion\nVaal Tower Shield\nItem Level: 76\nImplicits: 1\nGrants Skill: Raise Shield\n+170 to maximum Life\n94% increased Armour\n+37% to Cold Resistance\n+230 to Stun Threshold",
-          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+          "advice": "Must be a Tower Shield or another Strength shield. Armour on it also feeds the shockwave and Magma Spray damage."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nStorm Shell\nConqueror Plate\nItem Level: 74\nImplicits: 1\nIntimidate enemies when they Hit you\n+185 to maximum Life\n94% increased Armour\n+37% to Lightning Resistance\n+230 to Stun Threshold",
-          "advice": "The Conqueror Plate base Intimidates enemies that Hit you. Everything hits your shield, so everything near you is Intimidated for the Squire. Path of Building does not count this."
+          "advice": "Conqueror Plate Intimidates enemies that Hit you, which helps the Squire too. Path of Building does not count this. Then Life, Armour, a resistance and Stun Threshold."
         },
         {
           "slot": "Helmet",
@@ -1027,17 +1414,17 @@
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nUltimate Life Flask\nItem Level: 74",
-          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+          "advice": "Keep the best Life Flask base your level allows. The Squire drinks from it through Emergency Aid, so do not empty it for small wounds."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nUltimate Mana Flask\nItem Level: 74",
-          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+          "advice": "For long holds of the shield. In maps you spend no mana."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
-          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+          "advice": "Fires by itself when you are Stunned and stops further stuns for a moment."
         },
         {
           "slot": "Charm 2",
@@ -1047,16 +1434,23 @@
         {
           "slot": "Charm 3",
           "item": "Rarity: NORMAL\nAmethyst Charm\nItem Level: 45\nImplicits: 1\nUsed when you take Chaos damage from a Hit",
-          "advice": "Chaos damage is the element your shield and armour handle worst. This fires by itself on a Chaos hit."
-        },
-        {
-          "slot": "Jewel 11753",
-          "item": "Rarity: RARE\nOath Shard\nEmerald\nItem Level: 74\nCompanions deal 15% increased Damage\nCompanions have 15% increased maximum Life\n20% increased Stun Threshold if you haven't been Stunned Recently",
-          "advice": "Emerald jewels roll the Companion mods. \"Companions deal % increased Damage\" is the one that matters."
+          "advice": "Fires by itself on a Chaos hit. Your Armour does least against Chaos."
         }
       ],
-      "gear_priorities": [],
-      "notes": [],
+      "gear_priorities": [
+        "Squire's mace: Giant Maul or better with +4 to Level of all Melee Skills (item level 55).",
+        "Chaos resistance at 75% from helmet, amulet and rings.",
+        "Life: 3,059 listed.",
+        "Conqueror Plate (level 74 here) for its Intimidate implicit.",
+        "Presence area on the sceptre."
+      ],
+      "notes": [
+        "Buttons: 0 in maps, 0-2 on bosses.",
+        "Lead the Crusade, Crusade of Faith: 15% less damage taken while a single Rare or Unique enemy is in your Presence, and 1.5 Glory per second with no input. That fills War Banner in about 67 seconds.",
+        "Our estimate: about 29,000 per Sunder hit against 14,887 life on a normal tier 10 monster.",
+        "Give the Squire your old armour. It needs no perfect rolls.",
+        "Path of Building does not count Intimidate from the Conqueror Plate."
+      ],
       "config": {}
     },
     {
@@ -1064,95 +1458,110 @@
       "label": "Maps, tier 15",
       "level": 90,
       "passives": [
-        "Mutewind Agility",
-        "Path of the Renegade",
-        "Spiked Shield",
-        "#18519",
+        "#12817",
+        "Vigilance",
+        "#11257",
+        "#22556",
+        "In the Thick of It",
+        "#17702",
+        "#20952",
         "#28142",
-        "#44684"
+        "#44684",
+        "Bond of the Wolf",
+        "#16845",
+        "Unwavering Stance"
       ],
       "ascendancy": [],
       "quest": [],
       "skills": [
+        {
+          "granted": "Summon Squire",
+          "level": 20,
+          "supports": [
+            {
+              "gem": "Sunder",
+              "level": 19
+            },
+            {
+              "gem": "Earthshatter",
+              "level": 19
+            },
+            {
+              "gem": "Infernal Cry",
+              "level": 19
+            },
+            "Feeding Frenzy II",
+            "Hulking Minions"
+          ],
+          "note": "Automatic. Fifth socket at level 90: Hulking Minions, 20% more damage and life. Gems at level 19. Mace: Massive Greathammer."
+        },
         {
           "gem": "Resonating Shield",
           "level": 20,
           "supports": [
             "Deadly Resolve",
             "Efficiency II",
-            "Steadfast II",
             "Armour Demolisher II",
+            "Steadfast II",
             "Culling Strike II"
           ],
-          "main": true
-        },
-        {
-          "granted": "Summon Squire",
-          "level": 20,
-          "supports": [
-            {
-              "gem": "Earthshatter",
-              "level": 20
-            },
-            {
-              "gem": "Infernal Cry",
-              "level": 20
-            },
-            {
-              "gem": "Sunder",
-              "level": 20
-            },
-            "Feeding Frenzy II",
-            "Hulking Minions"
-          ]
+          "main": true,
+          "note": "Optional, held. For bosses and dangerous rares, not for maps. Blocks every blockable hit and breaks Armour; you walk at half speed. 28.2 mana per second against 26.6 regenerated. Deadly Resolve slashes at enemies that hit you. Culling Strike II finishes rares and bosses at low life."
         },
         {
           "gem": "Magma Barrier",
-          "level": 20
-        },
-        {
-          "gem": "Scavenged Plating",
-          "level": 20
-        },
-        {
-          "gem": "War Banner",
-          "level": 4
-        },
-        {
-          "gem": "Attrition",
-          "level": 4
+          "level": 20,
+          "note": "Automatic. 30 Spirit. 25% increased Block chance at all times. Its lava burst and Endurance Charge need a block with the shield raised."
         },
         {
           "gem": "Overwhelming Presence",
-          "level": 20
+          "level": 20,
+          "supports": [
+            "Vitality II"
+          ],
+          "note": "Automatic aura, 30 Spirit. Enemies near you are easier to stun, for you and for the Squire's slams. Vitality II adds 2% Life regeneration per second for 40 Spirit."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 20,
+          "note": "Automatic. 30 Spirit. Heals you every 8 to 9 seconds and removes Curses and Elemental Ailments. 628 Life every 8.1 seconds at level 20."
+        },
+        {
+          "gem": "War Banner",
+          "level": 4,
+          "supports": [
+            "Refraction II"
+          ],
+          "note": "30 Spirit. 25% more Attack damage and 25% increased Attack Speed for the Squire near it, for 12.5 seconds. Optional press on bosses. It stays at level 4 on purpose: higher levels need Dexterity and only widen it. Refraction II adds 30% of Armour against elemental hits near the banner, for 10 Spirit."
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 20,
+          "note": "Automatic. 30 Spirit. Works while you hold the shield: each enemy whose Armour you fully break gives stacks of 4% more Armour. A boss gives all 10 at once."
         },
         {
           "granted": "Ezomyte Standard",
           "level": 20,
-          "supports": [
-            {
-              "gem": "Enfeeble",
-              "level": 1
-            }
-          ]
+          "note": "Automatic with War Banner. Socket Enfeeble at the highest level you can use. Path of Building wrongly asks for its Intelligence, so the file leaves it out."
         },
         {
           "granted": "Skeletal Warrior",
-          "level": 19
+          "level": 19,
+          "note": "Automatic and free: the sceptre grants two that reserve no Spirit. They distract enemies. Their damage does not matter."
         }
       ],
-      "goal": "",
-      "passive_notes": "",
+      "goal": "Tier 15 maps with nothing pressed, and defences that hold with the shield down.",
+      "passive_notes": "Take the first five points before tier 11. Vigilance is 12% increased Block chance, +2% maximum Block and 10 Life per block. In the Thick of It regenerates 2.5% of Life per second while Surrounded. Bond of the Wolf gives the Squire a 50% chance of Onslaught on kill, with 8% attack speed before it. Unwavering Stance stops Light Stuns.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 82\nImplicits: 1\nGrants Skill: Level 19 Skeletal Warrior Minion\nAllies in your Presence deal 108% increased Damage\n+3 to Level of all Minion Skills\nAllies in your Presence have 15% increased Attack Speed\n53% increased Mana Regeneration Rate\nAllies in your Presence have +13% to all Elemental Resistances",
-          "advice": "Any sceptre gives 100 Spirit, so the base does not matter. The Rattling Sceptre has no attribute requirement and adds two free Skeletal Warriors. The mod to look for is the prefix \"Allies in your Presence deal % increased Damage\": it is the largest Squire damage mod you can wear. This is the item worth crafting on: see the crafting section."
+          "item": "Rarity: RARE\nRally Call\nRattling Sceptre\nItem Level: 82\nImplicits: 1\nGrants Skill: Level 19 Skeletal Warrior Minion\nAllies in your Presence deal 108% increased Damage\nAllies in your Presence deal 15 to 26 added Attack Physical Damage\nAllies in your Presence have 15% increased Attack Speed\n71% increased Presence Area of Effect\nAllies in your Presence have +13% to all Elemental Resistances",
+          "advice": "The one item of your own worth crafting on. Both ally damage prefixes, ally Attack Speed, Presence area and ally resistances. See the crafting section."
         },
         {
           "slot": "Weapon 2",
           "item": "Rarity: RARE\nDusk Bastion\nTawhoan Tower Shield\nItem Level: 82\nImplicits: 1\nGrants Skill: Raise Shield\n+188 to maximum Life\n104% increased Armour\n+236 to Armour\n+38% to Cold Resistance\n+280 to Stun Threshold",
-          "advice": "Must be a Tower Shield: Resonating Shield and Magma Barrier need a Strength shield. Armour on this item also feeds the shockwave and Magma Spray damage."
+          "advice": "Must be a Tower Shield or another Strength shield. Armour on it also feeds the shockwave and Magma Spray damage."
         },
         {
           "slot": "Body Armour",
@@ -1176,8 +1585,8 @@
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nCalm Locket\nAzure Amulet\nItem Level: 82\nImplicits: 1\n28% increased Mana Regeneration Rate\n+152 to maximum Life\n+38% to Lightning Resistance\n+31 to Strength\n+22% to Chaos Resistance\n+2 to Level of all Minion Skills",
-          "advice": "Amulets can roll \"+ to Level of all Minion Skills\" for the Squire gem."
+          "item": "Rarity: RARE\nCalm Locket\nAzure Amulet\nItem Level: 82\nImplicits: 1\n28% increased Mana Regeneration Rate\n+152 to maximum Life\n+38% to Lightning Resistance\n+31 to Strength\n+22% to Chaos Resistance",
+          "advice": "Life, a resistance, Strength, Chaos Resistance. Minion levels are not worth a suffix here."
         },
         {
           "slot": "Ring 1",
@@ -1197,17 +1606,17 @@
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nUltimate Life Flask\nItem Level: 82",
-          "advice": "Keep the best Life Flask base your level allows. From Emergency Aid onward the Squire drinks it too."
+          "advice": "Keep the best Life Flask base your level allows. The Squire drinks from it through Emergency Aid, so do not empty it for small wounds."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nUltimate Mana Flask\nItem Level: 82",
-          "advice": "Insurance for long holds. Later your Mana Regeneration covers the channel and this flask is rarely pressed."
+          "advice": "For long holds of the shield. In maps you spend no mana."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nStone Charm\nItem Level: 20\nImplicits: 1\nUsed when you become Stunned",
-          "advice": "Fires by itself when you are Stunned and makes you unstunnable for 3 seconds. This is the cheapest answer to a Heavy Stun through your block."
+          "advice": "Fires by itself when you are Stunned and stops further stuns for a moment."
         },
         {
           "slot": "Charm 2",
@@ -1217,16 +1626,25 @@
         {
           "slot": "Charm 3",
           "item": "Rarity: NORMAL\nAmethyst Charm\nItem Level: 45\nImplicits: 1\nUsed when you take Chaos damage from a Hit",
-          "advice": "Chaos damage is the element your shield and armour handle worst. This fires by itself on a Chaos hit."
-        },
-        {
-          "slot": "Jewel 11753",
-          "item": "Rarity: RARE\nOath Shard\nEmerald\nItem Level: 82\nCompanions deal 16% increased Damage\nCompanions have 16% increased maximum Life\n22% increased Stun Threshold if you haven't been Stunned Recently\n11% increased Life Recovery from Flasks",
-          "advice": "Emerald jewels roll the Companion mods. \"Companions deal % increased Damage\" is the one that matters."
+          "advice": "Fires by itself on a Chaos hit. Your Armour does least against Chaos."
         }
       ],
-      "gear_priorities": [],
-      "notes": [],
+      "gear_priorities": [
+        "Squire's mace: Massive Greathammer (level 77) with both Physical Damage prefixes, +4 melee levels and attack speed.",
+        "Squire's gloves: added Physical Damage, attack speed, +2 to Level of all Melee Skills.",
+        "Sceptre: 108% ally damage listed.",
+        "75% to all resistances, chaos included.",
+        "Life and Armour: 3,483 and 12,745 listed."
+      ],
+      "notes": [
+        "Buttons: 0 in maps, 0-2 on bosses.",
+        "Our estimate: about 47,000 per Sunder hit and 8,600 per Earthshatter slam against 24,852 life on a normal level 79 monster. Without + to Level of all Melee Skills on its mace and gloves Sunder is about 30,000.",
+        "Path of Building's 452 damage per second is Resonating Shield alone. One Deadly Resolve slash is about 2,550.",
+        "Defence with the shield down: 40% block, 57% physical damage reduction, 217 Life regenerated per second.",
+        "Fifth Squire socket at level 90: Hulking Minions.",
+        "The Squire is level 89, so its gems stay at 19 until you are 91.",
+        "On a boss: shield up while it swings, let go to move, banner when it lights up."
+      ],
       "config": {}
     }
   ]
