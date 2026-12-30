@@ -151,6 +151,7 @@ Leave out `Uhtred's Boon`, `Vorana's Boon` and `Medved's Boon`: where they come 
 - In `note`, say whether the skill is automatic, held or pressed, and when.
 - `"enabled": false` keeps a skill out of the computed numbers while still showing it to the player, marked optional. Use it for an optional press whose buff should not inflate the stats (for example an offering used only on bosses).
 - `"mode": "Enraged"` picks which of a skill's modes Path of Building calculates, for a skill whose dropdown there offers several (Furious Slam: Base, Enraged; Elemental Storm: one per element). Give the label as the dropdown shows it. A wrong label is a compile error that lists the valid ones. The page prints the mode after the skill's name.
+- `"spirit": 234` on a skill is Spirit it reserves that Path of Building does not count. The known case is a sceptre's Skeletal Warriors beyond the two it gives for nothing: give the cost of the extra ones together. The compiler takes it off the Spirit left over and reports an error if that goes below zero. Say in the skill's `note` how many minions it pays for.
 - `"full_dps": true` adds a skill to Path of Building's Full DPS. The compiler cannot select a skill socketed inside a meta gem as `main`; to print its numbers, list the same gem a second time as its own skill with `"main": true, "enabled": false, "calc_only": true`. A `calc_only` skill is never shown on the page or written to the Build Planner file.
 
 ### Gear

@@ -472,6 +472,16 @@ local function applyStage(stageIndex, record)
 		end
 	end
 	res.support_colours = supportColours
+	-- Spirit a skill reserves that Path of Building does not count (more Skeletal Warriors
+	-- from a sceptre than the two it gives for nothing): the spec states it per skill.
+	local unseen = 0
+	for _, skill in ipairs(stage.skills or {}) do
+		if skill.enabled ~= false and tonumber(skill.spirit) then unseen = unseen + tonumber(skill.spirit) end
+	end
+	if unseen > 0 and stats.SpiritUnreserved then
+		stats.SpiritUnreserved = stats.SpiritUnreserved - unseen
+		res.spirit_unseen = unseen
+	end
 	if (stats.SpiritUnreserved or 0) < 0 then
 		push(res.errors, string.format("Spirit is over-reserved by %d (total %d)", -stats.SpiritUnreserved, stats.Spirit or 0))
 	end
