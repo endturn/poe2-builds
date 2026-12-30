@@ -410,6 +410,12 @@ local function applyStage(stageIndex, record)
 	local mainSkill = build.calcsTab.mainEnv and build.calcsTab.mainEnv.player and build.calcsTab.mainEnv.player.mainSkill
 	if mainSkill and mainSkill.activeEffect and mainSkill.activeEffect.grantedEffect then
 		res.main_skill = mainSkill.activeEffect.grantedEffect.name
+		-- Every tamed beast shares one granted effect, whose name is that of whichever
+		-- beast Path of Building set up last. The gem itself knows which beast it holds.
+		local gem = mainSkill.activeEffect.srcInstance
+		if gem and type(gem.nameSpec) == "string" and gem.nameSpec:match("^Companion: ") then
+			res.main_skill = gem.nameSpec
+		end
 	end
 
 	local stats = res.stats
