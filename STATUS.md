@@ -1,10 +1,10 @@
-# Status on 2026-12-29, 22:15
+# Status on 2026-12-30, 12:30
 
 Working notes for whoever picks this up next. Delete this file once every ascendancy has a published guide.
 
 ## Where things are
 
-- This checkout: `/home/ziglef/dev/endturn/poe2-builds-site`, branch `master`, pushed to `github.com/endturn/poe2-builds`.
+- Main checkout: `/home/ziglef/dev/endturn/poe2-builds-site`, branch `master`, pushed to `github.com/endturn/poe2-builds`.
 - GitHub Pages serves `docs/` from `master`: https://endturn.github.io/poe2-builds/
 - Research: `/home/ziglef/dev/endturn/poe2/reports/` and `research_notes/` (a separate checkout).
 - Path of Building PoE 2 v0.28.0 lives in `.cache/pob/` (ignored by git; rebuild with `tools/pob/setup.sh`).
@@ -21,12 +21,12 @@ Working notes for whoever picks this up next. Delete this file once every ascend
 | acolyte-of-chayula (Keeper's Shadow) | Published |
 | infernalist (Ember Pack) | Published. The review found it is a variant of the ladder's standard Infernalist, not an original chassis; the guide says so |
 | oracle (Totem Grove Oracle) | Published. One button from level 52; a two-button mace character before that |
-| knight (Shield and squire) | Compiles; not reviewed; text not checked. An unreviewed page is live |
-| spirit-walker (Beast pack) | Compiles; no guide text. An unreviewed page is live |
-| invoker (Auto-caster) | Compile errors |
-| witchhunter (Chain-reaction inquisitor) | Compile errors |
-| smith-of-kitava (Living forge) | 3 of 8 stages; compile errors |
-| deadeye (Auto-marked archer) | No spec; scratch notes in `out/deadeye/` |
+| knight (Shield and Squire) | Published. Nothing pressed in maps; up to two buttons on bosses |
+| witchhunter (Chain-Reaction Inquisitor) | Published. One held key |
+| invoker (Bonefire Comet) | Published. The trigger loop rests on one untested reading of the game data (a skeleton that burns itself to death counts as a kill); the guide says to test it at level 26 |
+| deadeye (Frostmark Archer) | Published. One held key |
+| spirit-walker (Beast Pack) | Published. Nothing pressed from level 22. Nobody has confirmed it clears tier 15 |
+| smith-of-kitava (Living Forge) | Published. One held key. Fire Spell on Hit was tested and left out |
 
 The other 14 ascendancies have nothing yet; the index lists them as not written.
 
