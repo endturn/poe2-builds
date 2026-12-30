@@ -4,28 +4,167 @@
   "class": "Warrior",
   "ascendancy": "Smith of Kitava",
   "default_attribute": "Strength",
-  "tagline": "TODO",
+  "tagline": "An immortal copy of your own two-hand sword fights beside you while you hold one key to spin. Your armour is a plain white plate that your ascendancy turns into a wall.",
   "buttons": {
     "maps": "1",
     "bosses": "1",
-    "maps_detail": "TODO",
-    "bosses_detail": "TODO"
+    "maps_detail": "Hold Cyclone and steer (Charged Slash before level 22). The Manifest Weapon fights on its own. It is not zero because Rage and Mana leech need your own hits, and because the weapon alone is too slow: it clears normal and magic packs at a stroll, but not Tier 15 rares.",
+    "bosses_detail": "The same held key. Let go to dodge. Attrition raises your hit damage the longer the fight lasts and adds Culling Strike after about half a minute. Nothing else to press."
   },
   "summary": [
-    "TODO"
+    "Living Forge is a two-hand sword Smith with a helper that cannot die. Manifest Weapon makes a copy of the sword in your hand, stronger for every point of Strength you have, and it attacks by itself. You hold Cyclone, which hits everything around you while you move.",
+    "Defence is the main reason to play it. From Act 3 you wear a plain white body armour and the ascendancy builds it up for you: fire resistance, Life, regeneration, Strength, and Armour that works against physical, elemental and chaos hits. Path of Building shows a hit pool of 9,935 at level 65, 19,197 at 78 and 22,769 at 90.",
+    "Choose this for one key everywhere, ordinary gear and a character that forgives mistakes. Know what does the work: at level 90 Path of Building gives Cyclone 51,651 damage per second against a pinnacle boss and the Manifest Weapon about 12,900. The damage line on this page is Cyclone alone. It assumes 30 Rage and a spin that has moved 2 metres. It does not assume an Ignited enemy."
   ],
-  "how_it_works": [],
-  "strengths": [],
-  "weaknesses": [],
-  "originality": "TODO",
-  "evidence": "TODO",
-  "verify_in_game": [],
-  "guild_handoffs": [],
-  "crafting": [],
+  "how_it_works": [
+    {
+      "title": "The living weapon",
+      "text": "Living Weapon grants Manifest Weapon: an immortal Companion with a copy of your main-hand weapon. It reserves no Spirit in the gem data and gets 1% increased damage per point of your Strength and 1% increased attack speed per 3 Dexterity. Minion Splash makes its strikes hit neighbours too. Every sword upgrade counts twice: once for you, once for the copy. Warlord Leader, Mass Hysteria and Support Straps all make it stronger."
+    },
+    {
+      "title": "One held key: Cyclone",
+      "text": "Cyclone hits around you at 330% of your attack speed and carries you forward. It beat every other sword skill we tried in Path of Building on the level 90 gear: 51,651 per second, against 23,650 for Engage, 20,580 for Bloodied Blade and 18,150 for Earthrend. Those three were tested without Momentum; Cyclone without Momentum is still ahead at 36,060. Momentum gives 40% more damage once a single spin has moved you 2 metres, so hold the key and keep moving."
+    },
+    {
+      "title": "Mana from the sword",
+      "text": "Cyclone costs 62 Mana per second at level 90. The sword's Mana leech pays for it: Path of Building shows 95 leeched per second on a pinnacle boss, plus 18.6 regenerated. Leech stops when you hit nothing, so spin into enemies and walk between packs."
+    },
+    {
+      "title": "A white body armour",
+      "text": "Smith's Masterwork only allows a Normal body armour and gives 200 Armour for each connected choice. The build takes six: Tantalum Alloy (+75% fire resistance), Kitavan Engraving (15% increased Life), Dedication to Kitava (Armour also applies to chaos damage), Molten Symbol (25% of physical damage from hits taken as fire), Leather Bindings (3% of Life regenerated per second) and Support Straps (20% increased Strength). Path of Building models all of them."
+    },
+    {
+      "title": "Armour against every hit",
+      "text": "Armour normally does little against elemental hits. Prism Guard, Heatproof, Shockproof and Chillproof, with Rakiata's Lesson from Act 4, make a large part of it apply to fire, cold and lightning. Dedication to Kitava does the same for chaos."
+    },
+    {
+      "title": "Rage and Berserk",
+      "text": "Rage II gives 5 Rage per hit, up to 30. From early maps Berserk makes Rage 53-59% stronger and costs 0.1% of your Life per second for each Rage while you fight. Leather Bindings pays for that: Path of Building still shows 53 Life regenerated per second at level 90 with full Rage."
+    },
+    {
+      "title": "Why there are no free fire spells",
+      "text": "The Smith can also take Fire Spell on Hit, which casts socketed fire spells from your melee hits. We tested it with Flame Wall and Detonate Dead and left it out. By a hand estimate it needs about 40 normal Tier 15 kills per trigger. On a boss Detonate Dead has no corpse to burn, and Flame Wall deals about 5 damage per second. The same two points buy two body armour choices, and Berserk takes the Spirit its aura would need."
+    }
+  ],
+  "strengths": [
+    "One held key in maps and on bosses, from level 1 to the end. Nothing to aim or time.",
+    "Very sturdy for self-found gear. Path of Building's hit pool is 9,935 at level 65, 19,197 at 78 and 22,769 at 90, with chaos resistance at 54%, 72% and 75%.",
+    "No unique item needed. From Act 3 the body armour is a white one from the floor.",
+    "The Manifest Weapon cannot die and keeps fighting while you dodge.",
+    "One good sword upgrades both damage sources at once.",
+    "Life regeneration of 53 per second at level 90 with full Rage, and Time of Need heals and cleanses about every 8 seconds."
+  ],
+  "weaknesses": [
+    "Everything hangs on the sword. If you fall behind on weapons, you and the copy both stall.",
+    "You fight in melee range. Large physical hits are the weak spot. The biggest one you survive in Path of Building is 3,843 at level 65, 5,170 at 78 and 5,775 at 90.",
+    "Damage at the start of maps is modest: 7,190 for Cyclone at level 65 against a pinnacle boss.",
+    "Cyclone's figure assumes 30 Rage and a spin that has moved 2 metres. With neither, Path of Building gives 23,650 at level 90.",
+    "Mana runs dry on long single fights in Act 2. Keep the Mana flask.",
+    "Zero buttons is possible only as a slow stroll through weak packs."
+  ],
+  "originality": "Cyclone is common, and Cyclone Master at Arms is a published build: the held key is not new. The white body armour is shared with the usual hardcore Smith, who plays Shield Wall and Infernal Cry and takes Heatproofing; this build uses a two-hand sword and neither of those skills. What is its own is the Manifest Weapon as a second damage source: it is on 9 self-found ladder characters, and the tree and ascendancy are chosen to feed it.",
+  "evidence": "Smith of Kitava is 5.8% of the hardcore self-found ladder (poe.ninja, 18 days into the league), and characters with Heatproofing reach level 97-98. That supports the defence. One held attack or channel with passive layers reaches level 97-100 self-found, Cyclone included. Manifest Weapon has almost no evidence: 9 self-found characters. The combination on this page is untested. All damage and defence figures come from Path of Building unless the text says otherwise.",
+  "verify_in_game": [
+    {
+      "claim": "The Manifest Weapon follows you and attacks by itself quickly enough to matter. The gem says it is an immortal Companion that fights by your side; Path of Building gives it about 1.5 attacks per second at level 90 and leaves out the extra sword attack.",
+      "status": "inferred",
+      "if_false": "The build still works: Cyclone is about four fifths of the damage. Move the Living Weapon points to two more body armour choices, Flowing Metal and Internal Layer, and drop Warlord Leader."
+    },
+    {
+      "claim": "Cyclone counts as moving 2 metres during one use, so Momentum's 40% more damage applies, also on a boss that blocks your way.",
+      "status": "inferred",
+      "if_false": "Swap Momentum for Rapid Attacks II. Without Momentum's bonus Path of Building gives Cyclone 36,060 at level 90. If you are stuck against a boss, spin across it and not into it."
+    },
+    {
+      "claim": "Cyclone's hits keep Rage near its maximum of 30. Rage II gives 5 Rage per hit and Path of Building shows 4 hits per second at level 90.",
+      "status": "inferred",
+      "if_false": "Drop Berserk, and move the Commanding Rage points to Tempered Defences for more Armour. Without Rage Path of Building gives Cyclone 34,210 at level 90."
+    },
+    {
+      "claim": "Berserk's Life loss stays below your regeneration. Path of Building shows 47 Life per second left at level 78 and 53 at level 90 with full Rage.",
+      "status": "inferred",
+      "if_false": "Turn Berserk off and use Vitality II in place of Vitality I. Cyclone loses about an eighth of its damage."
+    },
+    {
+      "claim": "Quality and runes on a white body armour keep it Normal, so Smith's Masterwork still works.",
+      "status": "inferred",
+      "if_false": "Use a white body armour with neither. Put the two resistances from the runes on a ring or the belt."
+    },
+    {
+      "claim": "Smith's Masterwork itself costs no ascendancy point. The passive tree data marks it as free, and the compiler counts it that way.",
+      "status": "inferred",
+      "if_false": "You have one choice fewer. Delay Kitavan Engraving at the second ascension, and leave out Support Straps at the fourth."
+    },
+    {
+      "claim": "The Manifest Weapon fills your only Companion slot. The gem has the Companion tag; the limit is not on its page.",
+      "status": "inferred",
+      "if_false": "You could add a tamed beast if you have the Spirit. The build does not plan for one."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "Any spare rare two-hand sword with high physical damage",
+      "why": "It upgrades you and the Manifest Weapon together, so it is the best thing a guildmate can hand over at any level. Look for increased Physical Damage and added Physical Damage first, then Mana leech. A Greatsword (level 73) is the best base for the last stages."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Weapon 1",
+      "steps": [
+        "Always a two-hand sword: Cyclone needs one (or two swords), and the passives want a two-handed weapon. Replace it every 8 to 10 levels in the campaign and check vendors after each level-up.",
+        "Bases by level: Vampiric Longsword 9, Rippled Longsword 16, Arced Blade 27, Flourished Longsword 33, Arming Longsword 45, Claymore 51, Montante 56, Greatsword 73.",
+        "Prefixes, best for you and the copy: increased Physical Damage (65-84% from item level 16, 85-109% from 33, 110-134% from 46, 135-154% from 60) and added Physical Damage.",
+        "Suffix for you: leeches Physical Damage as Mana (5-5.9% from item level 21, 6-6.9% from 38, 7-7.9% from 54, 8-8.9% from 65). It pays for Cyclone.",
+        "In late maps add + to Level of all Melee Skills (+4 from 55), which helps Cyclone but not the copy. Attack speed is the upgrade after that and helps both.",
+        "On a white sword of the best base: Orb of Transmutation, Orb of Augmentation, Regal Orb. Put Forgemarks on what you do not want before the first reforge at Varric's bench, then Exalted Orbs. Two sockets with Artificer's Orbs, Iron Runes in both."
+      ]
+    },
+    {
+      "slot": "Body Armour",
+      "steps": [
+        "Until the second ascension: a Strength rare with Life and two resistances.",
+        "From the second ascension: a white Strength body armour with the most Armour you can wear, such as a Vaal Cuirass (level 37). From level 54 a white Colosseum Plate. Its implicit is \"Cannot be Light Stunned\", which matters for a channelled skill. Pick white ones up; do not use any orb that changes rarity.",
+        "Armourer's Scraps to 20% quality, two sockets with Artificer's Orbs, and a cold and a lightning rune.",
+        "If you take Unwavering Stance on the tree instead, wear the base with the most Armour, such as an Abyssal Cuirass (level 73)."
+      ]
+    },
+    {
+      "slot": "Rings and amulet",
+      "steps": [
+        "Ruby and Topaz Rings through the campaign. From maps swap the Ruby Ring for a Sapphire Ring, because Tantalum Alloy covers fire.",
+        "Amber Amulet with + to Spirit (30-33 from item level 16, 38-42 from 33, 43-46 from 46, 47-50 from 54). It pays for the third and fourth buff.",
+        "Time of Need wants some Intelligence: 24 in Act 3, 48 at level 90. One amulet or ring suffix covers it. Dexterity for Cyclone sits on gloves and rings."
+      ]
+    },
+    {
+      "slot": "Helmet, gloves, boots, belt",
+      "steps": [
+        "Strength bases with Life, then cold and lightning resistance. From maps add chaos resistance (16-19% from item level 56, 20-23% from 68).",
+        "Increased Armour is a good second prefix late (80-91% from item level 60): the tree makes Armour work against every damage type.",
+        "Gloves: attack speed (14-16% from item level 60) and Dexterity. Boots: movement speed. Belt: Heavy Belt for Stun Threshold."
+      ]
+    },
+    {
+      "slot": "Gems",
+      "steps": [
+        "Greater Jeweller's Orb: Cyclone in Act 4. Perfect Jeweller's Orb: Cyclone in late maps, for Pure Brutality.",
+        "The Manifest Weapon gets its sockets with level: 3 at 36, 4 at 64, 5 at 90. No orbs needed.",
+        "Gemcutter's Prisms: Cyclone first (up to 20% more area). The Manifest Weapon gains up to 20% attack speed from quality if yours can be raised."
+      ]
+    }
+  ],
   "endgame": {
-    "atlas": "TODO",
-    "upgrades": [],
-    "pinnacle": "TODO"
+    "atlas": "Dense monster content suits you: Breach and Ritual keep enemies inside the spin, which feeds Rage and leech. Avoid map modifiers that reduce Mana recovery or limit leech: Cyclone lives on Mana leech. Be careful with extra physical damage and critical hits, because big physical hits are the weak spot.",
+    "upgrades": [
+      "20-22% attack speed on the Greatsword as a fifth modifier. With 21% Path of Building gives Cyclone 62,500 and the Manifest Weapon 15,660.",
+      "155% or more increased Physical Damage with high added Physical Damage. It lifts both damage sources.",
+      "+5 to Level of all Melee Skills on the sword, +3 on the amulet (item level 75).",
+      "Chaos resistance on the boots and Strength on the rings as fifth modifiers.",
+      "20% quality on Cyclone.",
+      "Levels 91 to 100: Tempered Defences (25% increased Armour and 15% more of it against elemental damage), then Molten Being.",
+      "Unwavering Stance is 1 point away. With it you can change the white Colosseum Plate for a white base with more Armour, such as an Abyssal Cuirass (level 73)."
+    ],
+    "pinnacle": "Hold Cyclone and spin across the boss so Momentum stays on; let go to dodge, and the Manifest Weapon keeps hitting. Path of Building's 51,651 per second at level 90 does not include the weapon's 12,900 or Attrition's build-up over a long fight. The largest single elemental hit you survive in Path of Building is about 13,800, but dodge heavy physical slams: 5,775 is the limit. Nobody has tested this build on a pinnacle boss."
   },
   "config": {},
   "stages": [
@@ -33,11 +172,13 @@
       "id": "act1",
       "label": "Act 1",
       "level": 15,
-      "goal": "TODO",
+      "goal": "Reach the first ascension with one held strike and a growing two-hand sword.",
       "passives": [
         "Brutal",
+        "Smash",
         "Singular Purpose",
-        "#1913"
+        "Sturdy Metal",
+        "#27726"
       ],
       "ascendancy": [],
       "quest": [
@@ -45,42 +186,108 @@
         "Head of the Winter Wolf",
         "Candlemass' Essence"
       ],
-      "passive_notes": "TODO",
+      "passive_notes": "Straight into two-handed and melee damage. Brutal, Smash and Singular Purpose all stay in the final tree. Sturdy Metal gives 80% increased Armour from the body armour. The last point walks to Relentless.",
       "skills": [
         {
-          "gem": "Rolling Slam",
+          "gem": "Charged Slash",
           "level": 5,
           "supports": [
-            "Fist of War I",
-            "Brutality I"
+            "Lightning Attunement",
+            "Efficiency I"
           ],
-          "main": true
+          "main": true,
+          "note": "Held: your one button. A quick slash in front of you. Efficiency I makes it 30% cheaper."
         },
         {
           "gem": "Herald of Ash",
-          "level": 4
+          "level": 4,
+          "note": "Automatic, from level 10. 30 Spirit from Gembloom Skull. Enemies you kill with 20% overkill explode and Ignite others."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: MAGIC\nForgehammer\nItem Level: 12\n50% increased Physical Damage"
+          "item": "Rarity: MAGIC\nVampiric Longsword\nItem Level: 12\nImplicits: 1\nLeeches 10% of Physical Damage as Life\n55% increased Physical Damage\n9% increased Attack Speed",
+          "advice": "The most important slot. Any two-hand sword with increased Physical Damage. The Vampiric Longsword (level 9) also leeches Life."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nEmber Shell\nIron Cuirass\nItem Level: 13\n+25 to maximum Life\n+12% to Fire Resistance",
+          "advice": "Strength body armour with Life and any resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nSoldier Greathelm\nItem Level: 12\n+22 to maximum Life",
+          "advice": "Any helmet with Life."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: MAGIC\nRiveted Mitts\nItem Level: 12\n+20 to maximum Life\n+10 to Dexterity",
+          "advice": "Life and some Dexterity: swords and Charged Slash need a little."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: MAGIC\nIron Greaves\nItem Level: 12\n10% increased Movement Speed\n+9% to Lightning Resistance",
+          "advice": "Movement speed first, then a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\n+24 to maximum Life",
+          "advice": "Any belt with Life."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nAzure Amulet\nItem Level: 12\nImplicits: 1\n24% increased Mana Regeneration Rate\n+10 to Dexterity",
+          "advice": "Azure Amulet for its Mana regeneration, with Dexterity if you find it."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\nGain 4 Mana per enemy killed",
+          "advice": "Lazuli Ring for Mana, with Mana gained per kill."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n15% increased Mana Regeneration Rate",
+          "advice": "Lazuli Ring for Mana, with Mana regeneration."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
+          "advice": "Life flask. Upgrade the base when you can."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
+          "advice": "Mana flask. Upgrade the base each act."
         }
       ],
-      "gear_priorities": [],
-      "notes": [],
+      "gear_priorities": [
+        "A two-hand sword with increased Physical Damage. Check the vendor at every level-up.",
+        "An Azure Amulet and two Lazuli Rings: they let you hold Charged Slash without a break.",
+        "Life on the armour pieces.",
+        "Movement speed on boots."
+      ],
+      "notes": [
+        "Buttons: 1. Hold Charged Slash.",
+        "Cut Charged Slash from your first Uncut Skill Gem and equip the first two-hand sword you find. Corroded Longsword and Bastard Sword are the first bases.",
+        "With the listed jewellery Charged Slash costs 8.9 Mana per second and you regenerate 8.6, so a full pool of 154 lasts for minutes. Without it you have about 20 seconds: drink the Mana flask.",
+        "Path of Building's damage here is measured against a pinnacle boss, which makes it look tiny. Against a normal monster of your level it gives 85 per second; that monster has 134 Life."
+      ],
       "config": {}
     },
     {
       "id": "act2",
       "label": "Act 2",
       "level": 31,
-      "goal": "TODO",
+      "goal": "Cyclone at level 22, then the first ascension for the Manifest Weapon.",
       "passives": [
         "Relentless",
         "Burning Strikes",
+        "Crushing Verdict",
+        "Nimble Strength",
         "Beef",
-        "Unwavering Stance"
+        "#27439",
+        "#8600"
       ],
       "ascendancy": [
         "Living Weapon"
@@ -92,7 +299,7 @@
           "choice": "Kabala Clan Relic"
         }
       ],
-      "passive_notes": "TODO",
+      "passive_notes": "Relentless and Beef add Strength, which also strengthens the Manifest Weapon. Nimble Strength gives accuracy equal to your Strength. Crushing Verdict is 50% increased attack damage for 5% less attack speed. The last two points walk to Warlord Leader.",
       "skills": [
         {
           "gem": "Cyclone",
@@ -100,33 +307,109 @@
           "supports": [
             "Rage I",
             "Momentum",
-            "Fire Attunement"
+            "Efficiency I"
           ],
-          "main": true
+          "main": true,
+          "note": "Held: your one button from level 22. Keep Charged Slash until then. Keep moving so Momentum applies."
         },
         {
           "granted": "Manifest Weapon",
           "level": 9,
           "supports": [
-            "Brutality I",
-            "Rapid Attacks I"
-          ]
+            "Minion Splash I",
+            "Brutality II"
+          ],
+          "note": "Automatic. The copy of your sword attacks on its own and cannot die. You get it with Living Weapon at the first ascension. Minion Splash I lets its strikes hit neighbours."
         },
         {
           "gem": "Herald of Ash",
-          "level": 9
+          "level": 9,
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 8,
+          "note": "Automatic, from level 26. 30 Spirit. Heals and removes curses and elemental ailments about every 9 seconds."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nForge Edge\nArced Blade\nItem Level: 30\n60% increased Physical Damage\nAdds 6 to 12 Physical Damage\nLeeches 5% of Physical Damage as Mana"
+          "item": "Rarity: RARE\nGrim Bane\nArced Blade\nItem Level: 30\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Iron Rune\n72% increased Physical Damage\nAdds 9 to 17 Physical Damage\nLeeches 5.4% of Physical Damage as Mana",
+          "advice": "Arced Blade (level 27), or a Rippled Longsword before it. Increased and added Physical Damage, and Mana leech (from item level 21)."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nEmber Shell\nSteel Plate\nItem Level: 28\nSockets: S S\nRune: Lesser Glacial Rune\nRune: Lesser Storm Rune\n+46 to maximum Life\n+18% to Fire Resistance\n+18% to Lightning Resistance",
+          "advice": "Life and two resistances. Two sockets with Artificer's Orbs; Lesser runes for what you lack."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nSpired Greathelm\nItem Level: 28\nSockets: S\nRune: Lesser Desert Rune\n+45 to maximum Life\n+18% to Cold Resistance\n+17% to Lightning Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nBolstered Mitts\nItem Level: 28\nSockets: S\nRune: Lesser Glacial Rune\n+42 to maximum Life\n+18% to Fire Resistance\n+14 to Dexterity",
+          "advice": "Life, a resistance and Dexterity for Cyclone."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nTrimmed Greaves\nItem Level: 28\nSockets: S\nRune: Lesser Storm Rune\n15% increased Movement Speed\n+18% to Fire Resistance\n+18% to Cold Resistance",
+          "advice": "15% movement speed and resistances."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 27\nImplicits: 1\n+150 to Armour\n+45 to maximum Life\n+17% to Cold Resistance\n+18% to Lightning Resistance",
+          "advice": "Plate Belt for Armour, with Life and resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 27\nImplicits: 1\n+13 to Strength\n+32 to Spirit\n+14 to Strength\n+14 to Intelligence",
+          "advice": "+ to Spirit (30-33 from item level 16) lets Act 3 run a third buff. Strength and Intelligence are useful."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 26\nImplicits: 1\n+25% to Fire Resistance\nAdds 3 to 6 Physical Damage to Attacks\n+17% to Cold Resistance\n+14 to Dexterity",
+          "advice": "Ruby Ring with added Physical Damage, a resistance and Dexterity."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 26\nImplicits: 1\n+25% to Lightning Resistance\n+42 to maximum Life\n+16% to Cold Resistance\n+16% to Fire Resistance",
+          "advice": "Topaz Ring with Life and resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
+          "advice": "Life flask. Upgrade the base when you can."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
+          "advice": "Mana flask. Drink it on long single fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
+          "advice": "Thawing Charm: removes Freeze by itself."
         }
       ],
-      "gear_priorities": [],
-      "notes": [],
+      "gear_priorities": [
+        "A new sword around level 27, with Mana leech if you can.",
+        "All elemental resistances to 75%.",
+        "+ to Spirit on the amulet: 60 of 62 used.",
+        "32 Dexterity for Cyclone at gem level 9.",
+        "From here on, keep any white Strength body armour with a high Armour value."
+      ],
+      "notes": [
+        "Buttons: 1. Hold Charged Slash until level 22, then Cyclone.",
+        "First ascension: Living Weapon. The Manifest Weapon appears by itself and changes whenever you change swords.",
+        "Cyclone costs 16 Mana per second against 7.8 regenerated. On normal monsters leech adds about 18, but on a boss almost nothing: a full pool lasts about 25 seconds, so keep the Mana flask for bosses.",
+        "The Manifest Weapon kills a normal monster of your level in a little over a second on its own (Path of Building: 556 damage per second against 637 Life).",
+        "Clan Relics: take the Kabala Clan Relic for the charm slot."
+      ],
       "config": {
-        "multiplierRage": 30,
+        "multiplierRage": 20,
         "momentumDamage": true
       }
     },
@@ -134,77 +417,903 @@
       "id": "act3",
       "label": "Act 3",
       "level": 45,
-      "goal": "TODO",
+      "goal": "Second ascension: put on a white body armour.",
       "passives": [
-        "Brute Strength",
-        "Blazing Arms"
+        "Warlord Leader",
+        "Blood Rush",
+        "Blade Catcher",
+        "Heavy Armour",
+        "#9163"
       ],
       "ascendancy": [
-        "Heat of the Forge"
+        "Smith's Masterwork",
+        "Tantalum Alloy",
+        "Kitavan Engraving"
       ],
       "quest": [
         "Gemrot Skull",
         "The Flame Core",
         {
           "node": "Venom Draught",
-          "choice": "Venom Draught of the Veil"
+          "choice": "Venom Draught of Stone"
         }
       ],
-      "passive_notes": "TODO",
+      "passive_notes": "Warlord Leader gives Allies in your Presence 40% increased damage: that is the Manifest Weapon. Heavy Armour turns the Strength requirements of helmet, gloves and boots into Armour. The last point walks to Made to Last.",
       "skills": [
         {
           "gem": "Cyclone",
           "level": 11,
           "supports": [
-            "Rage II",
+            "Rage I",
             "Momentum",
-            "Fire Attunement"
+            "Efficiency I"
           ],
-          "main": true
+          "main": true,
+          "note": "Held: your one button."
         },
         {
           "granted": "Manifest Weapon",
           "level": 11,
           "supports": [
+            "Minion Splash I",
             "Brutality II",
-            "Rapid Attacks I",
-            "Heavy Swing"
-          ]
-        },
-        {
-          "granted": "Fire Spell on Hit",
-          "level": 11,
-          "supports": [
-            {
-              "gem": "Flame Wall",
-              "level": 3
-            },
-            "Boundless Energy I",
-            "Fire Exposure"
-          ]
+            "Rapid Attacks I"
+          ],
+          "note": "Automatic. The copy of your sword attacks on its own and cannot die. Third socket at level 36: Rapid Attacks I."
         },
         {
           "gem": "Herald of Ash",
-          "level": 11
+          "level": 11,
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Attrition",
+          "level": 11,
+          "note": "Automatic. 30 Spirit. More hit damage to rares and uniques the longer they are near you."
         },
         {
           "gem": "Time of Need",
-          "level": 11
+          "level": 11,
+          "note": "Automatic. 30 Spirit."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nForge Edge\nArming Longsword\nItem Level: 45\n90% increased Physical Damage\nAdds 10 to 18 Physical Damage\nLeeches 6% of Physical Damage as Mana"
+          "item": "Rarity: RARE\nGrim Bane\nArming Longsword\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n96% increased Physical Damage\nAdds 13 to 23 Physical Damage\nLeeches 6.4% of Physical Damage as Mana",
+          "advice": "Arming Longsword (level 45); a Flourished Longsword (33) before it. Physical damage and Mana leech. Iron Runes in both sockets."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: NORMAL\nVaal Cuirass\nItem Level: 42\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune",
+          "advice": "A white Vaal Cuirass (level 37), only once you have Smith's Masterwork. Keep your rare one until then. 20% quality and a cold and a lightning rune. Do not make it magic or rare."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nWarrior Greathelm\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+82 to maximum Life\n+23% to Cold Resistance\n+23% to Lightning Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nMoulded Mitts\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+72 to maximum Life\n+22% to Lightning Resistance\n+18 to Dexterity",
+          "advice": "Life, a resistance, Dexterity."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nStone Greaves\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+23% to Fire Resistance\n+22% to Cold Resistance",
+          "advice": "20% movement speed (from item level 33) and resistances."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 42\nImplicits: 1\n+160 to Armour\n+82 to maximum Life\n+22% to Cold Resistance\n+23% to Lightning Resistance",
+          "advice": "Life and resistances on a Plate Belt."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 42\nImplicits: 1\n+13 to Strength\n+40 to Spirit\n+18 to Strength\n+18 to Intelligence",
+          "advice": "+ to Spirit (38-42 from item level 33) for the third buff, with Strength."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\nAdds 5 to 9 Physical Damage to Attacks\n+10% to Chaos Resistance\n+18 to Dexterity",
+          "advice": "Ruby Ring with added Physical Damage and Dexterity. Chaos resistance (8-11% from item level 30) if you see it."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+70 to maximum Life\n+22% to Cold Resistance\n+18 to Intelligence",
+          "advice": "Topaz Ring with Life and cold resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 40",
+          "advice": "Life flask. Upgrade the base when you can."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 40",
+          "advice": "Mana flask. Drink it on long single fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: breaks Stun by itself."
         }
       ],
-      "gear_priorities": [],
-      "notes": [],
+      "gear_priorities": [
+        "A new sword at level 33 and again at 45.",
+        "A white Vaal Cuirass.",
+        "41 Dexterity for Cyclone.",
+        "+ to Spirit on the amulet: 90 of 100 used.",
+        "Life. Tantalum Alloy leaves fire resistance far above the cap, so new pieces need none."
+      ],
+      "notes": [
+        "Buttons: 1. Hold Cyclone.",
+        "Second ascension: Smith's Masterwork (it costs no point in the tree data), Tantalum Alloy and Kitavan Engraving. Allocate them and change the body armour at the same moment.",
+        "Smith's Masterwork needs a Normal body armour. A magic or rare one no longer works.",
+        "Cyclone costs 17 Mana per second against 11.8 regenerated and 1.6 leeched on a pinnacle boss. A full pool lasts over a minute.",
+        "Venom Draught: take the Stone version for 25% increased Stun Threshold."
+      ],
       "config": {
         "multiplierRage": 30,
-        "momentumDamage": true,
-        "conditionEnemyIgnited": true,
-        "conditionEnemyFireExposure": true
+        "momentumDamage": true
+      }
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "goal": "A fourth socket on Cyclone, and Armour that starts to work against the elements.",
+      "passives": [
+        "Made to Last",
+        "Prism Guard",
+        "In Your Face"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Strength Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Dexterity Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Intelligence Tattoo of Tasalio"
+        },
+        {
+          "node": "Karui Lesson",
+          "choice": "Rakiata's Lesson"
+        }
+      ],
+      "passive_notes": "Made to Last is 30% increased Armour. Prism Guard makes 30% of Armour apply to elemental damage. In Your Face is 40% increased melee damage within 2 metres, which is where Cyclone hits.",
+      "skills": [
+        {
+          "gem": "Cyclone",
+          "level": 13,
+          "supports": [
+            "Rage II",
+            "Momentum",
+            "Efficiency II",
+            "Heavy Swing"
+          ],
+          "main": true,
+          "note": "Held. Fourth socket with a Greater Jeweller's Orb. Efficiency II (from item level 45) cuts the cost by 40%."
+        },
+        {
+          "granted": "Manifest Weapon",
+          "level": 13,
+          "supports": [
+            "Minion Splash I",
+            "Brutality II",
+            "Heavy Swing"
+          ],
+          "note": "Automatic. The copy of your sword attacks on its own and cannot die. Heavy Swing: harder, slower hits."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 13,
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Attrition",
+          "level": 13,
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 13,
+          "note": "Automatic. 30 Spirit."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nClaymore\nItem Level: 52\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nCulling Strike against Unique Enemies\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\nLeeches 6.6% of Physical Damage as Mana",
+          "advice": "Claymore (level 51). Its implicit, Culling Strike against Unique Enemies, finishes bosses early; Path of Building does not model it."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: NORMAL\nChieftain Cuirass\nItem Level: 52\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune",
+          "advice": "A white Chieftain Cuirass (level 50) with quality and two runes."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nCommander Greathelm\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+105 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nPlated Mitts\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+85 to maximum Life\n+13% to Chaos Resistance\n+22 to Dexterity",
+          "advice": "Life, Dexterity and chaos resistance (12-15% from item level 44)."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nPlated Greaves\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+28% to Fire Resistance\n+28% to Cold Resistance",
+          "advice": "25% movement speed (from item level 46) and resistances."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 50\nImplicits: 1\n+160 to Armour\n+105 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 50\nImplicits: 1\n+13 to Strength\n+44 to Spirit\n+22 to Strength\n+22 to Intelligence",
+          "advice": "+ to Spirit and Strength."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\nAdds 6 to 11 Physical Damage to Attacks\n+13% to Chaos Resistance\n+22 to Dexterity",
+          "advice": "Ruby Ring with added Physical Damage, Dexterity and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+90 to maximum Life\n+20% to Cold Resistance\n+22 to Intelligence",
+          "advice": "Topaz Ring with Life and cold resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
+          "advice": "Life flask. Upgrade the base when you can."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
+          "advice": "Mana flask. Drink it on long single fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
+          "advice": "Stone Charm: breaks Stun by itself."
+        }
+      ],
+      "gear_priorities": [
+        "A Claymore with 110% or more increased Physical Damage.",
+        "Life on every piece: 1,809 listed.",
+        "51 Dexterity.",
+        "First chaos resistance: 26% listed.",
+        "Strength bases with high requirements in helmet, gloves and boots: Heavy Armour turns them into Armour."
+      ],
+      "notes": [
+        "Buttons: 1. Hold Cyclone.",
+        "Rage II, Efficiency II and Heavy Swing drop from level 45.",
+        "Mana now holds on a boss: 18 per second spent, 14.9 regenerated and 5 leeched.",
+        "Quest choices: the three tattoos as Strength, Dexterity and Intelligence, because resistances are capped. Karui Lesson: Rakiata's Lesson, 15% of Armour also applies to elemental damage.",
+        "14 Spirit is free."
+      ],
+      "config": {
+        "multiplierRage": 30,
+        "momentumDamage": true
+      }
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "goal": "More regeneration from Gemcrust Skull and the last campaign sword.",
+      "passives": [
+        "Heatproof",
+        "Mass Hysteria"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "passive_notes": "Heatproof makes another 30% of Armour apply to fire damage. Mass Hysteria gives you and the Manifest Weapon 6% increased attack speed each.",
+      "skills": [
+        {
+          "gem": "Cyclone",
+          "level": 14,
+          "supports": [
+            "Rage II",
+            "Momentum",
+            "Efficiency II",
+            "Heavy Swing"
+          ],
+          "main": true,
+          "note": "Held: your one button."
+        },
+        {
+          "granted": "Manifest Weapon",
+          "level": 14,
+          "supports": [
+            "Minion Splash II",
+            "Pure Brutality",
+            "Heavy Swing"
+          ],
+          "note": "Automatic. The copy of your sword attacks on its own and cannot die. Minion Splash II and Pure Brutality drop from level 55."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 14,
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Attrition",
+          "level": 14,
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 14,
+          "supports": [
+            "Vitality II"
+          ],
+          "note": "Automatic. 70 Spirit with Vitality II, which regenerates 2% of Life per second."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nMontante\nItem Level: 60\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\n18% increased Area of Effect for Attacks\n140% increased Physical Damage\nAdds 24 to 42 Physical Damage\nLeeches 7.4% of Physical Damage as Mana",
+          "advice": "Montante (level 56). Its implicit gives 15-20% increased area for attacks."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: NORMAL\nColosseum Plate\nItem Level: 58\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nCannot be Light Stunned",
+          "advice": "A white Colosseum Plate (level 54): Cannot be Light Stunned. This base stays to the end."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nSentinel Greathelm\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+125 to maximum Life\n+29% to Cold Resistance\n+29% to Lightning Resistance",
+          "advice": "Life and two resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nTitan Mitts\nItem Level: 58\nSockets: S\nRune: Storm Rune\n+110 to maximum Life\n+17% to Chaos Resistance\n+26 to Dexterity",
+          "advice": "Life, Dexterity and chaos resistance (16-19% from item level 56)."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nMonument Greaves\nItem Level: 58\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+29% to Fire Resistance\n+29% to Cold Resistance",
+          "advice": "Movement speed and two resistances."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 58\nImplicits: 1\n+160 to Armour\n+125 to maximum Life\n+29% to Cold Resistance\n+29% to Lightning Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 58\nImplicits: 1\n+13 to Strength\n+48 to Spirit\n+26 to Strength\n+22 to Intelligence",
+          "advice": "+ to Spirit and Strength. Three buffs need 130."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\nAdds 8 to 14 Physical Damage to Attacks\n+17% to Chaos Resistance\n+26 to Dexterity",
+          "advice": "Ruby Ring with added Physical Damage, Dexterity and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+105 to maximum Life\n+20% to Cold Resistance\n+26 to Intelligence",
+          "advice": "Topaz Ring with Life and cold resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
+          "advice": "Life flask. Upgrade the base when you can."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
+          "advice": "Mana flask. Drink it on long single fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
+          "advice": "Stone Charm: breaks Stun by itself."
+        }
+      ],
+      "gear_priorities": [
+        "A Montante with 135% or more increased Physical Damage (from item level 60).",
+        "A white Colosseum Plate with two sockets.",
+        "Life: 2,132 listed.",
+        "Chaos resistance: 34% listed."
+      ],
+      "notes": [
+        "Buttons: 1. Hold Cyclone.",
+        "Gemcrust Skull gives 40 Spirit: put Vitality II on Time of Need. 130 of 148 used.",
+        "Path of Building: the Manifest Weapon alone does 3,257 per second to a normal monster of your level, which has 4,834 Life."
+      ],
+      "config": {
+        "multiplierRage": 30,
+        "momentumDamage": true
+      }
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "goal": "Third ascension: Armour against chaos, and into maps with a hit pool near 10,000.",
+      "passives": [
+        "Battle Fever",
+        "#27082",
+        "#3446"
+      ],
+      "ascendancy": [
+        "Dedication to Kitava",
+        "Molten Symbol"
+      ],
+      "quest": [],
+      "passive_notes": "Battle Fever is 25% increased physical damage and 4% skill speed. The last two points walk to Shockproof.",
+      "skills": [
+        {
+          "gem": "Cyclone",
+          "level": 15,
+          "supports": [
+            "Rage II",
+            "Momentum",
+            "Efficiency II",
+            "Heavy Swing"
+          ],
+          "main": true,
+          "note": "Held: your one button."
+        },
+        {
+          "granted": "Manifest Weapon",
+          "level": 15,
+          "supports": [
+            "Minion Splash II",
+            "Pure Brutality",
+            "Heavy Swing",
+            "Heft"
+          ],
+          "note": "Automatic. The copy of your sword attacks on its own and cannot die. Fourth socket at level 64: Heft."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 15,
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Attrition",
+          "level": 15,
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 15,
+          "supports": [
+            "Vitality II"
+          ],
+          "note": "Automatic. 70 Spirit with Vitality II."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nMontante\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\n18% increased Area of Effect for Attacks\n142% increased Physical Damage\nAdds 26 to 45 Physical Damage\nLeeches 8.2% of Physical Damage as Mana",
+          "advice": "Keep or improve the Montante. 8% or more Mana leech from item level 65."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: NORMAL\nColosseum Plate\nItem Level: 60\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nCannot be Light Stunned",
+          "advice": "The same white Colosseum Plate, 20% quality, cold and lightning runes."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nGuardian Greathelm\nItem Level: 63\nSockets: S\nRune: Glacial Rune\n+145 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+          "advice": "Life, cold and lightning resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nDestroyer Mitts\nItem Level: 63\nSockets: S\nRune: Storm Rune\n+145 to maximum Life\n+32% to Cold Resistance\n+26 to Dexterity",
+          "advice": "Life, cold resistance, Dexterity."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nTotemic Greaves\nItem Level: 63\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+33% to Fire Resistance\n+32% to Cold Resistance",
+          "advice": "Movement speed, fire and cold resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nHeavy Belt\nItem Level: 63\nImplicits: 1\n25% increased Stun Threshold\n+142 to maximum Life\n+18% to Chaos Resistance\n+32% to Lightning Resistance",
+          "advice": "Heavy Belt: Life, lightning and chaos resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 63\nImplicits: 1\n+13 to Strength\n+48 to Spirit\n+120 to maximum Life\n+18% to Chaos Resistance",
+          "advice": "+ to Spirit, Life and chaos resistance."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\nAdds 9 to 17 Physical Damage to Attacks\n+18% to Chaos Resistance\n+26 to Dexterity",
+          "advice": "Ruby Ring with added Physical Damage, Dexterity and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+122 to maximum Life\n+20% to Cold Resistance\n+26 to Intelligence",
+          "advice": "Topaz Ring with Life and cold resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
+          "advice": "Life flask. Upgrade the base when you can."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
+          "advice": "Mana flask. Drink it on long single fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+          "advice": "Stone Charm: breaks Stun by itself."
+        }
+      ],
+      "gear_priorities": [
+        "Resistances at 75% with the -60% map penalty. Tantalum Alloy gives 75% fire by itself, so look for cold and lightning.",
+        "Chaos resistance on belt, amulet and one ring: 54% listed.",
+        "Life on every piece: 2,453 listed.",
+        "62 Dexterity."
+      ],
+      "notes": [
+        "Buttons: 1 in maps and on bosses.",
+        "Third ascension: Dedication to Kitava and Molten Symbol.",
+        "The hit pool is 9,935 and the largest physical hit you survive is 3,843 in Path of Building.",
+        "18 Spirit is free. Berserk could run from level 58, but without Leather Bindings its Life loss is higher than your regeneration: wait for the next ascension.",
+        "The first maps are the best place to try nothing pressed: the Manifest Weapon needs a bit under 2 seconds per normal monster (Path of Building: 3,929 per second against 6,555 Life)."
+      ],
+      "config": {
+        "multiplierRage": 30,
+        "momentumDamage": true
+      }
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "goal": "Fourth ascension, a Greatsword, and Berserk.",
+      "passives": [
+        "Shockproof",
+        "Chillproof",
+        "#38707",
+        "#3723",
+        "#16413"
+      ],
+      "ascendancy": [
+        "Leather Bindings",
+        "Support Straps"
+      ],
+      "quest": [],
+      "passive_notes": "Shockproof and Chillproof each make another 30% of Armour apply to lightning and cold damage. The last three points walk to Commanding Rage.",
+      "skills": [
+        {
+          "gem": "Cyclone",
+          "level": 18,
+          "supports": [
+            "Rage II",
+            "Momentum",
+            "Efficiency II",
+            "Heavy Swing"
+          ],
+          "main": true,
+          "note": "Held: your one button."
+        },
+        {
+          "granted": "Manifest Weapon",
+          "level": 18,
+          "supports": [
+            "Minion Splash II",
+            "Pure Brutality",
+            "Heavy Swing",
+            "Heft"
+          ],
+          "note": "Automatic. The copy of your sword attacks on its own and cannot die. "
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 18,
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Attrition",
+          "level": 18,
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Berserk",
+          "level": 18,
+          "note": "Automatic. 30 Spirit. Stronger Rage for a steady Life loss while you fight. Turn it on only after Leather Bindings."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 17,
+          "supports": [
+            "Vitality I"
+          ],
+          "note": "Automatic. 50 Spirit with Vitality I."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nGreatsword\nItem Level: 77\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\n25% increased Melee Strike Range with this weapon\n145% increased Physical Damage\nAdds 30 to 55 Physical Damage\nLeeches 8.4% of Physical Damage as Mana",
+          "advice": "Greatsword (level 73): the hardest-hitting base and 25% more strike range. Increased and added Physical Damage, and Mana leech."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: NORMAL\nColosseum Plate\nItem Level: 70\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nCannot be Light Stunned",
+          "advice": "The same white Colosseum Plate. Keep it."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 76\nSockets: S\nRune: Glacial Rune\n+150 to maximum Life\n80% increased Armour\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+          "advice": "Life, increased Armour, cold and lightning resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 76\nSockets: S\nRune: Storm Rune\n+145 to maximum Life\n+33% to Lightning Resistance\n+26 to Dexterity",
+          "advice": "Life, lightning resistance, Dexterity."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 76\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+120 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance",
+          "advice": "30% movement speed, Life, fire and cold resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nHeavy Belt\nItem Level: 76\nImplicits: 1\n25% increased Stun Threshold\n+145 to maximum Life\n+33% to Cold Resistance\n+18% to Chaos Resistance",
+          "advice": "Heavy Belt: Life, cold and chaos resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 76\nImplicits: 1\n+13 to Strength\n+48 to Spirit\n+125 to maximum Life\n+18 to all Attributes\n+18% to Chaos Resistance",
+          "advice": "Spirit, Life, all Attributes and chaos resistance."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 76\nImplicits: 1\n+25% to Cold Resistance\n+110 to maximum Life\n+18% to Chaos Resistance\n+28% to Fire Resistance",
+          "advice": "Sapphire Ring: Life, fire and chaos resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+25% to Lightning Resistance\n+110 to maximum Life\n+18% to Chaos Resistance\n+27 to Dexterity",
+          "advice": "Topaz Ring: Life, chaos resistance and Dexterity."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 75",
+          "advice": "Life flask. Upgrade the base when you can."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 75",
+          "advice": "Mana flask. Drink it on long single fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+          "advice": "Stone Charm: breaks Stun by itself."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
+          "advice": "Amethyst Charm: fires when you take a chaos hit."
+        }
+      ],
+      "gear_priorities": [
+        "A Greatsword with 135% or more increased Physical Damage.",
+        "Chaos resistance on belt, amulet and rings: 72% listed.",
+        "Life: 3,114 listed.",
+        "75 Dexterity.",
+        "Increased Armour on the helmet: 12,120 Armour listed."
+      ],
+      "notes": [
+        "Buttons: 1 in maps and on bosses.",
+        "Fourth ascension: Leather Bindings and Support Straps. Then swap Vitality II for Vitality I and turn on Berserk.",
+        "The Greatsword is slower but hits much harder. Path of Building gives Cyclone 18,215 per second on a pinnacle boss.",
+        "Cyclone costs 28 Mana per second; you leech 37 and regenerate 17.7 on a boss.",
+        "The hit pool is 19,197, and the largest physical hit you survive is 5,170."
+      ],
+      "config": {
+        "multiplierRage": 30,
+        "momentumDamage": true
+      }
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "goal": "Fifth sockets, +4 Melee levels and all four resistances at 75%.",
+      "passives": [
+        "Commanding Rage",
+        "Brute Strength",
+        "Among the Hordes",
+        "Primal Growth"
+      ],
+      "ascendancy": [],
+      "quest": [],
+      "passive_notes": "Commanding Rage gives the Manifest Weapon 1% increased damage per Rage and attack speed. Brute Strength is 1% increased damage per 15 Strength. Among the Hordes adds damage and movement speed, and Primal Growth makes Cyclone wider.",
+      "skills": [
+        {
+          "gem": "Cyclone",
+          "level": 20,
+          "supports": [
+            "Rage II",
+            "Momentum",
+            "Efficiency II",
+            "Heavy Swing",
+            "Pure Brutality"
+          ],
+          "main": true,
+          "note": "Held: your one button. Fifth socket with a Perfect Jeweller's Orb: Pure Brutality."
+        },
+        {
+          "granted": "Manifest Weapon",
+          "level": 20,
+          "supports": [
+            "Minion Splash II",
+            "Pure Brutality",
+            "Heavy Swing",
+            "Heft",
+            "Rapid Attacks II"
+          ],
+          "note": "Automatic. The copy of your sword attacks on its own and cannot die. Fifth socket at level 90: Rapid Attacks II."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 20,
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Attrition",
+          "level": 20,
+          "note": "Automatic. 30 Spirit."
+        },
+        {
+          "gem": "Berserk",
+          "level": 20,
+          "note": "Automatic. 30 Spirit. Stronger Rage for a steady Life loss while you fight."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 20,
+          "supports": [
+            "Vitality I"
+          ],
+          "note": "Automatic. 50 Spirit with Vitality I."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nGreatsword\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\n25% increased Melee Strike Range with this weapon\n150% increased Physical Damage\nAdds 38 to 66 Physical Damage\n+4 to Level of all Melee Skills\nLeeches 8.4% of Physical Damage as Mana",
+          "advice": "Greatsword with increased and added Physical Damage, + to Level of all Melee Skills and Mana leech. Attack speed is the upgrade after that."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: NORMAL\nColosseum Plate\nItem Level: 80\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nCannot be Light Stunned",
+          "advice": "White Colosseum Plate, 20% quality, cold and lightning runes."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 82\nSockets: S\nRune: Glacial Rune\n+162 to maximum Life\n88% increased Armour\n+36% to Cold Resistance\n+35% to Lightning Resistance\n+18% to Chaos Resistance",
+          "advice": "Life, increased Armour, cold, lightning and chaos resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 82\nSockets: S\nRune: Storm Rune\n+135 to maximum Life\n88% increased Armour\n14% increased Attack Speed\n+35% to Lightning Resistance\n+28 to Dexterity",
+          "advice": "Life, increased Armour, attack speed, lightning resistance, Dexterity."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 82\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+148 to maximum Life\n+33% to Fire Resistance\n+36% to Cold Resistance",
+          "advice": "30% movement speed, Life, fire and cold resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nHeavy Belt\nItem Level: 82\nImplicits: 1\n25% increased Stun Threshold\n+150 to maximum Life\n+28 to Strength\n+21% to Chaos Resistance",
+          "advice": "Heavy Belt: Life, Strength, chaos resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 82\nImplicits: 1\n+13 to Strength\n+48 to Spirit\n+135 to maximum Life\n+2 to Level of all Melee Skills\n+28 to Intelligence",
+          "advice": "Spirit, Life, + to Level of all Melee Skills, Intelligence."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+25% to Cold Resistance\n+118 to maximum Life\n+28% to Fire Resistance\n+21% to Chaos Resistance\n+28 to Dexterity",
+          "advice": "Sapphire Ring: Life, fire and chaos resistance, Dexterity."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+25% to Lightning Resistance\n+118 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n+21% to Chaos Resistance\n+28 to Dexterity",
+          "advice": "Topaz Ring: Life, added Physical Damage, chaos resistance, Dexterity."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
+          "advice": "Life flask. Upgrade the base when you can."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
+          "advice": "Mana flask. Drink it on long single fights."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
+          "advice": "Stone Charm: breaks Stun by itself."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 70",
+          "advice": "Amethyst Charm: fires when you take a chaos hit."
+        }
+      ],
+      "gear_priorities": [
+        "The sword, physical damage first.",
+        "Chaos resistance on helmet, belt and rings: 75% listed.",
+        "Life: 3,528 listed.",
+        "Increased Armour on helmet and gloves: 12,791 Armour listed.",
+        "86 Dexterity and 48 Intelligence."
+      ],
+      "notes": [
+        "Buttons: 1 in maps and on bosses.",
+        "Path of Building against a pinnacle boss: Cyclone 51,651 per second, Manifest Weapon about 12,900. Both assume 30 Rage, and Cyclone a moving spin.",
+        "With nothing pressed the Manifest Weapon does about 11,950 per second (no Rage). A normal Tier 15 monster has 24,852 Life, so that is about 2 seconds each before splash, and far too slow for rares.",
+        "Cyclone costs 62 Mana per second; you leech 95 and regenerate 18.6 on a boss.",
+        "The hit pool is 22,769, and the largest physical hit you survive is 5,775.",
+        "Spirit: 140 of 148. The 8 left buys nothing."
+      ],
+      "config": {
+        "multiplierRage": 30,
+        "momentumDamage": true
       }
     }
   ]
