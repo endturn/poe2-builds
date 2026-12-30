@@ -1,785 +1,1341 @@
 {
- "slug": "invoker",
- "name": "Comet Caller",
- "class": "Monk",
- "ascendancy": "Invoker",
- "default_attribute": "Intelligence",
- "config": {},
- "stages": [
-  {
-   "id": "act1",
-   "label": "Act 1",
-   "level": 15,
-   "passives": [
-    {
-     "node": 55342,
-     "attr": "Strength"
-    },
-    "Flow Like Water",
-    "Essence of the Mountain",
-    "Echoing Frost"
-   ],
-   "ascendancy": [],
-   "quest": [
-    "Gembloom Skull",
-    "Head of the Winter Wolf",
-    "Candlemass' Essence"
-   ],
-   "skills": [
-    {
-     "gem": "Ice Strike",
-     "level": 5,
-     "supports": [
-      "Cold Attunement",
-      "Elemental Armament I"
-     ],
-     "main": true
-    },
-    {
-     "gem": "Herald of Ice",
-     "level": 5,
-     "supports": []
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nRime Song\nGothic Quarterstaff\nItem Level: 15\n55% increased Physical Damage\nAdds 6 to 10 Cold Damage\n9% increased Attack Speed"
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: MAGIC\nFace Mask\nItem Level: 15\n+25 to maximum Life\n+13% to Fire Resistance"
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nStorm Shroud\nWaxed Jacket\nItem Level: 15\n+25 to maximum Life\n+13% to Lightning Resistance"
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: MAGIC\nGauze Wraps\nItem Level: 15\n+25 to maximum Life\n6% increased Attack Speed"
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: MAGIC\nFrayed Shoes\nItem Level: 15\n10% increased Movement Speed\n+13% to Fire Resistance"
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: MAGIC\nIron Ring\nItem Level: 15\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+13% to Cold Resistance"
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 15\nImplicits: 1\n+25 to maximum Mana\n+13% to Lightning Resistance"
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: MAGIC\nAzure Amulet\nItem Level: 15\nImplicits: 1\n25% increased Mana Regeneration Rate\n+25 to maximum Life"
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 15\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+25 to maximum Life\n+13% to Cold Resistance"
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: NORMAL\nMedium Life Flask"
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: NORMAL\nMedium Mana Flask"
-    }
-   ]
+  "slug": "invoker",
+  "name": "Bonefire Comet",
+  "class": "Monk",
+  "ascendancy": "Invoker",
+  "default_attribute": "Intelligence",
+  "config": {
+    "conditionTriggeredSkillRecently": true,
+    "conditionMinionsDiedRecently": true
   },
-  {
-   "id": "act2",
-   "label": "Act 2",
-   "level": 31,
-   "passives": [
-    "Flow State",
-    "Concussive Attack",
-    "Blinding Strike",
-    "Shattering",
-    "#47177"
-   ],
-   "ascendancy": [
-    "I am the Blizzard..."
-   ],
-   "quest": [
-    "Sisters of Garukhan",
+  "stages": [
     {
-     "node": "Clan Relics",
-     "choice": "Kabala Clan Relic"
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "goal": "Learn the held-spell routine and collect Spirit.",
+      "passives": [
+        "Pure Energy",
+        "Raw Power",
+        "Flow Like Water",
+        "Practiced Signs",
+        "#49046",
+        "#8569"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "skills": [
+        {
+          "gem": "Arc",
+          "level": 5,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "main": true,
+          "note": "Held. Your one key. Aim at the nearest pack and let it chain."
+        },
+        {
+          "granted": "Skeletal Warrior",
+          "level": 5,
+          "supports": [],
+          "note": "Automatic. Two are free with the sceptre; spend all spare Spirit on more. At this stage they fight and take hits for you."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nRattling Sceptre\nItem Level: 12\nImplicits: 1\nGrants Skill: Level 5 Skeletal Warrior Minion\n24% increased Spirit\n+8 to Intelligence",
+          "advice": "Rattling Sceptre from level 1: it grants Skeletal Warrior. Any increased Spirit is good."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: MAGIC\nWoven Focus\nItem Level: 12\n+20 to maximum Energy Shield\n10% increased Cast Speed",
+          "advice": "A focus with Energy Shield. Cast speed helps held Arc."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nHexer's Robe\nItem Level: 14\n+21 to maximum Energy Shield\n+25 to maximum Life\n+12% to Cold Resistance",
+          "advice": "The robe with the most Energy Shield, with life and a resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nWicker Tiara\nItem Level: 12\n+19 to maximum Energy Shield\n+22 to maximum Life",
+          "advice": "Energy Shield and life."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 12\n+22 to maximum Life\n+9% to Fire Resistance",
+          "advice": "Life and a resistance from any vendor."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 13\n10% increased Movement Speed\n+12% to Lightning Resistance",
+          "advice": "Movement speed first, then a resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 12\nImplicits: 1\n+12 to Intelligence\n+24 to maximum Life",
+          "advice": "Lapis Amulet for Intelligence."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 12\nImplicits: 1\n+24% to Fire Resistance\n+20 to maximum Mana",
+          "advice": "Ruby Ring for Fire Resistance, with Mana."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n+9% to Lightning Resistance",
+          "advice": "Lazuli Ring: Mana for held Arc."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\nImplicits: 2\nHas 1 Charm Slot\n32% increased Life Recovery from Flasks\n+24 to maximum Life",
+          "advice": "Life and a charm slot."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
+          "advice": "Mana flask. Use it when you hold your spell for long."
+        }
+      ],
+      "passive_notes": "Pure Energy and Raw Power give Energy Shield, spell damage and Mana regeneration. Flow Like Water and Practiced Signs are cast speed. The last two points head for Dynamism.",
+      "gear_priorities": [
+        "Spirit on the sceptre: each extra skeleton costs 25 here.",
+        "Life and Energy Shield.",
+        "Mana."
+      ],
+      "notes": [
+        "Buttons: 1. Hold Arc from level 14. Before that hold Spark.",
+        "Spirit: eight skeletons, two free and six at 25 each. The leftover Spirit on this page is spent on them. They fight normally at this point.",
+        "Holding Arc costs 18 Mana per second and you regenerate 19.5.",
+        "Path of Building's 32 damage per second is one Arc target against a boss far above your level. Arc chains and the skeletons are not in it."
+      ]
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "goal": "Take The Soul Springs Eternal, then switch the skeletons to fuel at level 26.",
+      "passives": [
+        "#41029",
+        "#22219",
+        "#52351",
+        "#52260",
+        "Dynamism",
+        "#57710",
+        "#4456",
+        "#34058",
+        "Empowering Remains",
+        "Gravedigger",
+        "#55507",
+        "#38338"
+      ],
+      "ascendancy": [
+        "The Soul Springs Eternal"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "skills": [
+        {
+          "granted": "Skeletal Warrior",
+          "level": 9,
+          "supports": [
+            "Infernal Legion I"
+          ],
+          "note": "Automatic. Fuel: they burn, die and revive. Two are free with the sceptre; put all remaining Spirit into more. Add Infernal Legion I only once you have Cast on Minion Death (level 26)."
+        },
+        {
+          "gem": "Cast on Minion Death",
+          "level": 9,
+          "supports": [
+            {
+              "gem": "Arc",
+              "level": 9
+            },
+            "Boundless Energy I",
+            "Controlled Destruction"
+          ],
+          "note": "Automatic, 20 Spirit. Casts one Arc per skeleton death."
+        },
+        {
+          "gem": "Arc",
+          "level": 9,
+          "supports": [
+            "Controlled Destruction",
+            "Rapid Casting I",
+            "Lightning Attunement"
+          ],
+          "main": true,
+          "note": "Held. Your one key. Replace it with Comet at level 41."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nOchre Sceptre\nItem Level: 28\nImplicits: 1\nGrants Skill: Level 9 Skeletal Warrior Minion\n30% increased Spirit\n+14 to Intelligence",
+          "advice": "Ochre Sceptre (level 21) with increased Spirit. Keep the old one if its Spirit is higher."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nCrystal Focus\nItem Level: 28\n+31 to maximum Energy Shield\n16% more Spell Damage\n+17% to Fire Resistance",
+          "advice": "More Spell Damage, 16-17% from item level 25. It also counts for the triggered spells."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nKeth Raiment\nItem Level: 29\nSockets: S\nRune: Lesser Glacial Rune\n+33 to maximum Energy Shield\n+48 to maximum Life\n+18% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, with life and a resistance."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nChain Tiara\nItem Level: 28\n+31 to maximum Energy Shield\n+42 to maximum Life\n+17% to Cold Resistance",
+          "advice": "Energy Shield, life and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nJewelled Gloves\nItem Level: 28\n+26 to maximum Energy Shield\n+16% to Fire Resistance\n+17% to Lightning Resistance",
+          "advice": "Energy Shield and two resistances."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nSilk Slippers\nItem Level: 28\n15% increased Movement Speed\n+18% to Cold Resistance\n+16% to Lightning Resistance",
+          "advice": "Movement speed first, then two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nLunar Amulet\nItem Level: 28\nImplicits: 1\n+25 to maximum Energy Shield\n+1 to Level of all Spell Skills\n+44 to maximum Life",
+          "advice": "+1 to Level of all Spell Skills is worth more than anything else here."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n+17% to Cold Resistance\n+40 to maximum Mana",
+          "advice": "Ruby Ring for Fire Resistance, with Cold Resistance and Mana."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+42 to maximum Life\n+18% to Fire Resistance",
+          "advice": "Topaz Ring for Lightning Resistance, with life and another resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nWide Belt\nItem Level: 28\nImplicits: 2\nHas 1 Charm Slot\n25% increased Flask Charges gained\n+46 to maximum Life\n+16% to Cold Resistance\n+18% to Lightning Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
+          "advice": "Mana flask. Use it when you hold your spell for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        }
+      ],
+      "passive_notes": "Dynamism and the two Energy passives before it come first. Empowering Remains is 40% increased Spell Damage while minions keep dying. Gravedigger speeds up revival.",
+      "gear_priorities": [
+        "A sceptre with increased Spirit.",
+        "More Spell Damage on the focus.",
+        "Resistances to 75%.",
+        "Mana: held Arc costs more than you regenerate."
+      ],
+      "notes": [
+        "Buttons: 1. Hold Arc; the skeletons add free Arcs from level 26.",
+        "From level 26: socket Cast on Minion Death with Arc and put Infernal Legion I on the skeletons. Before that leave Infernal Legion off, or they die for nothing.",
+        "Arc needs 110 Energy and one death gives about 128 by our arithmetic, so every death is one Arc.",
+        "Spirit: Cast on Minion Death reserves 20 after The Soul Springs Eternal. Eight skeletons: two free and six at 23 each. The leftover Spirit on this page is spent on them.",
+        "This is the moment to test the main claim: stand still in an empty zone edge near one monster and watch whether Arcs fire when skeletons burn out.",
+        "Held Arc costs 34 Mana per second against 27 regenerated. Let go between packs or use the Mana flask."
+      ]
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "goal": "Change Arc for Comet at level 41.",
+      "passives": [
+        "Echoing Thunder",
+        "Melding",
+        "Efficient Casting",
+        "Mana Blessing",
+        "Dampening Shield",
+        "Insightfulness",
+        "Echoing Frost"
+      ],
+      "ascendancy": [
+        "I am the Blizzard..."
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of Clarity"
+        }
+      ],
+      "skills": [
+        {
+          "granted": "Skeletal Warrior",
+          "level": 11,
+          "supports": [
+            "Infernal Legion I",
+            "Feeding Frenzy II",
+            "Essence Harvest"
+          ],
+          "note": "Automatic. Fuel: they burn, die and revive. Two are free with the sceptre; put all remaining Spirit into more. Essence Harvest returns Mana for each death."
+        },
+        {
+          "gem": "Cast on Minion Death",
+          "level": 11,
+          "supports": [
+            {
+              "gem": "Comet",
+              "level": 11
+            },
+            "Boundless Energy II",
+            "Controlled Destruction"
+          ],
+          "note": "Automatic, 20 Spirit. Casts one Comet per two skeleton deaths. Boundless Energy II is needed until the tree has more Energy."
+        },
+        {
+          "gem": "Comet",
+          "level": 11,
+          "supports": [
+            "Controlled Destruction",
+            "Cold Attunement",
+            "Rapid Casting II"
+          ],
+          "main": true,
+          "note": "Held. Your one key through the campaign. Cast it from range: it is slow. It takes the slot of Arc at level 41."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nDevouring Sceptre\nItem Level: 42\nImplicits: 1\nGrants Skill: Level 11 Skeletal Warrior Minion\n35% increased Spirit\n+18 to Intelligence\n42% increased Mana Regeneration Rate",
+          "advice": "Devouring Sceptre (level 33). Increased Spirit first, then Mana Regeneration."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nPlumed Focus\nItem Level: 42\nSockets: S\nRune: Desert Rune\n46% increased Energy Shield\n18% more Spell Damage\n+22% to Lightning Resistance",
+          "advice": "More Spell Damage (18-19% from item level 40), Energy Shield and a resistance."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nAltar Robe\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+38 to maximum Energy Shield\n47% increased Energy Shield\n+22% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, with a resistance and runes for what you lack."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nGold Circlet\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+37 to maximum Energy Shield\n+68 to maximum Life\n+22% to Cold Resistance",
+          "advice": "Energy Shield, life and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nIntricate Gloves\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+36 to maximum Energy Shield\n+21% to Fire Resistance\n+22% to Lightning Resistance",
+          "advice": "Energy Shield and two resistances."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nFeathered Sandals\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+23% to Cold Resistance\n+21% to Lightning Resistance",
+          "advice": "Movement speed first, then two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 42\nImplicits: 1\n+12 to Spirit\n+1 to Level of all Spell Skills\n+66 to maximum Life\n+18 to Intelligence",
+          "advice": "Solar Amulet (level 30) for Spirit, with +1 to Level of all Spell Skills."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n+21% to Cold Resistance\n20% increased Cold Damage",
+          "advice": "Ruby Ring for Fire Resistance, with Cold Resistance and increased Cold Damage."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+64 to maximum Life\n+58 to maximum Mana",
+          "advice": "Topaz Ring for Lightning Resistance, with life and Mana."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 42\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+70 to maximum Life\n+22% to Cold Resistance\n+60 to maximum Mana",
+          "advice": "Life, Mana and a resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 42",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 42",
+          "advice": "Mana flask. Use it when you hold your spell for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: breaks Stun by itself."
+        }
+      ],
+      "passive_notes": "Melding, Dampening Shield and Insightfulness are Energy Shield. Efficient Casting and Mana Blessing pay for Comet. I am the Blizzard... adds 15% of damage as extra Cold.",
+      "gear_priorities": [
+        "Increased Spirit on the sceptre.",
+        "+1 to Level of all Spell Skills.",
+        "75% resistances.",
+        "Mana Regeneration on the sceptre."
+      ],
+      "notes": [
+        "Buttons: 1. Hold Comet from level 41 (Arc until then).",
+        "At level 41 replace Arc with Comet in both places. Use Boundless Energy I until Boundless Energy II drops at 45.",
+        "Nine skeletons give about four Comets every 14 seconds. One hits for 848 against a pinnacle boss in Path of Building, so the held Comet does most of the work in this act.",
+        "Spirit: nine skeletons, two free and seven at about 24 each with Essence Harvest. The leftover Spirit on this page is spent on them.",
+        "Feeding Frenzy II needs level 45. Use Feeding Frenzy I before it."
+      ]
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "goal": "Shorten the revive timer and grow Energy Shield.",
+      "passives": [
+        "#59376",
+        "#46358",
+        "#30979",
+        "Restless Dead",
+        "Heavy Buffer",
+        "#32427",
+        "#62844"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Fire Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Lightning Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Cold Tattoo of Tasalio"
+        },
+        "Goddess of Justice",
+        {
+          "node": "Karui Lesson",
+          "choice": "Kaom's Lesson"
+        }
+      ],
+      "skills": [
+        {
+          "granted": "Skeletal Warrior",
+          "level": 13,
+          "supports": [
+            "Infernal Legion I",
+            "Feeding Frenzy II",
+            "Essence Harvest"
+          ],
+          "note": "Automatic. Fuel: they burn, die and revive. Two are free with the sceptre; put all remaining Spirit into more. Essence Harvest returns Mana for each death."
+        },
+        {
+          "gem": "Cast on Minion Death",
+          "level": 13,
+          "supports": [
+            {
+              "gem": "Comet",
+              "level": 13
+            },
+            "Boundless Energy II",
+            "Controlled Destruction",
+            "Cold Attunement"
+          ],
+          "note": "Automatic, 20 Spirit. Casts one Comet per two skeleton deaths. Boundless Energy II is needed until the tree has more Energy."
+        },
+        {
+          "gem": "Comet",
+          "level": 13,
+          "supports": [
+            "Controlled Destruction",
+            "Cold Attunement",
+            "Elemental Penetration",
+            "Rapid Casting II"
+          ],
+          "main": true,
+          "note": "Held. Your one key through the campaign. Cast it from range: it is slow."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nDevouring Sceptre\nItem Level: 50\nImplicits: 1\nGrants Skill: Level 13 Skeletal Warrior Minion\n36% increased Spirit\n+21 to Intelligence\n45% increased Mana Regeneration Rate",
+          "advice": "Same base. Only replace it for more Spirit."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nWhorl Focus\nItem Level: 51\nSockets: S\nRune: Desert Rune\n58% increased Energy Shield\n18% more Spell Damage\n+26% to Lightning Resistance",
+          "advice": "More Spell Damage, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nMystic Raiment\nItem Level: 50\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+44 to maximum Energy Shield\n58% increased Energy Shield\n+27% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, with a resistance and runes for what you lack."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nJade Tiara\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+44 to maximum Energy Shield\n+104 to maximum Life\n+27% to Cold Resistance",
+          "advice": "Energy Shield, life and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nPauascale Gloves\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+43 to maximum Energy Shield\n+26% to Fire Resistance\n+27% to Lightning Resistance",
+          "advice": "Energy Shield and two resistances."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nFlax Sandals\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+27% to Cold Resistance\n+26% to Lightning Resistance",
+          "advice": "Movement speed first, then two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 50\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n+84 to maximum Life\n+21 to Intelligence",
+          "advice": "Solar Amulet with +2 to Level of all Spell Skills (from item level 41)."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+27% to Cold Resistance\n25% increased Cold Damage",
+          "advice": "Ruby Ring for Fire Resistance, with Cold Resistance and increased Cold Damage."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+26% to Fire Resistance\n+82 to maximum Mana",
+          "advice": "Topaz Ring for Lightning Resistance, with Fire Resistance and Mana."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 50\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+105 to maximum Life\n+27% to Cold Resistance\n+84 to maximum Mana",
+          "advice": "Life, Mana and a resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
+          "advice": "Mana flask. Use it when you hold your spell for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: breaks Stun by itself."
+        }
+      ],
+      "passive_notes": "Restless Dead and its small passives make minions revive 45% faster in total. Heavy Buffer is Energy Shield.",
+      "gear_priorities": [
+        "+2 to Level of all Spell Skills on the amulet.",
+        "Energy Shield on every armour piece.",
+        "75% resistances.",
+        "Mana."
+      ],
+      "notes": [
+        "Buttons: 1. Hold Comet.",
+        "Ten skeletons, about five Comets every 12 seconds, 2,137 each in Path of Building.",
+        "Spirit: ten skeletons, two free and eight at about 23 each. The leftover Spirit on this page is spent on them.",
+        "No ascendancy points here. Do the third trial when you can."
+      ]
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "goal": "Enough Energy on the tree to drop Boundless Energy.",
+      "passives": [
+        "#14231",
+        "#40453",
+        "#25304",
+        "#61056",
+        "Energise",
+        "#47614"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "skills": [
+        {
+          "granted": "Skeletal Warrior",
+          "level": 14,
+          "supports": [
+            "Infernal Legion I",
+            "Feeding Frenzy II",
+            "Essence Harvest"
+          ],
+          "note": "Automatic. Fuel: they burn, die and revive. Two are free with the sceptre; put all remaining Spirit into more. Essence Harvest returns Mana for each death."
+        },
+        {
+          "gem": "Cast on Minion Death",
+          "level": 14,
+          "supports": [
+            {
+              "gem": "Comet",
+              "level": 14
+            },
+            "Controlled Destruction",
+            "Cold Attunement",
+            "Elemental Penetration"
+          ],
+          "note": "Automatic, 20 Spirit. Casts one Comet per two skeleton deaths."
+        },
+        {
+          "gem": "Comet",
+          "level": 14,
+          "supports": [
+            "Controlled Destruction",
+            "Cold Attunement",
+            "Elemental Penetration",
+            "Rapid Casting II"
+          ],
+          "main": true,
+          "note": "Held. Your one key through the campaign. Cast it from range: it is slow."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nAromatic Sceptre\nItem Level: 58\nImplicits: 1\nGrants Skill: Level 14 Skeletal Warrior Minion\n38% increased Spirit\n+24 to Intelligence\n52% increased Mana Regeneration Rate",
+          "advice": "Aromatic Sceptre (level 54). Check vendors for increased Spirit."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nAttuned Focus\nItem Level: 58\nSockets: S\nRune: Desert Rune\n70% increased Energy Shield\n20% more Spell Damage\n+28% to Lightning Resistance",
+          "advice": "More Spell Damage, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nScholar's Raiment\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+54 to maximum Energy Shield\n72% increased Energy Shield\n+28% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, with a resistance and runes for what you lack."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nNoble Circlet\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+52 to maximum Energy Shield\n70% increased Energy Shield\n+28% to Cold Resistance",
+          "advice": "Energy Shield and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nEmbroidered Gloves\nItem Level: 58\nSockets: S\nRune: Glacial Rune\n+50 to maximum Energy Shield\n+28% to Fire Resistance\n+28% to Lightning Resistance",
+          "advice": "Energy Shield and two resistances."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nStudded Sandals\nItem Level: 58\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+          "advice": "Movement speed first, then two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n+110 to maximum Life\n+24 to Intelligence",
+          "advice": "Solar Amulet with +2 to Level of all Spell Skills (from item level 41)."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+28% to Cold Resistance\n26% increased Cold Damage\n+95 to maximum Mana",
+          "advice": "Ruby Ring for Fire Resistance, with Cold Resistance and increased Cold Damage."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+28% to Fire Resistance\n+95 to maximum Mana\n52% increased Mana Regeneration Rate",
+          "advice": "Topaz Ring for Lightning Resistance, with Fire Resistance and Mana."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 58\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+125 to maximum Life\n+28% to Cold Resistance\n+95 to maximum Mana",
+          "advice": "Life, Mana and a resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 58",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 58",
+          "advice": "Mana flask. Use it when you hold your spell for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: breaks Stun by itself."
+        }
+      ],
+      "passive_notes": "The three Energy passives before Energise add 24%. That replaces Boundless Energy II. Energise can refund half the Energy of a trigger.",
+      "gear_priorities": [
+        "Energy Shield.",
+        "Increased Spirit.",
+        "75% resistances.",
+        "Mana and Mana Regeneration."
+      ],
+      "notes": [
+        "Buttons: 1. Hold Comet; easy zones can be walked.",
+        "Remove Boundless Energy II only after you have the three Energy passives. The check is simple: two deaths must still make one Comet.",
+        "Eleven skeletons, about five Comets every 12 seconds, 4,051 each.",
+        "Spirit: eleven skeletons, two free and nine at about 23 each. The leftover Spirit on this page is spent on them."
+      ]
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "goal": "Cap resistances and enter maps with the loop as real damage.",
+      "passives": [
+        "Breath of Ice",
+        "Invocated Efficiency",
+        "Mindful Awareness",
+        "#45377",
+        "Rapid Recharge",
+        "#22314"
+      ],
+      "ascendancy": [
+        "I am the Thunder..."
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "granted": "Skeletal Warrior",
+          "level": 15,
+          "supports": [
+            "Infernal Legion I",
+            "Feeding Frenzy II",
+            "Essence Harvest",
+            "Crazed Minions"
+          ],
+          "note": "Automatic. Fuel: they burn, die and revive. Two are free with the sceptre; put all remaining Spirit into more. Essence Harvest returns Mana for each death. Crazed Minions gives freshly revived skeletons 40% more damage."
+        },
+        {
+          "gem": "Cast on Minion Death",
+          "level": 15,
+          "supports": [
+            {
+              "gem": "Comet",
+              "level": 15
+            },
+            "Controlled Destruction",
+            "Cold Attunement",
+            "Elemental Penetration"
+          ],
+          "note": "Automatic, 20 Spirit. Casts one Comet per two skeleton deaths."
+        },
+        {
+          "gem": "Comet",
+          "level": 15,
+          "supports": [
+            "Controlled Destruction",
+            "Cold Attunement",
+            "Elemental Penetration",
+            "Rapid Casting II"
+          ],
+          "main": true,
+          "note": "Held. Optional while walking. Hold it for packs that survive a burst, for rares and for bosses."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nHallowed Sceptre\nItem Level: 63\nImplicits: 1\nGrants Skill: Level 15 Skeletal Warrior Minion\n41% increased Spirit\n+25 to Intelligence\n53% increased Mana Regeneration Rate",
+          "advice": "Hallowed Sceptre (level 61), the last base you need. Then fish for Spirit."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nOracular Focus\nItem Level: 63\nSockets: S\nRune: Desert Rune\n82% increased Energy Shield\n20% more Spell Damage\n+32% to Lightning Resistance",
+          "advice": "More Spell Damage, Energy Shield and a resistance."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nHavoc Raiment\nItem Level: 63\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+64 to maximum Energy Shield\n84% increased Energy Shield\n+32% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, with a resistance and runes for what you lack."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nMagus Tiara\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+62 to maximum Energy Shield\n82% increased Energy Shield\n+32% to Cold Resistance",
+          "advice": "Energy Shield and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nAdorned Gloves\nItem Level: 63\nSockets: S\nRune: Glacial Rune\n+54 to maximum Energy Shield\n+32% to Fire Resistance\n+32% to Lightning Resistance",
+          "advice": "Energy Shield and two resistances."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nElaborate Sandals\nItem Level: 63\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+32% to Cold Resistance\n+32% to Lightning Resistance",
+          "advice": "Movement speed first, then two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 63\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n+120 to maximum Life\n36% increased Spell Damage",
+          "advice": "Solar Amulet with +2 to Level of all Spell Skills (from item level 41)."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+32% to Cold Resistance\n26% increased Cold Damage\n+110 to maximum Mana",
+          "advice": "Ruby Ring for Fire Resistance, with Cold Resistance and increased Cold Damage."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+32% to Fire Resistance\n+110 to maximum Mana\n53% increased Mana Regeneration Rate",
+          "advice": "Topaz Ring for Lightning Resistance, with Fire Resistance and Mana."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 63\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.25 charges per Second\n+145 to maximum Life\n+17% to Chaos Resistance\n+110 to maximum Mana",
+          "advice": "Fine Belt with life, Mana and chaos resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 63",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 63",
+          "advice": "Mana flask. Use it when you hold your spell for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: breaks Stun by itself."
+        }
+      ],
+      "passive_notes": "Breath of Ice adds Cold penetration. Invocated Efficiency gives triggered Comets 40% increased Spell Damage and lowers Mana costs. I am the Thunder... adds 15% of damage as extra Lightning.",
+      "gear_priorities": [
+        "75% resistances at the full penalty.",
+        "Energy Shield: 3,566 listed.",
+        "Spell Damage and spell levels.",
+        "The first chaos resistance, on the belt."
+      ],
+      "notes": [
+        "Buttons: 0-1 from here.",
+        "Twelve skeletons, about six Comets every 12 seconds, 7,360 each. A normal level 65 monster has about 6,600 Life.",
+        "Spirit: twelve skeletons, two free and ten at about 23 each. The leftover Spirit on this page is spent on them.",
+        "One skeleton has 1,493 Life and does 31 attack damage per second to a boss in Path of Building, 49 to a normal monster, plus a 15 or 30 ignite. They distract more than they kill.",
+        "Defence: 3,566 Energy Shield, 8,179 effective hit pool, 17% chaos resistance. Avoid chaos-heavy maps for now."
+      ]
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "goal": "Fix chaos resistance and let the loop clear.",
+      "passives": [
+        "Brain Freeze",
+        "#28544",
+        "#36130",
+        "Elemental Force"
+      ],
+      "ascendancy": [
+        "#29133",
+        "#55611"
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "granted": "Skeletal Warrior",
+          "level": 18,
+          "supports": [
+            "Infernal Legion I",
+            "Feeding Frenzy II",
+            "Essence Harvest",
+            "Crazed Minions"
+          ],
+          "note": "Automatic. Fuel: they burn, die and revive. Two are free with the sceptre; put all remaining Spirit into more. Essence Harvest returns Mana for each death. Crazed Minions gives freshly revived skeletons 40% more damage."
+        },
+        {
+          "gem": "Cast on Minion Death",
+          "level": 18,
+          "supports": [
+            {
+              "gem": "Comet",
+              "level": 18
+            },
+            "Controlled Destruction",
+            "Cold Attunement",
+            "Elemental Penetration"
+          ],
+          "note": "Automatic, 20 Spirit. Casts one Comet per two skeleton deaths."
+        },
+        {
+          "gem": "Comet",
+          "level": 18,
+          "supports": [
+            "Controlled Destruction",
+            "Cold Attunement",
+            "Elemental Penetration",
+            "Rapid Casting II"
+          ],
+          "main": true,
+          "note": "Held. Optional while walking. Hold it for packs that survive a burst, for rares and for bosses."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nHallowed Sceptre\nItem Level: 75\nImplicits: 1\nGrants Skill: Level 18 Skeletal Warrior Minion\n46% increased Spirit\n+28 to Intelligence\n+120 to maximum Mana\n55% increased Mana Regeneration Rate",
+          "advice": "Increased Spirit, Mana, Mana Regeneration and Intelligence."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nSacred Focus\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n90% increased Energy Shield\n20% more Spell Damage\n+34% to Lightning Resistance\n22% increased Cast Speed",
+          "advice": "Energy Shield, 20-21% more Spell Damage, a resistance, and cast speed for held Comet."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 76\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+78 to maximum Energy Shield\n92% increased Energy Shield\n+34% to Fire Resistance\n+55 to Spirit",
+          "advice": "The robe with the most Energy Shield, with + to Spirit for two more skeletons."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nKamasan Tiara\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n+66 to maximum Energy Shield\n88% increased Energy Shield\n+34% to Cold Resistance\n+26 to Intelligence",
+          "advice": "Energy Shield, a resistance and Intelligence."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nVaal Gloves\nItem Level: 76\nSockets: S\nRune: Greater Glacial Rune\n+55 to maximum Energy Shield\n84% increased Energy Shield\n+18% to Chaos Resistance\n+34% to Lightning Resistance",
+          "advice": "Energy Shield, elemental resistance and chaos resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nSandsworn Sandals\nItem Level: 76\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+56 to maximum Energy Shield\n+34% to Cold Resistance\n+18% to Chaos Resistance",
+          "advice": "Movement speed first, then Energy Shield and resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+13 to Spirit\n+2 to Level of all Spell Skills\n40% increased maximum Energy Shield\n38% increased Spell Damage\n19% increased Cast Speed",
+          "advice": "Solar Amulet with +2 to Level of all Spell Skills, Energy Shield, Spell Damage and cast speed."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 76\nImplicits: 1\n+26% to Fire Resistance\n+34% to Cold Resistance\n30% increased Cold Damage\n+130 to maximum Mana\n55% increased Mana Regeneration Rate",
+          "advice": "Ruby Ring for Fire Resistance, with Cold Resistance, increased Cold Damage, Mana and Mana Regeneration."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+26% to Lightning Resistance\n+34% to Fire Resistance\n30% increased Cold Damage\n+130 to maximum Mana\n55% increased Mana Regeneration Rate",
+          "advice": "Topaz Ring for Lightning Resistance, with Fire Resistance, increased Cold Damage, Mana and Mana Regeneration."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 76\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.28 charges per Second\n+165 to maximum Life\n+34% to Cold Resistance\n+115 to maximum Mana\n+18% to Chaos Resistance",
+          "advice": "Fine Belt with life, Mana and chaos resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 70",
+          "advice": "Life flask. It matters only when your Energy Shield is gone."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 70",
+          "advice": "Mana flask. Use it when you hold your spell for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+          "advice": "Stone Charm: breaks Stun by itself."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
+          "advice": "Amethyst Charm: helps against chaos hits."
+        },
+        {
+          "slot": "Jewel 28544",
+          "item": "Rarity: RARE\nRime Mote\nSapphire\nItem Level: 76\n10% increased Spell Damage\n15% increased maximum Energy Shield\n3% increased Cast Speed",
+          "advice": "Sapphire with Spell Damage and increased maximum Energy Shield. Cast speed only helps the held Comet."
+        },
+        {
+          "slot": "Jewel 36130",
+          "item": "Rarity: RARE\nFrost Mote\nSapphire\nItem Level: 76\n10% increased Spell Damage\n15% increased maximum Energy Shield\n3% increased Cast Speed",
+          "advice": "Sapphire with Spell Damage and increased maximum Energy Shield. Cast speed only helps the held Comet."
+        }
+      ],
+      "passive_notes": "Brain Freeze, Elemental Force and two jewel sockets. The last two ascendancy points go to two small passives with 12% increased Elemental Damage each, because no other notable fits. Lead me through Grace... stops all Spirit from equipment: you would lose 214 and get back about 60 from the robe. ...and I Shall Rage is 50% more Elemental Damage for 8 to 10 seconds, but it is another button, and at 1 Unbound Fury per chill it fills slowly on a boss. ...and Scatter Them to the Winds and Sunder my Enemies... need critical hits, and Controlled Destruction removes yours. Faith is a Choice needs channelling. ...and Protect me from Harm needs Evasion.",
+      "gear_priorities": [
+        "Chaos resistance: 54% listed.",
+        "Energy Shield: 5,876 listed.",
+        "+ to Spirit on the robe.",
+        "Cold Damage on the rings."
+      ],
+      "notes": [
+        "Buttons: 0-1. Walk, and hold Comet when a pack is still standing.",
+        "Fifteen skeletons, about seven Comets every 12 seconds, 14,590 each.",
+        "Spirit: fifteen skeletons, two free and thirteen at 22 each. The leftover Spirit on this page is spent on them.",
+        "One skeleton has 1,987 Life and does 56 attack damage per second to a boss in Path of Building, 71 to a normal monster, plus a 20 or 40 ignite.",
+        "Defence: 5,876 Energy Shield, 14,074 effective hit pool, 54% chaos resistance, no Armour or Evasion."
+      ]
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "goal": "Tier 15 maps: one triggered Comet is about one normal monster.",
+      "passives": [
+        "Thin Ice",
+        "All Natural",
+        "Flow State",
+        "Hallowed"
+      ],
+      "ascendancy": [],
+      "quest": [],
+      "skills": [
+        {
+          "granted": "Skeletal Warrior",
+          "level": 20,
+          "supports": [
+            "Infernal Legion I",
+            "Feeding Frenzy II",
+            "Essence Harvest",
+            "Crazed Minions",
+            "Minion Mastery"
+          ],
+          "note": "Automatic. Fuel: they burn, die and revive. Two are free with the sceptre; put all remaining Spirit into more. Essence Harvest returns Mana for each death. Crazed Minions gives freshly revived skeletons 40% more damage. Minion Mastery makes each one cheaper, which buys one more."
+        },
+        {
+          "gem": "Cast on Minion Death",
+          "level": 20,
+          "supports": [
+            {
+              "gem": "Comet",
+              "level": 20
+            },
+            "Controlled Destruction",
+            "Cold Attunement",
+            "Elemental Penetration",
+            "Zenith II"
+          ],
+          "note": "Automatic, 20 Spirit. Casts one Comet per two skeleton deaths. Zenith II is here for its 25% Mana cost efficiency as much as its damage."
+        },
+        {
+          "gem": "Comet",
+          "level": 20,
+          "supports": [
+            "Controlled Destruction",
+            "Cold Attunement",
+            "Elemental Penetration",
+            "Rapid Casting II",
+            "Cold Mastery"
+          ],
+          "main": true,
+          "note": "Held. Optional while walking. Hold it for packs that survive a burst, for rares and for bosses."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nGrim Bane\nHallowed Sceptre\nItem Level: 82\nImplicits: 1\nGrants Skill: Level 20 Skeletal Warrior Minion\n48% increased Spirit\n+30 to Intelligence\n+140 to maximum Mana\n55% increased Mana Regeneration Rate",
+          "advice": "Increased Spirit first: 51-55% rolls from item level 60. Then Mana, Mana Regeneration and Intelligence."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nPale Whisper\nTasalian Focus\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+70 to maximum Energy Shield\n86% increased Energy Shield\n21% more Spell Damage\n+38% to Lightning Resistance\n22% increased Cast Speed",
+          "advice": "Energy Shield, 20-21% more Spell Damage, a resistance, and cast speed for held Comet."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 82\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n23% increased Energy Shield Recharge Rate\n+88 to maximum Energy Shield\n102% increased Energy Shield\n+52 to Spirit\n+38% to Fire Resistance\n+30 to Intelligence",
+          "advice": "The robe with the most Energy Shield, with + to Spirit for two more skeletons."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nRune Crest\nAncestral Tiara\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+68 to maximum Energy Shield\n88% increased Energy Shield\n+38% to Cold Resistance\n+30 to Intelligence\n+20% to Chaos Resistance",
+          "advice": "Energy Shield, a resistance and Intelligence. Add chaos resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nGrim Clutches\nSirenscale Gloves\nItem Level: 82\nSockets: S\nRune: Greater Glacial Rune\n+56 to maximum Energy Shield\n86% increased Energy Shield\n+38% to Fire Resistance\n+38% to Lightning Resistance\n+18% to Chaos Resistance",
+          "advice": "Energy Shield, elemental resistance and chaos resistance."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nGale Trail\nSekhema Sandals\nItem Level: 82\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+57 to maximum Energy Shield\n90% increased Energy Shield\n+38% to Cold Resistance\n+38% to Lightning Resistance",
+          "advice": "Movement speed first, then Energy Shield and resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+14 to Spirit\n+3 to Level of all Spell Skills\n44% increased maximum Energy Shield\n40% increased Spell Damage\n20% increased Cast Speed\n+28 to Intelligence",
+          "advice": "+3 to Level of all Spell Skills needs item level 75. Then Energy Shield, Spell Damage and cast speed."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\n+38% to Cold Resistance\n34% increased Cold Damage\n+150 to maximum Mana\n55% increased Mana Regeneration Rate\n+20% to Chaos Resistance",
+          "advice": "Ruby Ring for Fire Resistance, with Cold Resistance, increased Cold Damage, Mana and Mana Regeneration."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+27% to Lightning Resistance\n+38% to Fire Resistance\n34% increased Cold Damage\n+150 to maximum Mana\n55% increased Mana Regeneration Rate\n+20% to Chaos Resistance",
+          "advice": "Topaz Ring for Lightning Resistance, with Fire Resistance, increased Cold Damage, Mana and Mana Regeneration."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+170 to maximum Life\n+38% to Cold Resistance\n+118 to maximum Mana\n+20% to Chaos Resistance\n+38% to Fire Resistance",
+          "advice": "Fine Belt with life, Mana and chaos resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
+          "advice": "Life flask. It matters only when your Energy Shield is gone."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
+          "advice": "Mana flask. Use it when you hold your spell for long."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
+          "advice": "Stone Charm: breaks Stun by itself."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 70",
+          "advice": "Amethyst Charm: helps against chaos hits."
+        },
+        {
+          "slot": "Jewel 28544",
+          "item": "Rarity: RARE\nRime Mote\nSapphire\nItem Level: 82\n10% increased Spell Damage\n15% increased maximum Energy Shield\n3% increased Cast Speed",
+          "advice": "Sapphire with Spell Damage and increased maximum Energy Shield. Cast speed only helps the held Comet."
+        },
+        {
+          "slot": "Jewel 36130",
+          "item": "Rarity: RARE\nFrost Mote\nSapphire\nItem Level: 82\n10% increased Spell Damage\n15% increased maximum Energy Shield\n3% increased Cast Speed",
+          "advice": "Sapphire with Spell Damage and increased maximum Energy Shield. Cast speed only helps the held Comet."
+        }
+      ],
+      "passive_notes": "Thin Ice pays off on frozen monsters. All Natural is Elemental Damage and resistances. Hallowed raises your Stun and Ailment Thresholds.",
+      "gear_priorities": [
+        "Chaos resistance to 75%.",
+        "+3 to Level of all Spell Skills.",
+        "Energy Shield: 7,568 listed.",
+        "Spirit: 314 listed, about 313 in use with 14 paid skeletons."
+      ],
+      "notes": [
+        "Buttons: 0-1.",
+        "A triggered Comet hits for 25,130 against a pinnacle boss, and Zenith II adds 30% while you are above 90% Mana, which Path of Building does not count. A normal level 79 monster has about 24,900 Life.",
+        "Spirit: sixteen skeletons, two free and fourteen at about 21 each. Minion Mastery raises the gem to level 21, which makes them cheaper. The leftover Spirit on this page is spent on them.",
+        "Defence: 7,568 Energy Shield, 19,129 effective hit pool, 75% chaos resistance. The largest physical hit you survive is 8,933.",
+        "Between bursts all sixteen skeletons together do roughly 2,300 damage per second to a normal monster by our arithmetic (103 attack damage each in Path of Building, plus Crazed Minions). That is over ten seconds for one monster, so do not count on them to clear.",
+        "The fifth sockets need Perfect Jeweller's Orbs. Do Cast on Minion Death first."
+      ]
     }
-   ],
-   "skills": [
-    {
-     "gem": "Ice Strike",
-     "level": 9,
-     "supports": [
-      "Cold Attunement",
-      "Elemental Armament II",
-      "Efficiency I"
-     ],
-     "main": true
-    },
-    {
-     "gem": "Herald of Ice",
-     "level": 9,
-     "supports": [
-      "Magnified Area I"
-     ]
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nRime Song\nSteelpoint Quarterstaff\nItem Level: 31\n75% increased Physical Damage\nAdds 11 to 18 Cold Damage\nLeeches 5.4% of Physical Damage as Mana"
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDusk Visage\nVeiled Mask\nItem Level: 31\n+50 to maximum Life\n+18% to Fire Resistance\n+18% to Cold Resistance"
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nStorm Shroud\nWayfarer Jacket\nItem Level: 31\n+50 to maximum Life\n+18% to Lightning Resistance\n34% increased Evasion and Energy Shield"
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nRime Grasp\nLinen Wraps\nItem Level: 31\n+50 to maximum Life\n+18% to Fire Resistance\n9% increased Attack Speed"
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nGale Stride\nThreaded Shoes\nItem Level: 31\n15% increased Movement Speed\n+18% to Cold Resistance\n+18% to Lightning Resistance"
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 31\nImplicits: 1\n+25% to Fire Resistance\n+18% to Cold Resistance\n34% increased Mana Regeneration Rate\n+45 to maximum Mana"
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 31\nImplicits: 1\n+25% to Lightning Resistance\n+18% to Fire Resistance\n34% increased Mana Regeneration Rate\n+45 to maximum Mana"
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDawn Locket\nAzure Amulet\nItem Level: 31\nImplicits: 1\n25% increased Mana Regeneration Rate\n+7% to all Elemental Resistances\n+50 to maximum Life\n34% increased Mana Regeneration Rate"
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nRift Cord\nRawhide Belt\nItem Level: 31\nImplicits: 2\nHas 2 Charm Slots\n35% increased Life Recovery from Flasks\n+50 to maximum Life\n+18% to Cold Resistance\n+18% to Lightning Resistance"
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: NORMAL\nGreater Life Flask"
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: NORMAL\nGreater Mana Flask"
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: NORMAL\nThawing Charm"
-    }
-   ]
+  ],
+  "tagline": "Skeletal Warriors burn themselves to death on a timer, and every two deaths drop a Comet. You walk, and hold Comet yourself when you want more.",
+  "buttons": {
+    "maps": "0-1",
+    "bosses": "0-1",
+    "maps_detail": "Zero keeps the loop running: the skeletons burn, die, call Comets and revive without you. The Comets come in a burst about every 12 seconds (our arithmetic). Between bursts the skeletons fight for about 7.7 seconds and are dead for about 4. They hold a pack in place, but at Tier 15 their own damage is trivial, so zero buttons means waiting for the next burst. Hold Comet when you do not want to wait. During the campaign, plan on one held key.",
+    "bosses_detail": "The loop does not need kills or ailments, so it keeps firing at a lone boss. Holding Comet as well roughly doubles the damage by our estimate."
   },
-  {
-   "id": "act3",
-   "label": "Act 3",
-   "level": 45,
-   "passives": [
-    "Efficient Casting",
-    "Deep Trance",
-    "Tenfold Attacks",
-    "#29408"
-   ],
-   "ascendancy": [
-    "I am the Thunder..."
-   ],
-   "quest": [
-    "Gemrot Skull",
-    "The Flame Core",
+  "summary": [
+    "Infernal Legion I makes your Skeletal Warriors lose 10% of their maximum Life as Fire damage every second. Nobody has to hit them: they burn out, die, and revive by themselves. Cast on Minion Death turns each death into Energy, and two deaths pay for one Comet.",
+    "The Invoker is the reason it works. The Soul Springs Eternal gives Meta skills 35% more Energy and makes them cheap to reserve, so the rest of your Spirit goes into skeletons: 16 of them at level 90 by our count.",
+    "The key you hold is the same spell. The tree, the amulet and most of the supports that raise the triggered Comets raise the held Comet too. If the automatic half ever disappoints, you still have a working Comet caster in the same gear. The whole loop comes from game data and has not been play-tested: read \"Verify in game\" before you invest."
+  ],
+  "how_it_works": [
     {
-     "node": "Venom Draught",
-     "choice": "Venom Draught of Clarity"
+      "title": "The skeletons are fuel",
+      "text": "Infernal Legion I burns a skeleton down in 10 seconds. Feeding Frenzy II makes it take 30% more damage, which cuts that to about 7.7 seconds. The burn is a share of maximum Life, so more minion Life does not slow it. Do not give them fire resistance or Life regeneration."
+    },
+    {
+      "title": "Two deaths, one Comet",
+      "text": "A spell in Cast on Minion Death needs 100 Energy per second of base cast time: 240 for Comet. By the gem text one skeleton gives 50, multiplied by your increased Energy and by 1.35 from The Soul Springs Eternal. At level 90 that is 57% (gem), 31% (Dynamism and its two small passives) and 24% (small passives before Energise): about 143 per death."
+    },
+    {
+      "title": "The rhythm",
+      "text": "All your dead minions share one revive timer of up to 8 seconds. Gravedigger, Restless Dead and the small passives bring it to about 4.3 seconds in maps. Burn plus revive is about 12 seconds, and 16 skeletons make eight Comets per round, all close together. Mixing in a second skeleton gem with a slower burn does not spread them for long: by the poe2db text the first death starts the shared timer and later deaths push it back, so both groups revive together again. In our simulation that gave 4% to 27% fewer Comets and still left gaps of 10 to 12 seconds, so the build uses one kind of skeleton."
+    },
+    {
+      "title": "Mana",
+      "text": "Triggered spells still cost Mana. At level 90 eight Comets cost 1,304 of your 1,543 Mana. Essence Harvest recoups 8% of maximum Mana for each skeleton that dies, which more than pays for the round."
+    },
+    {
+      "title": "Held Comet",
+      "text": "Comet is also socketed as a normal skill with its own supports. Hold it when a pack or boss is in front of you. If you target something very close, the character jumps back while casting."
+    },
+    {
+      "title": "What the damage number covers",
+      "text": "Three parts, all against a pinnacle boss at level 90. First, held Comet: 19,300 per second, the number on the page. Second, triggered Comets: Path of Building gives 25,130 per Comet but does not simulate minion deaths. Eight every 12 seconds is about 16,800 per second by our arithmetic, if all hit. Third, the skeletons: Path of Building gives one of them 2,574 Life, 88 attack damage per second and a 26 per second ignite from Infernal Legion I. It leaves out Crazed Minions, 40% more by the gem text. Sixteen skeletons alive 64% of the time add about 1,300 per second by our arithmetic. The ignites do not add up on one target. That third part is small, which is why their supports serve the loop first."
     }
-   ],
-   "skills": [
+  ],
+  "strengths": [
+    "The engine needs no kills, no critical hits and no ailments, so it does not stop on bosses.",
+    "One spell to scale: gear and passives help both halves of the damage.",
+    "Held Comet alone is a complete fallback.",
+    "19,129 effective hit pool and 75% chaos resistance at level 90 with the listed rares.",
+    "No unique item. The skeletons come with ordinary sceptres."
+  ],
+  "weaknesses": [
+    "Damage arrives in bursts. With nothing held, a pack can wait several seconds.",
+    "For about 4 seconds of each round there are no skeletons to take hits for you.",
+    "No Armour, no Evasion and no block. The largest physical hit you survive at level 90 is 8,933 by Path of Building.",
+    "Chaos resistance is 0% through Act 5.",
+    "Comet arrives at level 41 and hits softly at first. Acts 3 to 5 are the slow part.",
+    "Comets fall where the target was. Fast bosses will dodge some."
+  ],
+  "originality": "Cast on Minion Death with Comet is not new: a build in the first months of early access used it with Raging Spirits and a pressed fire skill. What we did not find is this version, where sceptre skeletons burn themselves so nothing is pressed. The ladder's Infernalist also uses Skeletal Warriors (57% of them), but as fighters inside a larger army; here they are fuel. Holding Comet by itself is ordinary.",
+  "evidence": "Thin. Cast on Minion Death is on 18 characters of the self-found ladder in our research, with no word on how they feed it. No ladder build is known to run this loop. Infernal Legion was a popular damage source before 1.0 and those builds were retired in the 1.0 update; here its burn only has to kill your own skeletons. The Energy, burn and revive figures come from gem and mechanic pages on poe2db.",
+  "verify_in_game": [
     {
-     "gem": "Ice Strike",
-     "level": 11,
-     "supports": [
-      "Cold Attunement",
-      "Elemental Armament II",
-      "Efficiency II"
-     ],
-     "main": true
+      "claim": "A skeleton that dies to its own Infernal Legion burn counts as Killed and gives Energy to Cast on Minion Death.",
+      "status": "inferred",
+      "if_false": "Remove Infernal Legion I and Feeding Frenzy II, support the skeletons to fight, and hold Comet all the time. Test it at level 26, before you spend on the tree."
     },
     {
-     "gem": "Herald of Ice",
-     "level": 11,
-     "supports": [
-      "Magnified Area I"
-     ]
+      "claim": "A Skeletal Warrior has Monster Power 1, so its base Energy is the full 50.",
+      "status": "inferred",
+      "if_false": "If three deaths are needed per Comet, put Boundless Energy II back in Cast on Minion Death in place of Elemental Penetration."
     },
     {
-     "gem": "Ghost Dance",
-     "level": 11,
-     "supports": []
+      "claim": "Triggered Comets aim at a nearby enemy without your help.",
+      "status": "unverified",
+      "if_false": "Keep the cursor on the enemies as you walk. If they still miss, socket Arc in Cast on Minion Death instead: it needs only 110 Energy."
+    },
+    {
+      "claim": "Cast on Minion Death can fire several times when many skeletons die in the same moment, and little Energy is wasted.",
+      "status": "unverified",
+      "if_false": "Leave half of the skeletons a different burn time by adding a second skeleton gem without Feeding Frenzy, such as Skeletal Sniper. The two groups then die about 2 seconds apart, at the cost of fewer Comets overall."
+    },
+    {
+      "claim": "Feeding Frenzy's more damage taken also speeds up the self-burn.",
+      "status": "inferred",
+      "if_false": "The round is about 2.3 seconds longer. Nothing else changes. Path of Building does count it: it shows a level 90 skeleton losing 334.6 Life per second out of 2,574, which is 13%."
+    },
+    {
+      "claim": "The sceptre's Skeletal Warrior skill can summon more than its two free skeletons if you pay Spirit. The poe2db Skeletal Warrior page and Path of Building's gem data give the reservation per extra skeleton: 25 Spirit at gem level 5, 23 at 9, 22 at 11, 21 at 13 to 15, 20 at 18 and 20, and 19 at 21. Essence Harvest multiplies it by 1.1.",
+      "status": "inferred",
+      "if_false": "Spend the Spirit on Skeletal Reaver with the same supports. It costs 30 Spirit each at gem level 18 and above, so you get about two thirds as many. Do not use Skeletal Arsonist: it has 50% fire resistance and burns too slowly."
+    },
+    {
+      "claim": "All reviving minions share one timer of at most 8 seconds, and every dead one revives when it ends. The shared timer is poe2db text; reviving all at once is our reading.",
+      "status": "inferred",
+      "if_false": "If each skeleton has its own timer the Comets spread out, which is better."
     }
-   ],
-   "gear": [
+  ],
+  "guild_handoffs": [
     {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nRime Song\nReaching Quarterstaff\nItem Level: 45\nImplicits: 1\n16% increased Melee Strike Range with this weapon\n97% increased Physical Damage\nAdds 18 to 27 Cold Damage\nLeeches 6.4% of Physical Damage as Mana"
+      "item": "A rare sceptre with over 55% increased Spirit",
+      "why": "Each 21 Spirit is about one more skeleton. Optional: minion players in the guild often find spares."
     },
     {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDusk Visage\nSolid Mask\nItem Level: 45\n+90 to maximum Life\n+23% to Fire Resistance\n+23% to Cold Resistance"
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nStorm Shroud\nScoundrel Jacket\nItem Level: 45\n+90 to maximum Life\n+23% to Lightning Resistance\n49% increased Evasion and Energy Shield"
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nRime Grasp\nBuckled Wraps\nItem Level: 45\n+90 to maximum Life\n+23% to Fire Resistance\n12% increased Attack Speed"
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nGale Stride\nSteelpoint Shoes\nItem Level: 45\n20% increased Movement Speed\n+23% to Cold Resistance\n+23% to Lightning Resistance"
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 45\nImplicits: 1\n+25% to Fire Resistance\n+23% to Cold Resistance\n44% increased Mana Regeneration Rate\n+72 to maximum Mana"
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 45\nImplicits: 1\n+25% to Lightning Resistance\n+23% to Fire Resistance\n44% increased Mana Regeneration Rate\n+72 to maximum Mana"
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDawn Locket\nStellar Amulet\nItem Level: 45\nImplicits: 1\n+6 to all Attributes\n+10% to all Elemental Resistances\n+90 to maximum Life\n44% increased Mana Regeneration Rate"
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nRift Cord\nRawhide Belt\nItem Level: 45\nImplicits: 2\nHas 2 Charm Slots\n35% increased Life Recovery from Flasks\n+90 to maximum Life\n+23% to Cold Resistance\n+23% to Lightning Resistance"
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: NORMAL\nGiant Life Flask"
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: NORMAL\nGiant Mana Flask"
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: NORMAL\nThawing Charm"
-    },
-    {
-     "slot": "Charm 2",
-     "item": "Rarity: NORMAL\nStone Charm"
+      "item": "An amulet with +3 to Level of all Spell Skills",
+      "why": "Raises both the held and the triggered Comet. Optional; +2 works."
     }
-   ]
-  },
-  {
-   "id": "act4",
-   "label": "Act 4",
-   "level": 53,
-   "passives": [
-    "Conservative Casting",
-    "Siphon",
-    "Storm Swell",
-    "#8908"
-   ],
-   "ascendancy": [],
-   "quest": [
-    "Eye of Hinekora"
-   ],
-   "skills": [
+  ],
+  "crafting": [
     {
-     "gem": "Ice Strike",
-     "level": 13,
-     "supports": [
-      "Cold Attunement",
-      "Elemental Armament II",
-      "Efficiency II",
-      "Rapid Attacks II"
-     ],
-     "main": true
+      "slot": "Weapon 1",
+      "steps": [
+        "Use a sceptre whose base grants Skeletal Warrior: Rattling (level 1), Ochre (21), Devouring (33), Aromatic (54) or Hallowed (61). Other sceptres grant other skills.",
+        "Increased Spirit is the modifier that matters: 33-38% rolls from item level 16, 45-50% from 46, 51-55% from 60.",
+        "Check vendors after each level-up. On a white base use an Orb of Transmutation, an Orb of Augmentation, then a Regal Orb if Spirit landed.",
+        "Good extras: Mana, increased Mana Regeneration Rate and Intelligence."
+      ]
     },
     {
-     "gem": "Herald of Ice",
-     "level": 13,
-     "supports": [
-      "Magnified Area II"
-     ]
+      "slot": "Weapon 2",
+      "steps": [
+        "Look for more Spell Damage on a focus: 16-17% from item level 25, 18-19% from 40, 20-21% from 55.",
+        "Add Energy Shield, one resistance, and cast speed for the held Comet."
+      ]
     },
     {
-     "gem": "Ghost Dance",
-     "level": 13,
-     "supports": []
+      "slot": "Amulet",
+      "steps": [
+        "Solar Amulet (level 30) for its Spirit.",
+        "+ to Level of all Spell Skills: +1 from item level 10, +2 from 41, +3 from 75.",
+        "Then increased maximum Energy Shield and Spell Damage."
+      ]
+    },
+    {
+      "slot": "Body Armour",
+      "steps": [
+        "Take the highest Energy Shield robe you can wear.",
+        "From maps look for + to Spirit as well: it buys two skeletons.",
+        "Fill both rune sockets with the resistances you lack."
+      ]
+    },
+    {
+      "slot": "Helmet, gloves, boots, rings, belt",
+      "steps": [
+        "These carry your resistances. Ruby and Topaz Rings start with a large one.",
+        "A Greater resistance essence guarantees one resistance on a magic item; follow with a Regal Orb.",
+        "From the first maps add chaos resistance on gloves, boots and belt."
+      ]
+    },
+    {
+      "slot": "Gems",
+      "steps": [
+        "Jeweller's Orbs go to Cast on Minion Death first, then held Comet, then the skeletons.",
+        "Quality on Cast on Minion Death is up to 20% increased Energy gained. Nice, but it does not change the two deaths per Comet."
+      ]
     }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nRime Song\nBarbarous Quarterstaff\nItem Level: 53\n120% increased Physical Damage\nAdds 25 to 39 Cold Damage\nLeeches 6.4% of Physical Damage as Mana"
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDusk Visage\nSkulking Mask\nItem Level: 53\n+110 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance"
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nStorm Shroud\nAscetic Garb\nItem Level: 53\n+110 to maximum Life\n+28% to Lightning Resistance\n61% increased Evasion and Energy Shield"
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nRime Grasp\nCambric Wraps\nItem Level: 53\n+110 to maximum Life\n+28% to Fire Resistance\n12% increased Attack Speed"
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nGale Stride\nSilverbuckled Shoes\nItem Level: 53\n25% increased Movement Speed\n+28% to Cold Resistance\n+28% to Lightning Resistance"
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 53\nImplicits: 1\n+25% to Fire Resistance\n+28% to Cold Resistance\n44% increased Mana Regeneration Rate\n+85 to maximum Mana"
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 53\nImplicits: 1\n+25% to Lightning Resistance\n+28% to Fire Resistance\n44% increased Mana Regeneration Rate\n+85 to maximum Mana"
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDawn Locket\nStellar Amulet\nItem Level: 53\nImplicits: 1\n+6 to all Attributes\n+10% to all Elemental Resistances\n+110 to maximum Life\n44% increased Mana Regeneration Rate"
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nRift Cord\nRawhide Belt\nItem Level: 53\nImplicits: 2\nHas 2 Charm Slots\n35% increased Life Recovery from Flasks\n+110 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance"
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: NORMAL\nColossal Life Flask"
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: NORMAL\nColossal Mana Flask"
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: NORMAL\nThawing Charm"
-    },
-    {
-     "slot": "Charm 2",
-     "item": "Rarity: NORMAL\nStone Charm"
-    }
-   ]
-  },
-  {
-   "id": "act5",
-   "label": "Act 5",
-   "level": 60,
-   "passives": [
-    "Inner Faith",
-    "Thin Ice",
-    "Heavy Frost",
-    "#42736"
-   ],
-   "ascendancy": [],
-   "quest": [
-    "Gemcrust Skull",
-    "Mysterious Vial"
-   ],
-   "skills": [
-    {
-     "gem": "Ice Strike",
-     "level": 14,
-     "supports": [
-      "Cold Attunement",
-      "Elemental Armament II",
-      "Efficiency II",
-      "Rapid Attacks II"
-     ],
-     "main": true
-    },
-    {
-     "gem": "Herald of Ice",
-     "level": 14,
-     "supports": [
-      "Magnified Area II"
-     ]
-    },
-    {
-     "gem": "Ghost Dance",
-     "level": 14,
-     "supports": []
-    },
-    {
-     "gem": "Wind Dancer",
-     "level": 14,
-     "supports": []
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nRime Song\nBladed Quarterstaff\nItem Level: 60\n120% increased Physical Damage\nAdds 47 to 72 Cold Damage\nLeeches 7.4% of Physical Damage as Mana"
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDusk Visage\nAvian Mask\nItem Level: 60\n+150 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance"
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nStorm Shroud\nMonastic Garb\nItem Level: 60\n+150 to maximum Life\n+33% to Lightning Resistance\n85% increased Evasion and Energy Shield"
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nRime Grasp\nAdorned Wraps\nItem Level: 60\n+150 to maximum Life\n+33% to Fire Resistance\n15% increased Attack Speed"
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nGale Stride\nTreerunner Shoes\nItem Level: 60\n25% increased Movement Speed\n+33% to Cold Resistance\n+33% to Lightning Resistance"
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 60\nImplicits: 1\n+25% to Fire Resistance\n+33% to Cold Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana"
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 60\nImplicits: 1\n+25% to Lightning Resistance\n+33% to Fire Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana"
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDawn Locket\nStellar Amulet\nItem Level: 60\nImplicits: 1\n+6 to all Attributes\n+13% to all Elemental Resistances\n+150 to maximum Life\n54% increased Mana Regeneration Rate"
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nRift Cord\nUtility Belt\nItem Level: 60\nImplicits: 2\nHas 2 Charm Slots\n20% of Flask Recovery applied Instantly\n+150 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance"
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: NORMAL\nGargantuan Life Flask"
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: NORMAL\nGargantuan Mana Flask"
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: NORMAL\nThawing Charm"
-    },
-    {
-     "slot": "Charm 2",
-     "item": "Rarity: NORMAL\nStone Charm"
-    }
-   ]
-  },
-  {
-   "id": "act6",
-   "label": "Act 6 and first maps",
-   "level": 65,
-   "passives": [
-    "Pure Energy",
-    "Dynamism",
-    "Insightfulness"
-   ],
-   "ascendancy": [
-    "The Soul Springs Eternal"
-   ],
-   "quest": [],
-   "skills": [
-    {
-     "gem": "Ice Strike",
-     "level": 15,
-     "supports": [
-      "Cold Attunement",
-      "Elemental Armament II",
-      "Efficiency II",
-      "Rapid Attacks II"
-     ],
-     "main": true
-    },
-    {
-     "gem": "Cast on Elemental Ailment",
-     "level": 15,
-     "supports": [
-      {
-       "gem": "Comet",
-       "level": 15
-      },
-      "Boundless Energy II",
-      "Energy Retention"
-     ]
-    },
-    {
-     "gem": "Herald of Ice",
-     "level": 15,
-     "supports": [
-      "Magnified Area II"
-     ]
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nRime Song\nBladed Quarterstaff\nItem Level: 65\n120% increased Physical Damage\nAdds 47 to 72 Cold Damage\nLeeches 7.4% of Physical Damage as Mana"
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDusk Visage\nBrigand Mask\nItem Level: 65\n+170 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance"
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nStorm Shroud\nSleek Jacket\nItem Level: 65\n+170 to maximum Life\n+33% to Lightning Resistance\n96% increased Evasion and Energy Shield"
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nRime Grasp\nWar Wraps\nItem Level: 65\n+150 to maximum Life\n+33% to Fire Resistance\n15% increased Attack Speed"
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nGale Stride\nWanderer Shoes\nItem Level: 65\n30% increased Movement Speed\n+33% to Cold Resistance\n+33% to Lightning Resistance"
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 65\nImplicits: 1\n+25% to Fire Resistance\n+33% to Cold Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana"
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 65\nImplicits: 1\n+25% to Lightning Resistance\n+33% to Fire Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana"
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDawn Locket\nStellar Amulet\nItem Level: 65\nImplicits: 1\n+6 to all Attributes\n+13% to all Elemental Resistances\n+150 to maximum Life\n54% increased Mana Regeneration Rate"
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nRift Cord\nUtility Belt\nItem Level: 65\nImplicits: 2\nHas 2 Charm Slots\n20% of Flask Recovery applied Instantly\n+170 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance"
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: NORMAL\nTranscendent Life Flask"
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: NORMAL\nTranscendent Mana Flask"
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: NORMAL\nThawing Charm"
-    },
-    {
-     "slot": "Charm 2",
-     "item": "Rarity: NORMAL\nStone Charm"
-    }
-   ]
-  },
-  {
-   "id": "maps-early",
-   "label": "Maps, tiers 1–10",
-   "level": 78,
-   "passives": [
-    "Elemental Force",
-    "Breath of Ice",
-    "Efficient Inscriptions"
-   ],
-   "ascendancy": [
-    "Lead me through Grace..."
-   ],
-   "quest": [],
-   "skills": [
-    {
-     "gem": "Ice Strike",
-     "level": 18,
-     "supports": [
-      "Cold Attunement",
-      "Elemental Armament II",
-      "Efficiency II",
-      "Rapid Attacks II"
-     ],
-     "main": true
-    },
-    {
-     "gem": "Cast on Elemental Ailment",
-     "level": 18,
-     "supports": [
-      {
-       "gem": "Comet",
-       "level": 18
-      },
-      "Boundless Energy II",
-      "Energy Retention"
-     ]
-    },
-    {
-     "gem": "Herald of Ice",
-     "level": 18,
-     "supports": [
-      "Magnified Area II"
-     ]
-    },
-    {
-     "gem": "Ghost Dance",
-     "level": 18,
-     "supports": []
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nRime Song\nStriking Quarterstaff\nItem Level: 78\nImplicits: 1\n16% increased Melee Strike Range with this weapon\n144% increased Physical Damage\nAdds 64 to 98 Cold Damage\n21% increased Attack Speed\nLeeches 8.4% of Physical Damage as Mana"
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDusk Visage\nSoaring Mask\nItem Level: 78\n+170 to maximum Life\n+38% to Fire Resistance\n+38% to Cold Resistance\n96% increased Evasion and Energy Shield"
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nStorm Shroud\nAssassin Garb\nItem Level: 78\n+170 to maximum Life\n+38% to Lightning Resistance\n96% increased Evasion and Energy Shield\n+151 to Evasion Rating\n+45 to maximum Energy Shield"
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nRime Grasp\nVaal Wraps\nItem Level: 78\n+150 to maximum Life\n+38% to Fire Resistance\n15% increased Attack Speed\nAdds 18 to 28 Cold damage to Attacks"
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nGale Stride\nQuickslip Shoes\nItem Level: 78\n30% increased Movement Speed\n+38% to Cold Resistance\n+38% to Lightning Resistance\n+150 to maximum Life"
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 78\nImplicits: 1\n+25% to Fire Resistance\n+38% to Cold Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana\nAdds 18 to 28 Cold damage to Attacks"
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 78\nImplicits: 1\n+25% to Lightning Resistance\n+38% to Fire Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana\nAdds 18 to 28 Cold damage to Attacks"
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDawn Locket\nStellar Amulet\nItem Level: 78\nImplicits: 1\n+6 to all Attributes\n+15% to all Elemental Resistances\n+150 to maximum Life\n54% increased Mana Regeneration Rate\n+115 to maximum Mana"
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nRift Cord\nUtility Belt\nItem Level: 78\nImplicits: 2\nHas 2 Charm Slots\n20% of Flask Recovery applied Instantly\n+170 to maximum Life\n+38% to Cold Resistance\n+38% to Lightning Resistance\n+115 to maximum Mana"
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: NORMAL\nUltimate Life Flask"
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: NORMAL\nUltimate Mana Flask"
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: NORMAL\nThawing Charm"
-    },
-    {
-     "slot": "Charm 2",
-     "item": "Rarity: NORMAL\nStone Charm"
-    }
-   ]
-  },
-  {
-   "id": "maps-late",
-   "label": "Maps, tier 15",
-   "level": 90,
-   "passives": [
-    "One with the River"
-   ],
-   "ascendancy": [],
-   "quest": [],
-   "skills": [
-    {
-     "gem": "Ice Strike",
-     "level": 20,
-     "supports": [
-      "Cold Attunement",
-      "Elemental Armament II",
-      "Efficiency II",
-      "Rapid Attacks II",
-      "Elemental Penetration"
-     ],
-     "main": true
-    },
-    {
-     "gem": "Cast on Elemental Ailment",
-     "level": 20,
-     "supports": [
-      {
-       "gem": "Comet",
-       "level": 20
-      },
-      "Boundless Energy II",
-      "Energy Retention",
-      "Magnified Area I"
-     ]
-    },
-    {
-     "gem": "Herald of Ice",
-     "level": 20,
-     "supports": [
-      "Magnified Area II"
-     ]
-    },
-    {
-     "gem": "Ghost Dance",
-     "level": 20,
-     "supports": []
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nRime Song\nStriking Quarterstaff\nItem Level: 82\nImplicits: 1\n16% increased Melee Strike Range with this weapon\n144% increased Physical Damage\nAdds 34 to 57 Physical Damage\nAdds 64 to 98 Cold Damage\n21% increased Attack Speed\nLeeches 8.4% of Physical Damage as Mana"
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDusk Visage\nGrinning Mask\nItem Level: 82\n+170 to maximum Life\n+38% to Fire Resistance\n+38% to Cold Resistance\n96% increased Evasion and Energy Shield\n+86 to Evasion Rating\n+27 to maximum Energy Shield"
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nStorm Shroud\nAssassin Garb\nItem Level: 82\n+170 to maximum Life\n+38% to Lightning Resistance\n96% increased Evasion and Energy Shield\n+151 to Evasion Rating\n+45 to maximum Energy Shield\n+33% to Fire Resistance"
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nRime Grasp\nSecured Wraps\nItem Level: 82\n+150 to maximum Life\n+38% to Fire Resistance\n15% increased Attack Speed\nAdds 18 to 28 Cold damage to Attacks\nGain 24 Mana per enemy killed"
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nGale Stride\nDaggerfoot Shoes\nItem Level: 82\n30% increased Movement Speed\n+38% to Cold Resistance\n+38% to Lightning Resistance\n+150 to maximum Life\n85% increased Evasion and Energy Shield"
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+25% to Fire Resistance\n+38% to Cold Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana\nAdds 18 to 28 Cold damage to Attacks\n+130 to maximum Life"
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nStorm Coil\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+25% to Lightning Resistance\n+38% to Fire Resistance\n54% increased Mana Regeneration Rate\n+115 to maximum Mana\nAdds 18 to 28 Cold damage to Attacks\n+130 to maximum Life"
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDawn Locket\nStellar Amulet\nItem Level: 82\nImplicits: 1\n+6 to all Attributes\n+15% to all Elemental Resistances\n+150 to maximum Life\n54% increased Mana Regeneration Rate\n+115 to maximum Mana\n+2 to Level of all Melee Skills"
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nRift Cord\nUtility Belt\nItem Level: 82\nImplicits: 2\nHas 2 Charm Slots\n20% of Flask Recovery applied Instantly\n+170 to maximum Life\n+38% to Cold Resistance\n+38% to Lightning Resistance\n+115 to maximum Mana\n+24 to Strength"
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: NORMAL\nUltimate Life Flask"
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: NORMAL\nUltimate Mana Flask"
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: NORMAL\nThawing Charm"
-    },
-    {
-     "slot": "Charm 2",
-     "item": "Rarity: NORMAL\nStone Charm"
-    }
-   ]
+  ],
+  "endgame": {
+    "atlas": "Favour maps with large packs and room to walk in circles. Slow, dense content suits the 12-second round. Be careful with timed content such as Breach and Delirium: players have reported Cast on Minion Death acting unreliably there in earlier patches. Avoid monster cold resistance and reduced Mana recovery.",
+    "upgrades": [
+      "Gem levels on Comet and Cast on Minion Death to 20.",
+      "+3 to Level of all Spell Skills on the amulet.",
+      "Increased Spirit on the sceptre and + to Spirit on the robe: about 21 Spirit per extra skeleton.",
+      "Test Minion Instability in place of Crazed Minions. It makes a skeleton explode at Low Life; Path of Building gives 623 damage per explosion on a normal monster. If deaths still trigger Comets, keep it.",
+      "Energy Shield on every armour piece.",
+      "Mana and Mana Regeneration, so you can hold Comet without pause."
+    ],
+    "pinnacle": "For the quest Arbiters, hold Comet whenever you can stand still and let the skeletons add theirs while you dodge. Path of Building gives 19,300 per second for the held half; the triggered half adds up to about 16,800 by our arithmetic, less when the boss moves. You have no physical mitigation, so avoid the marked slams. The repeatable versions are a stretch."
   }
- ]
 }
