@@ -1,0 +1,1664 @@
+{
+ "slug": "deadeye",
+ "name": "Frostmark Archer",
+ "class": "Ranger",
+ "ascendancy": "Deadeye",
+ "default_attribute": "Dexterity",
+ "config": {
+  "enemyDistance": 70
+ },
+ "stages": [
+  {
+   "id": "act1",
+   "label": "Act 1",
+   "level": 15,
+   "passives": [
+    "Careful Aim",
+    "Heavy Ammunition",
+    "Blur",
+    "Clean Shot"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gembloom Skull",
+    "Head of the Winter Wolf",
+    "Candlemass' Essence"
+   ],
+   "skills": [
+    {
+     "granted": "Bow Shot",
+     "level": 5,
+     "supports": [
+      "Cold Attunement",
+      "Chain I"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. The attack every bow grants: 0 mana. Cold Attunement gives it cold damage to freeze with; Chain I makes each arrow hit a second enemy."
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 4,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic from level 10, for 30 Spirit. Enemies you shatter explode."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: MAGIC\nShortbow\nItem Level: 12\nAdds 4 to 7 Cold Damage\n6% increased Attack Speed",
+     "advice": "Any bow with added damage beats an older one. Shortbow is level 5. A level 11 bow base exists with a chance to Chain built in; use it if you see one."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: MAGIC\nBroadhead Quiver\nItem Level: 8\nImplicits: 1\nAdds 1 to 3 Physical Damage to Attacks\nAdds 3 to 6 Cold damage to Attacks\n+8 to Dexterity",
+     "advice": "Broadhead Quiver. Any added damage is good; Dexterity helps with bow requirements."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: MAGIC\nPathfinder Coat\nItem Level: 12\n+25 to maximum Life\n+8% to Fire Resistance",
+     "advice": "Life. Check vendors."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: MAGIC\nFelt Cap\nItem Level: 11\n+22 to maximum Life\n+8% to Lightning Resistance",
+     "advice": "Life and a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: MAGIC\nFirm Bracers\nItem Level: 12\n+15 to maximum Life\n5% increased Attack Speed",
+     "advice": "Life or attack speed."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: MAGIC\nLaced Boots\nItem Level: 12\n10% increased Movement Speed\n+8% to Cold Resistance",
+     "advice": "Movement speed first (10% here), then life and cold resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: MAGIC\nIron Ring\nItem Level: 5\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+18 to maximum Life",
+     "advice": "Iron Ring for flat damage. Replace it when added cold damage drops."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 12\nImplicits: 1\n+24% to Cold Resistance\n+16 to maximum Life",
+     "advice": "Sapphire Ring from a vendor for cold resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 9\nImplicits: 1\n+12 to Intelligence\n+20 to maximum Life",
+     "advice": "Lapis Amulet: its Intelligence pays for the blue supports."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 8\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+20 to maximum Life",
+     "advice": "Any belt with a charm slot and life."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGreater Life Flask",
+     "advice": "Your one recovery button. Upgrade the base whenever a better one drops."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGreater Mana Flask",
+     "advice": "Hardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Used automatically when you are frozen."
+    }
+   ],
+   "config": {},
+   "goal": "Hold one key from the first zone. Get Herald of Ice at level 10.",
+   "passive_notes": "Projectile damage first. Eagle Eye, Honed Instincts and Clean Shot bring the accuracy you lack: Path of Building gives a 52% hit chance against a boss here.",
+   "gear_priorities": [
+    "A better bow at every vendor visit.",
+    "Movement speed on boots.",
+    "Life.",
+    "Added cold damage on quiver and rings."
+   ],
+   "notes": [
+    "Buttons: 1. Hold Bow Shot from level 1. Before level 10 there is no Herald, only arrows.",
+    "Path of Building prints 27 damage per second, against a pinnacle boss as at every stage. Campaign enemies are far softer.",
+    "If a boss feels slow, check the bow first: replace it every 5 or 6 levels.",
+    "Rewards: Gembloom Skull (30 Spirit, for Herald of Ice), Head of the Winter Wolf, Candlemass' Essence."
+   ]
+  },
+  {
+   "id": "act2",
+   "label": "Act 2",
+   "level": 31,
+   "passives": [
+    {
+     "node": 61312,
+     "attr": "Strength"
+    },
+    {
+     "node": 21280,
+     "attr": "Strength"
+    },
+    {
+     "node": 28050,
+     "attr": "Intelligence"
+    },
+    "Primal Sundering",
+    {
+     "node": 60505,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 65009,
+     "attr": "Intelligence"
+    },
+    "Piercing Ice",
+    "#43877"
+   ],
+   "ascendancy": [
+    "Called Shots"
+   ],
+   "quest": [
+    "Sisters of Garukhan",
+    {
+     "node": "Clan Relics",
+     "choice": "Kabala Clan Relic"
+    }
+   ],
+   "skills": [
+    {
+     "granted": "Bow Shot",
+     "level": 8,
+     "supports": [
+      "Cold Attunement",
+      "Chain II"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. Chain II adds two chains. Cold Attunement stays for the whole game."
+    },
+    {
+     "granted": "Called Shots",
+     "level": 8,
+     "supports": [
+      {
+       "gem": "Freezing Mark",
+       "level": 8
+      },
+      "Prolonged Duration I"
+     ],
+     "label": "Automatic mark",
+     "note": "Automatic from level 22. Socket Freezing Mark in it, never on your bar. Prolonged Duration I keeps the mark and its buff up longer."
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 7,
+     "supports": [
+      "Cold Attunement",
+      "Magnified Area I"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Cold Attunement for damage, Magnified Area I for a wider blast."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Thirst\nDualstring Bow\nItem Level: 30\nImplicits: 1\nBow Attacks have +50% Surpassing chance to fire an additional Projectile\n60% increased Physical Damage\nAdds 7 to 13 Cold Damage\n9% increased Attack Speed",
+     "advice": "Dualstring Bow (level 28): its implicit is +50% chance to fire an additional Projectile. Before that, take the highest base you can. Rare with physical and cold damage; an Essence of Abrasion works from any magic bow."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nGale Quill\nTwo-Point Quiver\nItem Level: 28\nImplicits: 1\n25% increased Accuracy Rating\nAdds 5 to 10 Cold damage to Attacks\n22% increased Damage with Bow Skills\n8% increased Attack Speed",
+     "advice": "Two-Point Quiver: accuracy implicit, which you need now. Cold damage, bow damage, attack speed."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nMist Hide\nStudded Vest\nItem Level: 28\nSockets: S\nRune: Lesser Glacial Rune\n+48 to maximum Life\n+17% to Fire Resistance\n+17% to Cold Resistance",
+     "advice": "Life and two resistances. A Lesser Glacial Rune helps cap cold."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nMist Crown\nSwathed Cap\nItem Level: 28\n+45 to maximum Life\n+17% to Lightning Resistance\n+13% to Fire Resistance",
+     "advice": "Life and a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grip\nSectioned Bracers\nItem Level: 29\n+42 to maximum Life\nAdds 5 to 10 Cold damage to Attacks\n+17% to Lightning Resistance",
+     "advice": "Life, added cold damage, then attack speed or the resistance you lack."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nMist Stride\nStudded Boots\nItem Level: 29\nSockets: S\nRune: Lesser Glacial Rune\n15% increased Movement Speed\n+42 to maximum Life\n+17% to Cold Resistance",
+     "advice": "Movement speed first (15% here), then life and cold resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nRime Coil\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+24% to Lightning Resistance\n+42 to maximum Life\nAdds 5 to 10 Cold damage to Attacks\n+17% to Fire Resistance",
+     "advice": "Topaz Ring for lightning resistance. Life and added cold damage; use the last suffix for the resistance you lack."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nMist Band\nRuby Ring\nItem Level: 28\nImplicits: 1\n+24% to Fire Resistance\n+42 to maximum Life\nAdds 5 to 10 Cold damage to Attacks\n+17% to Cold Resistance",
+     "advice": "Ruby Ring for fire resistance. Life and added cold damage; use the last suffix for the resistance you lack."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nRime Locket\nLapis Amulet\nItem Level: 26\nImplicits: 1\n+12 to Intelligence\n+42 to maximum Life\n+1 to Level of all Projectile Skills\n+6% to all Elemental Resistances",
+     "advice": "Lapis Amulet: its Intelligence pays for the blue supports. +1 to Level of all Projectile Skills if you find it."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nMist Cord\nWide Belt\nItem Level: 24\nImplicits: 2\nHas 1 Charm Slot\n25% increased Flask Charges gained\n+45 to maximum Life\n+13% to Fire Resistance\n+13% to Lightning Resistance",
+     "advice": "Life and resistances; the base adds a charm slot."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGiant Life Flask",
+     "advice": "Your one recovery button. Upgrade the base whenever a better one drops."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGiant Mana Flask",
+     "advice": "Hardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Used automatically when you are frozen."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Used automatically when you are stunned."
+    }
+   ],
+   "config": {},
+   "goal": "Take Called Shots at level 22 and let it apply Freezing Mark.",
+   "passive_notes": "Primal Sundering and Piercing Ice are penetration: 12% elemental and 15% cold, plus 18% from the small nodes before Piercing Ice. Travel nodes are set to Strength and Intelligence for the supports.",
+   "gear_priorities": [
+    "Dualstring Bow (level 28) with physical or cold damage.",
+    "Resistances at 75%.",
+    "Life on every piece.",
+    "+1 to Level of all Projectile Skills on the amulet."
+   ],
+   "notes": [
+    "Buttons: 1. Up to level 22 you play as in Act 1.",
+    "At the first ascendancy take Called Shots. Buy or cut Freezing Mark at level 22.",
+    "Printed: 480 damage per second, 1,628 effective hit pool.",
+    "The compiler warns that Path of Building does not model 'chance to fire an additional Projectile' on the bow. Those arrows are real but not in the printed damage, which is one arrow.",
+    "Rewards: Sisters of Garukhan, and Kabala Clan Relic for the second charm."
+   ]
+  },
+  {
+   "id": "act3",
+   "label": "Act 3",
+   "level": 45,
+   "passives": [
+    "Agile Succession",
+    {
+     "node": 14658,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 12253,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 41017,
+     "attr": "Intelligence"
+    },
+    "Honed Blade",
+    "Precision Salvo",
+    "Master Fletching",
+    "Catlike Agility",
+    {
+     "node": 35696,
+     "attr": "Intelligence"
+    }
+   ],
+   "ascendancy": [
+    "Mirage Deadeye"
+   ],
+   "quest": [
+    "Gemrot Skull",
+    "The Flame Core",
+    {
+     "node": "Venom Draught",
+     "choice": "Venom Draught of the Veil"
+    }
+   ],
+   "skills": [
+    {
+     "granted": "Bow Shot",
+     "level": 11,
+     "supports": [
+      "Cold Attunement",
+      "Chain II",
+      "Elemental Armament II"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. Third socket at level 36: Elemental Armament II, 25% more elemental attack damage."
+    },
+    {
+     "granted": "Called Shots",
+     "level": 11,
+     "supports": [
+      {
+       "gem": "Freezing Mark",
+       "level": 11
+      },
+      "Eternal Mark",
+      "Prolonged Duration II"
+     ],
+     "label": "Automatic mark",
+     "note": "Automatic. Eternal Mark: the mark is not consumed the first time it activates. Prolonged Duration II for the buff."
+    },
+    {
+     "granted": "Mirage Deadeye",
+     "level": 11,
+     "supports": [
+      {
+       "gem": "Ice Shot",
+       "level": 11
+      },
+      "Prolonged Duration II",
+      "Cold Attunement"
+     ],
+     "label": "Automatic",
+     "note": "Automatic from your second ascendancy, around level 38. Your shots call a Mirage that fires Ice Shot. Prolonged Duration II keeps it out longer."
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 10,
+     "supports": [
+      "Cold Attunement",
+      "Magnified Area II",
+      "Freeze"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Magnified Area II replaces the first version. Freeze makes the blast freeze its neighbours, ready for your next arrow."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 10,
+     "supports": [
+      "Cold Attunement",
+      "Freeze",
+      "Magnified Area II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Turn it on with the 30 Spirit from Gemrot Skull. 10% more Evasion per stage, up to 3 stages; a hit removes them and Gale Force strikes the attackers. Cold Attunement and Freeze help it freeze them, Magnified Area II widens it. The printed Evasion leaves the stages out."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Thirst\nZealot Bow\nItem Level: 42\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n85% increased Physical Damage\nAdds 12 to 20 Cold Damage\n12% increased Attack Speed",
+     "advice": "Zealot Bow (level 39, 70 Dexterity). Physical damage, added cold damage, attack speed. Two Iron Runes."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nGale Quill\nTwo-Point Quiver\nItem Level: 40\nImplicits: 1\n25% increased Accuracy Rating\nAdds 7 to 13 Cold damage to Attacks\n28% increased Damage with Bow Skills\n12% increased Attack Speed",
+     "advice": "Two-Point Quiver again. Hit chance is still 77% against bosses."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nMist Hide\nSerpentscale Coat\nItem Level: 40\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+85 to maximum Life\n+23% to Fire Resistance\n+23% to Cold Resistance",
+     "advice": "Life and two resistances. Runes: Glacial and Storm."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nMist Crown\nViper Cap\nItem Level: 40\nSockets: S\nRune: Body Rune\n+85 to maximum Life\n48% increased Evasion Rating\n+23% to Lightning Resistance",
+     "advice": "Life and a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grip\nSpined Bracers\nItem Level: 40\nSockets: S\nRune: Body Rune\n+82 to maximum Life\nAdds 7 to 13 Cold damage to Attacks\n12% increased Attack Speed",
+     "advice": "Life, added cold damage, then attack speed or the resistance you lack."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nMist Stride\nLizardscale Boots\nItem Level: 40\nSockets: S\nRune: Body Rune\n20% increased Movement Speed\n+82 to maximum Life\n+23% to Cold Resistance",
+     "advice": "Movement speed first (20% here), then life and cold resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nRime Coil\nTopaz Ring\nItem Level: 40\nImplicits: 1\n+25% to Lightning Resistance\n+82 to maximum Life\nAdds 7 to 13 Cold damage to Attacks\n+23% to Fire Resistance",
+     "advice": "Topaz Ring for lightning resistance. Life and added cold damage; use the last suffix for the resistance you lack."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nMist Band\nRuby Ring\nItem Level: 40\nImplicits: 1\n+25% to Fire Resistance\n+82 to maximum Life\nAdds 7 to 13 Cold damage to Attacks\n+18% to Lightning Resistance",
+     "advice": "Ruby Ring for fire resistance. Life and added cold damage; use the last suffix for the resistance you lack."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nRime Locket\nPearlescent Amulet\nItem Level: 41\nImplicits: 1\n+8% to all Elemental Resistances\n+85 to maximum Life\n+1 to Level of all Projectile Skills\n+10% to all Elemental Resistances",
+     "advice": "Pearlescent Amulet: resistance to all elements. +1 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nMist Cord\nOrnate Belt\nItem Level: 40\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+85 to maximum Life\n+23% to Cold Resistance\n+18% to Lightning Resistance",
+     "advice": "Life and resistances; two charm slots."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGargantuan Life Flask",
+     "advice": "Your one recovery button. Upgrade the base whenever a better one drops."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGargantuan Mana Flask",
+     "advice": "Hardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Used automatically when you are frozen."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Used automatically when you are stunned."
+    }
+   ],
+   "config": {},
+   "goal": "Add the Mirage and Wind Dancer. The rest of the campaign plays like this.",
+   "passive_notes": "Attack speed, accuracy and Honed Blade (50% increased damage against rares and uniques). Master Fletching raises the quiver's bonuses by 20%.",
+   "gear_priorities": [
+    "Zealot Bow (level 39).",
+    "Resistances at 75%.",
+    "Life.",
+    "Attack speed on gloves and quiver."
+   ],
+   "notes": [
+    "Buttons: 1. Second ascendancy around level 38: Mirage Deadeye.",
+    "Ice Shot goes into Mirage Deadeye, not on your bar.",
+    "Printed: 2,578 damage per second, 1,458 life, 3,327 effective hit pool.",
+    "Rewards: Gemrot Skull (30 Spirit, for Wind Dancer), The Flame Core, Venom Draught of the Veil against ailments."
+   ]
+  },
+  {
+   "id": "act4",
+   "label": "Act 4",
+   "level": 53,
+   "passives": [
+    "Wrapped Quiver",
+    "Falcon Technique",
+    "Beastial Skin"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Eye of Hinekora",
+    {
+     "node": "Tattoo of Ngamahu",
+     "choice": "Strength Tattoo of Ngamahu"
+    },
+    {
+     "node": "Tattoo of Tawhoa",
+     "choice": "Lightning Tattoo of Tawhoa"
+    },
+    {
+     "node": "Tattoo of Tasalio",
+     "choice": "Cold Tattoo of Tasalio"
+    },
+    "Goddess of Justice",
+    {
+     "node": "Karui Lesson",
+     "choice": "Kaom's Lesson"
+    }
+   ],
+   "skills": [
+    {
+     "granted": "Bow Shot",
+     "level": 13,
+     "supports": [
+      "Cold Attunement",
+      "Chain II",
+      "Elemental Armament II"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. No change to the supports; the new bow does the work."
+    },
+    {
+     "granted": "Called Shots",
+     "level": 13,
+     "supports": [
+      {
+       "gem": "Freezing Mark",
+       "level": 13
+      },
+      "Eternal Mark",
+      "Prolonged Duration II"
+     ],
+     "label": "Automatic mark",
+     "note": "Automatic. Eternal Mark: the mark is not consumed the first time it activates. Prolonged Duration II for the buff."
+    },
+    {
+     "granted": "Mirage Deadeye",
+     "level": 13,
+     "supports": [
+      {
+       "gem": "Ice Shot",
+       "level": 13
+      },
+      "Prolonged Duration II",
+      "Cooldown Recovery II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Cooldown Recovery II (support level 4) brings the Mirage back sooner; Cold Attunement makes room for it."
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 12,
+     "supports": [
+      "Cold Attunement",
+      "Magnified Area II",
+      "Freeze"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Magnified Area II replaces the first version. Freeze makes the blast freeze its neighbours, ready for your next arrow."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 12,
+     "supports": [
+      "Cold Attunement",
+      "Freeze",
+      "Magnified Area II",
+      "Ice Bite II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Turn it on with the 30 Spirit from Gemrot Skull. 10% more Evasion per stage, up to 3 stages; a hit removes them and Gale Force strikes the attackers. Cold Attunement and Freeze help it freeze them, Magnified Area II widens it. Fourth socket at level 52: Ice Bite II. When Gale Force freezes something, you gain 30% of your damage as extra Cold for 6 seconds. The printed Evasion leaves the stages out."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Thirst\nRider Bow\nItem Level: 52\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n105% increased Physical Damage\nAdds 18 to 29 Cold Damage\n12% increased Attack Speed",
+     "advice": "Rider Bow (level 51). An Essence of Ice guarantees the cold damage listed here."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nGale Quill\nPrimed Quiver\nItem Level: 52\nImplicits: 1\n8% increased Attack Speed\nAdds 9 to 16 Cold damage to Attacks\n33% increased Damage with Bow Skills\nBow Attacks have +32% Surpassing chance to fire an additional Projectile",
+     "advice": "Primed Quiver for the attack speed implicit. Cold damage and bow damage as prefixes, then extra arrow chance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nMist Hide\nSmuggler Coat\nItem Level: 52\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+108 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance",
+     "advice": "The highest Evasion base you can wear: Beastial Skin gives 100% increased Evasion from it. Life and resistances."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nMist Crown\nLeatherbound Hood\nItem Level: 52\nSockets: S\nRune: Body Rune\n+105 to maximum Life\n60% increased Evasion Rating\n+28% to Lightning Resistance",
+     "advice": "Life and a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grip\nFine Bracers\nItem Level: 52\nSockets: S\nRune: Body Rune\n+103 to maximum Life\nAdds 9 to 16 Cold damage to Attacks\n12% increased Attack Speed",
+     "advice": "Life, added cold damage, then attack speed or the resistance you lack."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nMist Stride\nFlared Boots\nItem Level: 52\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+103 to maximum Life\n+28% to Cold Resistance",
+     "advice": "Movement speed first (25% here), then life and cold resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nRime Coil\nTopaz Ring\nItem Level: 52\nImplicits: 1\n+25% to Lightning Resistance\n+103 to maximum Life\nAdds 9 to 16 Cold damage to Attacks\n+28% to Fire Resistance",
+     "advice": "Topaz Ring for lightning resistance. Life and added cold damage; use the last suffix for the resistance you lack."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nMist Band\nRuby Ring\nItem Level: 52\nImplicits: 1\n+25% to Fire Resistance\n+103 to maximum Life\nAdds 9 to 16 Cold damage to Attacks\n+12% to Chaos Resistance",
+     "advice": "Ruby Ring for fire resistance. Life and added cold damage; use the last suffix for the resistance you lack."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nRime Locket\nPearlescent Amulet\nItem Level: 52\nImplicits: 1\n+8% to all Elemental Resistances\n+105 to maximum Life\n+2 to Level of all Projectile Skills\n+10% to all Elemental Resistances",
+     "advice": "Pearlescent Amulet: resistance to all elements. +2 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nMist Cord\nHeavy Belt\nItem Level: 52\nImplicits: 2\nHas 2 Charm Slot\n25% increased Stun Threshold\n+108 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+     "advice": "Life and resistances; two charm slots."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nTranscendent Life Flask",
+     "advice": "Your one recovery button. Upgrade the base whenever a better one drops."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+     "advice": "Hardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Used automatically when you are frozen."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Used automatically when you are stunned."
+    }
+   ],
+   "config": {},
+   "goal": "Raise Evasion with Beastial Skin and equip a Rider Bow.",
+   "passive_notes": "Beastial Skin gives 100% increased Evasion Rating from the body armour. Falcon Technique gives attack speed for Dexterity.",
+   "gear_priorities": [
+    "Rider Bow (level 51).",
+    "Life.",
+    "+2 to Level of all Projectile Skills on the amulet.",
+    "Evasion on the body armour base."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "Printed: 5,296 damage per second, 2,894 Evasion, 4,528 effective hit pool.",
+    "The compiler warns that Path of Building does not model 'chance to fire an additional Projectile' on the quiver. Those arrows are real but not in the printed damage, which is one arrow.",
+    "Rewards: Strength tattoo from Ngamahu for the supports, lightning and cold resistance from the other two, Goddess of Justice for life flasks, Kaom's Lesson for 30% increased Evasion."
+   ]
+  },
+  {
+   "id": "act5",
+   "label": "Act 5",
+   "level": 60,
+   "passives": [
+    "Blinding Strike",
+    "Enhanced Reflexes",
+    {
+     "node": 35901,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 27500,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 11825,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 54984,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 34015,
+     "attr": "Intelligence"
+    }
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gemcrust Skull",
+    "Mysterious Vial"
+   ],
+   "skills": [
+    {
+     "granted": "Bow Shot",
+     "level": 14,
+     "supports": [
+      "Cold Attunement",
+      "Chain III",
+      "Elemental Armament II"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. Chain III replaces Chain II when you find a level 5 uncut support: same two chains, less damage lost after chaining."
+    },
+    {
+     "granted": "Called Shots",
+     "level": 14,
+     "supports": [
+      {
+       "gem": "Freezing Mark",
+       "level": 14
+      },
+      "Eternal Mark",
+      "Prolonged Duration II"
+     ],
+     "label": "Automatic mark",
+     "note": "Automatic. Eternal Mark: the mark is not consumed the first time it activates. Prolonged Duration II for the buff."
+    },
+    {
+     "granted": "Mirage Deadeye",
+     "level": 14,
+     "supports": [
+      {
+       "gem": "Ice Shot",
+       "level": 14
+      },
+      "Prolonged Duration II",
+      "Cooldown Recovery II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Cooldown Recovery II (support level 4) brings the Mirage back sooner; Cold Attunement makes room for it."
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 14,
+     "supports": [
+      "Cold Attunement",
+      "Magnified Area II",
+      "Precision I",
+      "Freeze"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Precision I uses the last 10 Spirit for 30% increased Accuracy."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 14,
+     "supports": [
+      "Cold Attunement",
+      "Freeze",
+      "Magnified Area II",
+      "Ice Bite II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Turn it on with the 30 Spirit from Gemrot Skull. 10% more Evasion per stage, up to 3 stages; a hit removes them and Gale Force strikes the attackers. Cold Attunement and Freeze help it freeze them, Magnified Area II widens it. Fourth socket at level 52: Ice Bite II. When Gale Force freezes something, you gain 30% of your damage as extra Cold for 6 seconds. The printed Evasion leaves the stages out."
+    },
+    {
+     "gem": "Attrition",
+     "level": 4,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic, with the Spirit from Gemcrust Skull. More damage to rares and bosses the longer you fight them, up to 43%, then culling. Keep it at gem level 4: higher levels need Strength you do not have. Its sockets stay empty: the supports that fit reserve more Spirit, and there is none left."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Thirst\nRider Bow\nItem Level: 58\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n115% increased Physical Damage\nAdds 25 to 38 Cold Damage\nBow Attacks have +85% Surpassing chance to fire an additional Projectile",
+     "advice": "Same base. Look for the suffix that fires extra arrows: 75-100% from item level 55. It replaces attack speed."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nGale Quill\nPrimed Quiver\nItem Level: 58\nImplicits: 1\n8% increased Attack Speed\nAdds 12 to 19 Cold damage to Attacks\n33% increased Damage with Bow Skills\nBow Attacks have +32% Surpassing chance to fire an additional Projectile",
+     "advice": "Primed Quiver for the attack speed implicit. Cold damage and bow damage as prefixes, then extra arrow chance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nMist Hide\nHardleather Coat\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nGain Deflection Rating equal to 17% of Evasion Rating\n+125 to maximum Life\n+30% to Fire Resistance\n+28% to Cold Resistance",
+     "advice": "Hardleather Coat: part of its Evasion becomes Deflection. Life and resistances."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nMist Crown\nCovert Hood\nItem Level: 58\nSockets: S\nRune: Body Rune\n+122 to maximum Life\n+30% to Fire Resistance\n+30% to Lightning Resistance",
+     "advice": "Life and a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grip\nRuneforged Hardened Bracers\nItem Level: 59\nSockets: S\nRune: Body Rune\n+122 to maximum Life\nAdds 12 to 19 Cold damage to Attacks\n12% increased Attack Speed",
+     "advice": "Hardened Bracers, Runeforged for 130 Verisium with no loss of Evasion. Life, added cold damage, attack speed."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nMist Stride\nRuneforged Leatherplate Boots\nItem Level: 59\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+122 to maximum Life\n+30% to Cold Resistance",
+     "advice": "Leatherplate Boots, Runeforged for 150 Verisium with no loss of Evasion. Movement speed first (25% here), then life and cold resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nRime Coil\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+122 to maximum Life\nAdds 12 to 19 Cold damage to Attacks\n+30% to Fire Resistance",
+     "advice": "Topaz Ring for lightning resistance. Life and added cold damage; use the last suffix for the resistance you lack."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nMist Band\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+122 to maximum Life\nAdds 12 to 19 Cold damage to Attacks\n+12% to Chaos Resistance",
+     "advice": "Ruby Ring for fire resistance. Life and added cold damage; use the last suffix for the resistance you lack."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nRime Locket\nPearlescent Amulet\nItem Level: 58\nImplicits: 1\n+8% to all Elemental Resistances\n+125 to maximum Life\n+2 to Level of all Projectile Skills\n+13% to all Elemental Resistances",
+     "advice": "Pearlescent Amulet: resistance to all elements. +2 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nMist Cord\nHeavy Belt\nItem Level: 58\nImplicits: 2\nHas 2 Charm Slot\n25% increased Stun Threshold\n+128 to maximum Life\n+30% to Cold Resistance\n+28% to Lightning Resistance",
+     "advice": "Life and resistances; two charm slots."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nTranscendent Life Flask",
+     "advice": "Your one recovery button. Upgrade the base whenever a better one drops."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+     "advice": "Hardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Used automatically when you are frozen."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Used automatically when you are stunned."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: NORMAL\nStaunching Charm",
+     "advice": "Used automatically when you start bleeding."
+    }
+   ],
+   "config": {},
+   "goal": "Add Attrition for bosses and get the first bow that fires extra arrows.",
+   "passive_notes": "Blinding Strike and Enhanced Reflexes, then the road to the mark cluster. The travel nodes are Intelligence for the coming gem levels.",
+   "gear_priorities": [
+    "Chance for an additional Projectile on the bow (75% or more from item level 55).",
+    "Hardleather Coat with life.",
+    "Life.",
+    "First chaos resistance."
+   ],
+   "notes": [
+    "Buttons: 1. The Verisium Anvil opens in Act 4. Below level 55 a Runeforged armour piece gains Runic Ward for little or no Evasion, so forge gloves and boots now.",
+    "Printed: 7,017 damage per second, 5,888 effective hit pool.",
+    "The compiler warns that Path of Building does not model 'chance to fire an additional Projectile' on the bow and quiver. Those arrows are real but not in the printed damage, which is one arrow.",
+    "Rewards: Gemcrust Skull (40 Spirit): 30 for Attrition, 10 for Precision I. Mysterious Vial for life."
+   ]
+  },
+  {
+   "id": "act6",
+   "label": "Act 6 and first maps",
+   "level": 65,
+   "passives": [
+    "Catalysis",
+    "Escape Velocity",
+    "Death from Afar",
+    {
+     "node": 24287,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 24786,
+     "attr": "Intelligence"
+    }
+   ],
+   "ascendancy": [
+    {
+     "node": "Projectile Proximity Specialisation",
+     "choice": "Far Shot"
+    }
+   ],
+   "quest": [],
+   "skills": [
+    {
+     "granted": "Bow Shot",
+     "level": 15,
+     "supports": [
+      "Cold Attunement",
+      "Chain III",
+      "Elemental Armament II",
+      "Heavy Projectiles II"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. Fourth socket at level 64: Heavy Projectiles II, 15% more damage for slower arrows."
+    },
+    {
+     "granted": "Called Shots",
+     "level": 15,
+     "supports": [
+      {
+       "gem": "Freezing Mark",
+       "level": 15
+      },
+      "Eternal Mark",
+      "Prolonged Duration II",
+      "Mark of Siphoning II"
+     ],
+     "label": "Automatic mark",
+     "note": "Automatic. Mark of Siphoning II: hits on the marked enemy leech life and mana equal to 8% of the physical damage. Little of that works on bosses."
+    },
+    {
+     "granted": "Mirage Deadeye",
+     "level": 15,
+     "supports": [
+      {
+       "gem": "Ice Shot",
+       "level": 15
+      },
+      "Prolonged Duration II",
+      "Cooldown Recovery II",
+      "Cold Attunement"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Fourth socket: Cold Attunement comes back."
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 15,
+     "supports": [
+      "Cold Attunement",
+      "Magnified Area II",
+      "Precision I",
+      "Freeze"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Precision I uses the last 10 Spirit for 30% increased Accuracy."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 15,
+     "supports": [
+      "Cold Attunement",
+      "Freeze",
+      "Magnified Area II",
+      "Ice Bite II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Turn it on with the 30 Spirit from Gemrot Skull. 10% more Evasion per stage, up to 3 stages; a hit removes them and Gale Force strikes the attackers. Cold Attunement and Freeze help it freeze them, Magnified Area II widens it. Fourth socket at level 52: Ice Bite II. When Gale Force freezes something, you gain 30% of your damage as extra Cold for 6 seconds. The printed Evasion leaves the stages out."
+    },
+    {
+     "gem": "Attrition",
+     "level": 4,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic, with the Spirit from Gemcrust Skull. More damage to rares and bosses the longer you fight them, up to 43%, then culling. Keep it at gem level 4: higher levels need Strength you do not have. Its sockets stay empty: the supports that fit reserve more Spirit, and there is none left."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Thirst\nMilitant Bow\nItem Level: 64\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n125% increased Physical Damage\nAdds 34 to 52 Cold Damage\nBow Attacks have +85% Surpassing chance to fire an additional Projectile",
+     "advice": "Militant Bow (level 62). A Greater Essence of Ice gives 31-38 to 47-59 Cold Damage. Keep the extra arrow suffix."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nGale Quill\nPrimed Quiver\nItem Level: 64\nImplicits: 1\n8% increased Attack Speed\nAdds 14 to 23 Cold damage to Attacks\n37% increased Damage with Bow Skills\nBow Attacks have +32% Surpassing chance to fire an additional Projectile",
+     "advice": "Primed Quiver for the attack speed implicit. Cold damage and bow damage as prefixes, then extra arrow chance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nMist Hide\nRuneforged Hardleather Coat\nItem Level: 64\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nGain Deflection Rating equal to 17% of Evasion Rating\n+145 to maximum Life\n85% increased Evasion Rating\n+33% to Fire Resistance",
+     "advice": "Hardleather Coat with life, increased Evasion and fire resistance, Runeforged for 280 Verisium. Runes: Glacial and Storm. Next modifier to look for: Deflection. Start keeping any with Spirit."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nMist Crown\nRuneforged Plumed Cap\nItem Level: 64\nSockets: S\nRune: Desert Rune\n+142 to maximum Life\n85% increased Evasion Rating\n+33% to Lightning Resistance",
+     "advice": "Plumed Cap (level 61), Runeforged for 280 Verisium. Life, increased Evasion, lightning resistance. A Desert Rune finishes the fire cap. Next modifier to look for: chaos resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grip\nRuneforged Engraved Bracers\nItem Level: 64\nSockets: S\nRune: Body Rune\n+125 to maximum Life\n+33% to Fire Resistance\n+31% to Cold Resistance",
+     "advice": "Engraved Bracers (level 61), Runeforged for 165 Verisium. Life, fire and cold resistance: they hold the 75% cap here. Next modifier to look for: added cold damage."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nMist Stride\nRuneforged Embroidered Boots\nItem Level: 64\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+125 to maximum Life\n+31% to Cold Resistance",
+     "advice": "Embroidered Boots (level 61), Runeforged for 180 Verisium. Movement speed first (25% here), then life and cold resistance. Next modifier to look for: chaos resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nRime Coil\nTopaz Ring\nItem Level: 64\nImplicits: 1\n+26% to Lightning Resistance\n+110 to maximum Life\nAdds 14 to 23 Cold damage to Attacks\n+33% to Cold Resistance",
+     "advice": "Topaz Ring for lightning resistance. Life, added cold damage and cold resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nMist Band\nRuby Ring\nItem Level: 64\nImplicits: 1\n+26% to Fire Resistance\n+110 to maximum Life\nAdds 14 to 23 Cold damage to Attacks\n+17% to Chaos Resistance",
+     "advice": "Ruby Ring for fire resistance. Life, added cold damage and chaos resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nRime Locket\nPearlescent Amulet\nItem Level: 64\nImplicits: 1\n+8% to all Elemental Resistances\n+130 to maximum Life\n+2 to Level of all Projectile Skills\n+13% to all Elemental Resistances",
+     "advice": "Pearlescent Amulet: resistance to all elements. +2 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nMist Cord\nFine Belt\nItem Level: 64\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.3 charges per Second\n+142 to maximum Life\n+31% to Lightning Resistance\n+17% to Chaos Resistance",
+     "advice": "Life and resistances; two charm slots."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "Your one recovery button. Upgrade the base whenever a better one drops."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Hardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Used automatically when you are frozen."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Used automatically when you are stunned."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: NORMAL\nStaunching Charm",
+     "advice": "Used automatically when you start bleeding."
+    }
+   ],
+   "config": {},
+   "goal": "Runeforge the armour, cap resistances, take Far Shot and start maps.",
+   "passive_notes": "Escape Velocity gives 30% increased Evasion Rating; Catalysis on the way turns 5% of physical hits into elemental. Then Death from Afar, which wants you at a distance like Far Shot.",
+   "gear_priorities": [
+    "Runeforged body armour and helmet, then gloves and boots.",
+    "Fire, cold and lightning at 75% after the last penalty.",
+    "Militant Bow (level 62).",
+    "Life.",
+    "Chaos resistance on spare suffixes."
+   ],
+   "notes": [
+    "Buttons: 1. Third ascendancy: Projectile Proximity Specialisation, choose Far Shot.",
+    "Defence: 2,109 life, 368 Runic Ward, 5,384 Evasion, 37% chance to evade, 9% to deflect, no armour or block, 34% chaos resistance, 8,597 effective hit pool. Largest physical hit survived: 2,570. Without Runeforging it is about 2,190, with a hit pool of about 7,750.",
+    "Printed: 13,696 damage per second.",
+    "The compiler warns that Path of Building does not model 'chance to fire an additional Projectile' on the bow and quiver. Those arrows are real but not in the printed damage, which is one arrow."
+   ]
+  },
+  {
+   "id": "maps-early",
+   "label": "Maps, tiers 1–10",
+   "level": 78,
+   "passives": [
+    "Marked for Death",
+    "Unsight",
+    "Marked for Sickness",
+    "Maiming Strike",
+    "#32891"
+   ],
+   "ascendancy": [
+    "Endless Munitions"
+   ],
+   "quest": [],
+   "skills": [
+    {
+     "granted": "Bow Shot",
+     "level": 18,
+     "supports": [
+      "Cold Attunement",
+      "Chain III",
+      "Elemental Armament II",
+      "Heavy Projectiles II"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. Same four supports. Endless Munitions now adds an arrow to every shot."
+    },
+    {
+     "granted": "Called Shots",
+     "level": 18,
+     "supports": [
+      {
+       "gem": "Freezing Mark",
+       "level": 18
+      },
+      "Eternal Mark",
+      "Prolonged Duration II",
+      "Mark of Siphoning II"
+     ],
+     "label": "Automatic mark",
+     "note": "Automatic. Mark of Siphoning II: hits on the marked enemy leech life and mana equal to 8% of the physical damage. Little of that works on bosses."
+    },
+    {
+     "granted": "Mirage Deadeye",
+     "level": 18,
+     "supports": [
+      {
+       "gem": "Ice Shot",
+       "level": 18
+      },
+      "Prolonged Duration II",
+      "Cooldown Recovery II",
+      "Cold Attunement"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Fourth socket: Cold Attunement comes back."
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 18,
+     "supports": [
+      "Cold Attunement",
+      "Magnified Area II",
+      "Elemental Armament II",
+      "Freeze"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Precision I comes off, because the Spirit is needed; Elemental Armament II goes in."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 18,
+     "supports": [
+      "Cold Attunement",
+      "Freeze",
+      "Magnified Area II",
+      "Ice Bite II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Turn it on with the 30 Spirit from Gemrot Skull. 10% more Evasion per stage, up to 3 stages; a hit removes them and Gale Force strikes the attackers. Cold Attunement and Freeze help it freeze them, Magnified Area II widens it. Fourth socket at level 52: Ice Bite II. When Gale Force freezes something, you gain 30% of your damage as extra Cold for 6 seconds. The printed Evasion leaves the stages out."
+    },
+    {
+     "gem": "Attrition",
+     "level": 4,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic, with the Spirit from Gemcrust Skull. More damage to rares and bosses the longer you fight them, up to 43%, then culling. Keep it at gem level 4: higher levels need Strength you do not have. Its sockets stay empty: the supports that fit reserve more Spirit, and there is none left."
+    },
+    {
+     "gem": "Combat Frenzy",
+     "level": 18,
+     "supports": [
+      "Charge Profusion II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Needs Spirit on the body armour. Freezing an enemy gives a Frenzy Charge, at most one every 6 to 7 seconds. Charge Profusion II sometimes adds a second charge. Other supports that fit reserve more Spirit or need spells."
+    },
+    {
+     "gem": "Charge Regulation",
+     "level": 18,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. 18% or more increased Skill Speed while you have a Frenzy Charge; it uses one every 10 seconds. Combat Frenzy keeps it fed in maps, seldom on bosses. Its sockets stay empty: the supports that fit reserve more Spirit."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Thirst\nCavalry Bow\nItem Level: 75\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\n130% increased Physical Damage\nAdds 46 to 70 Cold Damage\n12% increased Attack Speed\nBow Attacks have +130% Surpassing chance to fire an additional Projectile",
+     "advice": "Cavalry Bow (level 72). Physical damage, cold damage, attack speed, extra arrows. Extra arrow chance of 125-150% rolls from item level 66. Greater Iron Runes."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nGale Quill\nPrimed Quiver\nItem Level: 75\nImplicits: 1\n8% increased Attack Speed\nAdds 14 to 23 Cold damage to Attacks\n37% increased Damage with Bow Skills\nBow Attacks have +32% Surpassing chance to fire an additional Projectile",
+     "advice": "Primed Quiver for the attack speed implicit. Cold damage and bow damage as prefixes, then extra arrow chance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nMist Hide\nRuneforged Slipstrike Vest\nItem Level: 75\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Body Rune\n+165 to maximum Life\n85% increased Evasion Rating\n+52 to Spirit\nGain Deflection Rating equal to 19% of Evasion Rating",
+     "advice": "Slipstrike Vest (level 70), Runeforged for 475 Verisium: 378 Runic Ward. Life, increased Evasion, Deflection, and about +52 Spirit. Without the Spirit, leave Combat Frenzy and Charge Regulation off. Greater Body Runes (75 life each) go here and in helmet, gloves and boots."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nMist Crown\nRuneforged Desert Cap\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\n85% increased Evasion Rating\n+33% to Fire Resistance\n+21% to Chaos Resistance",
+     "advice": "Desert Cap (level 70), Runeforged for 375 Verisium. Life, increased Evasion, fire and chaos resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grip\nRuneforged Grand Bracers\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n+125 to maximum Life\nAdds 14 to 23 Cold damage to Attacks\n12% increased Attack Speed\nGain Deflection Rating equal to 19% of Evasion Rating",
+     "advice": "Grand Bracers (level 70), Runeforged for 275 Verisium. Life, added cold damage, attack speed, Deflection."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nMist Stride\nRuneforged Cavalry Boots\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+125 to maximum Life\n+35% to Cold Resistance\n+21% to Chaos Resistance",
+     "advice": "Cavalry Boots (level 70), Runeforged for 335 Verisium. Movement speed first (30% here), then life and cold resistance, then chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nMist Band\nTopaz Ring\nItem Level: 75\nImplicits: 1\n+26% to Lightning Resistance\n+110 to maximum Life\nAdds 14 to 23 Cold damage to Attacks\n+33% to Lightning Resistance\n+17% to Chaos Resistance",
+     "advice": "Topaz Ring for lightning resistance. Life, added cold damage, a resistance, chaos resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nRime Coil\nPrismatic Ring\nItem Level: 75\nImplicits: 1\n+9% to all Elemental Resistances\n+110 to maximum Life\nAdds 14 to 23 Cold damage to Attacks\n+33% to Fire Resistance\n+17% to Chaos Resistance",
+     "advice": "Prismatic Ring: resistance to all elements. Life, added cold damage, a resistance, chaos resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nRime Locket\nPearlescent Amulet\nItem Level: 75\nImplicits: 1\n+9% to all Elemental Resistances\n+130 to maximum Life\n6% increased maximum Life\n+2 to Level of all Projectile Skills\n+13% to all Elemental Resistances",
+     "advice": "Pearlescent Amulet: resistance to all elements. +2 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life, flat and increased."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nMist Cord\nFine Belt\nItem Level: 75\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+145 to maximum Life\n+33% to Lightning Resistance\n+37% to Cold Resistance\n+31% to Fire Resistance",
+     "advice": "Life and resistances; three charm slots."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "Your one recovery button. Upgrade the base whenever a better one drops."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Hardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Used automatically when you are frozen."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Used automatically when you are stunned."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: NORMAL\nStaunching Charm",
+     "advice": "Used automatically when you start bleeding."
+    },
+    {
+     "slot": "Charm 4",
+     "item": "Rarity: NORMAL\nGrounding Charm",
+     "advice": "Used automatically when you are shocked."
+    }
+   ],
+   "config": {},
+   "goal": "Finish the ascendancy, get Spirit on the body armour and push chaos resistance to 75%.",
+   "passive_notes": "Marked for Death gives Culling Strike against marked enemies. Unsight: marked enemies cannot deal critical hits and those near them are blinded. Marked for Sickness: marked enemies take 10% increased damage. Both work through Called Shots with no press.",
+   "gear_priorities": [
+    "Runeforged Slipstrike Vest, with about +52 Spirit if you can.",
+    "Cavalry Bow (level 72) with 125% or more chance for an additional Projectile.",
+    "Chaos resistance to 75%.",
+    "Increased Evasion Rating.",
+    "Life."
+   ],
+   "notes": [
+    "Buttons: 1. Fourth ascendancy: Endless Munitions, one more arrow per shot.",
+    "Defence: 2,632 life, 656 Runic Ward, 4,291 Evasion, 34% chance to evade, 17% to deflect, 75% in all resistances, 12,353 effective hit pool. Largest physical hit survived: 3,410.",
+    "Printed: 30,317 damage per second.",
+    "No Spirit on the body armour yet? Leave Combat Frenzy and Charge Regulation off. The printed damage stays the same; you miss about 12% more damage while a Frenzy Charge is up.",
+    "2 Spirit is left over; nothing costs that little.",
+    "The compiler warns that Path of Building does not model 'chance to fire an additional Projectile' on the bow and quiver. Those arrows are real but not in the printed damage, which is one arrow."
+   ]
+  },
+  {
+   "id": "maps-late",
+   "label": "Maps, tier 15",
+   "level": 90,
+   "passives": [
+    "Enduring Deflection",
+    "The Wild Cat",
+    "Acceleration",
+    {
+     "node": 48116,
+     "attr": "Strength"
+    },
+    "Feathered Fletching"
+   ],
+   "ascendancy": [],
+   "quest": [],
+   "skills": [
+    {
+     "granted": "Bow Shot",
+     "level": 20,
+     "supports": [
+      "Cold Attunement",
+      "Chain III",
+      "Elemental Armament II",
+      "Heavy Projectiles II",
+      "Rapid Attacks II"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. Fifth socket at level 90: Rapid Attacks II, 20% increased attack speed. Until then run the other four."
+    },
+    {
+     "granted": "Called Shots",
+     "level": 20,
+     "supports": [
+      {
+       "gem": "Freezing Mark",
+       "level": 20
+      },
+      "Eternal Mark",
+      "Prolonged Duration II",
+      "Mark of Siphoning II",
+      "Magnified Area II"
+     ],
+     "label": "Automatic mark",
+     "note": "Automatic. Magnified Area II should let it mark from further away than 10 metres; unverified."
+    },
+    {
+     "granted": "Mirage Deadeye",
+     "level": 20,
+     "supports": [
+      {
+       "gem": "Ice Shot",
+       "level": 20
+      },
+      "Prolonged Duration II",
+      "Cooldown Recovery II",
+      "Cold Attunement",
+      "Elemental Armament II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Fifth socket: Elemental Armament II."
+    },
+    {
+     "gem": "Herald of Ice",
+     "level": 20,
+     "supports": [
+      "Cold Attunement",
+      "Magnified Area II",
+      "Elemental Armament II",
+      "Freeze",
+      "Elemental Penetration"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Fifth socket at level 80: Elemental Penetration, 30% of enemy resistances."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 20,
+     "supports": [
+      "Cold Attunement",
+      "Freeze",
+      "Magnified Area II",
+      "Ice Bite II",
+      "Elemental Penetration"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Turn it on with the 30 Spirit from Gemrot Skull. 10% more Evasion per stage, up to 3 stages; a hit removes them and Gale Force strikes the attackers. Cold Attunement and Freeze help it freeze them, Magnified Area II widens it. Ice Bite II: when Gale Force freezes something, you gain 30% of your damage as extra Cold for 6 seconds. Fifth socket at level 80: Elemental Penetration. The printed Evasion leaves the stages out."
+    },
+    {
+     "gem": "Attrition",
+     "level": 4,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic, with the Spirit from Gemcrust Skull. More damage to rares and bosses the longer you fight them, up to 43%, then culling. Keep it at gem level 4: higher levels need Strength you do not have. Its sockets stay empty: the supports that fit reserve more Spirit, and there is none left."
+    },
+    {
+     "gem": "Combat Frenzy",
+     "level": 20,
+     "supports": [
+      "Charge Profusion II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Needs Spirit on the body armour. Freezing an enemy gives a Frenzy Charge, at most one every 6 to 7 seconds. Charge Profusion II sometimes adds a second charge. Other supports that fit reserve more Spirit or need spells."
+    },
+    {
+     "gem": "Charge Regulation",
+     "level": 20,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. 18% or more increased Skill Speed while you have a Frenzy Charge; it uses one every 10 seconds. Combat Frenzy keeps it fed in maps, seldom on bosses. Its sockets stay empty: the supports that fit reserve more Spirit."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nRime Thirst\nWarmonger Bow\nItem Level: 80\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\n135% increased Physical Damage\nAdds 60 to 90 Cold Damage\n15% increased Attack Speed\nBow Attacks have +130% Surpassing chance to fire an additional Projectile",
+     "advice": "Warmonger Bow (level 77). Aim in this order: physical damage, cold damage, extra arrows, attack speed. Elemental Damage with Attacks as a fifth is a later upgrade."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nGale Quill\nPrimed Quiver\nItem Level: 80\nImplicits: 1\n8% increased Attack Speed\nAdds 18 to 28 Cold damage to Attacks\n38% increased Damage with Bow Skills\n12% increased Attack Speed\nBow Attacks have +32% Surpassing chance to fire an additional Projectile",
+     "advice": "Primed Quiver for the attack speed implicit. Cold damage and bow damage as prefixes, then extra arrow chance and attack speed."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nMist Hide\nRuneforged Slipstrike Vest\nItem Level: 80\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Body Rune\n+190 to maximum Life\n94% increased Evasion Rating\n+55 to Spirit\nGain Deflection Rating equal to 19% of Evasion Rating\n+33% to Fire Resistance",
+     "advice": "The same Runeforged Slipstrike Vest with better rolls and a resistance. If it has no Spirit, turn off Combat Frenzy and Charge Regulation. Runes: Greater Glacial and Greater Body."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nMist Crown\nRuneforged Freebooter Cap\nItem Level: 80\nSockets: S\nRune: Greater Body Rune\n41% increased Evasion Rating\n+45 to maximum Life\n+150 to maximum Life\nGain Deflection Rating equal to 19% of Evasion Rating\n+31% to Fire Resistance\n+17% to Chaos Resistance",
+     "advice": "Freebooter Cap (level 80), Runeforged for 470 Verisium: 240 Runic Ward. Life, Deflection, fire and chaos resistance. Evasion with life in one modifier is the fifth."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nRime Grip\nRuneforged Polished Bracers\nItem Level: 80\nSockets: S\nRune: Greater Body Rune\n+130 to maximum Life\nAdds 18 to 28 Cold damage to Attacks\n12% increased Attack Speed\nGain Deflection Rating equal to 19% of Evasion Rating",
+     "advice": "Polished Bracers (level 80), Runeforged for 335 Verisium. Life, added cold damage, attack speed, Deflection."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nMist Stride\nRuneforged Drakeskin Boots\nItem Level: 80\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+130 to maximum Life\n+37% to Cold Resistance\n+21% to Chaos Resistance",
+     "advice": "Drakeskin Boots (level 80), Runeforged for 415 Verisium. Movement speed first (30% here), then life and cold resistance, then chaos resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nRime Coil\nPrismatic Ring\nItem Level: 80\nImplicits: 1\n+9% to all Elemental Resistances\n+125 to maximum Life\nAdds 18 to 28 Cold damage to Attacks\n+37% to Lightning Resistance\n+21% to Chaos Resistance",
+     "advice": "Prismatic Ring: resistance to all elements. Life, added cold damage, a resistance, chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nMist Band\nTopaz Ring\nItem Level: 80\nImplicits: 1\n+26% to Lightning Resistance\n+125 to maximum Life\nAdds 18 to 28 Cold damage to Attacks\n+33% to Lightning Resistance\n+21% to Chaos Resistance",
+     "advice": "Topaz Ring for lightning resistance. Life, added cold damage, a resistance, chaos resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nRime Locket\nPearlescent Amulet\nItem Level: 80\nImplicits: 1\n+9% to all Elemental Resistances\n+135 to maximum Life\n6% increased maximum Life\n+2 to Level of all Projectile Skills\n+15% to all Elemental Resistances",
+     "advice": "Pearlescent Amulet: resistance to all elements. +2 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life, flat and increased."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nMist Cord\nFine Belt\nItem Level: 80\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+162 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance\n+17% to Chaos Resistance",
+     "advice": "Life and resistances; three charm slots."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "Your one recovery button. Upgrade the base whenever a better one drops."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Hardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Used automatically when you are frozen."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Used automatically when you are stunned."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: NORMAL\nStaunching Charm",
+     "advice": "Used automatically when you start bleeding."
+    },
+    {
+     "slot": "Charm 4",
+     "item": "Rarity: NORMAL\nGrounding Charm",
+     "advice": "Used automatically when you are shocked."
+    }
+   ],
+   "config": {},
+   "goal": "Move to the armour bases with the most Runic Ward and settle into Tier 15.",
+   "passive_notes": "Enduring Deflection and The Wild Cat add Evasion, Deflection Rating and a little more damage prevented per deflected hit. Acceleration for speed. Feathered Fletching makes projectile speed count as bow damage.",
+   "gear_priorities": [
+    "Warmonger Bow (level 77) with physical and cold damage, attack speed and extra arrows.",
+    "Runeforged Freebooter Cap, Polished Bracers and Drakeskin Boots (level 80).",
+    "Life.",
+    "Attack speed.",
+    "Keep every resistance at 75%."
+   ],
+   "notes": [
+    "Buttons: 1.",
+    "Defence: 2,955 life, 907 Runic Ward, 3,919 Evasion, 32% chance to evade, 25% to deflect, 75% in all resistances, 14,706 effective hit pool. Largest physical hit survived: 4,006. With three Wind Dancer stages the hit pool is about 16,600. No armour, block or Energy Shield.",
+    "Printed: 61,670 damage per second for one arrow. That is 58,587 of plain arrow damage plus about 5% for Culling Strike from Marked for Death, which finishes a boss at 5% life. A lone boss normally takes one arrow of the spread.",
+    "Without Spirit on the body armour, turn off Combat Frenzy and Charge Regulation. The printed damage does not change, because it assumes no Frenzy Charge; with one it would be about 67,000.",
+    "5 Spirit is left over.",
+    "The compiler warns that Path of Building does not model 'chance to fire an additional Projectile' on the bow and quiver. Those arrows are real but not in the printed damage, which is one arrow."
+   ]
+  }
+ ],
+ "tagline": "Hold the free bow attack. Marks land on their own, a Mirage shoots beside you, and frozen packs shatter into each other.",
+ "buttons": {
+  "maps": "1",
+  "bosses": "1",
+  "maps_detail": "Hold Bow Shot, the attack every bow comes with. It costs no mana, so the key can stay down. Everything else (marks, Mirage, Herald of Ice, Wind Dancer) works on its own. The count is 1 from level 1 onwards.",
+  "bosses_detail": "The same held key. Stand 7 to 10 metres away: Far Shot is at full strength from 7 metres and Called Shots only reaches enemies within 10. You still aim, dodge and use a life flask."
+ },
+ "summary": [
+  "Frostmark Archer is a cold bow build that never presses a skill gem. The held attack is Bow Shot, the basic attack granted by any bow. It costs 0 mana, levels with your character (100% attack damage at gem level 1, 312% at 20) and takes support gems.",
+  "The Deadeye does the rest. Called Shots puts Freezing Mark on an enemy every five seconds. Mirage Deadeye adds a copy of you that fires Ice Shot. Herald of Ice makes shattered enemies explode, which clears the rest of the pack.",
+  "Path of Building shows 61,670 damage per second against a pinnacle boss at level 90, for Bow Shot alone, one arrow per attack, at 7 metres, including the 5% that Culling Strike is worth. It leaves out the Mirage, the Freezing Mark buff, Herald explosions and Attrition's ramp. Defence at level 90 is 2,955 life, 907 Runic Ward, 3,919 Evasion and an effective hit pool of 14,706."
+ ],
+ "how_it_works": [
+  {
+   "title": "The free attack",
+   "text": "Skills like Ice Shot and Lightning Arrow hit a little harder but cost mana on every attack. In Act 3 Ice Shot in the same setup showed 2,880 damage per second against 2,578 for Bow Shot, but at 24 mana per attack and 1.8 attacks per second. Lightning Arrow late would cost over 100 mana per second against about 24 regenerated. Bow Shot costs nothing, so the key never fails."
+  },
+  {
+   "title": "Called Shots applies the mark",
+   "text": "From level 22 you socket a mark skill into Called Shots. Every five seconds it marks one unmarked enemy within 10 metres. When a mark is consumed, it jumps to another enemy within 3 metres, at most once every few seconds. So marks help one or two enemies per pack; they are not an endless chain. No Spirit cost is listed for it."
+  },
+  {
+   "title": "Why Freezing Mark",
+   "text": "Hits on the marked enemy build up 28% to 35% more Freeze. When it freezes, the mark is consumed and you gain 30% of your damage as extra Cold for 10 seconds. Voltaic Mark does the same for lightning, but Electrocute needs a special source. Sniper's Mark needs critical hits, Bloodhound's Mark needs Bleeding, and the 1.0 tree supplies neither. Freeze needs only cold damage."
+  },
+  {
+   "title": "Shatter clears the pack",
+   "text": "Herald of Ice triggers when your attack shatters a frozen enemy. The explosion deals 93% to 286% of attack damage in a 1.6 metre radius before Magnified Area. This is the pack chain reaction. Herald explosions cannot trigger more Herald explosions, so your arrows must do each shatter. Chain and extra arrows spread them."
+  },
+  {
+   "title": "Mirage Deadeye",
+   "text": "Firing a projectile attack triggers a Mirage that uses the projectile attack you socketed, here Ice Shot. Its cooldown is 10 seconds and it lasts 4 to 5 seconds. With Cooldown Recovery II and Prolonged Duration II that should be about 6.8 seconds out of every 7.1 at level 90 (our arithmetic). It needs no press beyond the attack you already hold."
+  },
+  {
+   "title": "Runic Ward for the hit that lands",
+   "text": "Evasion and Deflection are chances. Runic Ward is not: when a hit would take you to 0 life you stay at 1, and the Ward takes the rest. It refills by 5% per second, so it covers one big hit about every 20 seconds, not two in a row. You get it by Runeforging your armour at the Verisium Anvil, which opens in Act 4 and costs only Verisium from Expeditions."
+  },
+  {
+   "title": "Why not zero buttons",
+   "text": "Called Shots deals no damage. The Mirage only appears after you fire. Herald of Ice needs a shatter from your own attack. Wind Dancer only strikes back after you are hit. Ravenous Swarm would kill on its own, but nothing in the Deadeye or this tree makes minions stronger. With no key held, nothing here kills a Tier 15 pack."
+  }
+ ],
+ "strengths": [
+  "One held key from level 1 to Tier 15, on bosses too.",
+  "The attack costs no mana, so the campaign has no mana problems.",
+  "Every damage upgrade is on ordinary rares; no unique items are needed.",
+  "Effective hit pool of 12,353 at level 78 and 14,706 at level 90, with chaos resistance at 75%.",
+  "Runic Ward on four armour pieces absorbs a killing hit, whatever its damage type.",
+  "Freeze stops most packs before they act."
+ ],
+ "weaknesses": [
+  "Damage follows the bow. An outdated bow is felt at once.",
+  "No armour, block or Energy Shield. The largest physical hit you survive is 3,410 at level 78 and 4,006 at level 90, and only with full Runic Ward. Without Runeforged armour it is about 3,070 at level 90.",
+  "Runeforging trades Evasion for that: at level 90 the same armour without it has about 8,700 Evasion and an effective hit pool of 17,400. Listed forging costs about 3,600 Verisium in total from level 65 to 90.",
+  "Thin in the campaign: 5,888 effective hit pool at level 60 with 12% chaos resistance.",
+  "Bosses freeze rarely, so Freezing Mark and Herald of Ice do much less there.",
+  "Far Shot and Death from Afar lose value when enemies stand on top of you: at 2 metres the level 90 figure falls to about 48,000."
+ ],
+ "originality": "The Deadeye itself is common: 2.9% of the self-found ladder. The standard version is Ice Shot with Snipe, and most Deadeyes wear The Flame of Hope. We share a lot with it: bow, cold damage, Herald of Ice and freezing. What differs is the button plan. It presses Ice Shot and Snipe by hand; here Bow Shot is held, Ice Shot is fired by the Mirage, and the mark is applied by Called Shots. We found no published build around a supported Bow Shot. Treat this as a one-button variant of the cold bow Deadeye, not a new archetype.",
+ "evidence": "Ladder: the Ice Shot and Snipe Deadeye has about 5,500 characters (4.4% of trade), and Herald of Ice sits beside most cold bow builds, so cold bow clear is proven. Wind Dancer is on 19% of self-found characters. Not proven: Bow Shot as the main skill. Its case rests on the gem page (0 mana, 312% at level 20, its own list of recommended supports) and on Path of Building. For Mirage Deadeye the game itself recommends Prolonged Duration II and Cooldown Recovery II.",
+ "verify_in_game": [
+  {
+   "claim": "Bow Shot, the default attack, takes support gems and gains sockets as you level. The gem page lists recommended supports and says it is managed in the Skills Panel.",
+   "status": "inferred",
+   "if_false": "Put the same supports on Ice Shot (level 14) with Efficiency II in place of the last support, keep a mana flask, and release the key between packs. Path of Building gives Ice Shot about 10% more damage, but the mana will limit you."
+  },
+  {
+   "claim": "Bow Shot gains levels from + to Level of all Projectile Skills. It has the Projectile tag and Path of Building counts it.",
+   "status": "inferred",
+   "if_false": "Take life, attributes or a resistance on the amulet instead of that modifier."
+  },
+  {
+   "claim": "Called Shots putting Freezing Mark on a new enemy may remove the buff: the mark says marking another target while you have the buff removes it.",
+   "status": "unverified",
+   "if_false": "No printed number counts this buff. Eternal Mark is there to limit the problem. If the buff never stays, keep the mark for its extra Freeze buildup and swap Prolonged Duration II for another mark support."
+  },
+  {
+   "claim": "Eternal Mark and Mark of Siphoning II work on a mark socketed in Called Shots.",
+   "status": "inferred",
+   "if_false": "Leave Freezing Mark alone in Called Shots. You lose some life leech; use the life flask more."
+  },
+  {
+   "claim": "An enemy killed by the same hit that would freeze it counts as shattered for Herald of Ice.",
+   "status": "unverified",
+   "if_false": "Weak enemies die before they shatter, but they were dying to arrows anyway. If packs feel slow, replace Heavy Projectiles II with Freeze on Bow Shot."
+  },
+  {
+   "claim": "Mirages do not spend your mana on Ice Shot.",
+   "status": "unverified",
+   "if_false": "Bow Shot is free, so your whole mana pool is left for the Mirage. If it still runs dry, socket a lower level Ice Shot."
+  },
+  {
+   "claim": "Prolonged Duration II and Cooldown Recovery II, socketed beside Ice Shot, apply to the Mirage itself. The game recommends both for Mirage Deadeye.",
+   "status": "inferred",
+   "if_false": "Swap them for Elemental Armament II and Chain III on Ice Shot. The Mirage is then out about half the time."
+  },
+  {
+   "claim": "Runeforging a rare armour piece keeps its modifiers. A 1.0 runeforging guide says to craft first, then Runeforge, then fill the sockets.",
+   "status": "inferred",
+   "if_false": "Runeforge a white base first and craft on it afterwards. Test it on a cheap piece."
+  },
+  {
+   "claim": "You find enough Verisium for four pieces by level 65 (about 900) and again in maps. We have no drop rates.",
+   "status": "unverified",
+   "if_false": "Forge the body armour and helmet first: they carry most of the Ward. Plain armour works and gives more Evasion."
+  },
+  {
+   "claim": "Magnified Area II widens the range at which Called Shots marks. The skill has the area tag.",
+   "status": "unverified",
+   "if_false": "Use any other mark support, or leave the socket empty. The base 10 metres is enough."
+  }
+ ],
+ "guild_handoffs": [
+  {
+   "item": "A Dualstring, Rider, Cavalry or Warmonger Bow with high physical and cold damage",
+   "why": "The bow is most of your damage at every stage. A hand-me-down from a guildmate is worth more than any other item. Optional."
+  },
+  {
+   "item": "Amulet with +2 or more to Level of all Projectile Skills",
+   "why": "It raises Bow Shot and Ice Shot together. Optional."
+  }
+ ],
+ "crafting": [
+  {
+   "slot": "Weapon 1",
+   "steps": [
+    "Buy or pick up a white or magic bow whenever a better base unlocks: Dualstring Bow (level 28), Zealot Bow (39), Rider Bow (51), Militant Bow (62), Cavalry Bow (72), Warmonger Bow (77).",
+    "Use an Orb of Transmutation, then an Orb of Augmentation. Keep it if you see increased Physical Damage or added Cold Damage.",
+    "Make it rare with an Essence of Ice (adds 17-20 to 26-32 Cold Damage) or a Greater Essence of Ice (31-38 to 47-59). An Essence of Abrasion, for added Physical Damage, is as good.",
+    "Fill the open slots with Exalted Orbs. You want physical and cold prefixes, then attack speed and the chance to fire an additional Projectile as suffixes. That chance rolls 25-50% from item level 46, 75-100% from 55 and 125-150% from 66.",
+    "Put Forgemarks on modifiers you do not want before the first reforge at Varric's bench: an item with a Fractured Modifier cannot be marked again.",
+    "Socket two Iron Runes, Greater Iron Runes in maps."
+   ]
+  },
+  {
+   "slot": "Weapon 2 (quiver)",
+   "steps": [
+    "Primed Quiver is the base from Act 4: its implicit is attack speed.",
+    "Look for added Cold damage to Attacks and Damage with Bow Skills as prefixes, attack speed and chance for an additional Projectile as suffixes.",
+    "Master Fletching and Wrapped Quiver each raise quiver bonuses by 20%, so upgrade the quiver right after the bow."
+   ]
+  },
+  {
+   "slot": "Body Armour",
+   "steps": [
+    "Hardleather Coat is the base from Act 5: its implicit turns 17% of Evasion Rating into Deflection Rating. Slipstrike Vest (level 70) takes over in maps, because Runeforged it has 378 Runic Ward.",
+    "Look for about +52 Spirit for maps: it pays for Combat Frenzy and Charge Regulation. Without it, turn both off. The printed damage does not change, but you lose about 9% more damage while a Frenzy Charge is up.",
+    "Order: craft the item, Runeforge it at the Verisium Anvil, then fill the sockets.",
+    "Beastial Skin gives 100% increased Evasion Rating from body armour, so take increased Evasion Rating next to life."
+   ]
+  },
+  {
+   "slot": "Runeforging the armour",
+   "steps": [
+    "Finish The Runeseeker in Act 4 to use the Verisium Anvil in Kingsmarch. Verisium drops from Expedition Remnants.",
+    "Below level 55 Runic Ward is free or nearly so: forge what you wear. Above that the item gives up some Evasion.",
+    "Level 65 set, 905 Verisium: Hardleather Coat 280, Plumed Cap 280, Embroidered Boots 180, Engraved Bracers 165.",
+    "Level 78 set, 1,460: Slipstrike Vest 475, Desert Cap 375, Cavalry Boots 335, Grand Bracers 275.",
+    "Level 90, 1,220 more: Freebooter Cap 470, Drakeskin Boots 415, Polished Bracers 335. Keep the Slipstrike Vest."
+   ]
+  },
+  {
+   "slot": "Rings, boots and belt",
+   "steps": [
+    "Use essences for a missing resistance; Greater ones give 31-35%.",
+    "Keep fire, cold and lightning at 75% first, then collect chaos resistance on rings, boots and helmet in maps."
+   ]
+  }
+ ],
+ "endgame": {
+  "atlas": "Favour dense maps with room to stand back: arrows chain and Herald of Ice needs packs. Breach suits it. Avoid modifiers that add extra physical damage, that make monsters hard to freeze or cold resistant, and that lower your resistances. Tight indoor maps cost you Far Shot.",
+  "upgrades": [
+   "A Warmonger or Gemini Bow with better physical and cold damage. Gemini Bow (level 78) has +50% chance for an additional arrow built in.",
+   "A fifth modifier on the bow, 80% increased Elemental Damage with Attacks: the page figure rises from about 61,700 to about 67,600.",
+   "+1 to Level of all Projectile Skills on the quiver, and +3 on the amulet.",
+   "Higher life on every piece; the listed rolls are middling.",
+   "Passive points after 90: Coming Calamity (40% increased Cold Damage while affected by Herald of Ice), then more deflection.",
+   "Jewels with attack speed, cold damage or evasion, if you path to a socket."
+  ],
+  "pinnacle": "Expect a steady fight, not a burst. The printed 61,670 assumes 7 metres. Attrition is not in it: with 30 seconds in the boss's presence the same setup shows about 71,000, and at its cap about 89,000. After about 39 seconds it also culls. Dodge every telegraphed physical slam: Runic Ward saves you from one, and needs 20 seconds to refill. The mark returns by itself every time the boss is unmarked and within 10 metres."
+ }
+}

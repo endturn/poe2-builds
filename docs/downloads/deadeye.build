@@ -1,0 +1,1897 @@
+{
+ "name": "Frostmark Archer",
+ "author": "Low-button builds",
+ "description": "Hold the free bow attack. Marks land on their own, a Mirage shoots beside you, and frozen packs shatter into each other.",
+ "ascendancy": "Ranger1",
+ "passives": [
+  {
+   "id": "evasion11",
+   "weapon_set": 0,
+   "level_interval": [
+    2,
+    100
+   ]
+  },
+  {
+   "id": "dexterity25",
+   "weapon_set": 0,
+   "level_interval": [
+    3,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity24_",
+   "weapon_set": 0,
+   "level_interval": [
+    4,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity23_",
+   "weapon_set": 0,
+   "level_interval": [
+    5,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity31",
+   "weapon_set": 0,
+   "level_interval": [
+    6,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "ranged1",
+   "weapon_set": 0,
+   "level_interval": [
+    7,
+    100
+   ]
+  },
+  {
+   "id": "ranged2",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ]
+  },
+  {
+   "id": "ranged4",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ]
+  },
+  {
+   "id": "ranged31",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ]
+  },
+  {
+   "id": "ranged3",
+   "weapon_set": 0,
+   "level_interval": [
+    9,
+    100
+   ]
+  },
+  {
+   "id": "ranged32",
+   "weapon_set": 0,
+   "level_interval": [
+    10,
+    100
+   ]
+  },
+  {
+   "id": "ranger_huntress_notable1",
+   "weapon_set": 0,
+   "level_interval": [
+    11,
+    100
+   ]
+  },
+  {
+   "id": "accuracy8",
+   "weapon_set": 0,
+   "level_interval": [
+    12,
+    100
+   ]
+  },
+  {
+   "id": "accuracy18",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "accuracy9",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "ranger_huntress_notable2",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "projectiles16",
+   "weapon_set": 0,
+   "level_interval": [
+    14,
+    100
+   ]
+  },
+  {
+   "id": "projectiles23",
+   "weapon_set": 0,
+   "level_interval": [
+    15,
+    100
+   ]
+  },
+  {
+   "id": "dexterity22",
+   "weapon_set": 0,
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity21",
+   "weapon_set": 0,
+   "level_interval": [
+    17,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity20",
+   "weapon_set": 0,
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes29",
+   "weapon_set": 0,
+   "level_interval": [
+    19,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack35",
+   "weapon_set": 0,
+   "level_interval": [
+    20,
+    100
+   ]
+  },
+  {
+   "id": "attack36",
+   "weapon_set": 0,
+   "level_interval": [
+    21,
+    100
+   ]
+  },
+  {
+   "id": "elemental54",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "elemental55",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "elemental56",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "dexterity19",
+   "weapon_set": 0,
+   "level_interval": [
+    23,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity36",
+   "weapon_set": 0,
+   "level_interval": [
+    24,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity38",
+   "weapon_set": 0,
+   "level_interval": [
+    25,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity39",
+   "weapon_set": 0,
+   "level_interval": [
+    26,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity40",
+   "weapon_set": 0,
+   "level_interval": [
+    27,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "elemental27",
+   "weapon_set": 0,
+   "level_interval": [
+    28,
+    100
+   ]
+  },
+  {
+   "id": "cold_penetration6",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "cold_penetration1",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "cold_penetration7",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "cold_penetration24",
+   "weapon_set": 0,
+   "level_interval": [
+    30,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed57",
+   "weapon_set": 0,
+   "level_interval": [
+    31,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyRanger1Small7",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyRanger1Notable7",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed59",
+   "weapon_set": 0,
+   "level_interval": [
+    32,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed60_",
+   "weapon_set": 0,
+   "level_interval": [
+    33,
+    100
+   ]
+  },
+  {
+   "id": "dexterity42",
+   "weapon_set": 0,
+   "level_interval": [
+    34,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity41",
+   "weapon_set": 0,
+   "level_interval": [
+    35,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes26",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attack18",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "mana_leech2",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "accuracy30",
+   "weapon_set": 0,
+   "level_interval": [
+    37,
+    100
+   ]
+  },
+  {
+   "id": "accuracy37",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "accuracy38",
+   "weapon_set": 0,
+   "level_interval": [
+    39,
+    100
+   ]
+  },
+  {
+   "id": "accuracy39",
+   "weapon_set": 0,
+   "level_interval": [
+    40,
+    100
+   ]
+  },
+  {
+   "id": "accuracy40",
+   "weapon_set": 0,
+   "level_interval": [
+    41,
+    100
+   ]
+  },
+  {
+   "id": "quivers2",
+   "weapon_set": 0,
+   "level_interval": [
+    42,
+    100
+   ]
+  },
+  {
+   "id": "quivers3",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "quivers4",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "evasion4",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "evasion39",
+   "weapon_set": 0,
+   "level_interval": [
+    44,
+    100
+   ]
+  },
+  {
+   "id": "dexterity59",
+   "weapon_set": 0,
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancyRanger1Small8",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyRanger1Notable4",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "quivers7",
+   "weapon_set": 0,
+   "level_interval": [
+    46,
+    100
+   ]
+  },
+  {
+   "id": "quivers8",
+   "weapon_set": 0,
+   "level_interval": [
+    47,
+    100
+   ]
+  },
+  {
+   "id": "quivers9",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed19",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed21_",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed18",
+   "weapon_set": 0,
+   "level_interval": [
+    49,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed34",
+   "weapon_set": 0,
+   "level_interval": [
+    50,
+    100
+   ]
+  },
+  {
+   "id": "dexterity106",
+   "weapon_set": 0,
+   "level_interval": [
+    51,
+    100
+   ]
+  },
+  {
+   "id": "dexterity102",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "dexterity110",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "evasion26",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "evasion33",
+   "weapon_set": 0,
+   "level_interval": [
+    53,
+    100
+   ]
+  },
+  {
+   "id": "dexterity11",
+   "weapon_set": 0,
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack13_",
+   "weapon_set": 0,
+   "level_interval": [
+    55,
+    100
+   ]
+  },
+  {
+   "id": "attack14",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "attack16",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "evasion16",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "evasion32",
+   "weapon_set": 0,
+   "level_interval": [
+    57,
+    100
+   ]
+  },
+  {
+   "id": "dexterity34",
+   "weapon_set": 0,
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes36",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity12_",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity54",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity55",
+   "weapon_set": 0,
+   "level_interval": [
+    60,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "elemental_attacks6",
+   "weapon_set": 0,
+   "level_interval": [
+    61,
+    100
+   ]
+  },
+  {
+   "id": "elemental_attacks8",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "evasion17_",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "evasion31",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "projectiles24",
+   "weapon_set": 0,
+   "level_interval": [
+    63,
+    100
+   ]
+  },
+  {
+   "id": "projectiles25",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "projectiles30",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "dexterity82_",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity81",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancyRanger1Small2",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyRanger1Notable2_Choice",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "attributes9",
+   "weapon_set": 0,
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "marks16",
+   "weapon_set": 0,
+   "level_interval": [
+    67,
+    100
+   ]
+  },
+  {
+   "id": "marks5_",
+   "weapon_set": 0,
+   "level_interval": [
+    68,
+    100
+   ]
+  },
+  {
+   "id": "marks9",
+   "weapon_set": 0,
+   "level_interval": [
+    69,
+    100
+   ]
+  },
+  {
+   "id": "dexterity108",
+   "weapon_set": 0,
+   "level_interval": [
+    70,
+    100
+   ]
+  },
+  {
+   "id": "marks28",
+   "weapon_set": 0,
+   "level_interval": [
+    71,
+    100
+   ]
+  },
+  {
+   "id": "marks27",
+   "weapon_set": 0,
+   "level_interval": [
+    72,
+    100
+   ]
+  },
+  {
+   "id": "marks15",
+   "weapon_set": 0,
+   "level_interval": [
+    73,
+    100
+   ]
+  },
+  {
+   "id": "marks12",
+   "weapon_set": 0,
+   "level_interval": [
+    74,
+    100
+   ]
+  },
+  {
+   "id": "attack6",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "attack2",
+   "weapon_set": 0,
+   "level_interval": [
+    76,
+    100
+   ]
+  },
+  {
+   "id": "attack5",
+   "weapon_set": 0,
+   "level_interval": [
+    77,
+    100
+   ]
+  },
+  {
+   "id": "deflect39",
+   "weapon_set": 0,
+   "level_interval": [
+    78,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyRanger1Small1__",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyRanger1Notable1",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "deflect38",
+   "weapon_set": 0,
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "id": "deflect41",
+   "weapon_set": 0,
+   "level_interval": [
+    80,
+    100
+   ]
+  },
+  {
+   "id": "azmerianimals38",
+   "weapon_set": 0,
+   "level_interval": [
+    81,
+    100
+   ]
+  },
+  {
+   "id": "azmerianimals39",
+   "weapon_set": 0,
+   "level_interval": [
+    82,
+    100
+   ]
+  },
+  {
+   "id": "azmerianimals42",
+   "weapon_set": 0,
+   "level_interval": [
+    83,
+    100
+   ]
+  },
+  {
+   "id": "movement_speed5",
+   "weapon_set": 0,
+   "level_interval": [
+    84,
+    100
+   ]
+  },
+  {
+   "id": "movement_speed4",
+   "weapon_set": 0,
+   "level_interval": [
+    85,
+    100
+   ]
+  },
+  {
+   "id": "movement_speed9",
+   "weapon_set": 0,
+   "level_interval": [
+    86,
+    100
+   ]
+  },
+  {
+   "id": "dexterity52",
+   "weapon_set": 0,
+   "level_interval": [
+    87,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "bow5",
+   "weapon_set": 0,
+   "level_interval": [
+    88,
+    100
+   ]
+  },
+  {
+   "id": "bow8",
+   "weapon_set": 0,
+   "level_interval": [
+    89,
+    100
+   ]
+  },
+  {
+   "id": "bow13",
+   "weapon_set": 0,
+   "level_interval": [
+    90,
+    100
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemHeraldOfIce",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Level 20. Automatic. Fifth socket at level 80: Elemental Penetration, 30% of enemy resistances.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemColdInfusion",
+     "level_interval": [
+      16,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "level_interval": [
+      16,
+      31
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemGlaciation",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrecision",
+     "level_interval": [
+      54,
+      65
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+     "level_interval": [
+      66,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
+     "level_interval": [
+      79,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Level 20. Automatic. Turn it on with the 30 Spirit from Gemrot Skull. 10% more Evasion per stage, up to 3 stages; a hit removes them and Gale Force strikes the attackers. Cold Attunement and Freeze help it freeze them, Magnified Area II widens it. Ice Bite II: when Gale Force freezes something, you gain 30% of your damage as extra Cold for 6 seconds. Fifth socket at level 80: Elemental Penetration. The printed Evasion leaves the stages out.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemColdInfusion",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemGlaciation",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemIceBiteTwo",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
+     "level_interval": [
+      79,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemAttrition",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Level 4. Automatic, with the Spirit from Gemcrust Skull. More damage to rares and bosses the longer you fight them, up to 43%, then culling. Keep it at gem level 4: higher levels need Strength you do not have. Its sockets stay empty: the supports that fit reserve more Spirit, and there is none left."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemCombatFrenzy",
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "Level 20. Automatic. Needs Spirit on the body armour. Freezing an enemy gives a Frenzy Charge, at most one every 6 to 7 seconds. Charge Profusion II sometimes adds a second charge. Other supports that fit reserve more Spirit or need spells.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemProfusionTwo",
+     "level_interval": [
+      66,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemChargeInfusion",
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "Level 20. Automatic. 18% or more increased Skill Speed while you have a Frenzy Charge; it uses one every 10 seconds. Combat Frenzy keeps it fed in maps, seldom on bosses. Its sockets stay empty: the supports that fit reserve more Spirit."
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<blue>{<b>{Shortbow}}\n<grey>{Adds 4 to 7 Cold Damage}\n<grey>{6% increased Attack Speed}\n\nAny bow with added damage beats an older one. Shortbow is level 5. A level 11 bow base exists with a chance to Chain built in; use it if you see one.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<blue>{<b>{Broadhead Quiver}}\n<grey>{Adds 1 to 3 Physical Damage to Attacks}\n<grey>{Adds 3 to 6 Cold damage to Attacks}\n<grey>{+8 to Dexterity}\n\nBroadhead Quiver. Any added damage is good; Dexterity helps with bow requirements.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<blue>{<b>{Pathfinder Coat}}\n<grey>{+25 to maximum Life}\n<grey>{+8% to Fire Resistance}\n\nLife. Check vendors.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<blue>{<b>{Felt Cap}}\n<grey>{+22 to maximum Life}\n<grey>{+8% to Lightning Resistance}\n\nLife and a resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<blue>{<b>{Firm Bracers}}\n<grey>{+15 to maximum Life}\n<grey>{5% increased Attack Speed}\n\nLife or attack speed.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<blue>{<b>{Laced Boots}}\n<grey>{10% increased Movement Speed}\n<grey>{+8% to Cold Resistance}\n\nMovement speed first (10% here), then life and cold resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{+18 to maximum Life}\n\nIron Ring for flat damage. Replace it when added cold damage drops.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<blue>{<b>{Sapphire Ring}}\n<grey>{+24% to Cold Resistance}\n<grey>{+16 to maximum Life}\n\nSapphire Ring from a vendor for cold resistance.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<blue>{<b>{Lapis Amulet}}\n<grey>{+12 to Intelligence}\n<grey>{+20 to maximum Life}\n\nLapis Amulet: its Intelligence pays for the blue supports.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{35% increased Life Recovery from Flasks}\n<grey>{+20 to maximum Life}\n\nAny belt with a charm slot and life.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Greater Life Flask}}\n\nYour one recovery button. Upgrade the base whenever a better one drops.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Greater Mana Flask}}\n\nHardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask.",
+   "slot_x": 1,
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Thawing Charm}}\n\nUsed automatically when you are frozen.",
+   "slot_x": 2,
+   "level_interval": [
+    1,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Dualstring Bow}}\n<grey>{Bow Attacks have +50% Surpassing chance to fire an additional Projectile}\n<grey>{60% increased Physical Damage}\n<grey>{Adds 7 to 13 Cold Damage}\n<grey>{9% increased Attack Speed}\n\nDualstring Bow (level 28): its implicit is +50% chance to fire an additional Projectile. Before that, take the highest base you can. Rare with physical and cold damage; an Essence of Abrasion works from any magic bow.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Two-Point Quiver}}\n<grey>{25% increased Accuracy Rating}\n<grey>{Adds 5 to 10 Cold damage to Attacks}\n<grey>{22% increased Damage with Bow Skills}\n<grey>{8% increased Attack Speed}\n\nTwo-Point Quiver: accuracy implicit, which you need now. Cold damage, bow damage, attack speed.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Studded Vest}}\n<grey>{+48 to maximum Life}\n<grey>{+17% to Fire Resistance}\n<grey>{+17% to Cold Resistance}\n\nLife and two resistances. A Lesser Glacial Rune helps cap cold.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Swathed Cap}}\n<grey>{+45 to maximum Life}\n<grey>{+17% to Lightning Resistance}\n<grey>{+13% to Fire Resistance}\n\nLife and a resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Sectioned Bracers}}\n<grey>{+42 to maximum Life}\n<grey>{Adds 5 to 10 Cold damage to Attacks}\n<grey>{+17% to Lightning Resistance}\n\nLife, added cold damage, then attack speed or the resistance you lack.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Studded Boots}}\n<grey>{15% increased Movement Speed}\n<grey>{+42 to maximum Life}\n<grey>{+17% to Cold Resistance}\n\nMovement speed first (15% here), then life and cold resistance.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+24% to Lightning Resistance}\n<grey>{+42 to maximum Life}\n<grey>{Adds 5 to 10 Cold damage to Attacks}\n<grey>{+17% to Fire Resistance}\n\nTopaz Ring for lightning resistance. Life and added cold damage; use the last suffix for the resistance you lack.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+24% to Fire Resistance}\n<grey>{+42 to maximum Life}\n<grey>{Adds 5 to 10 Cold damage to Attacks}\n<grey>{+17% to Cold Resistance}\n\nRuby Ring for fire resistance. Life and added cold damage; use the last suffix for the resistance you lack.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+12 to Intelligence}\n<grey>{+42 to maximum Life}\n<grey>{+1 to Level of all Projectile Skills}\n<grey>{+6% to all Elemental Resistances}\n\nLapis Amulet: its Intelligence pays for the blue supports. +1 to Level of all Projectile Skills if you find it.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Wide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{25% increased Flask Charges gained}\n<grey>{+45 to maximum Life}\n<grey>{+13% to Fire Resistance}\n<grey>{+13% to Lightning Resistance}\n\nLife and resistances; the base adds a charm slot.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Giant Life Flask}}\n\nYour one recovery button. Upgrade the base whenever a better one drops.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Giant Mana Flask}}\n\nHardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask.",
+   "slot_x": 1,
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Stone Charm}}\n\nUsed automatically when you are stunned.",
+   "slot_x": 3,
+   "level_interval": [
+    16,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Zealot Bow}}\n<grey>{85% increased Physical Damage}\n<grey>{Adds 12 to 20 Cold Damage}\n<grey>{12% increased Attack Speed}\n\nZealot Bow (level 39, 70 Dexterity). Physical damage, added cold damage, attack speed. Two Iron Runes.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Two-Point Quiver}}\n<grey>{25% increased Accuracy Rating}\n<grey>{Adds 7 to 13 Cold damage to Attacks}\n<grey>{28% increased Damage with Bow Skills}\n<grey>{12% increased Attack Speed}\n\nTwo-Point Quiver again. Hit chance is still 77% against bosses.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Serpentscale Coat}}\n<grey>{+85 to maximum Life}\n<grey>{+23% to Fire Resistance}\n<grey>{+23% to Cold Resistance}\n\nLife and two resistances. Runes: Glacial and Storm.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Viper Cap}}\n<grey>{+85 to maximum Life}\n<grey>{48% increased Evasion Rating}\n<grey>{+23% to Lightning Resistance}\n\nLife and a resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Spined Bracers}}\n<grey>{+82 to maximum Life}\n<grey>{Adds 7 to 13 Cold damage to Attacks}\n<grey>{12% increased Attack Speed}\n\nLife, added cold damage, then attack speed or the resistance you lack.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Lizardscale Boots}}\n<grey>{20% increased Movement Speed}\n<grey>{+82 to maximum Life}\n<grey>{+23% to Cold Resistance}\n\nMovement speed first (20% here), then life and cold resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+82 to maximum Life}\n<grey>{Adds 7 to 13 Cold damage to Attacks}\n<grey>{+23% to Fire Resistance}\n\nTopaz Ring for lightning resistance. Life and added cold damage; use the last suffix for the resistance you lack.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+82 to maximum Life}\n<grey>{Adds 7 to 13 Cold damage to Attacks}\n<grey>{+18% to Lightning Resistance}\n\nRuby Ring for fire resistance. Life and added cold damage; use the last suffix for the resistance you lack.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+85 to maximum Life}\n<grey>{+1 to Level of all Projectile Skills}\n<grey>{+10% to all Elemental Resistances}\n\nPearlescent Amulet: resistance to all elements. +1 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+85 to maximum Life}\n<grey>{+23% to Cold Resistance}\n<grey>{+18% to Lightning Resistance}\n\nLife and resistances; two charm slots.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Gargantuan Life Flask}}\n\nYour one recovery button. Upgrade the base whenever a better one drops.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Gargantuan Mana Flask}}\n\nHardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask.",
+   "slot_x": 1,
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Rider Bow}}\n<grey>{105% increased Physical Damage}\n<grey>{Adds 18 to 29 Cold Damage}\n<grey>{12% increased Attack Speed}\n\nRider Bow (level 51). An Essence of Ice guarantees the cold damage listed here.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Primed Quiver}}\n<grey>{8% increased Attack Speed}\n<grey>{Adds 9 to 16 Cold damage to Attacks}\n<grey>{33% increased Damage with Bow Skills}\n<grey>{Bow Attacks have +32% Surpassing chance to fire an additional Projectile}\n\nPrimed Quiver for the attack speed implicit. Cold damage and bow damage as prefixes, then extra arrow chance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Smuggler Coat}}\n<grey>{+108 to maximum Life}\n<grey>{+28% to Fire Resistance}\n<grey>{+28% to Cold Resistance}\n\nThe highest Evasion base you can wear: Beastial Skin gives 100% increased Evasion from it. Life and resistances.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Leatherbound Hood}}\n<grey>{+105 to maximum Life}\n<grey>{60% increased Evasion Rating}\n<grey>{+28% to Lightning Resistance}\n\nLife and a resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Fine Bracers}}\n<grey>{+103 to maximum Life}\n<grey>{Adds 9 to 16 Cold damage to Attacks}\n<grey>{12% increased Attack Speed}\n\nLife, added cold damage, then attack speed or the resistance you lack.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Flared Boots}}\n<grey>{25% increased Movement Speed}\n<grey>{+103 to maximum Life}\n<grey>{+28% to Cold Resistance}\n\nMovement speed first (25% here), then life and cold resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+103 to maximum Life}\n<grey>{Adds 9 to 16 Cold damage to Attacks}\n<grey>{+28% to Fire Resistance}\n\nTopaz Ring for lightning resistance. Life and added cold damage; use the last suffix for the resistance you lack.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+103 to maximum Life}\n<grey>{Adds 9 to 16 Cold damage to Attacks}\n<grey>{+12% to Chaos Resistance}\n\nRuby Ring for fire resistance. Life and added cold damage; use the last suffix for the resistance you lack.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+105 to maximum Life}\n<grey>{+2 to Level of all Projectile Skills}\n<grey>{+10% to all Elemental Resistances}\n\nPearlescent Amulet: resistance to all elements. +2 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{25% increased Stun Threshold}\n<grey>{+108 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+28% to Lightning Resistance}\n\nLife and resistances; two charm slots.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Transcendent Life Flask}}\n\nYour one recovery button. Upgrade the base whenever a better one drops.",
+   "level_interval": [
+    46,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Transcendent Mana Flask}}\n\nHardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask.",
+   "slot_x": 1,
+   "level_interval": [
+    46,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Rider Bow}}\n<grey>{115% increased Physical Damage}\n<grey>{Adds 25 to 38 Cold Damage}\n<grey>{Bow Attacks have +85% Surpassing chance to fire an additional Projectile}\n\nSame base. Look for the suffix that fires extra arrows: 75-100% from item level 55. It replaces attack speed.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Primed Quiver}}\n<grey>{8% increased Attack Speed}\n<grey>{Adds 12 to 19 Cold damage to Attacks}\n<grey>{33% increased Damage with Bow Skills}\n<grey>{Bow Attacks have +32% Surpassing chance to fire an additional Projectile}\n\nPrimed Quiver for the attack speed implicit. Cold damage and bow damage as prefixes, then extra arrow chance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Hardleather Coat}}\n<grey>{Gain Deflection Rating equal to 17% of Evasion Rating}\n<grey>{+125 to maximum Life}\n<grey>{+30% to Fire Resistance}\n<grey>{+28% to Cold Resistance}\n\nHardleather Coat: part of its Evasion becomes Deflection. Life and resistances.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Covert Hood}}\n<grey>{+122 to maximum Life}\n<grey>{+30% to Fire Resistance}\n<grey>{+30% to Lightning Resistance}\n\nLife and a resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Runeforged Hardened Bracers}}\n<grey>{+122 to maximum Life}\n<grey>{Adds 12 to 19 Cold damage to Attacks}\n<grey>{12% increased Attack Speed}\n\nHardened Bracers, Runeforged for 130 Verisium with no loss of Evasion. Life, added cold damage, attack speed.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Runeforged Leatherplate Boots}}\n<grey>{25% increased Movement Speed}\n<grey>{+122 to maximum Life}\n<grey>{+30% to Cold Resistance}\n\nLeatherplate Boots, Runeforged for 150 Verisium with no loss of Evasion. Movement speed first (25% here), then life and cold resistance.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+122 to maximum Life}\n<grey>{Adds 12 to 19 Cold damage to Attacks}\n<grey>{+30% to Fire Resistance}\n\nTopaz Ring for lightning resistance. Life and added cold damage; use the last suffix for the resistance you lack.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+122 to maximum Life}\n<grey>{Adds 12 to 19 Cold damage to Attacks}\n<grey>{+12% to Chaos Resistance}\n\nRuby Ring for fire resistance. Life and added cold damage; use the last suffix for the resistance you lack.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+125 to maximum Life}\n<grey>{+2 to Level of all Projectile Skills}\n<grey>{+13% to all Elemental Resistances}\n\nPearlescent Amulet: resistance to all elements. +2 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{25% increased Stun Threshold}\n<grey>{+128 to maximum Life}\n<grey>{+30% to Cold Resistance}\n<grey>{+28% to Lightning Resistance}\n\nLife and resistances; two charm slots.",
+   "level_interval": [
+    54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Staunching Charm}}\n\nUsed automatically when you start bleeding.",
+   "slot_x": 4,
+   "level_interval": [
+    54,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Militant Bow}}\n<grey>{125% increased Physical Damage}\n<grey>{Adds 34 to 52 Cold Damage}\n<grey>{Bow Attacks have +85% Surpassing chance to fire an additional Projectile}\n\nMilitant Bow (level 62). A Greater Essence of Ice gives 31-38 to 47-59 Cold Damage. Keep the extra arrow suffix.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Primed Quiver}}\n<grey>{8% increased Attack Speed}\n<grey>{Adds 14 to 23 Cold damage to Attacks}\n<grey>{37% increased Damage with Bow Skills}\n<grey>{Bow Attacks have +32% Surpassing chance to fire an additional Projectile}\n\nPrimed Quiver for the attack speed implicit. Cold damage and bow damage as prefixes, then extra arrow chance.",
+   "level_interval": [
+    61,
+    78
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Runeforged Hardleather Coat}}\n<grey>{Gain Deflection Rating equal to 17% of Evasion Rating}\n<grey>{+145 to maximum Life}\n<grey>{85% increased Evasion Rating}\n<grey>{+33% to Fire Resistance}\n\nHardleather Coat with life, increased Evasion and fire resistance, Runeforged for 280 Verisium. Runes: Glacial and Storm. Next modifier to look for: Deflection. Start keeping any with Spirit.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Runeforged Plumed Cap}}\n<grey>{+142 to maximum Life}\n<grey>{85% increased Evasion Rating}\n<grey>{+33% to Lightning Resistance}\n\nPlumed Cap (level 61), Runeforged for 280 Verisium. Life, increased Evasion, lightning resistance. A Desert Rune finishes the fire cap. Next modifier to look for: chaos resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Runeforged Engraved Bracers}}\n<grey>{+125 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{+31% to Cold Resistance}\n\nEngraved Bracers (level 61), Runeforged for 165 Verisium. Life, fire and cold resistance: they hold the 75% cap here. Next modifier to look for: added cold damage.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Runeforged Embroidered Boots}}\n<grey>{25% increased Movement Speed}\n<grey>{+125 to maximum Life}\n<grey>{+31% to Cold Resistance}\n\nEmbroidered Boots (level 61), Runeforged for 180 Verisium. Movement speed first (25% here), then life and cold resistance. Next modifier to look for: chaos resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+26% to Lightning Resistance}\n<grey>{+110 to maximum Life}\n<grey>{Adds 14 to 23 Cold damage to Attacks}\n<grey>{+33% to Cold Resistance}\n\nTopaz Ring for lightning resistance. Life, added cold damage and cold resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+26% to Fire Resistance}\n<grey>{+110 to maximum Life}\n<grey>{Adds 14 to 23 Cold damage to Attacks}\n<grey>{+17% to Chaos Resistance}\n\nRuby Ring for fire resistance. Life, added cold damage and chaos resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+130 to maximum Life}\n<grey>{+2 to Level of all Projectile Skills}\n<grey>{+13% to all Elemental Resistances}\n\nPearlescent Amulet: resistance to all elements. +2 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+142 to maximum Life}\n<grey>{+31% to Lightning Resistance}\n<grey>{+17% to Chaos Resistance}\n\nLife and resistances; two charm slots.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nYour one recovery button. Upgrade the base whenever a better one drops.",
+   "level_interval": [
+    61,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nHardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask.",
+   "slot_x": 1,
+   "level_interval": [
+    61,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Cavalry Bow}}\n<grey>{130% increased Physical Damage}\n<grey>{Adds 46 to 70 Cold Damage}\n<grey>{12% increased Attack Speed}\n<grey>{Bow Attacks have +130% Surpassing chance to fire an additional Projectile}\n\nCavalry Bow (level 72). Physical damage, cold damage, attack speed, extra arrows. Extra arrow chance of 125-150% rolls from item level 66. Greater Iron Runes.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Runeforged Slipstrike Vest}}\n<grey>{+165 to maximum Life}\n<grey>{85% increased Evasion Rating}\n<grey>{+52 to Spirit}\n<grey>{Gain Deflection Rating equal to 19% of Evasion Rating}\n\nSlipstrike Vest (level 70), Runeforged for 475 Verisium: 378 Runic Ward. Life, increased Evasion, Deflection, and about +52 Spirit. Without the Spirit, leave Combat Frenzy and Charge Regulation off. Greater Body Runes (75 life each) go here and in helmet, gloves and boots.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Runeforged Desert Cap}}\n<grey>{+145 to maximum Life}\n<grey>{85% increased Evasion Rating}\n<grey>{+33% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nDesert Cap (level 70), Runeforged for 375 Verisium. Life, increased Evasion, fire and chaos resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Runeforged Grand Bracers}}\n<grey>{+125 to maximum Life}\n<grey>{Adds 14 to 23 Cold damage to Attacks}\n<grey>{12% increased Attack Speed}\n<grey>{Gain Deflection Rating equal to 19% of Evasion Rating}\n\nGrand Bracers (level 70), Runeforged for 275 Verisium. Life, added cold damage, attack speed, Deflection.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Runeforged Cavalry Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+125 to maximum Life}\n<grey>{+35% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nCavalry Boots (level 70), Runeforged for 335 Verisium. Movement speed first (30% here), then life and cold resistance, then chaos resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+26% to Lightning Resistance}\n<grey>{+110 to maximum Life}\n<grey>{Adds 14 to 23 Cold damage to Attacks}\n<grey>{+33% to Lightning Resistance}\n<grey>{+17% to Chaos Resistance}\n\nTopaz Ring for lightning resistance. Life, added cold damage, a resistance, chaos resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+110 to maximum Life}\n<grey>{Adds 14 to 23 Cold damage to Attacks}\n<grey>{+33% to Fire Resistance}\n<grey>{+17% to Chaos Resistance}\n\nPrismatic Ring: resistance to all elements. Life, added cold damage, a resistance, chaos resistance.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+130 to maximum Life}\n<grey>{6% increased maximum Life}\n<grey>{+2 to Level of all Projectile Skills}\n<grey>{+13% to all Elemental Resistances}\n\nPearlescent Amulet: resistance to all elements. +2 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life, flat and increased.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+145 to maximum Life}\n<grey>{+33% to Lightning Resistance}\n<grey>{+37% to Cold Resistance}\n<grey>{+31% to Fire Resistance}\n\nLife and resistances; three charm slots.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Grounding Charm}}\n\nUsed automatically when you are shocked.",
+   "slot_x": 5,
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Warmonger Bow}}\n<grey>{135% increased Physical Damage}\n<grey>{Adds 60 to 90 Cold Damage}\n<grey>{15% increased Attack Speed}\n<grey>{Bow Attacks have +130% Surpassing chance to fire an additional Projectile}\n\nWarmonger Bow (level 77). Aim in this order: physical damage, cold damage, extra arrows, attack speed. Elemental Damage with Attacks as a fifth is a later upgrade.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Primed Quiver}}\n<grey>{8% increased Attack Speed}\n<grey>{Adds 18 to 28 Cold damage to Attacks}\n<grey>{38% increased Damage with Bow Skills}\n<grey>{12% increased Attack Speed}\n<grey>{Bow Attacks have +32% Surpassing chance to fire an additional Projectile}\n\nPrimed Quiver for the attack speed implicit. Cold damage and bow damage as prefixes, then extra arrow chance and attack speed.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Runeforged Slipstrike Vest}}\n<grey>{+190 to maximum Life}\n<grey>{94% increased Evasion Rating}\n<grey>{+55 to Spirit}\n<grey>{Gain Deflection Rating equal to 19% of Evasion Rating}\n<grey>{+33% to Fire Resistance}\n\nThe same Runeforged Slipstrike Vest with better rolls and a resistance. If it has no Spirit, turn off Combat Frenzy and Charge Regulation. Runes: Greater Glacial and Greater Body.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Runeforged Freebooter Cap}}\n<grey>{41% increased Evasion Rating}\n<grey>{+45 to maximum Life}\n<grey>{+150 to maximum Life}\n<grey>{Gain Deflection Rating equal to 19% of Evasion Rating}\n<grey>{+31% to Fire Resistance}\n<grey>{+17% to Chaos Resistance}\n\nFreebooter Cap (level 80), Runeforged for 470 Verisium: 240 Runic Ward. Life, Deflection, fire and chaos resistance. Evasion with life in one modifier is the fifth.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Runeforged Polished Bracers}}\n<grey>{+130 to maximum Life}\n<grey>{Adds 18 to 28 Cold damage to Attacks}\n<grey>{12% increased Attack Speed}\n<grey>{Gain Deflection Rating equal to 19% of Evasion Rating}\n\nPolished Bracers (level 80), Runeforged for 335 Verisium. Life, added cold damage, attack speed, Deflection.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Runeforged Drakeskin Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+130 to maximum Life}\n<grey>{+37% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nDrakeskin Boots (level 80), Runeforged for 415 Verisium. Movement speed first (30% here), then life and cold resistance, then chaos resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+125 to maximum Life}\n<grey>{Adds 18 to 28 Cold damage to Attacks}\n<grey>{+37% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nPrismatic Ring: resistance to all elements. Life, added cold damage, a resistance, chaos resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+26% to Lightning Resistance}\n<grey>{+125 to maximum Life}\n<grey>{Adds 18 to 28 Cold damage to Attacks}\n<grey>{+33% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nTopaz Ring for lightning resistance. Life, added cold damage, a resistance, chaos resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+135 to maximum Life}\n<grey>{6% increased maximum Life}\n<grey>{+2 to Level of all Projectile Skills}\n<grey>{+15% to all Elemental Resistances}\n\nPearlescent Amulet: resistance to all elements. +2 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life, flat and increased.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+162 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{+33% to Cold Resistance}\n<grey>{+17% to Chaos Resistance}\n\nLife and resistances; three charm slots.",
+   "level_interval": [
+    79,
+    100
+   ]
+  }
+ ]
+}

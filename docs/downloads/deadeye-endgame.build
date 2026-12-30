@@ -1,0 +1,629 @@
+{
+ "name": "Frostmark Archer (endgame)",
+ "author": "Low-button builds",
+ "description": "Hold the free bow attack. Marks land on their own, a Mirage shoots beside you, and frozen packs shatter into each other.",
+ "ascendancy": "Ranger1",
+ "passives": [
+  {
+   "id": "evasion11",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity25",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity24_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity23_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity31",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "ranged1",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged2",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged4",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged31",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged3",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranged32",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranger_huntress_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "accuracy8",
+   "weapon_set": 0
+  },
+  {
+   "id": "accuracy18",
+   "weapon_set": 0
+  },
+  {
+   "id": "accuracy9",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranger_huntress_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectiles16",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectiles23",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity22",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity21",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity20",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes29",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack35",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack36",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental54",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental55",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental56",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity19",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity36",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity38",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity39",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity40",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "elemental27",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold_penetration6",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold_penetration1",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold_penetration7",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold_penetration24",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed57",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger1Small7",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger1Notable7",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed59",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed60_",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity42",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity41",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes26",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attack18",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_leech2",
+   "weapon_set": 0
+  },
+  {
+   "id": "accuracy30",
+   "weapon_set": 0
+  },
+  {
+   "id": "accuracy37",
+   "weapon_set": 0
+  },
+  {
+   "id": "accuracy38",
+   "weapon_set": 0
+  },
+  {
+   "id": "accuracy39",
+   "weapon_set": 0
+  },
+  {
+   "id": "accuracy40",
+   "weapon_set": 0
+  },
+  {
+   "id": "quivers2",
+   "weapon_set": 0
+  },
+  {
+   "id": "quivers3",
+   "weapon_set": 0
+  },
+  {
+   "id": "quivers4",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion4",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion39",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity59",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancyRanger1Small8",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger1Notable4",
+   "weapon_set": 0
+  },
+  {
+   "id": "quivers7",
+   "weapon_set": 0
+  },
+  {
+   "id": "quivers8",
+   "weapon_set": 0
+  },
+  {
+   "id": "quivers9",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed19",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed21_",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed18",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed34",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity106",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity102",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity110",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion26",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion33",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity11",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack13_",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack14",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack16",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion16",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion32",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity34",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes36",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity12_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity54",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity55",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "elemental_attacks6",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental_attacks8",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion17_",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion31",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectiles24",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectiles25",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectiles30",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity82_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity81",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancyRanger1Small2",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger1Notable2_Choice",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes9",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "marks16",
+   "weapon_set": 0
+  },
+  {
+   "id": "marks5_",
+   "weapon_set": 0
+  },
+  {
+   "id": "marks9",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity108",
+   "weapon_set": 0
+  },
+  {
+   "id": "marks28",
+   "weapon_set": 0
+  },
+  {
+   "id": "marks27",
+   "weapon_set": 0
+  },
+  {
+   "id": "marks15",
+   "weapon_set": 0
+  },
+  {
+   "id": "marks12",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack6",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack2",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack5",
+   "weapon_set": 0
+  },
+  {
+   "id": "deflect39",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger1Small1__",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger1Notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "deflect38",
+   "weapon_set": 0
+  },
+  {
+   "id": "deflect41",
+   "weapon_set": 0
+  },
+  {
+   "id": "azmerianimals38",
+   "weapon_set": 0
+  },
+  {
+   "id": "azmerianimals39",
+   "weapon_set": 0
+  },
+  {
+   "id": "azmerianimals42",
+   "weapon_set": 0
+  },
+  {
+   "id": "movement_speed5",
+   "weapon_set": 0
+  },
+  {
+   "id": "movement_speed4",
+   "weapon_set": 0
+  },
+  {
+   "id": "movement_speed9",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity52",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "bow5",
+   "weapon_set": 0
+  },
+  {
+   "id": "bow8",
+   "weapon_set": 0
+  },
+  {
+   "id": "bow13",
+   "weapon_set": 0
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemHeraldOfIce",
+   "additional_text": "Level 20. Automatic. Fifth socket at level 80: Elemental Penetration, 30% of enemy resistances.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemColdInfusion",
+    "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+    "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+    "Metadata/Items/Gems/SupportGemGlaciation",
+    "Metadata/Items/Gems/SupportGemElementalPenetration"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "additional_text": "Level 20. Automatic. Turn it on with the 30 Spirit from Gemrot Skull. 10% more Evasion per stage, up to 3 stages; a hit removes them and Gale Force strikes the attackers. Cold Attunement and Freeze help it freeze them, Magnified Area II widens it. Ice Bite II: when Gale Force freezes something, you gain 30% of your damage as extra Cold for 6 seconds. Fifth socket at level 80: Elemental Penetration. The printed Evasion leaves the stages out.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemColdInfusion",
+    "Metadata/Items/Gems/SupportGemGlaciation",
+    "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+    "Metadata/Items/Gems/SupportGemIceBiteTwo",
+    "Metadata/Items/Gems/SupportGemElementalPenetration"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemAttrition",
+   "additional_text": "Level 4. Automatic, with the Spirit from Gemcrust Skull. More damage to rares and bosses the longer you fight them, up to 43%, then culling. Keep it at gem level 4: higher levels need Strength you do not have. Its sockets stay empty: the supports that fit reserve more Spirit, and there is none left."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemCombatFrenzy",
+   "additional_text": "Level 20. Automatic. Needs Spirit on the body armour. Freezing an enemy gives a Frenzy Charge, at most one every 6 to 7 seconds. Charge Profusion II sometimes adds a second charge. Other supports that fit reserve more Spirit or need spells.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemProfusionTwo"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemChargeInfusion",
+   "additional_text": "Level 20. Automatic. 18% or more increased Skill Speed while you have a Frenzy Charge; it uses one every 10 seconds. Combat Frenzy keeps it fed in maps, seldom on bosses. Its sockets stay empty: the supports that fit reserve more Spirit."
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Warmonger Bow}}\n<grey>{135% increased Physical Damage}\n<grey>{Adds 60 to 90 Cold Damage}\n<grey>{15% increased Attack Speed}\n<grey>{Bow Attacks have +130% Surpassing chance to fire an additional Projectile}\n\nWarmonger Bow (level 77). Aim in this order: physical damage, cold damage, extra arrows, attack speed. Elemental Damage with Attacks as a fifth is a later upgrade."
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Primed Quiver}}\n<grey>{8% increased Attack Speed}\n<grey>{Adds 18 to 28 Cold damage to Attacks}\n<grey>{38% increased Damage with Bow Skills}\n<grey>{12% increased Attack Speed}\n<grey>{Bow Attacks have +32% Surpassing chance to fire an additional Projectile}\n\nPrimed Quiver for the attack speed implicit. Cold damage and bow damage as prefixes, then extra arrow chance and attack speed."
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Runeforged Slipstrike Vest}}\n<grey>{+190 to maximum Life}\n<grey>{94% increased Evasion Rating}\n<grey>{+55 to Spirit}\n<grey>{Gain Deflection Rating equal to 19% of Evasion Rating}\n<grey>{+33% to Fire Resistance}\n\nThe same Runeforged Slipstrike Vest with better rolls and a resistance. If it has no Spirit, turn off Combat Frenzy and Charge Regulation. Runes: Greater Glacial and Greater Body."
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Runeforged Freebooter Cap}}\n<grey>{41% increased Evasion Rating}\n<grey>{+45 to maximum Life}\n<grey>{+150 to maximum Life}\n<grey>{Gain Deflection Rating equal to 19% of Evasion Rating}\n<grey>{+31% to Fire Resistance}\n<grey>{+17% to Chaos Resistance}\n\nFreebooter Cap (level 80), Runeforged for 470 Verisium: 240 Runic Ward. Life, Deflection, fire and chaos resistance. Evasion with life in one modifier is the fifth."
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Runeforged Polished Bracers}}\n<grey>{+130 to maximum Life}\n<grey>{Adds 18 to 28 Cold damage to Attacks}\n<grey>{12% increased Attack Speed}\n<grey>{Gain Deflection Rating equal to 19% of Evasion Rating}\n\nPolished Bracers (level 80), Runeforged for 335 Verisium. Life, added cold damage, attack speed, Deflection."
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Runeforged Drakeskin Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+130 to maximum Life}\n<grey>{+37% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nDrakeskin Boots (level 80), Runeforged for 415 Verisium. Movement speed first (30% here), then life and cold resistance, then chaos resistance."
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+125 to maximum Life}\n<grey>{Adds 18 to 28 Cold damage to Attacks}\n<grey>{+37% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nPrismatic Ring: resistance to all elements. Life, added cold damage, a resistance, chaos resistance."
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+26% to Lightning Resistance}\n<grey>{+125 to maximum Life}\n<grey>{Adds 18 to 28 Cold damage to Attacks}\n<grey>{+33% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nTopaz Ring for lightning resistance. Life, added cold damage, a resistance, chaos resistance."
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+135 to maximum Life}\n<grey>{6% increased maximum Life}\n<grey>{+2 to Level of all Projectile Skills}\n<grey>{+15% to all Elemental Resistances}\n\nPearlescent Amulet: resistance to all elements. +2 to Level of all Projectile Skills raises Bow Shot and Ice Shot; then life, flat and increased."
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+162 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{+33% to Cold Resistance}\n<grey>{+17% to Chaos Resistance}\n\nLife and resistances; three charm slots."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nYour one recovery button. Upgrade the base whenever a better one drops."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nHardly used: Bow Shot is free. Keep it in case the Mirage draws on your mana, or carry a second life flask.",
+   "slot_x": 1
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Thawing Charm}}\n\nUsed automatically when you are frozen.",
+   "slot_x": 2
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Stone Charm}}\n\nUsed automatically when you are stunned.",
+   "slot_x": 3
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Staunching Charm}}\n\nUsed automatically when you start bleeding.",
+   "slot_x": 4
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Grounding Charm}}\n\nUsed automatically when you are shocked.",
+   "slot_x": 5
+  }
+ ]
+}
