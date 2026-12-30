@@ -1,0 +1,1379 @@
+{
+ "slug": "ritualist",
+ "name": "Stormblood Leaper",
+ "class": "Huntress",
+ "ascendancy": "Ritualist",
+ "default_attribute": "Dexterity",
+ "config": {},
+ "stages": [
+  {
+   "id": "act1",
+   "label": "Act 1",
+   "level": 15,
+   "quest": [
+    "Gembloom Skull",
+    "Head of the Winter Wolf",
+    "Candlemass' Essence"
+   ],
+   "passives": [
+    "#56651",
+    "#38143",
+    "#43746",
+    "#16460",
+    "#28992",
+    "#24825",
+    "#29479",
+    "#50469",
+    "#32701",
+    "#26598",
+    "#14658",
+    "#12253",
+    "#41017",
+    "#45012",
+    "#64462",
+    "#53150",
+    "#21746",
+    "#46782"
+   ],
+   "ascendancy": [],
+   "skills": [
+    {
+     "granted": "Spear Throw",
+     "level": 5,
+     "supports": [
+      "Bleed I",
+      "Swift Affliction I"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. It comes with the spear and costs nothing. Bleed I and Swift Affliction I make it bleed."
+    },
+    {
+     "gem": "Herald of Blood",
+     "level": 5,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. Stronger bleeding, and enemies that die bleeding explode."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: MAGIC\nHunting Spear\nItem Level: 14\nImplicits: 2\nGrants Skill: Spear Throw\n20% chance to Maim on Hit\n55% increased Physical Damage\n6% increased Attack Speed",
+     "advice": "Increased Physical Damage and attack speed. The spear is most of your damage."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: MAGIC\nPelage Targe\nItem Level: 12\nImplicits: 1\nGrants Skill: Parry\n+24 to maximum Life\n+8% to Cold Resistance",
+     "advice": "Life and cold resistance. Leave its own skill unused."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: MAGIC\nPathfinder Coat\nItem Level: 12\n+25 to maximum Life\n+8% to Fire Resistance",
+     "advice": "Life and fire resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: MAGIC\nFelt Cap\nItem Level: 11\n+24 to maximum Life\n+8% to Lightning Resistance",
+     "advice": "Life and lightning resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: MAGIC\nFirm Bracers\nItem Level: 12\nAdds 2 to 5 Physical Damage to Attacks\n6% increased Attack Speed",
+     "advice": "Added Physical Damage and attack speed."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: MAGIC\nLaced Boots\nItem Level: 12\n10% increased Movement Speed\n+8% to Fire Resistance",
+     "advice": "Movement speed and fire resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 2 to 5 Physical Damage to Attacks\n+8% to Lightning Resistance",
+     "advice": "Added Physical Damage and lightning resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 2 to 5 Physical Damage to Attacks\n+8% to Cold Resistance",
+     "advice": "Added Physical Damage and cold resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: MAGIC\nAmber Amulet\nItem Level: 9\nImplicits: 1\n+13 to Strength\n+22 to maximum Life\n+1 to Level of all Melee Skills",
+     "advice": "Life and Melee Skill levels."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 8\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+22 to maximum Life",
+     "advice": "Life."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGreater Life Flask",
+     "advice": "Your one recovery button."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGreater Mana Flask",
+     "advice": "Hardly used: the leap costs life, not mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Thawing Charm. It triggers by itself when you are frozen; you never press it."
+    }
+   ],
+   "goal": "Reach level 15 and take the bleeding supports.",
+   "passive_notes": "Primal Instinct for speed and Honed Blade for bosses. The rest is Dexterity on the way.",
+   "gear_priorities": [
+    "Increased Physical Damage on the spear.",
+    "Movement speed on boots.",
+    "Life."
+   ],
+   "notes": [
+    "Buttons: 1, maps and bosses.",
+    "Spear Throw: 34 damage per second from hits and 65 from bleeding against a pinnacle boss. A normal monster here has about 134 life; one throw deals 90 to it.",
+    "Cost: Spear Throw costs 0 mana.",
+    "Defence: 373 life, 21 Armour, 256 Evasion, 25% block, no Energy Shield, 0% chaos resistance, 569 effective hit pool. Largest physical hit survived: 375."
+   ]
+  },
+  {
+   "id": "act2",
+   "label": "Act 2",
+   "level": 31,
+   "quest": [
+    "Sisters of Garukhan",
+    {
+     "node": "Clan Relics",
+     "choice": "Kabala Clan Relic"
+    }
+   ],
+   "passives": [
+    "#53698",
+    "#20916",
+    "#54176",
+    "#55463",
+    "#27875",
+    "#35696",
+    "#2408",
+    "#56761",
+    "#8560",
+    "#31273",
+    "#17372",
+    "#6772",
+    "#60505",
+    "#28050",
+    "#21280",
+    "#30047",
+    "#18882",
+    {
+     "node": "#26786",
+     "attr": "Strength"
+    },
+    {
+     "node": "#42250",
+     "attr": "Strength"
+    },
+    {
+     "node": "#16484",
+     "attr": "Strength"
+    }
+   ],
+   "ascendancy": [
+    "Wildwood Persistence"
+   ],
+   "skills": [
+    {
+     "gem": "Thunderous Leap",
+     "level": 9,
+     "supports": [
+      "Bleed II",
+      "Lifetap",
+      "Lightning Attunement"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held, from level 31. Before that, keep Spear Throw. Lifetap makes it cost life."
+    },
+    {
+     "gem": "Herald of Blood",
+     "level": 8,
+     "supports": [
+      "Vitality I",
+      "Precision I"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Stronger bleeding, and enemies that die bleeding explode. Vitality I regenerates 1% of life per second and Precision I adds accuracy. They need the Spirit on the amulet."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nBleak Fang\nWar Spear\nItem Level: 29\nSockets: S\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n75% increased Physical Damage\nAdds 1 to 24 Lightning Damage\n+1 to Level of all Melee Skills",
+     "advice": "Increased Physical Damage, Lightning Damage and Melee Skill levels. The spear is most of your damage."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nRook Bastion\nCrescent Targe\nItem Level: 29\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Parry\n+48 to maximum Life\n+18% to Fire Resistance\n+18% to Cold Resistance",
+     "advice": "Life, fire resistance and cold resistance. Leave its own skill unused."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nRook Shelter\nStudded Vest\nItem Level: 29\nSockets: S\nRune: Body Rune\n+50 to maximum Life\n+18% to Fire Resistance\n+18% to Lightning Resistance",
+     "advice": "Life, fire resistance and lightning resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRook Veil\nSwathed Cap\nItem Level: 29\nSockets: S\nRune: Body Rune\n+48 to maximum Life\n+18% to Fire Resistance\n+18% to Cold Resistance",
+     "advice": "Life, fire resistance and cold resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nBleak Claw\nSectioned Bracers\nItem Level: 29\nSockets: S\nRune: Body Rune\n+48 to maximum Life\nAdds 1 to 19 Lightning damage to Attacks\n9% increased Attack Speed",
+     "advice": "Life, Lightning damage to Attacks and attack speed."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nBleak Track\nEmbossed Boots\nItem Level: 29\nSockets: S\nRune: Body Rune\n15% increased Movement Speed\n+48 to maximum Life\n+18% to Lightning Resistance",
+     "advice": "Movement speed, life and lightning resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nBleak Coil\nTopaz Ring\nItem Level: 29\nImplicits: 1\n+25% to Lightning Resistance\n+48 to maximum Life\nAdds 1 to 19 Lightning damage to Attacks\n+18% to Cold Resistance",
+     "advice": "Life, Lightning damage to Attacks and cold resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nBleak Turn\nRuby Ring\nItem Level: 29\nImplicits: 1\n+25% to Fire Resistance\n+48 to maximum Life\nAdds 1 to 19 Lightning damage to Attacks\n7.5 Life Regeneration per second",
+     "advice": "Life, Lightning damage to Attacks and life regeneration. The regeneration pays for part of the leap."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nBleak Beads\nAmber Amulet\nItem Level: 29\nImplicits: 1\n+13 to Strength\n+35 to Spirit\n+1 to Level of all Melee Skills\n+7% to all Elemental Resistances",
+     "advice": "Spirit, Melee Skill levels and all resistances. The Spirit pays for Vitality."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRook Clasp\nRawhide Belt\nItem Level: 29\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+48 to maximum Life\n+18% to Cold Resistance\n+18% to Lightning Resistance",
+     "advice": "Life, cold resistance and lightning resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGiant Life Flask",
+     "advice": "Your one recovery button."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGiant Mana Flask",
+     "advice": "Hardly used: the leap costs life, not mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Thawing Charm. It triggers by itself when you are frozen; you never press it."
+    }
+   ],
+   "goal": "Take Wildwood Persistence at the first trial (level 22) and switch to Thunderous Leap at level 31.",
+   "passive_notes": "Blinding Strike, General Electric and Reaching Strike. The leap is a melee lightning attack, so all three count.",
+   "gear_priorities": [
+    "War Spear with Lightning Damage.",
+    "Resistances to 75%.",
+    "Life on every piece."
+   ],
+   "notes": [
+    "Buttons: 1, maps and bosses.",
+    "First trial (level 22): Wildwood Persistence. Elemental damage now counts for bleeding. The way there adds 10% Life Recovery rate.",
+    "Thunderous Leap: 255 damage per second from hits and 361 from bleeding against a pinnacle boss. On a normal monster (about 637 life) one leap deals 632 and then about 120 per second.",
+    "Cost: 35 life per leap, about 24 per second held. You regenerate 21 at full life. Holding the key on a boss settles at about 90% of life, where Wildwood Persistence speeds recovery enough. Your 168 mana is not spent.",
+    "Defence: 1,164 life, 50 Armour, 503 Evasion, 25% block, no Energy Shield, 0% chaos resistance, 3,178 effective hit pool. Largest physical hit survived: 1,168.",
+    "5 Spirit is left over; nothing useful costs that little."
+   ]
+  },
+  {
+   "id": "act3",
+   "label": "Act 3",
+   "level": 45,
+   "quest": [
+    "Gemrot Skull",
+    "The Flame Core",
+    {
+     "node": "Venom Draught",
+     "choice": "Venom Draught of Stone"
+    }
+   ],
+   "passives": [
+    {
+     "node": "#18923",
+     "attr": "Strength"
+    },
+    "#39570",
+    "#56330",
+    "#33391",
+    "#49661",
+    "#29941",
+    "#28268",
+    "#61104",
+    "#36630",
+    {
+     "node": "#61976",
+     "attr": "Strength"
+    },
+    "#36298",
+    "#8510",
+    "#13030",
+    "#55",
+    {
+     "node": "#7526",
+     "attr": "Strength"
+    },
+    {
+     "node": "#43044",
+     "attr": "Strength"
+    },
+    "#21495",
+    "#31433"
+   ],
+   "ascendancy": [
+    "Corrupted Lifeforce"
+   ],
+   "skills": [
+    {
+     "gem": "Thunderous Leap",
+     "level": 11,
+     "supports": [
+      "Bleed III",
+      "Lifetap",
+      "Deep Cuts I"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. Bleed III: every hit bleeds. Deep Cuts I: 75% more bleeding for 25% less hit damage."
+    },
+    {
+     "gem": "Herald of Blood",
+     "level": 11,
+     "supports": [
+      "Vitality II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Vitality II regenerates 2% of life per second. It needs the Spirit on the amulet."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 11,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. Up to 30% more Evasion that the printed figures leave out."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nBleak Fang\nCrossblade Spear\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\nPrevent +5% of Damage from Deflected Hits\n97% increased Physical Damage\nAdds 2 to 44 Lightning Damage\n+2 to Level of all Melee Skills",
+     "advice": "Increased Physical Damage, Lightning Damage and Melee Skill levels. The spear is most of your damage."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nRook Bastion\nStratified Targe\nItem Level: 45\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Parry\n+90 to maximum Life\n+23% to Fire Resistance\n+13% to Chaos Resistance",
+     "advice": "Life, fire resistance and chaos resistance. Leave its own skill unused."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nRook Shelter\nCorsair Vest\nItem Level: 45\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+90 to maximum Life\n+23% to Fire Resistance\n+23% to Cold Resistance",
+     "advice": "Life, fire resistance and cold resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRook Veil\nCorsair Cap\nItem Level: 45\nSockets: S\nRune: Body Rune\n+90 to maximum Life\n50% increased Evasion Rating\n+23% to Lightning Resistance",
+     "advice": "Life, increased Evasion and lightning resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nBleak Claw\nFine Bracers\nItem Level: 45\nSockets: S\nRune: Body Rune\n+90 to maximum Life\nAdds 1 to 25 Lightning damage to Attacks\n12% increased Attack Speed",
+     "advice": "Life, Lightning damage to Attacks and attack speed."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nBleak Track\nFlared Boots\nItem Level: 45\nSockets: S\nRune: Body Rune\n20% increased Movement Speed\n+90 to maximum Life\n+23% to Cold Resistance",
+     "advice": "Movement speed, life and cold resistance."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nBleak Coil\nTopaz Ring\nItem Level: 45\nImplicits: 1\n+25% to Lightning Resistance\n+88 to maximum Life\nAdds 1 to 25 Lightning damage to Attacks\n+13% to Chaos Resistance",
+     "advice": "Life, Lightning damage to Attacks and chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nBleak Turn\nRuby Ring\nItem Level: 45\nImplicits: 1\n+25% to Fire Resistance\n+88 to maximum Life\nAdds 1 to 25 Lightning damage to Attacks\n11 Life Regeneration per second",
+     "advice": "Life, Lightning damage to Attacks and life regeneration. The regeneration pays for part of the leap."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nBleak Beads\nPearlescent Amulet\nItem Level: 45\nImplicits: 1\n+8% to all Elemental Resistances\n+40 to Spirit\n+2 to Level of all Melee Skills\n+10% to all Elemental Resistances",
+     "advice": "Spirit, Melee Skill levels and all resistances. The Spirit pays for Vitality."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRook Clasp\nOrnate Belt\nItem Level: 45\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+90 to maximum Life\n+23% to Cold Resistance\n+23% to Lightning Resistance",
+     "advice": "Life, cold resistance and lightning resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGargantuan Life Flask",
+     "advice": "Your one recovery button."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGargantuan Mana Flask",
+     "advice": "Hardly used: the leap costs life, not mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Thawing Charm. It triggers by itself when you are frozen; you never press it."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Stone Charm. It triggers by itself when you are stunned, the main risk when you land in a pack."
+    }
+   ],
+   "goal": "Turn the leap into a bleeding attack.",
+   "passive_notes": "Perfectly Placed Knife, Staggering Wounds, Non Lethal and Fast Acting Toxins all raise the bleeding.",
+   "gear_priorities": [
+    "Crossblade Spear.",
+    "Lightning damage on rings and gloves.",
+    "Resistances."
+   ],
+   "notes": [
+    "Buttons: 1, maps and bosses.",
+    "Second trial (level 38): Corrupted Lifeforce. Blood boils on nearby enemies, 15% more damage against them.",
+    "Thunderous Leap: 383 damage per second from hits and 2,676 from bleeding against a pinnacle boss. On a normal monster (about 1,841 life) one leap deals 979 and then about 1,215 per second.",
+    "Cost: 51 life per leap, about 36 per second held. You regenerate 50 at full life. Holding the key on a boss leaves your life full. Your 224 mana is not spent.",
+    "Defence: 1,736 life, 80 Armour, 976 Evasion, 25% block, no Energy Shield, 26% chaos resistance, 5,341 effective hit pool. Largest physical hit survived: 1,810."
+   ]
+  },
+  {
+   "id": "act4",
+   "label": "Act 4",
+   "level": 53,
+   "quest": [
+    "Eye of Hinekora",
+    {
+     "node": "Tattoo of Ngamahu",
+     "choice": "Strength Tattoo of Ngamahu"
+    },
+    {
+     "node": "Tattoo of Tawhoa",
+     "choice": "Lightning Tattoo of Tawhoa"
+    },
+    {
+     "node": "Tattoo of Tasalio",
+     "choice": "Cold Tattoo of Tasalio"
+    },
+    "Goddess of Justice",
+    {
+     "node": "Karui Lesson",
+     "choice": "Kaom's Lesson"
+    }
+   ],
+   "passives": [
+    "#43877",
+    "#47895",
+    "#56493",
+    "#43691",
+    "#24647",
+    {
+     "node": "#56045",
+     "attr": "Strength"
+    },
+    "#38676",
+    "#27910",
+    "#53938",
+    "#36931",
+    {
+     "node": "#61196",
+     "attr": "Strength"
+    },
+    "#13419"
+   ],
+   "ascendancy": [],
+   "skills": [
+    {
+     "gem": "Thunderous Leap",
+     "level": 13,
+     "supports": [
+      "Bleed III",
+      "Lifetap",
+      "Deep Cuts I"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. No change to the supports."
+    },
+    {
+     "gem": "Herald of Blood",
+     "level": 13,
+     "supports": [
+      "Vitality II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Vitality II regenerates 2% of life per second. It needs the Spirit on the amulet."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 13,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. Up to 30% more Evasion that the printed figures leave out."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nBleak Fang\nSwift Spear\nItem Level: 53\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n122% increased Physical Damage\nAdds 2 to 57 Lightning Damage\n+2 to Level of all Melee Skills",
+     "advice": "Increased Physical Damage, Lightning Damage and Melee Skill levels. The spear is most of your damage."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nRook Bastion\nCarved Targe\nItem Level: 53\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Parry\n+108 to maximum Life\n+28% to Fire Resistance\n+14% to Chaos Resistance",
+     "advice": "Life, fire resistance and chaos resistance. Leave its own skill unused."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nRook Shelter\nRuneforged Smuggler Coat\nItem Level: 53\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+110 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance",
+     "advice": "Life, fire resistance and cold resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRook Veil\nRuneforged Leatherbound Hood\nItem Level: 53\nSockets: S\nRune: Body Rune\n+108 to maximum Life\n60% increased Evasion Rating\n+28% to Lightning Resistance",
+     "advice": "Life, increased Evasion and lightning resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nBleak Claw\nRuneforged Fine Bracers\nItem Level: 53\nSockets: S\nRune: Body Rune\n+108 to maximum Life\nAdds 1 to 30 Lightning damage to Attacks\n+2 to Level of all Melee Skills",
+     "advice": "Life, Lightning damage to Attacks and Melee Skill levels. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nBleak Track\nRuneforged Flared Boots\nItem Level: 53\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+108 to maximum Life\n+28% to Cold Resistance",
+     "advice": "Movement speed, life and cold resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nBleak Coil\nTopaz Ring\nItem Level: 53\nImplicits: 1\n+25% to Lightning Resistance\n+108 to maximum Life\nAdds 1 to 30 Lightning damage to Attacks\n+14% to Chaos Resistance",
+     "advice": "Life, Lightning damage to Attacks and chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nBleak Turn\nRuby Ring\nItem Level: 53\nImplicits: 1\n+25% to Fire Resistance\n+108 to maximum Life\nAdds 1 to 30 Lightning damage to Attacks\n15 Life Regeneration per second",
+     "advice": "Life, Lightning damage to Attacks and life regeneration. The regeneration pays for part of the leap."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nBleak Beads\nPearlescent Amulet\nItem Level: 53\nImplicits: 1\n+8% to all Elemental Resistances\n+45 to Spirit\n+2 to Level of all Melee Skills\n+10% to all Elemental Resistances",
+     "advice": "Spirit, Melee Skill levels and all resistances. The Spirit pays for Vitality."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRook Clasp\nOrnate Belt\nItem Level: 53\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+108 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+     "advice": "Life, cold resistance and lightning resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGargantuan Life Flask",
+     "advice": "Your one recovery button."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGargantuan Mana Flask",
+     "advice": "Hardly used: the leap costs life, not mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Thawing Charm. It triggers by itself when you are frozen; you never press it."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Stone Charm. It triggers by itself when you are stunned, the main risk when you land in a pack."
+    }
+   ],
+   "goal": "Runeforge your armour and cap resistances.",
+   "passive_notes": "Agile Succession gives attack speed and Evasion, Concussive Attack more damage.",
+   "gear_priorities": [
+    "Swift Spear.",
+    "Runeforged armour.",
+    "+2 to Level of all Melee Skills on gloves and amulet."
+   ],
+   "notes": [
+    "Buttons: 1, maps and bosses.",
+    "Thunderous Leap: 756 damage per second from hits and 5,189 from bleeding against a pinnacle boss. On a normal monster (about 3,102 life) one leap deals 1,956 and then about 2,287 per second.",
+    "Cost: 70 life per leap, about 49 per second held. You regenerate 61 at full life. Holding the key on a boss leaves your life full. Your 269 mana is not spent.",
+    "Defence: 2,012 life, 191 Runic Ward, 116 Armour, 1,942 Evasion, 25% block, no Energy Shield, 28% chaos resistance, 7,476 effective hit pool. Largest physical hit survived: 2,297.",
+    "5 Spirit is left over; nothing useful costs that little."
+   ]
+  },
+  {
+   "id": "act5",
+   "label": "Act 5",
+   "level": 60,
+   "quest": [
+    "Gemcrust Skull",
+    "Mysterious Vial"
+   ],
+   "passives": [
+    "#630",
+    "#17548",
+    "#12925",
+    "#36479",
+    "#53149",
+    "#32683",
+    {
+     "node": "#24922",
+     "attr": "Strength"
+    },
+    {
+     "node": "#34201",
+     "attr": "Strength"
+    },
+    {
+     "node": "#20952",
+     "attr": "Strength"
+    },
+    {
+     "node": "#38463",
+     "attr": "Strength"
+    },
+    {
+     "node": "#30657",
+     "attr": "Strength"
+    }
+   ],
+   "ascendancy": [],
+   "skills": [
+    {
+     "gem": "Thunderous Leap",
+     "level": 14,
+     "supports": [
+      "Bleed III",
+      "Lifetap",
+      "Deep Cuts II"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. Deep Cuts II doubles the bleeding for 30% less hit damage."
+    },
+    {
+     "gem": "Herald of Blood",
+     "level": 14,
+     "supports": [
+      "Vitality II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Vitality II regenerates 2% of life per second, which pays for most of the leaps."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 14,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. Up to 30% more Evasion that the printed figures leave out."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nBleak Fang\nBladed Spear\nItem Level: 60\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n17% of Blood Loss on enemies Leeched as Life on Killing Blow\n142% increased Physical Damage\nAdds 2 to 72 Lightning Damage\n+3 to Level of all Melee Skills",
+     "advice": "Increased Physical Damage, Lightning Damage and Melee Skill levels. The spear is most of your damage."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nRook Bastion\nDefiant Tower Shield\nItem Level: 60\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+145 to maximum Life\n+33% to Fire Resistance\n6% additional Physical Damage Reduction",
+     "advice": "Life, fire resistance and Physical Damage Reduction. Leave its own skill unused."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nRook Shelter\nRuneforged Layered Vest\nItem Level: 60\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+145 to maximum Life\n+33% to Cold Resistance\n+17% to Chaos Resistance",
+     "advice": "Life, cold resistance and chaos resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRook Veil\nRuneforged Velvet Cap\nItem Level: 60\nSockets: S\nRune: Body Rune\n+145 to maximum Life\n85% increased Evasion Rating\n+33% to Lightning Resistance",
+     "advice": "Life, increased Evasion and lightning resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nBleak Claw\nRuneforged Hardened Bracers\nItem Level: 60\nSockets: S\nRune: Body Rune\n+145 to maximum Life\nAdds 2 to 36 Lightning damage to Attacks\n+33% to Fire Resistance",
+     "advice": "Life, Lightning damage to Attacks and fire resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nBleak Track\nRuneforged Leatherplate Boots\nItem Level: 60\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+145 to maximum Life\n+33% to Cold Resistance",
+     "advice": "Movement speed, life and cold resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nBleak Coil\nTopaz Ring\nItem Level: 60\nImplicits: 1\n+25% to Lightning Resistance\n+128 to maximum Life\nAdds 2 to 36 Lightning damage to Attacks\n+17% to Chaos Resistance",
+     "advice": "Life, Lightning damage to Attacks and chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nBleak Turn\nRuby Ring\nItem Level: 60\nImplicits: 1\n+25% to Fire Resistance\n+128 to maximum Life\nAdds 2 to 36 Lightning damage to Attacks\nLeech 7.4% of Physical Attack Damage as Life",
+     "advice": "Life, Lightning damage to Attacks and life leech. The leech helps pay for the leap in packs."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nBleak Beads\nPearlescent Amulet\nItem Level: 60\nImplicits: 1\n+8% to all Elemental Resistances\n+128 to maximum Life\n+2 to Level of all Melee Skills\n+13% to all Elemental Resistances",
+     "advice": "Life, Melee Skill levels and all resistances."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRook Clasp\nOrnate Belt\nItem Level: 60\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+145 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+     "advice": "Life, cold resistance and lightning resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "Your one recovery button."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Hardly used: the leap costs life, not mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Thawing Charm. It triggers by itself when you are frozen; you never press it."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Stone Charm. It triggers by itself when you are stunned, the main risk when you land in a pack."
+    }
+   ],
+   "goal": "Take the tower shield and put life back on the amulet.",
+   "passive_notes": "Essence of the Storm and Essence of the Mountain add elemental damage. Strength on the travel points pays for the shield.",
+   "gear_priorities": [
+    "Tower shield.",
+    "Bladed Spear.",
+    "Life."
+   ],
+   "notes": [
+    "Buttons: 1, maps and bosses.",
+    "Thunderous Leap: 962 damage per second from hits and 8,173 from bleeding against a pinnacle boss. On a normal monster (about 4,834 life) one leap deals 2,442 and then about 3,239 per second.",
+    "Cost: 70 life per leap, about 48 per second held. You regenerate 58 at full life. Holding the key on a boss leaves your life full. Your 298 mana is not spent.",
+    "Defence: 2,661 life, 212 Runic Ward, 238 Armour, 2,052 Evasion, 26% block, no Energy Shield, 34% chaos resistance, 10,510 effective hit pool. Largest physical hit survived: 3,194."
+   ]
+  },
+  {
+   "id": "act6",
+   "label": "Act 6 and first maps",
+   "level": 65,
+   "quest": [],
+   "passives": [
+    {
+     "node": "#17702",
+     "attr": "Strength"
+    },
+    "#27262",
+    "#49110",
+    "#54746",
+    "#14343",
+    {
+     "node": "#24786",
+     "attr": "Strength"
+    },
+    "#21225",
+    "#9240",
+    "#36677"
+   ],
+   "ascendancy": [
+    "#58574",
+    "Unfurled Finger"
+   ],
+   "skills": [
+    {
+     "gem": "Thunderous Leap",
+     "level": 15,
+     "supports": [
+      "Bleed III",
+      "Lifetap",
+      "Deep Cuts II",
+      "Swift Affliction II"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. Fourth socket: Swift Affliction II, 30% more bleeding for a slightly shorter time."
+    },
+    {
+     "gem": "Herald of Blood",
+     "level": 15,
+     "supports": [
+      "Vitality II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Vitality II regenerates 2% of life per second, which pays for most of the leaps."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 15,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. Up to 30% more Evasion that the printed figures leave out."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nBleak Fang\nMassive Spear\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n25% increased Melee Strike Range with this weapon\n145% increased Physical Damage\nAdds 3 to 96 Lightning Damage\n+3 to Level of all Melee Skills",
+     "advice": "Increased Physical Damage, Lightning Damage and Melee Skill levels. The spear is most of your damage."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nRook Bastion\nRoyal Tower Shield\nItem Level: 65\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+165 to maximum Life\n+33% to Fire Resistance\n6% additional Physical Damage Reduction",
+     "advice": "Life, fire resistance and Physical Damage Reduction. Leave its own skill unused."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nRook Shelter\nLizardscale Coat\nItem Level: 65\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+168 to maximum Life\n+33% to Cold Resistance\n+18% to Chaos Resistance",
+     "advice": "Life, cold resistance and chaos resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRook Veil\nRuneforged Plumed Cap\nItem Level: 65\nSockets: S\nRune: Body Rune\n+150 to maximum Life\n+33% to Fire Resistance\n+33% to Lightning Resistance",
+     "advice": "Life, fire resistance and lightning resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nBleak Claw\nRuneforged Engraved Bracers\nItem Level: 65\nSockets: S\nRune: Body Rune\n+148 to maximum Life\nAdds 2 to 44 Lightning damage to Attacks\n+33% to Fire Resistance",
+     "advice": "Life, Lightning damage to Attacks and fire resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nBleak Track\nRuneforged Embroidered Boots\nItem Level: 65\nSockets: S\nRune: Body Rune\n30% increased Movement Speed\n+148 to maximum Life\n+33% to Cold Resistance",
+     "advice": "Movement speed, life and cold resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nBleak Coil\nTopaz Ring\nItem Level: 65\nImplicits: 1\n+25% to Lightning Resistance\n+128 to maximum Life\nAdds 2 to 44 Lightning damage to Attacks\n+17% to Chaos Resistance",
+     "advice": "Life, Lightning damage to Attacks and chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nBleak Turn\nPrismatic Ring\nItem Level: 65\nImplicits: 1\n+9% to all Elemental Resistances\n+128 to maximum Life\nAdds 2 to 44 Lightning damage to Attacks\nLeech 7.4% of Physical Attack Damage as Life",
+     "advice": "Life, Lightning damage to Attacks and life leech. The leech helps pay for the leap in packs."
+    },
+    {
+     "slot": "Ring 3",
+     "item": "Rarity: RARE\nBleak Whorl\nRuby Ring\nItem Level: 65\nImplicits: 1\n+25% to Fire Resistance\n+128 to maximum Life\nAdds 2 to 44 Lightning damage to Attacks\n+17% to Chaos Resistance",
+     "advice": "Life, Lightning damage to Attacks and chaos resistance. The slot comes from Unfurled Finger."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nBleak Beads\nPearlescent Amulet\nItem Level: 65\nImplicits: 1\n+8% to all Elemental Resistances\n+145 to maximum Life\n+2 to Level of all Melee Skills\n+13% to all Elemental Resistances",
+     "advice": "Life, Melee Skill levels and all resistances."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRook Clasp\nFine Belt\nItem Level: 65\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.3 charges per Second\n+148 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+     "advice": "Life, cold resistance and lightning resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "Your one recovery button."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Hardly used: the leap costs life, not mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Thawing Charm. It triggers by itself when you are frozen; you never press it."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Stone Charm. It triggers by itself when you are stunned, the main risk when you land in a pack."
+    }
+   ],
+   "goal": "Put on the third ring and enter maps.",
+   "passive_notes": "Deterioration: 20% more to all your bleeding, and only one damaging ailment at a time on you.",
+   "gear_priorities": [
+    "Third ring.",
+    "Massive Spear.",
+    "Chaos resistance."
+   ],
+   "notes": [
+    "Buttons: 1, maps and bosses.",
+    "Third trial (level 65): Unfurled Finger, a third ring. Take the entry passive with 30% reduced Mana: your key costs life.",
+    "Thunderous Leap: 1,525 damage per second from hits and 18,799 from bleeding against a pinnacle boss. On a normal monster (about 6,555 life) one leap deals 3,947 and then about 7,011 per second.",
+    "Cost: 76 life per leap, about 51 per second held. You regenerate 65 at full life. Holding the key on a boss leaves your life full. Your 228 mana is not spent.",
+    "Defence: 2,957 life, 251 Runic Ward, 264 Armour, 1,760 Evasion, 26% block, no Energy Shield, 52% chaos resistance, 11,738 effective hit pool. Largest physical hit survived: 3,565."
+   ]
+  },
+  {
+   "id": "maps-early",
+   "label": "Maps, tiers 1–10",
+   "level": 78,
+   "quest": [],
+   "passives": [
+    "#38369",
+    "#18910",
+    "#10265",
+    "#9227",
+    "#35223",
+    "#19767",
+    "#13895",
+    "#46882",
+    "#61112",
+    "#51048",
+    {
+     "node": "#58814",
+     "attr": "Strength"
+    },
+    "#244",
+    "#63731"
+   ],
+   "ascendancy": [
+    "Mystic Attunement"
+   ],
+   "skills": [
+    {
+     "gem": "Thunderous Leap",
+     "level": 18,
+     "supports": [
+      "Bleed III",
+      "Lifetap",
+      "Deep Cuts II",
+      "Swift Affliction II"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. No change to the supports."
+    },
+    {
+     "gem": "Herald of Blood",
+     "level": 18,
+     "supports": [
+      "Vitality II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Vitality II regenerates 2% of life per second, which pays for most of the leaps."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 18,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. Up to 30% more Evasion that the printed figures leave out."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nBleak Fang\nFlying Spear\nItem Level: 78\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n145% increased Physical Damage\nAdds 4 to 130 Lightning Damage\n+3 to Level of all Melee Skills\n35% increased Magnitude of Damaging Ailments you inflict",
+     "advice": "Increased Physical Damage, Lightning Damage, Melee Skill levels and ailment magnitude. The spear is most of your damage."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nRook Bastion\nFortress Tower Shield\nItem Level: 78\nSockets: S\nRune: Greater Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+170 to maximum Life\n95% increased Armour\n+34% to Fire Resistance\n7% additional Physical Damage Reduction",
+     "advice": "Life, increased Armour, fire resistance and Physical Damage Reduction. Leave its own skill unused."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nRook Shelter\nSlipstrike Vest\nItem Level: 78\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Body Rune\n+185 to maximum Life\n95% increased Evasion Rating\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+     "advice": "Life, increased Evasion, cold resistance and chaos resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRook Veil\nRuneforged Desert Cap\nItem Level: 78\nSockets: S\nRune: Greater Body Rune\n+150 to maximum Life\n85% increased Evasion Rating\n+34% to Fire Resistance\n+34% to Lightning Resistance",
+     "advice": "Life, increased Evasion, fire resistance and lightning resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nBleak Claw\nRuneforged Grand Bracers\nItem Level: 78\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\nAdds 2 to 52 Lightning damage to Attacks\n+2 to Level of all Melee Skills\n+34% to Fire Resistance",
+     "advice": "Life, Lightning damage to Attacks, Melee Skill levels and fire resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nBleak Track\nRuneforged Cavalry Boots\nItem Level: 78\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+145 to maximum Life\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+     "advice": "Movement speed, life, cold resistance and chaos resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nBleak Coil\nTopaz Ring\nItem Level: 78\nImplicits: 1\n+25% to Lightning Resistance\n+125 to maximum Life\nAdds 2 to 52 Lightning damage to Attacks\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+     "advice": "Life, Lightning damage to Attacks, cold resistance and chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nBleak Turn\nRuby Ring\nItem Level: 78\nImplicits: 1\n+25% to Fire Resistance\n+125 to maximum Life\nAdds 2 to 52 Lightning damage to Attacks\nLeech 7.4% of Physical Attack Damage as Life\n+34% to Lightning Resistance",
+     "advice": "Life, Lightning damage to Attacks, life leech and lightning resistance. The leech helps pay for the leap in packs."
+    },
+    {
+     "slot": "Ring 3",
+     "item": "Rarity: RARE\nBleak Whorl\nPrismatic Ring\nItem Level: 78\nImplicits: 1\n+9% to all Elemental Resistances\n+125 to maximum Life\nAdds 2 to 52 Lightning damage to Attacks\n+29 to Strength\n+21% to Chaos Resistance",
+     "advice": "Life, Lightning damage to Attacks, Strength and chaos resistance. The slot comes from Unfurled Finger."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nBleak Beads\nPearlescent Amulet\nItem Level: 78\nImplicits: 1\n+8% to all Elemental Resistances\n+145 to maximum Life\n6% increased maximum Life\n+2 to Level of all Melee Skills\n+13% to all Elemental Resistances",
+     "advice": "Life, increased maximum life, Melee Skill levels and all resistances."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRook Clasp\nFine Belt\nItem Level: 78\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+150 to maximum Life\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
+     "advice": "Life, lightning resistance and chaos resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "Your one recovery button."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Hardly used: the leap costs life, not mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Thawing Charm. It triggers by itself when you are frozen; you never press it."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Stone Charm. It triggers by itself when you are stunned, the main risk when you land in a pack."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: NORMAL\nStaunching Charm",
+     "advice": "Staunching Charm, for the third charm slot on the belt from maps on. It triggers by itself when you start bleeding."
+    },
+    {
+     "slot": "Jewel 46882",
+     "item": "Rarity: RARE\nBleak Gaze\nRuby\nItem Level: 78\n11% increased Magnitude of Bleeding you inflict\n10% increased Attack Damage\n10% increased amount of Life Leeched\n8% increased Bleeding Duration",
+     "advice": "Bleeding magnitude, Attack Damage, life leech and bleeding duration. The socket is on the way to Roll and Strike."
+    }
+   ],
+   "goal": "Finish the ascendancy and get a Flying Spear.",
+   "passive_notes": "Spear passives and the first jewel socket.",
+   "gear_priorities": [
+    "Flying Spear with four good lines.",
+    "Slipstrike Vest with increased Evasion.",
+    "Chaos resistance to 75%."
+   ],
+   "notes": [
+    "Buttons: 1, maps and bosses.",
+    "Fourth trial (level 75): Mystic Attunement. Rings and amulet give 25% more.",
+    "Thunderous Leap: 4,312 damage per second from hits and 63,513 from bleeding against a pinnacle boss. On a normal monster (about 23,118 life) one leap deals 8,797 and then about 22,741 per second.",
+    "Cost: 110 life per leap, about 85 per second held. You regenerate 81 at full life. Holding the key on a boss settles at about 95% of life, where Wildwood Persistence speeds recovery enough. Your 267 mana is not spent.",
+    "Defence: 3,685 life, 278 Runic Ward, 566 Armour, 3,103 Evasion, 26% block, no Energy Shield, 75% chaos resistance, 17,688 effective hit pool. Largest physical hit survived: 4,477."
+   ]
+  },
+  {
+   "id": "maps-late",
+   "label": "Maps, tier 15",
+   "level": 90,
+   "quest": [],
+   "passives": [
+    "#37767",
+    "#9020",
+    "#30143",
+    "#33445",
+    "#37244",
+    "#34076",
+    "#36808",
+    "#24070",
+    "#58397",
+    "#2334",
+    "#3209",
+    "#59720"
+   ],
+   "ascendancy": [],
+   "skills": [
+    {
+     "gem": "Thunderous Leap",
+     "level": 20,
+     "supports": [
+      "Bleed III",
+      "Lifetap",
+      "Deep Cuts II",
+      "Swift Affliction II",
+      "Lightning Attunement"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held. Fifth socket: Lightning Attunement, 25% of damage as extra lightning, which feeds the bleeding too."
+    },
+    {
+     "gem": "Herald of Blood",
+     "level": 20,
+     "supports": [
+      "Vitality II"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Vitality II regenerates 2% of life per second, which pays for most of the leaps."
+    },
+    {
+     "gem": "Wind Dancer",
+     "level": 20,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. Up to 30% more Evasion that the printed figures leave out."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nBleak Fang\nFlying Spear\nItem Level: 82\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n158% increased Physical Damage\nAdds 5 to 170 Lightning Damage\nAdds 32 to 54 Physical Damage\n+3 to Level of all Melee Skills\n35% increased Magnitude of Damaging Ailments you inflict",
+     "advice": "Increased Physical Damage, Lightning Damage, Melee Skill levels and ailment magnitude. The spear is most of your damage."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nRook Bastion\nVaal Tower Shield\nItem Level: 82\nSockets: S\nRune: Greater Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+185 to maximum Life\n97% increased Armour\n+34% to Fire Resistance\n7% additional Physical Damage Reduction",
+     "advice": "Life, increased Armour, fire resistance and Physical Damage Reduction. Leave its own skill unused."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nRook Shelter\nRuneforged Slipstrike Vest\nItem Level: 82\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Body Rune\n+205 to maximum Life\n97% increased Evasion Rating\n+34% to Cold Resistance\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
+     "advice": "Life, increased Evasion, cold resistance, lightning resistance and chaos resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRook Veil\nRuneforged Freebooter Cap\nItem Level: 82\nSockets: S\nRune: Greater Body Rune\n+165 to maximum Life\n95% increased Evasion Rating\n+34% to Fire Resistance\n+34% to Lightning Resistance",
+     "advice": "Life, increased Evasion, fire resistance and lightning resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nBleak Claw\nRuneforged Polished Bracers\nItem Level: 82\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\nAdds 2 to 64 Lightning damage to Attacks\n+2 to Level of all Melee Skills\n+34% to Fire Resistance",
+     "advice": "Life, Lightning damage to Attacks, Melee Skill levels and fire resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nBleak Track\nRuneforged Drakeskin Boots\nItem Level: 82\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+145 to maximum Life\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+     "advice": "Movement speed, life, cold resistance and chaos resistance. Runeforged for Runic Ward."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nBleak Coil\nTopaz Ring\nItem Level: 78\nImplicits: 1\n+25% to Lightning Resistance\n+125 to maximum Life\nAdds 2 to 64 Lightning damage to Attacks\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+     "advice": "Life, Lightning damage to Attacks, cold resistance and chaos resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nBleak Turn\nRuby Ring\nItem Level: 78\nImplicits: 1\n+25% to Fire Resistance\n+125 to maximum Life\nAdds 2 to 64 Lightning damage to Attacks\nLeech 7.4% of Physical Attack Damage as Life\n+34% to Lightning Resistance",
+     "advice": "Life, Lightning damage to Attacks, life leech and lightning resistance. The leech helps pay for the leap in packs."
+    },
+    {
+     "slot": "Ring 3",
+     "item": "Rarity: RARE\nBleak Whorl\nPrismatic Ring\nItem Level: 78\nImplicits: 1\n+9% to all Elemental Resistances\n+125 to maximum Life\nAdds 2 to 64 Lightning damage to Attacks\n+29 to Strength\n+21% to Chaos Resistance",
+     "advice": "Life, Lightning damage to Attacks, Strength and chaos resistance. The slot comes from Unfurled Finger."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nBleak Beads\nPearlescent Amulet\nItem Level: 78\nImplicits: 1\n+8% to all Elemental Resistances\n+145 to maximum Life\n6% increased maximum Life\n+2 to Level of all Melee Skills\n+13% to all Elemental Resistances",
+     "advice": "Life, increased maximum life, Melee Skill levels and all resistances."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nRook Clasp\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+165 to maximum Life\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+     "advice": "Life, cold resistance and chaos resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "Your one recovery button."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Hardly used: the leap costs life, not mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Thawing Charm. It triggers by itself when you are frozen; you never press it."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Stone Charm. It triggers by itself when you are stunned, the main risk when you land in a pack."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: NORMAL\nStaunching Charm",
+     "advice": "Staunching Charm, for the third charm slot on the belt from maps on. It triggers by itself when you start bleeding."
+    },
+    {
+     "slot": "Jewel 46882",
+     "item": "Rarity: RARE\nBleak Gaze\nRuby\nItem Level: 78\n11% increased Magnitude of Bleeding you inflict\n10% increased Attack Damage\n10% increased amount of Life Leeched\n8% increased Bleeding Duration",
+     "advice": "Bleeding magnitude, Attack Damage, life leech and bleeding duration. The socket is on the way to Roll and Strike."
+    }
+   ],
+   "goal": "Fill the fifth socket and finish the tree.",
+   "passive_notes": "Giantslayer for rares and bosses. Beastial Skin, Shield Expertise and Spiked Shield for defence.",
+   "gear_priorities": [
+    "Fifth line on the spear.",
+    "Fifth line on the body armour.",
+    "Runeforged armour with high life."
+   ],
+   "notes": [
+    "Buttons: 1, maps and bosses.",
+    "Thunderous Leap: 10,389 damage per second from hits and 141,338 from bleeding against a pinnacle boss. On a normal monster (about 24,852 life) one leap deals 19,052 and then about 48,844 per second.",
+    "Cost: 127 life per leap, about 101 per second held. You regenerate 86 at full life. Holding the key on a boss settles at about 90% of life, where Wildwood Persistence speeds recovery enough. Your 303 mana is not spent.",
+    "Defence: 3,919 life, 907 Runic Ward, 866 Armour, 2,303 Evasion, 32% block, no Energy Shield, 75% chaos resistance, 22,015 effective hit pool. Largest physical hit survived: 5,470.",
+    "For Tier 15 we recommend the Runeforged vest listed here over an unforged one, because you land inside packs and one big slam is what kills you: largest physical hit 5,470 instead of 5,050, for a hit pool of 22,015 instead of 23,564.",
+    "At 90% of life the largest physical hit is 5,037 and the hit pool 20,227."
+   ]
+  }
+ ],
+ "tagline": "Hold one key and leap from pack to pack. The Ritualist makes your lightning count for bleeding, so what you land on bleeds out behind you.",
+ "buttons": {
+  "maps": "1",
+  "bosses": "1",
+  "maps_detail": "Hold Thunderous Leap and aim it at the next pack. Until level 31 the held key is Spear Throw. The bleeding, the Herald of Blood explosions, the blood boils and the life regeneration need no key.",
+  "bosses_detail": "The same key. Bleeding lasts almost 8 seconds, so you can let go, walk out of an attack and leap back in. You still aim, dodge and use a life flask. Zero buttons does not work: nothing the Ritualist has kills by itself."
+ },
+ "summary": [
+  "Stormblood Leaper is a spear build with one held key. Thunderous Leap jumps to where you aim and slams a 2.5 metre shockwave. Everything hit starts bleeding, and you are already leaping to the next pack.",
+  "Wildwood Persistence is why this is a Ritualist. The leap turns 70% of its physical damage into lightning, which normally does not count for bleeding. With this passive it does. In Path of Building it raises the bleeding from 14,176 to 141,338 damage per second at level 90.",
+  "Path of Building gives 10,389 damage per second from hits and 141,338 from bleeding against a pinnacle boss at level 90 while you hold the key. If you leap once and leave, the bleeding is 64,097: take that as the floor.",
+  "Defence at level 90: 3,919 life, 907 Runic Ward, 2,303 Evasion, 32% block and an effective hit pool of 22,015. Holding the key on a boss settles at about 90% of life, because the leap is paid with life."
+ ],
+ "how_it_works": [
+  {
+   "title": "Can it kill with nothing pressed? No",
+   "text": "Blood Boil is the Ritualist's own automatic effect, and it is not a damage aura. The gem text says each boil deals up to 0.3% of the target's Corrupted Blood per second, and only a dying enemy hands out Corrupted Blood: 2% of its life per boil. A normal Tier 15 monster has about 24,852 life. If ten die with 1.5 boils each, a neighbour carries about 7,456 Corrupted Blood by our arithmetic. That makes the next damage it takes count twice, up to 7,456, but the boils themselves deal about 34 per second. Without a killer it does nothing, and it never affects unique bosses. Path of Building shows 0 for it."
+  },
+  {
+   "title": "The other automatic candidates",
+   "text": "Charms: only unique charms deal damage or grant charges. Ordinary ones give up to 500 Guard. With Mind Phylacteries each trigger costs 20% of your mana, about 61 here, and you regenerate 12.1 per second at level 90: one extra trigger in 5 seconds, or up to 100 Guard per second. That is a defence layer for 4 points. Swarms: Path of Building shows 117 damage per second for each of up to five Ravenous Swarms, and no Ritualist passive helps minions. The third ring and Mystic Attunement together: without them the bleeding falls to 123,644 and the hit pool to 21,529. Good, but nothing in it attacks by itself. As the Whispers Demand is a press for a random rare monster modifier."
+  },
+  {
+   "title": "Queen's Procession, and why it is not here",
+   "text": "The Ritualist can also kill by sprinting inside a locust swarm. The passive stays locked until you use Ritual Sacrifice on the Queen in the Mists, a boss from endgame Ritual maps, so it cannot carry a character to maps. The published setups also lean on unique gloves to survive the stun it builds up on you. Path of Building does not model it."
+  },
+  {
+   "title": "How the bleeding is built",
+   "text": "Bleeding deals 30% of the hit, before the enemy's defences, every second for 8 seconds. Bleed III makes every hit inflict it, Deep Cuts II doubles it for 30% less hit damage, and Swift Affliction II adds 30%. Bleeding ignores armour and, in the game text, deals double to a moving enemy. Our figures are for enemies that stand still."
+  },
+  {
+   "title": "Why there are two bleeding figures",
+   "text": "Only the strongest bleeding on an enemy counts, and leaps vary a lot. The spear's lightning rolls 5 to 170, so at level 90 the damage a leap turns into bleeding runs from 9,565 to 34,047, and higher on a critical hit. While you hold the key, about six leaps land inside one bleeding's 7.8 seconds, and Path of Building counts the best of them: 86% of the top roll and a 27% chance that one was critical. That gives 141,338 per second. One leap gets an average roll and a 5% critical chance: 64,097. On a boss you leave and return to, expect something between: three leaps per visit give about 104,000 by our arithmetic."
+  },
+  {
+   "title": "One leap, then the next",
+   "text": "At level 90 one leap deals 19,052 to a normal monster and leaves about 48,844 bleeding per second. That monster has about 24,852 life, so it dies a moment after you leave. The dead explode through Herald of Blood: 750 damage, plus 15% of the Blood Loss on them. Corrupted Lifeforce adds boils that pop on the pack and 15% more damage against anything carrying one. None of our figures include either."
+  },
+  {
+   "title": "Life pays, not mana",
+   "text": "Lifetap turns the cost into life: 127 per leap at level 90, about 101 per second while you hold the key. Vitality regenerates life and comes with the leap at level 31, thanks to Spirit on the amulet. Wildwood Persistence speeds recovery by 10% for every 5% of life you miss, so the drain stops by itself: at level 90 you settle at about 90% of life. Mana cannot pay: at level 31 the leap would empty it in about 9 seconds. As your mana is never spent, the 30% reduced Mana on the way to the third ring costs nothing."
+  }
+ ],
+ "strengths": [
+  "One held key from level 1 to Tier 15, on bosses too. The attack is also your movement.",
+  "Bleeding keeps working while you dodge: a single leap on a pinnacle boss still leaves about 64,097 damage per second at level 90.",
+  "Effective hit pool of 11,738 at level 65, 17,688 at 78 and 22,015 at 90. Elemental resistances are at 75% from Act 2, chaos resistance from level 78.",
+  "No mana problem at any stage.",
+  "Bleeding ignores armour, and lightning damage on rings, gloves and spear is cheap.",
+  "No unique item needed."
+ ],
+ "weaknesses": [
+  "A single physical hit above 5,470 at level 90 kills you (3,565 at 65, 4,477 at 78). You land inside packs, so telegraphed slams must be dodged.",
+  "Layers we tested against that hit at level 90, each changed alone: an unforged vest 5,050; no Runeforged armour at all 4,461; no Physical Damage Reduction on the shield 5,094; Greater Iron Runes in place of the Body Runes 4,919. An unforged Armour chest gives 5,184 with a hit pool of 19,042, a hybrid Armour and Evasion chest 5,125 and 21,123.",
+  "Holding the key costs life. On a boss at level 90 you sit near 90% of life, and then the largest physical hit you survive is 5,037 and the hit pool 20,227.",
+  "All of it rests on one passive. Before level 22 and Wildwood Persistence, damage is ordinary. If the passive did not work as written, the build would lose more than half its bleeding even after changing skill and gear.",
+  "Leaping into a pack is a commitment: you cannot stop in the air.",
+  "Corrupted Lifeforce does nothing against unique bosses.",
+  "No chaos resistance in Acts 1 and 2, 26% at level 45 and 34% at level 60."
+ ],
+ "originality": "We found no published Ritualist built on a bleeding Thunderous Leap; the known ones are an ignite build and a thorns build on unique items, and the sprinting locust swarm. The engine here is one movement attack whose lightning damage becomes bleeding. You are inside a pack for one landing and gone before it dies. Life pays for the leaps, and the Ritualist's own recovery bonus sets where that cost stops. Boils and Herald of Blood kill nothing alone; they speed up the rest of the pack.",
+ "evidence": "Passive, gem and modifier texts were read in Path of Building 1.0 data and on poe2db. Damage and defence are Path of Building figures; the life cost per second and the Corrupted Blood example are our arithmetic from them. Nobody has played this exact build to our knowledge.",
+ "verify_in_game": [
+  {
+   "claim": "Lightning damage, converted from physical or added, counts for bleeding with Wildwood Persistence. Test it at level 22, right after taking the passive: throw one Spear Throw at a white monster until it bleeds and watch how fast its life falls after the hit. Then take off the rings and gloves that add lightning damage and repeat on the same kind of monster. Working, the bleeding is nearly twice as fast with them on (66 against 37 per second in Path of Building with three such pieces). Not working, both are the same.",
+   "status": "inferred",
+   "if_false": "The build becomes much weaker. Thunderous Leap would leave 14,176 bleeding per second at level 90. The best we found that still clears packs is Rake, with Lifetap, Deep Cuts II, Brutality II, Swift Affliction II and at level 90 Heft, and with added Physical Damage on the spear, rings and gloves: 7,630 bleeding and 1,459 hit damage per second on a pinnacle boss at level 65, 55,528 and 10,363 at level 90. That is well under half of the bleeding listed here. It kills normal Tier 15 monsters in about a second each, but it strikes a smaller area and costs about 123 life per second."
+  },
+  {
+   "claim": "Holding the key repeats the leap without a pause.",
+   "status": "inferred",
+   "if_false": "Tap it once per pack. The bleeding lasts almost 8 seconds, so little is lost."
+  },
+  {
+   "claim": "Path of Building gives 0.8 leaps per second at level 90, with attack speed shortening the leap's added attack time.",
+   "status": "inferred",
+   "if_false": "Leaps are slower and cost less life per second. The bleeding on a boss falls toward the figure for one leap, 64,097."
+  },
+  {
+   "claim": "Blood boils pop on packs and Corrupted Blood speeds up the next kills.",
+   "status": "unverified",
+   "if_false": "Nothing changes: no figure on this page counts it. Corrupted Lifeforce still gives 15% more damage against boiled enemies."
+  },
+  {
+   "claim": "Vitality works on Herald of Blood.",
+   "status": "inferred",
+   "if_false": "It supports persistent buffs by its text. Otherwise put it on Wind Dancer, from level 45."
+  }
+ ],
+ "guild_handoffs": [
+  {
+   "item": "A spear with increased Physical Damage, Lightning Damage and Magnitude of Damaging Ailments",
+   "why": "The spear is most of the bleeding at every stage. Optional."
+  },
+  {
+   "item": "A third ring with life and Lightning damage to Attacks",
+   "why": "Only the Ritualist can wear it, from level 65. Optional."
+  }
+ ],
+ "crafting": [
+  {
+   "slot": "Weapon 1",
+   "steps": [
+    "Take a white or magic spear each time a better base unlocks: Hunting Spear (level 10), War Spear (21), Crossblade Spear (45), Swift Spear (51), Bladed Spear (54), Massive Spear (62), Flying Spear (78).",
+    "Use an Orb of Transmutation, then an Orb of Augmentation. Keep it if you see increased Physical Damage.",
+    "Use a Regal Orb, then Exalted Orbs. Prefixes: increased Physical Damage, Lightning Damage, Physical Damage. Suffixes: Level of all Melee Skills, then Magnitude of Damaging Ailments (from level 55).",
+    "Socket Iron Runes, Greater Iron Runes in maps."
+   ]
+  },
+  {
+   "slot": "Rings and gloves",
+   "steps": [
+    "Life and Lightning damage to Attacks on all of them.",
+    "Until Act 4 one ring carries Life Regeneration, which pays for the leap. From Act 5 use Leech of Physical Attack Damage as Life there.",
+    "The amulet carries Spirit from level 25 to the end of Act 4, to fit Vitality.",
+    "Fill missing resistances with Essences."
+   ]
+  },
+  {
+   "slot": "Weapon 2",
+   "steps": [
+    "A targe until Act 4. From Act 5 a tower shield: Defiant (level 58), Royal (65), Fortress (70), Vaal (75).",
+    "Look for additional Physical Damage Reduction as a suffix."
+   ]
+  },
+  {
+   "slot": "Armour and Runeforging",
+   "steps": [
+    "Buy Evasion bases. Life first, then the resistance you miss.",
+    "Finish The Runeseeker in Act 4 to use the Verisium Anvil in Kingsmarch, then Runeforge helmet, gloves and boots for Runic Ward. In Tier 15 maps forge the vest too.",
+    "Short of Verisium? Wear the same pieces unforged. At level 65 the hit pool is then 11,086 and the largest physical hit 3,290."
+   ]
+  }
+ ],
+ "endgame": {
+  "atlas": "Take dense maps. Avoid modifiers that add extra physical damage, lower your resistances or reduce life recovery.",
+  "upgrades": [
+   "24% increased Attack Speed as a sixth line on the spear: bleeding on a boss rises from 141,338 to 145,934.",
+   "+3 to Level of all Melee Skills on the amulet instead of +2: bleeding on a boss rises from 141,338 to 152,372.",
+   "Adds 14 to 26 Physical Damage to Attacks on Ring 1: bleeding on a boss rises from 141,338 to 146,721.",
+   "15% increased Attack Speed as a fifth line on the gloves: bleeding on a boss rises from 141,338 to 147,758."
+  ],
+  "pinnacle": "Leap in, leave when an attack is announced, and leap back before the bleeding ends. While you hold the key, Path of Building gives 10,389 from hits and 141,338 from bleeding per second at level 90, with the boss standing still. One leap every 8 seconds still gives 64,097. These figures count passives against rare and unique enemies and nothing you keep up by hand. Dodge physical slams: anything above 5,470 kills you, or 5,037 at the life you hold while leaping."
+ }
+}

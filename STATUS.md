@@ -1,4 +1,4 @@
-# Status on 2026-12-30, 16:00
+# Status on 2026-12-30, 16:40
 
 Working notes for whoever picks this up next. Delete this file once every ascendancy has a published guide.
 
@@ -34,9 +34,10 @@ Working notes for whoever picks this up next. Delete this file once every ascend
 | tactician (Rank and File) | Published. Nothing pressed from level 26. The swarms reach only 4 metres, so the character stands in the crowd. Nobody has confirmed it clears tier 15 |
 | chronomancer (Slow Thunder) | Published. One held key. The page figure counts one orb; whether several orbs strike the same boss is untested |
 | warbringer (Gong Bearer) | Published. One held key. Half of the boss estimate is the slash that answers a hit; whether a blocked hit triggers it is inferred, and the stun bar is untested |
+| ritualist (Stormblood Leaper) | Published. One held key. Nearly all damage is bleeding that counts lightning through one passive; if that fails in game the fallback is well under half |
 | pathfinder (The Regiment) | Published. Nothing pressed from early Act 1. A skeleton army; the ascendancy adds points and defence, not damage. Nobody has confirmed it clears tier 15 |
 
-The other 6 ascendancies are being written three at a time (ritualist, gemling-legionnaire and assassin at the time of writing); the index lists them as not written until each is published.
+The other 5 ascendancies are being written three at a time (gemling-legionnaire, assassin and shaman at the time of writing); the index lists them as not written until each is published.
 
 ## How a build gets finished
 

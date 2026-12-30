@@ -1,0 +1,626 @@
+{
+ "name": "Stormblood Leaper (endgame)",
+ "author": "Low-button builds",
+ "description": "Hold one key and leap from pack to pack. The Ritualist makes your lightning count for bleeding, so what you land on bleeds out behind you.",
+ "ascendancy": "Huntress3",
+ "passives": [
+  {
+   "id": "projectiles15",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity17",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity16",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity15",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "ranger_huntress_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity14",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity87",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes66",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity39",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity40",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity42",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity41",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes26",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack18",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_leech2",
+   "weapon_set": 0
+  },
+  {
+   "id": "accuracy30",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity11",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack13_",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack14",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack16",
+   "weapon_set": 0
+  },
+  {
+   "id": "shock8",
+   "weapon_set": 0
+  },
+  {
+   "id": "shock7",
+   "weapon_set": 0
+  },
+  {
+   "id": "shock12",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity59",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity58",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "melee27",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee13",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee14_",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee38",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity18",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity19",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity20",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity21",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity67_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity68",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity66",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity65_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength87",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "AscendancyHuntress3Small5",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Notable5",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity64",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "bleed9",
+   "weapon_set": 0
+  },
+  {
+   "id": "bleed8_",
+   "weapon_set": 0
+  },
+  {
+   "id": "bleed7",
+   "weapon_set": 0
+  },
+  {
+   "id": "bleed12",
+   "weapon_set": 0
+  },
+  {
+   "id": "bleed36",
+   "weapon_set": 0
+  },
+  {
+   "id": "bleed38",
+   "weapon_set": 0
+  },
+  {
+   "id": "bleed34",
+   "weapon_set": 0
+  },
+  {
+   "id": "bleed30",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes43",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "ailments23",
+   "weapon_set": 0
+  },
+  {
+   "id": "ailments25",
+   "weapon_set": 0
+  },
+  {
+   "id": "ailments22",
+   "weapon_set": 0
+  },
+  {
+   "id": "ailments38",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity63",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes73",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "elemental_attacks12",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental_attacks8",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Small6",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Notable6",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed57",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed59",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed60_",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity10",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity5",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity6",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attack41__",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack42",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack43",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack45",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence10",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "criticals43_",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals42",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals38_",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning43",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning41",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold29",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold39__",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes19",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes20-",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes37",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity80",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes9",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity75",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "ailments15",
+   "weapon_set": 0
+  },
+  {
+   "id": "ailments14",
+   "weapon_set": 0
+  },
+  {
+   "id": "ailments16",
+   "weapon_set": 0
+  },
+  {
+   "id": "ailments17",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity81",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "spear3",
+   "weapon_set": 0
+  },
+  {
+   "id": "spear5",
+   "weapon_set": 0
+  },
+  {
+   "id": "spear12",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Small1_1",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "spear1",
+   "weapon_set": 0
+  },
+  {
+   "id": "spear2",
+   "weapon_set": 0
+  },
+  {
+   "id": "spear4",
+   "weapon_set": 0
+  },
+  {
+   "id": "spear9",
+   "weapon_set": 0
+  },
+  {
+   "id": "spear11",
+   "weapon_set": 0
+  },
+  {
+   "id": "spear6",
+   "weapon_set": 0
+  },
+  {
+   "id": "spear13",
+   "weapon_set": 0
+  },
+  {
+   "id": "jewel_slot1970",
+   "weapon_set": 0
+  },
+  {
+   "id": "spear18",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity76",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes8_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "boss_slaying2_",
+   "weapon_set": 0
+  },
+  {
+   "id": "boss_slaying7",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Small2",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Notable1_",
+   "weapon_set": 0
+  },
+  {
+   "id": "boss_slaying4",
+   "weapon_set": 0
+  },
+  {
+   "id": "boss_slaying10",
+   "weapon_set": 0
+  },
+  {
+   "id": "block22",
+   "weapon_set": 0
+  },
+  {
+   "id": "block21",
+   "weapon_set": 0
+  },
+  {
+   "id": "block18",
+   "weapon_set": 0
+  },
+  {
+   "id": "block19",
+   "weapon_set": 0
+  },
+  {
+   "id": "block17",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity106",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity102",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity110",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion26",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion33",
+   "weapon_set": 0
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gem/SkillGemThunderousLeap",
+   "additional_text": "Level 20. Held. Fifth socket: Lightning Attunement, 25% of damage as extra lightning, which feeds the bleeding too.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemLacerateThree",
+    "Metadata/Items/Gems/SupportGemLifetap",
+    "Metadata/Items/Gems/SupportGemDeepCutsTwo",
+    "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+    "Metadata/Items/Gems/SupportGemLightningInfusion"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemHeraldOfBlood",
+   "additional_text": "Level 20. Automatic. Vitality II regenerates 2% of life per second, which pays for most of the leaps.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemVitalityTwo"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "additional_text": "Level 20. Automatic. Up to 30% more Evasion that the printed figures leave out."
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Flying Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{30% increased Projectile Speed with this Weapon}\n<grey>{158% increased Physical Damage}\n<grey>{Adds 5 to 170 Lightning Damage}\n<grey>{Adds 32 to 54 Physical Damage}\n<grey>{+3 to Level of all Melee Skills}\n<grey>{35% increased Magnitude of Damaging Ailments you inflict}\n\nIncreased Physical Damage, Lightning Damage, Melee Skill levels and ailment magnitude. The spear is most of your damage."
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Vaal Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+185 to maximum Life}\n<grey>{97% increased Armour}\n<grey>{+34% to Fire Resistance}\n<grey>{7% additional Physical Damage Reduction}\n\nLife, increased Armour, fire resistance and Physical Damage Reduction. Leave its own skill unused."
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Runeforged Slipstrike Vest}}\n<grey>{+205 to maximum Life}\n<grey>{97% increased Evasion Rating}\n<grey>{+34% to Cold Resistance}\n<grey>{+34% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife, increased Evasion, cold resistance, lightning resistance and chaos resistance. Runeforged for Runic Ward."
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Runeforged Freebooter Cap}}\n<grey>{+165 to maximum Life}\n<grey>{95% increased Evasion Rating}\n<grey>{+34% to Fire Resistance}\n<grey>{+34% to Lightning Resistance}\n\nLife, increased Evasion, fire resistance and lightning resistance. Runeforged for Runic Ward."
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Runeforged Polished Bracers}}\n<grey>{+145 to maximum Life}\n<grey>{Adds 2 to 64 Lightning damage to Attacks}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+34% to Fire Resistance}\n\nLife, Lightning damage to Attacks, Melee Skill levels and fire resistance. Runeforged for Runic Ward."
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Runeforged Drakeskin Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+145 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nMovement speed, life, cold resistance and chaos resistance. Runeforged for Runic Ward."
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+125 to maximum Life}\n<grey>{Adds 2 to 64 Lightning damage to Attacks}\n<grey>{+34% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife, Lightning damage to Attacks, cold resistance and chaos resistance."
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+125 to maximum Life}\n<grey>{Adds 2 to 64 Lightning damage to Attacks}\n<grey>{Leech 7.4% of Physical Attack Damage as Life}\n<grey>{+34% to Lightning Resistance}\n\nLife, Lightning damage to Attacks, life leech and lightning resistance. The leech helps pay for the leap in packs."
+  },
+  {
+   "inventory_id": "Ring3",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+125 to maximum Life}\n<grey>{Adds 2 to 64 Lightning damage to Attacks}\n<grey>{+29 to Strength}\n<grey>{+21% to Chaos Resistance}\n\nLife, Lightning damage to Attacks, Strength and chaos resistance. The slot comes from Unfurled Finger."
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Pearlescent Amulet}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+145 to maximum Life}\n<grey>{6% increased maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+13% to all Elemental Resistances}\n\nLife, increased maximum life, Melee Skill levels and all resistances."
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+165 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife, cold resistance and chaos resistance."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nYour one recovery button."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nHardly used: the leap costs life, not mana.",
+   "slot_x": 1
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Thawing Charm}}\n\nThawing Charm. It triggers by itself when you are frozen; you never press it.",
+   "slot_x": 2
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Stone Charm}}\n\nStone Charm. It triggers by itself when you are stunned, the main risk when you land in a pack.",
+   "slot_x": 3
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Staunching Charm}}\n\nStaunching Charm, for the third charm slot on the belt from maps on. It triggers by itself when you start bleeding.",
+   "slot_x": 4
+  }
+ ]
+}
