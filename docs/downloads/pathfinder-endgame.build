@@ -1,0 +1,714 @@
+{
+ "name": "The Regiment (endgame)",
+ "author": "Low-button builds",
+ "description": "Eight kinds of skeleton march in front of you and do all the killing. You walk, dodge and drink. No skill is pressed, in maps or on bosses.",
+ "ascendancy": "Ranger3",
+ "passives": [
+  {
+   "id": "evasion11",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity25",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity24_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity23_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity31",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity33",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "strength43",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity28",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity29",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity30_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "strength37",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength36",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength38",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "ranger_huntress_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion4",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion39",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion4",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion13",
+   "weapon_set": 0
+  },
+  {
+   "id": "strength39_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "strength40_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "strength50",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "strength79",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "strength76",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes59_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "strength75",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "auras20",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras21",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras23",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger3Small8",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger3Notable8_Choice_",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger3Notable8_1",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield15",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence21",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence20",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence19",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence18",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence17",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence16",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "intelligence6",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes21",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attributes57",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence46",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence47",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_reservation1",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_reservation5",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_reservation4",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger3Small9",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger3Notable9",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence31",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence33",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence35",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_reservation14",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes78",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes62",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes63",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "archon5__",
+   "weapon_set": 0
+  },
+  {
+   "id": "archon1",
+   "weapon_set": 0
+  },
+  {
+   "id": "archon2_",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence51",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "minion_offence7",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence9",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence11__",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence11",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence12_",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence14",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes83",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "witch_sorceress_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence41__",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence71",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes3",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "sentinels5",
+   "weapon_set": 0
+  },
+  {
+   "id": "sentinels4",
+   "weapon_set": 0
+  },
+  {
+   "id": "sentinels1",
+   "weapon_set": 0
+  },
+  {
+   "id": "sentinels2",
+   "weapon_set": 0
+  },
+  {
+   "id": "sentinels10",
+   "weapon_set": 0
+  },
+  {
+   "id": "sentinels9",
+   "weapon_set": 0
+  },
+  {
+   "id": "sentinels3",
+   "weapon_set": 0
+  },
+  {
+   "id": "sentinels11",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence57",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "intelligence56",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "intelligence45",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "intelligence58",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "intelligence59",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "minion_defence28",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence30",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence42",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence35",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence16",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence8",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence10",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence17",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence16",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence52",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "energy_shield9",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield22",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield36",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield29",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield41",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield38",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger3Small5",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger3Notable5",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence43",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "intelligence44",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "attributes77_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "intelligence36_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "minion_offence20",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence23",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence15",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence24_",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence21_",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence25",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence13",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence15",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence63__",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "AscendancyRanger3Small4",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyRanger3Notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence62",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "attributes56",
+   "weapon_set": 0,
+   "additional_text": "Allocate Defences"
+  },
+  {
+   "id": "evasion_and_energy_shield20",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield18",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield12_",
+   "weapon_set": 0
+  },
+  {
+   "id": "jewel_slot2006",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence10_",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_offence26",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras25",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_reservation11",
+   "weapon_set": 0
+  },
+  {
+   "id": "minion_defence19",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield39",
+   "weapon_set": 0
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalBrute",
+   "additional_text": "Level 19. Automatic. Walks up and swings slowly for large physical hits. The main damage once you have it. Set the gem to 5 in the skills panel.",
+   "support_skills": [
+    "Metadata/Items/Gem/SupportGemMuster",
+    "Metadata/Items/Gems/SupportGemBrutalityTwo",
+    "Metadata/Items/Gems/SupportGemHeavySwing",
+    "Metadata/Items/Gem/SupportGemHeft",
+    "Metadata/Items/Gems/SupportGemMinionMastery"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalSniper",
+   "additional_text": "Level 19. Automatic. Shoots from range.",
+   "support_skills": [
+    "Metadata/Items/Gem/SupportGemMuster",
+    "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+    "Metadata/Items/Gems/SupportGemBrutalityTwo",
+    "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+    "Metadata/Items/Gems/SupportGemMinionMastery"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalReaver",
+   "additional_text": "Level 19. Automatic. Fast melee. Its own damage is modest; it is here as one more kind for Muster.",
+   "support_skills": [
+    "Metadata/Items/Gem/SupportGemMuster",
+    "Metadata/Items/Gems/SupportGemBrutalityTwo",
+    "Metadata/Items/Gems/SupportGemHeavySwing",
+    "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+    "Metadata/Items/Gems/SupportGemMinionMastery"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalArsonist",
+   "additional_text": "Level 19. Automatic. Throws fire bombs that hit an area.",
+   "support_skills": [
+    "Metadata/Items/Gem/SupportGemMuster",
+    "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+    "Metadata/Items/Gems/SupportGemFirePenetrationTwo",
+    "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+    "Metadata/Items/Gems/SupportGemMinionMastery"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalFrostMage",
+   "additional_text": "Level 19. Automatic. Cold bolts from range. Another kind for Muster.",
+   "support_skills": [
+    "Metadata/Items/Gem/SupportGemMuster",
+    "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+    "Metadata/Items/Gems/SupportGemElementalPenetration",
+    "Metadata/Items/Gems/SupportGemColdInfusion",
+    "Metadata/Items/Gems/SupportGemMinionMastery"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalStormMage",
+   "additional_text": "Level 19. Automatic. Lightning bolts from range. Another kind for Muster.",
+   "support_skills": [
+    "Metadata/Items/Gem/SupportGemMuster",
+    "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+    "Metadata/Items/Gems/SupportGemElementalPenetration",
+    "Metadata/Items/Gems/SupportGemElementalFocus",
+    "Metadata/Items/Gems/SupportGemMinionMastery"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalCleric",
+   "additional_text": "Level 19. Automatic. Deals no damage. Heals the others and revives one fallen skeleton every 5 seconds.",
+   "support_skills": [
+    "Metadata/Items/Gem/SupportGemLastGasp",
+    "Metadata/Items/Gems/SupportGemMinionMastery",
+    "Metadata/Items/Gems/SupportGemElementalArmy"
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 19 Skeletal Warrior Minion}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{57% increased Spirit}\n<grey>{Allies in your Presence deal 96% increased Damage}\n<grey>{Allies in your Presence have 15% increased Attack Speed}\n<grey>{Allies in your Presence have +15% to all Elemental Resistances}\n\nMinion levels, Spirit and ally damage as prefixes, ally resistances as the first suffix. Primate Idol in the socket if you have one. Attack speed is the fifth modifier; do without it until it drops."
+  },
+  {
+   "inventory_id": "Offhand1",
+   "additional_text": "<yellow>{<b>{Ornate Buckler}}\n<grey>{Grants Skill: Parry}\n<grey>{+170 to maximum Life}\n<grey>{104% increased Evasion Rating}\n<grey>{+34% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife, then increased Evasion, then the resistance you lack. The buckler blocks on its own; never press Parry. The base name exists at two levels: the level 54 version is enough."
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Soaring Mask}}\n<grey>{+155 to maximum Life}\n<grey>{90% increased Evasion and Energy Shield}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+34% to Cold Resistance}\n\n+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance. Greater Body Rune in the socket."
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Assassin Garb}}\n<grey>{+185 to maximum Life}\n<grey>{+56 to Spirit}\n<grey>{94% increased Evasion and Energy Shield}\n<grey>{+34% to Lightning Resistance}\n<grey>{Gain Deflection Rating equal to 22% of Evasion Rating}\n\n+ to Spirit and life are both needed. Then a resistance and increased Evasion and Energy Shield. Deflection is the fifth modifier and the first to give up."
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Vaal Wraps}}\n<grey>{+150 to maximum Life}\n<grey>{90% increased Evasion and Energy Shield}\n<grey>{+37% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife and fire resistance, then chaos resistance."
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Quickslip Shoes}}\n<grey>{30% increased Movement Speed}\n<grey>{+150 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nMovement speed first, then life, then a resistance."
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+48 to Spirit}\n<grey>{+145 to maximum Life}\n<grey>{+3 to Level of all Minion Skills}\n\nSolar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+118 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n<grey>{+30 to Intelligence}\n\nLife and the resistances you lack. Intelligence covers the level 19 gems."
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+118 to maximum Life}\n<grey>{+34% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife and the resistances you lack, then chaos resistance."
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Flasks gain 0.29 charges per Second}\n<grey>{+170 to maximum Life}\n<grey>{+34% to Fire Resistance}\n<grey>{+34% to Cold Resistance}\n\nLife and two resistances."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nThe best life flask your level allows. Your only key press in a fight."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nNothing here costs mana. The slot has to hold something, so carry any mana flask.",
+   "slot_x": 1
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Thawing Charm}}\n\nBeing frozen is how a walking character dies.",
+   "slot_x": 2
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Stone Charm}}\n\nBreaks stuns.",
+   "slot_x": 3
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Antidote Charm}}\n\nRemoves poison, which Evasion does not stop once it is on you.",
+   "slot_x": 4
+  }
+ ]
+}

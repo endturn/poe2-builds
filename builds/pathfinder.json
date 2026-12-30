@@ -1,0 +1,1958 @@
+{
+ "slug": "pathfinder",
+ "name": "The Regiment",
+ "class": "Ranger",
+ "ascendancy": "Pathfinder",
+ "default_attribute": "Intelligence",
+ "tagline": "Eight kinds of skeleton march in front of you and do all the killing. You walk, dodge and drink. No skill is pressed, in maps or on bosses.",
+ "buttons": {
+  "maps": "0",
+  "bosses": "0",
+  "maps_detail": "From your first sceptre and skeleton gem, early in Act 1: nothing. Every skeleton is a Spirit reservation, attacks on its own and comes back on its own. Before that, hold your bow's basic attack.",
+  "bosses_detail": "Nothing. Stay within about a screen of the skeletons, dodge, and drink the life flask. The skeleton gems do have Command skills (a gas arrow, a warcry, an ice armour). Each one is a press on a cooldown of a few seconds and costs mana. This build uses none of them and no figure on this page includes one."
+ },
+ "summary": [
+  "The Regiment is a skeleton army on a Ranger. A sceptre gives the Spirit and two free Warriors. Your Spirit then holds one of every kind of skeleton, and Brutes with whatever is left. The Muster support makes each of them hit harder for every different kind you have.",
+  "We looked for damage in the Pathfinder ascendancy first and found none that runs without a key. What it does have is Path Seeker, which lets a Ranger spend points from the Sorceress start and gives extra points to do it with. The minion clusters are 16 points from there. The other three choices make you hard to kill, which suits someone who only walks.",
+  "At level 90 Path of Building gives the group 120,290 damage per second on its default boss, and gives you an effective hit pool of 24,203. Nobody on the ladder has shown this exact character clearing tier 15, so read \"Verify in game\". Choose it if you want to walk and stay alive. If you only want the strongest skeleton army, play a Witch."
+ ],
+ "how_it_works": [
+  {
+   "title": "Eight kinds, one support",
+   "text": "Muster: Supported Undead Minions deal 7% more damage for each different type of Reviving Undead Minion you have summoned. Warrior, Brute, Sniper, Reaver, Arsonist, Frost Mage, Storm Mage and Cleric make eight. At level 90 the group does 120,290 damage per second with Muster and 74,999 with that socket empty. That is why one of each is worth its Spirit even where a single kind is weak."
+  },
+  {
+   "title": "Who does what",
+   "text": "On the default boss at level 90 five Brutes are 63% of the damage (15,275 each). The Sniper (9,084), Arsonist (5,823), Storm Mage (5,720) and Frost Mage (4,234) together are 21%, the two Warriors 12% and the Reaver 4%. In a map the shares are nearly the same on paper (124,241 on a normal monster), but the ranged four hit first and the Arsonist hits groups, so they matter more there than their share says."
+  },
+  {
+   "title": "Setting it up",
+   "text": "Socket each gem in the skills panel, open it and set how many you want. That is done once, and again after you change gear. The skeletons stay with you through areas. A dead one revives by itself; the Cleric brings one back every 5 seconds."
+  },
+  {
+   "title": "Where the Spirit comes from",
+   "text": "At level 90: 100 from three campaign rewards, 100 from the sceptre raised by 57%, 56 from the body armour and 60 from the amulet, 373 in all. Lord of Horrors then makes every minion reserve about 11% less. A Brute costs 48 before that."
+  },
+  {
+   "title": "What Path Seeker does here",
+   "text": "Path of the Sorceress grants 4 passive points and lets you allocate from the Sorceress's starting point. The two small Passive Points nodes add one each, so you have 6 more points than another character of your level. The tree then has two separate halves: a Ranger half with Evasion and Warlord Leader, and a Sorceress half with the minion clusters."
+  },
+  {
+   "title": "What keeps you alive",
+   "text": "Traveller's Wisdom lets attribute nodes give 5% increased Armour, Evasion and Energy Shield instead. Thirteen nodes use it at level 90, and the hit pool is 24,203 with them and 21,099 without. Sustainable Practices lets 60% of Evasion also reduce elemental damage. At 4,658 Evasion that counts like 2,795 Armour against fire, cold and lightning: about 22% off a hit of 1,000 but only 5% off one of 5,000 (our arithmetic with the game's armour formula). It is worth 2,306 of the hit pool. Many small hits matter less; one large hit is hardly changed."
+  },
+  {
+   "title": "What keeps the skeletons alive",
+   "text": "Skeletons have no resistance of their own. The tree, Living Death above all, brings them to 78% elemental and 63% chaos resistance and 20% less physical damage taken from Left Hand of Darkness. A level 90 Brute has 15,955 life, a mage about 6,000. Feeding Frenzy II (35% more damage dealt, 30% more taken) sits only on the ranged ones."
+  },
+  {
+   "title": "Why nothing in the ascendancy deals the damage",
+   "text": "Poison: Herald of Plague spreads poison only from enemies you kill yourself, and here the minions kill. Ravenous Swarm can apply poison for Spirit, but a test at level 90 gave it 916 damage per second. Movement: Cast on Dodge needs about eight dodge rolls for one spell, and no node deals damage from sprinting. Flasks: the only one that deals damage is a unique. Explosive Concoction, the held option, showed 5,213 damage per second in a rough test and burns about 8 flask charges a second against at most 3 coming in, so a boss outlasts the flask in 10 to 15 seconds."
+  }
+ ],
+ "strengths": [
+  "Zero skills pressed from early Act 1 to tier 15, on bosses too. No curse, mark or offering to keep up.",
+  "120,290 damage per second in Path of Building for the group at level 90 on the default boss; 111,079 without the Primate Idol.",
+  "Effective hit pool: 11,066 at level 65, 18,496 at 78 and 24,203 at 90. At 90 it comes from 2,939 life, 1,977 Energy Shield, 4,658 Evasion, 22% block and the elemental reduction of Sustainable Practices, which alone is worth 2,306 of it.",
+  "Chaos resistance 34% at level 65 and 75% from level 78.",
+  "Relentless Pursuit: your speed is unaffected by Slows.",
+  "No mana, no accuracy, no weapon damage to look after, and no unique item.",
+  "Four damage types, so no single monster resistance stops the group."
+ ],
+ "weaknesses": [
+  "You do not choose targets. The skeletons attack what they like, and a boss that moves away costs time.",
+  "One large physical hit is still the way to die: 3,399 at level 65, 4,264 at 78, 4,916 at 90. The ascendancy's reduction is for elements only. We tried a Runeforged buckler, which adds only 35 to that number, and a Greater Body Rune in the helmet, which adds 86 and is now in the list. Step out of slams.",
+  "The first act is thin: 723 hit pool and 480 against a single physical hit at level 15.",
+  "Brutes and Clerics need level 52. Until then the group is weaker; Act 2 is the slowest part (479 damage per second on the default boss, 1,263 on a normal monster).",
+  "If skeletons die faster than they revive, Muster loses kinds and everybody's damage drops with it. Each missing kind costs the others about 5%.",
+  "A Witch gets more minion damage from the same number of points. This version trades that for a sturdier body.",
+  "Ten good items are needed for the listed numbers, and Spirit has to be on three of them.",
+  "Path of Building's boss does not move, dodge or kill skeletons. Real boss damage will be lower."
+ ],
+ "originality": "Skeleton armies are standard on the Infernalist: of 570 self-found ones 44% run Storm Mages, 48% a Cleric and 57% Skeletal Warriors. The skeletons themselves are not new. What is different: Brutes as the main damage (87 of 10,422 self-found characters use them at all), one of every kind for Muster, no offering, no Command skill, no Demon Magus or Raging Spirits, and a Pathfinder underneath. We found no published Pathfinder guide that does this. Call it a known army on an unusual body.",
+ "evidence": "Pathfinder is about 2% of the self-found ladder, and its published guides are poison bows and concoctions, so nothing there proves this build. The parts are proven elsewhere: 514 of 10,422 self-found characters use a Skeletal Cleric, 283 Storm Mages, 160 Snipers. All damage and defence figures here come from Path of Building with the listed gear, the default boss unless the text says normal monster. Monster life is from its tables: 6,555 at level 65, 23,118 at 78 and 24,852 at 79, before map modifiers.",
+ "verify_in_game": [
+  {
+   "claim": "The group clears tier 15 at walking pace. In Path of Building one Brute hit averages 23,816 on a normal monster at level 90; a level 79 monster has 24,852 life before map modifiers.",
+   "status": "unverified",
+   "if_false": "Stay in tiers 8 to 12 and put Feeding Frenzy II on the Brutes in place of Minion Mastery: 137,059 for the group instead of 120,290, at the price of 30% more damage taken by them."
+  },
+  {
+   "claim": "Skeletons survive tier 15 well enough to keep all eight kinds up. A Brute has 15,955 life, 78% elemental and 63% chaos resistance; a mage has about 6,000 life.",
+   "status": "unverified",
+   "if_false": "Replace Feeding Frenzy II on the three casters and the Sniper with Elemental Army or Last Gasp, and drop the fifth Brute for a second and third Cleric."
+  },
+  {
+   "claim": "Path of the Sorceress lets a Ranger allocate from the Sorceress start with no link to the Ranger half, and grants 4 points.",
+   "status": "confirmed",
+   "if_false": "The text of both nodes says so. If your client disagrees, take Path of the Sorceress first and look at the Sorceress start before you spend a point."
+  },
+  {
+   "claim": "The points from Path Seeker and the two Passive Points nodes come on top of the level and quest points (119 at level 90).",
+   "status": "inferred",
+   "if_false": "You have fewer points: leave out the single points listed last at level 90."
+  },
+  {
+   "claim": "Muster counts the sceptre's free Warriors and the Cleric as kinds, so eight in all. Both are Reviving Undead. Path of Building counts them.",
+   "status": "inferred",
+   "if_false": "Each kind that does not count costs the others about 5% of their damage. Nothing changes in how you play."
+  },
+  {
+   "claim": "Attribute nodes offer the 5% Defences option once Traveller's Wisdom is allocated. The node text says so and Path of Building applies it.",
+   "status": "inferred",
+   "if_false": "Take Strength on them. The hit pool at level 90 is then 21,099."
+  },
+  {
+   "claim": "The sceptre's Warriors follow and fight in a Ranger's hands as they do in a Witch's. Sceptres have no class limit.",
+   "status": "inferred",
+   "if_false": "The Warriors are 12% of the damage. The rest does not depend on them."
+  },
+  {
+   "claim": "The skeletons keep up with a walking character. Relentless Fallen gives them 20% increased Movement Speed.",
+   "status": "inferred",
+   "if_false": "Stop for a moment when a pack is near. Minions left far behind return to you."
+  },
+  {
+   "claim": "Bosses die in a reasonable time although the skeletons choose their own targets and lose time when a boss moves.",
+   "status": "unverified",
+   "if_false": "Stand on the far side of the boss so that the group has to stay on it, and finish the +3 sceptre before pinnacle bosses."
+  }
+ ],
+ "guild_handoffs": [
+  {
+   "item": "Hallowed Sceptre with +3 or +4 to Level of all Minion Skills and increased Spirit",
+   "why": "The largest single upgrade: +4 takes the group from 120,290 to 134,851. Optional: the listed +3 is enough."
+  },
+  {
+   "item": "Primate Idol",
+   "why": "One, for the sceptre: 111,079 without it, 120,290 with it. Optional."
+  },
+  {
+   "item": "Diamonds or Rubies with minion damage or minion life",
+   "why": "One socket from level 90. Optional."
+  }
+ ],
+ "crafting": [
+  {
+   "slot": "Weapon 1 (sceptre)",
+   "steps": [
+    "Base: any sceptre that grants Skeletal Warrior: Rattling, Lupine (level 12), Ochre (21), Devouring (33), Aromatic (54), Hallowed (61).",
+    "Prefixes: + to Level of all Minion Skills (+2 from item level 25, +3 from 55, +4 from 78), increased Spirit (51-55% from item level 60, 56-60% from 75), Allies in your Presence deal increased Damage (75-89% from 60, 90-104% from 70).",
+    "Suffixes: Allies in your Presence have + to all Elemental Resistances, then increased Attack Speed. Minions have increased maximum Life is a good third.",
+    "Take minion levels and Spirit on any sceptre you find; ally damage can wait."
+   ]
+  },
+  {
+   "slot": "Amulet and helmet",
+   "steps": [
+    "+ to Level of all Minion Skills is a suffix on both: +1 from item level 5, +2 from 41, and +3 on amulets from 75.",
+    "Solar Amulet for its Spirit implicit. + to Spirit and life as prefixes.",
+    "The helmet also carries life and a resistance."
+   ]
+  },
+  {
+   "slot": "Body Armour",
+   "steps": [
+    "Bases with both Evasion and Energy Shield.",
+    "Prefixes: + to Spirit (from item level 16; 54-56 from 65), life, then increased Evasion and Energy Shield.",
+    "Suffixes: a resistance first. Deflection last."
+   ]
+  },
+  {
+   "slot": "Gloves, boots, buckler, rings, belt",
+   "steps": [
+    "Life first, then resistances. Movement speed before life on boots.",
+    "Use resistance essences on a magic item to fill a gap, then a Regal Orb.",
+    "From level 65 look for chaos resistance: buckler, gloves, boots and both rings carry it at level 78."
+   ]
+  },
+  {
+   "slot": "Sockets",
+   "steps": [
+    "Body Runes in armour from Act 3, Greater Body Runes from Act 6.",
+    "A Greater Desert or Glacial Rune in the body armour fills the last resistance gap.",
+    "Primate Idol in the sceptre."
+   ]
+  }
+ ],
+ "endgame": {
+  "atlas": "Favour open maps where the group can reach things. Avoid narrow corridors, because Brutes queue behind each other. Skip modifiers that penetrate elemental resistance, reduce minion or ally effects, or add extra physical damage. Skip maps with several bosses until the sceptre is finished.",
+  "upgrades": [
+   "Sceptre with +4 to Level of all Minion Skills (item level 78): 134,851 for the group instead of 120,290.",
+   "Feeding Frenzy II on the Brutes in place of Minion Mastery: 137,059. Only if they never die.",
+   "A sixth Brute in place of the Frost Mage: 125,084. You lose a ranged attacker and a kind for Muster, which is already counted in that figure.",
+   "More Spirit on body armour and amulet. Another 32 buys a sixth Brute without giving anything up.",
+   "Perfect Body Runes (+90 life) in place of Greater ones: 76 more hit pool for the one in the body armour, so do it last.",
+   "A fifth good modifier on gloves, boots and rings: deflection on the gloves, a second resistance on the boots."
+  ],
+  "pinnacle": "The quest versions of the Arbiters allow unlimited revives, and the plan does not change: stay near the skeletons, dodge, drink. Path of Building's 120,290 is against a boss that stands still and never kills a skeleton. Expect a real fight to give much less. Repeatable pinnacle versions are not a goal for this build."
+ },
+ "config": {},
+ "stages": [
+  {
+   "id": "act1",
+   "label": "Act 1",
+   "level": 15,
+   "goal": "Get a sceptre as early as you can. Snipers, an Arsonist and two free Warriors do the killing.",
+   "passives": [
+    {
+     "node": "#1140",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#15507",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#48401",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#10909",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#16489",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#28556",
+     "attr": "Dexterity"
+    },
+    {
+     "node": "#59881",
+     "attr": "Dexterity"
+    },
+    {
+     "node": "#54417",
+     "attr": "Dexterity"
+    },
+    {
+     "node": "#49657",
+     "attr": "Dexterity"
+    },
+    {
+     "node": "#63526",
+     "attr": "Strength"
+    },
+    {
+     "node": "#28370",
+     "attr": "Strength"
+    },
+    {
+     "node": "#7628",
+     "attr": "Strength"
+    },
+    "Blur",
+    "Catlike Agility",
+    "Backup Plan"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gembloom Skull",
+    "Head of the Winter Wolf",
+    "Candlemass' Essence"
+   ],
+   "passive_points": 18,
+   "passive_notes": "Straight to Blur and Catlike Agility for Evasion and movement speed, then along the road to Backup Plan. The attribute nodes on the way pay for gem requirements: five Intelligence, four Dexterity, three Strength.",
+   "skills": [
+    {
+     "gem": "Skeletal Sniper",
+     "level": 5,
+     "supports": [
+      "Rapid Attacks I",
+      "Brutality I"
+     ],
+     "full_dps": true,
+     "count": 3,
+     "main": true,
+     "note": "Automatic. Shoots from range. Set the gem to 3 in the skills panel."
+    },
+    {
+     "gem": "Skeletal Arsonist",
+     "level": 5,
+     "supports": [
+      "Elemental Army",
+      "Last Gasp"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Throws fire bombs that hit an area."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 5,
+     "supports": [
+      "Brutality I",
+      "Rapid Attacks I"
+     ],
+     "full_dps": true,
+     "note": "Automatic and free: the sceptre grants two Warriors that reserve no Spirit. They stand in front."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: MAGIC\nLupine Sceptre\nItem Level: 13\nImplicits: 1\nGrants Skill: Level 5 Skeletal Warrior Minion\n29% increased Spirit\n+10 to Intelligence",
+     "advice": "The one item that matters. Any sceptre that grants Skeletal Warrior. Increased Spirit first: it decides how many skeletons you have."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: MAGIC\nPlated Buckler\nItem Level: 12\nImplicits: 1\nGrants Skill: Parry\n+24 to maximum Life",
+     "advice": "Any buckler with life. Never press Parry."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: MAGIC\nFace Mask\nItem Level: 14\n+22 to maximum Life\n+11% to Lightning Resistance",
+     "advice": "Any helmet with life."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: MAGIC\nWaxed Jacket\nItem Level: 13\n+25 to maximum Life\n+10% to Cold Resistance",
+     "advice": "Evasion and Energy Shield body armour with life. Cold resistance helps against Count Geonor."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: MAGIC\nSuede Bracers\nItem Level: 9\n+21 to maximum Life",
+     "advice": "Any gloves with life."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: MAGIC\nLaced Boots\nItem Level: 12\n10% increased Movement Speed\n+10% to Fire Resistance",
+     "advice": "Movement speed first. Check the vendor after every level."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 10\nImplicits: 1\n+12 to Intelligence\n+20 to maximum Life",
+     "advice": "Life, or Intelligence if a gem asks for it."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 13\nImplicits: 1\n+25% to Cold Resistance\n+22 to maximum Life",
+     "advice": "Cold resistance for Count Geonor."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 10\nImplicits: 1\n+24% to Fire Resistance\n+21 to maximum Life",
+     "advice": "Life or a resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 10\n+24 to maximum Life",
+     "advice": "Any belt with life."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGreater Life Flask",
+     "advice": "The best life flask your level allows. Your only key press in a fight."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGreater Mana Flask",
+     "advice": "Nothing here costs mana. The slot has to hold something, so carry any mana flask."
+    }
+   ],
+   "gear_priorities": [
+    "Increased Spirit on the sceptre.",
+    "Movement speed on boots.",
+    "Life.",
+    "Cold resistance before Count Geonor."
+   ],
+   "notes": [
+    "Buttons: 1 until you hold a sceptre and one skeleton gem, then 0.",
+    "Before that, hold your bow's basic attack. A Rattling Sceptre has no level requirement and gives 100 Spirit and two Warriors. From then on, put the first Uncut Spirit Gem into Skeletal Sniper.",
+    "Add Snipers as the reservation allows: 65 Spirit each at gem level 2, 41 at level 4, 37 at level 5. The Arsonist needs character level 6.",
+    "No skill costs mana, so there is no mana to look after.",
+    "Path of Building shows 5 damage per second for one Sniper against its default boss, which is a pinnacle boss and far too tough a yardstick for level 15. Against a normal monster it is 17 each and 90 for the whole group. Spirit left over: 1."
+   ],
+   "config": {}
+  },
+  {
+   "id": "act2",
+   "label": "Act 2",
+   "level": 31,
+   "goal": "Do the Trial of the Sekhemas at level 22 and take Path Seeker: 5 extra passive points and a second place on the tree to spend them.",
+   "passives": [
+    {
+     "node": "#41646",
+     "attr": "Dexterity"
+    },
+    {
+     "node": "#48670",
+     "attr": "Dexterity"
+    },
+    {
+     "node": "#51299",
+     "attr": "Dexterity"
+    },
+    {
+     "node": "#35265",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#31903",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#38876",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#61490",
+     "attr": "Intelligence"
+    },
+    "Warlord Leader",
+    "#12183",
+    "#12795",
+    {
+     "node": "#56216",
+     "attr": "Strength"
+    },
+    {
+     "node": "#9485",
+     "attr": "Strength"
+    },
+    {
+     "node": "#60685",
+     "attr": "Strength"
+    },
+    {
+     "node": "#1826",
+     "attr": "Strength"
+    },
+    {
+     "node": "#39037",
+     "attr": "Dexterity"
+    },
+    {
+     "node": "#57710",
+     "attr": "Dexterity"
+    },
+    {
+     "node": "#8616",
+     "attr": "Dexterity"
+    },
+    {
+     "node": "#46819",
+     "attr": "Dexterity"
+    },
+    {
+     "node": "#14543",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#49512",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#15885",
+     "attr": "Intelligence"
+    },
+    "#22783",
+    "#17501",
+    "#54036"
+   ],
+   "ascendancy": [
+    "#12183",
+    "Path Seeker",
+    "Path of the Sorceress"
+   ],
+   "quest": [
+    "Sisters of Garukhan",
+    {
+     "node": "Clan Relics",
+     "choice": "Kabala Clan Relic"
+    }
+   ],
+   "passive_points": 43,
+   "passive_notes": "Levels 16-21: go on along the road to Warlord Leader (Allies in your Presence deal 40% increased Damage). At level 22 Path of the Sorceress opens the Sorceress start. Walk from there to the three Minion Damage nodes.",
+   "skills": [
+    {
+     "gem": "Skeletal Reaver",
+     "level": 9,
+     "supports": [
+      "Brutality II",
+      "Elemental Army"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Fast melee. Its own damage is modest; it is a second body in melee."
+    },
+    {
+     "gem": "Skeletal Sniper",
+     "level": 9,
+     "supports": [
+      "Rapid Attacks I",
+      "Brutality II"
+     ],
+     "full_dps": true,
+     "count": 4,
+     "main": true,
+     "note": "Automatic. Shoots from range. Set the gem to 4 in the skills panel."
+    },
+    {
+     "gem": "Skeletal Arsonist",
+     "level": 9,
+     "supports": [
+      "Elemental Army",
+      "Fire Penetration"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Throws fire bombs that hit an area."
+    },
+    {
+     "gem": "Skeletal Frost Mage",
+     "level": 9,
+     "supports": [
+      "Elemental Army",
+      "Elemental Penetration"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Cold bolts from range."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 9,
+     "supports": [
+      "Brutality II",
+      "Elemental Army"
+     ],
+     "full_dps": true,
+     "note": "Automatic and free: the sceptre grants two Warriors that reserve no Spirit. They stand in front."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nMuster Call\nOchre Sceptre\nItem Level: 28\nImplicits: 1\nGrants Skill: Level 9 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\n35% increased Spirit\nMinions have 28% increased maximum Life",
+     "advice": "Minion levels (+2 from item level 25) and increased Spirit. Look at every sceptre the vendors sell."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nTrail Guard\nSpiked Buckler\nItem Level: 28\nImplicits: 1\nGrants Skill: Parry\n+47 to maximum Life\n+18% to Cold Resistance\n+18% to Lightning Resistance",
+     "advice": "Life, then the resistance you lack. The buckler blocks on its own; never press Parry."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nTrail Crown\nVeiled Mask\nItem Level: 28\n+47 to maximum Life\n+1 to Level of all Minion Skills\n+18% to Fire Resistance",
+     "advice": "+ to Level of all Minion Skills first (+1), then life, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nTrail Hide\nWayfarer Jacket\nItem Level: 28\n+50 to maximum Life\n+35 to Spirit\n+20% to Cold Resistance",
+     "advice": "+ to Spirit and life are both needed. Then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nTrail Grip\nLinen Wraps\nItem Level: 26\n+44 to maximum Life\n+17% to Lightning Resistance\n+17% to Fire Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nTrail Step\nThreaded Shoes\nItem Level: 30\n15% increased Movement Speed\n+42 to maximum Life\n+17% to Cold Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nTrail Charm\nSolar Amulet\nItem Level: 31\nImplicits: 1\n+12 to Spirit\n+35 to Spirit\n+44 to maximum Life\n+1 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n+42 to maximum Life\n+17% to Lightning Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+41 to maximum Life\n+17% to Cold Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 28\nImplicits: 1\n25% increased Flask Charges gained\n+48 to maximum Life\n+18% to Lightning Resistance\n+17% to Fire Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nColossal Life Flask",
+     "advice": "The best life flask your level allows. Your only key press in a fight."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nColossal Mana Flask",
+     "advice": "Nothing here costs mana. The slot has to hold something, so carry any mana flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is how a walking character dies."
+    }
+   ],
+   "gear_priorities": [
+    "Spirit: sceptre, body armour (from item level 16) and amulet. 236 of 247 is in use.",
+    "Minion levels on sceptre, helmet and amulet.",
+    "Resistances: each act takes 10% off. The listed gear is a little short on fire (67%) and cold (72%).",
+    "Life."
+   ],
+   "notes": [
+    "Buttons: 0 in maps and on bosses.",
+    "The Reaver needs level 31. Until then keep a fifth Sniper.",
+    "No skill costs mana, so there is no mana to look after.",
+    "The figure on the page is one Sniper on the default boss (48). The whole group is 479 there and 1,263 on a normal monster.",
+    "Hit pool 2,354; largest physical hit survived 1,000. Let the skeletons go in first.",
+    "Spirit left over: 11, less than any skeleton costs."
+   ],
+   "config": {}
+  },
+  {
+   "id": "act3",
+   "label": "Act 3",
+   "level": 45,
+   "goal": "Lord of Horrors, the first Muster gems and the Storm Mage. The regiment has six kinds of skeleton.",
+   "passives": [
+    "#36676",
+    "#46454",
+    "Vile Mending",
+    "Entropic Incarnation",
+    {
+     "node": "#11679",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#61042",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#44344",
+     "attr": "Intelligence"
+    },
+    "#28092",
+    "#43842",
+    "#5695",
+    {
+     "node": "#50104",
+     "attr": "Intelligence"
+    },
+    "#22331",
+    "Lord of Horrors",
+    {
+     "node": "#44495",
+     "attr": "Intelligence"
+    },
+    "Pure Energy"
+   ],
+   "ascendancy": [
+    "#36676",
+    "Traveller's Wisdom"
+   ],
+   "quest": [
+    "Gemrot Skull",
+    "The Flame Core",
+    {
+     "node": "Venom Draught",
+     "choice": "Venom Draught of the Veil"
+    }
+   ],
+   "passive_points": 62,
+   "passive_notes": "Traveller's Wisdom lets every attribute node you take from now on give 5% increased Armour, Evasion and Energy Shield instead. Only take that option once your Intelligence is covered: here from Act 4 on. Lord of Horrors makes minions reserve about 11% less Spirit.",
+   "skills": [
+    {
+     "gem": "Skeletal Reaver",
+     "level": 11,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Elemental Army"
+     ],
+     "full_dps": true,
+     "count": 2,
+     "note": "Automatic. Fast melee. Its own damage is modest; it is here as one more kind for Muster. Set the gem to 2 in the skills panel."
+    },
+    {
+     "gem": "Skeletal Sniper",
+     "level": 11,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy I",
+      "Brutality II"
+     ],
+     "full_dps": true,
+     "count": 4,
+     "main": true,
+     "note": "Automatic. Shoots from range. Set the gem to 4 in the skills panel."
+    },
+    {
+     "gem": "Skeletal Arsonist",
+     "level": 11,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy I",
+      "Fire Penetration"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Throws fire bombs that hit an area."
+    },
+    {
+     "gem": "Skeletal Frost Mage",
+     "level": 11,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy I",
+      "Elemental Penetration"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Cold bolts from range. Another kind for Muster."
+    },
+    {
+     "gem": "Skeletal Storm Mage",
+     "level": 11,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy I",
+      "Elemental Penetration"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Lightning bolts from range. Another kind for Muster."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 11,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Elemental Army"
+     ],
+     "full_dps": true,
+     "note": "Automatic and free: the sceptre grants two Warriors that reserve no Spirit. They stand in front."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nMuster Call\nDevouring Sceptre\nItem Level: 44\nImplicits: 1\nGrants Skill: Level 11 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\n41% increased Spirit\nMinions have 33% increased maximum Life",
+     "advice": "Minion levels, then increased Spirit, then minion life."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nTrail Guard\nEdged Buckler\nItem Level: 44\nImplicits: 1\nGrants Skill: Parry\n+84 to maximum Life\n+23% to Fire Resistance\n+22% to Lightning Resistance",
+     "advice": "Life, then the resistance you lack. The buckler blocks on its own; never press Parry."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nTrail Crown\nTribal Mask\nItem Level: 44\nSockets: S\nRune: Body Rune\n+84 to maximum Life\n+1 to Level of all Minion Skills\n+23% to Cold Resistance",
+     "advice": "+ to Level of all Minion Skills first (+1), then life, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nTrail Hide\nScalper's Jacket\nItem Level: 44\nSockets: S\nRune: Body Rune\n+88 to maximum Life\n+40 to Spirit\n+23% to Cold Resistance",
+     "advice": "+ to Spirit and life are both needed. Then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nTrail Grip\nSpiral Wraps\nItem Level: 44\n+82 to maximum Life\n+22% to Fire Resistance\n+22% to Lightning Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nTrail Step\nHunting Shoes\nItem Level: 44\n20% increased Movement Speed\n+80 to maximum Life\n+23% to Cold Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nTrail Charm\nSolar Amulet\nItem Level: 44\nImplicits: 1\n+12 to Spirit\n+39 to Spirit\n+82 to maximum Life\n+1 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 44\nImplicits: 1\n+25% to Fire Resistance\n+80 to maximum Life\n+22% to Lightning Resistance\n+22% to Cold Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 44\nImplicits: 1\n+25% to Lightning Resistance\n+80 to maximum Life\n+22% to Cold Resistance\n+9% to Chaos Resistance",
+     "advice": "Life and the resistances you lack, then chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 44\nImplicits: 1\n25% increased Flask Charges gained\n+85 to maximum Life\n+22% to Fire Resistance\n+23% to Lightning Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nGargantuan Life Flask",
+     "advice": "The best life flask your level allows. Your only key press in a fight."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nGargantuan Mana Flask",
+     "advice": "Nothing here costs mana. The slot has to hold something, so carry any mana flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is how a walking character dies."
+    }
+   ],
+   "gear_priorities": [
+    "Spirit on sceptre, body armour and Solar Amulet.",
+    "75% elemental resistances: done with the listed gear.",
+    "Minion levels.",
+    "Life."
+   ],
+   "notes": [
+    "Buttons: 0.",
+    "The Storm Mage needs level 41 and Muster level 33. Muster counts kinds, not bodies: six kinds here.",
+    "No skill costs mana, so there is no mana to look after.",
+    "The figure on the page is one Sniper on the default boss. The whole group is 2,479 there and 4,271 on a normal monster.",
+    "Spirit left over: 15, less than any skeleton costs."
+   ],
+   "config": {}
+  },
+  {
+   "id": "act4",
+   "label": "Act 4",
+   "level": 53,
+   "goal": "Skeletal Brutes and a Cleric from level 52. All eight kinds are in from here on.",
+   "passives": [
+    {
+     "node": "#23382",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#59093",
+     "attr": "Intelligence"
+    },
+    {
+     "node": "#4140",
+     "attr": "Intelligence"
+    },
+    "Bringer of Order",
+    "Silent Guardian",
+    "Holy Protector",
+    {
+     "node": "#5314",
+     "attr": "Defences"
+    }
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Eye of Hinekora",
+    {
+     "node": "Tattoo of Ngamahu",
+     "choice": "Strength Tattoo of Ngamahu"
+    },
+    {
+     "node": "Tattoo of Tawhoa",
+     "choice": "Lightning Tattoo of Tawhoa"
+    },
+    {
+     "node": "Tattoo of Tasalio",
+     "choice": "Cold Tattoo of Tasalio"
+    },
+    {
+     "node": "Goddess of Justice",
+     "choice": "Goddess of Justice"
+    },
+    {
+     "node": "Karui Lesson",
+     "choice": "Rakiata's Lesson"
+    }
+   ],
+   "passive_points": 74,
+   "passive_notes": "The Bringer of Order cluster is minion damage; Silent Guardian and Holy Protector next to it are minion resistance and minion life. The last point is the first attribute node on the road to Living Death, which branches off the Sorceress-side road you walked in Act 2. Pick Defences on it and on every attribute node after it.",
+   "skills": [
+    {
+     "gem": "Skeletal Brute",
+     "level": 13,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing",
+      "Elemental Army"
+     ],
+     "full_dps": true,
+     "count": 2,
+     "main": true,
+     "note": "Automatic. Walks up and swings slowly for large physical hits. The main damage once you have it. Set the gem to 2 in the skills panel."
+    },
+    {
+     "gem": "Skeletal Sniper",
+     "level": 13,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Brutality II",
+      "Rapid Attacks II"
+     ],
+     "full_dps": true,
+     "count": 2,
+     "note": "Automatic. Shoots from range. Set the gem to 2 in the skills panel."
+    },
+    {
+     "gem": "Skeletal Reaver",
+     "level": 13,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing",
+      "Elemental Army"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Fast melee. Its own damage is modest; it is here as one more kind for Muster."
+    },
+    {
+     "gem": "Skeletal Arsonist",
+     "level": 13,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Fire Penetration",
+      "Elemental Army"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Throws fire bombs that hit an area."
+    },
+    {
+     "gem": "Skeletal Frost Mage",
+     "level": 13,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Elemental Penetration",
+      "Cold Attunement"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Cold bolts from range. Another kind for Muster."
+    },
+    {
+     "gem": "Skeletal Storm Mage",
+     "level": 13,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Elemental Penetration",
+      "Elemental Focus"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Lightning bolts from range. Another kind for Muster."
+    },
+    {
+     "gem": "Skeletal Cleric",
+     "level": 13,
+     "supports": [
+      "Last Gasp",
+      "Elemental Army"
+     ],
+     "count": 1,
+     "note": "Automatic. Deals no damage. Heals the others and revives one fallen skeleton every 5 seconds."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 13,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing"
+     ],
+     "full_dps": true,
+     "note": "Automatic and free: the sceptre grants two Warriors that reserve no Spirit. They stand in front."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nMuster Call\nDevouring Sceptre\nItem Level: 44\nImplicits: 1\nGrants Skill: Level 13 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\n41% increased Spirit\nMinions have 33% increased maximum Life",
+     "advice": "The Act 3 sceptre still does the job. Replace it when one with more Spirit or minion levels drops."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nTrail Guard\nLaminate Buckler\nItem Level: 52\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Parry\n+102 to maximum Life\n+28% to Fire Resistance\n+28% to Lightning Resistance",
+     "advice": "Life, then the resistance you lack. The buckler blocks on its own; never press Parry."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nTrail Crown\nSolid Mask\nItem Level: 52\nSockets: S\nRune: Body Rune\n+102 to maximum Life\n+2 to Level of all Minion Skills\n+28% to Cold Resistance",
+     "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nTrail Hide\nAscetic Garb\nItem Level: 52\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+110 to maximum Life\n+44 to Spirit\n+28% to Lightning Resistance",
+     "advice": "+ to Spirit and life are both needed. Then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nTrail Grip\nBuckled Wraps\nItem Level: 52\nSockets: S\nRune: Body Rune\n+100 to maximum Life\n+28% to Fire Resistance\n+13% to Chaos Resistance",
+     "advice": "Life and fire resistance, then chaos resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nTrail Step\nSteelpoint Shoes\nItem Level: 52\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+100 to maximum Life\n+28% to Cold Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nTrail Charm\nSolar Amulet\nItem Level: 52\nImplicits: 1\n+12 to Spirit\n+44 to Spirit\n+102 to maximum Life\n+2 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 52\nImplicits: 1\n+25% to Fire Resistance\n+97 to maximum Life\n+28% to Lightning Resistance\n+28% to Cold Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 52\nImplicits: 1\n+25% to Lightning Resistance\n+97 to maximum Life\n+28% to Cold Resistance\n+13% to Chaos Resistance",
+     "advice": "Life and the resistances you lack, then chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 52\nImplicits: 1\n25% increased Flask Charges gained\n+107 to maximum Life\n+28% to Fire Resistance\n+28% to Lightning Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nTranscendent Life Flask",
+     "advice": "The best life flask your level allows. Your only key press in a fight."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+     "advice": "Nothing here costs mana. The slot has to hold something, so carry any mana flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is how a walking character dies."
+    }
+   ],
+   "gear_priorities": [
+    "Spirit: a Brute costs about 45 after Lord of Horrors.",
+    "+2 to Level of all Minion Skills on helmet and amulet (item level 41).",
+    "Life on every piece.",
+    "Chaos resistance on gloves and one ring."
+   ],
+   "notes": [
+    "Buttons: 0.",
+    "Skeletal Brute and Skeletal Cleric need level 52. Take the Brutes' Spirit from two Snipers and a Reaver.",
+    "No skill costs mana, so there is no mana to look after.",
+    "The figure on the page is one Brute. The whole group is 10,210 on the default boss.",
+    "Hit pool 6,306; largest physical hit survived 2,247.",
+    "Spirit left over: 11."
+   ],
+   "config": {}
+  },
+  {
+   "id": "act5",
+   "label": "Act 5",
+   "level": 60,
+   "goal": "Two more Brutes and a second Cleric. Living Death and the two nodes before it give every skeleton +38% to elemental resistances.",
+   "passives": [
+    {
+     "node": "#29009",
+     "attr": "Defences"
+    },
+    {
+     "node": "#59362",
+     "attr": "Defences"
+    },
+    {
+     "node": "#62677",
+     "attr": "Defences"
+    },
+    {
+     "node": "#46554",
+     "attr": "Defences"
+    },
+    "Living Death",
+    "Dead can Dance",
+    "#14712",
+    "#3866"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gemcrust Skull",
+    "Mysterious Vial"
+   ],
+   "passive_points": 85,
+   "passive_notes": "Living Death is the most important node for the skeletons: they have no elemental resistance of their own.",
+   "skills": [
+    {
+     "gem": "Skeletal Brute",
+     "level": 14,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing",
+      "Heft"
+     ],
+     "full_dps": true,
+     "count": 4,
+     "main": true,
+     "note": "Automatic. Walks up and swings slowly for large physical hits. The main damage once you have it. Set the gem to 4 in the skills panel."
+    },
+    {
+     "gem": "Skeletal Sniper",
+     "level": 14,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Brutality II",
+      "Rapid Attacks II"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Shoots from range."
+    },
+    {
+     "gem": "Skeletal Reaver",
+     "level": 14,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing",
+      "Elemental Army"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Fast melee. Its own damage is modest; it is here as one more kind for Muster."
+    },
+    {
+     "gem": "Skeletal Arsonist",
+     "level": 14,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Fire Penetration",
+      "Elemental Army"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Throws fire bombs that hit an area."
+    },
+    {
+     "gem": "Skeletal Frost Mage",
+     "level": 14,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Elemental Penetration",
+      "Cold Attunement"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Cold bolts from range. Another kind for Muster."
+    },
+    {
+     "gem": "Skeletal Storm Mage",
+     "level": 14,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Elemental Penetration",
+      "Elemental Focus"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Lightning bolts from range. Another kind for Muster."
+    },
+    {
+     "gem": "Skeletal Cleric",
+     "level": 14,
+     "supports": [
+      "Last Gasp",
+      "Elemental Army"
+     ],
+     "count": 2,
+     "note": "Automatic. Deals no damage. Heals the others and revives one fallen skeleton every 5 seconds. Set the gem to 2 in the skills panel."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 14,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing"
+     ],
+     "full_dps": true,
+     "note": "Automatic and free: the sceptre grants two Warriors that reserve no Spirit. They stand in front."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nMuster Call\nAromatic Sceptre\nItem Level: 59\nImplicits: 1\nGrants Skill: Level 14 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n47% increased Spirit\nAllies in your Presence deal 68% increased Damage",
+     "advice": "+3 to Level of all Minion Skills rolls from item level 55. Then increased Spirit, then ally damage."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nTrail Guard\nLaminate Buckler\nItem Level: 59\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Parry\n+112 to maximum Life\n+29% to Fire Resistance\n+29% to Lightning Resistance",
+     "advice": "Life, then the resistance you lack. The buckler blocks on its own; never press Parry."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nTrail Crown\nPariah Mask\nItem Level: 59\nSockets: S\nRune: Body Rune\n+112 to maximum Life\n+2 to Level of all Minion Skills\n+29% to Cold Resistance",
+     "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nTrail Hide\nMonastic Garb\nItem Level: 59\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+120 to maximum Life\n+48 to Spirit\n+29% to Lightning Resistance",
+     "advice": "+ to Spirit and life are both needed. Then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nTrail Grip\nFurtive Wraps\nItem Level: 59\nSockets: S\nRune: Body Rune\n+110 to maximum Life\n+29% to Fire Resistance\n+17% to Chaos Resistance",
+     "advice": "Life and fire resistance, then chaos resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nTrail Step\nVelour Shoes\nItem Level: 59\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+110 to maximum Life\n+29% to Cold Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nTrail Charm\nSolar Amulet\nItem Level: 59\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+112 to maximum Life\n+2 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 59\nImplicits: 1\n+25% to Fire Resistance\n+107 to maximum Life\n+29% to Lightning Resistance\n+29% to Cold Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 59\nImplicits: 1\n+25% to Lightning Resistance\n+107 to maximum Life\n+29% to Cold Resistance\n+17% to Chaos Resistance",
+     "advice": "Life and the resistances you lack, then chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTrail Cord\nWide Belt\nItem Level: 59\nImplicits: 1\n25% increased Flask Charges gained\n+117 to maximum Life\n+29% to Fire Resistance\n+29% to Lightning Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nTranscendent Life Flask",
+     "advice": "The best life flask your level allows. Your only key press in a fight."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+     "advice": "Nothing here costs mana. The slot has to hold something, so carry any mana flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is how a walking character dies."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Breaks stuns."
+    }
+   ],
+   "gear_priorities": [
+    "A +3 sceptre (item level 55).",
+    "Spirit.",
+    "Life.",
+    "75% elemental resistances, then chaos."
+   ],
+   "notes": [
+    "Buttons: 0.",
+    "No skill costs mana, so there is no mana to look after.",
+    "The figure on the page is one Brute; four are out. The whole group is 23,999 on the default boss.",
+    "Hit pool 7,524; largest physical hit survived 2,599. Chaos resistance 34%.",
+    "The spare Spirit holds a second Cleric, so two fallen skeletons can come back every 5 seconds. Left over: 3."
+   ],
+   "config": {}
+  },
+  {
+   "id": "act6",
+   "label": "Act 6 and first maps",
+   "level": 65,
+   "goal": "The third ascendancy, Sustainable Practices, turns Evasion into elemental damage reduction. Energy Shield joins the defence.",
+   "passives": [
+    "Left Hand of Darkness",
+    {
+     "node": "#47168",
+     "attr": "Defences"
+    },
+    "Enhanced Barrier",
+    "Heavy Buffer"
+   ],
+   "ascendancy": [
+    "#39292",
+    "Sustainable Practices"
+   ],
+   "quest": [],
+   "passive_points": 94,
+   "passive_notes": "Left Hand of Darkness: skeletons take 20% less physical damage. Enhanced Barrier and Heavy Buffer raise Energy Shield.",
+   "skills": [
+    {
+     "gem": "Skeletal Brute",
+     "level": 15,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing",
+      "Heft"
+     ],
+     "full_dps": true,
+     "count": 4,
+     "main": true,
+     "note": "Automatic. Walks up and swings slowly for large physical hits. The main damage once you have it. Set the gem to 4 in the skills panel."
+    },
+    {
+     "gem": "Skeletal Sniper",
+     "level": 15,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Brutality II",
+      "Rapid Attacks II"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Shoots from range."
+    },
+    {
+     "gem": "Skeletal Reaver",
+     "level": 15,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing",
+      "Elemental Army"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Fast melee. Its own damage is modest; it is here as one more kind for Muster."
+    },
+    {
+     "gem": "Skeletal Arsonist",
+     "level": 15,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Fire Penetration",
+      "Elemental Army"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Throws fire bombs that hit an area."
+    },
+    {
+     "gem": "Skeletal Frost Mage",
+     "level": 15,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Elemental Penetration",
+      "Cold Attunement"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Cold bolts from range. Another kind for Muster."
+    },
+    {
+     "gem": "Skeletal Storm Mage",
+     "level": 15,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Elemental Penetration",
+      "Elemental Focus"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Lightning bolts from range. Another kind for Muster."
+    },
+    {
+     "gem": "Skeletal Cleric",
+     "level": 15,
+     "supports": [
+      "Last Gasp",
+      "Elemental Army"
+     ],
+     "count": 2,
+     "note": "Automatic. Deals no damage. Heals the others and revives one fallen skeleton every 5 seconds. Set the gem to 2 in the skills panel."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 15,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing"
+     ],
+     "full_dps": true,
+     "note": "Automatic and free: the sceptre grants two Warriors that reserve no Spirit. They stand in front."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nMuster Call\nHallowed Sceptre\nItem Level: 65\nSockets: S\nRune: Primate Idol\nImplicits: 1\nGrants Skill: Level 15 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n52% increased Spirit\nAllies in your Presence deal 80% increased Damage",
+     "advice": "Minion levels, Spirit, ally damage. Primate Idol in the socket if you have one: Allies deal 40% increased Damage."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nTrail Guard\nOrnate Buckler\nItem Level: 65\nSockets: S\nRune: Greater Body Rune\nImplicits: 1\nGrants Skill: Parry\n+140 to maximum Life\n84% increased Evasion Rating\n+32% to Lightning Resistance",
+     "advice": "Life, then increased Evasion, then the resistance you lack. The buckler blocks on its own; never press Parry. The base name exists at two levels: the level 54 version is enough."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nTrail Crown\nBrigand Mask\nItem Level: 65\nSockets: S\nRune: Greater Body Rune\n+135 to maximum Life\n+2 to Level of all Minion Skills\n+32% to Fire Resistance",
+     "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nTrail Hide\nHawker's Jacket\nItem Level: 65\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Desert Rune\n+143 to maximum Life\n+52 to Spirit\n+32% to Lightning Resistance",
+     "advice": "+ to Spirit and life are both needed. Then a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nTrail Grip\nWar Wraps\nItem Level: 65\nSockets: S\nRune: Greater Body Rune\n+135 to maximum Life\n+32% to Fire Resistance\n+17% to Chaos Resistance",
+     "advice": "Life and fire resistance, then chaos resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nTrail Step\nWanderer Shoes\nItem Level: 65\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+135 to maximum Life\n+32% to Cold Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nTrail Charm\nSolar Amulet\nItem Level: 65\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+135 to maximum Life\n+2 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 65\nImplicits: 1\n+25% to Fire Resistance\n+118 to maximum Life\n+32% to Lightning Resistance\n+32% to Cold Resistance",
+     "advice": "Life and the resistances you lack."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 65\nImplicits: 1\n+25% to Lightning Resistance\n+118 to maximum Life\n+32% to Cold Resistance\n+17% to Chaos Resistance",
+     "advice": "Life and the resistances you lack, then chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTrail Cord\nFine Belt\nItem Level: 65\nImplicits: 1\nFlasks gain 0.29 charges per Second\n+140 to maximum Life\n+32% to Fire Resistance\n+32% to Cold Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "The best life flask your level allows. Your only key press in a fight."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Nothing here costs mana. The slot has to hold something, so carry any mana flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is how a walking character dies."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Breaks stuns."
+    }
+   ],
+   "gear_priorities": [
+    "75% elemental resistances after the last penalty: done with the listed gear.",
+    "30% movement speed on boots.",
+    "Spirit and minion levels.",
+    "Chaos resistance: 34% here, and the next thing to fix."
+   ],
+   "notes": [
+    "Buttons: 0.",
+    "No skill costs mana, so there is no mana to look after.",
+    "One Brute hits a normal level 65 monster for 9,689 on average. Such a monster has 6,555 life.",
+    "The whole group is 31,440 on the default boss.",
+    "Hit pool 11,066; largest physical hit survived 3,399; chaos resistance 34%.",
+    "Without the Primate Idol the group is 28,317.",
+    "Spirit left over: 12, less than any skeleton costs."
+   ],
+   "config": {}
+  },
+  {
+   "id": "maps-early",
+   "label": "Maps, tiers 1–10",
+   "level": 78,
+   "goal": "Fourth ascendancy, minion speed and life, and capped chaos resistance.",
+   "passives": [
+    {
+     "node": "#3025",
+     "attr": "Defences"
+    },
+    {
+     "node": "#38732",
+     "attr": "Defences"
+    },
+    {
+     "node": "#17672",
+     "attr": "Defences"
+    },
+    {
+     "node": "#35896",
+     "attr": "Defences"
+    },
+    "Armed Force",
+    "Relentless Fallen",
+    "Necrotised Flesh",
+    {
+     "node": "#55668",
+     "attr": "Defences"
+    }
+   ],
+   "ascendancy": [
+    "#9798",
+    "Relentless Pursuit"
+   ],
+   "quest": [],
+   "passive_points": 107,
+   "passive_notes": "Armed Force, Relentless Fallen and Necrotised Flesh sit together. Relentless Fallen also makes the skeletons keep up with you. The last two ascendancy points go to Relentless Pursuit because walking out of danger is your whole defence against big hits, and a Slow takes that away; Enduring Elixirs only helps while you are drinking a life flask, and Running Assault lies two points beyond Relentless Pursuit, so it cannot be reached with the points left.",
+   "skills": [
+    {
+     "gem": "Skeletal Brute",
+     "level": 18,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing",
+      "Heft"
+     ],
+     "full_dps": true,
+     "count": 4,
+     "main": true,
+     "note": "Automatic. Walks up and swings slowly for large physical hits. The main damage once you have it. Set the gem to 4 in the skills panel."
+    },
+    {
+     "gem": "Skeletal Sniper",
+     "level": 18,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Brutality II",
+      "Rapid Attacks II"
+     ],
+     "full_dps": true,
+     "count": 2,
+     "note": "Automatic. Shoots from range. Set the gem to 2 in the skills panel."
+    },
+    {
+     "gem": "Skeletal Reaver",
+     "level": 18,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing",
+      "Minion Mastery"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Fast melee. Its own damage is modest; it is here as one more kind for Muster."
+    },
+    {
+     "gem": "Skeletal Arsonist",
+     "level": 18,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Fire Penetration",
+      "Minion Mastery"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Throws fire bombs that hit an area."
+    },
+    {
+     "gem": "Skeletal Frost Mage",
+     "level": 18,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Elemental Penetration",
+      "Cold Attunement"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Cold bolts from range. Another kind for Muster."
+    },
+    {
+     "gem": "Skeletal Storm Mage",
+     "level": 18,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Elemental Penetration",
+      "Elemental Focus"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Lightning bolts from range. Another kind for Muster."
+    },
+    {
+     "gem": "Skeletal Cleric",
+     "level": 18,
+     "supports": [
+      "Last Gasp",
+      "Minion Mastery"
+     ],
+     "count": 2,
+     "note": "Automatic. Deals no damage. Heals the others and revives one fallen skeleton every 5 seconds. Set the gem to 2 in the skills panel."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 18,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing",
+      "Minion Mastery"
+     ],
+     "full_dps": true,
+     "note": "Automatic and free: the sceptre grants two Warriors that reserve no Spirit. They stand in front."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nMuster Call\nHallowed Sceptre\nItem Level: 76\nSockets: S\nRune: Primate Idol\nImplicits: 1\nGrants Skill: Level 18 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n53% increased Spirit\nAllies in your Presence deal 84% increased Damage\nAllies in your Presence have +15% to all Elemental Resistances",
+     "advice": "Minion levels, Spirit and ally damage as prefixes, ally resistances as the first suffix. Primate Idol in the socket if you have one."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nTrail Guard\nOrnate Buckler\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\nImplicits: 1\nGrants Skill: Parry\n+155 to maximum Life\n94% increased Evasion Rating\n+33% to Lightning Resistance\n+18% to Chaos Resistance",
+     "advice": "Life, then increased Evasion, then the resistance you lack. The buckler blocks on its own; never press Parry. The base name exists at two levels: the level 54 version is enough."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nTrail Crown\nSoaring Mask\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\n84% increased Evasion and Energy Shield\n+2 to Level of all Minion Skills\n+33% to Cold Resistance",
+     "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance. Greater Body Rune in the socket."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nTrail Hide\nAssassin Garb\nItem Level: 76\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Glacial Rune\n+175 to maximum Life\n+54 to Spirit\n84% increased Evasion and Energy Shield\n+33% to Lightning Resistance",
+     "advice": "+ to Spirit and life are both needed. Then a resistance and increased Evasion and Energy Shield."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nTrail Grip\nVaal Wraps\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n+140 to maximum Life\n84% increased Evasion and Energy Shield\n+37% to Fire Resistance\n+18% to Chaos Resistance",
+     "advice": "Life and fire resistance, then chaos resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nTrail Step\nQuickslip Shoes\nItem Level: 76\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+140 to maximum Life\n+33% to Cold Resistance\n+18% to Chaos Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nTrail Charm\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+135 to maximum Life\n+3 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nPrismatic Ring\nItem Level: 76\nImplicits: 1\n+9% to all Elemental Resistances\n+118 to maximum Life\n+37% to Fire Resistance\n+18% to Chaos Resistance\n+28 to Intelligence",
+     "advice": "Life and the resistances you lack. Intelligence covers the level 18 gems."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 76\nImplicits: 1\n+9% to all Elemental Resistances\n+118 to maximum Life\n+37% to Lightning Resistance\n+18% to Chaos Resistance",
+     "advice": "Life and the resistances you lack, then chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTrail Cord\nFine Belt\nItem Level: 76\nImplicits: 1\nFlasks gain 0.29 charges per Second\n+160 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "The best life flask your level allows. Your only key press in a fight."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Nothing here costs mana. The slot has to hold something, so carry any mana flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is how a walking character dies."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Breaks stuns."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: NORMAL\nAntidote Charm",
+     "advice": "Removes poison, which Evasion does not stop once it is on you."
+    }
+   ],
+   "gear_priorities": [
+    "Chaos resistance to 75%: buckler, gloves, boots and both rings.",
+    "Increased Evasion and Energy Shield on armour.",
+    "Ally resistance on the sceptre keeps skeletons alive.",
+    "+3 minion levels on the amulet (item level 75)."
+   ],
+   "notes": [
+    "Buttons: 0.",
+    "No skill costs mana, so there is no mana to look after.",
+    "The whole group is 69,592 on the default boss.",
+    "One Brute hit averages 17,136 on a normal monster. At level 78 such a monster has 23,118 life, so it takes two hits, or one hit and the ranged skeletons.",
+    "Hit pool 18,496; largest physical hit survived 4,264; chaos resistance 75%.",
+    "Spirit left over: 1."
+   ],
+   "config": {}
+  },
+  {
+   "id": "maps-late",
+   "label": "Maps, tier 15",
+   "level": 90,
+   "goal": "Five Brutes with five supports each (the fifth takes the second Cleric's Spirit), a jewel, and the last Evasion and Energy Shield.",
+   "passives": [
+    {
+     "node": "#25557",
+     "attr": "Defences"
+    },
+    {
+     "node": "#24165",
+     "attr": "Defences"
+    },
+    "Inner Faith",
+    "#28544",
+    "#33612",
+    "#63545",
+    "#45215",
+    "#54453",
+    "#28573",
+    "Illuminated Crown"
+   ],
+   "ascendancy": [],
+   "quest": [],
+   "passive_points": 119,
+   "passive_notes": "Inner Faith, then six single points next to nodes you already have, each worth a little, and one jewel socket.",
+   "skills": [
+    {
+     "gem": "Skeletal Brute",
+     "level": 19,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing",
+      "Heft",
+      "Minion Mastery"
+     ],
+     "full_dps": true,
+     "count": 5,
+     "main": true,
+     "note": "Automatic. Walks up and swings slowly for large physical hits. The main damage once you have it. Set the gem to 5 in the skills panel."
+    },
+    {
+     "gem": "Skeletal Sniper",
+     "level": 19,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Brutality II",
+      "Rapid Attacks II",
+      "Minion Mastery"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Shoots from range."
+    },
+    {
+     "gem": "Skeletal Reaver",
+     "level": 19,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing",
+      "Rapid Attacks II",
+      "Minion Mastery"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Fast melee. Its own damage is modest; it is here as one more kind for Muster."
+    },
+    {
+     "gem": "Skeletal Arsonist",
+     "level": 19,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Fire Penetration",
+      "Rapid Attacks II",
+      "Minion Mastery"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Throws fire bombs that hit an area."
+    },
+    {
+     "gem": "Skeletal Frost Mage",
+     "level": 19,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Elemental Penetration",
+      "Cold Attunement",
+      "Minion Mastery"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Cold bolts from range. Another kind for Muster."
+    },
+    {
+     "gem": "Skeletal Storm Mage",
+     "level": 19,
+     "supports": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Elemental Penetration",
+      "Elemental Focus",
+      "Minion Mastery"
+     ],
+     "full_dps": true,
+     "count": 1,
+     "note": "Automatic. Lightning bolts from range. Another kind for Muster."
+    },
+    {
+     "gem": "Skeletal Cleric",
+     "level": 19,
+     "supports": [
+      "Last Gasp",
+      "Minion Mastery",
+      "Elemental Army"
+     ],
+     "count": 1,
+     "note": "Automatic. Deals no damage. Heals the others and revives one fallen skeleton every 5 seconds."
+    },
+    {
+     "granted": "Skeletal Warrior",
+     "level": 19,
+     "supports": [
+      "Muster",
+      "Brutality II",
+      "Heavy Swing",
+      "Rapid Attacks II",
+      "Minion Mastery"
+     ],
+     "full_dps": true,
+     "note": "Automatic and free: the sceptre grants two Warriors that reserve no Spirit. They stand in front."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nMuster Call\nHallowed Sceptre\nItem Level: 81\nSockets: S\nRune: Primate Idol\nImplicits: 1\nGrants Skill: Level 19 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n57% increased Spirit\nAllies in your Presence deal 96% increased Damage\nAllies in your Presence have 15% increased Attack Speed\nAllies in your Presence have +15% to all Elemental Resistances",
+     "advice": "Minion levels, Spirit and ally damage as prefixes, ally resistances as the first suffix. Primate Idol in the socket if you have one. Attack speed is the fifth modifier; do without it until it drops."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nTrail Guard\nOrnate Buckler\nItem Level: 81\nSockets: S\nRune: Greater Body Rune\nImplicits: 1\nGrants Skill: Parry\n+170 to maximum Life\n104% increased Evasion Rating\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
+     "advice": "Life, then increased Evasion, then the resistance you lack. The buckler blocks on its own; never press Parry. The base name exists at two levels: the level 54 version is enough."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nTrail Crown\nSoaring Mask\nItem Level: 81\nSockets: S\nRune: Greater Body Rune\n+155 to maximum Life\n90% increased Evasion and Energy Shield\n+2 to Level of all Minion Skills\n+34% to Cold Resistance",
+     "advice": "+ to Level of all Minion Skills first (+2 from item level 41), then life, then a resistance. Greater Body Rune in the socket."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nTrail Hide\nAssassin Garb\nItem Level: 81\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Glacial Rune\n+185 to maximum Life\n+56 to Spirit\n94% increased Evasion and Energy Shield\n+34% to Lightning Resistance\nGain Deflection Rating equal to 22% of Evasion Rating",
+     "advice": "+ to Spirit and life are both needed. Then a resistance and increased Evasion and Energy Shield. Deflection is the fifth modifier and the first to give up."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nTrail Grip\nVaal Wraps\nItem Level: 81\nSockets: S\nRune: Greater Body Rune\n+150 to maximum Life\n90% increased Evasion and Energy Shield\n+37% to Fire Resistance\n+21% to Chaos Resistance",
+     "advice": "Life and fire resistance, then chaos resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nTrail Step\nQuickslip Shoes\nItem Level: 81\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+150 to maximum Life\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+     "advice": "Movement speed first, then life, then a resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nTrail Charm\nSolar Amulet\nItem Level: 81\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+145 to maximum Life\n+3 to Level of all Minion Skills",
+     "advice": "Solar Amulet for its Spirit (drops from level 30). Then + to Spirit, minion levels and life."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Loop\nPrismatic Ring\nItem Level: 81\nImplicits: 1\n+9% to all Elemental Resistances\n+118 to maximum Life\n+37% to Fire Resistance\n+21% to Chaos Resistance\n+30 to Intelligence",
+     "advice": "Life and the resistances you lack. Intelligence covers the level 19 gems."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 81\nImplicits: 1\n+9% to all Elemental Resistances\n+118 to maximum Life\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
+     "advice": "Life and the resistances you lack, then chaos resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTrail Cord\nFine Belt\nItem Level: 81\nImplicits: 1\nFlasks gain 0.29 charges per Second\n+170 to maximum Life\n+34% to Fire Resistance\n+34% to Cold Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Jewel 28544",
+     "item": "Rarity: RARE\nMuster Heart\nDiamond\nItem Level: 70\nMinions deal 10% increased Damage\nMinions have 10% increased maximum Life\nMinions have 3% increased Attack and Cast Speed",
+     "advice": "Minion damage, minion life, minion attack and cast speed. Any jewel with two of the three is fine."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: NORMAL\nUltimate Life Flask",
+     "advice": "The best life flask your level allows. Your only key press in a fight."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: NORMAL\nUltimate Mana Flask",
+     "advice": "Nothing here costs mana. The slot has to hold something, so carry any mana flask."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: NORMAL\nThawing Charm",
+     "advice": "Being frozen is how a walking character dies."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: NORMAL\nStone Charm",
+     "advice": "Breaks stuns."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: NORMAL\nAntidote Charm",
+     "advice": "Removes poison, which Evasion does not stop once it is on you."
+    }
+   ],
+   "gear_priorities": [
+    "Minion levels: +3 sceptre, +3 amulet, +2 helmet.",
+    "Spirit: 365 of 373 is in use.",
+    "Life, Evasion and Energy Shield on every armour piece.",
+    "Chaos resistance at 75%."
+   ],
+   "notes": [
+    "Buttons: 0.",
+    "No skill costs mana, so there is no mana to look after.",
+    "The figure on the page, 15,275, is one Brute. The whole group is 120,290 on the default boss: five Brutes are 63% of it, the ranged skeletons 21%, the two Warriors 12%, the Reaver 4%.",
+    "One Brute hit averages 23,816 on a normal monster. A level 79 monster has 24,852 life.",
+    "Hit pool 24,203; largest physical hit survived 4,916; chaos resistance 75%.",
+    "Spirit left over: 8."
+   ],
+   "config": {}
+  }
+ ]
+}
