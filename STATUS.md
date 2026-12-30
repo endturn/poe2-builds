@@ -1,4 +1,4 @@
-# Status on 2026-12-30, 12:30
+# Status on 2026-12-30, 13:45
 
 Working notes for whoever picks this up next. Delete this file once every ascendancy has a published guide.
 
@@ -27,8 +27,10 @@ Working notes for whoever picks this up next. Delete this file once every ascend
 | deadeye (Frostmark Archer) | Published. One held key |
 | spirit-walker (Beast Pack) | Published. Nothing pressed from level 22. Nobody has confirmed it clears tier 15 |
 | smith-of-kitava (Living Forge) | Published. One held key. Fire Spell on Hit was tested and left out |
+| stormweaver (Three Storms) | Published. One held key |
+| pathfinder (The Regiment) | Published. Nothing pressed from early Act 1. A skeleton army; the ascendancy adds points and defence, not damage. Nobody has confirmed it clears tier 15 |
 
-The other 14 ascendancies have nothing yet; the index lists them as not written.
+The other 12 ascendancies are being written three at a time (titan, blood-mage and tactician at the time of writing); the index lists them as not written until each is published.
 
 ## How a build gets finished
 
