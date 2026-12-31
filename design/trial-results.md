@@ -5,21 +5,84 @@
 | | Infiltrator old | new | Lich old | new | Acolyte old | new |
 |---|---|---|---|---|---|---|
 | Clearing hit on a normal Tier 15 monster (24,852 life) | 4,891 | 42,175 | 57 (one swarm) | 48,153 | 1,693 (one swarm) | 51,127 |
+| Time to kill that monster, from the first damage | 2.79 s | one hit | 304 s (one swarm) | one hit | 6.70 s (one swarm) | one hit |
+| Time to kill a blue monster (assumed 49,704 life) | 5.59 s | 0.45 s (estimate) | 609 s (one swarm) | two hits, 0.46 s | 13.88 s (one swarm) | two hits, 0.41 s |
 | Boss damage per second, level 65 | 1,981 | 21,577 (estimate) | 10,659 | 22,985 | 928 | 26,866 |
 | Boss damage per second, level 90 | 9,536 | 111,578 (estimate) | 59,123 | 146,484 | 4,535 | 112,962 |
 | Effective hit pool, level 65 | 4,801 | 7,388 | 9,819 | 6,019 | 7,456 | 5,063 |
 | Effective hit pool, level 90 | 8,505 | 21,757 | 26,654 | 19,460 | 21,007 | 18,778 |
 | Largest physical hit survived, level 90 | 2,868 | 4,155 | 12,516 | 8,260 | 10,158 | 5,161 |
 | Damage / defence passives, Acts 1-2 | 17 / 1 | 26 / 0 | 14 / 4 | 16 / 1 | 6 / 15 | 19 / 0 |
-| Buttons, maps / bosses | 1 / 2 | 1-2 / 1-3 | 1 / 2 | 1 / 1 | 0 / 0-1 | 2 / 2 |
+| Damage / defence passives, Acts 3-6 | 21 / 10 | 24 / 8 | 22 / 9 | 20 / 10 | 1 / 15 | 36 / 5 |
+| Buttons, maps / bosses | 1 / 2 | 1-2 / 2-3 | 1 / 2 | 1 / 1 | 0 / 0-1 | 2 / 2 |
 
-The old figures leave out what Path of Building cannot compute: the Infiltrator's Impales and darts, the Lich's totem on packs and its explosions, the Acolyte's Keeper.
+The old figures leave out what Path of Building cannot compute: the Infiltrator's Impales and darts, the Lich's totem on packs and its explosions, the Acolyte's Keeper. Kill time starts at the first damage; it leaves out the throw or cast before it.
 
-Conditions: the Lich's level 90 boss figure needs 10 stacks of Withered (88,029 with none) and Hexblast working on Blasphemy curses, which nobody has confirmed in 1.0. The Infiltrator's boss figures assume a boss that stands still (73,900 moving).
+## When the new builds miss a target
+
+| Build | Condition | Level 65 (target 20,000) | Level 90 (target 100,000) |
+|---|---|---|---|
+| Lich | As in the table: 4 stacks of Withered at 65, 10 at 90 | 22,985 | 146,484 |
+| Lich | No Withered | **17,957** | **88,029** |
+| Lich | The stacks above, but each curse takes 1.5 s to return (our sums) | **about 16,500** | **about 89,600** |
+| Infiltrator | The boss stands still (estimate) | 21,577 | 111,578 |
+| Infiltrator | The boss keeps moving (estimate) | **about 14,900** | **about 73,900** |
+
+Bold figures are under the target.
+
+- **Lich:** nobody knows how long a Blasphemy curse takes to return after Hexblast uses it up. The full level 90 figure needs each back within 0.92 s. The whole build also rests on Hexblast working on Blasphemy curses, which nobody has confirmed in 1.0.
+- **Infiltrator, pace:** a wide pack (12 monsters over a 4 metre radius) takes about 2 seconds with ordinary aim, by our simulation. The first explosion comes about 0.83 s after the press. The one-hit kill in the table does not include either.
 
 ## The other 23 builds
 
-Computed figures only. "kill s" is one skill or one minion alone, so groups of minions read too slow, and builds Path of Building cannot compute read far too low.
+Verdicts on the four damage targets: **1 meets them, 11 miss, 11 are undecided.** All figures come from the compiled results, except the additions in the last column: those come from the build's own guide unless they say otherwise.
+
+- **Misses:** at least one target is missed, and what the figures leave out does not change that.
+- **Undecided:** Path of Building cannot compute a skill, a rate or a group that is large enough to change the result. The figures shown cover only a part, so a shortfall is not a failure. Each needs worked, sourced estimates.
+
+The tree columns are damage / defence passives, wanted at 4 to 1 in Acts 1-2 and 2 to 1 in Acts 3-6. They do not count towards the verdict here, but `tools/check_targets.py` does count them: it prints `TARGETS: MISSED` for all 23 builds today.
+
+### Meets the damage targets (1)
+
+| Build | Normal monster (0.25 s) | Blue monster (0.5 s) | Boss, level 65 (20,000) | Boss, level 90 (100,000) | Tree, Acts 1-2 / Acts 3-6 | Not in these figures |
+|---|---|---|---|---|---|---|
+| spirit-walker | met | met | met (45,541) | met (191,495) | 12/7 (missed), 14/19 (missed) |  |
+
+### Misses (11)
+
+| Build | Normal monster (0.25 s) | Blue monster (0.5 s) | Boss, level 65 (20,000) | Boss, level 90 (100,000) | Tree, Acts 1-2 / Acts 3-6 | Not in these figures |
+|---|---|---|---|---|---|---|
+| disciple-of-varashta | met | met | 13,606, 32% under | 91,832, 8% under | 9/13 (missed), 21/12 (missed) | Ruzhan's Exposure would add about 10% on a boss (guide) |
+| gemling-legionnaire | met | 0.53 s, 0.03 s over | 17,623, 12% under | 89,266, 11% under | 20/8 (missed), 6/21 (missed) | Assumes a volley pace nobody has timed; at the slowest pace about 28,000 at level 90 (guide) |
+| blood-mage | met | met | 16,098, 20% under | 88,106, 12% under | 18/5 (missed), 13/24 (missed) | With a skeleton exploding on every cast; about 56,000 over a long fight at level 90 (guide) |
+| stormweaver | met | 0.60 s, 0.10 s over | 19,399, 3% under | 87,958, 12% under | 17/8 (missed), 19/11 (missed) | One Firestorm with every bolt hitting. One Elemental Storm adds about 7,200 at 65 and 33,000 at 90 (guide), which would pass both boss targets; the blue target is still missed |
+| amazon | 0.36 s, 0.11 s over | 0.71 s, 0.21 s over | 15,233, 24% under | 80,255, 20% under | 16/0, 29/5 | Open weak points would bring the level 90 boss to about 100,000 (guide's estimate) |
+| titan | met | met | 7,956, 60% under | 66,938, 33% under | 18/1, 14/27 (missed) |  |
+| witchhunter | 0.47 s, 0.22 s over | 0.95 s, 0.45 s over | 10,386, 48% under | 59,438, 41% under | 19/7 (missed), 12/25 (missed) | Bolts only; beams and explosions are not counted, and explosions do nothing to a lone boss |
+| smith-of-kitava | met | 0.72 s, 0.22 s over | 7,196, 64% under | 51,651, 48% under | 19/4, 17/14 (missed) | Cyclone only; the Manifest Weapon adds about 12,900 at level 90 (guide) |
+| invoker | 1.23 s, 0.98 s over | 2.47 s, 1.97 s over | 3,154, 84% under | 19,300, 81% under | 12/4 (missed), 14/18 (missed) | Held Comet only. Triggered Comets add up to about 16,800 at level 90 (guide), still far short |
+| warbringer | 1.55 s, 1.30 s over | 3.88 s, 3.38 s over | 6,884, 66% under | 15,521, 84% under | 15/6 (missed), 6/28 (missed) | Shockwave only. With slashes and sprays the guide estimates 52,000 to 69,000 at level 90, still short |
+| ritualist | 1.30 s, 1.05 s over | 2.60 s, 2.10 s over | 2,268, 89% under | 13,044, 87% under | 15/0, 28/1 | Hits only: the checker does not read Path of Building's bleeding figure. With it (18,799 at 65, 141,338 at 90) both boss targets are met and a normal monster dies in about 0.12 s, but a blue one takes about 0.63 s, 0.13 s too long |
+
+### Undecided (11)
+
+| Build | Normal monster (0.25 s) | Blue monster (0.5 s) | Boss, level 65 (20,000) | Boss, level 90 (100,000) | Tree, Acts 1-2 / Acts 3-6 | Not in these figures |
+|---|---|---|---|---|---|---|
+| shaman | 2.25 s, 2.00 s over | 5.62 s, 5.12 s over | met (63,815) | met (210,381) | 12/6 (missed), 17/15 (missed) | Kill time is one Sniper of nineteen. Path of Building does not add up a group's hits on one monster |
+| pathfinder | 1.54 s, 1.29 s over | 3.08 s, 2.58 s over | met (31,440) | met (120,290) | 6/7 (missed), 11/20 (missed) | Kill time is one Brute of five, without the other skeletons |
+| tactician | 2.22 s, 1.97 s over | 4.44 s, 3.94 s over | met (23,091) | met (112,809) | 4/3 (missed), 16/16 (missed) | Kill time is one swarm of five, without the wolves and Brutes |
+| deadeye | 0.34 s, 0.09 s over | 0.68 s, 0.18 s over | 13,696, 32% under | 61,670, 38% under | 22/2, 18/9 | Bow Shot only, one arrow. The Mirage's Ice Shot is up about 95% of the time, but its attack rate is unknown. At your own rate with everything hitting it adds up to 10,450 at 65 and 54,700 at 90 (Path of Building, read for this table), which would pass both boss targets |
+| chronomancer | 0.60 s, 0.35 s over | 1.20 s, 0.70 s over | 7,834, 61% under | 56,937, 43% under | 15/10 (missed), 26/6 | One orb. Several overlap; if all strike the same boss the guide estimates 21,900 at 65 and 225,116 at 90 |
+| master-at-arms | met | met | 12,176, 39% under | 55,260, 45% under | 19/4, 17/14 (missed) | The Aftershock alone, which lands after a delay, so the one-hit kill is not proven either. With the blades the guide's sum is 37,900 at 65 and 177,000 at 90 if all 16 are charged |
+| martial-artist | 0.48 s, 0.23 s over | 1.45 s, 0.95 s over | 7,807, 61% under | 30,301, 70% under | 17/6 (missed), 22/5 | Falling Thunder used by hand. How often the images appear, and the bells, cannot be computed |
+| assassin | 2.99 s, 2.74 s over | 5.98 s, 5.48 s over | 2,945, 85% under | 11,219, 89% under | 9/6 (missed), 14/23 (missed) | Own strikes only. Path of Building cannot count Shades; with seven the guide estimates about 100,000 at 90 |
+| infernalist | 11.41 s, 11.16 s over | 23.49 s, 22.99 s over | 118, over 99% under | 1,789, 98% under | 10/12 (missed), 2/26 (missed) | One hound's bite. The burn, the Magus and the explosions cannot be computed; what can be is about 6,000 at 65 and 50,000 at 90 (guide) |
+| knight | 42.77 s, 42.52 s over | 85.53 s, 85.03 s over | 63, over 99% under | 452, over 99% under | 7/19 (missed), 3/23 (missed) | The character's own shield. Path of Building cannot compute the Squire; the guide estimates about 47,000 per Sunder hit |
+| oracle | no figure | no figure | no figure | no figure | 17/3, 18/8 | Nothing computed for the totems. By hand, at most about 25,600 at 65 and 105,000 at 90 if every Aftershock lands, 2.4 s after the slam (guide) |
+
+### Raw figures
+
+"kill s" is one skill or one minion alone, so groups of minions read too slow, and builds Path of Building cannot compute read far too low.
 
 ```
 build | hit | /s | kill s | boss65 | boss90 | ehp | acts1-2 | acts3-6 | buttons | main

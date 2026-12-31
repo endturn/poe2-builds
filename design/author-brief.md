@@ -87,9 +87,9 @@ modifier limits in `tools/AUTHORING.md` hold at every stage.
 
 Your build must play differently from these. This is each one's main engine:
 
-- Infiltrator: Shrapnel Traps on Skitterbots, plus Dart Traps. Being reworked.
-- Lich: Blasphemy curses, Rupture the Soul, Ravenous Swarm, Dark Effigy. Being reworked.
-- Acolyte of Chayula: Keeper of the Flame with quarterstaff skills. Being reworked.
+- Infiltrator: Null Trap and Fire Trap thrown by hand; on bosses Fire Trap detonates Poison Trap clouds.
+- Lich: held Hexblast, detonating the curses of Blasphemy auras, with Withering Presence.
+- Acolyte of Chayula: Storm Wave with a quarterstaff, Falling Thunder up close, War Banner on bosses.
 - Martial Artist: unarmed Hollow Form with Falling Thunder, bells.
 - Infernalist: Infernal Hounds, Demon Magus, Raging Spirits.
 - Oracle: Ancestral Warrior Totems with Earthquake.

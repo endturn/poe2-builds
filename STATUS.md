@@ -1,4 +1,4 @@
-# Status on 2026-12-30, 19:50
+# Status on 2026-12-31
 
 Working notes for whoever picks this up next. Every ascendancy now has a published guide; what is left is under "Not yet tested" and "Known leftovers".
 
