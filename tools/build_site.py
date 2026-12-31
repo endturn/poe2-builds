@@ -543,7 +543,7 @@ def stats_block(compiled_stage, authored_stage):
         # The author gives one where the computed figure is wrong or missing, so it stands alone.
         note += f" Boss damage: about {boss_estimate:,.0f} damage per second against a pinnacle boss (estimate)."
     elif damage:
-        note += " Its damage estimate (" + "; ".join(damage) + ") covers one skill only and leaves out anything it cannot model, so read it as a floor."
+        note += " Its damage estimate (" + "; ".join(damage) + ") covers one skill only, under the conditions in this stage's notes; it can be higher or lower in play."
     note += kill_note(compiled_stage, authored_stage)
     return f'<dl class="stats">{"".join(rows)}</dl><p class="stats-note">{esc(note)}</p>'
 

@@ -2,6 +2,7 @@
 
 Run with `pytest tests/test_page_hit.py`.
 """
+import html
 import re
 import sys
 from pathlib import Path
@@ -121,14 +122,14 @@ def boss_note(estimates=None, stage="maps-late"):
     compiled = {"id": stage, "level": 90, "main_skill": "Shrapnel Trap",
                 "stats": {"TotalDPS": 900000}, "minion": {"TotalDPS": 70000}}
     block = build_site.stats_block(compiled, {"id": stage, "estimates": estimates or {}})
-    return re.search(r'<p class="stats-note">(.*?)</p>', block).group(1)
+    return html.unescape(re.search(r'<p class="stats-note">(.*?)</p>', block).group(1))
 
 
-@pytest.mark.parametrize("stage", ["act6", "maps-late"])
+@pytest.mark.parametrize("stage", ["act4", "act6", "maps-late"])
 def test_boss_estimate_replaces_the_computed_damage(stage):
     text = boss_note({"boss_dps": {"value": 120000, "source": "gem text"}}, stage)
     assert "about 120,000 damage per second against a pinnacle boss (estimate)" in text
-    assert "900,000" not in text and "70,000" not in text and "floor" not in text
+    assert "900,000" not in text and "70,000" not in text and "covers one skill" not in text
 
 
 @pytest.mark.parametrize("estimates", [None, {"boss_dps": {"value": 120000, "source": ""}},
@@ -136,8 +137,8 @@ def test_boss_estimate_replaces_the_computed_damage(stage):
 def test_computed_boss_damage_stays_without_a_valid_estimate(estimates):
     assert boss_note(estimates).endswith(
         " Its damage estimate (Shrapnel Trap: about 900,000 damage per second against a pinnacle boss; "
-        "each minion of the main skill: about 70,000 damage per second) covers one skill only and leaves out "
-        "anything it cannot model, so read it as a floor.")
+        "each minion of the main skill: about 70,000 damage per second) covers one skill only, under the conditions "
+        "in this stage's notes; it can be higher or lower in play.")
 
 
 def test_disabled_skill_is_not_called_optional():

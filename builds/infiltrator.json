@@ -6,9 +6,9 @@
   "default_attribute": "Strength",
   "buttons": {
     "maps": "1-2",
-    "bosses": "1-3",
+    "bosses": "2-3",
     "maps_detail": "Null Trap into a pack, Fire Trap into what is left or into the next pack. Before level 41 it is Fire Trap and Shrapnel Trap.",
-    "bosses_detail": "Poison Trap, then Fire Trap on the same spot, then Null Trap. By our estimate at level 90 Poison Trap adds about 53,400 damage per second and Null Trap about 16,100, of 111,600 in total. Before level 41: Poison Trap and Fire Trap. Act 1: Fire Trap and Shrapnel Trap."
+    "bosses_detail": "Poison Trap, then Fire Trap on the same spot, then Null Trap. By our estimate at level 90 Poison Trap adds about 53,400 damage per second and Null Trap about 16,100, of 111,600 in total. Before level 41: Poison Trap and Fire Trap. Act 1: Fire Trap and Shrapnel Trap (Shrapnel Trap alone until level 14)."
   },
   "config": {
     "conditionCritRecently": true
@@ -547,10 +547,15 @@
       ],
       "notes": [
         "Lead Trap rearms every trap after 4 seconds. A boss that stays in place takes each one twice. Our figures leave that out.",
-        "Boss damage is about 5,350 per second on a pinnacle boss, our estimate: 3,257.54 from Fire Trap and 8,946.89 from one cloud every 3.37 seconds, 635 from the Ignite, and 3,979.29 from Null Trap every 3.63 seconds. Poison Trap adds about 2,650 of it and Null Trap about 1,100.",
-        "The page shows 6,097.10 for Null Trap alone. The page's Path of Building figure assumes a throw every half second, which the cooldown does not allow. Use the estimate here."
+        "Boss damage is about 5,350 per second on a pinnacle boss, our estimate: 3,257.54 from Fire Trap and 8,946.89 from one cloud every 3.37 seconds, 635 from the Ignite, and 3,979.29 from Null Trap every 3.63 seconds. Poison Trap adds about 2,650 of it and Null Trap about 1,100."
       ],
-      "config": {}
+      "config": {},
+      "estimates": {
+        "boss_dps": {
+          "value": 5352,
+          "source": "A boss that stands still, one Poison Trap and one Fire Trap per Fire Trap cooldown, one Null Trap per its own cooldown. Path of Building against the level 82 pinnacle boss, Ignited and without Fire Exposure (its support comes in Act 5), without the damage that needs no recent critical hit: Fire Trap 3,257.54; one gas cloud explosion 8,946.89; cooldown 3.37 s; Ignite 634.76 per second, computed at one Fire Trap per cooldown; Null Trap 3,979.29, cooldown 3.63 s. (3,257.54 + 8,946.89) / 3.37 + 634.76 + 3,979.29 / 3.63 = 5,352. Leave No Trace's 20% on the cloud (inferred) would add 531; it, rearming, scraps and poison are left out."
+        }
+      }
     },
     {
       "id": "act5",
@@ -690,10 +695,15 @@
       "notes": [
         "Spirit is 100: add Ghost Dance, and Clarity I on Wind Dancer.",
         "Boss damage is about 12,300 per second on a pinnacle boss, our estimate: 7,395.70 from Fire Trap and 17,853.65 from one cloud every 3.37 seconds, 2,589 from the Ignite, and 8,046.14 from Null Trap every 3.63 seconds. Poison Trap adds about 5,300 of it and Null Trap about 2,200.",
-        "The page shows 11,038.49 for Null Trap alone. The page's Path of Building figure assumes a throw every half second, which the cooldown does not allow. Use the estimate here.",
         "Defence: 2,211 life and an effective hit pool of 6,533. Keep your distance."
       ],
-      "config": {}
+      "config": {},
+      "estimates": {
+        "boss_dps": {
+          "value": 12298,
+          "source": "A boss that stands still, one Poison Trap and one Fire Trap per Fire Trap cooldown, one Null Trap per its own cooldown. Path of Building against the level 82 pinnacle boss, Ignited and with Fire Exposure (8 s from each Ignite), without the damage that needs no recent critical hit: Fire Trap 7,395.70; one gas cloud explosion 17,853.65; cooldown 3.37 s; Ignite 2,588.57 per second, computed at one Fire Trap per cooldown; Null Trap 8,046.14, cooldown 3.63 s. (7,395.70 + 17,853.65) / 3.37 + 2,588.57 + 8,046.14 / 3.63 = 12,298. Leave No Trace's 20% on the cloud (inferred) would add 1,060; it, rearming, scraps and poison are left out."
+        }
+      }
     },
     {
       "id": "act6",
