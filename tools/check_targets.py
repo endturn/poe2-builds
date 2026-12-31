@@ -164,11 +164,30 @@ def best_seconds(opening, life, with_dot=False):
                for average, speed, dot in opening_routes(opening))
 
 
+def damage_per_second(source, full=True):
+    """The largest damage per second in one set of Path of Building figures (stats or minion).
+
+    full: count FullDPS too. The page does not print it.
+    """
+    combined, hits, average, dot = (source.get(key) or 0 for key in
+                                    ("CombinedDPS", "TotalDPS", "AverageDamage", "TotalDot"))
+    # For a skill Path of Building shows as average damage (showAverage), the combined figure is
+    # ONE use of it, with no damage over time: not a number per second.
+    one_use = average > 0 and abs(combined - average) <= 1 and abs(combined - hits) > 1
+    # The hits, the skill's own damage over time (TotalDot holds no ailment) and each ailment.
+    parts = hits + dot + sum(source.get(key) or 0 for key in ("IgniteDPS", "BleedDPS", "PoisonDPS"))
+    return max(0 if one_use else combined, hits, dot, parts, (source.get("FullDPS") or 0) if full else 0)
+
+
 def boss_dps(compiled_stage):
     """Path of Building's largest boss damage figure, the player's or the minion's."""
-    sources = (compiled_stage.get("stats") or {}, compiled_stage.get("minion") or {})
-    return max(source.get(key) or 0 for source in sources
-               for key in ("CombinedDPS", "TotalDPS", "TotalDot", "FullDPS"))
+    return max(damage_per_second(compiled_stage.get(key) or {}) for key in ("stats", "minion"))
+
+
+def delayed_mode(compiled_stage):
+    """The main skill's mode when it is a part that lands late (Earthquake's Aftershock), else None."""
+    mode = compiled_stage.get("main_mode")
+    return mode if str(mode).lower() == "aftershock" else None
 
 
 # ---------- the checks ----------
@@ -226,11 +245,15 @@ def check_stages(compiled, problems):
             problems.append(f"{stage_id}: compiled at level {level}, it must be level {STAGE_LEVELS[stage_id]}")
 
 
-def check_kill(opening, estimates, problems, relied):
+def check_kill(opening, estimates, problems, relied, delayed=None):
     """The level 90 targets: a normal and a blue monster die almost at once.
 
-    Each estimate a pass rests on is added to relied.
+    Each estimate a pass rests on is added to relied. delayed: the main skill's delayed mode.
+    Its computed hit lands late, so only the kill_time estimates, counted from the first
+    damage, can pass such a build.
     """
+    if delayed:
+        opening, estimates = {}, {k: v for k, v in estimates.items() if k != "hit"}
     routes = opening_routes(opening)
     computed = any(average > 0 for average, _, _ in routes)
     big_hit = max(average for average, _, _ in routes)
@@ -251,7 +274,10 @@ def check_kill(opening, estimates, problems, relied):
         if estimated is not None and estimated <= limit:
             relied.append((key, KILL_STAGE))
             continue
-        if estimated is not None:
+        if estimated is None and delayed:
+            why = (f"the main skill's mode is {delayed}, which lands late, so its computed hit does not count: "
+                   f"give a worked estimates.{key}, counted from the first damage, with its source")
+        elif estimated is not None:
             why = f"estimates.{key} gives {estimated:.2f} s, the limit is {limit} s"
         elif key == "kill_time_blue" and "kill_time" in estimates:
             why = f"give a worked estimates.{key} with its source (estimates.kill_time is for a normal monster)"
@@ -307,7 +333,8 @@ def judge(spec, compiled):
             relied.append(("boss_dps", stage_id))
 
     if KILL_STAGE in stages:
-        check_kill(stages[KILL_STAGE][1].get("opening") or {}, estimates.get(KILL_STAGE, {}), problems, relied)
+        check_kill(stages[KILL_STAGE][1].get("opening") or {}, estimates.get(KILL_STAGE, {}), problems, relied,
+                   delayed_mode(stages[KILL_STAGE][1]))
 
     reason = str(spec.get("balance_reason") or "").strip()
     for name, ids, ratio in PHASES:
@@ -400,6 +427,11 @@ def main(argv, root=ROOT):
     for where, name, key, value in config_settings(spec):
         if name == "opening_config" or key == "customMods":
             print(f"{name}.{key} ({where}): " + " / ".join(str(value).splitlines()))
+    # A stage may state how many points it has, in place of what its level gives.
+    for stage in spec.get("stages") or []:
+        for key in ("passive_points", "ascendancy_points"):
+            if key in stage:
+                print(f"{key} ({stage.get('id')}): {stage[key]}")
     for text in explained:
         print(f"explained: {text} ({spec['balance_reason']})")
     for text in problems:

@@ -80,7 +80,9 @@ Where Path of Building cannot compute something, give your own figure in the sta
 
 An estimate belongs to its own stage only. The checker prints a `relies on estimates` line for every pass that rests on one, and the build's reviewer recomputes those.
 
-Without an estimate, the boss figure is the largest of combined damage, hit damage, damage over time and Full DPS, for the player or one minion. If you use Full DPS, flag only skills the player really uses at the same time.
+Without an estimate, the boss figure is the largest of combined damage, hit damage, damage over time, hits plus damage over time plus ailments, and Full DPS, for the player or one minion. If you use Full DPS, flag only skills the player really uses at the same time. For some skills Path of Building puts the damage of one use in the combined figure; that figure is left out, because it is not damage per second.
+
+A `main` skill in a delayed mode (`"mode": "Aftershock"`) needs `kill_time` and `kill_time_blue` in `maps-late`, counted from the first damage: its computed hit lands late and does not count.
 
 ## Tree priorities
 

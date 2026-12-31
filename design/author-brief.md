@@ -151,8 +151,11 @@ Skills and damage:
   say in the text what they cover. A `calc_only` copy of the same skill is fine. In earlier
   stages another skill may be `main`, if the text says what its number covers.
 - **The page figure, not another one.** The page prints the largest of the main skill's
-  combined damage per second (which includes Culling Strike), plain damage per second and
-  damage over time. Quote that figure. If the stage has a `boss_dps` estimate, the page prints
+  combined damage per second (which includes Culling Strike), plain damage per second,
+  damage over time, and hits plus damage over time plus ailments. Where Path of Building puts
+  one use of the skill in the combined figure, that figure is left out, and the page may print
+  the hits and each ailment separately (their sum is what the checker reads). Quote what the
+  page prints. If the stage has a `boss_dps` estimate, the page prints
   that instead, marked as an estimate: quote it, and say in the notes what it covers. The
   checker also accepts Full DPS, which the page does not print: if you pass by it, give it in
   the notes. If a figure rests on a condition (Rage, an Ignited enemy, a charge), say so in one place, and do not include a

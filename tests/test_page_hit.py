@@ -146,3 +146,28 @@ def test_disabled_skill_is_not_called_optional():
     compiled = {"skills": [{"enabled": False, "gems": [{"name": "Despair", "level": 20}]}]}
     text = build_site.skills_table(authored, compiled)
     assert "(not in the computed numbers)" in text and "optional" not in text
+
+
+def computed_note(stats, minion=None):
+    compiled = {"id": "maps-late", "level": 90, "main_skill": "Leap", "stats": stats, "minion": minion or {}}
+    block = build_site.stats_block(compiled, {"id": "maps-late"})
+    return html.unescape(re.search(r'<p class="stats-note">(.*?)</p>', block).group(1))
+
+
+def test_one_hit_is_not_printed_as_damage_per_second():
+    one_hit = {"AverageDamage": 100000, "CombinedDPS": 100000, "TotalDPS": 10000}
+    assert "Leap: about 10,000 damage per second" in computed_note(one_hit)
+    assert "100,000" not in computed_note(one_hit)
+    assert "each minion of the main skill: about 10,000" in computed_note({}, one_hit)
+    text = computed_note({**one_hit, "TotalDot": 500, "BleedDPS": 2000})
+    assert "about 10,000 damage per second from hits" in text and "2,000 per second from bleeding" in text
+    assert "500 per second from damage over time" in text and "100,000" not in text
+
+
+def test_delayed_hit_is_not_claimed_as_a_kill():
+    compiled = {"id": "maps-late", "level": 90, "stats": {}, "main_mode": "Aftershock",
+                "opening": {"average": 60000, "speed": 1}}
+    text = build_site.kill_note(compiled, {"id": "maps-late"})
+    assert "no reliable figure" in text and "Kills" not in text
+    slow = {"id": "maps-late", "estimates": {"kill_time": {"value": 2.4, "source": "the gem"}}}
+    assert "takes about 2.4 seconds" in build_site.kill_note(compiled, slow)

@@ -20,7 +20,14 @@ DEBUFFS = {
     "multiplierWitheredStackCount": 10,
     "conditionEnemyPoisoned": True,
     "multiplierPoisonOnEnemy": 5,
+    "multiplierFaerieFireStackCount": 10,
 }
+# Debuffs a config can set whose names do not start with "conditionEnemy" or end in "OnEnemy".
+NAMED_DEBUFFS = [
+    "multiplierFaerieFireStackCount", "conditionBleedAggravated", "multiplierIncisionStackCount",
+    "multiplierRuptureStacks", "multiplierCorrosionStackCount", "multiplierEnsnaredStackCount",
+    "enemyMultiplierEnemyPresenceSeconds",
+]
 
 
 def level_90(stage_id, skills, **extra):
@@ -146,3 +153,35 @@ def test_fingerprint_reads_opening_config_but_not_estimates(tmp_path):
     assert fingerprint(spec) == plain
     spec["stages"][0]["opening_config"] = {"multiplierWitheredStackCount": 10}
     assert fingerprint(spec) != plain
+
+
+def compiler_source():
+    return (ROOT / "tools" / "pob" / "compile.lua").read_text(encoding="utf-8")
+
+
+@pytest.mark.parametrize("name", NAMED_DEBUFFS)
+def test_named_debuffs_are_cleared(name):
+    cleared = compiler_source().split("local OPENING_CLEARED = {", 1)[1].split("}", 1)[0]
+    assert f"{name} = true" in cleared
+
+
+def test_attribute_ties_are_broken_in_a_fixed_order():
+    assert "pairs(need)" not in compiler_source().replace("ipairs(", "")
+
+
+def test_config_is_restored_when_the_measurement_fails(folder, compiled):
+    """The stage file is saved after a failed stage too: it must not keep the opening enemy."""
+    line = "local minion = output.Minion or {}"
+    source = compiler_source()
+    assert source.count(line) == 1
+    script = folder / "compile_failing.lua"
+    script.write_text(source.replace(line, line + '\n\t\terror("measurement failed on purpose")'), encoding="utf-8")
+    out = folder / "failing"
+    out.mkdir()
+    result = compile_spec([str(ROOT / "tools" / "pob" / "run.sh"), str(script)], folder / "opening.json", out)
+    assert result["ok"] is False
+    for stage in result["stages"]:
+        assert any("measurement failed on purpose" in e for e in stage["errors"]), stage["errors"]
+    for stage_id in compiled:
+        name = f"opening.{stage_id}.xml"
+        assert (out / name).read_bytes() == (folder / "new" / name).read_bytes(), name

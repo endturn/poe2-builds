@@ -60,10 +60,15 @@ end
 
 -- The opening hit is measured against a normal monster of at most this level (a Tier 15 map).
 local OPENING_MAX_ENEMY_LEVEL = 79
--- Enemy debuffs a config can set, besides the conditionEnemy* boxes and the *OnEnemy counts.
+-- Enemy debuffs a config can set, besides the conditionEnemy* and enemyCondition* boxes and
+-- the *OnEnemy counts.
 local OPENING_CLEARED = {
 	multiplierWitheredStackCount = true, multiplierArmourBreak = true,
 	multiplierEnemyAffectedByGraspingVines = true,
+	multiplierFaerieFireStackCount = true, conditionBleedAggravated = true,
+	multiplierIncisionStackCount = true, multiplierRuptureStacks = true,
+	multiplierCorrosionStackCount = true, multiplierEnsnaredStackCount = true,
+	enemyMultiplierEnemyPresenceSeconds = true,
 }
 
 local function replaceContents(target, source)
@@ -73,44 +78,50 @@ end
 
 -- The main skill (and its minion) against a normal monster nothing has touched yet: the
 -- stage's config without enemy debuffs, plus the stage's "opening_config" (what is true
--- before the first hit). The config is put back afterwards, so call this once every boss
--- figure has been read.
+-- before the first hit). The config is put back afterwards, even if the calculation fails (the
+-- stage file is saved either way), so call this once every boss figure has been read.
 local function measureOpening(stage)
 	local configTab = build.configTab
 	local configSet = configTab.configSets[configTab.activeConfigSetId]
 	local input, placeholder = configSet.input, configSet.placeholder
 	local savedInput, savedPlaceholder = copyTable(input, true), copyTable(placeholder, true)
 
-	for key in pairs(savedInput) do
-		if key:match("^conditionEnemy") or key:match("OnEnemy$") or OPENING_CLEARED[key] then input[key] = nil end
-	end
-	local enemyLevel = math.min(stage.level, OPENING_MAX_ENEMY_LEVEL)
-	input.enemyIsBoss = "None"
-	input.enemyLevel = enemyLevel
-	for key, value in pairs(stage.opening_config or {}) do input[key] = value end
-	configTab:BuildModList()
-	frame()
+	local ok, opening = xpcall(function()
+		for key in pairs(savedInput) do
+			if key:match("^conditionEnemy") or key:match("^enemyCondition") or key:match("OnEnemy$")
+					or OPENING_CLEARED[key] then
+				input[key] = nil
+			end
+		end
+		local enemyLevel = math.min(stage.level, OPENING_MAX_ENEMY_LEVEL)
+		input.enemyIsBoss = "None"
+		input.enemyLevel = enemyLevel
+		for key, value in pairs(stage.opening_config or {}) do input[key] = value end
+		configTab:BuildModList()
+		frame()
 
-	local function figure(value)
-		if type(value) ~= "number" or value ~= value or value == math.huge or value == -math.huge then return 0 end
-		return math.floor(value * 100 + 0.5) / 100
-	end
-	local output = build.calcsTab.mainOutput or {}
-	local minion = output.Minion or {}
-	-- HitSpeed, where Path of Building sets it, is the rate it uses for damage per second.
-	-- TotalDotDPS is the skill's own damage over time plus every ailment.
-	local opening = {
-		enemy_level = enemyLevel, enemy_life = data.monsterLifeTable[enemyLevel],
-		average = figure(output.AverageDamage), speed = figure(output.HitSpeed or output.Speed),
-		dot = figure(output.TotalDotDPS),
-		minion_average = figure(minion.AverageDamage), minion_speed = figure(minion.HitSpeed or minion.Speed),
-		minion_dot = figure(minion.TotalDotDPS),
-	}
+		local function figure(value)
+			if type(value) ~= "number" or value ~= value or value == math.huge or value == -math.huge then return 0 end
+			return math.floor(value * 100 + 0.5) / 100
+		end
+		local output = build.calcsTab.mainOutput or {}
+		local minion = output.Minion or {}
+		-- HitSpeed, where Path of Building sets it, is the rate it uses for damage per second.
+		-- TotalDotDPS is the skill's own damage over time plus every ailment.
+		return {
+			enemy_level = enemyLevel, enemy_life = data.monsterLifeTable[enemyLevel],
+			average = figure(output.AverageDamage), speed = figure(output.HitSpeed or output.Speed),
+			dot = figure(output.TotalDotDPS),
+			minion_average = figure(minion.AverageDamage), minion_speed = figure(minion.HitSpeed or minion.Speed),
+			minion_dot = figure(minion.TotalDotDPS),
+		}
+	end, debug.traceback)
 
 	replaceContents(input, savedInput)
 	replaceContents(placeholder, savedPlaceholder)
 	configTab:BuildModList()
 	frame()
+	if not ok then error(opening, 0) end
 	return opening
 end
 
@@ -363,8 +374,9 @@ local function applyStage(stageIndex, record)
 		for _, nodeId in ipairs(newAttributeNodes) do
 			if not attributeChoices[nodeId] then
 				local pick, worst = defaultName, 0
-				for name, required in pairs(need) do
-					local shortfall = required - have[name]
+				-- A fixed order, so that equal shortfalls are broken the same way every time.
+				for _, name in ipairs({ "Strength", "Dexterity", "Intelligence" }) do
+					local shortfall = need[name] - have[name]
 					if shortfall > worst then pick, worst = name, shortfall end
 				end
 				if pick ~= defaultName then

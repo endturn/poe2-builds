@@ -28,7 +28,7 @@ import zlib
 from pathlib import Path
 
 from check_targets import (HIT_TARGET, KILL_STAGE, NORMAL_LIFE, NORMAL_SECONDS, best_seconds,
-                           opening_routes, read_estimates)
+                           damage_per_second, delayed_mode, opening_routes, read_estimates)
 
 ROOT = Path(__file__).resolve().parent.parent
 # SITE_BUILDS / SITE_OUT / SITE_DOCS let a preview run use other folders.
@@ -479,6 +479,9 @@ def kill_note(compiled_stage, authored_stage):
     if compiled_stage.get("id") != KILL_STAGE or not opening:
         return ""
     estimates = read_estimates(authored_stage, [])
+    if delayed_mode(compiled_stage):
+        # Its computed hit lands late: only the author's kill time can say anything.
+        opening, estimates = {}, {k: v for k, v in estimates.items() if k != "hit"}
     player, minion = (average for average, _, _ in opening_routes(opening))
     hit, hit_source = max(player, minion), ""
     if hit <= 0:
@@ -520,12 +523,13 @@ def stats_block(compiled_stage, authored_stage):
     note = "Computed by Path of Building at this level with the gear listed below, including the act's resistance penalty."
     damage = []
     combined, hits, average = stats.get("CombinedDPS", 0), stats.get("TotalDPS", 0), stats.get("AverageDamage", 0)
-    dps = max(combined, hits, stats.get("TotalDot", 0))
+    dps = damage_per_second(stats, full=False)
     mode = f' ({compiled_stage["main_mode"]})' if compiled_stage.get("main_mode") else ""
     # For some skills Path of Building reports the damage of one use as the combined figure and
     # keeps damaging ailments out of it. That is not a per-second number, so print the two parts.
     per_use = average > 0 and abs(combined - average) < 1 and abs(hits - average) > 1
-    ailments = [(name, stats[key]) for key, name in (("BleedDPS", "bleeding"), ("IgniteDPS", "ignite"), ("PoisonDPS", "poison"))
+    ailments = [(name, stats[key]) for key, name in (("BleedDPS", "bleeding"), ("IgniteDPS", "ignite"), ("PoisonDPS", "poison"),
+                                                  ("TotalDot", "damage over time"))
                 if stats.get(key, 0) > 0]
     if per_use and ailments and hits > 0 and compiled_stage.get("main_skill"):
         text = f'{compiled_stage["main_skill"]}{mode}: about {hits:,.0f} damage per second from hits'
@@ -535,7 +539,7 @@ def stats_block(compiled_stage, authored_stage):
     elif dps > 0 and compiled_stage.get("main_skill"):
         damage.append(f'{compiled_stage["main_skill"]}{mode}: about {dps:,.0f} damage per second against a pinnacle boss')
     minion = compiled_stage.get("minion") or {}
-    minion_dps = max(minion.get("CombinedDPS", 0), minion.get("TotalDPS", 0))
+    minion_dps = damage_per_second(minion, full=False)
     if minion_dps > 0:
         damage.append(f"each minion of the main skill: about {minion_dps:,.0f} damage per second")
     boss_estimate = read_estimates(authored_stage, []).get("boss_dps")

@@ -461,6 +461,57 @@ def test_command_shows_opening_config_and_custom_mods(tmp_path, capsys):
     assert code == 1 and "opening_config.conditionOpeningBlow (maps-late): True" in text
 
 
+def one_hit_stats(average, per_second, **more):
+    """What Path of Building reports for a skill it shows as average damage: the combined figure is one use."""
+    return {"AverageDamage": average, "CombinedDPS": average, "TotalDPS": per_second, **more}
+
+
+def test_one_hit_is_not_damage_per_second():
+    slow = one_hit_stats(100000, 10000)
+    one(problems(boss={"maps-late": slow}), "maps-late", "10,000 per second")
+    assert check_targets.boss_dps({"stats": slow}) == 10000
+    assert check_targets.boss_dps({"stats": {}, "minion": slow}) == 10000
+    # One use a second: the combined figure and the hits agree, so there is nothing to skip.
+    assert check_targets.boss_dps({"stats": one_hit_stats(100000, 100000)}) == 100000
+    # A combined figure that is not the average hit is damage per second.
+    assert check_targets.boss_dps({"stats": {"AverageDamage": 500, "CombinedDPS": 9000, "TotalDPS": 4000}}) == 9000
+
+
+def test_ailments_are_added_to_the_hits():
+    stats = one_hit_stats(13043.98, 10389.37, BleedDPS=141338.01, TotalDot=0)
+    assert check_targets.boss_dps({"stats": stats}) == pytest.approx(151727.38)
+    stats = one_hit_stats(100, 1000, TotalDot=1, IgniteDPS=20, BleedDPS=300, PoisonDPS=4000)
+    assert check_targets.boss_dps({"stats": stats}) == 5321
+
+
+def aftershock(estimates=None):
+    spec, compiled = build(estimates, average=60000, speed=1)
+    compiled["stages"][-1]["main_mode"] = "Aftershock"
+    return spec, compiled
+
+
+def test_a_delayed_hit_needs_a_kill_time():
+    found = check(*aftershock())
+    one(found, "Aftershock", "estimates.kill_time", "Blue monster")
+    assert check(*aftershock(both(0.2, 0.4))) == []
+    # The computed hit comes late, so it cannot overrule the estimate.
+    one(check(*aftershock(both(2.4, 0.4))), "normal monster", "2.40")
+    one(check(*aftershock({"kill_time": estimate(0.2)})), "kill_time_blue")
+    assert check(*aftershock({"hit": estimate(60000)}))
+    spec, compiled = build(average=60000, speed=1)
+    compiled["stages"][-1]["main_mode"] = "Enraged"
+    assert check(spec, compiled) == []
+
+
+def test_command_shows_points_overrides(tmp_path, capsys):
+    spec, compiled = build()
+    spec["stages"][-1]["passive_points"] = 120
+    spec["stages"][5]["ascendancy_points"] = 8
+    code, text = run_cli(tmp_path, capsys, spec, compiled)
+    assert code == 0
+    assert "passive_points (maps-late): 120" in text and "ascendancy_points (act6): 8" in text
+
+
 def test_table_shows_a_minions_damage_over_time():
     spec, compiled = build(speed=2, minion_dot=4321)
     row = next(line for line in check_targets.table(spec, compiled).splitlines() if line.startswith("maps-late"))
