@@ -37,7 +37,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 | amazon (Weak Point Javelin) | Published. One held key; an optional mark on bosses. Elemental Surge was tested and left out |
 | tactician (Rank and File) | Published. Nothing pressed from level 26. The swarms reach only 4 metres, so the character stands in the crowd. Nobody has confirmed it clears tier 15 |
 | chronomancer (Slow Thunder) | Published. One held key. The page figure counts one orb; whether several orbs strike the same boss is untested |
-| warbringer (Gong Bearer) | Published. One held key. Half of the boss estimate is the slash that answers a hit; whether a blocked hit triggers it is inferred, and the stun bar is untested |
+| warbringer (Wall Breaker) | Reworked for damage on 2026-12-31, reviewed, not pushed. The level 90 boss figure rests on Fortifying Cry supplying the Shield Wave (inferred) or on the doubled wall (inferred); with neither it is about 61,000 per second |
 | ritualist (Stormblood Leaper) | Published. One held key. Nearly all damage is bleeding that counts lightning through one passive; if that fails in game the fallback is well under half |
 | assassin (Shade Chorus) | Published. One held key. The page figure is the character's own strikes; the total with seven Shades is a hand estimate and rests on a dagger modifier Path of Building does not count |
 | gemling-legionnaire (Tar Wyvern) | Published. One held key. The page figure (89,266) assumes a volley pace nobody has timed; the worst case is about 28,000, and the guide gives a level 31 test and a crossbow fallback (47,096) |

@@ -1,1311 +1,1528 @@
 {
- "slug": "warbringer",
- "name": "Gong Bearer",
- "class": "Warrior",
- "ascendancy": "Warbringer",
- "default_attribute": "Strength",
- "tagline": "Hold one key and beat your tower shield like a gong. Everything near you is hit, every hit you block is answered with a slash, and the shield bursts into fire by itself.",
- "buttons": {
-  "maps": "1",
-  "bosses": "1-2",
-  "maps_detail": "Hold Resonating Shield while enemies are near, let go to walk to the next pack. Deadly Resolve, Magma Spray, Scavenged Plating and Herald of Ash work by themselves. Until about level 25 the held key is Mace Strike, the free attack of a two-hand mace.",
-  "bosses_detail": "The same held key. Encase in Jade, from early maps, is an optional second key before a big hit you cannot block. Let go of the shield key when your stun bar is nearly full."
- },
- "summary": [
-  "Gong Bearer is a Warbringer who never swings at anything. Resonating Shield is a channelled skill: while you hold the key, your raised shield sends out a shockwave about 1.3 times per second and, by the gem text, blocks every hit that can be blocked. The shield's own Armour is the damage stat, so the same item keeps you alive and kills.",
-  "Being attacked helps you. Deadly Resolve answers hits with a large slash, and Magma Barrier turns a block into a burst of fire. The shockwave breaks Armour, and the Warbringer's Imploding Impacts makes a target with broken Armour take more damage from every hit.",
-  "Choose this if you like to stand in the middle of a pack and hold one key. Do not choose it if you want speed, or if you dislike watching a stun bar: blocking fills your own Heavy Stun bar, and only letting go empties it. The slash on blocked hits is inferred from the gem data and untested, so read \"Verify in game\" first."
- ],
- "how_it_works": [
-  {
-   "title": "The gong",
-   "text": "Resonating Shield (level 14) hits everything within about 2.4 metres. It gains 5 to 7 physical damage per 15 Armour on the shield, so a better shield is a better weapon. The mace in your other hand only gives levels, Strength and Accuracy. At level 90 Path of Building gives 15,521 damage per second for the shockwave alone, and that is the figure on this page."
-  },
-  {
-   "title": "Hits are answered",
-   "text": "Deadly Resolve (level 33) stores one stage per second while you hold the key, up to three. When an enemy hits you, one stage becomes a slash with a 3 metre radius. At level 90 one slash is about 69,260 damage in Path of Building. It deals more damage the more Armour you wear."
-  },
-  {
-   "title": "The shield catches fire",
-   "text": "Magma Barrier needs 4 seconds to load the shield. The next block with the shield raised releases Magma Spray, about 114,000 damage at level 90 in Path of Building with a 2 metre radius. It also gives 25% increased block chance."
-  },
-  {
-   "title": "Broken Armour",
-   "text": "Each shockwave breaks Armour, Anvil's Weight adds 10% of the damage dealt, and Imploding Impacts lets the break go below zero, so the target takes more damage from every hit. By the game text a full break lasts 15 seconds and normal monsters lose three times as much. Monster Armour below is the game data table; for a boss we use Path of Building's average pinnacle boss, 1.5 times the table. Level 31: 192 broken per shockwave plus about 49, against 220 (normal, 1 shockwave) and 330 (boss, 2). Level 65: 2,690 plus about 610, against 2,023 (1) and 3,035 (1 to 2). Level 90: 3,756 plus about 1,205, against 4,803 on a Tier 15 monster (1) and 8,063 on a level 82 boss (2, and 4 to reach the lowest point, about 3 seconds). Even if the Armour comes back in full every 15 seconds, a boss is broken about 90% of the time and at the lowest point about 80%. Without broken Armour the shockwave falls from 15,521 to 10,513."
-  },
-  {
-   "title": "Your own stun bar",
-   "text": "While the shield is raised you cannot be Light Stunned by hits you block, but they fill your Heavy Stun bar. If it fills you stand helpless for a few seconds and cannot block. The bar only empties while you are not blocking. The tree and gear give 17,150 Stun Threshold at level 90 in Path of Building, and Defender's Resolve empties the bar 50% faster."
-  },
-  {
-   "title": "Armour from scrap",
-   "text": "Fully breaking an enemy's Armour gives Scavenged Plating: 4% more Armour per stack, up to 10. A normal enemy gives 1 stack and a boss gives 10. The stats on this page do not include it. With 10 stacks Armour goes from 24,022 to 33,631 at level 90."
-  }
- ],
- "strengths": [
-  "One held key from the first level to Tier 15. Nothing to aim.",
-  "No unique item. The shield is both the armour and the weapon.",
-  "51,583 effective hit pool at level 90 in Path of Building, with all four resistances at 75%. That counts 47% average block; while you hold the key every blockable hit is blocked.",
-  "More attackers mean more slashes, so full packs die faster than single enemies.",
-  "Mana pays for itself from Act 4 with one leech ring."
- ],
- "weaknesses": [
-  "Short reach: 2.4 metres for the shockwave. You walk up to everything.",
-  "By the skill text you move 50% slower while you hold the key.",
-  "Your own Heavy Stun bar is the real limit, and Path of Building does not calculate how fast it fills.",
-  "Attacks marked with a red glow cannot be blocked. The largest physical hit you survive is 5,392 at level 90, or 5,868 with full Scavenged Plating.",
-  "A passive boss is slow: with nothing hitting you only the 15,521 per second of the shockwave is left.",
-  "Levels 1 to 25 are an ordinary two-hand mace character. The build starts to work with Deadly Resolve at level 33."
- ],
- "originality": "The published 1.0 Warbringers we found use Shield Wall or Shockwave Totem. This one uses neither, no totem and no warcry. The parts are known: Resonating Shield with Deadly Resolve is popular on Knights, and Magma Barrier is standard on Shield Wall characters. New here is carrying them on a Warbringer, whose Imploding Impacts turns the skill's own Armour break into damage for the shockwave, the slash and the fire together, and playing it as a single held key.",
- "evidence": "On the self-found ladder 92 characters use Deadly Resolve, one of them at level 100, and Resonating Shield is on about a third of trade Knights. Warbringer itself is rare: about 1% of self-found characters, most of them with Shockwave Totem. One hardcore self-found Warbringer reached level 100 with a shield, Renly's Training, Jade Heritage and Scavenged Plating, but with Sunder as the attack. We found no published guide for this exact combination. We looked for a version with nothing pressed and found none: no warcry fires by itself, Ancestral Spirits need a totem placed by hand, and no Warbringer passive deals damage when you block. Damage and defence figures come from Path of Building unless the text says otherwise.",
- "verify_in_game": [
-  {
-   "claim": "A hit that you block still counts as a hit for Deadly Resolve. The gem says \"when a target Hits you\", and poe2db lists Resonating Shield, which blocks everything, among the skills it is recommended for.",
-   "status": "inferred",
-   "if_false": "Put Heft in its socket from level 55 (Rage I before that). Path of Building then gives 18,062 per second for the shockwave at level 90 and 12,131 at level 78. Clear is slower, the key stays the same."
-  },
-  {
-   "claim": "With the listed Stun Threshold you can hold the key for a whole pack without being Heavy Stunned. No tool calculates how fast the bar fills.",
-   "status": "unverified",
-   "if_false": "Let go for two or three seconds when the bar is three quarters full. If that is not enough, before late maps swap Rage III for Steadfast II (50% more Stun Threshold while channelling), and put Stun Threshold on the boots and body armour."
-  },
-  {
-   "claim": "Resonating Shield counts as a raised shield for Magma Barrier. The skill says \"your Shield is raised\" and Magma Barrier asks for a block \"with your Shield raised\".",
-   "status": "inferred",
-   "if_false": "Tap Raise Shield, the free skill of every tower shield, when the shield glows. That is a second key. Or replace Magma Barrier with Time of Need."
-  },
-  {
-   "claim": "Damage from Imploding Impacts applies to the fire of Magma Spray as well as to physical hits. The passive says all hit damage, and Path of Building counts it so.",
-   "status": "inferred",
-   "if_false": "Nothing to change. The spray is weaker; the shockwave and the slash stay as listed."
-  },
-  {
-   "claim": "A boss stays broken while you hold the key: 2 shockwaves break it and the break lasts 15 seconds. The page figures from Act 2 on assume it. The arithmetic is under \"Broken Armour\"; how a break is renewed is not in the game text.",
-   "status": "inferred",
-   "if_false": "Without broken Armour Path of Building gives 10,513 per second for the shockwave at level 90, 3,981 at level 65 and 125 at level 31. The key and the gear stay the same."
-  },
-  {
-   "claim": "Rage stays at 30 while you hold the key on a boss. Rage III gives 5 per hit and the shockwave hits about 1.4 times per second until Rage is full, so 30 Rage takes 6 hits, about 4 to 5 seconds. By the game text Rage only starts to fall 4 seconds after the last gain.",
-   "status": "inferred",
-   "if_false": "Without any Rage the shockwave deals 13,367 per second at level 90 in Path of Building."
-  },
-  {
-   "claim": "The shockwave leeches Mana from its physical damage through the ring, as in Path of Building.",
-   "status": "inferred",
-   "if_false": "Add Lifetap to Resonating Shield in place of Rage III: the cost moves to Life. Wear a Life leech ring instead of the Mana one."
-  },
-  {
-   "claim": "Encase in Jade can be pressed between two holds of the shield key and has ten Jade ready at the start of a boss fight. Jade builds up by itself, one per second.",
-   "status": "inferred",
-   "if_false": "Ignore the key. No figure on this page includes its Guard."
-  }
- ],
- "guild_handoffs": [
-  {
-   "item": "The Surrender",
-   "why": "Tower shield, Vaal Tower Shield base: \"Recover 4% of maximum Life when you Block\". You block constantly, so it is strong healing. In Path of Building the shockwave falls from 15,521 to 11,272 and the hit pool rises to 54,879, without counting the healing. Optional."
-  },
-  {
-   "item": "Dionadair",
-   "why": "Tower shield for the first acts: \"Stun Threshold is Doubled while Blocking\". Low Armour, so use it only if the stun bar troubles you early. Optional."
-  }
- ],
- "crafting": [
-  {
-   "slot": "Weapon 2",
-   "steps": [
-    "The shield is the most important item. Always take the tower shield with the most Armour you can wear.",
-    "Bases by level: Painted 6, Braced 12, Barricade 16, Effigial 21, Rampart 28, Heraldric 33, Stone 36, Crucible 45, Ancestor 50, Defiant 58, Blacksteel 61, Royal 65, Fortress 70, Vaal 75, Tawhoan 80.",
-    "Prefixes: increased Armour (43-55% from item level 35, 68-79% from 54, 101-110% from 75), flat Armour (128-159 from 46, 249-277 from 75) and Life.",
-    "On a white base: Orb of Transmutation, Orb of Augmentation, Regal Orb, then Exalted Orbs. Armourer's Scraps to 20% quality and an Iron Rune in the socket: both raise the damage."
-   ]
-  },
-  {
-   "slot": "Weapon 1",
-   "steps": [
-    "Until about level 25 a two-hand mace, for its own damage: Oak Greathammer 1, Forge Maul 11, Studded Greatclub 16, Cultist Greathammer 22. Increased and added Physical Damage, then Accuracy.",
-    "From Resonating Shield on a one-hand mace with the tower shield. Its own damage does nothing for the shockwave, so ignore damage rolls.",
-    "Look for + to Level of all Melee Skills: +2 from item level 36, +3 from 55, +4 from 81. Then Accuracy and Strength.",
-    "Vision Runes in both sockets for Accuracy."
-   ]
-  },
-  {
-   "slot": "Amulet",
-   "steps": [
-    "+ to Level of all Melee Skills: +1 from item level 5, +2 from 41, +3 from 75.",
-    "From early maps you need 40 Spirit on it for the fourth buff. Until then leave out Herald of Ash."
-   ]
-  },
-  {
-   "slot": "Rings",
-   "steps": [
-    "One ring leeches Physical Attack Damage as Mana: 5-5.9% from item level 21, 6-6.9% from 38. This one modifier pays for the key.",
-    "The rest is Life and resistances on Ruby and Topaz Rings, with chaos resistance from Act 4."
-   ]
-  },
-  {
-   "slot": "Body Armour, helmet, gloves, boots, belt",
-   "steps": [
-    "Strength bases with the most Armour. Sturdy Metal multiplies the body armour, and Heavy Armour turns the Strength requirement of helmet, gloves and boots into Armour.",
-    "Life first, then increased Armour and resistances. In maps look for Armour that also applies to Elemental Damage on the body armour.",
-    "Stun Threshold is a suffix on belt, boots, body armour and shield: 207-253 from item level 63."
-   ]
-  },
-  {
-   "slot": "Gems",
-   "steps": [
-    "Resonating Shield gets every Uncut Skill Gem and Jeweller's Orb first: third socket around level 30, fourth in Act 4, fifth in late maps. Then Magma Barrier.",
-    "Quality on Resonating Shield: up to 100% increased Stun Threshold while channelling at 20%, by the gem text. Path of Building figures here do not include it."
-   ]
-  }
- ],
- "endgame": {
-  "atlas": "Content that sends many enemies at you suits a build that answers hits: Breach and Ritual. Avoid map modifiers that cut Mana leech or recovery, make monsters break your Armour, or add extra stun buildup.",
-  "upgrades": [
-   "+4 Melee levels on the mace, with 108% increased and 272 flat Armour on the shield: 17,325 per second for the shockwave and about 81,530 per slash in Path of Building.",
-   "20% quality on Resonating Shield, for the stun bar.",
-   "88% increased Armour as a fifth modifier on the boots: hit pool 53,239 and largest physical hit 5,453 in Path of Building.",
-   "Levels 91 to 100: Blade Catcher (3 points) adds 2.1% to the largest physical hit, then Punctured Lung (5 points) adds 9.3% to the shockwave."
+  "slug": "warbringer",
+  "name": "Wall Breaker",
+  "class": "Warrior",
+  "ascendancy": "Warbringer",
+  "default_attribute": "Strength",
+  "config": {},
+  "stages": [
+    {
+      "id": "act1",
+      "label": "Act 1",
+      "level": 15,
+      "goal": "Two-hand mace. Slam, and shout when the cry is ready.",
+      "passives": [
+        "Reverberating Impact",
+        "#48006",
+        "Smash",
+        "#22928",
+        "#27373"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gembloom Skull",
+        "Head of the Winter Wolf",
+        "Candlemass' Essence"
+      ],
+      "passive_notes": "All damage. Smash and Devastation raise the slam now and the wall later.",
+      "skills": [
+        {
+          "gem": "Rolling Slam",
+          "level": 5,
+          "supports": [
+            "Fire Attunement",
+            "Efficiency I"
+          ],
+          "main": true,
+          "mode": "Second Slam",
+          "note": "Pressed. Main attack until level 22. It steps forward and slams twice."
+        },
+        {
+          "gem": "Infernal Cry",
+          "level": 5,
+          "supports": [
+            "Infernal Empowerment",
+            "Efficiency I"
+          ],
+          "note": "Pressed every 8 seconds, from level 6, as you walk into a pack. It adds fire damage to your next slams and makes enemies Combust when they die."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 5,
+          "note": "Automatic buff, 30 Spirit. Overkill ignites the monsters around the corpse. A bonus: no kill figure counts it."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBronze Striker\nForge Maul\nItem Level: 15\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Iron Rune\nImplicits: 1\nCrushes Enemies on Hit\n50% increased Physical Damage\nAdds 7 to 12 Physical Damage\n+45 to Accuracy Rating",
+          "advice": "Forge Maul (level 11): a two-hand mace with increased and added Physical Damage, and Accuracy. Lesser Iron Runes in both sockets."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nEmber Shell\nIron Cuirass\nItem Level: 13\n+25 to maximum Life\n20% increased Armour\n+12% to Fire Resistance",
+          "advice": "The highest Armour base you can wear, with Life and increased Armour."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nSoldier Greathelm\nItem Level: 12\n+25 to maximum Life\n+9% to Cold Resistance",
+          "advice": "Life and a resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nRiveted Mitts\nItem Level: 13\nAdds 3 to 5 Physical Damage to Attacks\n+24 to maximum Life\n+45 to Accuracy Rating",
+          "advice": "Added Physical Damage, Life and Accuracy."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nIron Greaves\nItem Level: 12\n10% increased Movement Speed\n+24 to maximum Life\n+9% to Lightning Resistance",
+          "advice": "10% movement speed and Life."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\n+25 to maximum Life\n+10 to Strength",
+          "advice": "Life and Strength."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 12\nImplicits: 1\n+13 to Strength\n+24 to maximum Life\n+1 to Level of all Melee Skills\n+45 to Accuracy Rating",
+          "advice": "Amber Amulet for Strength. +1 to Level of all Melee Skills is possible from item level 5. Life and Accuracy."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nIron Ring\nItem Level: 12\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 3 to 5 Physical Damage to Attacks\n+24 to maximum Life\n+45 to Accuracy Rating",
+          "advice": "Iron Ring with added Physical Damage, Life and Accuracy."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nIron Ring\nItem Level: 12\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 3 to 5 Physical Damage to Attacks\n+24 to maximum Life\n+9% to Fire Resistance",
+          "advice": "Iron Ring with added Physical Damage, Life and a resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
+          "advice": "Mana flask. Rolling Slam empties your Mana quickly."
+        }
+      ],
+      "gear_priorities": [
+        "Weapon damage on a two-hand mace.",
+        "Life.",
+        "Movement speed on boots."
+      ],
+      "notes": [
+        "Buttons: 2. Rolling Slam, and Infernal Cry every 8 seconds from level 6.",
+        "Rolling Slam is two slams and takes about 1.9 seconds. The second slam deals 507 on average to a level 15 monster with 134 life.",
+        "Mana: 104, and a slam costs 19. Drink the flask freely.",
+        "Pace: about 1.9 seconds per Rolling Slam. It hits close around you, so let the pack come.",
+        "The page shows damage against a level 82 boss. Against a level 15 boss Path of Building gives about four times that."
+      ],
+      "config": {
+        "multiplierWarcryPower": 1
+      },
+      "opening_config": {
+        "multiplierRage": 0
+      },
+      "estimates": {}
+    },
+    {
+      "id": "act2",
+      "label": "Act 2",
+      "level": 31,
+      "goal": "Reach level 22, take the first ascendancy points and switch to Shield Wall.",
+      "passives": [
+        "Crushing Verdict",
+        "Lay Siege",
+        "Nimble Strength"
+      ],
+      "ascendancy": [
+        "Warcaller's Bellow"
+      ],
+      "quest": [
+        "Sisters of Garukhan",
+        {
+          "node": "Clan Relics",
+          "choice": "Kabala Clan Relic"
+        }
+      ],
+      "passive_notes": "Crushing Verdict and Lay Siege are the big damage notables. Nimble Strength adds Accuracy from Strength. Ascendancy: Warcaller's Bellow, so the cry has no cooldown.",
+      "skills": [
+        {
+          "gem": "Shield Wall",
+          "level": 9,
+          "supports": [
+            "Fire Attunement",
+            "Rapid Attacks I",
+            "Efficiency I"
+          ],
+          "main": true,
+          "note": "Pressed. One wall per pack or per cry, then shout. Raise a second one for monsters behind you."
+        },
+        {
+          "gem": "Infernal Cry",
+          "level": 9,
+          "supports": [
+            "Raging Cry",
+            "Efficiency I"
+          ],
+          "note": "Pressed right after the wall. It shatters the wall, makes enemies near you Combust when they die, and gives Rage on bosses. Before level 22 use it with Rolling Slam."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 9,
+          "note": "Automatic buff, 30 Spirit. Overkill ignites the monsters around the corpse. A bonus: no kill figure counts it."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBronze Striker\nPlated Mace\nItem Level: 30\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Iron Rune\n72% increased Physical Damage\n+1 to Level of all Melee Skills\n+14 to Strength",
+          "advice": "One-hand mace with + to Level of all Melee Skills. Its damage only feeds Combust and Herald of Ash."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nRolling Gong\nRampart Tower Shield\nItem Level: 30\nSockets: S\nRune: Lesser Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+45 to maximum Life\n36% increased Armour\n+85 to Armour",
+          "advice": "The tower shield with the most Armour you can wear: increased Armour, flat Armour, then Life. This is your weapon."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nEmber Shell\nSteel Plate\nItem Level: 28\nSockets: S S\nRune: Lesser Glacial Rune\nRune: Lesser Storm Rune\n+46 to maximum Life\n+18% to Fire Resistance\n+18% to Cold Resistance",
+          "advice": "Strength base with Life and resistances. From Act 6 add increased Armour."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nSpired Greathelm\nItem Level: 28\nSockets: S\nRune: Lesser Desert Rune\n+45 to maximum Life\n+18% to Fire Resistance\n+17% to Lightning Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nBolstered Mitts\nItem Level: 28\nSockets: S\nRune: Lesser Glacial Rune\n+110 to Accuracy Rating\n+42 to maximum Life\n9% increased Attack Speed",
+          "advice": "Accuracy first, then + Melee levels and Attack Speed."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nTrimmed Greaves\nItem Level: 28\nSockets: S\nRune: Lesser Storm Rune\n15% increased Movement Speed\n+18% to Fire Resistance\n+18% to Cold Resistance",
+          "advice": "Movement speed, Life and a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 27\nImplicits: 1\n+150 to Armour\n+45 to maximum Life\n+17% to Cold Resistance\n+18% to Lightning Resistance",
+          "advice": "Plate Belt for its Armour implicit, with Life and two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAzure Amulet\nItem Level: 27\nImplicits: 1\n25% increased Mana Regeneration Rate\n+42 to maximum Life\n+1 to Level of all Melee Skills\n25% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Melee Skills and Life. Mana regeneration helps the walls."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nLazuli Ring\nItem Level: 26\nImplicits: 1\n+25 to maximum Mana\n+50 to maximum Mana\nLeech 5.4% of Physical Attack Damage as Mana\n+17% to Fire Resistance",
+          "advice": "The mana ring: Mana leech from physical attacks, then maximum Mana."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 26\nImplicits: 1\n+25% to Lightning Resistance\n+100 to Accuracy Rating\n+16% to Cold Resistance\n+16% to Fire Resistance",
+          "advice": "Topaz Ring with resistances. Accuracy while your hit chance is low, Life later."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
+          "advice": "Mana flask. Drink it on bosses."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        }
+      ],
+      "gear_priorities": [
+        "Armour on the tower shield.",
+        "Mana leech on a ring.",
+        "Accuracy on gloves and a ring.",
+        "Resistances."
+      ],
+      "notes": [
+        "Buttons: 2. Rolling Slam and cry until level 22, then wall and Infernal Cry.",
+        "Do not switch before you have both Shield Wall (level 22) and Warcaller's Bellow. Without the passive the cry has its 8 second cooldown.",
+        "One wall hits an untouched level 31 monster for 1,003 on average and 783 at the lowest. It has 637 life.",
+        "Pace: 1.5 seconds from the first key to the explosion. In our model of 12 spread monsters a pack takes 1.5 to 2.7 seconds when they walk at you, and up to about 3.7 when they stand still.",
+        "Against a level 31 boss the same sum gives about 817 per second.",
+        "Mana: a wall costs 31 and the cry 30, from a pool of 243. On the level 82 boss that lasts about 10 seconds without a flask. A level 31 boss resists leech far less, and there it holds.",
+        "Fortifying Cry becomes available at level 31. Change to it as soon as you can.",
+        "Boss figure: the page shows our estimate of 388 per second for one wall and one cry, repeated, counting the wall only. Path of Building alone shows 698 for walls without the wave and without the time for the cry. The estimate assumes 30 Rage.",
+        "Hit chance on the level 82 boss is 80%."
+      ],
+      "config": {
+        "multiplierRage": 30,
+        "multiplierWarcryPower": 1
+      },
+      "opening_config": {
+        "multiplierRage": 0
+      },
+      "estimates": {
+        "boss_dps": {
+          "value": 388,
+          "source": "One wall and one cry, repeated, on Path of Building's level 82 boss. Shield Wall's average hit, hit chance included: 586 (AverageDamage in the compiled result). Time: 1/1.19 s for the wall and 0.80 s / (1 + 20% increased speed (ascendancy)) = 0.67 s for the cry. Sum: 586 / (1/1.19 + 0.67) = 388. Not counted: the gem line '100% more Damage if destroyed by your Skills', a second wall, empowerment, corpse explosions. 30 Rage is from Raging Cry (4 per 5 Power: 16 per cry on a unique). No broken Armour is assumed."
+        }
+      }
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "goal": "Fortifying Cry joins, and shield damage outgrows the campaign.",
+      "passives": [
+        "Greatest Defence",
+        "Colossal Shield",
+        "#53405"
+      ],
+      "ascendancy": [
+        "Anvil's Weight"
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of Stone"
+        }
+      ],
+      "passive_notes": "Greatest Defence turns shield Armour into damage and Colossal Shield adds 50% increased damage with Shield Skills. Its path has a jewel socket. Ascendancy: Anvil's Weight.",
+      "skills": [
+        {
+          "gem": "Shield Wall",
+          "level": 11,
+          "supports": [
+            "Rapid Attacks I",
+            "Fire Attunement",
+            "Efficiency II"
+          ],
+          "main": true,
+          "note": "Pressed. One wall per pack or per cry, then shout. Raise a second one for monsters behind you."
+        },
+        {
+          "gem": "Fortifying Cry",
+          "level": 11,
+          "supports": [
+            "Raging Cry",
+            "Fire Attunement",
+            "Efficiency II"
+          ],
+          "note": "Pressed right after the wall. It shatters the wall, sets off a Shield Wave around it and gives Guard. Raging Cry gives the Rage; Fire Attunement strengthens the wave."
+        },
+        {
+          "gem": "Infernal Cry",
+          "level": 11,
+          "supports": [
+            "Raging Cry",
+            "Efficiency II",
+            "Infernal Empowerment"
+          ],
+          "note": "Optional third key for bosses, in place of every second Fortifying Cry. It also shatters walls and should empower the next two wall hits with extra fire damage. Not in the damage figures. Infernal Empowerment is only a filler: the cry already makes enemies Combust."
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 11,
+          "note": "Automatic buff, 30 Spirit. Armour for each enemy whose Armour you fully break. The figures count no stacks."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 11,
+          "note": "Automatic buff, 30 Spirit. Overkill ignites the monsters around the corpse. A bonus: no kill figure counts it."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBronze Striker\nConstruct Hammer\nItem Level: 44\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n85% increased Physical Damage\n+2 to Level of all Melee Skills\n+18 to Strength",
+          "advice": "One-hand mace with + to Level of all Melee Skills. Its damage only feeds Combust and Herald of Ash."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nRolling Gong\nStone Tower Shield\nItem Level: 42\nQuality: 20\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+85 to maximum Life\n48% increased Armour\n+112 to Armour",
+          "advice": "The tower shield with the most Armour you can wear: increased Armour, flat Armour, then Life. This is your weapon."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nEmber Shell\nVaal Cuirass\nItem Level: 42\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+85 to maximum Life\n+23% to Fire Resistance\n+23% to Cold Resistance",
+          "advice": "Strength base with Life and resistances. From Act 6 add increased Armour."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nWarrior Greathelm\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+82 to maximum Life\n+23% to Cold Resistance\n+23% to Lightning Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nMoulded Mitts\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+150 to Accuracy Rating\n+2 to Level of all Melee Skills\n12% increased Attack Speed",
+          "advice": "Accuracy first, then + Melee levels and Attack Speed."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nStone Greaves\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+23% to Fire Resistance\n+72 to maximum Life",
+          "advice": "Movement speed, Life and a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 42\nImplicits: 1\n+160 to Armour\n+82 to maximum Life\n+22% to Fire Resistance\n+23% to Lightning Resistance",
+          "advice": "Plate Belt for its Armour implicit, with Life and two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAzure Amulet\nItem Level: 45\nImplicits: 1\n25% increased Mana Regeneration Rate\n+72 to maximum Life\n+2 to Level of all Melee Skills\n44% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Melee Skills and Life. Mana regeneration helps the walls."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n+70 to maximum Mana\nLeech 6.4% of Physical Attack Damage as Mana\n44% increased Mana Regeneration Rate",
+          "advice": "The mana ring: Mana leech from physical attacks, then maximum Mana."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+150 to Accuracy Rating\n+22% to Cold Resistance\n+22% to Fire Resistance",
+          "advice": "Topaz Ring with resistances. Accuracy while your hit chance is low, Life later."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 40",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 40",
+          "advice": "Mana flask. Drink it on bosses."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: helps against Stun by itself."
+        },
+        {
+          "slot": "Jewel 45196",
+          "item": "Rarity: RARE\nEmber Shard\nRuby\nItem Level: 40\n10% increased Melee Damage\n25% increased Armour, Evasion and Energy Shield from Equipped Shield",
+          "advice": "Ruby in the socket on the way to Colossal Shield: melee damage, shield defences and Warcry Speed."
+        }
+      ],
+      "gear_priorities": [
+        "Shield Armour.",
+        "+ Melee levels on mace, gloves and amulet.",
+        "Accuracy.",
+        "Resistances."
+      ],
+      "notes": [
+        "Buttons: 2 in maps, 2 or 3 on bosses. Infernal Cry is the optional third.",
+        "One wall hits an untouched level 45 monster for 3,536 on average and 2,763 at the lowest. It has 1,841 life.",
+        "Pace: 1.5 seconds from the first key to the explosion. In our model of 12 spread monsters a pack takes 1.5 to 2.7 seconds when they walk at you, and up to about 3.7 when they stand still.",
+        "Rapid Attacks I keeps the wall quick here. Heavy Swing comes in Act 4 with the fourth socket.",
+        "Broken Armour: against the level 82 boss of this page it takes about ten walls to break it. Until then the estimate is about 3,700. A level 45 boss takes about 5,200 per second before its Armour breaks.",
+        "Mana lasts about 15 seconds on the level 82 boss without a flask, and holds against a level 45 boss.",
+        "Boss figure: the page shows our estimate of 5,458 per second for one wall and one cry, repeated, counting the wall and one Shield Wave. Path of Building alone shows 5,562 for walls without the wave and without the time for the cry. The estimate assumes 30 Rage and broken Armour.",
+        "Hit chance on the level 82 boss is 89%."
+      ],
+      "config": {
+        "conditionEnemyArmourBroken": true,
+        "multiplierRage": 30,
+        "multiplierWarcryPower": 1
+      },
+      "opening_config": {
+        "multiplierRage": 0
+      },
+      "estimates": {
+        "boss_dps": {
+          "value": 5458,
+          "source": "One wall and one cry, repeated, on Path of Building's level 82 boss. Shield Wall's average hit, hit chance included: 4,549 (AverageDamage in the compiled result). Shield Wave, the second skill of the Fortifying Cry gem, selected in Path of Building with its listed supports: 3,582 average. Patch 0.5.0: detonating a wall makes a shockwave around each segment and uses one of the cry's stacks; one wall's waves hit an enemy once. A unique monster counts 20 Power, so each cry stores 4. Time: 1/1.22 s for the wall and 0.80 s / (1 + 20% increased speed (ascendancy)) = 0.67 s for the cry. Sum: (4,549 + 3,582) / (1/1.22 + 0.67) = 5,458. Not counted: the gem line '100% more Damage if destroyed by your Skills', a second wall, empowerment, corpse explosions. 30 Rage is from Raging Cry (4 per 5 Power: 16 per cry on a unique). Broken Armour is from Anvil's Weight."
+        }
+      }
+    },
+    {
+      "id": "act4",
+      "label": "Act 4",
+      "level": 53,
+      "goal": "Speed, block and Armour.",
+      "passives": [
+        "Blood Rush",
+        "Defender's Resolve",
+        "Vigilance",
+        "Sturdy Metal",
+        "#62498"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Eye of Hinekora",
+        {
+          "node": "Tattoo of Ngamahu",
+          "choice": "Fire Tattoo of Ngamahu"
+        },
+        {
+          "node": "Tattoo of Tawhoa",
+          "choice": "Lightning Tattoo of Tawhoa"
+        },
+        {
+          "node": "Tattoo of Tasalio",
+          "choice": "Cold Tattoo of Tasalio"
+        },
+        {
+          "node": "Karui Lesson",
+          "choice": "Kaom's Lesson"
+        },
+        "Goddess of Justice"
+      ],
+      "passive_notes": "Blood Rush is attack and warcry speed and pays part of the cost with life. Defender's Resolve and Vigilance are block, which Lay Siege turns into damage. Sturdy Metal is Armour.",
+      "skills": [
+        {
+          "gem": "Shield Wall",
+          "level": 13,
+          "supports": [
+            "Heavy Swing",
+            "Fire Attunement",
+            "Efficiency II",
+            "Rapid Attacks II"
+          ],
+          "main": true,
+          "note": "Pressed. One wall per pack or per cry, then shout. Raise a second one for monsters behind you."
+        },
+        {
+          "gem": "Fortifying Cry",
+          "level": 13,
+          "supports": [
+            "Raging Cry",
+            "Heavy Swing",
+            "Fire Attunement",
+            "Efficiency II"
+          ],
+          "note": "Pressed right after the wall. It shatters the wall, sets off a Shield Wave around it and gives Guard. Raging Cry gives the Rage; Heavy Swing and Fire Attunement strengthen the wave."
+        },
+        {
+          "gem": "Infernal Cry",
+          "level": 13,
+          "supports": [
+            "Raging Cry",
+            "Efficiency II",
+            "Infernal Empowerment"
+          ],
+          "note": "Optional third key for bosses, in place of every second Fortifying Cry. It also shatters walls and should empower the next two wall hits with extra fire damage. Not in the damage figures. Infernal Empowerment is only a filler: the cry already makes enemies Combust."
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 13,
+          "note": "Automatic buff, 30 Spirit. Armour for each enemy whose Armour you fully break. The figures count no stacks."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 13,
+          "note": "Automatic buff, 30 Spirit. Overkill ignites the monsters around the corpse. A bonus: no kill figure counts it."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBronze Striker\nJade Club\nItem Level: 52\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n120% increased Physical Damage\n+2 to Level of all Melee Skills\n+22 to Strength",
+          "advice": "One-hand mace with + to Level of all Melee Skills. Its damage only feeds Combust and Herald of Ash."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nRolling Gong\nAncestor Tower Shield\nItem Level: 52\nQuality: 20\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+108 to maximum Life\n61% increased Armour\n+142 to Armour",
+          "advice": "The tower shield with the most Armour you can wear: increased Armour, flat Armour, then Life. This is your weapon."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nEmber Shell\nChieftain Cuirass\nItem Level: 52\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+108 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance",
+          "advice": "Strength base with Life and resistances. From Act 6 add increased Armour."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nCommander Greathelm\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+105 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nPlated Mitts\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+200 to Accuracy Rating\n+2 to Level of all Melee Skills\n12% increased Attack Speed",
+          "advice": "Accuracy first, then + Melee levels and Attack Speed."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nPlated Greaves\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+28% to Fire Resistance\n+88 to maximum Life",
+          "advice": "Movement speed, Life and a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 50\nImplicits: 1\n+160 to Armour\n+105 to maximum Life\n+28% to Fire Resistance\n+28% to Lightning Resistance",
+          "advice": "Plate Belt for its Armour implicit, with Life and two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 50\nImplicits: 1\n+13 to Strength\n+90 to maximum Life\n+2 to Level of all Melee Skills\n44% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Melee Skills and Life. Mana regeneration helps the walls."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+84 to maximum Mana\nLeech 6.4% of Physical Attack Damage as Mana\n44% increased Mana Regeneration Rate",
+          "advice": "The mana ring: Mana leech from physical attacks, then maximum Mana."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+90 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+          "advice": "Topaz Ring with resistances. Accuracy while your hit chance is low, Life later."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
+          "advice": "Mana flask. Drink it on bosses."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
+          "advice": "Stone Charm: helps against Stun by itself."
+        },
+        {
+          "slot": "Jewel 45196",
+          "item": "Rarity: RARE\nEmber Shard\nRuby\nItem Level: 50\n10% increased Melee Damage\n25% increased Armour, Evasion and Energy Shield from Equipped Shield\n15% increased Warcry Speed",
+          "advice": "Ruby in the socket on the way to Colossal Shield: melee damage, shield defences and Warcry Speed."
+        }
+      ],
+      "gear_priorities": [
+        "Shield Armour.",
+        "Life.",
+        "75% elemental resistances.",
+        "Attack speed on gloves."
+      ],
+      "notes": [
+        "Buttons: 2 in maps, 2 or 3 on bosses. Infernal Cry is the optional third.",
+        "Fourth support sockets: Heavy Swing and Rapid Attacks II on the wall, Heavy Swing on the cry.",
+        "One wall hits an untouched level 53 monster for 7,225 on average and 5,656 at the lowest. It has 3,102 life.",
+        "Pace: 1.3 seconds from the first key to the explosion. In our model of 12 spread monsters a pack takes 1.3 to 2.6 seconds when they walk at you, and up to about 3.4 when they stand still.",
+        "Broken Armour takes four or five walls on the level 82 boss. Until then the estimate is about 9,400.",
+        "Mana lasts about 39 seconds on the level 82 boss without a flask.",
+        "Boss figure: the page shows our estimate of 12,719 per second for one wall and one cry, repeated, counting the wall and one Shield Wave. Path of Building alone shows 11,820 for walls without the wave and without the time for the cry. The estimate assumes 30 Rage and broken Armour.",
+        "Hit chance on the level 82 boss is 88%."
+      ],
+      "config": {
+        "conditionEnemyArmourBroken": true,
+        "multiplierRage": 30,
+        "multiplierWarcryPower": 1
+      },
+      "opening_config": {
+        "multiplierRage": 0
+      },
+      "estimates": {
+        "boss_dps": {
+          "value": 12719,
+          "source": "One wall and one cry, repeated, on Path of Building's level 82 boss. Shield Wall's average hit, hit chance included: 9,432 (AverageDamage in the compiled result). Shield Wave, the second skill of the Fortifying Cry gem, selected in Path of Building with its listed supports: 7,611 average. Patch 0.5.0: detonating a wall makes a shockwave around each segment and uses one of the cry's stacks; one wall's waves hit an enemy once. A unique monster counts 20 Power, so each cry stores 4. Time: 1/1.25 s for the wall and 0.80 s / (1 + 47% increased speed (ascendancy 20, jewel 15, skill speed 12)) = 0.54 s for the cry. Sum: (9,432 + 7,611) / (1/1.25 + 0.54) = 12,719. Not counted: the gem line '100% more Damage if destroyed by your Skills', a second wall, empowerment, corpse explosions. 30 Rage is from Raging Cry (4 per 5 Power: 16 per cry on a unique). Broken Armour is from Anvil's Weight."
+        }
+      }
+    },
+    {
+      "id": "act5",
+      "label": "Act 5",
+      "level": 60,
+      "goal": "Faster cries.",
+      "passives": [
+        "Urgent Call",
+        "#25990"
+      ],
+      "ascendancy": [],
+      "quest": [
+        "Gemcrust Skull",
+        "Mysterious Vial"
+      ],
+      "passive_notes": "Urgent Call: a warcry takes 0.38 seconds and returns 2% of life and mana.",
+      "skills": [
+        {
+          "gem": "Shield Wall",
+          "level": 14,
+          "supports": [
+            "Heavy Swing",
+            "Fire Attunement",
+            "Efficiency II",
+            "Rapid Attacks II"
+          ],
+          "main": true,
+          "note": "Pressed. One wall per pack or per cry, then shout. Raise a second one for monsters behind you."
+        },
+        {
+          "gem": "Fortifying Cry",
+          "level": 14,
+          "supports": [
+            "Raging Cry",
+            "Heavy Swing",
+            "Fire Attunement",
+            "Efficiency II"
+          ],
+          "note": "Pressed right after the wall. It shatters the wall, sets off a Shield Wave around it and gives Guard. Raging Cry gives the Rage; Heavy Swing and Fire Attunement strengthen the wave."
+        },
+        {
+          "gem": "Infernal Cry",
+          "level": 14,
+          "supports": [
+            "Raging Cry",
+            "Efficiency II",
+            "Infernal Empowerment"
+          ],
+          "note": "Optional third key for bosses, in place of every second Fortifying Cry. It also shatters walls and should empower the next two wall hits with extra fire damage. Not in the damage figures. Infernal Empowerment is only a filler: the cry already makes enemies Combust."
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 14,
+          "note": "Automatic buff, 30 Spirit. Armour for each enemy whose Armour you fully break. The figures count no stacks."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 14,
+          "note": "Automatic buff, 30 Spirit. Heals you and removes curses and elemental ailments every 8 to 9 seconds."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 14,
+          "note": "Automatic buff, 30 Spirit. Overkill ignites the monsters around the corpse. A bonus: no kill figure counts it."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBronze Striker\nExecratus Hammer\nItem Level: 59\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nGain 1 Reckoning when Hit by an Enemy\n122% increased Physical Damage\n+3 to Level of all Melee Skills\n+26 to Strength",
+          "advice": "One-hand mace with + to Level of all Melee Skills. Its damage only feeds Combust and Herald of Ash."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nRolling Gong\nDefiant Tower Shield\nItem Level: 59\nQuality: 20\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+128 to maximum Life\n74% increased Armour\n+175 to Armour",
+          "advice": "The tower shield with the most Armour you can wear: increased Armour, flat Armour, then Life. This is your weapon."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nEmber Shell\nHeavy Plate\nItem Level: 59\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+128 to maximum Life\n+29% to Fire Resistance\n+29% to Cold Resistance",
+          "advice": "Strength base with Life and resistances. From Act 6 add increased Armour."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nSentinel Greathelm\nItem Level: 58\nQuality: 20\nSockets: S\nRune: Desert Rune\n+125 to maximum Life\n+29% to Cold Resistance\n+29% to Lightning Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nTitan Mitts\nItem Level: 58\nQuality: 20\nSockets: S\nRune: Storm Rune\n+290 to Accuracy Rating\n+2 to Level of all Melee Skills\n12% increased Attack Speed",
+          "advice": "Accuracy first, then + Melee levels and Attack Speed."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nMonument Greaves\nItem Level: 58\nQuality: 20\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+29% to Fire Resistance\n+125 to maximum Life",
+          "advice": "Movement speed, Life and a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 58\nImplicits: 1\n+160 to Armour\n+125 to maximum Life\n+29% to Fire Resistance\n+29% to Lightning Resistance",
+          "advice": "Plate Belt for its Armour implicit, with Life and two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 58\nImplicits: 1\n+13 to Strength\n+112 to maximum Life\n+2 to Level of all Melee Skills\n+17% to Chaos Resistance",
+          "advice": "+ to Level of all Melee Skills and Life. Mana regeneration helps the walls."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+97 to maximum Mana\nLeech 6.5% of Physical Attack Damage as Mana\n54% increased Mana Regeneration Rate",
+          "advice": "The mana ring: Mana leech from physical attacks, then maximum Mana."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+125 to maximum Life\n+29% to Cold Resistance\n+29% to Fire Resistance",
+          "advice": "Topaz Ring with resistances. Accuracy while your hit chance is low, Life later."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
+          "advice": "Mana flask. Drink it on bosses."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
+          "advice": "Stone Charm: helps against Stun by itself."
+        },
+        {
+          "slot": "Jewel 45196",
+          "item": "Rarity: RARE\nEmber Shard\nRuby\nItem Level: 50\n10% increased Melee Damage\n25% increased Armour, Evasion and Energy Shield from Equipped Shield\n15% increased Warcry Speed",
+          "advice": "Ruby in the socket on the way to Colossal Shield: melee damage, shield defences and Warcry Speed."
+        }
+      ],
+      "gear_priorities": [
+        "Shield Armour.",
+        "Life.",
+        "Resistances, then chaos resistance.",
+        "32 Intelligence for Time of Need comes from travel passives."
+      ],
+      "notes": [
+        "Buttons: 2 in maps, 2 or 3 on bosses. Infernal Cry is the optional third.",
+        "Time of Need joins with the 40 Spirit of the Gemcrust Skull. It heals you and removes curses and elemental ailments every 8 to 9 seconds. 10 Spirit stays free; no buff here costs that little.",
+        "One wall hits an untouched level 60 monster for 10,706 on average and 8,394 at the lowest. It has 4,834 life.",
+        "Pace: 1.2 seconds from the first key to the explosion. In our model of 12 spread monsters a pack takes 1.2 to 2.5 seconds when they walk at you, and up to about 3.1 when they stand still.",
+        "Broken Armour takes roughly three walls on the level 82 boss. Until then the estimate is about 17,300.",
+        "Mana holds from here on while you hit: leech, regeneration and Urgent Call cover the cost.",
+        "Boss figure: the page shows our estimate of 22,673 per second for one wall and one cry, repeated, counting the wall and one Shield Wave. Path of Building alone shows 18,340 for walls without the wave and without the time for the cry. The estimate assumes 30 Rage and broken Armour.",
+        "Hit chance on the level 82 boss is 92%."
+      ],
+      "config": {
+        "conditionEnemyArmourBroken": true,
+        "multiplierRage": 30,
+        "multiplierWarcryPower": 1
+      },
+      "opening_config": {
+        "multiplierRage": 0
+      },
+      "estimates": {
+        "boss_dps": {
+          "value": 22673,
+          "source": "One wall and one cry, repeated, on Path of Building's level 82 boss. Shield Wall's average hit, hit chance included: 14,612 (AverageDamage in the compiled result). Shield Wave, the second skill of the Fortifying Cry gem, selected in Path of Building with its listed supports: 12,142 average. Patch 0.5.0: detonating a wall makes a shockwave around each segment and uses one of the cry's stacks; one wall's waves hit an enemy once. A unique monster counts 20 Power, so each cry stores 4. Time: 1/1.25 s for the wall and 0.80 s / (1 + 111% increased speed (ascendancy 20, jewel 15, skill speed 12, Urgent Call and its small passives 64)) = 0.38 s for the cry. Sum: (14,612 + 12,142) / (1/1.25 + 0.38) = 22,673. Not counted: the gem line '100% more Damage if destroyed by your Skills', a second wall, empowerment, corpse explosions. 30 Rage is from Raging Cry (4 per 5 Power: 16 per cry on a unique). Broken Armour is from Anvil's Weight."
+        }
+      }
+    },
+    {
+      "id": "act6",
+      "label": "Act 6 and first maps",
+      "level": 65,
+      "goal": "Finish the core damage and enter maps.",
+      "passives": [
+        "Blazing Arms",
+        "Burning Strikes",
+        "Cruel Methods",
+        "#10671"
+      ],
+      "ascendancy": [
+        "Renly's Training"
+      ],
+      "quest": [],
+      "passive_notes": "Blazing Arms, Burning Strikes and Cruel Methods complete the damage. Ascendancy: Renly's Training. It raises the hit pool from 9,872 to 12,794 here, more than Imploding Impacts would help.",
+      "skills": [
+        {
+          "gem": "Shield Wall",
+          "level": 15,
+          "supports": [
+            "Heavy Swing",
+            "Fire Attunement",
+            "Efficiency II",
+            "Rapid Attacks II"
+          ],
+          "main": true,
+          "note": "Pressed. One wall per pack or per cry, then shout. Raise a second one for monsters behind you."
+        },
+        {
+          "gem": "Fortifying Cry",
+          "level": 15,
+          "supports": [
+            "Raging Cry",
+            "Heavy Swing",
+            "Fire Attunement",
+            "Efficiency II"
+          ],
+          "note": "Pressed right after the wall. It shatters the wall, sets off a Shield Wave around it and gives Guard. Raging Cry gives the Rage; Heavy Swing and Fire Attunement strengthen the wave."
+        },
+        {
+          "gem": "Infernal Cry",
+          "level": 15,
+          "supports": [
+            "Raging Cry",
+            "Efficiency II",
+            "Infernal Empowerment"
+          ],
+          "note": "Optional third key for bosses, in place of every second Fortifying Cry. It also shatters walls and should empower the next two wall hits with extra fire damage. Not in the damage figures. Infernal Empowerment is only a filler: the cry already makes enemies Combust."
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 15,
+          "note": "Automatic buff, 30 Spirit. Armour for each enemy whose Armour you fully break. The figures count no stacks."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 14,
+          "note": "Automatic buff, 30 Spirit. Heals you and removes curses and elemental ailments every 8 to 9 seconds."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 15,
+          "note": "Automatic buff, 30 Spirit. Overkill ignites the monsters around the corpse. A bonus: no kill figure counts it."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBronze Striker\nTorment Club\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n144% increased Physical Damage\n+3 to Level of all Melee Skills\n+26 to Strength",
+          "advice": "One-hand mace with + to Level of all Melee Skills. Its damage only feeds Combust and Herald of Ash."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nRolling Gong\nBlacksteel Tower Shield\nItem Level: 65\nQuality: 20\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+165 to maximum Life\n86% increased Armour\n+205 to Armour",
+          "advice": "The tower shield with the most Armour you can wear: increased Armour, flat Armour, then Life. This is your weapon."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nEmber Shell\nStone Cuirass\nItem Level: 65\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+165 to maximum Life\n86% increased Armour\n+33% to Fire Resistance",
+          "advice": "Strength base with Life and resistances. From Act 6 add increased Armour."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nGuardian Greathelm\nItem Level: 63\nQuality: 20\nSockets: S\nRune: Glacial Rune\n+145 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+          "advice": "Life and resistances."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nDestroyer Mitts\nItem Level: 63\nQuality: 20\nSockets: S\nRune: Desert Rune\n+300 to Accuracy Rating\n+2 to Level of all Melee Skills\n15% increased Attack Speed",
+          "advice": "Accuracy first, then + Melee levels and Attack Speed."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nTotemic Greaves\nItem Level: 63\nQuality: 20\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+33% to Fire Resistance\n+145 to maximum Life",
+          "advice": "Movement speed, Life and a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 63\nImplicits: 1\n+160 to Armour\n+142 to maximum Life\n+30% to Fire Resistance\n+34% to Lightning Resistance",
+          "advice": "Plate Belt for its Armour implicit, with Life and two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 63\nImplicits: 1\n+13 to Strength\n+142 to maximum Life\n+2 to Level of all Melee Skills\n+18% to Chaos Resistance",
+          "advice": "+ to Level of all Melee Skills and Life. Mana regeneration helps the walls."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+115 to maximum Mana\nLeech 6.5% of Physical Attack Damage as Mana\n+32% to Cold Resistance",
+          "advice": "The mana ring: Mana leech from physical attacks, then maximum Mana."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+125 to maximum Life\n+32% to Cold Resistance\n+18% to Chaos Resistance",
+          "advice": "Topaz Ring with resistances. Accuracy while your hit chance is low, Life later."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
+          "advice": "Mana flask. Drink it on bosses."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+          "advice": "Stone Charm: helps against Stun by itself."
+        },
+        {
+          "slot": "Jewel 45196",
+          "item": "Rarity: RARE\nEmber Shard\nRuby\nItem Level: 50\n10% increased Melee Damage\n25% increased Armour, Evasion and Energy Shield from Equipped Shield\n15% increased Warcry Speed",
+          "advice": "Ruby in the socket on the way to Colossal Shield: melee damage, shield defences and Warcry Speed."
+        }
+      ],
+      "gear_priorities": [
+        "75% in all three elemental resistances.",
+        "Shield Armour.",
+        "Life: 2,387 listed.",
+        "Chaos resistance: 36% listed."
+      ],
+      "notes": [
+        "Buttons: 2 in maps, 2 or 3 on bosses. Infernal Cry is the optional third.",
+        "One wall hits an untouched level 65 monster for 16,703 on average and 13,106 at the lowest. It has 6,555 life.",
+        "Pace: 1.2 seconds from the first key to the explosion. In our model of 12 spread monsters a pack takes 1.2 to 2.5 seconds when they walk at you, and up to about 3.0 when they stand still.",
+        "Defence: 6,411 Armour, 52% block, hit pool 12,794, largest physical hit 2,912. This is still the thinnest point of the build. The next points are mostly defence.",
+        "Boss figure: the page shows our estimate of 35,555 per second for one wall and one cry, repeated, counting the wall and one Shield Wave. Path of Building alone shows 29,174 for walls without the wave and without the time for the cry. The estimate assumes 30 Rage and broken Armour.",
+        "Hit chance on the level 82 boss is 94%."
+      ],
+      "config": {
+        "conditionEnemyArmourBroken": true,
+        "multiplierRage": 30,
+        "multiplierWarcryPower": 1
+      },
+      "opening_config": {
+        "multiplierRage": 0
+      },
+      "estimates": {
+        "boss_dps": {
+          "value": 35555,
+          "source": "One wall and one cry, repeated, on Path of Building's level 82 boss. Shield Wall's average hit, hit chance included: 22,425 (AverageDamage in the compiled result). Shield Wave, the second skill of the Fortifying Cry gem, selected in Path of Building with its listed supports: 18,863 average. Patch 0.5.0: detonating a wall makes a shockwave around each segment and uses one of the cry's stacks; one wall's waves hit an enemy once. A unique monster counts 20 Power, so each cry stores 4. Time: 1/1.28 s for the wall and 0.80 s / (1 + 111% increased speed (ascendancy 20, jewel 15, skill speed 12, Urgent Call and its small passives 64)) = 0.38 s for the cry. Sum: (22,425 + 18,863) / (1/1.28 + 0.38) = 35,555. Not counted: the gem line '100% more Damage if destroyed by your Skills', a second wall, empowerment, corpse explosions. 30 Rage is from Raging Cry (4 per 5 Power: 16 per cry on a unique). Broken Armour is from Anvil's Weight."
+        }
+      }
+    },
+    {
+      "id": "maps-early",
+      "label": "Maps, tiers 1–10",
+      "level": 78,
+      "goal": "Survive: Armour that works against the elements and chaos resistance.",
+      "passives": [
+        "Tempered Defences",
+        "Heatproof",
+        "Heavy Armour",
+        "#20645",
+        "#42111"
+      ],
+      "ascendancy": [
+        "Imploding Impacts"
+      ],
+      "quest": [],
+      "passive_notes": "Tempered Defences and Heatproof make Armour work against elemental hits, and Heavy Armour adds more. Ascendancy: Imploding Impacts. Skip Turtle Charm behind Renly's Training: you would take 15% of blocked hits, and the hit pool falls from 28,310 to 26,385.",
+      "skills": [
+        {
+          "gem": "Shield Wall",
+          "level": 18,
+          "supports": [
+            "Heavy Swing",
+            "Fire Attunement",
+            "Efficiency II",
+            "Rapid Attacks II"
+          ],
+          "main": true,
+          "note": "Pressed. One wall per pack or per cry, then shout. Raise a second one for monsters behind you."
+        },
+        {
+          "gem": "Fortifying Cry",
+          "level": 18,
+          "supports": [
+            "Raging Cry",
+            "Heavy Swing",
+            "Fire Attunement",
+            "Efficiency II"
+          ],
+          "note": "Pressed right after the wall. It shatters the wall, sets off a Shield Wave around it and gives Guard. Raging Cry gives the Rage; Heavy Swing and Fire Attunement strengthen the wave."
+        },
+        {
+          "gem": "Infernal Cry",
+          "level": 18,
+          "supports": [
+            "Raging Cry",
+            "Efficiency II",
+            "Infernal Empowerment"
+          ],
+          "note": "Optional third key for bosses, in place of every second Fortifying Cry. It also shatters walls and should empower the next two wall hits with extra fire damage. Not in the damage figures. Infernal Empowerment is only a filler: the cry already makes enemies Combust."
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 18,
+          "note": "Automatic buff, 30 Spirit. Armour for each enemy whose Armour you fully break. The figures count no stacks."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 14,
+          "note": "Automatic buff, 30 Spirit. Heals you and removes curses and elemental ailments every 8 to 9 seconds."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 18,
+          "note": "Automatic buff, 30 Spirit. Overkill ignites the monsters around the corpse. A bonus: no kill figure counts it."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBronze Striker\nMarauding Mace\nItem Level: 78\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nBreaks 200 Armour on Hit\n145% increased Physical Damage\n+3 to Level of all Melee Skills\nGain 32 Mana per enemy killed\n+29 to Strength",
+          "advice": "+3 Melee levels first. Mana per enemy killed keeps the walls going in packs."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nRolling Gong\nVaal Tower Shield\nItem Level: 78\nQuality: 20\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+172 to maximum Life\n96% increased Armour\n+235 to Armour\n+33% to Fire Resistance",
+          "advice": "The tower shield with the most Armour you can wear: increased Armour, flat Armour, then Life. This is your weapon."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nEmber Shell\nAbyssal Cuirass\nItem Level: 76\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+185 to maximum Life\n95% increased Armour\n+33% to Fire Resistance\n+33% to Lightning Resistance",
+          "advice": "Life, increased Armour and two resistances."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 76\nQuality: 20\nSockets: S\nRune: Glacial Rune\n+145 to maximum Life\n80% increased Armour\n+34% to Cold Resistance\n+20% to Chaos Resistance",
+          "advice": "Life, Armour, cold and chaos resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 76\nQuality: 20\nSockets: S\nRune: Desert Rune\n+145 to maximum Life\n+400 to Accuracy Rating\n+2 to Level of all Melee Skills\n15% increased Attack Speed",
+          "advice": "Accuracy first, then + Melee levels and Attack Speed."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 76\nQuality: 20\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+142 to maximum Life\n+34% to Lightning Resistance\n+20% to Chaos Resistance",
+          "advice": "30% movement speed, Life, lightning and chaos resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 76\nImplicits: 1\n+160 to Armour\n+162 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance\n+29 to Strength",
+          "advice": "Plate Belt for its Armour implicit, with Life and two resistances."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 76\nImplicits: 1\n+13 to Strength\n+142 to maximum Life\n6% increased maximum Life\n+2 to Level of all Melee Skills\n54% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Melee Skills and Life. Mana regeneration helps the walls."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 76\nImplicits: 1\n+25% to Fire Resistance\n+155 to maximum Mana\n+125 to maximum Life\nLeech 6.5% of Physical Attack Damage as Mana\n+20% to Chaos Resistance",
+          "advice": "The mana ring: Mana leech from physical attacks, then maximum Mana."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+25% to Lightning Resistance\n+125 to maximum Life\nLeech 7.5% of Physical Attack Damage as Life\n+34% to Cold Resistance\n+20% to Chaos Resistance",
+          "advice": "Life, life leech, cold resistance and chaos resistance."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 75",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 75",
+          "advice": "Mana flask. Drink it on bosses."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+          "advice": "Stone Charm: helps against Stun by itself."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
+          "advice": "Amethyst Charm: fires when you take a chaos hit."
+        },
+        {
+          "slot": "Jewel 45196",
+          "item": "Rarity: RARE\nEmber Shard\nRuby\nItem Level: 70\n10% increased Melee Damage\n25% increased Armour, Evasion and Energy Shield from Equipped Shield\n15% increased Warcry Speed\n10% increased Stun Threshold",
+          "advice": "Ruby in the socket on the way to Colossal Shield: melee damage, shield defences and Warcry Speed."
+        }
+      ],
+      "gear_priorities": [
+        "First upgrade: +3 Melee levels on the amulet.",
+        "Life.",
+        "Chaos resistance to 75%.",
+        "Shield Armour.",
+        "Mana and mana leech on one ring."
+      ],
+      "notes": [
+        "Buttons: 2 in maps, 2 or 3 on bosses. Infernal Cry is the optional third.",
+        "One wall hits an untouched level 78 monster for 26,212 on average and 20,578 at the lowest. It has 23,118 life. A low roll can leave a monster standing; the Shield Wave finishes it near the wall.",
+        "First upgrade: an amulet with +3 to Level of all Melee Skills (item level 75) instead of +2. In Path of Building the wall's average rises from 26,212 to 28,462 and its lowest roll from 20,578 to 22,318, so far fewer monsters survive a low roll.",
+        "Pace: 1.2 seconds from the first key to the explosion. In our model of 12 spread monsters a pack takes 1.2 to 2.5 seconds when they walk at you, and up to about 3.0 when they stand still.",
+        "Defence: 14,927 Armour, 52% block, hit pool 28,310, largest physical hit 4,218.",
+        "Boss figure: the page shows our estimate of 62,494 per second for one wall and one cry, repeated, counting the wall and one Shield Wave. Path of Building alone shows 50,441 for walls without the wave and without the time for the cry. The estimate assumes 30 Rage and broken Armour.",
+        "Hit chance on the level 82 boss is 98%."
+      ],
+      "config": {
+        "conditionEnemyArmourBroken": true,
+        "multiplierRage": 30,
+        "multiplierWarcryPower": 1
+      },
+      "opening_config": {
+        "multiplierRage": 0
+      },
+      "estimates": {
+        "boss_dps": {
+          "value": 62494,
+          "source": "One wall and one cry, repeated, on Path of Building's level 82 boss. Shield Wall's average hit, hit chance included: 38,777 (AverageDamage in the compiled result). Shield Wave, the second skill of the Fortifying Cry gem, selected in Path of Building with its listed supports: 33,794 average. Patch 0.5.0: detonating a wall makes a shockwave around each segment and uses one of the cry's stacks; one wall's waves hit an enemy once. A unique monster counts 20 Power, so each cry stores 4. Time: 1/1.28 s for the wall and 0.80 s / (1 + 111% increased speed (ascendancy 20, jewel 15, skill speed 12, Urgent Call and its small passives 64)) = 0.38 s for the cry. Sum: (38,777 + 33,794) / (1/1.28 + 0.38) = 62,494. Not counted: the gem line '100% more Damage if destroyed by your Skills', a second wall, empowerment, corpse explosions. 30 Rage is from Raging Cry (4 per 5 Power: 16 per cry on a unique). Broken Armour is from Anvil's Weight."
+        }
+      }
+    },
+    {
+      "id": "maps-late",
+      "label": "Maps, tier 15",
+      "level": 90,
+      "goal": "Tier 15 with a fifth support.",
+      "passives": [
+        "Molten Being",
+        "Pile On",
+        "Escalation"
+      ],
+      "ascendancy": [],
+      "quest": [],
+      "passive_notes": "Molten Being adds fire damage and turns some physical damage taken into fire. Pile On makes broken Armour stronger. Escalation makes the cry faster. All 113 points are used.",
+      "skills": [
+        {
+          "gem": "Shield Wall",
+          "level": 20,
+          "supports": [
+            "Heavy Swing",
+            "Fire Attunement",
+            "Efficiency II",
+            "Rapid Attacks II",
+            "Heft"
+          ],
+          "main": true,
+          "note": "Pressed. One wall per pack or per cry, then shout. Raise a second one for monsters behind you."
+        },
+        {
+          "gem": "Fortifying Cry",
+          "level": 20,
+          "supports": [
+            "Raging Cry",
+            "Heavy Swing",
+            "Fire Attunement",
+            "Efficiency II"
+          ],
+          "note": "Pressed right after the wall. It shatters the wall, sets off a Shield Wave around it and gives Guard. Raging Cry gives the Rage; Heavy Swing and Fire Attunement strengthen the wave."
+        },
+        {
+          "gem": "Infernal Cry",
+          "level": 20,
+          "supports": [
+            "Raging Cry",
+            "Efficiency II",
+            "Infernal Empowerment"
+          ],
+          "note": "Optional third key for bosses, in place of every second Fortifying Cry. It also shatters walls and should empower the next two wall hits with extra fire damage. Not in the damage figures. Infernal Empowerment is only a filler: the cry already makes enemies Combust."
+        },
+        {
+          "gem": "Scavenged Plating",
+          "level": 20,
+          "note": "Automatic buff, 30 Spirit. Armour for each enemy whose Armour you fully break. The figures count no stacks."
+        },
+        {
+          "gem": "Time of Need",
+          "level": 14,
+          "note": "Automatic buff, 30 Spirit. Heals you and removes curses and elemental ailments every 8 to 9 seconds."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 20,
+          "note": "Automatic buff, 30 Spirit. Overkill ignites the monsters around the corpse. A bonus: no kill figure counts it."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nBronze Striker\nMarauding Mace\nItem Level: 82\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nBreaks 200 Armour on Hit\n148% increased Physical Damage\nAdds 32 to 50 Physical Damage\n+3 to Level of all Melee Skills\nGain 40 Mana per enemy killed\n+32 to Strength",
+          "advice": "+3 Melee levels first. Mana per enemy killed keeps the walls going in packs."
+        },
+        {
+          "slot": "Weapon 2",
+          "item": "Rarity: RARE\nRolling Gong\nVaal Tower Shield\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+188 to maximum Life\n104% increased Armour\n+255 to Armour\n+35% to Fire Resistance\n+32 to Strength",
+          "advice": "Vaal Tower Shield with five modifiers: Life, both Armour rolls, a resistance and Strength. Spend your best currency here."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nEmber Shell\nAbyssal Cuirass\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+210 to maximum Life\n95% increased Armour\n+36% to Fire Resistance\n+36% to Lightning Resistance",
+          "advice": "Life, increased Armour and two resistances."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Glacial Rune\n+155 to maximum Life\n88% increased Armour\n+36% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Life, Armour, cold and chaos resistance."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Desert Rune\n+148 to maximum Life\n+500 to Accuracy Rating\n+2 to Level of all Melee Skills\n15% increased Attack Speed",
+          "advice": "Accuracy first, then + Melee levels and Attack Speed."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+148 to maximum Life\n+36% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "30% movement speed, Life, lightning and chaos resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 82\nImplicits: 1\n+160 to Armour\n+168 to maximum Life\n+36% to Fire Resistance\n+36% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Plate Belt with Life, two elemental resistances and chaos resistance."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 82\nImplicits: 1\n+13 to Strength\n+148 to maximum Life\n7% increased maximum Life\n+3 to Level of all Melee Skills\n62% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Melee Skills and Life. Mana regeneration helps the walls."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 82\nImplicits: 1\n+25% to Fire Resistance\n+160 to maximum Mana\n+128 to maximum Life\nLeech 6.5% of Physical Attack Damage as Mana\n+21% to Chaos Resistance",
+          "advice": "The mana ring: Mana leech from physical attacks, then maximum Mana."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+25% to Lightning Resistance\n+170 to maximum Mana\n+128 to maximum Life\nLeech 7.5% of Physical Attack Damage as Life\n+34% to Cold Resistance",
+          "advice": "Life, life leech, cold resistance and Mana."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
+          "advice": "Mana flask. Drink it on bosses."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
+          "advice": "Stone Charm: helps against Stun by itself."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 70",
+          "advice": "Amethyst Charm: fires when you take a chaos hit."
+        },
+        {
+          "slot": "Jewel 45196",
+          "item": "Rarity: RARE\nEmber Shard\nRuby\nItem Level: 70\n10% increased Melee Damage\n25% increased Armour, Evasion and Energy Shield from Equipped Shield\n15% increased Warcry Speed\n10% increased Stun Threshold",
+          "advice": "Ruby in the socket on the way to Colossal Shield: melee damage, shield defences and Warcry Speed."
+        }
+      ],
+      "gear_priorities": [
+        "Shield Armour: 104% increased and 255 flat listed.",
+        "+3 Melee levels on mace and amulet, +2 on gloves.",
+        "Chaos resistance at 75%.",
+        "Life: 3,440 listed."
+      ],
+      "notes": [
+        "Buttons: 2 in maps, 2 or 3 on bosses. Infernal Cry is the optional third.",
+        "One wall hits an untouched level 79 monster for 41,635 on average and 28,780 at the lowest. It has 24,852 life.",
+        "A blue monster has about twice the life, 49,704 by our assumption. The wall and its Shield Wave together deal 74,287 on average and 54,424 at the lowest. It needs a second wall if it stands farther than about 2 metres from the first. It may also need one in each pack you meet more than 8 seconds after your last cry, if the shattering cry does not supply its own wave.",
+        "Pace: 1.1 seconds from the first key to the explosion. In our model of 12 spread monsters a pack takes 1.1 to 2.4 seconds when they walk at you, and up to about 2.9 when they stand still. One wall catches 93% of the pack if you step into it first, and 79% from the edge.",
+        "Defence: 15,843 Armour, 52% block, hit pool 33,042, largest physical hit 4,852.",
+        "Mana: a wall costs 110 and Fortifying Cry about 71. Leech, regeneration and Urgent Call cover that, also on a level 85 boss.",
+        "The fifth socket needs a Perfect Jeweller's Orb.",
+        "Boss figure: the page shows our estimate of 108,364 per second for one wall and one cry, repeated, counting the wall and one Shield Wave. Path of Building alone shows 87,210 for walls without the wave and without the time for the cry. The estimate assumes 30 Rage and broken Armour.",
+        "Hit chance on the level 82 boss is 100%."
+      ],
+      "config": {
+        "conditionEnemyArmourBroken": true,
+        "multiplierRage": 30,
+        "multiplierWarcryPower": 1
+      },
+      "opening_config": {
+        "multiplierRage": 0
+      },
+      "estimates": {
+        "boss_dps": {
+          "value": 108364,
+          "source": "One wall and one cry, repeated, on Path of Building's level 82 boss. Shield Wall's average hit, hit chance included: 67,060 (AverageDamage in the compiled result). Shield Wave, the second skill of the Fortifying Cry gem, selected in Path of Building with its listed supports: 52,276 average. Patch 0.5.0: detonating a wall makes a shockwave around each segment and uses one of the cry's stacks; one wall's waves hit an enemy once. A unique monster counts 20 Power, so each cry stores 4. Time: 1/1.28 s for the wall and 0.80 s / (1 + 152% increased speed (ascendancy 20, jewel 15, skill speed 12, Urgent Call and its small passives 64, Escalation and its small passive 41)) = 0.32 s for the cry. Sum: (67,060 + 52,276) / (1/1.28 + 0.32) = 108,364. Not counted: the gem line '100% more Damage if destroyed by your Skills', a second wall, empowerment, corpse explosions. 30 Rage is from Raging Cry (4 per 5 Power: 16 per cry on a unique). Broken Armour is from Anvil's Weight."
+        }
+      }
+    }
   ],
-  "pinnacle": "Hold the key next to the boss, let go to dodge anything with a red glow and to empty the stun bar. The total depends on how often the boss hits you, because only a hit triggers the slash. The floor is the shockwave alone: 15,521 per second. Our own estimate with one spray every 6 seconds: about 52,000 per second with one slash every 4 seconds, and about 69,000 with one every 2 seconds (shockwave 22%, slash 50%, spray 28%). Encase in Jade adds Guard worth up to 60% of your Life before a big hit. Nobody has tested this build on a pinnacle boss."
- },
- "config": {},
- "stages": [
-  {
-   "id": "act1",
-   "label": "Act 1",
-   "level": 15,
-   "goal": "A two-hand mace and one held attack that costs no Mana. The shield comes in Act 2.",
-   "passives": [
-    "Smash",
-    "Crushing Verdict"
-   ],
-   "ascendancy": [],
-   "quest": [
-    "Gembloom Skull",
-    "Head of the Winter Wolf",
-    "Candlemass' Essence"
-   ],
-   "passive_notes": "Smash is melee damage. Crushing Verdict is attack damage and stun buildup. Both work with any mace and stay in the final tree. Attribute points go to Strength.",
-   "skills": [
-    {
-     "granted": "Mace Strike",
-     "level": 5,
-     "supports": [
-      "Brutality I",
-      "Rage I"
-     ],
-     "main": true,
-     "note": "Held: your one button. The free attack of every mace. Brutality I and Rage I."
-    },
-    {
-     "gem": "Herald of Ash",
-     "level": 5,
-     "note": "Automatic, 30 Spirit from the first Spirit quest. Overkill sets the next enemy on fire. Small, but there is nothing better to reserve yet."
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nBronze Striker\nForge Maul\nItem Level: 15\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Iron Rune\nImplicits: 1\nCrushes Enemies on Hit\n50% increased Physical Damage\nAdds 7 to 12 Physical Damage\n+45 to Accuracy Rating",
-     "advice": "Forge Maul (level 11): a two-hand mace with increased and added Physical Damage, and Accuracy. Lesser Iron Runes in both sockets."
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nEmber Shell\nIron Cuirass\nItem Level: 13\n+25 to maximum Life\n20% increased Armour\n+12% to Fire Resistance",
-     "advice": "The highest Armour base you can wear, with Life and increased Armour."
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: MAGIC\nSoldier Greathelm\nItem Level: 12\n+25 to maximum Life\n+9% to Cold Resistance",
-     "advice": "Life and a resistance."
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nRiveted Mitts\nItem Level: 13\nAdds 3 to 5 Physical Damage to Attacks\n+24 to maximum Life\n+45 to Accuracy Rating",
-     "advice": "Added Physical Damage, Life and Accuracy."
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nDoom Tread\nIron Greaves\nItem Level: 12\n10% increased Movement Speed\n+24 to maximum Life\n+9% to Lightning Resistance",
-     "advice": "10% movement speed and Life."
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\n+25 to maximum Life\n+10 to Strength",
-     "advice": "Life and Strength."
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 12\nImplicits: 1\n+13 to Strength\n+24 to maximum Life\n+1 to Level of all Melee Skills\n+45 to Accuracy Rating",
-     "advice": "Amber Amulet for Strength. +1 to Level of all Melee Skills is possible from item level 5. Life and Accuracy."
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nIron Ring\nItem Level: 12\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 3 to 5 Physical Damage to Attacks\n+24 to maximum Life\n+45 to Accuracy Rating",
-     "advice": "Iron Ring with added Physical Damage, Life and Accuracy."
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nDoom Band\nIron Ring\nItem Level: 12\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 3 to 5 Physical Damage to Attacks\n+24 to maximum Life\n+9% to Fire Resistance",
-     "advice": "Iron Ring with added Physical Damage, Life and a resistance."
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
-     "advice": "Life flask. Upgrade the base each act."
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
-     "advice": "Mana flask. Mace Strike costs nothing, so it is only a reserve."
-    }
-   ],
-   "gear_priorities": [
-    "A two-hand mace with increased and added Physical Damage. Replace it at every new base.",
-    "Added Physical Damage on gloves and rings.",
-    "Life on everything: 607 listed.",
-    "Accuracy on gloves, amulet and one ring."
-   ],
-   "notes": [
-    "Buttons: 1 in maps and on bosses.",
-    "Hold Mace Strike. It costs 0 Mana.",
-    "The page shows 144 damage per second with 58% hit chance and 20 Rage. It compares every stage with a level 82 pinnacle boss, which has far more Armour and Evasion than anything in Act 1. Set to a level 15 boss, Path of Building gives 559 per second with 100% hit chance.",
-    "Rage I gives 3 Rage per hit at about one hit per second: 20 Rage after 7 hits, 30 after 10.",
-    "Keep a good tower shield if one drops: you need it at about level 25.",
-    "Largest physical hit survived: 636. Hit pool 663. There is no shield yet, so step away from marked slams."
-   ],
-   "config": {
-    "multiplierRage": 20
-   }
+  "tagline": "Raise a stone wall in front of the pack, shout, and the wall explodes. Two keys do everything, from maps to bosses.",
+  "buttons": {
+    "maps": "2",
+    "bosses": "2-3",
+    "maps_detail": "Shield Wall in front of the pack, then a warcry, which shatters the wall at once. From Act 3 the warcry is Fortifying Cry; in Act 2 it is Infernal Cry. At level 90 the wall hits an untouched tier 15 monster for 41,635. The cry adds a Shield Wave around the wall, 32,652 more, and without a cry nothing explodes until a monster breaks the wall. Before level 22 the two keys are Rolling Slam and Infernal Cry.",
+    "bosses_detail": "The same two keys: wall, Fortifying Cry, repeat. Our estimate is 108,364 damage per second at level 90. The cry's Shield Wave is 47,470 of it, and the cry also gives the Rage. Optional third key: use Infernal Cry in place of every second Fortifying Cry. If it empowers the wall, as Maxroll's guide says, the wall hits a boss for 77,495 instead of 67,060 in Path of Building, and the estimate rises to about 117,840."
   },
-  {
-   "id": "act2",
-   "label": "Act 2",
-   "level": 31,
-   "goal": "Switch the held key to Resonating Shield around level 25, and load the shield with Magma Barrier.",
-   "passives": [
-    "Resolute Technique",
-    "Reverberating Impact",
-    "Lay Siege",
-    "Titan's Determination",
-    "Unbending"
-   ],
-   "ascendancy": [
-    "Anvil's Weight"
-   ],
-   "quest": [
-    "Sisters of Garukhan",
+  "summary": [
+    "Wall Breaker is a tower shield Warbringer. Shield Wall raises an earthen wall whose damage comes from the Armour on your shield. Any warcry shatters your walls, and the wall explodes in an area about 4 metres deep. The main warcry, Fortifying Cry, adds a second shield hit around the broken wall and gives you Guard.",
+    "The ascendancy removes the one brake. With Warcaller's Bellow warcries do not expend their cooldown, so you can shout after every wall. It also makes warcries explode corpses. The other points give a high block chance, break Armour and turn broken Armour into more damage.",
+    "At level 90 one wall hits an untouched tier 15 monster for 41,635 on average and 28,780 at the lowest, against 24,852 life. The boss estimate of 108,364 per second counts one wall and one Shield Wave per cry. It rests on the boss standing within about 2 metres of the wall. The gem also says a wall destroyed by your own skill deals 100% more damage. We expect that to work with warcries but could not confirm it, so no target counts it.",
+    "Choose the build if you like a steady rhythm of heavy hits and a sturdy character. Do not choose it if you dislike standing still for a second at each pack."
+  ],
+  "how_it_works": [
     {
-     "node": "Clan Relics",
-     "choice": "Kabala Clan Relic"
+      "title": "The wall is a bomb",
+      "text": "Shield Wall is an attack with your shield. It needs a tower shield or another armoured shield, and it adds 5 to 7 physical damage per 15 Armour on that shield at every gem level. The wall is about 7 metres wide. It explodes when it shatters and hits enemies in front of and around it, each enemy once per wall. You can have two walls, and each lasts 6 seconds."
+    },
+    {
+      "title": "The cry is the trigger",
+      "text": "The gem says your Slams, Warcries and Shield Charge instantly shatter all your walls. A warcry is the fastest of these: 0.38 seconds from Act 5 and 0.32 with Escalation at level 90. You can shout while walking slowly."
+    },
+    {
+      "title": "The second hit",
+      "text": "Fortifying Cry (level 31) stores Shield Waves: one per 5 Power of the enemies around you, so four on a boss and about two on a pack of 12 normal monsters. When a wall is detonated, one is used and a wave of 2 metres radius goes off around each wall segment. One wall's waves hit an enemy once. The wave uses your shield's Armour too, and gains the supports in the cry."
+    },
+    {
+      "title": "No cooldown",
+      "text": "Warcries normally have an 8 second cooldown. Warcaller's Bellow, your first ascendancy notable, says warcries do not expend their cooldown when used. This is why the build belongs on a Warbringer. The same passive explodes corpses near you for 25% of their life as physical damage."
+    },
+    {
+      "title": "Broken Armour",
+      "text": "Anvil's Weight breaks Armour equal to 10% of the hit damage. Imploding Impacts then makes fully broken Armour raise all hit damage taken, not only physical, and Pile On makes the effect 30% stronger. In Acts 3 to 5 it takes several walls to break a boss's Armour; at level 90 about one."
+    },
+    {
+      "title": "Block is damage",
+      "text": "Lay Siege gives 1% increased damage per 1% chance to block and Mighty Tower gives Shield Skills 3% per 2%. Renly's Training sets the base block of the shield to 35%. At level 90 it takes block from 38% to 52%, the hit pool from 25,453 to 33,042 and the opening hit from 39,499 to 41,635."
     }
-   ],
-   "passive_notes": "Resolute Technique doubles Accuracy. Lay Siege gives 1% damage per 1% block chance. Reverberating Impact breaks more Armour and widens the shockwave. Titan's Determination and Unbending raise Stun Threshold and Life. Ascendancy: Anvil's Weight breaks Armour equal to 10% of hit damage.",
-   "skills": [
+  ],
+  "strengths": [
+    "One wall kills a normal tier 15 monster even on its lowest roll: 28,780 against 24,852 life.",
+    "About 108,364 damage per second on a boss at level 90 and 35,555 at level 65, by our estimate, with one wall per cry.",
+    "Two keys are enough from level 6 to the last boss, with no curse, mark, totem or banner.",
+    "Sturdy: 52% block, 15,843 Armour, all resistances at 75% and a hit pool of 33,042 at level 90.",
+    "No unique item. The shield is the weapon, so one good tower shield carries the damage.",
+    "Walls wait up to 6 seconds, so you can place one, step aside and shout when it is safe."
+  ],
+  "weaknesses": [
+    "Nothing dies until the cry. From the first key to the explosion is 1.1 seconds at level 90 and 1.5 seconds in Acts 2 and 3. It is a rhythm of wall, shout, boom, not a held key.",
+    "The explosion points forward. In our model of 12 monsters spread over a 4 metre radius, one wall catches 93% if you first step into the pack and 79% if you cast from its edge and the monsters stand still.",
+    "Largest physical hit survived: 2,912 at level 65, 4,218 at 78 and 4,852 at 90. Hits that cannot be blocked still hurt, so leave red-glow attacks.",
+    "A boss that keeps moving costs damage. If you hit it 60% of the time, which is our assumption, 65,018 per second is left at level 90.",
+    "The boss must stand close to the wall. Shield Wave reaches about 2 metres from it.",
+    "Mana is tight in Acts 2 to 4 against the level 82 boss of this page. Bosses of your own level resist leech far less.",
+    "Chaos resistance is 0% until Act 5 with the listed gear.",
+    "Shield Wall starts at level 22. Act 1 is an ordinary two-hand mace character."
+  ],
+  "originality": "This is a variant of a known build, not an invention. Maxroll has a Shield Wall Warbringer as a 1.0 league starter, and the core is the same: Shield Wall, Fortifying Cry, Infernal Cry, Warcaller's Bellow, Anvil's Weight and Imploding Impacts. Shield Wall is played on Smith of Kitava too. What differs here: Maxroll also uses Sunder, War Banner, Leap Slam, Shield Charge, Jade Heritage and the lineage supports Ahn's Citadel, which turns the wall into fissures, Kaom's Madness and Daresso's Passion. This version needs none of them, plays with two keys, and takes Renly's Training so that block chance feeds the damage through Lay Siege and Mighty Tower.",
+  "evidence": "Shield Wall Warbringer is a published league starter, so others have proven the core. Warbringer is only about 1% of self-found characters on the ladder. Infernal Cry is on 19% of them across all classes. Path of Building computes the wall's hit and the Shield Wave's hit, but not the rhythm of wall and cry; every boss figure on this page from Act 2 on is therefore our estimate, with the sum shown. Monster life is from its tables: 6,555 at level 65, 23,118 at 78 and 24,852 at 79.",
+  "verify_in_game": [
     {
-     "gem": "Resonating Shield",
-     "level": 9,
-     "supports": [
-      "Brutality II",
-      "Rage I",
-      "Efficiency I"
-     ],
-     "main": true,
-     "note": "Held: your one button. Efficiency I takes 30% off the cost. Rage I gives 3 Rage per hit, which the listed damage leaves out."
+      "claim": "Any warcry shatters your walls at once. Gem text and patch 0.2.0e say so.",
+      "status": "confirmed",
+      "if_false": "Test it at level 22, before you change to the shield. The gem says slams shatter walls too, so keep Rolling Slam on the bar: it works with a one-hand mace but takes about 2 seconds."
     },
     {
-     "gem": "Magma Barrier",
-     "level": 9,
-     "supports": [
-      "Fire Attunement",
-      "Elemental Armament II",
-      "Elemental Penetration"
-     ],
-     "note": "Automatic. 30 Spirit. Sprays fire on a block every 4 seconds or more. It replaces Herald of Ash."
+      "claim": "With Warcaller's Bellow you can shout after every wall. The passive says warcries do not expend their cooldown when used.",
+      "status": "confirmed",
+      "if_false": "Carry both cries, each on its 8 second cooldown, and raise two walls before each: one cry every 4 seconds, about 59,668 per second at level 90."
+    },
+    {
+      "claim": "A detonated wall uses one stored Shield Wave, which hits each enemy once. Gem text and patch 0.5.0.",
+      "status": "confirmed",
+      "if_false": "Without the waves the level 90 estimate is 60,894, or 121,789 if the doubling below works."
+    },
+    {
+      "claim": "The cry that shatters the wall also supplies the wave for that wall. If not, the previous cry does.",
+      "status": "inferred",
+      "if_false": "The first wall of each pack you meet more than 8 seconds after your last cry has no wave, and a blue monster there needs a second wall. The same goes for the first wall on a boss."
+    },
+    {
+      "claim": "A boss beside the wall is reached by the wave. Its radius is 2 metres around each segment.",
+      "status": "inferred",
+      "if_false": "Raise the wall right at the boss's feet. Magnified Area II in the cry widens the wave; put it in place of Fire Attunement."
+    },
+    {
+      "claim": "A wall shattered by a warcry deals 100% more damage. The gem says \"if destroyed by your Skills\", but the stat's internal name is \"when slammed\".",
+      "status": "inferred",
+      "if_false": "Nothing to change; it is in no figure we rely on. If it works, one wall per cry gives about 169,259 per second at level 90."
+    },
+    {
+      "claim": "One wall damages each enemy only once, however many segments are near it. Patch 0.3.0.",
+      "status": "confirmed",
+      "if_false": "Nothing to change."
+    },
+    {
+      "claim": "Two walls can both hit one boss.",
+      "status": "inferred",
+      "if_false": "Keep to one wall per cry, as the figures assume. If it works, two walls per cry give about 126,785 per second, or 198,030 with the doubling."
+    },
+    {
+      "claim": "Infernal Cry empowers Shield Wall. Maxroll's guide plays it that way.",
+      "status": "inferred",
+      "if_false": "Leave Infernal Cry out on bosses; it is in no figure we rely on. If it works, the wall's hit rises by about a sixth on a boss and a quarter on an untouched monster."
+    },
+    {
+      "claim": "Anvil's Weight keeps a boss's Armour broken. At level 90 one wall and its wave break more than the 8,063 Armour of a level 82 boss.",
+      "status": "inferred",
+      "if_false": "Without broken Armour the level 90 estimate is about 79,100 per second."
+    },
+    {
+      "claim": "Scavenged Plating reaches 10 stacks on a boss: fully breaking a unique monster's Armour gives 10.",
+      "status": "inferred",
+      "if_false": "Nothing to change; the figures count none. With 10 stacks the level 90 hit pool is 38,358 and the largest physical hit 5,226."
+    },
+    {
+      "claim": "Corpse explosions from Warcaller's Bellow and Combust chain through a pack.",
+      "status": "unverified",
+      "if_false": "Raise a second wall. The kill figures do not need the corpses."
     }
-   ],
-   "gear": [
+  ],
+  "guild_handoffs": [
     {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nBronze Striker\nPlated Mace\nItem Level: 30\nSockets: S S\nRune: Lesser Vision Rune\nRune: Lesser Vision Rune\n+110 to Accuracy Rating\n+1 to Level of all Melee Skills\n+14 to Strength",
-     "advice": "Any mace with +1 to Level of all Melee Skills and Accuracy. Physical damage no longer matters."
-    },
-    {
-     "slot": "Weapon 2",
-     "item": "Rarity: RARE\nRolling Gong\nRampart Tower Shield\nItem Level: 30\nSockets: S\nRune: Lesser Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+45 to maximum Life\n36% increased Armour\n+85 to Armour",
-     "advice": "Rampart Tower Shield (level 28) with increased and flat Armour."
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nEmber Shell\nSteel Plate\nItem Level: 28\nSockets: S S\nRune: Lesser Glacial Rune\nRune: Lesser Storm Rune\n+46 to maximum Life\n32% increased Armour\n+18% to Fire Resistance",
-     "advice": "Steel Plate (level 27) with Life, Armour and a resistance."
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDoom Crown\nSpired Greathelm\nItem Level: 28\nSockets: S\nRune: Lesser Desert Rune\n+45 to maximum Life\n+18% to Fire Resistance\n+17% to Lightning Resistance",
-     "advice": "Life and two resistances."
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nBolstered Mitts\nItem Level: 28\nSockets: S\nRune: Lesser Glacial Rune\n+100 to Accuracy Rating\n+42 to maximum Life\n+17% to Cold Resistance",
-     "advice": "Accuracy, Life and a resistance."
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nDoom Tread\nTrimmed Greaves\nItem Level: 28\nSockets: S\nRune: Lesser Storm Rune\n15% increased Movement Speed\n+18% to Fire Resistance\n+18% to Cold Resistance",
-     "advice": "15% movement speed and two resistances."
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 27\nImplicits: 1\n+150 to Armour\n+45 to maximum Life\n+17% to Cold Resistance\n+18% to Lightning Resistance",
-     "advice": "Plate Belt: its implicit is Armour. Life and two resistances."
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDoom Chain\nAzure Amulet\nItem Level: 27\nImplicits: 1\n25% increased Mana Regeneration Rate\n+42 to maximum Life\n+1 to Level of all Melee Skills\n25% increased Mana Regeneration Rate",
-     "advice": "Azure Amulet with Mana regeneration, Life and +1 Melee levels."
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nLazuli Ring\nItem Level: 26\nImplicits: 1\n+25 to maximum Mana\n+50 to maximum Mana\nLeech 5.4% of Physical Attack Damage as Mana\n+17% to Fire Resistance",
-     "advice": "Lazuli Ring with Mana and Mana leech. The key depends on it."
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 26\nImplicits: 1\n+25% to Lightning Resistance\n+42 to maximum Life\n+16% to Cold Resistance\n+16% to Fire Resistance",
-     "advice": "Topaz Ring with Life and two resistances."
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
-     "advice": "Life flask. Upgrade the base each act."
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
-     "advice": "Mana flask. Drink it when a long hold empties your Mana."
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
-     "advice": "Thawing Charm: removes Freeze by itself."
+      "item": "A tower shield with high Armour for the next act",
+      "why": "The Armour on the shield is the weapon damage of this build. A guildmate's spare is the best present. Optional."
     }
-   ],
-   "gear_priorities": [
-    "Shield Armour: it is your weapon now.",
-    "A Lazuli Ring that leeches Physical Attack Damage as Mana.",
-    "Mana regeneration on the amulet.",
-    "Resistances: 75% listed in all three elements."
-   ],
-   "notes": [
-    "Buttons: 1 in maps and on bosses.",
-    "Switch at about level 25: put on a one-hand mace and your best tower shield, a Lazuli Ring, and Efficiency I in Resonating Shield. Until then stay on the two-hand mace.",
-    "Mana: the key costs 19 per second. You have 243 Mana, regenerate 14.6 per second and leech about 1.8 per second from one enemy. That is about 90 seconds of holding against the level 82 boss this page compares with. High-level bosses resist leech: set to a level 31 boss, Path of Building gives 26 leech per second and the key never runs dry.",
-    "Hit chance is 81%. The shockwave deals 475 per second in Path of Building against a target with broken Armour. One Magma Spray is about 1,908.",
-    "Hold when enemies are close, let go to walk. Watch your stun bar from the first day: letting go is what empties it.",
-    "Largest physical hit survived: 1,108. Hit pool 2,770."
-   ],
-   "config": {
-    "conditionEnemyArmourBroken": true
-   }
-  },
-  {
-   "id": "act3",
-   "label": "Act 3",
-   "level": 45,
-   "goal": "Deadly Resolve at level 33: from here being attacked is your best damage.",
-   "passives": [
-    "Perpetual Motion",
-    "Polished Iron",
-    "Sturdy Metal",
-    "Heatproof",
-    "Hefty Unit"
-   ],
-   "ascendancy": [
-    "Imploding Impacts"
-   ],
-   "quest": [
-    "Gemrot Skull",
-    "The Flame Core",
+  ],
+  "crafting": [
     {
-     "node": "Venom Draught",
-     "choice": "Venom Draught of Stone"
+      "slot": "Weapon 2",
+      "steps": [
+        "The shield is the weapon. Always take the tower shield with the most Armour you can wear.",
+        "Bases by level: Painted 6, Braced 12, Barricade 16, Effigial 21, Rampart 28, Heraldric 33, Stone 36, Crucible 45, Ancestor 50, Defiant 58, Blacksteel 61, Royal 65, Fortress 70, Vaal 75, Tawhoan 80.",
+        "Prefixes: increased Armour (43-55% from item level 35, 68-79% from 54, 101-110% from 75), flat Armour (128-159 from 46, 249-277 from 75) and Life.",
+        "On a white base: Orb of Transmutation, Orb of Augmentation, Regal Orb, then Exalted Orbs. Armourer's Scraps to 20% quality and an Iron Rune in the socket both raise the damage."
+      ]
+    },
+    {
+      "slot": "Weapon 1",
+      "steps": [
+        "Until level 22 a two-hand mace for its own damage: Oak Greathammer 1, Forge Maul 11, Studded Greatclub 16.",
+        "From Shield Wall on a one-hand mace. The wall uses the shield, so the mace's accuracy and attack speed do nothing for it.",
+        "Look for + to Level of all Melee Skills: +2 from item level 36, +3 from 55, +4 from 81. Then Physical Damage, which only feeds Combust and Herald of Ash."
+      ]
+    },
+    {
+      "slot": "Gloves and amulet",
+      "steps": [
+        "+ to Level of all Melee Skills on both: +1 from item level 5, +2 from 41. The amulet can have +3 from 75.",
+        "Gloves: Accuracy and Attack Speed as well. Both work for the wall."
+      ]
+    },
+    {
+      "slot": "Rings",
+      "steps": [
+        "One ring leeches Physical Attack Damage as Mana: 5-5.9% from item level 21, 6-6.9% from 38. Add maximum Mana or Mana regeneration.",
+        "The other ring is Life and resistances, and life leech in maps."
+      ]
+    },
+    {
+      "slot": "Body Armour, helmet, boots, belt",
+      "steps": [
+        "Strength bases with the most Armour. Sturdy Metal multiplies the body armour, and Heavy Armour turns the Strength requirement of helmet, gloves and boots into Armour.",
+        "Life first, then resistances, then increased Armour."
+      ]
+    },
+    {
+      "slot": "Gems",
+      "steps": [
+        "Shield Wall gets every Uncut Skill Gem and Jeweller's Orb first: third socket around level 30, fourth in Act 4, fifth in late maps. Fortifying Cry comes second, with a fourth socket in Act 4.",
+        "Quality on Shield Wall raises the bonus for walls you destroy yourself by up to 40%, by the gem text. No figure here includes it."
+      ]
     }
-   ],
-   "passive_notes": "Perpetual Motion makes channelling cheaper and gives a 50% chance to avoid being Stunned while channelling. Polished Iron, Sturdy Metal and Heatproof are Armour, and Hefty Unit gives 3 Stun Threshold per Strength. Ascendancy: Imploding Impacts lets broken Armour go below zero, so every hit deals more.",
-   "skills": [
-    {
-     "gem": "Resonating Shield",
-     "level": 11,
-     "supports": [
-      "Deadly Resolve",
-      "Brutality II",
-      "Efficiency II"
-     ],
-     "main": true,
-     "note": "Held: your one button. Deadly Resolve takes the place of Rage I. Efficiency II is 40% less cost."
-    },
-    {
-     "gem": "Magma Barrier",
-     "level": 11,
-     "supports": [
-      "Fire Attunement",
-      "Elemental Armament II",
-      "Elemental Penetration"
-     ],
-     "note": "Automatic. 30 Spirit. Elemental Penetration ignores part of the enemy's fire resistance."
-    },
-    {
-     "gem": "Scavenged Plating",
-     "level": 11,
-     "note": "Automatic. 30 Spirit. Up to 10 stacks of 4% more Armour from broken enemies. Not in the listed stats."
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nBronze Striker\nConstruct Hammer\nItem Level: 44\nSockets: S S\nRune: Vision Rune\nRune: Vision Rune\n+150 to Accuracy Rating\n+2 to Level of all Melee Skills\n+18 to Strength",
-     "advice": "Construct Hammer (level 36) with +2 Melee levels, Accuracy and Strength."
-    },
-    {
-     "slot": "Weapon 2",
-     "item": "Rarity: RARE\nRolling Gong\nStone Tower Shield\nItem Level: 42\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+85 to maximum Life\n48% increased Armour\n+112 to Armour",
-     "advice": "Stone Tower Shield (level 36). Increased Armour 43-55% rolls from item level 35."
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nEmber Shell\nVaal Cuirass\nItem Level: 42\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+85 to maximum Life\n48% increased Armour\n+23% to Fire Resistance",
-     "advice": "Vaal Cuirass (level 37). Sturdy Metal multiplies its Armour."
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDoom Crown\nWarrior Greathelm\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+82 to maximum Life\n+23% to Cold Resistance\n+23% to Lightning Resistance",
-     "advice": "Life and two resistances."
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nMoulded Mitts\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+72 to maximum Life\n+2 to Level of all Melee Skills\n+22% to Fire Resistance",
-     "advice": "+2 Melee levels, Life and a resistance."
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nDoom Tread\nStone Greaves\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+23% to Fire Resistance\n+72 to maximum Life",
-     "advice": "20% movement speed, Life and a resistance."
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 42\nImplicits: 1\n+160 to Armour\n+82 to maximum Life\n+22% to Cold Resistance\n+23% to Lightning Resistance",
-     "advice": "Plate Belt with Life and two resistances."
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDoom Chain\nAzure Amulet\nItem Level: 45\nImplicits: 1\n25% increased Mana Regeneration Rate\n+72 to maximum Life\n+2 to Level of all Melee Skills\n+10% to Chaos Resistance",
-     "advice": "Azure Amulet with +2 Melee levels and Life."
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n+70 to maximum Life\nLeech 6.4% of Physical Attack Damage as Mana\n44% increased Mana Regeneration Rate",
-     "advice": "Ruby Ring with Life, Mana leech (6-6.9% from item level 38) and Mana regeneration (40-49% from 42)."
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+70 to maximum Life\n+22% to Cold Resistance\n+22% to Fire Resistance",
-     "advice": "Topaz Ring with Life and two resistances."
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 40",
-     "advice": "Life flask. Upgrade the base each act."
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 40",
-     "advice": "Mana flask. Drink it when a long hold empties your Mana."
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-     "advice": "Thawing Charm: removes Freeze by itself."
-    },
-    {
-     "slot": "Charm 2",
-     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-     "advice": "Stone Charm: helps against Stun by itself."
-    }
-   ],
-   "gear_priorities": [
-    "Shield Armour.",
-    "+2 to Level of all Melee Skills on mace, gloves and amulet.",
-    "Mana leech and Mana regeneration on one ring.",
-    "Resistances after the Act 3 penalty, and Life."
-   ],
-   "notes": [
-    "Buttons: 1 in maps and on bosses.",
-    "Mana: with Efficiency II the key costs 21.6 per second. You regenerate 15.1 and leech 6.3 from the level 82 boss this page compares with, so the 224 Mana falls by about 0.2 per second: longer than any boss fight. Set to a level 45 boss, Path of Building gives 33 leech per second and the key never runs dry. If your ring has no leech yet, let go when Mana is out and drink the Mana flask.",
-    "Hit chance is 79%. The shockwave deals 1,436 per second. One slash of Deadly Resolve is about 5,045 and one Magma Spray about 5,347, all in Path of Building with broken Armour and no Rage.",
-    "The second Spirit quest pays for Scavenged Plating. 60 of 60 Spirit in use.",
-    "Largest physical hit survived: 1,943. Hit pool 5,112."
-   ],
-   "config": {
-    "conditionEnemyArmourBroken": true
-   }
-  },
-  {
-   "id": "act4",
-   "label": "Act 4",
-   "level": 53,
-   "goal": "A fourth socket on the key, and the passives that turn block chance and shield Armour into damage.",
-   "passives": [
-    "Mighty Tower",
-    "Colossal Shield",
-    "#59777",
-    "#27296"
-   ],
-   "ascendancy": [],
-   "quest": [
-    "Eye of Hinekora",
-    {
-     "node": "Tattoo of Ngamahu",
-     "choice": "Strength Tattoo of Ngamahu"
-    },
-    {
-     "node": "Tattoo of Tawhoa",
-     "choice": "Lightning Tattoo of Tawhoa"
-    },
-    {
-     "node": "Tattoo of Tasalio",
-     "choice": "Cold Tattoo of Tasalio"
-    },
-    {
-     "node": "Karui Lesson",
-     "choice": "Kaom's Lesson"
-    }
-   ],
-   "passive_notes": "Mighty Tower gives shield skills 3% damage per 2% block chance. Colossal Shield is 50% increased damage with shield skills. The last two points start the path to Greatest Defence.",
-   "skills": [
-    {
-     "gem": "Resonating Shield",
-     "level": 13,
-     "supports": [
-      "Deadly Resolve",
-      "Brutality II",
-      "Rage II",
-      "Efficiency II"
-     ],
-     "main": true,
-     "note": "Held: your one button. Efficiency II is 40% less cost and Rage II gives 5 Rage per hit."
-    },
-    {
-     "gem": "Magma Barrier",
-     "level": 13,
-     "supports": [
-      "Fire Attunement",
-      "Elemental Armament II",
-      "Elemental Penetration",
-      "Concentrated Area"
-     ],
-     "note": "Automatic. 30 Spirit. Concentrated Area: 30% more damage, and the radius falls to 2 metres."
-    },
-    {
-     "gem": "Scavenged Plating",
-     "level": 13,
-     "note": "Automatic. 30 Spirit. Up to 10 stacks of 4% more Armour from broken enemies. Not in the listed stats."
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nBronze Striker\nJade Club\nItem Level: 52\nSockets: S S\nRune: Vision Rune\nRune: Vision Rune\n+200 to Accuracy Rating\n+2 to Level of all Melee Skills\n+22 to Strength",
-     "advice": "+2 Melee levels, Accuracy and Strength."
-    },
-    {
-     "slot": "Weapon 2",
-     "item": "Rarity: RARE\nRolling Gong\nAncestor Tower Shield\nItem Level: 52\nQuality: 20\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+108 to maximum Life\n61% increased Armour\n+142 to Armour",
-     "advice": "Ancestor Tower Shield (level 50). Armourer's Scraps to 20%."
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nEmber Shell\nChieftain Cuirass\nItem Level: 52\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+108 to maximum Life\n60% increased Armour\n+28% to Fire Resistance",
-     "advice": "Chieftain Cuirass (level 50) with Life and Armour."
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDoom Crown\nCommander Greathelm\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+105 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
-     "advice": "Life and two resistances."
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nPlated Mitts\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+85 to maximum Life\n+2 to Level of all Melee Skills\n+28% to Fire Resistance",
-     "advice": "+2 Melee levels, Life and a resistance."
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nDoom Tread\nPlated Greaves\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+28% to Fire Resistance\n+88 to maximum Life",
-     "advice": "25% movement speed, Life and a resistance."
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 50\nImplicits: 1\n+160 to Armour\n+105 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
-     "advice": "Plate Belt with Life and two resistances."
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 50\nImplicits: 1\n+13 to Strength\n+90 to maximum Life\n+2 to Level of all Melee Skills\n+13% to Chaos Resistance",
-     "advice": "Amber Amulet with +2 Melee levels, Life and chaos resistance."
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+90 to maximum Life\nLeech 6.4% of Physical Attack Damage as Mana\n+28% to Cold Resistance",
-     "advice": "Ruby Ring with Life and Mana leech."
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+90 to maximum Life\n+20% to Cold Resistance\n+13% to Chaos Resistance",
-     "advice": "Topaz Ring with Life, cold and chaos resistance."
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
-     "advice": "Life flask. Upgrade the base each act."
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
-     "advice": "Mana flask. Drink it when a long hold empties your Mana."
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
-     "advice": "Thawing Charm: removes Freeze by itself."
-    },
-    {
-     "slot": "Charm 2",
-     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
-     "advice": "Stone Charm: helps against Stun by itself."
-    }
-   ],
-   "gear_priorities": [
-    "Shield Armour, 20% quality and an Iron Rune.",
-    "Life: 2,010 listed.",
-    "Mana leech on a ring.",
-    "Chaos resistance on amulet and one ring: 26% listed."
-   ],
-   "notes": [
-    "Buttons: 1 in maps and on bosses.",
-    "Mana: the key costs 25.6 per second. Regeneration is 11.2 and leech 15.2, so it pays for itself on a single enemy.",
-    "Hit chance is 83%. The shockwave deals 3,473 per second with 30 Rage and broken Armour. Rage II gives 5 Rage per hit, so 30 Rage takes 6 hits, about 5 seconds. One slash is about 9,027 and one Magma Spray about 20,900 in Path of Building.",
-    "Take the Strength tattoo from Tattoo of Ngamahu and Kaom's Lesson for Armour.",
-    "Largest physical hit survived: 2,507. Hit pool 7,158."
-   ],
-   "config": {
-    "conditionEnemyArmourBroken": true,
-    "multiplierRage": 30
-   }
-  },
-  {
-   "id": "act5",
-   "label": "Act 5",
-   "level": 60,
-   "goal": "Finish the shield passives and start stacking Armour. Rage III and Pure Brutality arrive at level 55.",
-   "passives": [
-    "Greatest Defence",
-    "Heavy Armour",
-    "Made to Last",
-    "#39517"
-   ],
-   "ascendancy": [],
-   "quest": [
-    "Gemcrust Skull",
-    "Mysterious Vial"
-   ],
-   "passive_notes": "Greatest Defence gives 4% attack damage per 75 Armour on the shield. Heavy Armour turns the Strength requirement of helmet, gloves and boots into Armour. Made to Last is 30% increased Armour.",
-   "skills": [
-    {
-     "gem": "Resonating Shield",
-     "level": 14,
-     "supports": [
-      "Deadly Resolve",
-      "Pure Brutality",
-      "Rage III",
-      "Efficiency II"
-     ],
-     "main": true,
-     "note": "Held: your one button. Pure Brutality and Rage III replace Brutality II and Rage II."
-    },
-    {
-     "gem": "Magma Barrier",
-     "level": 14,
-     "supports": [
-      "Fire Attunement",
-      "Elemental Armament II",
-      "Elemental Penetration",
-      "Concentrated Area"
-     ],
-     "note": "Automatic. 30 Spirit."
-    },
-    {
-     "gem": "Scavenged Plating",
-     "level": 14,
-     "note": "Automatic. 30 Spirit. Up to 10 stacks of 4% more Armour from broken enemies. Not in the listed stats."
-    },
-    {
-     "gem": "Herald of Ash",
-     "level": 14,
-     "supports": [
-      "Precision I"
-     ],
-     "note": "Automatic. 40 Spirit with Precision I (30% increased Accuracy). Enemies killed with much overkill set their neighbours on fire. No use on a boss."
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nBronze Striker\nExecratus Hammer\nItem Level: 59\nSockets: S S\nRune: Vision Rune\nRune: Vision Rune\nImplicits: 1\nGain 1 Reckoning when Hit by an Enemy\n+280 to Accuracy Rating\n+3 to Level of all Melee Skills\n+26 to Strength",
-     "advice": "Execratus Hammer or any mace with +3 Melee levels, Accuracy and Strength. Its implicit does nothing here."
-    },
-    {
-     "slot": "Weapon 2",
-     "item": "Rarity: RARE\nRolling Gong\nDefiant Tower Shield\nItem Level: 59\nQuality: 20\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+128 to maximum Life\n74% increased Armour\n+175 to Armour",
-     "advice": "Defiant Tower Shield (level 58) with increased and flat Armour."
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nEmber Shell\nHeavy Plate\nItem Level: 59\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+128 to maximum Life\n74% increased Armour\n+29% to Fire Resistance",
-     "advice": "Heavy Plate (level 59) with Life and Armour."
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDoom Crown\nSentinel Greathelm\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+125 to maximum Life\n+29% to Cold Resistance\n72% increased Armour",
-     "advice": "Life, Armour and a resistance."
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nTitan Mitts\nItem Level: 58\nSockets: S\nRune: Storm Rune\n+110 to maximum Life\n+29% to Lightning Resistance\n+29% to Fire Resistance",
-     "advice": "Life and two resistances."
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nDoom Tread\nMonument Greaves\nItem Level: 58\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+29% to Fire Resistance\n+125 to maximum Life",
-     "advice": "25% movement speed, Life and a resistance."
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 58\nImplicits: 1\n+160 to Armour\n+125 to maximum Life\n+29% to Cold Resistance\n+29% to Lightning Resistance",
-     "advice": "Plate Belt with Life and two resistances."
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 58\nImplicits: 1\n+13 to Strength\n+112 to maximum Life\n+2 to Level of all Melee Skills\n+17% to Chaos Resistance",
-     "advice": "Amber Amulet with +2 Melee levels, Life and chaos resistance."
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+105 to maximum Life\nLeech 6.5% of Physical Attack Damage as Mana\n+29% to Cold Resistance",
-     "advice": "Ruby Ring with Life and Mana leech."
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+105 to maximum Life\n+20% to Cold Resistance\n+17% to Chaos Resistance",
-     "advice": "Topaz Ring with Life, cold and chaos resistance."
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
-     "advice": "Life flask. Upgrade the base each act."
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
-     "advice": "Mana flask. Drink it when a long hold empties your Mana."
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
-     "advice": "Thawing Charm: removes Freeze by itself."
-    },
-    {
-     "slot": "Charm 2",
-     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
-     "advice": "Stone Charm: helps against Stun by itself."
-    }
-   ],
-   "gear_priorities": [
-    "Shield Armour.",
-    "+3 Melee levels on the mace (item level 55).",
-    "Life: 2,427 listed.",
-    "Chaos resistance: 34% listed."
-   ],
-   "notes": [
-    "Buttons: 1 in maps and on bosses.",
-    "Mana: the key costs 25.6 per second. Regeneration is 12.4 and leech 21.1.",
-    "Hit chance is 93%. The shockwave deals 5,190 per second with 30 Rage and broken Armour. One slash is about 14,660 and one Magma Spray about 32,790 in Path of Building.",
-    "The third Spirit quest pays for Herald of Ash with Precision I. All 100 Spirit is in use.",
-    "Largest physical hit survived: 3,275. Hit pool 10,371."
-   ],
-   "config": {
-    "conditionEnemyArmourBroken": true,
-    "multiplierRage": 30
-   }
-  },
-  {
-   "id": "act6",
-   "label": "Act 6 and first maps",
-   "level": 65,
-   "goal": "Enter maps with Renly's Training: your shield's base block becomes 35%.",
-   "passives": [
-    "Defender's Resolve",
-    "Chillproof",
-    "Titanic"
-   ],
-   "ascendancy": [
-    "Renly's Training"
-   ],
-   "quest": [],
-   "passive_notes": "Defender's Resolve is block chance and empties your stun bar 50% faster. Chillproof and Titanic are Armour, cold protection and Stun Threshold. Ascendancy: Renly's Training. Skip Turtle Charm behind it: it makes you take 15% of the damage of every blocked hit.",
-   "skills": [
-    {
-     "gem": "Resonating Shield",
-     "level": 15,
-     "supports": [
-      "Deadly Resolve",
-      "Pure Brutality",
-      "Rage III",
-      "Efficiency II"
-     ],
-     "main": true,
-     "note": "Held: your one button."
-    },
-    {
-     "gem": "Magma Barrier",
-     "level": 15,
-     "supports": [
-      "Fire Attunement",
-      "Elemental Armament II",
-      "Elemental Penetration",
-      "Concentrated Area"
-     ],
-     "note": "Automatic. 30 Spirit."
-    },
-    {
-     "gem": "Scavenged Plating",
-     "level": 15,
-     "note": "Automatic. 30 Spirit. Up to 10 stacks of 4% more Armour from broken enemies. Not in the listed stats."
-    },
-    {
-     "gem": "Herald of Ash",
-     "level": 15,
-     "supports": [
-      "Precision I"
-     ],
-     "note": "Automatic. 40 Spirit with Precision I. Clears neighbours of what you overkill."
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nBronze Striker\nTorment Club\nItem Level: 65\nSockets: S S\nRune: Vision Rune\nRune: Vision Rune\n+280 to Accuracy Rating\n+3 to Level of all Melee Skills\n+26 to Strength",
-     "advice": "Torment Club (level 61) with +3 Melee levels, Accuracy and Strength."
-    },
-    {
-     "slot": "Weapon 2",
-     "item": "Rarity: RARE\nRolling Gong\nBlacksteel Tower Shield\nItem Level: 65\nQuality: 20\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+165 to maximum Life\n86% increased Armour\n+205 to Armour",
-     "advice": "Blacksteel Tower Shield (level 61). Increased Armour 80-91% from item level 60."
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nEmber Shell\nStone Cuirass\nItem Level: 65\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+165 to maximum Life\n86% increased Armour\n+33% to Fire Resistance",
-     "advice": "Stone Cuirass (level 62) with Life and Armour."
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDoom Crown\nGuardian Greathelm\nItem Level: 63\nSockets: S\nRune: Glacial Rune\n+145 to maximum Life\n+33% to Cold Resistance\n84% increased Armour",
-     "advice": "Life, Armour and a resistance."
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nDestroyer Mitts\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+145 to maximum Life\n+32% to Cold Resistance\n+35% to Lightning Resistance",
-     "advice": "Life and two resistances."
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nDoom Tread\nTotemic Greaves\nItem Level: 63\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+33% to Fire Resistance\n+145 to maximum Life",
-     "advice": "25% movement speed, Life and a resistance."
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 63\nImplicits: 1\n+160 to Armour\n+142 to maximum Life\n+32% to Fire Resistance\n+32% to Lightning Resistance",
-     "advice": "Plate Belt with Life and two resistances."
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 63\nImplicits: 1\n+13 to Strength\n+120 to maximum Life\n+2 to Level of all Melee Skills\n+18% to Chaos Resistance",
-     "advice": "Amber Amulet with +2 Melee levels, Life and chaos resistance."
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+122 to maximum Life\nLeech 6.5% of Physical Attack Damage as Mana\n+30% to Cold Resistance",
-     "advice": "Ruby Ring with Life, cold resistance and Mana leech."
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+122 to maximum Life\n+20% to Cold Resistance\n+18% to Chaos Resistance",
-     "advice": "Topaz Ring with Life, cold and chaos resistance."
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
-     "advice": "Life flask. Upgrade the base each act."
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
-     "advice": "Mana flask. Drink it when a long hold empties your Mana."
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-     "advice": "Thawing Charm: removes Freeze by itself."
-    },
-    {
-     "slot": "Charm 2",
-     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-     "advice": "Stone Charm: helps against Stun by itself."
-    }
-   ],
-   "gear_priorities": [
-    "75% in all three elemental resistances.",
-    "Shield Armour.",
-    "Life: 2,740 listed.",
-    "Chaos resistance: 36% listed. Raise it next."
-   ],
-   "notes": [
-    "Buttons: 1 in maps and on bosses.",
-    "Mana: the key costs 27.2 per second. Regeneration is 13.2 and leech 27.4.",
-    "Hit chance is 95%. The shockwave deals 6,884 per second with 30 Rage and broken Armour. One slash is about 18,970 and one Magma Spray about 46,080 in Path of Building.",
-    "Defence: 14,454 Armour, 47% block, hit pool 18,179, largest physical hit 3,786. With 10 Scavenged Plating the largest physical hit is 4,094.",
-    "All 100 Spirit is in use."
-   ],
-   "config": {
-    "conditionEnemyArmourBroken": true,
-    "multiplierRage": 30
-   }
-  },
-  {
-   "id": "maps-early",
-   "label": "Maps, tiers 1–10",
-   "level": 78,
-   "goal": "All four resistances at 75%, Jade Heritage, and Life regeneration.",
-   "passives": [
-    "Shockproof",
-    "Tempered Defences",
-    "Brute Strength"
-   ],
-   "ascendancy": [
-    "Jade Heritage"
-   ],
-   "quest": [],
-   "passive_notes": "Shockproof and Tempered Defences let more Armour work against elemental damage. Brute Strength is damage per Strength. Ascendancy: Jade Heritage gives one Jade per second and the Encase in Jade skill.",
-   "skills": [
-    {
-     "gem": "Resonating Shield",
-     "level": 18,
-     "supports": [
-      "Deadly Resolve",
-      "Pure Brutality",
-      "Rage III",
-      "Efficiency II"
-     ],
-     "main": true,
-     "note": "Held: your one button."
-    },
-    {
-     "gem": "Magma Barrier",
-     "level": 18,
-     "supports": [
-      "Fire Attunement",
-      "Elemental Armament II",
-      "Elemental Penetration",
-      "Concentrated Area"
-     ],
-     "note": "Automatic. 30 Spirit."
-    },
-    {
-     "gem": "Scavenged Plating",
-     "level": 18,
-     "supports": [
-      "Vitality II"
-     ],
-     "note": "Automatic. 70 Spirit with Vitality II, which regenerates 2% of your Life per second (65.6). Armour stacks are not in the listed stats."
-    },
-    {
-     "gem": "Herald of Ash",
-     "level": 18,
-     "supports": [
-      "Precision I"
-     ],
-     "note": "Automatic. 40 Spirit with Precision I."
-    },
-    {
-     "granted": "Encase in Jade",
-     "level": 18,
-     "enabled": false,
-     "note": "Optional press on bosses. Ten Jade give Guard worth 60% of your Life for about 4 to 5 seconds. Costs 15 Mana. Press it before a hit you cannot block, with the shield key released."
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nBronze Striker\nMarauding Mace\nItem Level: 78\nSockets: S S\nRune: Vision Rune\nRune: Vision Rune\nImplicits: 1\nBreaks 200 Armour on Hit\n+400 to Accuracy Rating\n+3 to Level of all Melee Skills\n+29 to Strength",
-     "advice": "Marauding Mace (level 77) with +3 Melee levels, Accuracy and Strength."
-    },
-    {
-     "slot": "Weapon 2",
-     "item": "Rarity: RARE\nRolling Gong\nVaal Tower Shield\nItem Level: 78\nQuality: 20\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+172 to maximum Life\n96% increased Armour\n+235 to Armour\n+33% to Fire Resistance",
-     "advice": "Vaal Tower Shield (level 75) with Life, increased and flat Armour."
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nEmber Shell\nAbyssal Cuirass\nItem Level: 76\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+185 to maximum Life\n95% increased Armour\n+33% to Fire Resistance\n+40% of Armour also applies to Elemental Damage",
-     "advice": "Abyssal Cuirass (level 73). Armour that also applies to Elemental Damage is the special roll."
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 76\nSockets: S\nRune: Glacial Rune\n+165 to maximum Life\n80% increased Armour\n+34% to Cold Resistance\n+34% to Lightning Resistance",
-     "advice": "Life, Armour and two resistances."
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 76\nSockets: S\nRune: Desert Rune\n+145 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance\n+18% to Chaos Resistance",
-     "advice": "Life, two resistances and chaos resistance."
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 76\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+142 to maximum Life\n+33% to Fire Resistance\n+18% to Chaos Resistance",
-     "advice": "30% movement speed, Life, fire and chaos resistance."
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 76\nImplicits: 1\n+160 to Armour\n+162 to maximum Life\n+33% to Cold Resistance\n+18% to Chaos Resistance",
-     "advice": "Plate Belt with Life, cold and chaos resistance."
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 76\nImplicits: 1\n+13 to Strength\n+40 to Spirit\n+142 to maximum Life\n6% increased maximum Life\n+2 to Level of all Melee Skills",
-     "advice": "40 Spirit, Life and +2 Melee levels."
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 76\nImplicits: 1\n+25% to Fire Resistance\n+125 to maximum Life\nLeech 6.5% of Physical Attack Damage as Mana\n+18% to Chaos Resistance\n+28% to Lightning Resistance",
-     "advice": "Ruby Ring with Life, Mana leech, lightning and chaos resistance."
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+25% to Lightning Resistance\n+125 to maximum Life\n+18% to Chaos Resistance\n+28% to Cold Resistance",
-     "advice": "Topaz Ring with Life, cold and chaos resistance."
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 75",
-     "advice": "Life flask. Upgrade the base each act."
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 75",
-     "advice": "Mana flask. Drink it when a long hold empties your Mana."
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-     "advice": "Thawing Charm: removes Freeze by itself."
-    },
-    {
-     "slot": "Charm 2",
-     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-     "advice": "Stone Charm: helps against Stun by itself."
-    },
-    {
-     "slot": "Charm 3",
-     "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
-     "advice": "Amethyst Charm: fires when you take a chaos hit."
-    }
-   ],
-   "gear_priorities": [
-    "40 Spirit on the amulet: it pays for Vitality II.",
-    "Chaos resistance to 75%: spread over gloves, boots, belt and rings.",
-    "Vaal Tower Shield (level 75).",
-    "Life: 3,280 listed."
-   ],
-   "notes": [
-    "Buttons: 1 in maps, 1 or 2 on bosses.",
-    "Mana: the key costs 33.6 per second. Regeneration is 13.9 and leech 40.5.",
-    "Hit chance is 98%. The shockwave deals 10,455 per second with 30 Rage and broken Armour. One slash is about 42,690 and one Magma Spray about 79,620 in Path of Building.",
-    "Defence: 22,579 Armour, 47% block, hit pool 43,980, largest physical hit 4,817. With 10 Scavenged Plating 5,253.",
-    "All 140 Spirit is in use. Without Spirit on the amulet take out Vitality II first."
-   ],
-   "config": {
-    "conditionEnemyArmourBroken": true,
-    "multiplierRage": 30
-   }
-  },
-  {
-   "id": "maps-late",
-   "label": "Maps, tier 15",
-   "level": 90,
-   "goal": "Tier 15 with a fifth support and Focused Channel.",
-   "passives": [
-    "Focused Channel"
-   ],
-   "ascendancy": [],
-   "quest": [],
-   "passive_notes": "The last 12 points go to Focused Channel: 50% increased Stun Threshold and 25% increased damage while channelling. Path of Building shows 15% more shockwave damage and 25% more Stun Threshold for it.",
-   "skills": [
-    {
-     "gem": "Resonating Shield",
-     "level": 20,
-     "supports": [
-      "Deadly Resolve",
-      "Pure Brutality",
-      "Rage III",
-      "Steadfast II",
-      "Efficiency II"
-     ],
-     "main": true,
-     "note": "Held: your one button. Five supports. Steadfast II is 50% more Stun Threshold while channelling."
-    },
-    {
-     "gem": "Magma Barrier",
-     "level": 20,
-     "supports": [
-      "Fire Attunement",
-      "Elemental Armament II",
-      "Elemental Penetration",
-      "Concentrated Area",
-      "Heft"
-     ],
-     "note": "Automatic. 30 Spirit. Fifth socket: Heft."
-    },
-    {
-     "gem": "Scavenged Plating",
-     "level": 20,
-     "supports": [
-      "Vitality II"
-     ],
-     "note": "Automatic. 70 Spirit with Vitality II, which regenerates 74.6 Life per second. Armour stacks are not in the listed stats."
-    },
-    {
-     "gem": "Herald of Ash",
-     "level": 20,
-     "supports": [
-      "Precision I"
-     ],
-     "note": "Automatic. 40 Spirit with Precision I. By the gem text it ignites for 49% of the overkill damage."
-    },
-    {
-     "granted": "Encase in Jade",
-     "level": 20,
-     "enabled": false,
-     "note": "Optional press on bosses. Ten Jade give Guard worth 60% of your Life for about 4 to 5 seconds. Costs 15 Mana. Press it before a hit you cannot block, with the shield key released."
-    }
-   ],
-   "gear": [
-    {
-     "slot": "Weapon 1",
-     "item": "Rarity: RARE\nBronze Striker\nMarauding Mace\nItem Level: 82\nSockets: S S\nRune: Vision Rune\nRune: Vision Rune\nImplicits: 1\nBreaks 200 Armour on Hit\n+480 to Accuracy Rating\n+3 to Level of all Melee Skills\n+32 to Strength",
-     "advice": "Marauding Mace with +3 Melee levels, Accuracy and Strength. +4 from item level 81 is an upgrade."
-    },
-    {
-     "slot": "Weapon 2",
-     "item": "Rarity: RARE\nRolling Gong\nVaal Tower Shield\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+188 to maximum Life\n104% increased Armour\n+255 to Armour\n+33% to Fire Resistance\n+31 to Strength",
-     "advice": "Vaal Tower Shield with five modifiers: Life, both Armour rolls, a resistance and Strength. Spend your best currency here."
-    },
-    {
-     "slot": "Body Armour",
-     "item": "Rarity: RARE\nEmber Shell\nAbyssal Cuirass\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+212 to maximum Life\n95% increased Armour\n+35% to Fire Resistance\n+33% to Lightning Resistance\n+40% of Armour also applies to Elemental Damage",
-     "advice": "Abyssal Cuirass with Life, Armour, two resistances and Armour that applies to Elemental Damage."
-    },
-    {
-     "slot": "Helmet",
-     "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 82\nSockets: S\nRune: Glacial Rune\n+168 to maximum Life\n88% increased Armour\n+36% to Cold Resistance\n+35% to Lightning Resistance\n+18% to Chaos Resistance",
-     "advice": "Life, Armour, two resistances and chaos resistance."
-    },
-    {
-     "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 82\nSockets: S\nRune: Desert Rune\n+148 to maximum Life\n88% increased Armour\n+33% to Cold Resistance\n+18% to Chaos Resistance",
-     "advice": "Life, Armour, cold and chaos resistance."
-    },
-    {
-     "slot": "Boots",
-     "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 82\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+148 to maximum Life\n+33% to Fire Resistance\n+18% to Chaos Resistance",
-     "advice": "30% movement speed, Life, fire and chaos resistance."
-    },
-    {
-     "slot": "Belt",
-     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 82\nImplicits: 1\n+160 to Armour\n+168 to maximum Life\n+33% to Fire Resistance\n+21% to Chaos Resistance\n+230 to Stun Threshold",
-     "advice": "Plate Belt with Life, Stun Threshold, fire and chaos resistance."
-    },
-    {
-     "slot": "Amulet",
-     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 82\nImplicits: 1\n+13 to Strength\n+40 to Spirit\n+148 to maximum Life\n7% increased maximum Life\n+3 to Level of all Melee Skills",
-     "advice": "40 Spirit, Life, increased maximum Life and +3 Melee levels (item level 75)."
-    },
-    {
-     "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 82\nImplicits: 1\n+25% to Fire Resistance\n+125 to maximum Life\nLeech 6.5% of Physical Attack Damage as Mana\n+18% to Chaos Resistance\n+28% to Lightning Resistance",
-     "advice": "Ruby Ring with Life, Mana leech, lightning and chaos resistance."
-    },
-    {
-     "slot": "Ring 2",
-     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+25% to Lightning Resistance\n+125 to maximum Life\n+21% to Chaos Resistance\n+28% to Cold Resistance",
-     "advice": "Topaz Ring with Life, cold and chaos resistance."
-    },
-    {
-     "slot": "Flask 1",
-     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
-     "advice": "Life flask. Upgrade the base each act."
-    },
-    {
-     "slot": "Flask 2",
-     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
-     "advice": "Mana flask. Drink it when a long hold empties your Mana."
-    },
-    {
-     "slot": "Charm 1",
-     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
-     "advice": "Thawing Charm: removes Freeze by itself."
-    },
-    {
-     "slot": "Charm 2",
-     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
-     "advice": "Stone Charm: helps against Stun by itself."
-    },
-    {
-     "slot": "Charm 3",
-     "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 70",
-     "advice": "Amethyst Charm: fires when you take a chaos hit."
-    }
-   ],
-   "gear_priorities": [
-    "Shield Armour: 104% increased and 255 flat listed.",
-    "+3 Melee levels on mace and amulet.",
-    "Stun Threshold on the belt.",
-    "Chaos resistance at 75%.",
-    "Life: 3,731 listed."
-   ],
-   "notes": [
-    "Buttons: 1 in maps, 1 or 2 on bosses.",
-    "Mana: the key costs 46.4 per second. Regeneration is 15.7 and leech 54.8.",
-    "Hit chance is 100%. The page shows 15,521 per second: the shockwave alone, with 30 Rage and broken Armour. You reach that figure after about 4 to 5 seconds of holding on a boss. Without Rage it is 13,367.",
-    "One slash is about 69,260 and one Magma Spray about 114,000 in Path of Building. A normal Tier 15 monster has about 24,900 Life by the game's monster table, so one slash or two to three shockwaves kill it.",
-    "Defence: 24,022 Armour, 47% block, hit pool 51,583, largest physical hit 5,392. With 10 Scavenged Plating 5,868.",
-    "Let go when the stun bar is three quarters full. Being Heavy Stunned in a pack is how this character dies.",
-    "All 140 Spirit is in use. The fifth sockets need Perfect Jeweller's Orbs."
-   ],
-   "config": {
-    "conditionEnemyArmourBroken": true,
-    "multiplierRage": 30
-   }
+  ],
+  "endgame": {
+    "atlas": "Dense content where packs come to you: Breach and Ritual. Avoid map modifiers that cut Mana leech or recovery.",
+    "upgrades": [
+      "In Your Face (3 points) at level 91 to 93: about 10% more damage on enemies within 2 metres.",
+      "A fifth good modifier on body armour, gloves and boots. The listed gear has five on the shield and mace only.",
+      "+4 Melee levels on the mace (item level 81).",
+      "A Tawhoan Tower Shield (level 80) with high Armour rolls.",
+      "20% quality on Shield Wall, once you have seen that your cry doubles the wall.",
+      "Magnified Area II as a swap for Heft when you want reach over damage: the opening hit falls from 41,635 to 36,665."
+    ],
+    "pinnacle": "Wall, cry, and move when the boss winds up. A wall lasts 6 seconds, so you can raise it, dodge, and shout when it is safe. The estimate is 108,364 damage per second while you stand and repeat, and about 65,018 if you can only hit 60% of the time. If neither the Shield Wave nor the doubling works, expect only about 61,000 per second, which misses the 100,000 this guide aims for. Mana holds against a level 85 boss too. Each cry on a boss also grants 612 Guard for 4 seconds by the gem's table (153 per 5 Power at gem level 28), which no figure here counts. Nobody has tested this build on a pinnacle boss."
   }
- ]
 }

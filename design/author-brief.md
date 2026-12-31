@@ -105,7 +105,7 @@ Your build must play differently from these. This is each one's main engine:
 - Amazon: Spear Throw with a tower shield, weak points.
 - Tactician: Ravenous Swarm, Wolf Pack and Skeletal Brutes.
 - Chronomancer: slowed Ball Lightning with Archmage.
-- Warbringer: Resonating Shield, Magma Barrier.
+- Warbringer: Shield Wall shattered by Fortifying Cry, Shield Wave.
 - Ritualist: Thunderous Leap, bleeding from lightning.
 - Assassin: Shadow Assault with seven Shades.
 - Gemling Legionnaire: Oil Barrage as a wyvern.
