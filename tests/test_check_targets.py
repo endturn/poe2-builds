@@ -1,0 +1,313 @@
+"""The target checker, on hand-made specs and compiled results (nothing is compiled).
+
+Run with `pytest tests/test_check_targets.py`.
+"""
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+import check_targets  # noqa: E402
+from check_targets import check, classify, kill_time  # noqa: E402
+
+STAGES = ["act1", "act2", "act3", "act4", "act5", "act6", "maps-early", "maps-late"]
+DAMAGE = "10% increased Damage"
+DEFENCE = "10% increased maximum Life"
+
+
+def opening(**values):
+    base = {"enemy_level": 79, "enemy_life": 24852, "average": 0, "speed": 0, "dot": 0,
+            "minion_average": 0, "minion_speed": 0, "minion_dot": 0}
+    return {**base, **values}
+
+
+def build(estimates=None, boss=None, buttons=None, **hit):
+    """A spec and a compiled result that meet every target unless told otherwise.
+
+    hit: fields of the level 90 opening hit (default: a 50,000 hit once a second).
+    estimates: the level 90 stage's estimates. boss: {stage id: stats}.
+    """
+    spec = {"buttons": buttons or {"maps": "1", "bosses": "2"}, "stages": [{"id": i} for i in STAGES]}
+    if estimates is not None:
+        spec["stages"][-1]["estimates"] = estimates
+    stats = {"act6": {"CombinedDPS": 20000}, "maps-late": {"CombinedDPS": 100000}, **(boss or {})}
+    compiled = {"ok": True, "stages": [
+        {"id": i, "level": 90, "nodes": [], "stats": stats.get(i, {}), "opening": opening()} for i in STAGES]}
+    compiled["stages"][-1]["opening"] = opening(**(hit or {"average": 50000, "speed": 1}))
+    return spec, compiled
+
+
+def problems(*args, **kwargs):
+    return check(*build(*args, **kwargs))
+
+
+def one(found, *words):
+    assert len(found) == 1, found
+    for word in words:
+        assert word in found[0]
+
+
+def estimate(value, source="worked out from the gem's page"):
+    return {"value": value, "source": source}
+
+
+def passives(compiled, stage_id, damage=0, defence=0, **extra):
+    index = STAGES.index(stage_id)
+    for stats, count in ((DAMAGE, damage), (DEFENCE, defence)):
+        compiled["stages"][index]["nodes"] += [{"stats": [stats], "stage": index + 1, **extra} for _ in range(count)]
+
+
+def test_a_build_that_meets_everything():
+    assert problems() == []
+
+
+def test_hit_boundary():
+    assert problems(average=40000, speed=1) == []
+    one(problems(average=39999, speed=1), "normal monster")
+
+
+def test_kill_time():
+    assert kill_time(10000, 8, 0, 24852) == 0.25
+    assert kill_time(0, 0, 100000, 24852) == pytest.approx(0.24852)
+    assert kill_time(50000, 1, 0, 24852) == 0
+    assert kill_time(30000, 2, 0, 24852) == 0.5  # over the life, but a low roll leaves a survivor
+    assert kill_time(30000, 2, 100, 24852) == 0.5
+    assert kill_time(30000, 0, 100, 24852) == float("inf")
+    assert kill_time(0, 0, 0, 24852) == float("inf")
+    assert kill_time(10000, 0, 0, 24852) == float("inf")
+
+
+def test_kill_time_adds_hits_and_damage_over_time():
+    # 10000 at once, then damage over time alone covers the other 14852 before the second hit.
+    assert kill_time(10000, 1, 100000, 24852) == pytest.approx(0.14852)
+    # Here the second hit (at 0.5 s) is what reaches the life: 20000 + 0.5 * 10000 >= 24852.
+    assert kill_time(10000, 2, 10000, 24852) == 0.5
+
+
+def test_rapid_fire_passes():
+    assert problems(average=10000, speed=8) == []
+    found = problems(average=10000, speed=7)
+    assert any("normal monster" in p for p in found)
+
+
+def test_dot_needs_estimate():
+    found = problems(dot=100000)
+    assert any("normal monster" in p and "kill_time" in p for p in found), found
+    assert any("Blue" in p for p in found)
+
+
+def test_dot_never_helps_the_computed_route():
+    found = problems(average=10000, speed=1, dot=100000)
+    assert any("kill_time" in p for p in found), found
+
+
+def test_dot_with_estimate():
+    assert problems({"kill_time": estimate(0.2)}, dot=100000) == []
+    assert problems({"kill_time": estimate(0.25)}, dot=100000) == []
+    found = problems({"kill_time": estimate(0.3)}, dot=100000)
+    assert any("normal monster" in p for p in found)
+
+
+def test_kill_time_estimate_beside_a_computed_hit():
+    assert problems({"kill_time": estimate(0.2)}, minion_average=5000, minion_speed=1) == []
+
+
+def test_blue():
+    assert problems(average=40000, speed=0.1) == []  # two big hits at most
+    # Three hits at 4 per second take 0.5 s on a blue monster (49704); normals die in 0.25 s.
+    assert problems(average=20000, speed=4) == []
+    # Two hits kill a normal monster in 0.2 s, but the four a blue one needs take 0.6 s.
+    one(problems(average=12500, speed=5), "Blue monster")
+
+
+def test_uses_minion_hit():
+    assert problems(minion_average=45000, minion_speed=1) == []
+    assert problems(average=100, speed=1, minion_average=45000, minion_speed=1) == []
+
+
+def test_estimate_needs_source():
+    for source in ("", "   ", None):
+        found = problems({"hit": {"value": 50000, "source": source}}, average=0)
+        assert any("source" in p for p in found), found
+        assert any("normal monster" in p for p in found), "the estimate must not be used"
+    assert any("source" in p for p in problems({"kill_time": {"value": 0.1}}))
+    assert any("source" in p for p in problems({"boss_dps": {"value": 1e6}}))
+
+
+def test_estimate_needs_a_number():
+    found = problems({"kill_time": {"value": "0.1", "source": "x"}}, dot=1)
+    assert any("value" in p for p in found), found
+
+
+def test_estimates_that_are_not_a_table():
+    found = problems(["kill_time"], dot=100000)
+    assert any("estimates" in p for p in found), found
+
+
+def test_estimate_only_when_uncomputed():
+    assert problems({"hit": estimate(50000)}, average=0) == []
+    assert problems({"hit": estimate(50000)}, average=12000, speed=1)
+    assert problems({"hit": estimate(50000)}, minion_average=12000, minion_speed=1)
+    assert problems({"hit": estimate(39999)}, average=0)
+
+
+def test_nothing_computed():
+    found = problems(average=0)
+    assert any("computes no hit" in p for p in found), found
+
+
+def test_boss_targets():
+    one(problems(boss={"act6": {"CombinedDPS": 19999}}), "act6", "20,000")
+    one(problems(boss={"maps-late": {"TotalDot": 99999}}), "maps-late", "100,000")
+    for key in ("CombinedDPS", "TotalDPS", "TotalDot", "FullDPS"):
+        assert problems(boss={"maps-late": {key: 100000}}) == []
+
+
+def test_boss_counts_the_minion():
+    spec, compiled = build(boss={"maps-late": {}})
+    compiled["stages"][-1]["minion"] = {"CombinedDPS": 120000}
+    assert check(spec, compiled) == []
+
+
+def test_boss_estimate_replaces_the_computed_figure():
+    assert problems({"boss_dps": estimate(150000)}, boss={"maps-late": {}}) == []
+    one(problems({"boss_dps": estimate(50000)}), "maps-late", "estimate")
+
+
+def test_buttons():
+    one(problems(buttons={"maps": "1-3", "bosses": "1"}), "maps")
+    one(problems(buttons={"maps": "1", "bosses": "0–5"}), "bosses")
+    assert problems(buttons={"maps": "0-2", "bosses": "0-4"}) == []
+    one(problems(buttons={"maps": "", "bosses": "1"}), "maps")
+
+
+def test_acts_1_2_balance():
+    spec, compiled = build()
+    passives(compiled, "act1", damage=7, defence=8)
+    passives(compiled, "act2", defence=10)
+    one(check(spec, compiled), "Acts 1-2", "7 damage", "18 defence")
+    passives(compiled, "act2", damage=65)  # 72 against 18 is exactly 4 to 1
+    assert check(spec, compiled) == []
+
+
+def test_acts_3_6_balance():
+    spec, compiled = build()
+    passives(compiled, "act3", damage=5, defence=3)
+    passives(compiled, "act6", damage=4, defence=2)
+    one(check(spec, compiled), "Acts 3-6", "9 damage", "5 defence")
+    passives(compiled, "act4", damage=1)
+    assert check(spec, compiled) == []
+
+
+def test_balance_leaves_out_free_ascendancy_and_mixed_passives():
+    spec, compiled = build()
+    passives(compiled, "act1", damage=4, defence=1)
+    passives(compiled, "act1", defence=5, ascendancy="Lich")
+    passives(compiled, "act1", defence=5, free=True)
+    index = 0
+    compiled["stages"][index]["nodes"].append({"stats": [DAMAGE, DEFENCE], "stage": 1})
+    # A later stage's list repeats every earlier passive; each counts once, in its own phase.
+    compiled["stages"][2]["nodes"] = list(compiled["stages"][0]["nodes"])
+    assert check(spec, compiled) == []
+
+
+def test_balance_reason_explains_only_balance():
+    spec, compiled = build(buttons={"maps": "3", "bosses": "1"})
+    passives(compiled, "act1", defence=3)
+    spec["balance_reason"] = "The keystone that makes the build work sits behind three life nodes."
+    one(check(spec, compiled), "maps")
+    _, explained = check_targets.evaluate(spec, compiled)
+    one(explained, "Acts 1-2")
+    spec["balance_reason"] = "  "
+    assert len(check(spec, compiled)) == 2
+
+
+def test_missing_stage_and_compile_errors():
+    spec, compiled = build()
+    del compiled["stages"][5]
+    assert any("act6" in p for p in check(spec, compiled))
+    spec, compiled = build()
+    compiled["ok"] = False
+    one(check(spec, compiled), "errors")
+
+
+def test_classify():
+    def kind(*stats, **extra):
+        return classify({"stats": list(stats), **extra})
+
+    assert kind("Minions have 10% increased maximum Life") == "defence"
+    assert kind("Minions have +10% to all Elemental Resistances") == "defence"
+    assert kind("Minions Revive 10% faster") == "defence"
+    assert kind("Minions deal 10% increased Damage") == "damage"
+    assert kind("Allies in your Presence deal 15% increased Damage") == "damage"
+    assert kind("Attack Skills deal 10% increased Damage while holding a Shield") == "damage"
+    assert kind("1% increased Damage per 1% Chance to Block") == "damage"
+    assert kind("20% increased Armour if you've dealt a Critical Hit Recently") == "defence"
+    assert kind("Damage Penetrates 10% Fire Resistance") == "damage"
+    assert kind("Break 20% increased Armour") == "damage"
+    assert kind("15% of Damage is taken from Mana before Life") == "defence"
+    assert kind("20% increased Life Regeneration rate") == "defence"
+    assert kind("+5 to any Attribute", attribute=True) == "travel"
+    assert kind("+25 to Spirit") == "travel"
+    assert kind("3% increased Movement Speed") == "travel"
+    assert kind() == "travel"
+    assert kind("16% increased Magnitude of Poison you inflict") == "damage"
+    assert kind("15% increased effect of Fully Broken Armour") == "damage"
+    assert kind("Withered you inflict also increases Chaos Hit Damage Taken") == "damage"
+    assert kind("25% increased Culling Strike Threshold") == "damage"
+    assert kind("+15% of Armour also applies to Cold Damage") == "defence"
+    assert kind("Minions have 20% additional Physical Damage Reduction") == "defence"
+    assert kind("25% reduced Armour Break taken") == "defence"
+    assert kind("30% reduced effect of Shock on you") == "defence"
+    assert kind("20% reduced Armour") == "travel"
+    assert kind("5% reduced Attack Speed") == "travel"
+    assert kind("Gain 3 Life per enemy killed") == "defence"
+    assert kind("10% increased Area of Effect") == "travel"
+    assert kind("10% increased maximum Life", "10% increased Spell Damage") == "mixed"
+    assert kind("10% increased Spell Damage and maximum Energy Shield") == "mixed"
+
+
+def run_cli(tmp_path, capsys, spec=None, compiled=None, stamp="now"):
+    if spec is not None:
+        (tmp_path / "builds").mkdir(exist_ok=True)
+        (tmp_path / "builds" / "x.json").write_text(json.dumps(spec), encoding="utf-8")
+    if compiled is not None:
+        (tmp_path / "out" / "x").mkdir(parents=True, exist_ok=True)
+        (tmp_path / "out" / "x" / "x.json").write_text(json.dumps(compiled), encoding="utf-8")
+        if stamp:
+            (tmp_path / "out" / "x" / ".fingerprint").write_text(stamp + "\n", encoding="utf-8")
+    code = check_targets.main(["x"], root=tmp_path)
+    captured = capsys.readouterr()
+    return code, captured.out + captured.err
+
+
+@pytest.fixture(autouse=True)
+def current_fingerprint(monkeypatch):
+    monkeypatch.setattr(check_targets, "fingerprint", lambda path: "now")
+
+
+def test_command_met_and_missed(tmp_path, capsys):
+    code, text = run_cli(tmp_path, capsys, *build({"boss_dps": estimate(150000)}))
+    assert code == 0 and "TARGETS: MET" in text
+    assert "100,000" in text and "150,000" in text  # computed and estimated side by side
+    code, text = run_cli(tmp_path, capsys, *build(average=10))
+    assert code == 1 and "TARGETS: MISSED" in text
+
+
+def test_command_without_a_usable_result(tmp_path, capsys):
+    spec, compiled = build()
+    code, text = run_cli(tmp_path, capsys, spec)
+    assert code == 1 and "tools/compile x" in text
+    del compiled["stages"][0]["opening"]
+    code, text = run_cli(tmp_path, capsys, spec, compiled)
+    assert code == 1 and "tools/compile" in text and "opening" in text
+
+
+def test_command_refuses_a_stale_result(tmp_path, capsys):
+    spec, compiled = build()
+    # A compile that did not reach its verdict leaves no stamp beside an older result.
+    for stamp in (None, "old"):
+        code, text = run_cli(tmp_path, capsys, spec, compiled, stamp=stamp)
+        assert code == 1 and "run tools/compile x" in text and "TARGETS" not in text
