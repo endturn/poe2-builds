@@ -31,7 +31,7 @@ The boss is Path of Building's default enemy, a level 82 pinnacle boss. The blue
 
 Many fast small hits or damage over time are as good as one big hit, as long as the kill is that fast. The clearing skill must also be ready again for the next pack. A big hit on a long cooldown does not count, though the checker cannot see that.
 
-Never reach a target with optimistic settings. Every condition you set must be one the player keeps up. If the target cannot be met honestly, report the best honest figure.
+Never reach a target with optimistic settings. Every condition you set must be one the player keeps up. The checker rejects any change to the enemy in `config` or `opening_config`: `enemyIsBoss`, `enemyLevel`, `enemyArmour`, `enemyEvasion`, `enemyPhysicalReduction` and every `enemy…Resist` (`enemyDistance` is fine). It prints every `opening_config` and `customMods` value for the reviewer. If the target cannot be met honestly, report the best honest figure.
 
 ### How kill time is measured
 
@@ -76,7 +76,7 @@ Where Path of Building cannot compute something, give your own figure in the sta
 | `hit` | Average damage of one clearing hit on an untouched normal monster. Ignored when Path of Building computes any hit for the `main` skill or its minion | `maps-late` |
 | `kill_time` | Seconds to kill a normal monster (24,852 life). Allowed beside a computed hit | `maps-late` |
 | `kill_time_blue` | Seconds to kill a blue monster (49,704 life), limit 0.5. Work it out separately: twice the life can need more than twice the time in hits. Required whenever `kill_time` is what passes the target, unless the computed hits already meet the blue target | `maps-late` |
-| `boss_dps` | Damage per second on the boss. Replaces the computed figure in the check, even when it is lower | `act6`, `maps-late` |
+| `boss_dps` | Damage per second on the boss. Replaces the computed figure on the page and in the check, even when it is lower | Any stage: the page prints it. Checked against the targets at `act6` and `maps-late` |
 
 An estimate belongs to its own stage only. The checker prints a `relies on estimates` line for every pass that rests on one, and the build's reviewer recomputes those.
 

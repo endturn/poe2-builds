@@ -22,6 +22,11 @@ NORMAL_SECONDS = 0.25
 BLUE_SECONDS = 0.5
 BOSS_TARGETS = {"act6": 20000, "maps-late": 100000}     # damage per second on the boss
 KILL_STAGE = "maps-late"     # the stage the kill-time targets apply to
+# Every build has these stages, in this order, at these levels (tools/AUTHORING.md, "Spec format").
+STAGE_LEVELS = {"act1": 15, "act2": 31, "act3": 45, "act4": 53, "act5": 60, "act6": 65,
+                "maps-early": 78, "maps-late": 90}
+# Settings that weaken or replace the enemy the targets are measured against.
+ENEMY_SETTING = re.compile(r"enemy(IsBoss|Level|Armour|Evasion|PhysicalReduction|\w*Resist)")
 BUTTON_LIMITS = {"maps": 2, "bosses": 4}
 # Phase name, its stages, and the damage passives required for each defence passive.
 PHASES = [("Acts 1-2", ("act1", "act2"), 4), ("Acts 3-6", ("act3", "act4", "act5", "act6"), 2)]
@@ -192,6 +197,35 @@ def read_estimates(spec_stage, problems):
     return usable
 
 
+def config_settings(spec):
+    """Every (where, table name, setting, value) in the build's and the stages' config tables."""
+    for where, owner in [("build", spec)] + [(stage.get("id"), stage) for stage in spec.get("stages") or []]:
+        for name in ("config", "opening_config"):
+            for key, value in (owner.get(name) or {}).items():
+                yield where, name, key, value
+
+
+def check_enemy(spec, problems):
+    """The targets hold against Path of Building's own enemy, so no spec may change it."""
+    for where, name, key, _ in config_settings(spec):
+        if ENEMY_SETTING.fullmatch(key):
+            problems.append(f"{where}: {name}.{key} changes the enemy the targets are measured against; remove it")
+
+
+def check_stages(compiled, problems):
+    """All eight stages, once each, in order and at their levels."""
+    found = [(stage.get("id"), stage.get("level")) for stage in compiled.get("stages") or []]
+    ids = [stage_id for stage_id, _ in found]
+    missing = [stage_id for stage_id in STAGE_LEVELS if stage_id not in ids]
+    if missing:
+        problems.append("stages missing from the compiled result: " + ", ".join(missing))
+    elif ids != list(STAGE_LEVELS):
+        problems.append("the stages must be exactly these, in this order: " + ", ".join(STAGE_LEVELS))
+    for stage_id, level in found:
+        if stage_id in STAGE_LEVELS and level != STAGE_LEVELS[stage_id]:
+            problems.append(f"{stage_id}: compiled at level {level}, it must be level {STAGE_LEVELS[stage_id]}")
+
+
 def check_kill(opening, estimates, problems, relied):
     """The level 90 targets: a normal and a blue monster die almost at once.
 
@@ -243,8 +277,10 @@ def evaluate(spec, compiled):
 def judge(spec, compiled):
     """evaluate(), and the (name, stage id) of every estimate a pass rests on."""
     problems, explained, relied = [], [], []
-    if compiled.get("ok") is False:
-        problems.append("the compile reported errors; fix them first (tools/compile)")
+    if compiled.get("ok") is not True:
+        problems.append("the compiled result is not marked ok: fix the compile's errors first (tools/compile)")
+    check_stages(compiled, problems)
+    check_enemy(spec, problems)
 
     buttons = spec.get("buttons") or {}
     for where, limit in BUTTON_LIMITS.items():
@@ -258,10 +294,6 @@ def judge(spec, compiled):
     spec_stages = {stage.get("id"): stage for stage in spec.get("stages") or []}
     estimates = {stage_id: read_estimates(stage, problems) for stage_id, stage in spec_stages.items()}
     stages = {stage.get("id"): (number, stage) for number, stage in enumerate(compiled.get("stages") or [], 1)}
-    needed = [i for _, ids, _ in PHASES for i in ids] + [KILL_STAGE]
-    missing = [i for i in needed if i not in stages]
-    if missing:
-        problems.append("stages missing from the compiled result: " + ", ".join(missing))
 
     for stage_id, target in BOSS_TARGETS.items():
         if stage_id not in stages:
@@ -363,6 +395,11 @@ def main(argv, root=ROOT):
     sources = {stage.get("id"): stage.get("estimates") for stage in spec.get("stages") or []}
     for name, stage_id in relied:
         print(f"relies on estimates.{name} ({stage_id}): {sources[stage_id][name]['source']}")
+    # Settings the checker cannot judge, shown so that a reader can: free modifiers, and what
+    # is put on the untouched monster.
+    for where, name, key, value in config_settings(spec):
+        if name == "opening_config" or key == "customMods":
+            print(f"{name}.{key} ({where}): " + " / ".join(str(value).splitlines()))
     for text in explained:
         print(f"explained: {text} ({spec['balance_reason']})")
     for text in problems:

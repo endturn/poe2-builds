@@ -13,6 +13,7 @@ import check_targets  # noqa: E402
 from check_targets import check, classify, kill_time  # noqa: E402
 
 STAGES = ["act1", "act2", "act3", "act4", "act5", "act6", "maps-early", "maps-late"]
+LEVELS = [15, 31, 45, 53, 60, 65, 78, 90]
 DAMAGE = "10% increased Damage"
 DEFENCE = "10% increased maximum Life"
 
@@ -34,7 +35,8 @@ def build(estimates=None, boss=None, buttons=None, **hit):
         spec["stages"][-1]["estimates"] = estimates
     stats = {"act6": {"CombinedDPS": 20000}, "maps-late": {"CombinedDPS": 100000}, **(boss or {})}
     compiled = {"ok": True, "stages": [
-        {"id": i, "level": 90, "nodes": [], "stats": stats.get(i, {}), "opening": opening()} for i in STAGES]}
+        {"id": i, "level": level, "nodes": [], "stats": stats.get(i, {}), "opening": opening()}
+        for i, level in zip(STAGES, LEVELS)]}
     compiled["stages"][-1]["opening"] = opening(**(hit or {"average": 50000, "speed": 1}))
     for phase in (0, 2):  # one damage passive in each phase: a phase without any is a problem
         compiled["stages"][phase]["nodes"] = [{"stats": [DAMAGE], "stage": phase + 1}]
@@ -275,6 +277,65 @@ def test_missing_stage_and_compile_errors():
     one(check(spec, compiled), "errors")
 
 
+def test_ok_must_be_true():
+    for value in (None, "yes", 1):
+        spec, compiled = build()
+        compiled["ok"] = value
+        one(check(spec, compiled), "ok")
+    spec, compiled = build()
+    del compiled["ok"]
+    one(check(spec, compiled), "ok")
+
+
+@pytest.mark.parametrize("stage", STAGES)
+def test_every_stage_is_required(stage):
+    spec, compiled = build()
+    compiled["stages"] = [s for s in compiled["stages"] if s["id"] != stage]
+    assert any("missing" in p and stage in p for p in check(spec, compiled))
+
+
+@pytest.mark.parametrize("stage, level", [("maps-late", 65), ("act6", 90), ("maps-early", 90), ("act1", None)])
+def test_every_stage_is_at_its_level(stage, level):
+    spec, compiled = build()
+    compiled["stages"][STAGES.index(stage)]["level"] = level
+    one(check(spec, compiled), stage, f"level {level}", str(LEVELS[STAGES.index(stage)]))
+
+
+def test_stages_are_in_order_and_not_repeated():
+    spec, compiled = build()
+    compiled["stages"].insert(6, dict(compiled["stages"][5]))
+    one(check(spec, compiled), "order")
+    spec, compiled = build()
+    compiled["stages"][3:5] = compiled["stages"][4], compiled["stages"][3]
+    one(check(spec, compiled), "order")
+
+
+ENEMY = {"enemyIsBoss": "None", "enemyLevel": 1, "enemyArmour": 0, "enemyEvasion": 0, "enemyPhysicalReduction": -60,
+         "enemyFireResist": -60, "enemyColdResist": -60, "enemyLightningResist": -60, "enemyChaosResist": -60,
+         "enemyMaxResist": 0}
+
+
+@pytest.mark.parametrize("key", list(ENEMY))
+def test_the_enemy_may_not_be_changed(key):
+    for table in ("config", "opening_config"):
+        spec, compiled = build()
+        spec["stages"][-1][table] = {key: ENEMY[key]}
+        one(check(spec, compiled), "maps-late", table, key)
+    # The whole build's config counts for every stage. A default value is no excuse, nor is a reason.
+    spec, compiled = build()
+    spec["config"] = {key: ENEMY[key]}
+    spec["balance_reason"] = "Every passive is on a jewel."
+    one(check(spec, compiled), "build", "config", key)
+
+
+def test_other_settings_are_allowed():
+    spec, compiled = build()
+    spec["config"] = {"enemyDistance": 40, "conditionCritRecently": True}
+    spec["stages"][-1]["config"] = {"conditionEnemyShocked": True, "multiplierRage": 30}
+    spec["stages"][-1]["opening_config"] = {"conditionOpeningBlow": True}
+    assert check(spec, compiled) == []
+
+
 def test_classify():
     def kind(*stats, **extra):
         return classify({"stats": list(stats), **extra})
@@ -379,6 +440,25 @@ def test_command_names_the_estimates_a_pass_rests_on(tmp_path, capsys):
     assert code == 0 and "relies on" not in text
     code, text = run_cli(tmp_path, capsys, *build({"hit": estimate(50000, "gem page")}, average=0))
     assert code == 0 and "relies on estimates.hit (maps-late): gem page" in text
+
+
+def test_command_shows_opening_config_and_custom_mods(tmp_path, capsys):
+    spec, compiled = build()
+    spec["config"] = {"customMods": "33% less Attack Damage", "multiplierRage": 10}
+    spec["stages"][4]["config"] = {"customMods": "10% more Damage\nNearby Enemies have -9% to Fire Resistance"}
+    spec["stages"][-1]["opening_config"] = {"conditionOpeningBlow": True, "customMods": "5% more Damage"}
+    code, text = run_cli(tmp_path, capsys, spec, compiled)
+    assert code == 0 and "TARGETS: MET" in text
+    assert "config.customMods (build): 33% less Attack Damage" in text
+    assert "config.customMods (act5): 10% more Damage / Nearby Enemies have -9% to Fire Resistance" in text
+    assert "opening_config.conditionOpeningBlow (maps-late): True" in text
+    assert "opening_config.customMods (maps-late): 5% more Damage" in text
+    assert "multiplierRage" not in text
+    # A miss shows them too.
+    spec, compiled = build(average=10)
+    spec["stages"][-1]["opening_config"] = {"conditionOpeningBlow": True}
+    code, text = run_cli(tmp_path, capsys, spec, compiled)
+    assert code == 1 and "opening_config.conditionOpeningBlow (maps-late): True" in text
 
 
 def test_table_shows_a_minions_damage_over_time():
