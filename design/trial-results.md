@@ -10,7 +10,7 @@
 | Effective hit pool, level 65 | 4,801 | 7,388 | 9,819 | 6,019 | 7,456 | 5,063 |
 | Effective hit pool, level 90 | 8,505 | 21,757 | 26,654 | 19,460 | 21,007 | 18,778 |
 | Largest physical hit survived, level 90 | 2,868 | 4,155 | 12,516 | 8,260 | 10,158 | 5,161 |
-| Damage / defence passives, Acts 1-2 | 17 / 1 | see checker | 14 / 4 | 16 / 1 | 6 / 15 | 19 / 0 |
+| Damage / defence passives, Acts 1-2 | 17 / 1 | 26 / 0 | 14 / 4 | 16 / 1 | 6 / 15 | 19 / 0 |
 | Buttons, maps / bosses | 1 / 2 | 1-2 / 1-3 | 1 / 2 | 1 / 1 | 0 / 0-1 | 2 / 2 |
 
 The old figures leave out what Path of Building cannot compute: the Infiltrator's Impales and darts, the Lich's totem on packs and its explosions, the Acolyte's Keeper.
