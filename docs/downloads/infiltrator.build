@@ -1,7 +1,7 @@
 {
- "name": "Clockwork Minefield",
+ "name": "Gas and Spark",
  "author": "Low-button builds",
- "description": "Shrapnel Traps run at enemies on mechanical legs and leave them full of Impales; Dart Traps fire on every detonation and tear the Impales out. You tap one button and walk.",
+ "description": "Null Trap clears a whole normal Tier 15 pack from one trap, and Fire Trap takes the next one. On bosses Poison Trap goes first: Fire Trap blows up its gas cloud.",
  "ascendancy": "Shadow2",
  "passives": [
   {
@@ -28,7 +28,7 @@
     4,
     100
    ],
-   "additional_text": "Allocate Dexterity"
+   "additional_text": "Allocate Intelligence"
   },
   {
    "id": "intelligence5",
@@ -37,7 +37,7 @@
     5,
     100
    ],
-   "additional_text": "Allocate Dexterity"
+   "additional_text": "Allocate Strength"
   },
   {
    "id": "shadow_monk_notable1",
@@ -48,18 +48,10 @@
    ]
   },
   {
-   "id": "attack_speed46",
+   "id": "attack_speed27",
    "weapon_set": 0,
    "level_interval": [
     7,
-    100
-   ]
-  },
-  {
-   "id": "attack_speed37",
-   "weapon_set": 0,
-   "level_interval": [
-    8,
     100
    ]
   },
@@ -72,16 +64,23 @@
    ]
   },
   {
-   "id": "intelligence9",
+   "id": "attack_damage3",
    "weapon_set": 0,
    "level_interval": [
     8,
     100
-   ],
-   "additional_text": "Allocate Dexterity"
+   ]
   },
   {
-   "id": "intelligence10",
+   "id": "attack_damage1",
+   "weapon_set": 0,
+   "level_interval": [
+    8,
+    100
+   ]
+  },
+  {
+   "id": "intelligence9",
    "weapon_set": 0,
    "level_interval": [
     9,
@@ -90,7 +89,7 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "dexterity6",
+   "id": "intelligence10",
    "weapon_set": 0,
    "level_interval": [
     10,
@@ -99,7 +98,7 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "attributes28",
+   "id": "dexterity6",
    "weapon_set": 0,
    "level_interval": [
     11,
@@ -108,52 +107,47 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "intelligence7",
+   "id": "attack41__",
    "weapon_set": 0,
    "level_interval": [
     12,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "attributes41",
+   "id": "attack42",
    "weapon_set": 0,
    "level_interval": [
     13,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "intelligence25",
+   "id": "attack43",
    "weapon_set": 0,
    "level_interval": [
     13,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "dexterity9",
+   "id": "attack45",
    "weapon_set": 0,
    "level_interval": [
     13,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "dexterity7",
+   "id": "lightning43",
    "weapon_set": 0,
    "level_interval": [
     14,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "passive_keystone_darkness",
+   "id": "criticals15",
    "weapon_set": 0,
    "level_interval": [
     15,
@@ -161,188 +155,10 @@
    ]
   },
   {
-   "id": "lightning41",
-   "weapon_set": 0,
-   "level_interval": [
-    16,
-    100
-   ]
-  },
-  {
-   "id": "dexterity44",
-   "weapon_set": 0,
-   "level_interval": [
-    17,
-    100
-   ],
-   "additional_text": "Allocate Dexterity"
-  },
-  {
-   "id": "shadow_traps11_",
-   "weapon_set": 0,
-   "level_interval": [
-    18,
-    100
-   ]
-  },
-  {
-   "id": "shadow_traps7",
-   "weapon_set": 0,
-   "level_interval": [
-    19,
-    100
-   ]
-  },
-  {
-   "id": "shadow_traps10",
-   "weapon_set": 0,
-   "level_interval": [
-    20,
-    100
-   ]
-  },
-  {
-   "id": "shadow_traps5",
-   "weapon_set": 0,
-   "level_interval": [
-    21,
-    100
-   ]
-  },
-  {
-   "id": "intelligence67",
-   "weapon_set": 0,
-   "level_interval": [
-    22,
-    100
-   ],
-   "additional_text": "Allocate Dexterity"
-  },
-  {
-   "id": "trap3_",
-   "weapon_set": 0,
-   "level_interval": [
-    22,
-    100
-   ]
-  },
-  {
-   "id": "trap2",
-   "weapon_set": 0,
-   "level_interval": [
-    22,
-    100
-   ]
-  },
-  {
-   "id": "trap1",
-   "weapon_set": 0,
-   "level_interval": [
-    23,
-    100
-   ]
-  },
-  {
-   "id": "trap18",
-   "weapon_set": 0,
-   "level_interval": [
-    24,
-    100
-   ]
-  },
-  {
-   "id": "trap11",
-   "weapon_set": 0,
-   "level_interval": [
-    25,
-    100
-   ]
-  },
-  {
-   "id": "trap10",
-   "weapon_set": 0,
-   "level_interval": [
-    26,
-    100
-   ]
-  },
-  {
-   "id": "trap13",
-   "weapon_set": 0,
-   "level_interval": [
-    27,
-    100
-   ]
-  },
-  {
-   "id": "attack25",
-   "weapon_set": 0,
-   "level_interval": [
-    28,
-    100
-   ]
-  },
-  {
-   "id": "attack24",
-   "weapon_set": 0,
-   "level_interval": [
-    29,
-    100
-   ]
-  },
-  {
-   "id": "attack27",
-   "weapon_set": 0,
-   "level_interval": [
-    29,
-    100
-   ]
-  },
-  {
-   "id": "shadow_traps9",
-   "weapon_set": 0,
-   "level_interval": [
-    29,
-    100
-   ]
-  },
-  {
-   "id": "shadow_traps1",
-   "weapon_set": 0,
-   "level_interval": [
-    30,
-    100
-   ]
-  },
-  {
-   "id": "shadow_traps13",
-   "weapon_set": 0,
-   "level_interval": [
-    31,
-    100
-   ]
-  },
-  {
-   "id": "AscendancyShadow2Small2",
-   "weapon_set": 0,
-   "level_interval": [
-    22,
-    100
-   ]
-  },
-  {
-   "id": "AscendancyShadow2Notable2",
-   "weapon_set": 0,
-   "level_interval": [
-    22,
-    100
-   ]
-  },
-  {
    "id": "dexterity5",
    "weapon_set": 0,
    "level_interval": [
-    32,
+    16,
     100
    ],
    "additional_text": "Allocate Dexterity"
@@ -351,13 +167,192 @@
    "id": "dexterity10",
    "weapon_set": 0,
    "level_interval": [
-    33,
+    17,
     100
    ],
    "additional_text": "Allocate Dexterity"
   },
   {
-   "id": "shadow_impale7",
+   "id": "dexterity11",
+   "weapon_set": 0,
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack13_",
+   "weapon_set": 0,
+   "level_interval": [
+    19,
+    100
+   ]
+  },
+  {
+   "id": "attack14",
+   "weapon_set": 0,
+   "level_interval": [
+    20,
+    100
+   ]
+  },
+  {
+   "id": "attack16",
+   "weapon_set": 0,
+   "level_interval": [
+    21,
+    100
+   ]
+  },
+  {
+   "id": "criticals43_",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "criticals42",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "criticals38_",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "criticals41",
+   "weapon_set": 0,
+   "level_interval": [
+    23,
+    100
+   ]
+  },
+  {
+   "id": "dexterity39",
+   "weapon_set": 0,
+   "level_interval": [
+    24,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "dexterity40",
+   "weapon_set": 0,
+   "level_interval": [
+    25,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "elemental27",
+   "weapon_set": 0,
+   "level_interval": [
+    26,
+    100
+   ]
+  },
+  {
+   "id": "elemental26",
+   "weapon_set": 0,
+   "level_interval": [
+    27,
+    100
+   ]
+  },
+  {
+   "id": "elemental16",
+   "weapon_set": 0,
+   "level_interval": [
+    28,
+    100
+   ]
+  },
+  {
+   "id": "elemental32",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "jewel_slot1963",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "elemental18",
+   "weapon_set": 0,
+   "level_interval": [
+    29,
+    100
+   ]
+  },
+  {
+   "id": "elemental25",
+   "weapon_set": 0,
+   "level_interval": [
+    30,
+    100
+   ]
+  },
+  {
+   "id": "criticals11",
+   "weapon_set": 0,
+   "level_interval": [
+    31,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyShadow2Small8",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyShadow2Notable8",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "elemental28",
+   "weapon_set": 0,
+   "level_interval": [
+    32,
+    100
+   ]
+  },
+  {
+   "id": "elemental23",
+   "weapon_set": 0,
+   "level_interval": [
+    33,
+    100
+   ]
+  },
+  {
+   "id": "elemental24",
    "weapon_set": 0,
    "level_interval": [
     34,
@@ -365,7 +360,7 @@
    ]
   },
   {
-   "id": "shadow_impale8",
+   "id": "criticals3",
    "weapon_set": 0,
    "level_interval": [
     35,
@@ -373,49 +368,50 @@
    ]
   },
   {
-   "id": "shadow_impale1",
+   "id": "dexterity42",
    "weapon_set": 0,
    "level_interval": [
     36,
-    100
-   ]
-  },
-  {
-   "id": "shadow_impale9",
-   "weapon_set": 0,
-   "level_interval": [
-    36,
-    100
-   ]
-  },
-  {
-   "id": "shadow_traps6_",
-   "weapon_set": 0,
-   "level_interval": [
-    36,
-    100
-   ]
-  },
-  {
-   "id": "attributes40",
-   "weapon_set": 0,
-   "level_interval": [
-    37,
     100
    ],
-   "additional_text": "Allocate Dexterity"
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence81",
+   "id": "dexterity41",
    "weapon_set": 0,
    "level_interval": [
-    38,
+    36,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity59",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
     100
    ],
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "life_recoup12",
+   "id": "dexterity106",
+   "weapon_set": 0,
+   "level_interval": [
+    37,
+    100
+   ]
+  },
+  {
+   "id": "dexterity102",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "dexterity110",
    "weapon_set": 0,
    "level_interval": [
     39,
@@ -423,7 +419,7 @@
    ]
   },
   {
-   "id": "life_recoup11",
+   "id": "evasion26",
    "weapon_set": 0,
    "level_interval": [
     40,
@@ -431,7 +427,7 @@
    ]
   },
   {
-   "id": "life_recoup16",
+   "id": "evasion33",
    "weapon_set": 0,
    "level_interval": [
     41,
@@ -439,7 +435,7 @@
    ]
   },
   {
-   "id": "chaos8",
+   "id": "evasion16",
    "weapon_set": 0,
    "level_interval": [
     42,
@@ -447,7 +443,7 @@
    ]
   },
   {
-   "id": "chaos6",
+   "id": "evasion32",
    "weapon_set": 0,
    "level_interval": [
     43,
@@ -455,7 +451,15 @@
    ]
   },
   {
-   "id": "chaos35",
+   "id": "criticals14",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "criticals23",
    "weapon_set": 0,
    "level_interval": [
     43,
@@ -466,7 +470,7 @@
    "id": "evasion_and_energy_shield26",
    "weapon_set": 0,
    "level_interval": [
-    43,
+    44,
     100
    ]
   },
@@ -474,293 +478,7 @@
    "id": "evasion_and_energy_shield35_",
    "weapon_set": 0,
    "level_interval": [
-    44,
-    100
-   ]
-  },
-  {
-   "id": "shadow_impale15",
-   "weapon_set": 0,
-   "level_interval": [
     45,
-    100
-   ]
-  },
-  {
-   "id": "AscendancyShadow2Small10",
-   "weapon_set": 0,
-   "level_interval": [
-    38,
-    100
-   ]
-  },
-  {
-   "id": "AscendancyShadow2Notable4",
-   "weapon_set": 0,
-   "level_interval": [
-    38,
-    100
-   ]
-  },
-  {
-   "id": "dexterity11",
-   "weapon_set": 0,
-   "level_interval": [
-    46,
-    100
-   ],
-   "additional_text": "Allocate Dexterity"
-  },
-  {
-   "id": "dexterity39",
-   "weapon_set": 0,
-   "level_interval": [
-    47,
-    100
-   ],
-   "additional_text": "Allocate Dexterity"
-  },
-  {
-   "id": "dexterity40",
-   "weapon_set": 0,
-   "level_interval": [
-    48,
-    100
-   ],
-   "additional_text": "Allocate Dexterity"
-  },
-  {
-   "id": "dexterity42",
-   "weapon_set": 0,
-   "level_interval": [
-    48,
-    100
-   ],
-   "additional_text": "Allocate Dexterity"
-  },
-  {
-   "id": "dexterity41",
-   "weapon_set": 0,
-   "level_interval": [
-    48,
-    100
-   ],
-   "additional_text": "Allocate Dexterity"
-  },
-  {
-   "id": "attributes26",
-   "weapon_set": 0,
-   "level_interval": [
-    49,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attack18",
-   "weapon_set": 0,
-   "level_interval": [
-    50,
-    100
-   ]
-  },
-  {
-   "id": "attack8",
-   "weapon_set": 0,
-   "level_interval": [
-    51,
-    100
-   ]
-  },
-  {
-   "id": "mana_leech19",
-   "weapon_set": 0,
-   "level_interval": [
-    52,
-    100
-   ]
-  },
-  {
-   "id": "mana_leech2",
-   "weapon_set": 0,
-   "level_interval": [
-    52,
-    100
-   ]
-  },
-  {
-   "id": "accuracy30",
-   "weapon_set": 0,
-   "level_interval": [
-    52,
-    100
-   ]
-  },
-  {
-   "id": "mana_leech6",
-   "weapon_set": 0,
-   "level_interval": [
-    53,
-    100
-   ]
-  },
-  {
-   "id": "attack41__",
-   "weapon_set": 0,
-   "level_interval": [
-    54,
-    100
-   ]
-  },
-  {
-   "id": "attack42",
-   "weapon_set": 0,
-   "level_interval": [
-    55,
-    100
-   ]
-  },
-  {
-   "id": "attack43",
-   "weapon_set": 0,
-   "level_interval": [
-    56,
-    100
-   ]
-  },
-  {
-   "id": "attack45",
-   "weapon_set": 0,
-   "level_interval": [
-    56,
-    100
-   ]
-  },
-  {
-   "id": "physical47",
-   "weapon_set": 0,
-   "level_interval": [
-    56,
-    100
-   ]
-  },
-  {
-   "id": "physical46",
-   "weapon_set": 0,
-   "level_interval": [
-    57,
-    100
-   ]
-  },
-  {
-   "id": "physical49",
-   "weapon_set": 0,
-   "level_interval": [
-    58,
-    100
-   ]
-  },
-  {
-   "id": "physical40",
-   "weapon_set": 0,
-   "level_interval": [
-    59,
-    100
-   ]
-  },
-  {
-   "id": "shadow_impale12",
-   "weapon_set": 0,
-   "level_interval": [
-    59,
-    100
-   ]
-  },
-  {
-   "id": "shadow_impale10",
-   "weapon_set": 0,
-   "level_interval": [
-    59,
-    100
-   ]
-  },
-  {
-   "id": "life_on_kill1",
-   "weapon_set": 0,
-   "level_interval": [
-    60,
-    100
-   ]
-  },
-  {
-   "id": "area_attacks44",
-   "weapon_set": 0,
-   "level_interval": [
-    61,
-    100
-   ]
-  },
-  {
-   "id": "area_attacks51",
-   "weapon_set": 0,
-   "level_interval": [
-    62,
-    100
-   ]
-  },
-  {
-   "id": "area_attacks52",
-   "weapon_set": 0,
-   "level_interval": [
-    62,
-    100
-   ]
-  },
-  {
-   "id": "area_attacks58",
-   "weapon_set": 0,
-   "level_interval": [
-    62,
-    100
-   ]
-  },
-  {
-   "id": "monkchakra16",
-   "weapon_set": 0,
-   "level_interval": [
-    63,
-    100
-   ]
-  },
-  {
-   "id": "monkchakra17_",
-   "weapon_set": 0,
-   "level_interval": [
-    64,
-    100
-   ]
-  },
-  {
-   "id": "monkchakra18",
-   "weapon_set": 0,
-   "level_interval": [
-    64,
-    100
-   ]
-  },
-  {
-   "id": "life_on_kill14",
-   "weapon_set": 0,
-   "level_interval": [
-    64,
-    100
-   ]
-  },
-  {
-   "id": "trap5",
-   "weapon_set": 0,
-   "level_interval": [
-    65,
     100
    ]
   },
@@ -768,7 +486,7 @@
    "id": "AscendancyShadow2Small5_",
    "weapon_set": 0,
    "level_interval": [
-    65,
+    38,
     100
    ]
   },
@@ -776,189 +494,133 @@
    "id": "AscendancyShadow2Notable6",
    "weapon_set": 0,
    "level_interval": [
-    65,
+    38,
     100
    ]
+  },
+  {
+   "id": "attributes26",
+   "weapon_set": 0,
+   "level_interval": [
+    46,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
    "id": "attributes27",
    "weapon_set": 0,
    "level_interval": [
-    66,
+    47,
     100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
    "id": "attributes34",
    "weapon_set": 0,
    "level_interval": [
-    67,
+    48,
     100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "dexterity50",
+   "id": "ailments47",
    "weapon_set": 0,
    "level_interval": [
-    68,
+    48,
+    100
+   ]
+  },
+  {
+   "id": "ailments46",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "ailments48",
+   "weapon_set": 0,
+   "level_interval": [
+    49,
+    100
+   ]
+  },
+  {
+   "id": "dexterity48",
+   "weapon_set": 0,
+   "level_interval": [
+    50,
     100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes10",
+   "id": "unarmed1",
    "weapon_set": 0,
    "level_interval": [
-    69,
+    51,
+    100
+   ]
+  },
+  {
+   "id": "unarmed3",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "unarmed4_",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "unarmed5",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "elemental29",
+   "weapon_set": 0,
+   "level_interval": [
+    53,
+    100
+   ]
+  },
+  {
+   "id": "attributes11",
+   "weapon_set": 0,
+   "level_interval": [
+    54,
     100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Dexterity"
   },
   {
-   "id": "dexterity51",
+   "id": "dexterity47",
    "weapon_set": 0,
    "level_interval": [
-    70,
+    55,
     100
    ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "dexterity52",
-   "weapon_set": 0,
-   "level_interval": [
-    71,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "hazards10",
-   "weapon_set": 0,
-   "level_interval": [
-    72,
-    100
-   ]
-  },
-  {
-   "id": "hazards8",
-   "weapon_set": 0,
-   "level_interval": [
-    73,
-    100
-   ]
-  },
-  {
-   "id": "hazards12",
-   "weapon_set": 0,
-   "level_interval": [
-    74,
-    100
-   ]
-  },
-  {
-   "id": "hazards3",
-   "weapon_set": 0,
-   "level_interval": [
-    75,
-    100
-   ]
-  },
-  {
-   "id": "hazards5",
-   "weapon_set": 0,
-   "level_interval": [
-    76,
-    100
-   ]
-  },
-  {
-   "id": "hazards4",
-   "weapon_set": 0,
-   "level_interval": [
-    77,
-    100
-   ]
-  },
-  {
-   "id": "trap6",
-   "weapon_set": 0,
-   "level_interval": [
-    78,
-    100
-   ]
-  },
-  {
-   "id": "AscendancyShadow2Small4",
-   "weapon_set": 0,
-   "level_interval": [
-    75,
-    100
-   ]
-  },
-  {
-   "id": "AscendancyShadow2Notable1_",
-   "weapon_set": 0,
-   "level_interval": [
-    75,
-    100
-   ]
-  },
-  {
-   "id": "area_attacks53",
-   "weapon_set": 0,
-   "level_interval": [
-    79,
-    100
-   ]
-  },
-  {
-   "id": "area_attacks55",
-   "weapon_set": 0,
-   "level_interval": [
-    80,
-    100
-   ]
-  },
-  {
-   "id": "area_attacks57_",
-   "weapon_set": 0,
-   "level_interval": [
-    81,
-    100
-   ]
-  },
-  {
-   "id": "life_on_kill4",
-   "weapon_set": 0,
-   "level_interval": [
-    82,
-    100
-   ]
-  },
-  {
-   "id": "life_on_kill3",
-   "weapon_set": 0,
-   "level_interval": [
-    83,
-    100
-   ]
-  },
-  {
-   "id": "life_on_kill13",
-   "weapon_set": 0,
-   "level_interval": [
-    84,
-    100
-   ]
+   "additional_text": "Allocate Dexterity"
   },
   {
    "id": "dexterity46",
    "weapon_set": 0,
    "level_interval": [
-    85,
+    56,
     100
    ],
    "additional_text": "Allocate Strength"
@@ -967,7 +629,7 @@
    "id": "shadow_traps22__",
    "weapon_set": 0,
    "level_interval": [
-    86,
+    56,
     100
    ]
   },
@@ -975,7 +637,267 @@
    "id": "shadow_traps21",
    "weapon_set": 0,
    "level_interval": [
-    87,
+    56,
+    100
+   ]
+  },
+  {
+   "id": "shadow_traps20",
+   "weapon_set": 0,
+   "level_interval": [
+    57,
+    100
+   ]
+  },
+  {
+   "id": "dexterity7",
+   "weapon_set": 0,
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "intelligence67",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "trap3_",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "trap2",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "trap1",
+   "weapon_set": 0,
+   "level_interval": [
+    60,
+    100
+   ]
+  },
+  {
+   "id": "trap18",
+   "weapon_set": 0,
+   "level_interval": [
+    61,
+    100
+   ]
+  },
+  {
+   "id": "trap11",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "trap10",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "trap13",
+   "weapon_set": 0,
+   "level_interval": [
+    62,
+    100
+   ]
+  },
+  {
+   "id": "jewel_slot1961",
+   "weapon_set": 0,
+   "level_interval": [
+    63,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield24",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed47",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "attack_speed37",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "evasion1",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyShadow2Small6",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyShadow2Notable5",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "evasion28",
+   "weapon_set": 0,
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "id": "attributes12",
+   "weapon_set": 0,
+   "level_interval": [
+    67,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "mana23",
+   "weapon_set": 0,
+   "level_interval": [
+    68,
+    100
+   ]
+  },
+  {
+   "id": "mana14",
+   "weapon_set": 0,
+   "level_interval": [
+    69,
+    100
+   ]
+  },
+  {
+   "id": "dexterity9",
+   "weapon_set": 0,
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "evasion_and_energy_shield5",
+   "weapon_set": 0,
+   "level_interval": [
+    71,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield8",
+   "weapon_set": 0,
+   "level_interval": [
+    72,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield22",
+   "weapon_set": 0,
+   "level_interval": [
+    73,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield11",
+   "weapon_set": 0,
+   "level_interval": [
+    74,
+    100
+   ]
+  },
+  {
+   "id": "evasion22",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "evasion27",
+   "weapon_set": 0,
+   "level_interval": [
+    76,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield17",
+   "weapon_set": 0,
+   "level_interval": [
+    77,
+    100
+   ]
+  },
+  {
+   "id": "evasion_and_energy_shield16",
+   "weapon_set": 0,
+   "level_interval": [
+    78,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyShadow2Small7",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyShadow2Notable7",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
     100
    ]
   },
@@ -983,7 +905,7 @@
    "id": "shadow_traps18",
    "weapon_set": 0,
    "level_interval": [
-    88,
+    79,
     100
    ]
   },
@@ -991,12 +913,84 @@
    "id": "shadow_traps19",
    "weapon_set": 0,
    "level_interval": [
+    80,
+    100
+   ]
+  },
+  {
+   "id": "trap12",
+   "weapon_set": 0,
+   "level_interval": [
+    81,
+    100
+   ]
+  },
+  {
+   "id": "trap9",
+   "weapon_set": 0,
+   "level_interval": [
+    82,
+    100
+   ]
+  },
+  {
+   "id": "shadow_traps23",
+   "weapon_set": 0,
+   "level_interval": [
+    83,
+    100
+   ]
+  },
+  {
+   "id": "shadow_traps14",
+   "weapon_set": 0,
+   "level_interval": [
+    84,
+    100
+   ]
+  },
+  {
+   "id": "shadow_traps15",
+   "weapon_set": 0,
+   "level_interval": [
+    85,
+    100
+   ]
+  },
+  {
+   "id": "evasion3",
+   "weapon_set": 0,
+   "level_interval": [
+    86,
+    100
+   ]
+  },
+  {
+   "id": "criticals87",
+   "weapon_set": 0,
+   "level_interval": [
+    87,
+    100
+   ]
+  },
+  {
+   "id": "mana19",
+   "weapon_set": 0,
+   "level_interval": [
+    88,
+    100
+   ]
+  },
+  {
+   "id": "evasion21",
+   "weapon_set": 0,
+   "level_interval": [
     89,
     100
    ]
   },
   {
-   "id": "hazards7",
+   "id": "evasion24_",
    "weapon_set": 0,
    "level_interval": [
     90,
@@ -1006,32 +1000,39 @@
  ],
  "skills": [
   {
-   "id": "Metadata/Items/Gems/SkillGemFreezingTrap",
+   "id": "Metadata/Items/Gems/SkillGemFireTrap",
    "level_interval": [
     1,
     100
    ],
-   "additional_text": "Level 20. Optional third button. Path of Building shows 2,360.41 for its first burst. It is your fallback extractor if Dart Traps are changed.",
+   "additional_text": "Level 20. Pressed, on leftovers, blue monsters and the next pack. On bosses throw it after Poison Trap. 51,243 average damage to the same monster, 40,002 without a critical hit. 2.4 metre radius, back every 2.10 seconds, 72 mana.",
    "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+     "level_interval": [
+      1,
+      15
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion",
+     "level_interval": [
+      1,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+     "level_interval": [
+      16,
+      100
+     ]
+    },
     {
      "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
      "level_interval": [
-      1,
-      31
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemSecondWind",
-     "level_interval": [
       16,
-      45
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemExcision",
-     "level_interval": [
-      32,
-      100
+      31
      ]
     },
     {
@@ -1042,33 +1043,163 @@
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemSecondWindTwo",
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
      "level_interval": [
       46,
       100
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemSkitterbots",
+     "id": "Metadata/Items/Gems/SupportGemFireExposure",
      "level_interval": [
       54,
       100
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
      "level_interval": [
-      61,
+      79,
       100
      ]
     }
    ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemScrapCollector",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Level 20. Automatic, 30 Spirit. Traps can leave scrap when they go off; walk over it. Four scraps give one extra trap use."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemPoisonTrap",
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Level 20. Pressed on bosses, and on rares if you like, just before Fire Trap. 112,237 per cloud explosion against a pinnacle boss with Fire Exposure on it. It adds about 53,400 damage per second on a boss. 76 mana.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+     "level_interval": [
+      16,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion",
+     "level_interval": [
+      16,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemElementalFocus",
+     "level_interval": [
+      32,
+      65
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+     "level_interval": [
+      66,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemElementalFocus",
+     "level_interval": [
+      79,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemNullTrap",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Level 20. Pressed, first into each pack. 42,175 average damage to a normal level 79 monster with 24,852 life, 25,750 on the lowest roll. 3.8 metre radius, back every 2.31 seconds, 44 mana.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemChaosInfusion",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "level_interval": [
+      79,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Level 18. Automatic, 30 Spirit. More evasion while you are not being hit. The figures here leave its stages out. Clarity I gives 30% mana regeneration for 10 Spirit; Path of Building shows neither.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemClarity",
+     "level_interval": [
+      54,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemGhostDance",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Level 20. Automatic, 30 Spirit. Regenerates Energy Shield after you are hit."
   }
  ],
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Clamping Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Physical Damage is Pinning}\n<grey>{55% increased Physical Damage}\n<grey>{Adds 6 to 11 Physical Damage}\n\nYou start with a Basket Trap; every Trap base grants Shrapnel Trap. Move to a Clay Trap (level 5), then a Clamping Trap (level 11). Look for increased and added Physical Damage. A Lesser Essence of Abrasion on a magic Trap guarantees the added damage.",
+   "additional_text": "<yellow>{<b>{Clamping Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Physical Damage is Pinning}\n<grey>{45% increased Physical Damage}\n<grey>{Adds 7 to 12 Fire Damage}\n\nYou start with a Basket Trap. Take a Clay Trap at level 5 and a Clamping Trap at level 11. Look for increased Physical Damage and added Fire Damage.",
    "level_interval": [
     1,
     15
@@ -1076,7 +1207,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<blue>{<b>{Pathfinder Coat}}\n<grey>{+25 to maximum Life}\n<grey>{+12% to Fire Resistance}\n\nAny evasion body armour with life and a resistance. Vendors sell them.",
+   "additional_text": "<yellow>{<b>{Pathfinder Coat}}\n<grey>{+25 to maximum Life}\n<grey>{+9% to Fire Resistance}\n\nAn evasion body armour with life. Vendors sell them.",
    "level_interval": [
     1,
     15
@@ -1084,7 +1215,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<blue>{<b>{Felt Cap}}\n<grey>{+22 to maximum Life}\n<grey>{+10% to Lightning Resistance}\n\nEvasion cap with life and a resistance.",
+   "additional_text": "<yellow>{<b>{Felt Cap}}\n<grey>{+25 to maximum Life}\n<grey>{+8% to Cold Resistance}\n\nEvasion cap with life and cold resistance, for Count Geonor.",
    "level_interval": [
     1,
     15
@@ -1092,7 +1223,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<blue>{<b>{Gauze Wraps}}\n<grey>{+21 to maximum Life}\n<grey>{+8 to Intelligence}\n\nGauze Wraps or any gloves with life. Wraps are Evasion and Energy Shield gloves, the kind that can roll Intelligence.",
+   "additional_text": "<yellow>{<b>{Gauze Wraps}}\n<grey>{Adds 4 to 7 Fire Damage to Attacks}\n<grey>{+24 to maximum Life}\n\nAdds Fire Damage to Attacks first, then life.",
    "level_interval": [
     1,
     15
@@ -1100,7 +1231,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<blue>{<b>{Laced Boots}}\n<grey>{10% increased Movement Speed}\n<grey>{+9% to Cold Resistance}\n\n10% movement speed first, then a resistance.",
+   "additional_text": "<yellow>{<b>{Laced Boots}}\n<grey>{10% increased Movement Speed}\n<grey>{+24 to maximum Life}\n\n10% movement speed, then life.",
    "level_interval": [
     1,
     15
@@ -1108,7 +1239,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{+22 to maximum Life}\n\nIron Ring: its implicit adds Physical Damage to Attacks, and trap explosions are attacks. Life on top.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{Adds 4 to 7 Fire Damage to Attacks}\n\nRuby Ring with Adds Fire Damage to Attacks. Take any ring that has it.",
    "level_interval": [
     1,
     15
@@ -1116,7 +1247,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{+8% to Fire Resistance}\n\nA second Iron Ring, with a resistance.",
+   "additional_text": "<yellow>{<b>{Iron Ring}}\n<grey>{Adds 4 to 7 Fire Damage to Attacks}\n<grey>{+8% to Lightning Resistance}\n\nIron Ring: its implicit adds Physical Damage to Attacks, which also counts.",
    "level_interval": [
     1,
     15
@@ -1124,7 +1255,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<blue>{<b>{Lapis Amulet}}\n<grey>{+12 to Intelligence}\n<grey>{+24 to maximum Life}\n\nLapis Amulet: the Trap needs Intelligence as much as Dexterity.",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{30% increased Mana Regeneration Rate}\n<grey>{+1 to Level of all Trap Skills}\n<grey>{+24 to maximum Life}\n\n+1 to Level of all Trap Skills can roll from item level 5. Check vendors. Otherwise an Azure Amulet with life.",
    "level_interval": [
     1,
     15
@@ -1132,7 +1263,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{35% increased Life Recovery from Flasks}\n<grey>{+23 to maximum Life}\n\nAny belt with life.",
+   "additional_text": "<yellow>{<b>{Linen Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{35% increased Mana Recovery from Flasks}\n<grey>{+25 to maximum Life}\n\nAny belt with life. The Linen Belt helps the mana flask.",
    "level_interval": [
     1,
     15
@@ -1140,7 +1271,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Bladed Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{72% increased Physical Damage}\n<grey>{Adds 9 to 17 Physical Damage}\n<grey>{+12 to Intelligence}\n\nBladed Trap (level 26). Physical Damage first. Keep any Trap that shows + to Level of all Trap Skills: +2 rolls from item level 18.",
+   "additional_text": "<yellow>{<b>{Bladed Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{75% increased Physical Damage}\n<grey>{Adds 13 to 21 Fire Damage}\n<grey>{+2 to Level of all Trap Skills}\n\nBladed Trap (level 26). +2 to Level of all Trap Skills rolls from item level 18 and is worth most, then added Fire Damage. Two Iron Runes.",
    "level_interval": [
     16,
     31
@@ -1148,7 +1279,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Studded Vest}}\n<grey>{+48 to maximum Life}\n<grey>{+18% to Fire Resistance}\n<grey>{+17% to Cold Resistance}\n\nRare evasion body armour with life and two resistances.",
+   "additional_text": "<yellow>{<b>{Studded Vest}}\n<grey>{+50 to maximum Life}\n<grey>{35% increased Evasion Rating}\n<grey>{+18% to Fire Resistance}\n\nStudded Vest (level 26): life, evasion, fire resistance.",
    "level_interval": [
     16,
     31
@@ -1156,7 +1287,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Swathed Cap}}\n<grey>{+45 to maximum Life}\n<grey>{+18% to Lightning Resistance}\n<grey>{+13% to Fire Resistance}\n\nRare evasion helmet with life and two resistances.",
+   "additional_text": "<yellow>{<b>{Swathed Cap}}\n<grey>{+50 to maximum Life}\n<grey>{+18% to Cold Resistance}\n\nLife and cold resistance.",
    "level_interval": [
     16,
     31
@@ -1164,7 +1295,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Sectioned Bracers}}\n<grey>{+42 to maximum Life}\n<grey>{+19% to Cold Resistance}\n<grey>{+16% to Fire Resistance}\n\nAny rare gloves with life and two resistances.",
+   "additional_text": "<yellow>{<b>{Linen Wraps}}\n<grey>{Adds 7 to 11 Fire Damage to Attacks}\n<grey>{+50 to maximum Life}\n<grey>{+17% to Cold Resistance}\n\nAdds Fire Damage to Attacks, life, cold resistance.",
    "level_interval": [
     16,
     31
@@ -1172,7 +1303,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Studded Boots}}\n<grey>{15% increased Movement Speed}\n<grey>{+18% to Lightning Resistance}\n<grey>{+40 to maximum Life}\n\n15% movement speed rolls from item level 16. Then lightning resistance and life.",
+   "additional_text": "<yellow>{<b>{Studded Boots}}\n<grey>{15% increased Movement Speed}\n<grey>{+50 to maximum Life}\n<grey>{+18% to Lightning Resistance}\n\n15% movement speed, life, lightning resistance.",
    "level_interval": [
     16,
     31
@@ -1180,7 +1311,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+24% to Fire Resistance}\n<grey>{+44 to maximum Life}\n<grey>{+15% to Cold Resistance}\n<grey>{+10% to Lightning Resistance}\n\nRuby Ring for 20-30% fire resistance from the implicit. Add life and the resistances you lack.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{Adds 7 to 11 Fire Damage to Attacks}\n<grey>{+45 to maximum Life}\n\nTopaz Ring with added Fire Damage and life.",
    "level_interval": [
     16,
     31
@@ -1188,7 +1319,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+24% to Cold Resistance}\n<grey>{+42 to maximum Life}\n<grey>{+14% to Fire Resistance}\n\nSapphire Ring for the cold resistance implicit. Life and fire resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{Adds 7 to 11 Fire Damage to Attacks}\n<grey>{24% increased Mana Regeneration Rate}\n<grey>{+15 to Intelligence}\n\nRuby Ring with added Fire Damage, mana regeneration and Intelligence for the traps.",
    "level_interval": [
     16,
     31
@@ -1196,7 +1327,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+12 to Intelligence}\n<grey>{+1 to Level of all Trap Skills}\n<grey>{+45 to maximum Life}\n<grey>{+14% to Lightning Resistance}\n\n+1 to Level of all Trap Skills rolls on amulets from item level 5. Check every vendor amulet.",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{30% increased Mana Regeneration Rate}\n<grey>{+1 to Level of all Trap Skills}\n<grey>{+50 to maximum Life}\n<grey>{+7% to all Elemental Resistances}\n\n+1 to Level of all Trap Skills, life, resistances.",
    "level_interval": [
     16,
     31
@@ -1204,7 +1335,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{35% increased Life Recovery from Flasks}\n<grey>{+46 to maximum Life}\n<grey>{+15% to Lightning Resistance}\n\nLife and a resistance.",
+   "additional_text": "<yellow>{<b>{Linen Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{35% increased Mana Recovery from Flasks}\n<grey>{+50 to maximum Life}\n<grey>{+18% to Cold Resistance}\n\nLife and cold resistance.",
    "level_interval": [
     16,
     31
@@ -1212,7 +1343,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Spike Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Impaling Hits with this Weapon Impale +1 time}\n<grey>{95% increased Physical Damage}\n<grey>{Adds 13 to 23 Physical Damage}\n<grey>{+2 to Level of all Trap Skills}\n\nSpike Trap (level 33): Impaling Hits with this Weapon Impale +1 time. Aim for +2 to Level of all Trap Skills with both Physical Damage prefixes. An Essence of Abrasion guarantees the added damage.",
+   "additional_text": "<yellow>{<b>{Spike Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Impaling Hits with this Weapon Impale +1 time}\n<grey>{97% increased Physical Damage}\n<grey>{Adds 21 to 33 Fire Damage}\n<grey>{+3 to Level of all Trap Skills}\n\nSpike Trap (level 33). +3 to Level of all Trap Skills rolls from item level 36. Two Greater Iron Runes (level 30).",
    "level_interval": [
     32,
     45
@@ -1220,7 +1351,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Serpentscale Coat}}\n<grey>{+85 to maximum Life}\n<grey>{+22% to Fire Resistance}\n<grey>{+22% to Cold Resistance}\n\nLife and two resistances. Change the base only when the new piece also has more life.",
+   "additional_text": "<yellow>{<b>{Scout's Vest}}\n<grey>{+85 to maximum Life}\n<grey>{48% increased Evasion Rating}\n<grey>{+22% to Fire Resistance}\n\nScout's Vest (level 33): life, increased Evasion Rating, fire resistance.",
    "level_interval": [
     32,
     45
@@ -1228,7 +1359,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Viper Cap}}\n<grey>{+82 to maximum Life}\n<grey>{+22% to Lightning Resistance}\n<grey>{+22% to Fire Resistance}\n\nLife and two resistances.",
+   "additional_text": "<yellow>{<b>{Viper Cap}}\n<grey>{+85 to maximum Life}\n<grey>{48% increased Evasion Rating}\n<grey>{+22% to Cold Resistance}\n\nLife, evasion, cold resistance. Body Runes in all armour sockets from here.",
    "level_interval": [
     32,
     45
@@ -1236,7 +1367,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Spiral Wraps}}\n<grey>{+70 to maximum Life}\n<grey>{+22% to Cold Resistance}\n<grey>{+18 to Intelligence}\n\nSpiral Wraps (level 33). Wraps can roll Intelligence, pure evasion gloves cannot. Life, cold resistance, Intelligence.",
+   "additional_text": "<yellow>{<b>{Spiral Wraps}}\n<grey>{Adds 10 to 15 Fire Damage to Attacks}\n<grey>{+85 to maximum Life}\n<grey>{+22% to Cold Resistance}\n\nAdds Fire Damage to Attacks, life, cold resistance.",
    "level_interval": [
     32,
     45
@@ -1244,7 +1375,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Lizardscale Boots}}\n<grey>{20% increased Movement Speed}\n<grey>{+22% to Lightning Resistance}\n<grey>{+65 to maximum Life}\n\n20% movement speed rolls from item level 33. Then a resistance and life.",
+   "additional_text": "<yellow>{<b>{Lizardscale Boots}}\n<grey>{20% increased Movement Speed}\n<grey>{+85 to maximum Life}\n<grey>{+22% to Lightning Resistance}\n\n20% movement speed, life, lightning resistance.",
    "level_interval": [
     32,
     45
@@ -1252,7 +1383,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+68 to maximum Life}\n<grey>{+18% to Lightning Resistance}\n<grey>{+16 to Intelligence}\n\nRuby Ring with life, lightning resistance and Intelligence.",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{Adds 10 to 15 Fire Damage to Attacks}\n<grey>{+85 to maximum Life}\n<grey>{+22% to Lightning Resistance}\n\nPrismatic Ring (level 35) with added Fire Damage, life and lightning resistance.",
    "level_interval": [
     32,
     45
@@ -1260,7 +1391,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{+66 to maximum Life}\n<grey>{+7% to all Elemental Resistances}\n\nSapphire Ring with life and + to all Elemental Resistances.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{Adds 10 to 15 Fire Damage to Attacks}\n<grey>{+22% to Fire Resistance}\n<grey>{34% increased Mana Regeneration Rate}\n\nRuby Ring with added Fire Damage, fire resistance and mana regeneration.",
    "level_interval": [
     32,
     45
@@ -1268,7 +1399,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+12 to Intelligence}\n<grey>{+1 to Level of all Trap Skills}\n<grey>{+70 to maximum Life}\n<grey>{+18% to Lightning Resistance}\n\nLapis Amulet with +1 to Level of all Trap Skills, life and a resistance.",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+14 to Intelligence}\n<grey>{+2 to Level of all Trap Skills}\n<grey>{+85 to maximum Life}\n<grey>{+11% to all Elemental Resistances}\n\nLapis Amulet: Intelligence for the Trap. +2 to Level of all Trap Skills rolls from item level 41.",
    "level_interval": [
     32,
     45
@@ -1276,7 +1407,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Rawhide Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{35% increased Life Recovery from Flasks}\n<grey>{+85 to maximum Life}\n<grey>{+22% to Cold Resistance}\n<grey>{+20% to Fire Resistance}\n\nLife and two resistances. A rare Rawhide Belt can have two charm slots.",
+   "additional_text": "<yellow>{<b>{Mail Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{12% reduced Flask Charges used}\n<grey>{+85 to maximum Life}\n<grey>{+22% to Cold Resistance}\n<grey>{+22% to Lightning Resistance}\n\nLife with cold and lightning resistance.",
    "level_interval": [
     32,
     45
@@ -1284,7 +1415,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Lead Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{118% increased Physical Damage}\n<grey>{Adds 16 to 28 Physical Damage}\n<grey>{+3 to Level of all Trap Skills}\n\nLead Trap (level 48, 48 Dexterity and 48 Intelligence). Its implicit is the engine: Traps have 100% Surpassing Chance to Rearm, on a 4 second rearm time. Use the first one you find, whatever its rarity, then craft a better one. +3 to Level of all Trap Skills rolls from item level 36.",
+   "additional_text": "<yellow>{<b>{Lead Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{97% increased Physical Damage}\n<grey>{Adds 30 to 46 Fire Damage}\n<grey>{+3 to Level of all Trap Skills}\n\nLead Trap (level 48). Its traps rearm after 4 seconds, and the base damage is the highest so far. Swap to it at once, even with weaker modifiers.",
    "level_interval": [
     46,
     53
@@ -1292,7 +1423,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Patchwork Vest}}\n<grey>{+108 to maximum Life}\n<grey>{+27% to Fire Resistance}\n<grey>{+27% to Cold Resistance}\n\nLife and two resistances of 26% or more (item level 50).",
+   "additional_text": "<yellow>{<b>{Smuggler Coat}}\n<grey>{+108 to maximum Life}\n<grey>{60% increased Evasion Rating}\n<grey>{+27% to Fire Resistance}\n\nSmuggler Coat (level 51): life, increased Evasion Rating, fire resistance. Greater Body Runes from here on.",
    "level_interval": [
     46,
     53
@@ -1300,7 +1431,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Rotted Hood}}\n<grey>{+105 to maximum Life}\n<grey>{+27% to Lightning Resistance}\n<grey>{+27% to Fire Resistance}\n\nLife and two resistances of 26% or more.",
+   "additional_text": "<yellow>{<b>{Leatherbound Hood}}\n<grey>{+105 to maximum Life}\n<grey>{60% increased Evasion Rating}\n<grey>{+27% to Cold Resistance}\n\nLife, evasion, cold resistance.",
    "level_interval": [
     46,
     53
@@ -1308,7 +1439,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Buckled Wraps}}\n<grey>{+102 to maximum Life}\n<grey>{+27% to Cold Resistance}\n<grey>{+22 to Intelligence}\n\nBuckled Wraps (level 45): life, cold resistance and Intelligence for the Lead Trap.",
+   "additional_text": "<yellow>{<b>{Cambric Wraps}}\n<grey>{Adds 12 to 19 Fire Damage to Attacks}\n<grey>{+105 to maximum Life}\n<grey>{+27% to Cold Resistance}\n\nAdds Fire Damage to Attacks, life, cold resistance.",
    "level_interval": [
     46,
     53
@@ -1316,7 +1447,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Flared Boots}}\n<grey>{25% increased Movement Speed}\n<grey>{+29% to Lightning Resistance}\n<grey>{+84 to maximum Life}\n\n25% movement speed rolls from item level 46. Then a resistance and life.",
+   "additional_text": "<yellow>{<b>{Sleek Boots}}\n<grey>{25% increased Movement Speed}\n<grey>{+105 to maximum Life}\n<grey>{+27% to Lightning Resistance}\n\n25% movement speed (item level 46), life, lightning resistance.",
    "level_interval": [
     46,
     53
@@ -1324,7 +1455,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+26% to Fire Resistance}\n<grey>{+85 to maximum Life}\n<grey>{+24% to Lightning Resistance}\n<grey>{+20 to Intelligence}\n\nRuby Ring with life, lightning resistance and Intelligence.",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{Adds 12 to 19 Fire Damage to Attacks}\n<grey>{+105 to maximum Life}\n<grey>{+27% to Lightning Resistance}\n\nPrismatic Ring: added Fire Damage, life, lightning resistance.",
    "level_interval": [
     46,
     53
@@ -1332,7 +1463,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+26% to Cold Resistance}\n<grey>{+84 to maximum Life}\n<grey>{+10% to all Elemental Resistances}\n<grey>{Adds 4 to 9 Physical Damage to Attacks}\n\nSapphire Ring with life, + to all Elemental Resistances and, if you can, Adds Physical Damage to Attacks.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{Adds 12 to 19 Fire Damage to Attacks}\n<grey>{+27% to Fire Resistance}\n<grey>{44% increased Mana Regeneration Rate}\n\nRuby Ring: added Fire Damage, fire resistance, mana regeneration.",
    "level_interval": [
     46,
     53
@@ -1340,7 +1471,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+13 to Intelligence}\n<grey>{+2 to Level of all Trap Skills}\n<grey>{+88 to maximum Life}\n<grey>{+10% to all Elemental Resistances}\n\n+2 to Level of all Trap Skills rolls from item level 41. Keep +1 until you find it.",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{30% increased Mana Regeneration Rate}\n<grey>{+2 to Level of all Trap Skills}\n<grey>{+105 to maximum Life}\n<grey>{+10% to all Elemental Resistances}\n\n+2 to Level of all Trap Skills, life, resistances. The Azure Amulet's mana regeneration helps pay for the traps.",
    "level_interval": [
     46,
     53
@@ -1348,7 +1479,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Rawhide Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{35% increased Life Recovery from Flasks}\n<grey>{+104 to maximum Life}\n<grey>{+70 to maximum Mana}\n\nLife and mana. The mana pays for Izaro's Prototype.",
+   "additional_text": "<yellow>{<b>{Mail Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{12% reduced Flask Charges used}\n<grey>{+105 to maximum Life}\n<grey>{+27% to Cold Resistance}\n<grey>{+27% to Lightning Resistance}\n\nLife with cold and lightning resistance.",
    "level_interval": [
     46,
     53
@@ -1356,7 +1487,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Lead Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{118% increased Physical Damage}\n<grey>{Adds 16 to 28 Physical Damage}\n<grey>{+3 to Level of all Trap Skills}\n\nThe same Lead Trap. Pick up every Lead Trap to craft on: you want +3 to Level of all Trap Skills with both Physical Damage prefixes.",
+   "additional_text": "<yellow>{<b>{Lead Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{120% increased Physical Damage}\n<grey>{Adds 57 to 87 Fire Damage}\n<grey>{+4 to Level of all Trap Skills}\n\nA Lead Trap of item level 60: +4 to Level of all Trap Skills (from 55) and the next Fire Damage tier.",
    "level_interval": [
     54,
     60
@@ -1364,7 +1495,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Patchwork Vest}}\n<grey>{+108 to maximum Life}\n<grey>{+27% to Fire Resistance}\n<grey>{+27% to Cold Resistance}\n\nLife and two resistances. Same piece as Act 4 is fine.",
+   "additional_text": "<yellow>{<b>{Runner Vest}}\n<grey>{+128 to maximum Life}\n<grey>{73% increased Evasion Rating}\n<grey>{+28% to Fire Resistance}\n\nRunner Vest (level 59): life, increased Evasion Rating, fire resistance. Leave it unforged.",
    "level_interval": [
     54,
     60
@@ -1372,7 +1503,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Rotted Hood}}\n<grey>{+105 to maximum Life}\n<grey>{+27% to Lightning Resistance}\n<grey>{+27% to Fire Resistance}\n\nLife and two resistances. Same piece as Act 4 is fine.",
+   "additional_text": "<yellow>{<b>{Runeforged Velvet Cap}}\n<grey>{+128 to maximum Life}\n<grey>{73% increased Evasion Rating}\n<grey>{+28% to Cold Resistance}\n\nVelvet Cap, Runeforged if you can: it costs no evasion on this base.",
    "level_interval": [
     54,
     60
@@ -1380,7 +1511,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Buckled Wraps}}\n<grey>{+102 to maximum Life}\n<grey>{+27% to Cold Resistance}\n<grey>{+22 to Intelligence}\n\nLife, cold resistance, Intelligence. Same piece as Act 4 is fine.",
+   "additional_text": "<yellow>{<b>{Runeforged Furtive Wraps}}\n<grey>{Adds 13 to 23 Fire Damage to Attacks}\n<grey>{+125 to maximum Life}\n<grey>{+28% to Cold Resistance}\n\nFurtive Wraps, Runeforged if you can: added Fire Damage, life, cold resistance.",
    "level_interval": [
     54,
     60
@@ -1388,7 +1519,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Flared Boots}}\n<grey>{25% increased Movement Speed}\n<grey>{+29% to Lightning Resistance}\n<grey>{+84 to maximum Life}\n\n25% movement speed, a resistance and life. Same piece as Act 4 is fine.",
+   "additional_text": "<yellow>{<b>{Runeforged Leatherplate Boots}}\n<grey>{25% increased Movement Speed}\n<grey>{+125 to maximum Life}\n<grey>{+28% to Lightning Resistance}\n\nLeatherplate Boots, Runeforged if you can: 25% movement speed, life, lightning resistance.",
    "level_interval": [
     54,
     60
@@ -1396,7 +1527,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+26% to Fire Resistance}\n<grey>{+85 to maximum Life}\n<grey>{+24% to Lightning Resistance}\n<grey>{+20 to Intelligence}\n\nRuby Ring with life, lightning resistance and Intelligence. Same piece as Act 4 is fine.",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{Adds 13 to 23 Fire Damage to Attacks}\n<grey>{+125 to maximum Life}\n<grey>{+28% to Lightning Resistance}\n\nPrismatic Ring: added Fire Damage, life, lightning resistance.",
    "level_interval": [
     54,
     60
@@ -1404,7 +1535,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+26% to Cold Resistance}\n<grey>{+84 to maximum Life}\n<grey>{+10% to all Elemental Resistances}\n<grey>{Adds 4 to 9 Physical Damage to Attacks}\n\nSapphire Ring with life and + to all Elemental Resistances. Same piece as Act 4 is fine.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{Adds 13 to 23 Fire Damage to Attacks}\n<grey>{+28% to Fire Resistance}\n<grey>{54% increased Mana Regeneration Rate}\n\nTopaz Ring: added Fire Damage, fire resistance, mana regeneration.",
    "level_interval": [
     54,
     60
@@ -1412,7 +1543,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+13 to Intelligence}\n<grey>{+2 to Level of all Trap Skills}\n<grey>{+88 to maximum Life}\n<grey>{+10% to all Elemental Resistances}\n\n+2 to Level of all Trap Skills, life, + to all Elemental Resistances. Same piece as Act 4 is fine.",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+14 to Intelligence}\n<grey>{+2 to Level of all Trap Skills}\n<grey>{+125 to maximum Life}\n<grey>{+13% to all Elemental Resistances}\n\nLapis Amulet: +2 to Level of all Trap Skills, life, resistances.",
    "level_interval": [
     54,
     60
@@ -1420,7 +1551,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Rawhide Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{35% increased Life Recovery from Flasks}\n<grey>{+104 to maximum Life}\n<grey>{+70 to maximum Mana}\n\nLife and mana. Same piece as Act 4 is fine.",
+   "additional_text": "<yellow>{<b>{Utility Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{20% of Flask Recovery applied Instantly}\n<grey>{+125 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+28% to Fire Resistance}\n\nUtility Belt (level 55): 20% of Flask Recovery applied Instantly. Life, cold and fire resistance.",
    "level_interval": [
     54,
     60
@@ -1428,7 +1559,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Lead Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{142% increased Physical Damage}\n<grey>{Adds 25 to 43 Physical Damage}\n<grey>{+3 to Level of all Trap Skills}\n\nA Lead Trap of item level 60 or more for the next Physical Damage tiers. A Greater Essence of Abrasion guarantees Adds 21-32 to 36-54 Physical Damage.",
+   "additional_text": "<yellow>{<b>{Lead Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{120% increased Physical Damage}\n<grey>{Adds 78 to 119 Fire Damage}\n<grey>{+4 to Level of all Trap Skills}\n\nA Lead Trap of item level 65: added Fire Damage around 78 to 119. This is the biggest upgrade of the stage.",
    "level_interval": [
     61,
     65
@@ -1436,7 +1567,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Smuggler Coat}}\n<grey>{+146 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{+33% to Cold Resistance}\n\nLife and two resistances above 30% (item level 60). A Greater Essence of Insulation or Thawing guarantees one.",
+   "additional_text": "<yellow>{<b>{Exquisite Vest}}\n<grey>{+150 to maximum Life}\n<grey>{85% increased Evasion Rating}\n<grey>{+33% to Fire Resistance}\n\nExquisite Vest (level 61): life, increased Evasion Rating, fire resistance above 30%.",
    "level_interval": [
     61,
     65
@@ -1444,7 +1575,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Covert Hood}}\n<grey>{+128 to maximum Life}\n<grey>{+33% to Lightning Resistance}\n<grey>{+33% to Fire Resistance}\n\nLife and two resistances above 30%.",
+   "additional_text": "<yellow>{<b>{Runeforged Plumed Cap}}\n<grey>{+150 to maximum Life}\n<grey>{85% increased Evasion Rating}\n<grey>{+33% to Cold Resistance}\n\nPlumed Cap (level 61): life, evasion, cold resistance above 30%.",
    "level_interval": [
     61,
     65
@@ -1452,7 +1583,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Utility Wraps}}\n<grey>{+126 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+26 to Intelligence}\n\nUtility Wraps (level 61): life, cold resistance above 30%, Intelligence.",
+   "additional_text": "<yellow>{<b>{Runeforged Utility Wraps}}\n<grey>{Adds 16 to 29 Fire Damage to Attacks}\n<grey>{+130 to maximum Life}\n<grey>{+33% to Cold Resistance}\n\nUtility Wraps (level 61): added Fire Damage, life, cold resistance.",
    "level_interval": [
     61,
     65
@@ -1460,7 +1591,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Serpentscale Boots}}\n<grey>{25% increased Movement Speed}\n<grey>{+33% to Lightning Resistance}\n<grey>{+124 to maximum Life}\n\n25% movement speed, lightning resistance above 30%, life.",
+   "additional_text": "<yellow>{<b>{Runeforged Embroidered Boots}}\n<grey>{25% increased Movement Speed}\n<grey>{+140 to maximum Life}\n<grey>{+33% to Lightning Resistance}\n\nEmbroidered Boots (level 61): 25% movement speed, life, lightning resistance.",
    "level_interval": [
     61,
     65
@@ -1468,7 +1599,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+105 to maximum Life}\n<grey>{+31% to Lightning Resistance}\n<grey>{+24 to Intelligence}\n\nRuby Ring with life, lightning resistance above 30% and Intelligence.",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{Adds 16 to 29 Fire Damage to Attacks}\n<grey>{+125 to maximum Life}\n<grey>{+33% to Lightning Resistance}\n\nPrismatic Ring: added Fire Damage, life, lightning resistance.",
    "level_interval": [
     61,
     65
@@ -1476,7 +1607,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+27% to Cold Resistance}\n<grey>{+102 to maximum Life}\n<grey>{+13% to all Elemental Resistances}\n<grey>{Adds 7 to 13 Physical Damage to Attacks}\n\nSapphire Ring with life, + to all Elemental Resistances and Adds Physical Damage to Attacks.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{Adds 16 to 29 Fire Damage to Attacks}\n<grey>{+33% to Fire Resistance}\n<grey>{54% increased Mana Regeneration Rate}\n\nTopaz Ring: added Fire Damage, fire resistance, mana regeneration.",
    "level_interval": [
     61,
     65
@@ -1484,7 +1615,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+13 to Intelligence}\n<grey>{+2 to Level of all Trap Skills}\n<grey>{+124 to maximum Life}\n<grey>{+14% to all Elemental Resistances}\n\n+2 to Level of all Trap Skills, life, + to all Elemental Resistances.",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+14 to Intelligence}\n<grey>{+2 to Level of all Trap Skills}\n<grey>{+140 to maximum Life}\n<grey>{+13% to all Elemental Resistances}\n\n+2 to Level of all Trap Skills, life, + to all Elemental Resistances.",
    "level_interval": [
     61,
     65
@@ -1492,7 +1623,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Utility Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{20% of Flask Recovery applied Instantly}\n<grey>{+128 to maximum Life}\n<grey>{+95 to maximum Mana}\n\nUtility Belt (level 55): 20% of Flask Recovery applied Instantly. Life and mana.",
+   "additional_text": "<yellow>{<b>{Utility Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{20% of Flask Recovery applied Instantly}\n<grey>{+150 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+33% to Fire Resistance}\n\nUtility Belt: life, cold and fire resistance.",
    "level_interval": [
     61,
     65
@@ -1500,7 +1631,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Lead Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{146% increased Physical Damage}\n<grey>{Adds 31 to 53 Physical Damage}\n<grey>{+4 to Level of all Trap Skills}\n<grey>{+1 to Trap Limit}\n\nLead Trap with +4 to Level of all Trap Skills (item level 55) and +1 to Trap Limit (item level 50). Forgemark the modifiers you do not want before the first reforge.",
+   "additional_text": "<yellow>{<b>{Heavy Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{120% increased Physical Damage}\n<grey>{Adds 105 to 160 Fire Damage}\n<grey>{+4 to Level of all Trap Skills}\n<grey>{27% increased Cooldown Recovery Rate for throwing Traps}\n\nHeavy Trap (level 77, 89 Dexterity and 89 Intelligence): increased Physical Damage, added Fire Damage, +4 trap levels, Cooldown Recovery Rate. Keep a good Lead Trap until you find one.",
    "level_interval": [
     66,
     78
@@ -1508,7 +1639,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Lizardscale Coat}}\n<grey>{+168 to maximum Life}\n<grey>{+34% to Fire Resistance}\n<grey>{+34% to Cold Resistance}\n<grey>{72% increased Evasion Rating}\n\nLife and two resistances, plus increased Evasion Rating as a second prefix.",
+   "additional_text": "<yellow>{<b>{Belted Coat}}\n<grey>{+190 to maximum Life}\n<grey>{95% increased Evasion Rating}\n<grey>{+225 to Evasion Rating}\n<grey>{+37% to Fire Resistance}\n\nBelted Coat (level 67, 116 Dexterity): life, both Evasion Rating modifiers, fire resistance. A Slipstrike Vest has more evasion but needs 121 Dexterity.",
    "level_interval": [
     66,
     78
@@ -1516,7 +1647,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Woven Cap}}\n<grey>{+146 to maximum Life}\n<grey>{+34% to Lightning Resistance}\n<grey>{+34% to Fire Resistance}\n<grey>{60% increased Evasion Rating}\n\nLife and two resistances, plus increased Evasion Rating as a second prefix.",
+   "additional_text": "<yellow>{<b>{Runeforged Trapper Hood}}\n<grey>{+150 to maximum Life}\n<grey>{85% increased Evasion Rating}\n<grey>{+37% to Lightning Resistance}\n<grey>{+17% to Chaos Resistance}\n\nTrapper Hood (level 75), Runeforged if you can: life, evasion, lightning and chaos resistance.",
    "level_interval": [
     66,
     78
@@ -1524,7 +1655,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Elegant Wraps}}\n<grey>{+142 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{+26 to Intelligence}\n<grey>{Adds 7 to 14 Physical Damage to Attacks}\n\nElegant Wraps (level 70): life, cold resistance and Intelligence, plus Adds Physical Damage to Attacks. Gloves and rings both roll it.",
+   "additional_text": "<yellow>{<b>{Runeforged Vaal Wraps}}\n<grey>{+130 to maximum Life}\n<grey>{Adds 22 to 34 Fire Damage to Attacks}\n<grey>{+37% to Cold Resistance}\n<grey>{+37% to Lightning Resistance}\n\nVaal Wraps (level 75): life, added Fire Damage, cold and lightning resistance.",
    "level_interval": [
     66,
     78
@@ -1532,7 +1663,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Cinched Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+34% to Lightning Resistance}\n<grey>{+126 to maximum Life}\n<grey>{+13% to Chaos Resistance}\n\n30% movement speed rolls from item level 65. Chaos resistance as the fourth modifier.",
+   "additional_text": "<yellow>{<b>{Runeforged Dragonscale Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+130 to maximum Life}\n<grey>{+37% to Lightning Resistance}\n<grey>{+17% to Chaos Resistance}\n\nDragonscale Boots (level 75): 30% movement speed, life, lightning and chaos resistance.",
    "level_interval": [
     66,
     78
@@ -1540,7 +1671,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{+110 to maximum Life}\n<grey>{+33% to Lightning Resistance}\n<grey>{+26 to Intelligence}\n<grey>{Adds 8 to 15 Physical Damage to Attacks}\n\nRuby Ring with life, lightning resistance and Intelligence, plus Adds Physical Damage to Attacks as a second prefix.",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{Adds 22 to 34 Fire Damage to Attacks}\n<grey>{+125 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+37% to Cold Resistance}\n\nPrismatic Ring: added Fire Damage, life, fire and cold resistance.",
    "level_interval": [
     66,
     78
@@ -1548,7 +1679,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+28% to Cold Resistance}\n<grey>{+108 to maximum Life}\n<grey>{+13% to all Elemental Resistances}\n<grey>{Adds 8 to 14 Physical Damage to Attacks}\n\nSapphire Ring with life, + to all Elemental Resistances and Adds Physical Damage to Attacks.",
+   "additional_text": "<yellow>{<b>{Amethyst Ring}}\n<grey>{+12% to Chaos Resistance}\n<grey>{Adds 22 to 34 Fire Damage to Attacks}\n<grey>{32% increased Fire Damage}\n<grey>{+37% to Fire Resistance}\n<grey>{+29 to Intelligence}\n\nAmethyst Ring: added and increased Fire Damage, fire resistance, Intelligence for the Heavy Trap.",
    "level_interval": [
     66,
     78
@@ -1556,7 +1687,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+14 to Intelligence}\n<grey>{+2 to Level of all Trap Skills}\n<grey>{+146 to maximum Life}\n<grey>{+13% to all Elemental Resistances}\n<grey>{+18 to all Attributes}\n\n+2 to Level of all Trap Skills, life and + to all Elemental Resistances. + to all Attributes as the fourth modifier covers Strength, Dexterity and Intelligence at once.",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+14 to Intelligence}\n<grey>{+2 to Level of all Trap Skills}\n<grey>{+145 to maximum Life}\n<grey>{41% increased Evasion Rating}\n<grey>{54% increased Mana Regeneration Rate}\n\n+2 to Level of all Trap Skills, life, increased Evasion Rating, mana regeneration.",
    "level_interval": [
     66,
     78
@@ -1564,15 +1695,59 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Utility Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{20% of Flask Recovery applied Instantly}\n<grey>{+164 to maximum Life}\n<grey>{+110 to maximum Mana}\n<grey>{+14% to Chaos Resistance}\n\nUtility Belt with life, mana and chaos resistance. Look for three charm slots.",
+   "additional_text": "<yellow>{<b>{Utility Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{20% of Flask Recovery applied Instantly}\n<grey>{+165 to maximum Life}\n<grey>{+17% to Chaos Resistance}\n<grey>{+37% to Cold Resistance}\n\nUtility Belt: life, cold and chaos resistance.",
    "level_interval": [
     66,
     78
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nThe best life flask you can use.",
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nYou need this on bosses: the traps cost more mana than you regain.",
+   "slot_x": 1,
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Thawing Charm}}\n\nAgainst freeze.",
+   "slot_x": 2,
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Stone Charm}}\n\nAgainst stun.",
+   "slot_x": 3,
+   "level_interval": [
+    66,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Staunching Charm}}\n\nAgainst bleeding.",
+   "slot_x": 4,
+   "level_interval": [
+    66,
+    100
    ]
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Heavy Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{160% increased Physical Damage}\n<grey>{Adds 39 to 68 Physical Damage}\n<grey>{+4 to Level of all Trap Skills}\n<grey>{+1 to Trap Limit}\n<grey>{27% increased Cooldown Recovery Rate for throwing Traps}\n\nHeavy Trap (level 77, 89 Dexterity and 89 Intelligence): the Lead Trap implicit on a stronger base. Trap levels and the two Physical Damage prefixes matter most; Trap Limit and Cooldown Recovery Rate for throwing Traps are the bonus.",
+   "additional_text": "<yellow>{<b>{Heavy Trap}}\n<grey>{Grants Skill: Shrapnel Trap}\n<grey>{Trap Rearm time is 4 seconds}\n<grey>{Traps have 100% Surpassing Chance to Rearm}\n<grey>{148% increased Physical Damage}\n<grey>{Adds 36 to 62 Physical Damage}\n<grey>{Adds 106 to 162 Fire Damage}\n<grey>{+4 to Level of all Trap Skills}\n<grey>{28% increased Cooldown Recovery Rate for throwing Traps}\n\nFive modifiers: this is the piece to spend currency on. Both Physical Damage prefixes, added Fire Damage, +4 trap levels, Cooldown Recovery Rate.",
    "level_interval": [
     79,
     100
@@ -1580,7 +1755,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Slipstrike Vest}}\n<grey>{+205 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+37% to Cold Resistance}\n<grey>{84% increased Evasion Rating}\n<grey>{+19% to Chaos Resistance}\n\nLife above 200 needs item level 75. Chaos resistance is the fifth modifier; take it when a suffix is free.",
+   "additional_text": "<yellow>{<b>{Slipstrike Vest}}\n<grey>{+205 to maximum Life}\n<grey>{105% increased Evasion Rating}\n<grey>{+245 to Evasion Rating}\n<grey>{+37% to Fire Resistance}\n<grey>{Gain Deflection Rating equal to 22% of Evasion Rating}\n\nSlipstrike Vest (level 70), the second five-modifier piece: life, both Evasion Rating modifiers, fire resistance, Deflection. Do not Runeforge it.",
    "level_interval": [
     79,
     100
@@ -1588,7 +1763,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Desert Cap}}\n<grey>{+166 to maximum Life}\n<grey>{+37% to Lightning Resistance}\n<grey>{+37% to Fire Resistance}\n<grey>{70% increased Evasion Rating}\n<grey>{+18% to Chaos Resistance}\n\nLife, two resistances, evasion. Chaos resistance is the modifier to give up first if you cannot find all five.",
+   "additional_text": "<yellow>{<b>{Runeforged Freebooter Cap}}\n<grey>{+150 to maximum Life}\n<grey>{85% increased Evasion Rating}\n<grey>{+37% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nFreebooter Cap (level 80): life, evasion, lightning and chaos resistance.",
    "level_interval": [
     79,
     100
@@ -1596,7 +1771,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Secured Wraps}}\n<grey>{+148 to maximum Life}\n<grey>{+37% to Cold Resistance}\n<grey>{+28 to Intelligence}\n<grey>{Adds 10 to 18 Physical Damage to Attacks}\n<grey>{+17% to Chaos Resistance}\n\nSecured Wraps (level 80): life, cold resistance, Intelligence, Adds Physical Damage to Attacks. Chaos resistance is the modifier to give up first.",
+   "additional_text": "<yellow>{<b>{Runeforged Secured Wraps}}\n<grey>{+130 to maximum Life}\n<grey>{Adds 22 to 34 Fire Damage to Attacks}\n<grey>{+37% to Cold Resistance}\n<grey>{+37% to Lightning Resistance}\n\nSecured Wraps (level 80): life, added Fire Damage, cold and lightning resistance.",
    "level_interval": [
     79,
     100
@@ -1604,7 +1779,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Cavalry Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+37% to Lightning Resistance}\n<grey>{+146 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n\n30% movement speed, life, lightning and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Runeforged Drakeskin Boots}}\n<grey>{30% increased Movement Speed}\n<grey>{+130 to maximum Life}\n<grey>{85% increased Evasion Rating}\n<grey>{+21% to Chaos Resistance}\n\nDrakeskin Boots (level 80): 30% movement speed, life, evasion, chaos resistance.",
    "level_interval": [
     79,
     100
@@ -1612,7 +1787,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{+126 to maximum Life}\n<grey>{+31% to Lightning Resistance}\n<grey>{+28 to Intelligence}\n<grey>{Adds 11 to 20 Physical Damage to Attacks}\n\nRuby Ring: life, lightning resistance, Intelligence, Adds Physical Damage to Attacks.",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{Adds 22 to 34 Fire Damage to Attacks}\n<grey>{+110 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+37% to Cold Resistance}\n\nPrismatic Ring: added Fire Damage, life, fire and cold resistance.",
    "level_interval": [
     79,
     100
@@ -1620,7 +1795,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+28% to Cold Resistance}\n<grey>{+124 to maximum Life}\n<grey>{+15% to all Elemental Resistances}\n<grey>{Adds 11 to 19 Physical Damage to Attacks}\n<grey>{+26 to Dexterity}\n\nSapphire Ring. The Dexterity here covers the body armour's 121 requirement; move it to any free suffix you like.",
+   "additional_text": "<yellow>{<b>{Amethyst Ring}}\n<grey>{+12% to Chaos Resistance}\n<grey>{Adds 22 to 34 Fire Damage to Attacks}\n<grey>{32% increased Fire Damage}\n<grey>{+37% to Fire Resistance}\n<grey>{54% increased Mana Regeneration Rate}\n<grey>{+29 to Intelligence}\n\nAmethyst Ring, the third five-modifier piece: added and increased Fire Damage, fire resistance, mana regeneration, Intelligence.",
    "level_interval": [
     79,
     100
@@ -1628,7 +1803,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+14 to Intelligence}\n<grey>{+3 to Level of all Trap Skills}\n<grey>{+148 to maximum Life}\n<grey>{+15% to all Elemental Resistances}\n<grey>{+20 to all Attributes}\n\n+3 to Level of all Trap Skills needs item level 75. Then life, + to all Elemental Resistances and + to all Attributes.",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+14 to Intelligence}\n<grey>{+3 to Level of all Trap Skills}\n<grey>{+145 to maximum Life}\n<grey>{41% increased Evasion Rating}\n<grey>{+30 to Dexterity}\n\n+3 to Level of all Trap Skills needs item level 75. Then life, increased Evasion Rating and Dexterity.",
    "level_interval": [
     79,
     100
@@ -1636,7 +1811,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Utility Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{20% of Flask Recovery applied Instantly}\n<grey>{+168 to maximum Life}\n<grey>{+120 to maximum Mana}\n<grey>{+17% to Chaos Resistance}\n\nUtility Belt with life, mana and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Utility Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{20% of Flask Recovery applied Instantly}\n<grey>{+165 to maximum Life}\n<grey>{+37% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n<grey>{+37% to Lightning Resistance}\n\nUtility Belt: life with cold, lightning and chaos resistance.",
    "level_interval": [
     79,
     100
