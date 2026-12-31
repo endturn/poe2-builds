@@ -35,7 +35,7 @@ Bold figures are under the target.
 
 ## The other 23 builds
 
-Verdicts on the four damage targets: **1 meets them, 11 miss, 11 are undecided.** All figures come from the compiled results, except the additions in the last column: those come from the build's own guide unless they say otherwise.
+Verdicts on the four damage targets: **1 meets them, 9 miss, 13 are undecided.** All figures come from the compiled results, except the additions in the last column: those come from the build's own guide unless they say otherwise.
 
 - **Misses:** at least one target is missed, and what the figures leave out does not change that.
 - **Undecided:** Path of Building cannot compute a skill, a rate or a group that is large enough to change the result. The figures shown cover only a part, so a shortfall is not a failure. Each needs worked, sourced estimates.
@@ -48,32 +48,32 @@ The tree columns are damage / defence passives, wanted at 4 to 1 in Acts 1-2 and
 |---|---|---|---|---|---|---|
 | spirit-walker | met | met | met (45,541) | met (191,495) | 12/7 (missed), 14/19 (missed) |  |
 
-### Misses (11)
+### Misses (9)
 
 | Build | Normal monster (0.25 s) | Blue monster (0.5 s) | Boss, level 65 (20,000) | Boss, level 90 (100,000) | Tree, Acts 1-2 / Acts 3-6 | Not in these figures |
 |---|---|---|---|---|---|---|
 | disciple-of-varashta | met | met | 13,606, 32% under | 91,832, 8% under | 9/13 (missed), 21/12 (missed) | Ruzhan's Exposure would add about 10% on a boss (guide) |
 | gemling-legionnaire | met | 0.53 s, 0.03 s over | 17,623, 12% under | 89,266, 11% under | 20/8 (missed), 6/21 (missed) | Assumes a volley pace nobody has timed; at the slowest pace about 28,000 at level 90 (guide) |
 | blood-mage | met | met | 16,098, 20% under | 88,106, 12% under | 18/5 (missed), 13/24 (missed) | With a skeleton exploding on every cast; about 56,000 over a long fight at level 90 (guide) |
-| stormweaver | met | 0.60 s, 0.10 s over | 19,399, 3% under | 87,958, 12% under | 17/8 (missed), 19/11 (missed) | One Firestorm with every bolt hitting. One Elemental Storm adds about 7,200 at 65 and 33,000 at 90 (guide), which would pass both boss targets; the blue target is still missed |
 | amazon | 0.36 s, 0.11 s over | 0.71 s, 0.21 s over | 15,233, 24% under | 80,255, 20% under | 16/0, 29/5 | Open weak points would bring the level 90 boss to about 100,000 (guide's estimate) |
 | titan | met | met | 7,956, 60% under | 66,938, 33% under | 18/1, 14/27 (missed) |  |
 | witchhunter | 0.47 s, 0.22 s over | 0.95 s, 0.45 s over | 10,386, 48% under | 59,438, 41% under | 19/7 (missed), 12/25 (missed) | Bolts only; beams and explosions are not counted, and explosions do nothing to a lone boss |
 | smith-of-kitava | met | 0.72 s, 0.22 s over | 7,196, 64% under | 51,651, 48% under | 19/4, 17/14 (missed) | Cyclone only; the Manifest Weapon adds about 12,900 at level 90 (guide) |
 | invoker | 1.23 s, 0.98 s over | 2.47 s, 1.97 s over | 3,154, 84% under | 19,300, 81% under | 12/4 (missed), 14/18 (missed) | Held Comet only. Triggered Comets add up to about 16,800 at level 90 (guide), still far short |
 | warbringer | 1.55 s, 1.30 s over | 3.88 s, 3.38 s over | 6,884, 66% under | 15,521, 84% under | 15/6 (missed), 6/28 (missed) | Shockwave only. With slashes and sprays the guide estimates 52,000 to 69,000 at level 90, still short |
-| ritualist | 1.30 s, 1.05 s over | 2.60 s, 2.10 s over | 2,268, 89% under | 13,044, 87% under | 15/0, 28/1 | Hits only: the checker does not read Path of Building's bleeding figure. With it (18,799 at 65, 141,338 at 90) both boss targets are met and a normal monster dies in about 0.12 s, but a blue one takes about 0.63 s, 0.13 s too long |
 
-### Undecided (11)
+### Undecided (13)
 
 | Build | Normal monster (0.25 s) | Blue monster (0.5 s) | Boss, level 65 (20,000) | Boss, level 90 (100,000) | Tree, Acts 1-2 / Acts 3-6 | Not in these figures |
 |---|---|---|---|---|---|---|
 | shaman | 2.25 s, 2.00 s over | 5.62 s, 5.12 s over | met (63,815) | met (210,381) | 12/6 (missed), 17/15 (missed) | Kill time is one Sniper of nineteen. Path of Building does not add up a group's hits on one monster |
 | pathfinder | 1.54 s, 1.29 s over | 3.08 s, 2.58 s over | met (31,440) | met (120,290) | 6/7 (missed), 11/20 (missed) | Kill time is one Brute of five, without the other skeletons |
 | tactician | 2.22 s, 1.97 s over | 4.44 s, 3.94 s over | met (23,091) | met (112,809) | 4/3 (missed), 16/16 (missed) | Kill time is one swarm of five, without the wolves and Brutes |
+| stormweaver | not proven | not proven: 0.4 s if three bolts hit and the Ignite finishes it | 19,399, 3% under | 87,958, 12% under | 17/8 (missed), 19/11 (missed) | One Firestorm with every bolt hitting; how many really hit is unknown (the guide guesses one in three on a lone boss). One Elemental Storm adds about 7,200 at 65 and 33,000 at 90 (guide), which would pass both boss targets |
+| ritualist | met, about 0.12 s with bleeding | 0.63 s on a monster that stands still, 0.13 s over; about 0.31 s if it moves | met (20,324) | met (151,727) | 15/0, 28/1 | Hits plus Path of Building's bleeding figure, with the key held on a boss that stands still. The checker does not read bleeding and prints 2,268 and 13,044, which are the size of one hit and not damage per second |
 | deadeye | 0.34 s, 0.09 s over | 0.68 s, 0.18 s over | 13,696, 32% under | 61,670, 38% under | 22/2, 18/9 | Bow Shot only, one arrow. The Mirage's Ice Shot is up about 95% of the time, but its attack rate is unknown. At your own rate with everything hitting it adds up to 10,450 at 65 and 54,700 at 90 (Path of Building, read for this table), which would pass both boss targets |
 | chronomancer | 0.60 s, 0.35 s over | 1.20 s, 0.70 s over | 7,834, 61% under | 56,937, 43% under | 15/10 (missed), 26/6 | One orb. Several overlap; if all strike the same boss the guide estimates 21,900 at 65 and 225,116 at 90 |
-| master-at-arms | met | met | 12,176, 39% under | 55,260, 45% under | 19/4, 17/14 (missed) | The Aftershock alone, which lands after a delay, so the one-hit kill is not proven either. With the blades the guide's sum is 37,900 at 65 and 177,000 at 90 if all 16 are charged |
+| master-at-arms | not proven: impact about 10,000, Aftershock 2.4 s later | not proven, same reason | 12,176, 39% under | 55,260, 45% under | 19/4, 17/14 (missed) | The Aftershock alone, which lands after a delay. With the blades the guide's sum is 37,900 at 65 and 177,000 at 90 if all 16 are charged |
 | martial-artist | 0.48 s, 0.23 s over | 1.45 s, 0.95 s over | 7,807, 61% under | 30,301, 70% under | 17/6 (missed), 22/5 | Falling Thunder used by hand. How often the images appear, and the bells, cannot be computed |
 | assassin | 2.99 s, 2.74 s over | 5.98 s, 5.48 s over | 2,945, 85% under | 11,219, 89% under | 9/6 (missed), 14/23 (missed) | Own strikes only. Path of Building cannot count Shades; with seven the guide estimates about 100,000 at 90 |
 | infernalist | 11.41 s, 11.16 s over | 23.49 s, 22.99 s over | 118, over 99% under | 1,789, 98% under | 10/12 (missed), 2/26 (missed) | One hound's bite. The burn, the Magus and the explosions cannot be computed; what can be is about 6,000 at 65 and 50,000 at 90 (guide) |
@@ -82,12 +82,12 @@ The tree columns are damage / defence passives, wanted at 4 to 1 in Acts 1-2 and
 
 ### Raw figures
 
-"kill s" is one skill or one minion alone, so groups of minions read too slow, and builds Path of Building cannot compute read far too low.
+"kill s" is one skill or one minion alone, so groups of minions read too slow, and builds Path of Building cannot compute read far too low. Ritualist's boss columns show the size of one hit, not damage per second.
 
 ```
 build | hit | /s | kill s | boss65 | boss90 | ehp | acts1-2 | acts3-6 | buttons | main
 shaman | 8716 | 0.89 | 2.25 | 63815 | 210381 | 20389 | [12, 6] | [17, 15] | 0/0 | Skeletal Sniper Minion
-spirit-walker | 135479 | 1.00 | 0.00 | 45541 | 191495 | 17847 | [12, 7] | [14, 19] | 0/0 | Companion: Mighty Silverfist
+spirit-walker | 135479 | 0.65 | 0.00 | 45541 | 191495 | 17847 | [12, 7] | [14, 19] | 0/0 | Companion: Mighty Silverfist
 pathfinder | 23989 | 0.65 | 1.54 | 31440 | 120290 | 24203 | [6, 7] | [11, 20] | 0/0 | Skeletal Brute Minion
 tactician | 5763 | 1.80 | 2.22 | 23091 | 112809 | 45891 | [4, 3] | [16, 16] | 0/0 | Ravenous Swarm
 disciple-of-varashta | 67623 | 1.44 | 0.00 | 13606 | 91832 | 31434 | [9, 13] | [21, 12] | 1/1 | Reap
