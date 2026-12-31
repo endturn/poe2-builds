@@ -72,7 +72,8 @@ def test_boss_stats_and_xml_unchanged():
 def test_hit_boundary():      # average 40000, speed 1 -> no kill problem; 39999, speed 1 -> one
 def test_kill_time():         # (10000, 8, 0, 24852) -> 0.25; (0, 0, 100000, 24852) -> 0.24852
 def test_rapid_fire_passes(): # average 10000, speed 8 -> none; speed 7 -> problem
-def test_dot_passes():        # dot 100000 -> none; dot 90000 -> problem
+def test_dot_needs_estimate():# dot 100000, no hits, no estimate -> problem naming "kill_time"
+def test_dot_with_estimate(): # dot 100000 plus kill_time estimate 0.2 with source -> none; estimate 0.3 -> problem
 def test_blue():              # one big hit then a second -> none; rapid fire over 0.5 s at 49704 -> problem
 def test_uses_minion_hit():   # average 0, minion_average 45000 -> no hit problem
 def test_estimate_needs_source():  # value 50000, source "" -> problem naming "source"
@@ -88,7 +89,7 @@ def test_classify():          # "Minions have 10% increased maximum Life" -> def
 ```
 
 - [ ] **Step 2:** Run them. Expected: import failure.
-- [ ] **Step 3:** Implement. When both hits and damage over time exist, `kill_time` takes the first moment their sum reaches the life. A single hit under 40,000 but over the life still needs a second hit, because low rolls leave survivors. Computed boss damage is the largest of `CombinedDPS`, `TotalDPS`, `TotalDot` and `FullDPS`. `estimates.boss_dps` may replace it when one skill or one minion is not the whole build; the table then prints both. Acts 1-2 rule: damage passives at least 4 times defence passives. Acts 3-6 rule: at least 2 times. Ascendancy passives, quest rewards and mixed passives are left out of both counts. A build may answer a balance problem with a top-level `balance_reason`, which prints the problem as `explained`; damage and button problems cannot be explained away.
+- [ ] **Step 3:** Implement. When both hits and damage over time exist, `kill_time` takes the first moment their sum reaches the life. A single hit under 40,000 but over the life still needs a second hit, because low rolls leave survivors. `opening.dot` is Path of Building's sustained figure with every stack applied, not what the first use applies. So a build that passes only because of `dot` needs an `estimates.kill_time` with a source; without one it fails. Computed boss damage is the largest of `CombinedDPS`, `TotalDPS`, `TotalDot` and `FullDPS`. `estimates.boss_dps` may replace it when one skill or one minion is not the whole build; the table then prints both. Acts 1-2 rule: damage passives at least 4 times defence passives. Acts 3-6 rule: at least 2 times. Ascendancy passives, quest rewards and mixed passives are left out of both counts. A build may answer a balance problem with a top-level `balance_reason`, which prints the problem as `explained`; damage and button problems cannot be explained away.
 - [ ] **Step 4:** Run the tests. Expected: PASS. Then run it on `lich` and `warbringer`: both must report `TARGETS: MISSED`. Commit.
 
 ### Task 3: Rewrite the rules and the page wording
@@ -97,7 +98,7 @@ def test_classify():          # "Minions have 10% increased maximum Life" -> def
 
 **Interfaces:** Consumes: Tasks 1 and 2.
 
-- [ ] **Step 1:** In `tools/AUTHORING.md`, replace the "Low-button" rule with the design's targets, kill-time measurement, tree priorities and button limits. Document `opening_config`, `estimates` and `balance_reason`. Add `tools/check_targets.py <slug>` printing `TARGETS: MET` to "What done means".
+- [ ] **Step 1:** In `tools/AUTHORING.md`, replace the "Low-button" rule with the design's targets, kill-time measurement, tree priorities and button limits. Document `opening_config`, `estimates` and `balance_reason`. State the limits of the measurement: every enabled curse, exposure or aura counts as already on the monster, so a hand-cast one must be disabled (`"enabled": false`) or left out of the kill claim; `speed` leaves out the number of totems, projectiles and minions; `dot` is at full stacks. Add `tools/check_targets.py <slug>` printing `TARGETS: MET` to "What done means".
 - [ ] **Step 2:** Write `design/author-brief.md` from the old brief (`../poe2-builds-batch1/out/_brief/common2.md`). Keep its review lessons and working rules. Drop "The design target", the 8,000 and 10,000 hit pool floors as goals, and the search for zero buttons. Add: choose the clearing skill first and prove its kill time before planning defence.
 - [ ] **Step 3: Failing test:** the level 90 stats note contains `Kills a normal Tier 15 monster in one hit (about 45,000 against 24,852 life)`, or `in about 0.2 seconds` for the fast route, adds `(estimate)` when it comes from `estimates`, and is absent for results compiled without `opening`.
 - [ ] **Step 4:** Implement in the stats note of `tools/build_site.py`. Change the index lede to say the builds favour few buttons, up to two in maps and four on bosses. Keep the site title.
