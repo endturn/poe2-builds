@@ -60,9 +60,10 @@ The ascendancy stays. The main skill, supports, tree and gear are yours to chang
 the build's name and tagline if they no longer fit.
 
 **A target must not be met by optimistic settings.** Conditions must be ones the player keeps
-up. An estimate is only for what Path of Building cannot compute, and it needs a source that
-a reviewer can recompute. If the target cannot be met honestly, report the best honest figure
-instead. That is a useful result; a loosened setting is not.
+up. An estimate is only for what Path of Building cannot compute, or for boss damage with a
+hand-cast curse, exposure or mark (see below). It needs a source that a reviewer can
+recompute. If the target cannot be met honestly, report the best honest figure instead. That
+is a useful result; a loosened setting is not.
 
 ## Buttons
 
@@ -159,6 +160,9 @@ Skills and damage:
   mode the build really uses.
 - **Low hit chance in the campaign.** For an attack build, check the compiled hit chance at
   every stage and fix it where the rules allow.
+- **A hand-cast curse in the kill figure.** In `maps-late`, every hand-cast curse, exposure and
+  mark is `"enabled": false`, or it inflates the opening hit. If it is part of the boss damage,
+  give a `boss_dps` estimate from a draft with it enabled, and say so in the stage's notes.
 - **Campaign Mana.** Check the main skill's cost against Mana and regeneration at each
   campaign stage.
 - **A layer in the tagline that adds little.** Put a number on every automatic layer (its

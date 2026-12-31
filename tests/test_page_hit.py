@@ -49,6 +49,12 @@ def test_time_at_the_limit_is_not_rounded_away():
     assert f"{KILLS} in about 0.25 seconds" in note(average=13000, speed=4)
 
 
+def test_tiny_time_reads_as_a_sentence():
+    # Two hits, 0.001 seconds apart, and an estimate of zero.
+    assert f"{KILLS} in less than 0.01 seconds." in note(average=13000, speed=1000)
+    assert f"{KILLS} in less than 0.01 seconds (estimate)." in note({"kill_time": (0, "gem text")})
+
+
 def test_estimated_hit():
     text = note({"hit": (45000, "gem text")})
     assert f"{KILLS} in one hit (about 45,000 against 24,852 life) (estimate)" in text
@@ -77,13 +83,13 @@ def test_estimate_without_a_source_is_not_shown():
 def test_slow_build_gets_a_plain_time():
     # Two hits, 1.6 seconds apart.
     text = note(average=13000, speed=0.625)
-    assert "takes about 1.6 seconds to kill a normal Tier 15 monster" in text
+    assert "On its own, the main skill takes about 1.6 seconds to kill a normal Tier 15 monster" in text
     assert KILLS not in text and "(estimate)" not in text
 
 
 def test_slow_minion_is_named_as_one_minion():
     text = note(minion_average=57.04, minion_speed=1.43)
-    assert "One minion of the main skill takes about 304 seconds to kill a normal Tier 15 monster" in text
+    assert "On its own, one minion of the main skill takes about 304 seconds to kill a normal Tier 15 monster" in text
 
 
 def test_slow_estimate():

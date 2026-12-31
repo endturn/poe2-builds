@@ -464,10 +464,11 @@ def skills_table(authored_stage, compiled_stage):
 
 
 def seconds_text(seconds):
-    """0.25 -> '0.25', 1.55 -> '1.6', 304.2 -> '304'. Two decimals under a second, where the limits are."""
+    """0.25 -> 'about 0.25', 1.55 -> 'about 1.6', 304.2 -> 'about 304'. Two decimals under a second, where the limits are."""
     if seconds < 0.01:
         return "less than 0.01"
-    return f"{seconds:.0f}" if seconds >= 10 else f"{seconds:.1f}" if seconds >= 1 else f"{round(seconds, 2):g}"
+    shown = f"{seconds:.0f}" if seconds >= 10 else f"{seconds:.1f}" if seconds >= 1 else f"{round(seconds, 2):g}"
+    return f"about {shown}"
 
 
 def kill_note(compiled_stage, authored_stage):
@@ -487,17 +488,17 @@ def kill_note(compiled_stage, authored_stage):
         return f" Kills a normal Tier 15 monster in one hit (about {hit:,.0f} against {NORMAL_LIFE:,} life){hit_source}."
     seconds, estimated = best_seconds(opening, NORMAL_LIFE), estimates.get("kill_time")
     if seconds <= NORMAL_SECONDS:
-        return f" Kills a normal Tier 15 monster in about {seconds_text(seconds)} seconds."
+        return f" Kills a normal Tier 15 monster in {seconds_text(seconds)} seconds."
     if estimated is not None:
         if estimated <= NORMAL_SECONDS:
-            return f" Kills a normal Tier 15 monster in about {seconds_text(estimated)} seconds (estimate)."
-        return f" The build takes about {seconds_text(estimated)} seconds to kill a normal Tier 15 monster (estimate)."
+            return f" Kills a normal Tier 15 monster in {seconds_text(estimated)} seconds (estimate)."
+        return f" The build takes {seconds_text(estimated)} seconds to kill a normal Tier 15 monster (estimate)."
     if seconds == math.inf:
         return " There is no reliable figure for how fast this build kills a normal Tier 15 monster."
     # The quicker of the two is the one the seconds belong to.
     alone = {**opening, "minion_average": 0, "minion_dot": 0}
-    who = "The main skill" if best_seconds(alone, NORMAL_LIFE) == seconds else "One minion of the main skill"
-    return f" {who} takes about {seconds_text(seconds)} seconds to kill a normal Tier 15 monster, counting hits only."
+    who = "the main skill" if best_seconds(alone, NORMAL_LIFE) == seconds else "one minion of the main skill"
+    return f" On its own, {who} takes {seconds_text(seconds)} seconds to kill a normal Tier 15 monster, counting hits only."
 
 
 def stats_block(compiled_stage, authored_stage):

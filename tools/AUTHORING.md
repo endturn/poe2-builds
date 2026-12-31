@@ -54,15 +54,15 @@ It uses the stage's config with the enemy debuffs removed (`conditionEnemy…`, 
 Know its limits:
 
 - Only the `main` skill is measured. In `maps-late`, `main` must be the clearing skill.
-- Every enabled curse, exposure or aura counts as already on the monster. That is right for an automatic one. Disable a hand-cast one (`"enabled": false`) or leave it out of the kill claim: it may stay enabled for the boss figure only if a draft compiled with it disabled also meets the kill targets.
+- Every enabled curse, exposure or aura counts as already on the monster. That is right for an automatic one. In `maps-late`, set every hand-cast curse, exposure and mark to `"enabled": false`: left on, it inflates `opening`, and the page prints that figure. If it is part of the boss damage, compile a draft with it enabled, give that draft's boss figure as a sourced `boss_dps` estimate, and say so in the stage's `notes`.
 - Player-side settings from `config`, such as Rage, charges or "critical hit recently", stay on, and so do `customMods`. Set only what the player has when a new pack comes into view. Do not set enemy resistances or Armour by hand; the compiler does not remove those.
-- `speed` leaves out the number of totems, projectiles and minions.
-- `dot` is at full stacks. It never passes a target by itself.
+- `speed` leaves out the number of totems, projectiles and minions. The `minion_…` figures are for one minion, so a claim for several minions together needs a worked `kill_time` and `kill_time_blue`.
+- `dot` is at full stacks. The computed `dot` never counts towards a pass, not even added to hits. If damage over time is part of the kill, give a worked `kill_time` and `kill_time_blue`.
 - Path of Building calculates one mode of a skill at a time. For Essence Drain and similar skills the hit and the damage over time need two readings: compile once with each `"mode"`, one of them as a draft.
 
 ### Estimates
 
-Where Path of Building cannot compute something, give your own figure in the stage's `estimates`. Every entry needs a `value` and a `source`. The source says where each input comes from and shows the sum, so that a reviewer can repeat it. An entry without a source is rejected.
+Where Path of Building cannot compute something, give your own figure in the stage's `estimates`. The one other use is a `boss_dps` taken from a draft with a hand-cast curse, exposure or mark enabled, as described above. Every entry needs a `value` and a `source`. The source says where each input comes from and shows the sum, so that a reviewer can repeat it. An entry without a source is rejected.
 
 ```json
 "estimates": {
@@ -78,7 +78,7 @@ Where Path of Building cannot compute something, give your own figure in the sta
 | `kill_time_blue` | Seconds to kill a blue monster (49,704 life), limit 0.5. Work it out separately: twice the life can need more than twice the time in hits. Required whenever `kill_time` is what passes the target, unless the computed hits already meet the blue target | `maps-late` |
 | `boss_dps` | Damage per second on the boss. Replaces the computed figure in the check, even when it is lower | `act6`, `maps-late` |
 
-An estimate belongs to its own stage only. If damage over time carries the kill, you must give a worked `kill_time`. The checker prints a `relies on estimates` line for every pass that rests on one, and the build's reviewer recomputes those.
+An estimate belongs to its own stage only. The checker prints a `relies on estimates` line for every pass that rests on one, and the build's reviewer recomputes those.
 
 Without an estimate, the boss figure is the largest of combined damage, hit damage, damage over time and Full DPS, for the player or one minion. If you use Full DPS, flag only skills the player really uses at the same time.
 
