@@ -1,0 +1,109 @@
+"""The kill figure in the stats note of the level 90 stage. Nothing is compiled.
+
+Run with `pytest tests/test_page_hit.py`.
+"""
+import re
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+import build_site  # noqa: E402
+
+KILLS = "Kills a normal Tier 15 monster"
+
+
+def note(estimates=None, stage="maps-late", compiled_opening=True, **hit):
+    """The text of the stats note for a stage with this opening hit and these estimates."""
+    compiled = {"id": stage, "level": 90, "stats": {}, "main_skill": "Firestorm"}
+    if compiled_opening:
+        compiled["opening"] = {"enemy_level": 79, "enemy_life": 24852, "average": 0, "speed": 0, "dot": 0,
+                               "minion_average": 0, "minion_speed": 0, "minion_dot": 0, **hit}
+    authored = {"id": stage}
+    if estimates is not None:
+        authored["estimates"] = {name: {"value": value, "source": source}
+                                 for name, (value, source) in estimates.items()}
+    block = build_site.stats_block(compiled, authored)
+    return re.search(r'<p class="stats-note">(.*?)</p>', block).group(1)
+
+
+def test_big_hit():
+    text = note(average=45000, speed=1)
+    assert f"{KILLS} in one hit (about 45,000 against 24,852 life)" in text
+    assert "(estimate)" not in text
+
+
+def test_big_hit_of_a_minion():
+    assert f"{KILLS} in one hit (about 45,000 against 24,852 life)" in note(minion_average=45000, minion_speed=1)
+
+
+def test_fast_hits():
+    # Two hits, 0.2 seconds apart.
+    text = note(average=13000, speed=5)
+    assert f"{KILLS} in about 0.2 seconds" in text
+    assert "(estimate)" not in text
+
+
+def test_time_at_the_limit_is_not_rounded_away():
+    assert f"{KILLS} in about 0.25 seconds" in note(average=13000, speed=4)
+
+
+def test_estimated_hit():
+    text = note({"hit": (45000, "gem text")})
+    assert f"{KILLS} in one hit (about 45,000 against 24,852 life) (estimate)" in text
+
+
+def test_estimated_time():
+    text = note({"kill_time": (0.2, "gem text")}, average=100, speed=1)
+    assert f"{KILLS} in about 0.2 seconds (estimate)" in text
+
+
+def test_estimated_hit_is_ignored_beside_a_computed_one():
+    text = note({"hit": (45000, "gem text")}, average=13000, speed=1)
+    assert KILLS not in text and "45,000" not in text
+
+
+def test_computed_route_comes_before_the_estimate():
+    text = note({"kill_time": (0.1, "gem text")}, average=45000, speed=1)
+    assert "in one hit" in text and "(estimate)" not in text
+
+
+def test_estimate_without_a_source_is_not_shown():
+    text = note({"kill_time": (0.1, " ")}, average=13000, speed=1)
+    assert KILLS not in text and "(estimate)" not in text
+
+
+def test_slow_build_gets_a_plain_time():
+    # Two hits, 1.6 seconds apart.
+    text = note(average=13000, speed=0.625)
+    assert "takes about 1.6 seconds to kill a normal Tier 15 monster" in text
+    assert KILLS not in text and "(estimate)" not in text
+
+
+def test_slow_minion_is_named_as_one_minion():
+    text = note(minion_average=57.04, minion_speed=1.43)
+    assert "One minion of the main skill takes about 304 seconds to kill a normal Tier 15 monster" in text
+
+
+def test_slow_estimate():
+    text = note({"kill_time": (0.6, "gem text")}, average=100, speed=1)
+    assert "takes about 0.6 seconds to kill a normal Tier 15 monster (estimate)" in text
+    assert KILLS not in text
+
+
+@pytest.mark.parametrize("hit", [{}, {"dot": 500000}, {"average": 13000}])
+def test_no_reliable_figure(hit):
+    # Damage over time is counted at full stacks, so it never supports a claim on its own.
+    text = note(**hit)
+    assert "no reliable figure for how fast" in text
+    assert KILLS not in text and "inf" not in text
+
+
+def test_absent_without_opening():
+    assert "Tier 15 monster" not in note({"kill_time": (0.1, "gem text")}, compiled_opening=False)
+
+
+@pytest.mark.parametrize("stage", ["act6", "maps-early"])
+def test_absent_on_other_stages(stage):
+    assert "Tier 15 monster" not in note(stage=stage, average=45000, speed=1)

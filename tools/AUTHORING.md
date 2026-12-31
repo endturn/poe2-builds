@@ -8,12 +8,92 @@ A guild playing Path of Exile 2 1.0 in a private league. Members mostly play sol
 
 Every build must be:
 
-- **Low-button.** Target 0–1 skills pressed while mapping and at most 2 on bosses. Moving does not count. A held key counts as one. State the real count honestly, per stage.
+- **Strong enough.** It meets the damage targets below. They come first: choose the skill that clears maps, prove how fast it kills, then plan the rest.
+- **Few buttons.** At most 2 skills pressed in maps and 4 on bosses. Fewer is welcome, but never at the cost of a damage target. Moving does not count. A held key counts as one, and so does a skill you re-press during a map. Each button above the first must state the damage it adds, in `maps_detail`, `bosses_detail` or the skill's `note`. State the real count honestly, per stage.
 - **Late-game viable.** The bar is comfortable Tier 15 maps and the quest versions of the Arbiters.
 - **Self-found.** Startable alone with no unique item. A guide may name one or two items a guildmate could hand over, as optional upgrades.
 - **Original where possible.** Do not copy a published guide. Using a proven ascendancy is fine; the engine should be yours.
 
 Nobody can play-test these. Say what is confirmed from game data, what is inferred and what is unverified, and give a fallback for anything unverified that the build depends on.
+
+## Damage targets
+
+`tools/check_targets.py <slug>` checks these. The reasons are in `design/2026-12-31-damage-first-design.md`.
+
+| When | Target |
+|---|---|
+| Level 90, normal monster (level 79, 24,852 life) | The clearing hit averages at least 40,000, or the monster is dead within 0.25 seconds |
+| Level 90, blue (Magic) monster (assumed 49,704 life) | Dead in at most two hits of at least 40,000, or within 0.5 seconds |
+| Level 90, boss | At least 100,000 damage per second |
+| Level 65, boss | At least 20,000 damage per second |
+
+The boss is Path of Building's default enemy, a level 82 pinnacle boss. The blue monster's life is an assumption (twice a normal one's); no source was found.
+
+Many fast small hits or damage over time are as good as one big hit, as long as the kill is that fast. The clearing skill must also be ready again for the next pack. A big hit on a long cooldown does not count, though the checker cannot see that.
+
+Never reach a target with optimistic settings. Every condition you set must be one the player keeps up. If the target cannot be met honestly, report the best honest figure.
+
+### How kill time is measured
+
+Kill time runs from the first damage the monster takes, on a monster nothing has touched yet.
+
+- **Hits:** (hits needed − 1) / hits per second. A hit that averages under 40,000 never counts as a one-hit kill, because low rolls leave survivors.
+- **Damage over time:** life / damage per second of what the first use applies, not of full stacks.
+- **Debuffs** (Withered, poison, broken Armour and the like) count only if they are there before the first hit, from an aura for example, or if the skill itself applies them within the time counted.
+- **A delayed part**, such as an Aftershock, counts from the first damage, so a slow one fails.
+- **Culling Strike** checks its threshold before a hit's damage is applied. It can only shorten the last hit of several.
+- **Several minions** count together only if they really attack the same monster. State how many monsters the group kills per second.
+- A delay before the first damage (a trap arming, a totem being placed) is not in the kill time. State it in the guide.
+
+### What the compiler measures
+
+For every stage the compiled result has an `opening` table: the `main` skill against an untouched normal monster of the stage's level, at most 79. `average` is the damage of one hit, `speed` the hits per second, `dot` the damage over time per second. `minion_average`, `minion_speed` and `minion_dot` are the same for one minion of that skill.
+
+It uses the stage's config with the enemy debuffs removed (`conditionEnemy…`, `…OnEnemy`, Withered stacks, broken Armour). If a debuff really is there before the first hit, put it back with the stage's `opening_config`. It takes the same names as `config`, and it changes only the opening figures.
+
+Know its limits:
+
+- Only the `main` skill is measured. In `maps-late`, `main` must be the clearing skill.
+- Every enabled curse, exposure or aura counts as already on the monster. That is right for an automatic one. Disable a hand-cast one (`"enabled": false`) or leave it out of the kill claim: it may stay enabled for the boss figure only if a draft compiled with it disabled also meets the kill targets.
+- Player-side settings from `config`, such as Rage, charges or "critical hit recently", stay on, and so do `customMods`. Set only what the player has when a new pack comes into view. Do not set enemy resistances or Armour by hand; the compiler does not remove those.
+- `speed` leaves out the number of totems, projectiles and minions.
+- `dot` is at full stacks. It never passes a target by itself.
+- Path of Building calculates one mode of a skill at a time. For Essence Drain and similar skills the hit and the damage over time need two readings: compile once with each `"mode"`, one of them as a draft.
+
+### Estimates
+
+Where Path of Building cannot compute something, give your own figure in the stage's `estimates`. Every entry needs a `value` and a `source`. The source says where each input comes from and shows the sum, so that a reviewer can repeat it. An entry without a source is rejected.
+
+```json
+"estimates": {
+  "kill_time": { "value": 0.2, "source": "Gem page: ... 24,852 / 124,260 per second = 0.2 s." },
+  "kill_time_blue": { "value": 0.4, "source": "Same rate: 49,704 / 124,260 = 0.4 s." }
+}
+```
+
+| Name | Meaning | Stage |
+|---|---|---|
+| `hit` | Average damage of one clearing hit on an untouched normal monster. Ignored when Path of Building computes any hit for the `main` skill or its minion | `maps-late` |
+| `kill_time` | Seconds to kill a normal monster (24,852 life). Allowed beside a computed hit | `maps-late` |
+| `kill_time_blue` | Seconds to kill a blue monster (49,704 life), limit 0.5. Work it out separately: twice the life can need more than twice the time in hits. Required whenever `kill_time` is what passes the target, unless the computed hits already meet the blue target | `maps-late` |
+| `boss_dps` | Damage per second on the boss. Replaces the computed figure in the check, even when it is lower | `act6`, `maps-late` |
+
+An estimate belongs to its own stage only. If damage over time carries the kill, you must give a worked `kill_time`. The checker prints a `relies on estimates` line for every pass that rests on one, and the build's reviewer recomputes those.
+
+Without an estimate, the boss figure is the largest of combined damage, hit damage, damage over time and Full DPS, for the player or one minion. If you use Full DPS, flag only skills the player really uses at the same time.
+
+## Tree priorities
+
+| Phase | Priority |
+|---|---|
+| Acts 1–2 | Nearly all damage, by short paths. Defence comes from gear |
+| Acts 3–6 | About 2 damage passives for each defence passive. The core damage is done by level 65 |
+| Early maps | Survivability: Life or Energy Shield, and chaos resistance |
+| Tier 15 | Damage again, once the effective hit pool is around 20,000 |
+
+The checker counts the passives first taken in each phase. It wants at least 4 damage passives per defence passive in Acts 1–2, and at least 2 in Acts 3–6. A phase with no damage passives is a problem too. Ascendancy and quest passives, travel nodes and passives that give both are not counted. If a phase misses the ratio for a good reason, or the checker misreads a passive, say so in the top-level `balance_reason`. It excuses the balance only, never a damage target.
+
+The checker does not test the last two phases or the hit pool. Report the hit pool; do not give up a damage target for it.
 
 ## Tools
 
@@ -29,13 +109,15 @@ Run all of these from the repository root.
   - `unique <text>`: unique items with their full text. `slots`: gear slot names.
   - Add `--spec builds/<slug>.json --stage <id>` so distances and paths start from that stage's tree.
 - `tools/compile <slug>` compiles `builds/<slug>.json` into `out/<slug>/` and prints, per stage, points used, key stats, errors and warnings. `out/<slug>/<slug>.json` has the full result (every allocated node, every gem, every stat). A compile takes about half a minute, so when nothing the compiler reads has changed since the last one it prints the saved report again and does not compile; guide text other than gear `advice` does not count as a change. `--force` compiles regardless.
+- `tools/check_targets.py <slug>` compares the compiled result with the damage targets and prints a table per stage, each problem, and `TARGETS: MET` or `TARGETS: MISSED`. It refuses a result that is older than the spec or the compiler; run `tools/compile <slug>` first.
+- A draft can be compiled on its own: `tools/compile out/<slug>/scratch/draft.json out/<slug>/scratch/draft`. It may hold a single stage, if that stage lists the whole tree so far (passives, ascendancy, quest). The result is `<slug>.json` in the draft folder. The checker does not read drafts, so take `opening` and `stats` from that file.
 - A small working example is `tools/examples/sample.json` (`tools/compile tools/examples/sample.json`).
 
 Path of Building is the authority for names. If `tools/compile` rejects a gem, passive or item name, look it up with `tools/q` and use that spelling. For what a skill, support or item actually does in 1.0, read its page on poe2db (`https://poe2db.tw/us/<Name_With_Underscores>`); fetch pages with `curl`, not the shared browser. Do not rely on memory of earlier patches: 1.0 changed a great deal.
 
 Research already done is in the main checkout:
 
-- `/home/ziglef/dev/endturn/poe2/reports/PoE2 low button build mechanics.md` (read this first)
+- `/home/ziglef/dev/endturn/poe2/reports/PoE2 low button build mechanics.md` (read this first; its mechanics are still good, but its search for the fewest buttons is not the goal any more)
 - `/home/ziglef/dev/endturn/poe2/research_notes/PoE2 low button build mechanics/*.md` (detail by topic)
 
 Do not edit anything under `tools/`. If a tool gets in your way, work around it and say so in your final report. Keep scratch files in `out/<slug>/`.
@@ -49,12 +131,13 @@ Do not edit anything under `tools/`. If a tool gets in your way, work around it 
   "class": "Witch",
   "ascendancy": "Lich",
   "default_attribute": "Intelligence",
+  "balance_reason": "Only if a phase misses the damage-to-defence ratio: why. Otherwise leave it out.",
 
   "tagline": "One sentence: what kills things and what you press.",
   "buttons": {
-    "maps": "0", "bosses": "1-2",
-    "maps_detail": "Walk. Auras and the swarm do the rest.",
-    "bosses_detail": "Place Dark Effigy, re-place it when it expires."
+    "maps": "1", "bosses": "2-3",
+    "maps_detail": "Hold ... at each pack.",
+    "bosses_detail": "Add ..., which is worth about ... damage per second."
   },
   "summary": ["Two or three short paragraphs."],
   "how_it_works": [{ "title": "Short heading", "text": "One mechanic, explained plainly, with exact names." }],
@@ -93,7 +176,9 @@ Do not edit anything under `tools/`. If a tool gets in your way, work around it 
       ],
       "gear_priorities": ["Ordered list of what matters most on gear at this stage."],
       "notes": ["Leveling and boss tips for this stage."],
-      "config": {}
+      "config": {},
+      "opening_config": {},
+      "estimates": {}
     }
   ]
 }
@@ -114,7 +199,7 @@ Use exactly these eight stages, in this order. The level is the character level 
 | `maps-early` | Maps, tiers 1–10 | 78 | 101 | 8 |
 | `maps-late` | Maps, tier 15 | 90 | 113 | 8 |
 
-Your ascendancy skill does not exist before level 22, so `act1` (and the first part of `act2`) needs its own plan. Keep it as low-button as you can, and grow the leveling tree into the final tree: respec costs gold per point and gets expensive after level 60.
+Your ascendancy skill does not exist before level 22, so `act1` (and the first part of `act2`) needs its own plan. Choose what kills fastest within the button limits, and grow the leveling tree into the final tree: respec costs gold per point and gets expensive after level 60.
 
 ### Passives
 
@@ -145,7 +230,7 @@ Leave out `Uhtred's Boon`, `Vorana's Boon` and `Medved's Boon`: where they come 
 - `gem` is a gem you socket; `granted` is a skill given by the tree, the ascendancy or an item (it appears only once that passive or item is in the stage). The compiler lists the granted skills it can see when a name does not match.
 - `level` is the gem level. A gem's level requirement must not exceed the stage level, and a tier-N skill cannot be below gem level N. Support tiers 2/3/4/5 drop from level 16/33/45/55.
 - Gems socketed inside a meta gem (curses in Blasphemy, spells in a Cast on … gem) go in `supports` as `{ "gem": ..., "level": ... }`.
-- Mark the skill whose numbers best represent the build's damage as `"main": true`.
+- Mark one skill per stage as `"main": true`. In `maps-late` it must be the clearing skill, because the opening hit is measured on it. In the other stages take the skill whose numbers best represent the build's damage. If another skill does the work on bosses, give that one `"full_dps": true`.
 - Expect about 2 support sockets early, 3 from around level 30, 4 from the low 50s and 5 only in late maps. Ascendancy-granted skills get 3 at level 36, 4 at 64 and 5 at 90. Each support needs 5 points of its colour's attribute (the compiler checks this).
 - Lineage supports are endgame boss drops. Do not require one.
 - In `note`, say whether the skill is automatic, held or pressed, and when.
@@ -168,15 +253,16 @@ Leave out `Uhtred's Boon`, `Vorana's Boon` and `Medved's Boon`: where they come 
 
 ### Config
 
-`config` (build-wide or per stage) sets Path of Building configuration inputs by their internal name, for example `{ "enemyIsBoss": "None" }`. The default enemy is a pinnacle boss. Only set what you understand.
+`config` (build-wide or per stage) sets Path of Building configuration inputs by their internal name, for example `{ "multiplierRage": 20 }`. The default enemy is a pinnacle boss; leave it so, because the boss targets are measured on it. Only set what you understand, and only conditions the player keeps up. `opening_config` (per stage) is described under "What the compiler measures".
 
 ## What "done" means
 
 - `tools/compile <slug>` ends with `RESULT: OK`: no errors in any stage.
+- `tools/check_targets.py <slug>` ends with `TARGETS: MET`. If that cannot be done honestly, the reviewer gets the best honest figures and the guide states them.
 - Remaining warnings are either fixed or explained in the guide text (for example a modifier Path of Building does not model).
 - All eight stages have skills, gear with advice, gear priorities and notes.
 - Every guide text field in the format above is filled in.
-- Numbers quoted in the text match what the compiler printed. Where Path of Building cannot compute the build's damage (new 1.0 skills, companions, percent-of-life explosions), say so plainly; do not invent a figure.
+- Numbers quoted in the text match what the compiler printed. A figure from `estimates` is called an estimate in the text. The page prints the kill time itself, but not a `boss_dps` estimate or Full DPS, so give those in the stage's `notes`. Where Path of Building cannot compute the build's damage (new 1.0 skills, companions, percent-of-life explosions), say so plainly; do not invent a figure. A worked estimate with its source is not an invented figure.
 
 ## Writing the guide text
 

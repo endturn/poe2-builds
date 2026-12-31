@@ -18,6 +18,7 @@ Usage: tools/build_site.py [--no-compile] [--allow-errors] [--verify] [slug ...]
 import base64
 import html
 import json
+import math
 import os
 import re
 import shutil
@@ -25,6 +26,9 @@ import subprocess
 import sys
 import zlib
 from pathlib import Path
+
+from check_targets import (HIT_TARGET, KILL_STAGE, NORMAL_LIFE, NORMAL_SECONDS, best_seconds,
+                           opening_routes, read_estimates)
 
 ROOT = Path(__file__).resolve().parent.parent
 # SITE_BUILDS / SITE_OUT / SITE_DOCS let a preview run use other folders.
@@ -459,7 +463,44 @@ def skills_table(authored_stage, compiled_stage):
             + "".join(rows) + "</tbody></table></div>")
 
 
-def stats_block(compiled_stage):
+def seconds_text(seconds):
+    """0.25 -> '0.25', 1.55 -> '1.6', 304.2 -> '304'. Two decimals under a second, where the limits are."""
+    if seconds < 0.01:
+        return "less than 0.01"
+    return f"{seconds:.0f}" if seconds >= 10 else f"{seconds:.1f}" if seconds >= 1 else f"{round(seconds, 2):g}"
+
+
+def kill_note(compiled_stage, authored_stage):
+    """How fast the build kills a normal Tier 15 monster, by the route tools/check_targets.py
+    uses; it says "Kills" only where that check passes. Empty for the other stages and for
+    results compiled before the opening hit was measured."""
+    opening = compiled_stage.get("opening")
+    if compiled_stage.get("id") != KILL_STAGE or not opening:
+        return ""
+    estimates = read_estimates(authored_stage, [])
+    player, minion = (average for average, _, _ in opening_routes(opening))
+    hit, hit_source = max(player, minion), ""
+    if hit <= 0:
+        # An estimated hit counts only where Path of Building computes none.
+        hit, hit_source = estimates.get("hit", 0), " (estimate)"
+    if hit >= HIT_TARGET:
+        return f" Kills a normal Tier 15 monster in one hit (about {hit:,.0f} against {NORMAL_LIFE:,} life){hit_source}."
+    seconds, estimated = best_seconds(opening, NORMAL_LIFE), estimates.get("kill_time")
+    if seconds <= NORMAL_SECONDS:
+        return f" Kills a normal Tier 15 monster in about {seconds_text(seconds)} seconds."
+    if estimated is not None:
+        if estimated <= NORMAL_SECONDS:
+            return f" Kills a normal Tier 15 monster in about {seconds_text(estimated)} seconds (estimate)."
+        return f" The build takes about {seconds_text(estimated)} seconds to kill a normal Tier 15 monster (estimate)."
+    if seconds == math.inf:
+        return " There is no reliable figure for how fast this build kills a normal Tier 15 monster."
+    # The quicker of the two is the one the seconds belong to.
+    alone = {**opening, "minion_average": 0, "minion_dot": 0}
+    who = "The main skill" if best_seconds(alone, NORMAL_LIFE) == seconds else "One minion of the main skill"
+    return f" {who} takes about {seconds_text(seconds)} seconds to kill a normal Tier 15 monster, counting hits only."
+
+
+def stats_block(compiled_stage, authored_stage):
     stats = compiled_stage.get("stats", {})
     rows = []
     for key, label in STAT_ROWS:
@@ -498,6 +539,7 @@ def stats_block(compiled_stage):
         damage.append(f"each minion of the main skill: about {minion_dps:,.0f} damage per second")
     if damage:
         note += " Its damage estimate (" + "; ".join(damage) + ") covers one skill only and leaves out anything it cannot model, so read it as a floor."
+    note += kill_note(compiled_stage, authored_stage)
     return f'<dl class="stats">{"".join(rows)}</dl><p class="stats-note">{esc(note)}</p>'
 
 
@@ -633,7 +675,7 @@ def build_page(spec, result):
         body.append(f'<article class="stage" id="stage-{esc(stage["id"])}" data-stage="{esc(stage["id"])}">')
         body.append(f'<header><h3 tabindex="-1">{esc(stage.get("label"))}: levels {prev_level} to {stage["level"]}</h3>'
                     f'<p class="goal">{esc(authored.get("goal"))}</p></header>')
-        body.append(stats_block(stage))
+        body.append(stats_block(stage, authored))
         body.append(f'<h4>Passive tree ({points.get("used", 0)} of {points.get("available", 0)} points used at level {stage["level"]})</h4>')
         body.append(paragraphs(authored.get("passive_notes")))
         body.append('<div class="tree-slot"></div>')
@@ -737,8 +779,8 @@ def index_page(specs):
             if found:
                 old_rows[html.unescape(found.group(1))] = line
     body = ['<main class="wrap">', f"""<section class="hero">
-<h1>Builds that play themselves, mostly</h1>
-<p class="lede">Path of Exile 2 builds for patch {GAME_VERSION} that need as few buttons as the game allows: none or one while mapping, one or two on bosses. Each has a level-by-level passive path, a gearing path you can follow self-found, a Path of Building code and a file for the in-game Build Planner.</p>
+<h1>Builds with few buttons</h1>
+<p class="lede">Path of Exile 2 builds for patch {GAME_VERSION} that favour few buttons: up to two in maps and four on bosses. Each has a level-by-level passive path, a gearing path you can follow self-found, a Path of Building code and a file for the in-game Build Planner.</p>
 <div class="legend">
 <span><span class="keys"><span class="key"></span></span> no button</span>
 <span><span class="keys"><span class="key on"></span></span> one button, every time</span>
@@ -778,7 +820,7 @@ def index_page(specs):
 </section>""")
     body.append("</main>")
     text = page(f"{SITE_TITLE} for Path of Exile 2 {GAME_VERSION}", "\n".join(body), 0,
-                "Path of Exile 2 builds that need almost no buttons, with leveling and gearing paths.")
+                "Path of Exile 2 builds that favour few buttons, with leveling and gearing paths.")
     (DOCS / "index.html").write_text(text, encoding="utf-8")
 
 
