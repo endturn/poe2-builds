@@ -1,7 +1,7 @@
 {
- "name": "Curse Walker (endgame)",
+ "name": "Curse Breaker (endgame)",
  "author": "Low-button builds",
- "description": "Curse auras make enemies near you explode when they die, a swarm of insects poisons them, and one Dark Effigy totem bombards whatever is poisoned. You place the totem and walk.",
+ "description": "Curse auras mark everything near you, and Hexblast blows those curses up. One key, in maps and on bosses.",
  "ascendancy": "Witch3",
  "passives": [
   {
@@ -36,14 +36,6 @@
    "weapon_set": 0
   },
   {
-   "id": "cast_speed15_",
-   "weapon_set": 0
-  },
-  {
-   "id": "witch_sorceress_notable2",
-   "weapon_set": 0
-  },
-  {
    "id": "elemental14",
    "weapon_set": 0
   },
@@ -56,19 +48,22 @@
    "weapon_set": 0
   },
   {
-   "id": "energy_shield10_",
-   "weapon_set": 0
+   "id": "intelligence14",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "energy_shield37",
-   "weapon_set": 0
+   "id": "intelligence15",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "energy_shield11",
-   "weapon_set": 0
+   "id": "intelligence16",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence17",
+   "id": "intelligence86",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
@@ -78,9 +73,21 @@
    "additional_text": "Allocate Intelligence"
   },
   {
+   "id": "mana_regeneration46",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration45",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration50_",
+   "weapon_set": 0
+  },
+  {
    "id": "intelligence85",
    "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
+   "additional_text": "Allocate Dexterity"
   },
   {
    "id": "chaos1",
@@ -99,90 +106,44 @@
    "weapon_set": 0
   },
   {
-   "id": "intelligence79",
-   "weapon_set": 0,
-   "additional_text": "Allocate Dexterity"
-  },
-  {
-   "id": "curses8",
-   "weapon_set": 0
-  },
-  {
-   "id": "curses9",
-   "weapon_set": 0
-  },
-  {
-   "id": "curses7",
-   "weapon_set": 0
-  },
-  {
-   "id": "curses6",
-   "weapon_set": 0
-  },
-  {
-   "id": "attributes69",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes68",
+   "id": "intelligence6",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "slowed_enemies13",
-   "weapon_set": 0
-  },
-  {
-   "id": "slowed_enemies14_",
-   "weapon_set": 0
-  },
-  {
-   "id": "slowed_enemies15",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence62",
+   "id": "attributes21",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes23",
+   "id": "attributes57",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes24",
+   "id": "intelligence57",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes86",
+   "id": "intelligence56",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes1",
+   "id": "intelligence45",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence60",
+   "id": "intelligence58",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "AscendancyWitch3Small2",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyWitch3Notable2",
-   "weapon_set": 0
   },
   {
    "id": "intelligence59",
    "weapon_set": 0,
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
    "id": "chaos7",
@@ -205,15 +166,178 @@
    "weapon_set": 0
   },
   {
-   "id": "duration12",
+   "id": "intelligence17",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "energy_shield_recovery29",
    "weapon_set": 0
   },
   {
-   "id": "duration10",
+   "id": "AscendancyWitch3Small2",
    "weapon_set": 0
   },
   {
-   "id": "duration6",
+   "id": "AscendancyWitch3Notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana18",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence79",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "curses8",
+   "weapon_set": 0
+  },
+  {
+   "id": "curses9",
+   "weapon_set": 0
+  },
+  {
+   "id": "curses7",
+   "weapon_set": 0
+  },
+  {
+   "id": "curses6",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes69",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes68",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "slowed_enemies13",
+   "weapon_set": 0
+  },
+  {
+   "id": "slowed_enemies14_",
+   "weapon_set": 0
+  },
+  {
+   "id": "slowed_enemies15",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence46",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence47",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "chaos3",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos16",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos18_",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos36",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence60",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancyWitch3Small4",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch3Notable3",
+   "weapon_set": 0
+  },
+  {
+   "id": "passive_keystone_withering_disintegration",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes1",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes86",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence69",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence68",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "chaos19",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos29",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos22",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos38",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed15_",
+   "weapon_set": 0
+  },
+  {
+   "id": "witch_sorceress_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield11",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos25",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos26",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos27",
+   "weapon_set": 0
+  },
+  {
+   "id": "chaos30",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield37",
    "weapon_set": 0
   },
   {
@@ -229,19 +353,15 @@
    "weapon_set": 0
   },
   {
-   "id": "projectile_spells1",
+   "id": "intelligence102",
    "weapon_set": 0
   },
   {
-   "id": "projectile_spells3",
+   "id": "energy_shield46_",
    "weapon_set": 0
   },
   {
-   "id": "projectile_spells9",
-   "weapon_set": 0
-  },
-  {
-   "id": "passive_keystone_withering_disintegration",
+   "id": "energy_shield33_",
    "weapon_set": 0
   },
   {
@@ -253,14 +373,6 @@
    "id": "attributes2",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "AscendancyWitch3Small1",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyWitch3Notable9",
-   "weapon_set": 0
   },
   {
    "id": "chaos13",
@@ -283,57 +395,27 @@
    "weapon_set": 0
   },
   {
-   "id": "intelligence102",
+   "id": "energy_shield7",
    "weapon_set": 0
   },
   {
-   "id": "energy_shield46_",
+   "id": "energy_shield13",
    "weapon_set": 0
   },
   {
-   "id": "energy_shield33_",
+   "id": "AscendancyWitch3Small1",
    "weapon_set": 0
   },
   {
-   "id": "intelligence69",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence68",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "chaos19",
+   "id": "AscendancyWitch3Notable9",
    "weapon_set": 0
   },
   {
-   "id": "chaos25",
+   "id": "energy_shield34_",
    "weapon_set": 0
   },
   {
-   "id": "chaos26",
-   "weapon_set": 0
-  },
-  {
-   "id": "chaos27",
-   "weapon_set": 0
-  },
-  {
-   "id": "chaos30",
-   "weapon_set": 0
-  },
-  {
-   "id": "chaos29",
-   "weapon_set": 0
-  },
-  {
-   "id": "chaos22",
-   "weapon_set": 0
-  },
-  {
-   "id": "chaos38",
+   "id": "passive_keystone_chaos_inoculation",
    "weapon_set": 0
   },
   {
@@ -347,128 +429,6 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence38",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence2",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "energy_shield42__",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield43",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield38",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence63__",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "attributes61",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "focus6",
-   "weapon_set": 0
-  },
-  {
-   "id": "focus8",
-   "weapon_set": 0
-  },
-  {
-   "id": "focus10",
-   "weapon_set": 0
-  },
-  {
-   "id": "mana18",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence101_",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyWitch3Small6_",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyWitch3Notable5",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield41",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield29",
-   "weapon_set": 0
-  },
-  {
-   "id": "attributes78",
-   "weapon_set": 0,
-   "additional_text": "Allocate Dexterity"
-  },
-  {
-   "id": "intelligence47",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "chaos3",
-   "weapon_set": 0
-  },
-  {
-   "id": "chaos16",
-   "weapon_set": 0
-  },
-  {
-   "id": "chaos18_",
-   "weapon_set": 0
-  },
-  {
-   "id": "chaos36",
-   "weapon_set": 0
-  },
-  {
-   "id": "cast_speed28__",
-   "weapon_set": 0
-  },
-  {
-   "id": "cast_speed27",
-   "weapon_set": 0
-  },
-  {
-   "id": "cast_speed26",
-   "weapon_set": 0
-  },
-  {
-   "id": "cast_speed25",
-   "weapon_set": 0
-  },
-  {
-   "id": "cast_speed34",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyWitch3Small5",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyWitch3Notable6",
-   "weapon_set": 0
-  },
-  {
    "id": "intelligence39",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
@@ -479,92 +439,117 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence33_",
+   "id": "energy_shield_and_armour20",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_and_armour19",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_and_armour18",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_and_armour17",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_and_armour14",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes78",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence34",
+   "id": "energy_shield29",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch3Small3",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch3Notable4",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence83",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "spells6",
+   "id": "cast_speed24",
    "weapon_set": 0
   },
   {
-   "id": "spells8",
+   "id": "cast_speed29",
    "weapon_set": 0
   },
   {
-   "id": "spells30",
+   "id": "cast_speed40",
    "weapon_set": 0
   },
   {
-   "id": "intelligence58",
+   "id": "attributes24",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "passive_keystone_whispers_of_doom",
+   "id": "cast_speed13",
    "weapon_set": 0
   },
   {
-   "id": "spells9",
+   "id": "cast_speed18",
    "weapon_set": 0
   },
   {
-   "id": "spells31",
+   "id": "cast_speed38",
    "weapon_set": 0
   },
   {
    "id": "energy_shield39",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield41",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield27",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield21",
    "weapon_set": 0
   }
  ],
  "skills": [
   {
    "id": "Metadata/Items/Gems/SkillGemBlasphemy",
-   "additional_text": "Level 20. Automatic auras, 180 Spirit: Despair, Enfeeble and Temporal Chains, about 4.8 metres wide. Needs four sockets.",
+   "additional_text": "Level 20. Automatic auras, 120 Spirit: Despair and Enfeeble, about 4.8 metres around you.",
    "support_skills": [
     "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
    ]
   },
   {
-   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
-   "additional_text": "Level 20. Automatic. 30 Spirit. Path of Building shows 473 damage per second for each swarm with its poison, against a pinnacle boss.",
-   "support_skills": [
-    "Metadata/Items/Gems/SupportGemComorbidity",
-    "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
-    "Metadata/Items/Gem/SupportGemCullingStrike"
-   ]
-  },
-  {
    "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
-   "additional_text": "Level 20. Automatic aura, 80 Spirit with Mysticism II and Clarity II. A Withered stack lasts 16.9 seconds.",
+   "additional_text": "Level 20. Automatic, 40 Spirit with Clarity I, which gives 30% increased mana regeneration. Withers everything within 4 metres. At 20% quality it holds 10 stacks on a boss if you stay in range two thirds of the time.",
    "support_skills": [
     "Metadata/Items/Gems/SupportGemPersistenceTwo",
-    "Metadata/Items/Gem/SupportGemMysticismTwo",
-    "Metadata/Items/Gems/SupportGemClarityTwo"
+    "Metadata/Items/Gems/SupportGemClarity"
    ]
   },
   {
-   "id": "Metadata/Items/Gem/SkillGemDarkEffigy",
-   "additional_text": "Level 20. Pressed: your one map button, and the boss damage. Fifth socket: Chaos Mastery. Bring it to 20% quality.",
+   "id": "Metadata/Items/Gems/SkillGemHexblast",
+   "additional_text": "Level 20. Your one button. Aim at the middle of the pack once it is within about 4.8 metres of you. Hold it on bosses.",
    "support_skills": [
     "Metadata/Items/Gems/SupportGemControlledDestruction",
-    "Metadata/Items/Gems/SupportGemConcentratedEffect",
-    "Metadata/Items/Gems/SupportGemInspirationTwo",
-    "Metadata/Items/Gems/SupportGemChaosInfusion",
-    "Metadata/Items/Gems/SupportGemChaosMastery"
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gems/SkillGemContagion",
-   "additional_text": "Level 20. Pressed on bosses and rares only, every 15 seconds. A marker for Dark Effigy; it deals no damage.",
-   "support_skills": [
-    "Metadata/Items/Gems/SupportGemPersistenceTwo",
-    "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+    "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+    "Metadata/Items/Gem/SupportGemZenithTwo",
+    "Metadata/Items/Gems/SupportGemChaosMastery",
     "Metadata/Items/Gems/SupportGemInspirationTwo"
    ]
   }
@@ -572,47 +557,43 @@
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 20 Skeletal Warrior Minion}\n<grey>{48% increased Spirit}\n<grey>{+30 to Intelligence}\n<grey>{+140 to maximum Mana}\n<grey>{60% increased Presence Area of Effect}\n\n48% increased Spirit is listed; 51-55% rolls from item level 60. Keep increased Presence Area of Effect, mana and Intelligence."
-  },
-  {
-   "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Tasalian Focus}}\n<grey>{+70 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{21% more Spell Damage}\n<grey>{+38% to Lightning Resistance}\n<grey>{22% increased Cast Speed}\n\nFlat and increased Energy Shield, 20-21% more Spell Damage, cast speed and one resistance. Only the more Spell Damage roll is top tier here."
+   "additional_text": "<yellow>{<b>{Sanctified Staff}}\n<grey>{Grants Skill: Level 20 Consecrate}\n<grey>{82% more Spell Damage}\n<grey>{+4 to Level of all Chaos Spell Skills}\n<grey>{Gain 52% of Damage as Extra Cold Damage}\n<grey>{35% increased Cast Speed}\n<grey>{82% increased Mana Regeneration Rate}\n\nSanctified, Dark or Ravenous Staff with 2 Greater Iron Runes. The piece to invest in, and one of two with five chosen modifiers: more Spell Damage, chaos levels, extra damage, cast speed, mana regeneration."
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{23% increased Energy Shield Recharge Rate}\n<grey>{+88 to maximum Energy Shield}\n<grey>{102% increased Energy Shield}\n<grey>{+52 to Spirit}\n<grey>{+38% to Fire Resistance}\n<grey>{+30 to Intelligence}\n\n+ to Spirit (51-53 rolls from item level 60) pays for the third curse. Then flat and increased Energy Shield, a resistance and Intelligence."
+   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+85 to maximum Energy Shield}\n<grey>{96% increased Energy Shield}\n<grey>{+52 to Spirit}\n<grey>{+38% to Fire Resistance}\n<grey>{+30 to Intelligence}\n\nThe other five-modifier piece: flat and increased Energy Shield, Spirit, fire resistance, Intelligence. Two Greater Iron Runes."
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+68 to maximum Energy Shield}\n<grey>{88% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+30 to Intelligence}\n<grey>{+20% to Chaos Resistance}\n\nFlat and increased Energy Shield, a resistance, Intelligence and chaos resistance."
+   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+66 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+30 to Intelligence}\n\nAncestral Tiara (level 80). Illuminated Crown adds 70% more of its Energy Shield, so take the best one you have."
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+56 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{+38% to Fire Resistance}\n<grey>{+38% to Lightning Resistance}\n<grey>{+18% to Chaos Resistance}\n\nFlat and increased Energy Shield, two resistances and chaos resistance."
+   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+54 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{+38% to Lightning Resistance}\n<grey>{+30 to Intelligence}\n\nFlat and increased Energy Shield, lightning resistance, Intelligence."
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+57 to maximum Energy Shield}\n<grey>{90% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+38% to Lightning Resistance}\n\n30% movement speed, flat and increased Energy Shield and two resistances."
+   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+57 to maximum Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+38% to Lightning Resistance}\n\nMovement speed, Energy Shield, two resistances."
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+14 to Spirit}\n<grey>{+3 to Level of all Spell Skills}\n<grey>{44% increased maximum Energy Shield}\n<grey>{40% increased Spell Damage}\n<grey>{20% increased Cast Speed}\n<grey>{+28 to Intelligence}\n\n+3 to Level of all Spell Skills needs item level 75. Then increased maximum Energy Shield, spell damage, cast speed and Intelligence."
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+14 to Spirit}\n<grey>{+3 to Level of all Spell Skills}\n<grey>{42% increased maximum Energy Shield}\n<grey>{54% increased Mana Regeneration Rate}\n<grey>{17% increased Cast Speed}\n\n+3 to Level of all Spell Skills (item level 75) or keep +2 until you find it."
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n<grey>{34% increased Chaos Damage}\n<grey>{+150 to maximum Mana}\n<grey>{19% increased Cast Speed}\n<grey>{+20% to Chaos Resistance}\n\nRuby Ring with a second resistance, increased Chaos Damage, mana, cast speed and chaos resistance."
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n<grey>{+150 to maximum Mana}\n<grey>{31% increased Chaos Damage}\n<grey>{54% increased Mana Regeneration Rate}\n\nMana, mana regeneration, chaos damage, cold resistance."
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+27% to Lightning Resistance}\n<grey>{+38% to Fire Resistance}\n<grey>{34% increased Chaos Damage}\n<grey>{+150 to maximum Mana}\n<grey>{19% increased Cast Speed}\n<grey>{+20% to Chaos Resistance}\n\nTopaz Ring with a second resistance, increased Chaos Damage, mana, cast speed and chaos resistance."
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+27% to Lightning Resistance}\n<grey>{+38% to Fire Resistance}\n<grey>{+150 to maximum Mana}\n<grey>{31% increased Chaos Damage}\n<grey>{54% increased Mana Regeneration Rate}\n\nMana, mana regeneration, chaos damage, fire resistance."
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+170 to maximum Life}\n<grey>{+38% to Cold Resistance}\n<grey>{+118 to maximum Mana}\n<grey>{+20% to Chaos Resistance}\n<grey>{+38% to Fire Resistance}\n\nFine Belt with three charm slots. Life, mana, chaos resistance and two resistances."
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+38% to Fire Resistance}\n<grey>{+118 to maximum Mana}\n<grey>{31% increased Flask Mana Recovery rate}\n\nMana, mana flask recovery and fire resistance."
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nLife flask. It only matters when your Energy Shield is gone."
+   "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nLife flask. Upgrade the base each act."
   },
   {
    "inventory_id": "Flask1",
@@ -631,7 +612,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Amethyst Charm}}\n\nAmethyst Charm: fires when you take a chaos hit.",
+   "additional_text": "<blue>{<b>{Antidote Charm}}\n\nAntidote Charm fills the slot. Poison does nothing to you with Chaos Inoculation, so swap it for any charm you like better.",
    "slot_x": 4
   }
  ]
