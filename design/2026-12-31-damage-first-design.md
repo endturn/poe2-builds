@@ -42,7 +42,7 @@ The boss figures are our own targets; no published threshold was found.
 ## Approaches considered
 
 1. **Reorder the trees only.** Cheap, but cannot fix builds whose main skill is too weak.
-2. **Trial of three, then the rest (chosen).** New brief and automatic check, then Knight, Lich and Warbringer with before-and-after numbers. The guild leader checks those before the other builds start.
+2. **Trial of three, then the rest (chosen).** New brief and automatic check, then Infiltrator, Lich and Acolyte of Chayula (chosen by the guild leader) with before-and-after numbers. The guild leader checks those before the other builds start.
 3. **All 26 at once.** Faster, but repeats the first mistake 26 times if the brief is wrong again.
 
 ## Left to the builders
@@ -51,6 +51,6 @@ Skills, supports, tree routes and gear within these rules. Shaman and Spirit Wal
 
 ## Our calls, open to correction
 
-- The 40,000 average, the 0.25 and 0.5 second limits, the blue-monster assumption and the boss figures.
+- The 40,000 average, the blue-monster assumption and the boss figures. (The guild leader confirmed the 0.25 and 0.5 second limits.)
 - Rapid-fire skills (Witchhunter, Gemling Legionnaire, Smith of Kitava) pass on kill time, not hit size. By their boss figures they take about 0.3 to 0.5 seconds today, so they need more damage, not a new skill. None of them is in the trial.
 - This file is outside `docs/` because GitHub Pages publishes that folder.

@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Make the damage targets measurable, rewrite the authoring rules around them, and rework Knight, Lich and Warbringer as a trial.
+**Goal:** Make the damage targets measurable, rewrite the authoring rules around them, and rework Infiltrator, Lich and Acolyte of Chayula as a trial.
 
 **Architecture:** The compiler runs a second calculation per stage against an untouched normal monster. A separate checker judges the compiled result against the targets. Build authors work to the checker; pages show the new figure.
 
@@ -103,23 +103,56 @@ def test_classify():          # "Minions have 10% increased maximum Life" -> def
 - [ ] **Step 4:** Implement in the stats note of `tools/build_site.py`. Change the index lede to say the builds favour few buttons, up to two in maps and four on bosses. Keep the site title.
 - [ ] **Step 5:** Run all tests; build one untouched page and confirm it still renders. Commit.
 
-### Tasks 4, 5 and 6: Rework Warbringer, Lich and Knight
+### Task 4: Rework Infiltrator
 
-One task and one Opus subagent per build. They may run in parallel: each touches only `builds/<slug>.json` and `out/<slug>/`.
+One Opus subagent. Tasks 4, 5 and 6 may run in parallel: each touches only its own `builds/<slug>.json` and `out/<slug>/`, and the controller commits.
 
-**Files:** Modify `builds/warbringer.json` (Task 4), `builds/lich.json` (Task 5), `builds/knight.json` (Task 6).
+**Files:** Modify `builds/infiltrator.json`.
 
-Starting point for each author:
-- **Warbringer:** the held shockwave averages 12,055 per hit on a boss. The slash (about 69,000) only answers being hit, so it is not a clearing hit. Needs a pressed slam or strike. Its hit pool is 51,583, so there is defence to trade away.
-- **Lich:** totem projectiles hit a normal monster for about 5,700, and explosions need a first kill. Needs a fast way to start the chain: a direct hit or strong damage over time (Essence Drain with Contagion is the known one). Dark Effigy moves to bosses. Check whether Withering Disintegration, which removes the build's own damage over time, still earns its place.
-- **Knight:** the Squire's Sunder is estimated at 47,000 per hit and may already pass, but the Knight deals almost nothing (452 per second). Make the Knight attack too, and rebuild Act 1, where all 13 non-travel passives are defensive.
+**Interfaces:** Consumes: `design/author-brief.md`, `tools/AUTHORING.md`, `tools/check_targets.py`.
 
-- [ ] **Step 1:** Save the old spec and compiled result to `out/<slug>/scratch/before/`.
+**Starting point:** One Shrapnel Trap explosion averages 5,343 against a boss and one dart 1,548. Path of Building leaves out Impales, rearming, several traps per throw and the Prototype's pulses, so every group figure needs a sourced estimate. Traps arm after 0.4 seconds; kill time runs from the first damage, but the guide must state the delay. The build is also thin: 2,820 life and an effective hit pool of 8,505 at level 90, so it cannot pay for damage with defence.
+
+- [ ] **Step 1:** Save the old spec and compiled result to `out/infiltrator/scratch/before/`.
 - [ ] **Step 2:** Pick the clearing skill. Compile a level 90 draft and show it passes either kill route before writing the other stages. If two main skills fail, report back with the figures instead of loosening the settings.
 - [ ] **Step 3:** Write all eight stages and the guide text.
-- [ ] **Step 4:** Run `tools/compile <slug>` (expect `RESULT: OK`), `tools/check_targets.py <slug>` (expect `TARGETS: MET`) and the old `review.py` (no unexplained problems).
+- [ ] **Step 4:** Run `tools/compile infiltrator` (expect `RESULT: OK`), `tools/check_targets.py infiltrator` (expect `TARGETS: MET`) and the old `review.py` (no unexplained problems).
 - [ ] **Step 5:** A different agent reviews the build: supports apply, conditions are ones the player can keep up, estimates are recomputed from their source. Fixes go back to the author.
-- [ ] **Step 6:** Run `tools/build_site.py --verify <slug>`, look at the page in a browser, commit.
+- [ ] **Step 6:** Run `tools/build_site.py --verify infiltrator`, look at the page in a browser, commit.
+
+### Task 5: Rework Lich
+
+One Opus subagent. Tasks 4, 5 and 6 may run in parallel: each touches only its own `builds/<slug>.json` and `out/<slug>/`, and the controller commits.
+
+**Files:** Modify `builds/lich.json`.
+
+**Interfaces:** Consumes: `design/author-brief.md`, `tools/AUTHORING.md`, `tools/check_targets.py`.
+
+**Starting point:** totem projectiles hit a normal monster for about 5,700, and explosions need a first kill. Needs a fast way to start the chain: a direct hit or strong damage over time (Essence Drain with Contagion is the known one). Dark Effigy moves to bosses. Check whether Withering Disintegration, which removes the build's own damage over time, still earns its place.
+
+- [ ] **Step 1:** Save the old spec and compiled result to `out/lich/scratch/before/`.
+- [ ] **Step 2:** Pick the clearing skill. Compile a level 90 draft and show it passes either kill route before writing the other stages. If two main skills fail, report back with the figures instead of loosening the settings.
+- [ ] **Step 3:** Write all eight stages and the guide text.
+- [ ] **Step 4:** Run `tools/compile lich` (expect `RESULT: OK`), `tools/check_targets.py lich` (expect `TARGETS: MET`) and the old `review.py` (no unexplained problems).
+- [ ] **Step 5:** A different agent reviews the build: supports apply, conditions are ones the player can keep up, estimates are recomputed from their source. Fixes go back to the author.
+- [ ] **Step 6:** Run `tools/build_site.py --verify lich`, look at the page in a browser, commit.
+
+### Task 6: Rework Acolyte of Chayula
+
+One Opus subagent. Tasks 4, 5 and 6 may run in parallel: each touches only its own `builds/<slug>.json` and `out/<slug>/`, and the controller commits.
+
+**Files:** Modify `builds/acolyte-of-chayula.json`.
+
+**Interfaces:** Consumes: `design/author-brief.md`, `tools/AUTHORING.md`, `tools/check_targets.py`.
+
+**Starting point:** The Keeper of the Flame does the killing and Path of Building cannot compute it. The old hand estimate is about 19,500 per Storm Wave hit with 5 flames and 28,000 with 10, at roughly 1.3 attacks per second, so normal monsters take two hits. The player has no attack. The campaign tree takes about 24 defence passives against 11 damage ones, and Acts 3 to 5 are slow. Give the player a damage skill of their own beside the Keeper, and do not rest the kill time on the Keeper estimate alone.
+
+- [ ] **Step 1:** Save the old spec and compiled result to `out/acolyte-of-chayula/scratch/before/`.
+- [ ] **Step 2:** Pick the clearing skill. Compile a level 90 draft and show it passes either kill route before writing the other stages. If two main skills fail, report back with the figures instead of loosening the settings.
+- [ ] **Step 3:** Write all eight stages and the guide text.
+- [ ] **Step 4:** Run `tools/compile acolyte-of-chayula` (expect `RESULT: OK`), `tools/check_targets.py acolyte-of-chayula` (expect `TARGETS: MET`) and the old `review.py` (no unexplained problems).
+- [ ] **Step 5:** A different agent reviews the build: supports apply, conditions are ones the player can keep up, estimates are recomputed from their source. Fixes go back to the author.
+- [ ] **Step 6:** Run `tools/build_site.py --verify acolyte-of-chayula`, look at the page in a browser, commit.
 
 ### Task 7: Before-and-after report, then stop
 
