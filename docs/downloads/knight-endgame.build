@@ -1,7 +1,7 @@
 {
- "name": "Shield and Squire (endgame)",
+ "name": "Hammer and Squire (endgame)",
  "author": "Low-button builds",
- "description": "Your Squire swings a two-hand mace and does the killing. You carry the shield and the auras. From level 22 you press nothing in maps; on bosses you can raise the shield to block and to feed the Squire.",
+ "description": "Jump into the pack with Leap Slam, which hits everything around your landing point. Switch to Sunder on bosses. Your Squire fights beside you and breaks Armour. In maps the maul moves to one hand and a tower shield joins it.",
  "ascendancy": "Duelist2",
  "passives": [
   {
@@ -9,46 +9,283 @@
    "weapon_set": 0
   },
   {
-   "id": "armour_and_evasion1",
+   "id": "attack_speed2_",
    "weapon_set": 0
   },
   {
-   "id": "armour_and_evasion25",
+   "id": "attack_speed14",
    "weapon_set": 0
   },
   {
-   "id": "armour_and_evasion3",
+   "id": "projectiles21_",
    "weapon_set": 0
   },
   {
-   "id": "duelist_mercenary_notable1",
+   "id": "duelist_mercenary_notable2",
    "weapon_set": 0
   },
   {
-   "id": "life_regeneration24",
+   "id": "projectiles7",
    "weapon_set": 0
   },
   {
-   "id": "life_regeneration17_",
+   "id": "projectiles6__",
    "weapon_set": 0
   },
   {
-   "id": "strength32",
+   "id": "projectiles28_",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectiles4__",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity30_",
    "weapon_set": 0,
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "strength31",
+   "id": "dexterity69",
    "weapon_set": 0,
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "strength86",
+   "id": "melee23_",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee24_",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee37_",
+   "weapon_set": 0
+  },
+  {
+   "id": "strength37",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "strength36",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "two_handed7",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed5_",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed6",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed20",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed17",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed18",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed15",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee21",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee22",
+   "weapon_set": 0
+  },
+  {
+   "id": "melee36_",
+   "weapon_set": 0
+  },
+  {
+   "id": "strength38",
    "weapon_set": 0,
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "strength27",
+   "id": "strength39_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "armour_break28",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_break29",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_break37",
+   "weapon_set": 0
+  },
+  {
+   "id": "dexterity70",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "dexterity66",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attack7",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack10",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack11",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed14",
+   "weapon_set": 0
+  },
+  {
+   "id": "strength40_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "AscendancyDuelist2Small3",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyDuelist2Notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "strength41",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength42",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength22",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength21",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "two_handed1",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed2",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed3",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed4",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed8",
+   "weapon_set": 0
+  },
+  {
+   "id": "strength15",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes32",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attributes48",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength68",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "slow_attacks2_",
+   "weapon_set": 0
+  },
+  {
+   "id": "slow_attacks3",
+   "weapon_set": 0
+  },
+  {
+   "id": "slow_attacks5",
+   "weapon_set": 0
+  },
+  {
+   "id": "slow_attacks10",
+   "weapon_set": 0
+  },
+  {
+   "id": "strength67",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "AscendancyDuelist2Small6",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyDuelist2Notable6",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes71",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "strength65_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "mace13",
+   "weapon_set": 0
+  },
+  {
+   "id": "mace12",
+   "weapon_set": 0
+  },
+  {
+   "id": "mace15",
+   "weapon_set": 0
+  },
+  {
+   "id": "strength23",
    "weapon_set": 0,
    "additional_text": "Allocate Strength"
   },
@@ -62,14 +299,6 @@
    "weapon_set": 0
   },
   {
-   "id": "armour_and_evasion26",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion28",
-   "weapon_set": 0
-  },
-  {
    "id": "armour14",
    "weapon_set": 0
   },
@@ -78,121 +307,64 @@
    "weapon_set": 0
   },
   {
-   "id": "block7_",
+   "id": "armour_and_evasion4",
    "weapon_set": 0
   },
   {
-   "id": "block15",
+   "id": "armour_and_evasion13",
    "weapon_set": 0
   },
   {
-   "id": "attributes64",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "strength40_",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "strength50",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength79",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength76",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes59_",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength75",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "auras20",
+   "id": "warcries9",
    "weapon_set": 0
   },
   {
-   "id": "auras21",
+   "id": "warcries7_",
    "weapon_set": 0
   },
   {
-   "id": "auras23",
+   "id": "aftershock7",
    "weapon_set": 0
   },
   {
-   "id": "attack_speed28",
+   "id": "aftershock5",
    "weapon_set": 0
   },
   {
-   "id": "attack_speed29",
+   "id": "aftershock3",
    "weapon_set": 0
   },
   {
-   "id": "attack_speed4",
+   "id": "armour5",
    "weapon_set": 0
   },
   {
-   "id": "attack_speed33",
+   "id": "marauder_brute_notable1",
    "weapon_set": 0
   },
   {
-   "id": "life_regeneration33",
+   "id": "melee54",
    "weapon_set": 0
   },
   {
-   "id": "life_regeneration35",
+   "id": "melee55",
    "weapon_set": 0
   },
   {
-   "id": "life_regeneration34",
+   "id": "passive_keystone_unwavering_stance_",
    "weapon_set": 0
   },
   {
-   "id": "life_regeneration4_",
+   "id": "jewel_slot1986",
    "weapon_set": 0
   },
   {
-   "id": "stun_threshold7",
+   "id": "armour23",
    "weapon_set": 0
   },
   {
-   "id": "AscendancyDuelist2Small3",
+   "id": "armour27",
    "weapon_set": 0
-  },
-  {
-   "id": "AscendancyDuelist2Notable1",
-   "weapon_set": 0
-  },
-  {
-   "id": "stun_threshold11",
-   "weapon_set": 0
-  },
-  {
-   "id": "life_regeneration25",
-   "weapon_set": 0
-  },
-  {
-   "id": "strength36",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "strength37",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
   },
   {
    "id": "attributes30_",
@@ -205,267 +377,24 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "spell_suppression8",
+   "id": "movement_speed8_",
    "weapon_set": 0
   },
   {
-   "id": "spell_suppression14",
+   "id": "movement_speed11",
    "weapon_set": 0
   },
   {
-   "id": "attributes42",
+   "id": "strength27",
    "weapon_set": 0,
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "dexterity73",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes46",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes60",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "dexterity71",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes47",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "dexterity64",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "duelist_minions3_",
+   "id": "area_attacks22",
    "weapon_set": 0
   },
   {
-   "id": "duelist_minions4",
-   "weapon_set": 0
-  },
-  {
-   "id": "duelist_minions5_",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyDuelist2Small2",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyDuelist2Notable10_",
-   "weapon_set": 0
-  },
-  {
-   "id": "companions19_",
-   "weapon_set": 0
-  },
-  {
-   "id": "companions21",
-   "weapon_set": 0
-  },
-  {
-   "id": "strength23",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "strength22",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "armour19",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour8",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour11",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour12",
-   "weapon_set": 0
-  },
-  {
-   "id": "attributes44",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength78_",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "armour_and_evasion46",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion48",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion55",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion52",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion50",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion53",
-   "weapon_set": 0
-  },
-  {
-   "id": "attributes82",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength73",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes58",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength104",
-   "weapon_set": 0
-  },
-  {
-   "id": "strength102",
-   "weapon_set": 0
-  },
-  {
-   "id": "duelist_minions9",
-   "weapon_set": 0
-  },
-  {
-   "id": "shield21",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion42_",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion43",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion44",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion39",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion41",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion35_",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion36_",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion37",
-   "weapon_set": 0
-  },
-  {
-   "id": "armour_and_evasion45",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyDuelist2Small6",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyDuelist2Notable6",
-   "weapon_set": 0
-  },
-  {
-   "id": "strength82",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "dexterity79",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "strength81",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "dexterity77",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes8_",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "dexterity76",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "passive_keystone_emergency_aid",
-   "weapon_set": 0
-  },
-  {
-   "id": "duelist_minions1",
-   "weapon_set": 0
-  },
-  {
-   "id": "duelist_minions8",
-   "weapon_set": 0
-  },
-  {
-   "id": "duelist_minions11",
-   "weapon_set": 0
-  },
-  {
-   "id": "companions33",
-   "weapon_set": 0
-  },
-  {
-   "id": "companions4",
-   "weapon_set": 0
-  },
-  {
-   "id": "duelist_minions2",
+   "id": "area_attacks28",
    "weapon_set": 0
   },
   {
@@ -477,159 +406,220 @@
    "weapon_set": 0
   },
   {
-   "id": "shield23",
-   "weapon_set": 0
-  },
-  {
-   "id": "shield25",
-   "weapon_set": 0
-  },
-  {
-   "id": "being_surrounded5",
-   "weapon_set": 0
-  },
-  {
-   "id": "being_surrounded4",
-   "weapon_set": 0
-  },
-  {
-   "id": "being_surrounded9",
-   "weapon_set": 0
-  },
-  {
-   "id": "dexterity75",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "attributes37",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "companions58",
-   "weapon_set": 0
-  },
-  {
-   "id": "companions69",
-   "weapon_set": 0
-  },
-  {
-   "id": "companions54",
-   "weapon_set": 0
-  },
-  {
-   "id": "attributes48",
+   "id": "strength69",
    "weapon_set": 0,
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "passive_keystone_unwavering_stance_",
+   "id": "strength70",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "passive_keystone_giants_blood",
+   "weapon_set": 0
+  },
+  {
+   "id": "strength105",
+   "weapon_set": 0
+  },
+  {
+   "id": "strength102",
+   "weapon_set": 0
+  },
+  {
+   "id": "cooldowns2",
+   "weapon_set": 0
+  },
+  {
+   "id": "cooldowns20",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes6",
+   "weapon_set": 0,
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "armour47",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour46",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour48",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour49",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour34",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyDuelist2Small2",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyDuelist2Notable10_",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour25",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour33",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion30_",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion31",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion34",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion32",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion29",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks24",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks32",
+   "weapon_set": 0
+  },
+  {
+   "id": "enemies_on_low_life13",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks20",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks21",
    "weapon_set": 0
   }
  ],
  "skills": [
   {
-   "id": "Metadata/Items/Gem/SkillGemResonatingShield",
-   "additional_text": "Level 20. Optional, held. For bosses and dangerous rares, not for maps. Blocks every blockable hit and breaks Armour; you walk at half speed. 28.2 mana per second against 26.6 regenerated. Deadly Resolve slashes at enemies that hit you. Culling Strike II finishes rares and bosses at low life.",
+   "id": "Metadata/Items/Gems/SkillGemLeapSlam",
+   "additional_text": "Level 20. Held. Fifth socket: Momentum, 40% more damage if the leap is 2 metres or longer. Not in the printed figures.",
    "support_skills": [
-    "Metadata/Items/Gem/SupportGemDeadlyResolve",
-    "Metadata/Items/Gems/SupportGemInspirationTwo",
-    "Metadata/Items/Gems/SupportGemDemolisherTwo",
-    "Metadata/Items/Gem/SupportGemSteadfastTwo",
-    "Metadata/Items/Gem/SupportGemCullingStrikeTwo"
+    "Metadata/Items/Gems/SupportGemBrutalityThree",
+    "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+    "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+    "Metadata/Items/Gems/SupportGemMomentum",
+    "Metadata/Items/Gems/SupportGemInspirationTwo"
    ]
   },
   {
-   "id": "Metadata/Items/Gem/SkillGemMagmaBarrier",
-   "additional_text": "Level 20. Automatic. 30 Spirit. 25% increased Block chance at all times. Its lava burst and Endurance Charge need a block with the shield raised."
-  },
-  {
-   "id": "Metadata/Items/Gem/SkillGemOverwhelmingPresence",
-   "additional_text": "Level 20. Automatic aura, 30 Spirit. Enemies near you are easier to stun, for you and for the Squire's slams. Vitality II adds 2% Life regeneration per second for 40 Spirit.",
+   "id": "Metadata/Items/Gems/SkillGemSunder",
+   "additional_text": "Level 20. Held, on bosses only. Aftershock II and Heavy Swing together.",
    "support_skills": [
-    "Metadata/Items/Gems/SupportGemVitalityTwo"
+    "Metadata/Items/Gems/SupportGemBrutalityThree",
+    "Metadata/Items/Gems/SupportGemAftershockTwo",
+    "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+    "Metadata/Items/Gems/SupportGemHeavySwing",
+    "Metadata/Items/Gems/SupportGemInspirationTwo"
    ]
   },
   {
-   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
-   "additional_text": "Level 20. Automatic. 30 Spirit. Heals you every 8 to 9 seconds and removes Curses and Elemental Ailments. 628 Life every 8.1 seconds at level 20."
+   "id": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
+   "additional_text": "Level 20. Automatic. A kill with enough overkill Ignites enemies nearby. Not in the printed damage."
   },
   {
    "id": "Metadata/Items/Gem/SkillGemWarBanner",
-   "additional_text": "Level 4. 30 Spirit. 25% more Attack damage and 25% increased Attack Speed for the Squire near it, for 12.5 seconds. Optional press on bosses. It stays at level 4 on purpose: higher levels need Dexterity and only widen it. Refraction II adds 30% of Armour against elemental hits near the banner, for 10 Spirit.",
-   "support_skills": [
-    "Metadata/Items/Gem/SupportGemRefractionTwo"
-   ]
+   "additional_text": "Level 4. Optional press on bosses. Place it when its Glory is full: 25% more Attack damage and 25% increased Attack Speed for 12.5 seconds. Stays at level 4: higher levels need Dexterity."
   },
   {
-   "id": "Metadata/Items/Gem/SkillGemScavengedPlating",
-   "additional_text": "Level 20. Automatic. 30 Spirit. Works while you hold the shield: each enemy whose Armour you fully break gives stacks of 4% more Armour. A boss gives all 10 at once."
+   "id": "Metadata/Items/Gem/SkillGemAttrition",
+   "additional_text": "Level 4. Automatic. More damage to rares and bosses the longer they are near you, then Culling Strike. Stays at level 4: higher levels need Dexterity. Not in the printed damage."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemMagmaBarrier",
+   "additional_text": "Level 20. Automatic. 25% increased Block chance. Its lava burst needs a raised shield, so ignore it."
   }
  ],
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Rattling Sceptre}}\n<grey>{Grants Skill: Level 19 Skeletal Warrior Minion}\n<grey>{Allies in your Presence deal 108% increased Damage}\n<grey>{Allies in your Presence deal 15 to 26 added Attack Physical Damage}\n<grey>{Allies in your Presence have 15% increased Attack Speed}\n<grey>{71% increased Presence Area of Effect}\n<grey>{Allies in your Presence have +13% to all Elemental Resistances}\n\nThe one item of your own worth crafting on. Both ally damage prefixes, ally Attack Speed, Presence area and ally resistances. See the crafting section."
+   "additional_text": "<yellow>{<b>{Massive Greathammer}}\n<grey>{158% increased Physical Damage}\n<grey>{Adds 40 to 68 Physical Damage}\n<grey>{24% increased Attack Speed}\n<grey>{+4 to Level of all Melee Skills}\n<grey>{35% reduced Attribute Requirements}\n\nMassive Greathammer (level 77) with Attack Speed. Keep the reduced Attribute Requirements."
   },
   {
    "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Tawhoan Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+188 to maximum Life}\n<grey>{104% increased Armour}\n<grey>{+236 to Armour}\n<grey>{+38% to Cold Resistance}\n<grey>{+280 to Stun Threshold}\n\nMust be a Tower Shield or another Strength shield. Armour on it also feeds the shockwave and Magma Spray damage."
+   "additional_text": "<yellow>{<b>{Tawhoan Tower Shield}}\n<grey>{Grants Skill: Raise Shield}\n<grey>{+186 to maximum Life}\n<grey>{104% increased Armour}\n<grey>{+262 to Armour}\n<grey>{+38% to Cold Resistance}\n<grey>{+22% to Chaos Resistance}\n\nLargest Armour base you can wear, with life and resistances. Its armour also feeds block, Guard and Combatant."
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Conqueror Plate}}\n<grey>{Intimidate enemies when they Hit you}\n<grey>{+205 to maximum Life}\n<grey>{104% increased Armour}\n<grey>{+236 to Armour}\n<grey>{+38% to Lightning Resistance}\n<grey>{+280 to Stun Threshold}\n\nConqueror Plate has the same base Armour as the level 75 and 80 bases and keeps the Intimidate implicit."
+   "additional_text": "<yellow>{<b>{Abyssal Cuirass}}\n<grey>{+205 to maximum Life}\n<grey>{104% increased Armour}\n<grey>{+262 to Armour}\n<grey>{+38% to Lightning Resistance}\n<grey>{+31 to Strength}\n\nNewest Strength base: Sturdy Metal adds 80% increased Armour from it. Life, then the resistance you miss."
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Imperial Greathelm}}\n<grey>{+170 to maximum Life}\n<grey>{90% increased Armour}\n<grey>{+38% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n<grey>{+22% to Chaos Resistance}\n\nLife, Armour, two resistances, Chaos Resistance."
+   "additional_text": "<yellow>{<b>{Paragon Greathelm}}\n<grey>{+162 to maximum Life}\n<grey>{90% increased Armour}\n<grey>{+38% to Fire Resistance}\n<grey>{+39% to Cold Resistance}\n\nLife and two resistances. In maps increased Armour as well."
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Massive Mitts}}\n<grey>{+152 to maximum Life}\n<grey>{90% increased Armour}\n<grey>{+38% to Lightning Resistance}\n<grey>{+30 to Strength}\n<grey>{+22% to Chaos Resistance}\n\nLife, Armour, a resistance, Strength, Chaos Resistance."
+   "additional_text": "<yellow>{<b>{Vaal Mitts}}\n<grey>{Adds 13 to 24 Physical Damage to Attacks}\n<grey>{+142 to maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{15% increased Attack Speed}\n\n+ to Level of all Melee Skills. Added Physical Damage until Act 4, Attack Speed from level 60. Mana leech fits here from Act 4."
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Tasalian Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+152 to maximum Life}\n<grey>{+38% to Cold Resistance}\n<grey>{+280 to Stun Threshold}\n<grey>{+22% to Chaos Resistance}\n\nMovement Speed, Life, a resistance, Stun Threshold, Chaos Resistance."
+   "additional_text": "<yellow>{<b>{Vaal Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{+38% to Lightning Resistance}\n<grey>{+22% to Chaos Resistance}\n\nMovement speed first, then life and a resistance."
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{28% increased Mana Regeneration Rate}\n<grey>{+152 to maximum Life}\n<grey>{+38% to Lightning Resistance}\n<grey>{+31 to Strength}\n<grey>{+22% to Chaos Resistance}\n\nLife, a resistance, Strength, Chaos Resistance. Minion levels are not worth a suffix here."
+   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+14 to Strength}\n<grey>{+48 to Spirit}\n<grey>{+142 to maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+31 to Strength}\n\nAmber Amulet for Strength, with + to Level of all Melee Skills. In maps look for Spirit too."
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{+134 to maximum Life}\n<grey>{+38% to Lightning Resistance}\n<grey>{+25% to Chaos Resistance}\n<grey>{+28 to Strength}\n\nResistance ring with Life, Chaos Resistance and Strength."
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{Adds 13 to 24 Physical Damage to Attacks}\n<grey>{+128 to maximum Life}\n<grey>{Leech 6.5% of Physical Attack Damage as Mana}\n<grey>{+38% to Cold Resistance}\n\nAdded Physical Damage to Attacks, life and a resistance."
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+28% to Cold Resistance}\n<grey>{+134 to maximum Life}\n<grey>{+38% to Fire Resistance}\n<grey>{+25% to Chaos Resistance}\n<grey>{+28 to Strength}\n\nResistance ring with Life, Chaos Resistance and Strength."
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+28% to Lightning Resistance}\n<grey>{Adds 13 to 24 Physical Damage to Attacks}\n<grey>{+128 to maximum Life}\n<grey>{Gain 24 Mana per enemy killed}\n<grey>{+38% to Fire Resistance}\n\nAdded Physical Damage to Attacks, life, Mana per enemy killed (21-27 from item level 56) and a resistance. The mana pays for leaps."
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{Has 3 Charm Slots}\n<grey>{27% increased Stun Threshold}\n<grey>{+170 to maximum Life}\n<grey>{+320 to Armour}\n<grey>{+38% to Fire Resistance}\n<grey>{+290 to Stun Threshold}\n<grey>{+31 to Strength}\n\nLife, flat Armour, a resistance, Stun Threshold, Strength."
+   "additional_text": "<yellow>{<b>{Heavy Belt}}\n<grey>{25% increased Stun Threshold}\n<grey>{+170 to maximum Life}\n<grey>{+290 to Armour}\n<grey>{+22% to Chaos Resistance}\n<grey>{+32 to Strength}\n\nLife and the resistances you miss."
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nKeep the best Life Flask base your level allows. The Squire drinks from it through Emergency Aid, so do not empty it for small wounds."
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nHighest life flask you can use."
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nFor long holds of the shield. In maps you spend no mana.",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nHighest mana flask you can use. Press it if a long fight empties you.",
    "slot_x": 1
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<white>{<b>{Stone Charm}}\n<grey>{Used when you become Stunned}\n\nFires by itself when you are Stunned and stops further stuns for a moment.",
+   "additional_text": "<white>{<b>{Stone Charm}}\n\nStone Charm: used when you become Stunned.",
    "slot_x": 2
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<white>{<b>{Thawing Charm}}\n<grey>{Used when you become Frozen}\n\nFires by itself when you are Frozen. Freeze is the other way a blocker gets locked in place.",
+   "additional_text": "<white>{<b>{Thawing Charm}}\n\nThawing Charm: used when you become Frozen.",
    "slot_x": 3
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<white>{<b>{Amethyst Charm}}\n<grey>{Used when you take Chaos damage from a Hit}\n\nFires by itself on a Chaos hit. Your Armour does least against Chaos.",
+   "additional_text": "<white>{<b>{Amethyst Charm}}\n\nAmethyst Charm against Chaos hits.",
    "slot_x": 4
   }
  ]

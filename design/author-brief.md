@@ -93,7 +93,7 @@ Your build must play differently from these. This is each one's main engine:
 - Martial Artist: unarmed Hollow Form with Falling Thunder, bells.
 - Infernalist: Infernal Hounds, Demon Magus, Raging Spirits.
 - Oracle: Ancestral Warrior Totems with Earthquake.
-- Knight: Summon Squire with Sunder.
+- Knight: Leap Slam with a maul on packs, Sunder on bosses, a Squire beside.
 - Witchhunter: a held crossbow attack, Zealous Inquisition explosions.
 - Invoker: Comet from Cast on Minion Death, fed by burning Skeletal Warriors.
 - Deadeye: Bow Shot, Freezing Mark, Mirage Deadeye with Ice Shot, Herald of Ice.

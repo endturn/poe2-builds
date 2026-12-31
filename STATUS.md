@@ -11,7 +11,7 @@ Working notes for whoever picks this up next. Every ascendancy now has a publish
 
 ## Damage-first rework
 
-The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Three builds are reworked on branch `damage-first-rework`; the other 23 wait for the guild leader's answer. Check a build with `tools/check_targets.py <slug>`.
+The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Five builds are reworked on branch `damage-first-rework`; the other 21 wait for the guild leader's answer. Check a build with `tools/check_targets.py <slug>`.
 
 ## Builds
 
@@ -25,7 +25,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 | acolyte-of-chayula (Purple Fissure) | Reworked for damage on 2026-12-31, reviewed, not pushed |
 | infernalist (Ember Pack) | Published. The review found it is a variant of the ladder's standard Infernalist, not an original chassis; the guide says so |
 | oracle (Totem Grove Oracle) | Published. One button from level 52; a two-button mace character before that |
-| knight (Shield and Squire) | Published. Nothing pressed in maps; up to two buttons on bosses |
+| knight (Hammer and Squire) | Reworked for damage on 2026-12-31, reviewed, not pushed. Leap Slam timing is unpublished; the level 90 boss figure needs about a fifth of the Aftershocks to land |
 | witchhunter (Chain-Reaction Inquisitor) | Published. One held key |
 | invoker (Bonefire Comet) | Published. The trigger loop rests on one untested reading of the game data (a skeleton that burns itself to death counts as a kill); the guide says to test it at level 26 |
 | deadeye (Frostmark Archer) | Published. One held key |

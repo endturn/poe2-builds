@@ -110,3 +110,18 @@ infernalist | 1388 | 1.49 | 11.41 | 118 | 1789 | 16162 | [10, 12] | [2, 26] | 0/
 knight | 364 | 1.59 | 42.77 | 63 | 452 | 31637 | [7, 19] | [3, 23] | 0/0-2 | Resonating Shield
 oracle | 0 | 1.29 | inf | 0 | 0 | 10733 | [17, 3] | [18, 8] | 1/1 | Ancestral Warrior Totem
 ```
+
+## Second batch: Knight and Warbringer
+
+Reworked after this table was made, so their rows above show the old builds. Reviewed, not play-tested.
+
+| | Knight old | new | Warbringer old | new |
+|---|---|---|---|---|
+| Clearing hit on a normal Tier 15 monster (24,852 life) | 364 (without the Squire) | 48,855 | 8,473 | 41,635 |
+| Boss damage per second, level 65 | 63 (without the Squire) | 48,618 | 6,884 (shockwave only) | 35,555 (estimate) |
+| Boss damage per second, level 90 | 452 (without the Squire) | 161,157 | 15,521 (shockwave only) | 108,364 (estimate) |
+| Spread pack of 12, level 90 (simulated) | not worked out | 1.9-2.7 s | not worked out | 1.1-2.4 s, up to 2.9 s if they stand still |
+| Effective hit pool, level 90 | 31,637 | 22,276 | 51,583 | 33,042 |
+| Buttons, maps / bosses | 0 / 0-2 | 1-2 / 1-2 | 1 / 1-2 | 2 / 2-3 |
+
+Below target: the Knight's boss damage at 90 is 84,376 if no Aftershock lands. The Warbringer's is about 65,000 on a moving boss and about 61,000 if neither the Shield Wave nor the doubled wall works as inferred.
