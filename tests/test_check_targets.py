@@ -36,6 +36,16 @@ def build(estimates=None, boss=None, buttons=None, **hit):
     compiled = {"ok": True, "stages": [
         {"id": i, "level": 90, "nodes": [], "stats": stats.get(i, {}), "opening": opening()} for i in STAGES]}
     compiled["stages"][-1]["opening"] = opening(**(hit or {"average": 50000, "speed": 1}))
+    for phase in (0, 2):  # one damage passive in each phase: a phase without any is a problem
+        compiled["stages"][phase]["nodes"] = [{"stats": [DAMAGE], "stage": phase + 1}]
+    return spec, compiled
+
+
+def unplanned():
+    """A build that meets every target but has no passives yet, for the balance tests."""
+    spec, compiled = build()
+    for stage in compiled["stages"]:
+        stage["nodes"] = []
     return spec, compiled
 
 
@@ -103,15 +113,34 @@ def test_dot_never_helps_the_computed_route():
     assert any("kill_time" in p for p in found), found
 
 
+def both(seconds=0.2, blue=0.5):
+    return {"kill_time": estimate(seconds), "kill_time_blue": estimate(blue)}
+
+
 def test_dot_with_estimate():
-    assert problems({"kill_time": estimate(0.2)}, dot=100000) == []
-    assert problems({"kill_time": estimate(0.25)}, dot=100000) == []
-    found = problems({"kill_time": estimate(0.3)}, dot=100000)
-    assert any("normal monster" in p for p in found)
+    assert problems(both(0.2), dot=100000) == []
+    assert problems(both(0.25), dot=100000) == []
+    one(problems(both(0.3), dot=100000), "normal monster", "0.30")
+
+
+def test_blue_needs_its_own_estimate():
+    one(problems({"kill_time": estimate(0.2)}, dot=100000), "Blue monster", "kill_time_blue")
+    assert problems(both(0.2, 0.5), dot=100000) == []
+    one(problems(both(0.2, 0.51), dot=100000), "Blue monster", "0.51")
+    found = problems({"kill_time": estimate(0.2), "kill_time_blue": estimate(0.4, "")}, dot=100000)
+    assert any("kill_time_blue has no source" in p for p in found), found
+    assert any("Blue monster" in p for p in found)
+
+
+def test_blue_computed_needs_no_estimate():
+    # Three hits at 4 per second: a blue monster dies in 0.5 s. The normal one (0.25 s) too.
+    assert problems({"kill_time": estimate(0.2)}, average=20000, speed=4) == []
+    # A computed blue pass with a normal monster that needs the estimate.
+    assert problems({"kill_time": estimate(0.2)}, average=40000, speed=1) == []
 
 
 def test_kill_time_estimate_beside_a_computed_hit():
-    assert problems({"kill_time": estimate(0.2)}, minion_average=5000, minion_speed=1) == []
+    assert problems(both(0.2), minion_average=5000, minion_speed=1) == []
 
 
 def test_blue():
@@ -184,16 +213,18 @@ def test_buttons():
 
 
 def test_acts_1_2_balance():
-    spec, compiled = build()
+    spec, compiled = unplanned()
     passives(compiled, "act1", damage=7, defence=8)
     passives(compiled, "act2", defence=10)
+    passives(compiled, "act3", damage=1)
     one(check(spec, compiled), "Acts 1-2", "7 damage", "18 defence")
     passives(compiled, "act2", damage=65)  # 72 against 18 is exactly 4 to 1
     assert check(spec, compiled) == []
 
 
 def test_acts_3_6_balance():
-    spec, compiled = build()
+    spec, compiled = unplanned()
+    passives(compiled, "act1", damage=1)
     passives(compiled, "act3", damage=5, defence=3)
     passives(compiled, "act6", damage=4, defence=2)
     one(check(spec, compiled), "Acts 3-6", "9 damage", "5 defence")
@@ -202,8 +233,9 @@ def test_acts_3_6_balance():
 
 
 def test_balance_leaves_out_free_ascendancy_and_mixed_passives():
-    spec, compiled = build()
+    spec, compiled = unplanned()
     passives(compiled, "act1", damage=4, defence=1)
+    passives(compiled, "act4", damage=1)
     passives(compiled, "act1", defence=5, ascendancy="Lich")
     passives(compiled, "act1", defence=5, free=True)
     index = 0
@@ -214,14 +246,24 @@ def test_balance_leaves_out_free_ascendancy_and_mixed_passives():
 
 
 def test_balance_reason_explains_only_balance():
-    spec, compiled = build(buttons={"maps": "3", "bosses": "1"})
+    spec, compiled = unplanned()
+    spec["buttons"] = {"maps": "3", "bosses": "1"}
     passives(compiled, "act1", defence=3)
+    passives(compiled, "act3", damage=1)
     spec["balance_reason"] = "The keystone that makes the build work sits behind three life nodes."
     one(check(spec, compiled), "maps")
     _, explained = check_targets.evaluate(spec, compiled)
     one(explained, "Acts 1-2")
     spec["balance_reason"] = "  "
     assert len(check(spec, compiled)) == 2
+
+
+def test_a_phase_without_damage_passives():
+    spec, compiled = unplanned()
+    found = check(spec, compiled)
+    assert len(found) == 2 and "Acts 1-2" in found[0] and "Acts 3-6" in found[1], found
+    spec["balance_reason"] = "Every passive is on a jewel."
+    assert check(spec, compiled) == []
 
 
 def test_missing_stage_and_compile_errors():
@@ -265,6 +307,33 @@ def test_classify():
     assert kind("5% reduced Attack Speed") == "travel"
     assert kind("Gain 3 Life per enemy killed") == "defence"
     assert kind("10% increased Area of Effect") == "travel"
+    for line in ("Take 30% less Damage from Hits while Dodge Rolling",
+                 "Take 50% less Damage over Time if you've started taking Damage over Time in the past second",
+                 "Take -150 Physical Damage from Hits while you have Defiler",
+                 "Enemies Blinded by you have 15% reduced Critical Hit Chance",
+                 "Withered also causes enemies to deal 1% reduced Damage",
+                 "Enemies Pinned by you deal 25% reduced Damage",
+                 "Cannot be Critically Hit while Parrying",
+                 "+1 Life per 4 Dexterity",
+                 "7% chance to Avoid Death from Hits",
+                 "15% increased Life and Mana Recovery from Flasks",
+                 "10% of Thorns Damage Leeched as Life",
+                 "Every Rage also grants 1% increased Armour",
+                 "Gain 8% of Evasion Rating as extra Armour",
+                 "+2% to Maximum Resistances of each Elemental Damage Type you have been Hit with Recently"):
+        assert kind(line) == "defence", line
+    for line in ("Skills used while Readied have 10% increased Critical Damage Bonus",
+                 "Hits ignore Physical Damage Reduction of Pinned Enemy Monsters",
+                 "Your Hits cannot be Evaded by Heavy Stunned Enemies",
+                 "50% increased Shock Chance against Electrocuted Enemies",
+                 "Gain Physical Thorns damage equal to 8% of maximum Life while Shapeshifted",
+                 "Enemies you kill on Blood Ground have a 10% chance to explode, dealing a tenth of their maximum Life as Physical Damage"):
+        assert kind(line) == "damage", line
+    for line in ("20% increased Frenzy Charge Duration", "10% increased Power Charge Duration",
+                 "25% increased Armour Break Duration", "Take 50% more Damage over Time if you haven't started",
+                 "Hits against you have 50% more Critical Damage Bonus", "Dodge Roll cannot Avoid Damage",
+                 "200% faster start of inherent Rage loss"):
+        assert kind(line) == "travel", line
     assert kind("10% increased maximum Life", "10% increased Spell Damage") == "mixed"
     assert kind("10% increased Spell Damage and maximum Energy Shield") == "mixed"
 
@@ -294,6 +363,28 @@ def test_command_met_and_missed(tmp_path, capsys):
     assert "100,000" in text and "150,000" in text  # computed and estimated side by side
     code, text = run_cli(tmp_path, capsys, *build(average=10))
     assert code == 1 and "TARGETS: MISSED" in text
+
+
+def test_command_names_the_estimates_a_pass_rests_on(tmp_path, capsys):
+    spec, compiled = build({"kill_time": estimate(0.2, "Contagion's page"), "kill_time_blue": estimate(0.4, "its spread"),
+                            "boss_dps": estimate(150000, "three totems")}, dot=100000)
+    code, text = run_cli(tmp_path, capsys, spec, compiled)
+    assert code == 0
+    assert "relies on estimates.kill_time (maps-late): Contagion's page" in text
+    assert "relies on estimates.kill_time_blue (maps-late): its spread" in text
+    assert "relies on estimates.boss_dps (maps-late): three totems" in text
+    assert "kill s" in text and "est blue" in text and "0.40" in text
+    # An estimate that the computed figures make unnecessary is not relied on.
+    code, text = run_cli(tmp_path, capsys, *build({"kill_time": estimate(0.2), "hit": estimate(50000)}))
+    assert code == 0 and "relies on" not in text
+    code, text = run_cli(tmp_path, capsys, *build({"hit": estimate(50000, "gem page")}, average=0))
+    assert code == 0 and "relies on estimates.hit (maps-late): gem page" in text
+
+
+def test_table_shows_a_minions_damage_over_time():
+    spec, compiled = build(speed=2, minion_dot=4321)
+    row = next(line for line in check_targets.table(spec, compiled).splitlines() if line.startswith("maps-late"))
+    assert "4,321" in row, row
 
 
 def test_command_without_a_usable_result(tmp_path, capsys):

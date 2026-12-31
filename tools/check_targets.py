@@ -40,24 +40,32 @@ DEFENCE = re.compile(
     r"hits taken|immune to", re.I)
 # Lines that only protect, although they speak of damage.
 ONLY_DEFENCE = re.compile(
-    r"armour also applies|damage prevented|^prevent |damage reduction|^defend with|"
+    r"armour also applies|damage prevented|^prevent |^(?!hits ignore).*damage reduction|^defend with|"
     r"enemies hitting you|immune to|armour break taken|enem\w+ .*(accuracy|deal critical)|"
-    r"^(minions?|totems?) .*(\blife\b|resist|reviv)", re.I)
+    r"^(minions?|totems?) .*(\blife\b|resist|reviv)|^take (\d+% less|-\d+)|cannot be critically hit|"
+    r"\+\d+ life\b|avoid death|increased [\w ]*recovery from flasks|leeched as life|"
+    r"also grants .*(armour|evasion|threshold)|as extra armour|maximum resistances|"
+    r"enem\w+ .*(deal \d+% (reduced|less)|(reduced|less) critical)", re.I)
 # Stat text that raises the damage dealt. Area, range, duration, slows and buildup are left
 # out: they are neither, so they cannot be used to pad the damage count.
 DAMAGE = re.compile(
     r"\bdamage\b|(attack|cast|skill|use|reload|warcry|totem placement) speed|"
     r"attack and cast speed|critical|penetrat|magnitude|chance to (inflict )?(poison|bleed|ignite|shock)|"
-    r"chance to (inflict|aggravate)|gain .* as extra|\brage\b|(power|frenzy) charge|"
+    r"chance to (inflict|aggravate)|(shock|ignite|poison|bleeding) chance|to be aggravated|gain .* as extra|\brage\b|(power|frenzy) charge|"
     r"level of all .*skills|accuracy|exposure|additional projectile|fire .* additional|"
     r"cooldown recovery|culling|aftershock|are withered", re.I)
 # The effect is on the enemy and raises what it takes, whatever other words the line has.
 ON_ENEMY = re.compile(r"penetrat|break\w* .*armour|armour break|broken armour|^break |"
                       r"resistances? of enemies|you inflict .*damage taken|"
-                      r"enem\w+ .*(resistances?|damage taken|take .*damage)|exposure", re.I)
+                      r"enem\w+ .*(resistances?|damage taken|take .*damage)|exposure|"
+                      r"explode|^tenth of|corrupted blood per second|^hits ignore|ignore enemy armour|"
+                      r"cannot be evaded|thorns damage equal", re.I)
 # Neither: a slower, weaker or forbidden something of one's own, or a slow on the enemy.
-NEITHER = re.compile(r"slow magnitude|effect of (arcane surge|archon)|^never |deal no damage|^no rage", re.I)
+NEITHER = re.compile(r"slow magnitude|effect of (arcane surge|archon)|^never |deal no damage|^no rage|rage loss|"
+                     r"dodge roll cannot avoid|^take \d+% more|against you have \d+% more|cannot recharge", re.I)
 DOWNSIDE = re.compile(r"\b(reduced|less|slower)\b", re.I)
+# A longer duration is not more damage.
+DURATION = re.compile(r"\b(increased|reduced|more|less) [\w, ]*duration\b", re.I)
 BENEFIT = re.compile(r"\bon you\b|taken|against you|slowing|penalty|cost", re.I)
 # A condition is not the effect: "while holding a Shield", "per 1% Chance to Block".
 CONDITION = re.compile(r"\b(while|whilst|if|when|per|during|for each|for every|against enemies|after)\b.*$", re.I)
@@ -66,12 +74,16 @@ LEADING_CONDITION = re.compile(r"^(while|if|when|after|during)\b[^,]*,\s*", re.I
 
 def line_kinds(line):
     """What one stat line adds to: a set holding "damage", "defence", both or neither."""
-    effect = CONDITION.sub("", LEADING_CONDITION.sub("", line)) or line
+    # "Skills used while Readied have ...": the words after the condition are still the effect.
+    effect = re.sub(r"\bused (while|if) \w+", "", line, flags=re.I)
+    effect = CONDITION.sub("", LEADING_CONDITION.sub("", effect)) or effect
     if ONLY_DEFENCE.search(effect):
         return {"defence"}
     if NEITHER.search(effect) or (DOWNSIDE.search(effect) and not BENEFIT.search(effect)):
         return set()
     if ON_ENEMY.search(effect):
+        if DURATION.search(effect):
+            return set()
         return {"damage"}
     kinds = set()
     # "Damage taken" and "Damage from Hits" describe what arrives, not what is dealt.
@@ -79,7 +91,7 @@ def line_kinds(line):
                    r"damage (bonus )?from (critical )?hits", "taken", effect, flags=re.I)
     if DEFENCE.search(effect):
         kinds.add("defence")
-    if DAMAGE.search(dealt) and not re.search(r"against you|\bon you\b|taken\b", dealt, re.I):
+    if DAMAGE.search(dealt) and not DURATION.search(dealt) and not re.search(r"against you|\bon you\b|taken\b", dealt, re.I):
         kinds.add("damage")
     return kinds
 
@@ -156,6 +168,8 @@ def boss_dps(compiled_stage):
 
 # ---------- the checks ----------
 
+ESTIMATES = ("hit", "kill_time", "kill_time_blue", "boss_dps")
+
 def read_estimates(spec_stage, problems):
     """The stage's usable estimates, {name: value}. One without a source is rejected."""
     usable = {}
@@ -167,8 +181,8 @@ def read_estimates(spec_stage, problems):
         entry = entry if isinstance(entry, dict) else {}
         value, source = entry.get("value"), entry.get("source")
         where = f"{spec_stage.get('id')}: estimates.{name}"
-        if name not in ("hit", "kill_time", "boss_dps"):
-            problems.append(f"{where} is not a known estimate (hit, kill_time, boss_dps)")
+        if name not in ESTIMATES:
+            problems.append(f"{where} is not a known estimate ({', '.join(ESTIMATES)})")
         elif not isinstance(source, str) or not source.strip():
             problems.append(f"{where} has no source; say where the figure comes from")
         elif isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value) or value < 0:
@@ -178,31 +192,40 @@ def read_estimates(spec_stage, problems):
     return usable
 
 
-def check_kill(opening, estimates, problems):
-    """The level 90 targets: a normal and a blue monster die almost at once."""
+def check_kill(opening, estimates, problems, relied):
+    """The level 90 targets: a normal and a blue monster die almost at once.
+
+    Each estimate a pass rests on is added to relied.
+    """
     routes = opening_routes(opening)
     computed = any(average > 0 for average, _, _ in routes)
     big_hit = max(average for average, _, _ in routes)
     # An estimated hit stands in only where Path of Building computes none.
     if not computed:
         big_hit = estimates.get("hit", 0)
-    estimated = estimates.get("kill_time")
 
     failures = []
-    for name, life, limit, share in (("normal monster", NORMAL_LIFE, NORMAL_SECONDS, 1),
-                                     ("Blue monster", BLUE_LIFE, BLUE_SECONDS, BLUE_LIFE / NORMAL_LIFE)):
+    # A normal monster's kill time says nothing certain about a blue one: each has its own.
+    for name, life, limit, key in (("normal monster", NORMAL_LIFE, NORMAL_SECONDS, "kill_time"),
+                                   ("Blue monster", BLUE_LIFE, BLUE_SECONDS, "kill_time_blue")):
         seconds = best_seconds(opening, life)
-        # The kill_time estimate is for a normal monster; a blue one has twice the life.
-        if big_hit >= HIT_TARGET or seconds <= limit or (estimated is not None and estimated * share <= limit):
+        if big_hit >= HIT_TARGET or seconds <= limit:
+            if not computed and big_hit >= HIT_TARGET:
+                relied.append(("hit", KILL_STAGE))
             continue
-        with_dot = best_seconds(opening, life, with_dot=True)
+        estimated = estimates.get(key)
+        if estimated is not None and estimated <= limit:
+            relied.append((key, KILL_STAGE))
+            continue
         if estimated is not None:
-            why = f"estimates.kill_time gives {estimated * share:.2f} s, the limit is {limit} s"
-        elif with_dot <= limit:
+            why = f"estimates.{key} gives {estimated:.2f} s, the limit is {limit} s"
+        elif key == "kill_time_blue" and "kill_time" in estimates:
+            why = f"give a worked estimates.{key} with its source (estimates.kill_time is for a normal monster)"
+        elif best_seconds(opening, life, with_dot=True) <= limit:
             why = ("it dies in time only through damage over time, which Path of Building counts "
-                   "at full stacks: give a worked estimates.kill_time with its source")
+                   f"at full stacks: give a worked estimates.{key} with its source")
         elif not computed and "hit" not in estimates:
-            why = "Path of Building computes no hit: give estimates.hit or estimates.kill_time, with a source"
+            why = f"Path of Building computes no hit: give estimates.hit or estimates.{key}, with a source"
         elif seconds == math.inf:
             why = f"no computed or estimated route reaches it (a hit of {HIT_TARGET:,} or {limit} s)"
         else:
@@ -214,7 +237,12 @@ def check_kill(opening, estimates, problems):
 
 def evaluate(spec, compiled):
     """(problems, explained): what is missed, and balance misses the build's reason covers."""
-    problems, explained = [], []
+    return judge(spec, compiled)[:2]
+
+
+def judge(spec, compiled):
+    """evaluate(), and the (name, stage id) of every estimate a pass rests on."""
+    problems, explained, relied = [], [], []
     if compiled.get("ok") is False:
         problems.append("the compile reported errors; fix them first (tools/compile)")
 
@@ -243,19 +271,21 @@ def evaluate(spec, compiled):
         if dps < target:
             source = "computed" if estimated is None else "estimate"
             problems.append(f"{stage_id}: boss damage is {dps:,.0f} per second ({source}), the target is {target:,}")
+        elif estimated is not None:
+            relied.append(("boss_dps", stage_id))
 
     if KILL_STAGE in stages:
-        check_kill(stages[KILL_STAGE][1].get("opening") or {}, estimates.get(KILL_STAGE, {}), problems)
+        check_kill(stages[KILL_STAGE][1].get("opening") or {}, estimates.get(KILL_STAGE, {}), problems, relied)
 
     reason = str(spec.get("balance_reason") or "").strip()
     for name, ids, ratio in PHASES:
         counts = [stage_passives(stages[i][1], stages[i][0]) for i in ids if i in stages]
         damage, defence = (sum(c[kind] for c in counts) for kind in ("damage", "defence"))
-        if damage < ratio * defence:
+        if damage == 0 or damage < ratio * defence:
             text = (f"{name}: {damage} damage passives against {defence} defence passives; "
                     f"at least {ratio} to 1 is wanted")
             (explained if reason else problems).append(text)
-    return problems, explained
+    return problems, explained, list(dict.fromkeys(relied))
 
 
 def check(spec, compiled):
@@ -272,12 +302,13 @@ def table(spec, compiled):
     def number(value, form="{:,.0f}"):
         return "-" if value is None or value == math.inf else form.format(value)
 
-    row = "{:<11} {:>9} {:>6} {:>9} {:>9} {:>7} {:>7} {:>10} {:>10}  {:>3} {:>3} {:>3} {:>3}"
-    lines = [row.format("stage", "hit", "/s", "dot/s", "est hit", "kill s", "est s", "boss/s", "est boss",
+    row = "{:<11} {:>9} {:>6} {:>9} {:>9} {:>7} {:>7} {:>8} {:>10} {:>10}  {:>3} {:>3} {:>3} {:>3}"
+    lines = [row.format("stage", "hit", "/s", "dot/s", "est hit", "kill s", "est s", "est blue", "boss/s", "est boss",
                         "dmg", "def", "mix", "trv")]
     for index, stage in enumerate(compiled.get("stages") or [], 1):
         opening = stage.get("opening") or {}
-        average, speed, dot = max(opening_routes(opening))     # the bigger hit: player or minion
+        # The player or the minion: the bigger hit, then the bigger damage over time.
+        average, speed, dot = max(opening_routes(opening), key=lambda route: (route[0], route[2], route[1]))
         estimates = read_estimates(spec_stages.get(stage.get("id"), {}), [])
         # Kill time of a normal monster of this stage's own level, from hits alone.
         life = opening.get("enemy_life") or NORMAL_LIFE
@@ -285,9 +316,10 @@ def table(spec, compiled):
         lines.append(row.format(
             str(stage.get("id")), number(average), number(speed, "{:.2f}"), number(dot),
             number(estimates.get("hit")), number(best_seconds(opening, life), "{:.2f}"),
-            number(estimates.get("kill_time"), "{:.2f}"), number(boss_dps(stage)),
+            number(estimates.get("kill_time"), "{:.2f}"), number(estimates.get("kill_time_blue"), "{:.2f}"),
+            number(boss_dps(stage)),
             number(estimates.get("boss_dps")), *counts.values()))
-    lines.append("hit, /s, dot/s: the bigger hit of the player and the minion. kill s: a normal monster of the stage's\n"
+    lines.append("hit, /s, dot/s: the player or the minion, by hit then damage over time. kill s: a normal monster of the stage's\n"
                  "level from computed hits alone. est: the spec's estimates. dmg/def/mix/trv: passives first taken here.")
     return "\n".join(lines)
 
@@ -327,7 +359,10 @@ def main(argv, root=ROOT):
     print(f"{spec.get('name', slug)} ({slug}): buttons maps {(spec.get('buttons') or {}).get('maps')}, "
           f"bosses {(spec.get('buttons') or {}).get('bosses')}")
     print(table(spec, compiled))
-    problems, explained = evaluate(spec, compiled)
+    problems, explained, relied = judge(spec, compiled)
+    sources = {stage.get("id"): stage.get("estimates") for stage in spec.get("stages") or []}
+    for name, stage_id in relied:
+        print(f"relies on estimates.{name} ({stage_id}): {sources[stage_id][name]['source']}")
     for text in explained:
         print(f"explained: {text} ({spec['balance_reason']})")
     for text in problems:
