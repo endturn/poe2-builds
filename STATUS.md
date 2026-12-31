@@ -9,16 +9,20 @@ Working notes for whoever picks this up next. Every ascendancy now has a publish
 - Research: `/home/ziglef/dev/endturn/poe2/reports/` and `research_notes/` (a separate checkout).
 - Path of Building PoE 2 v0.28.0 lives in `.cache/pob/` (ignored by git; rebuild with `tools/pob/setup.sh`).
 
+## Damage-first rework
+
+The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Three builds are reworked on branch `damage-first-rework`; the other 23 wait for the guild leader's answer. Check a build with `tools/check_targets.py <slug>`.
+
 ## Builds
 
 "Published" means: every guide field written, reviewed by someone other than its author, compiles `RESULT: OK`, files round-trip through Path of Building (`tools/build_site.py --verify <slug>`), page looked at in a browser, pushed.
 
 | Build | State |
 |---|---|
-| infiltrator (Clockwork Minefield) | Published |
-| lich (Curse Walker) | Published |
+| infiltrator (Gas and Spark) | Reworked for damage on 2026-12-31, reviewed, not pushed |
+| lich (Curse Breaker) | Reworked for damage on 2026-12-31, reviewed, not pushed. Rests on Hexblast detonating Blasphemy curses, untested in 1.0; the guide says to test it at level 41 |
 | martial-artist (Bell Ringer) | Published |
-| acolyte-of-chayula (Keeper's Shadow) | Published |
+| acolyte-of-chayula (Purple Fissure) | Reworked for damage on 2026-12-31, reviewed, not pushed |
 | infernalist (Ember Pack) | Published. The review found it is a variant of the ladder's standard Infernalist, not an original chassis; the guide says so |
 | oracle (Totem Grove Oracle) | Published. One button from level 52; a two-button mace character before that |
 | knight (Shield and Squire) | Published. Nothing pressed in maps; up to two buttons on bosses |
