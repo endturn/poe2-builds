@@ -13,7 +13,7 @@
 ## Global Constraints
 
 - Work in `/home/ziglef/dev/endturn/worktrees/poe2-builds-damage-first`, branch `damage-first-rework`. Never touch the main checkout, except that `.cache` here is a link to its `.cache` and is only read.
-- Level 90: clearing hit averages at least 40,000 on a normal level 79 monster (24,852 life); boss damage at least 100,000 per second. Level 65: at least 20,000 per second.
+- Level 90, normal level 79 monster (24,852 life): clearing hit averages at least 40,000, or kill time at most 0.25 seconds. Blue monster (assumed 49,704 life): at most two such hits, or 0.5 seconds. Boss damage at least 100,000 per second. Level 65: at least 20,000 per second.
 - Buttons: at most 2 in maps, 4 on bosses.
 - No required unique item. Modifier limits in `tools/AUTHORING.md` stay.
 - Build specs are written by Opus subagents, one per build. They do not edit `tools/`.
@@ -34,8 +34,8 @@
 **Files:** Modify `tools/pob/compile.lua`, `tools/fingerprint.py`. Test: `tests/test_opening_hit.py`.
 
 **Interfaces:**
-- Produces: each compiled stage has `opening = { enemy_level, enemy_life, average, minion_average }`. `average` and `minion_average` are Path of Building's `AverageDamage` for the main skill and its minion, 0 when absent.
-- Produces: optional stage fields in a spec. `opening_config` (config inputs true before the first hit; read by the compiler) and `estimates` = `{ "hit": {"value", "source"}, "boss_dps": {"value", "source"} }` (not read by the compiler).
+- Produces: each compiled stage has `opening = { enemy_level, enemy_life, average, speed, dot, minion_average, minion_speed, minion_dot }`. `average` and `minion_average` are Path of Building's `AverageDamage` for the main skill and its minion; `speed` is hits per second; `dot` is damage over time per second including ailments. All are 0 when absent.
+- Produces: optional stage fields in a spec. `opening_config` (config inputs true before the first hit; read by the compiler) and `estimates` = `{ "hit": {"value", "source"}, "kill_time": {"value", "source"}, "boss_dps": {"value", "source"} }` (not read by the compiler).
 
 - [ ] **Step 1:** Link `.cache` to the main checkout's `.cache`. Compile `lich`, `warbringer` and `tools/examples/sample.json` unchanged and keep copies of their `out/` folders as the baseline.
 - [ ] **Step 2: Write the failing tests** (they run `tools/compile` into a temporary folder):
@@ -64,12 +64,16 @@ def test_boss_stats_and_xml_unchanged():
 
 **Interfaces:**
 - Consumes: `opening` and `estimates` from Task 1.
-- Produces: `check(spec: dict, compiled: dict) -> list[str]` (problems, empty when all is met); `classify(node: dict) -> str` returning `damage`, `defence`, `mixed` or `travel`; command `tools/check_targets.py <slug>` prints a per-stage table and `TARGETS: MET` or `TARGETS: MISSED`, exit code 0 or 1.
+- Produces: `check(spec: dict, compiled: dict) -> list[str]` (problems, empty when all is met); `classify(node: dict) -> str` returning `damage`, `defence`, `mixed` or `travel`; `kill_time(average, speed, dot, life) -> float` in seconds; command `tools/check_targets.py <slug>` prints a per-stage table and `TARGETS: MET` or `TARGETS: MISSED`, exit code 0 or 1.
 
 - [ ] **Step 1: Write the failing tests** with small hand-made dicts:
 
 ```python
-def test_hit_boundary():      # average 40000 at maps-late -> no hit problem; 39999 -> one
+def test_hit_boundary():      # average 40000, speed 1 -> no kill problem; 39999, speed 1 -> one
+def test_kill_time():         # (10000, 8, 0, 24852) -> 0.25; (0, 0, 100000, 24852) -> 0.24852
+def test_rapid_fire_passes(): # average 10000, speed 8 -> none; speed 7 -> problem
+def test_dot_passes():        # dot 100000 -> none; dot 90000 -> problem
+def test_blue():              # one big hit then a second -> none; rapid fire over 0.5 s at 49704 -> problem
 def test_uses_minion_hit():   # average 0, minion_average 45000 -> no hit problem
 def test_estimate_needs_source():  # value 50000, source "" -> problem naming "source"
 def test_estimate_only_when_uncomputed():  # average 12000 plus estimate 50000 -> still a problem
@@ -84,7 +88,7 @@ def test_classify():          # "Minions have 10% increased maximum Life" -> def
 ```
 
 - [ ] **Step 2:** Run them. Expected: import failure.
-- [ ] **Step 3:** Implement. Computed boss damage is the largest of `CombinedDPS`, `TotalDPS`, `TotalDot` and `FullDPS`. `estimates.boss_dps` may replace it when one skill or one minion is not the whole build; the table then prints both. Acts 1-2 rule: damage passives at least 4 times defence passives. Acts 3-6 rule: at least 2 times. Ascendancy passives, quest rewards and mixed passives are left out of both counts. A build may answer a balance problem with a top-level `balance_reason`, which prints the problem as `explained`; damage and button problems cannot be explained away.
+- [ ] **Step 3:** Implement. When both hits and damage over time exist, `kill_time` takes the first moment their sum reaches the life. A single hit under 40,000 but over the life still needs a second hit, because low rolls leave survivors. Computed boss damage is the largest of `CombinedDPS`, `TotalDPS`, `TotalDot` and `FullDPS`. `estimates.boss_dps` may replace it when one skill or one minion is not the whole build; the table then prints both. Acts 1-2 rule: damage passives at least 4 times defence passives. Acts 3-6 rule: at least 2 times. Ascendancy passives, quest rewards and mixed passives are left out of both counts. A build may answer a balance problem with a top-level `balance_reason`, which prints the problem as `explained`; damage and button problems cannot be explained away.
 - [ ] **Step 4:** Run the tests. Expected: PASS. Then run it on `lich` and `warbringer`: both must report `TARGETS: MISSED`. Commit.
 
 ### Task 3: Rewrite the rules and the page wording
@@ -93,9 +97,9 @@ def test_classify():          # "Minions have 10% increased maximum Life" -> def
 
 **Interfaces:** Consumes: Tasks 1 and 2.
 
-- [ ] **Step 1:** In `tools/AUTHORING.md`, replace the "Low-button" rule with the design's targets, one-hit definition, tree priorities and button limits. Document `opening_config`, `estimates` and `balance_reason`. Add `tools/check_targets.py <slug>` printing `TARGETS: MET` to "What done means".
-- [ ] **Step 2:** Write `design/author-brief.md` from the old brief (`../poe2-builds-batch1/out/_brief/common2.md`). Keep its review lessons and working rules. Drop "The design target", the 8,000 and 10,000 hit pool floors as goals, and the search for zero buttons. Add: choose the clearing hit first and prove it reaches 40,000 before planning defence.
-- [ ] **Step 3: Failing test:** the level 90 stats note contains `Opening hit on a normal monster: about 45,000 of its 24,852 life`, adds `(estimate)` when it comes from `estimates`, and is absent for results compiled without `opening`.
+- [ ] **Step 1:** In `tools/AUTHORING.md`, replace the "Low-button" rule with the design's targets, kill-time measurement, tree priorities and button limits. Document `opening_config`, `estimates` and `balance_reason`. Add `tools/check_targets.py <slug>` printing `TARGETS: MET` to "What done means".
+- [ ] **Step 2:** Write `design/author-brief.md` from the old brief (`../poe2-builds-batch1/out/_brief/common2.md`). Keep its review lessons and working rules. Drop "The design target", the 8,000 and 10,000 hit pool floors as goals, and the search for zero buttons. Add: choose the clearing skill first and prove its kill time before planning defence.
+- [ ] **Step 3: Failing test:** the level 90 stats note contains `Kills a normal Tier 15 monster in one hit (about 45,000 against 24,852 life)`, or `in about 0.2 seconds` for the fast route, adds `(estimate)` when it comes from `estimates`, and is absent for results compiled without `opening`.
 - [ ] **Step 4:** Implement in the stats note of `tools/build_site.py`. Change the index lede to say the builds favour few buttons, up to two in maps and four on bosses. Keep the site title.
 - [ ] **Step 5:** Run all tests; build one untouched page and confirm it still renders. Commit.
 
@@ -107,11 +111,11 @@ One task and one Opus subagent per build. They may run in parallel: each touches
 
 Starting point for each author:
 - **Warbringer:** the held shockwave averages 12,055 per hit on a boss. The slash (about 69,000) only answers being hit, so it is not a clearing hit. Needs a pressed slam or strike. Its hit pool is 51,583, so there is defence to trade away.
-- **Lich:** totem projectiles hit a normal monster for about 5,700, and explosions need a first kill. Needs a direct chaos or spell hit that starts the chain; Dark Effigy moves to bosses. Check whether Withering Disintegration, which removes the build's own damage over time, still earns its place.
+- **Lich:** totem projectiles hit a normal monster for about 5,700, and explosions need a first kill. Needs a fast way to start the chain: a direct hit or strong damage over time (Essence Drain with Contagion is the known one). Dark Effigy moves to bosses. Check whether Withering Disintegration, which removes the build's own damage over time, still earns its place.
 - **Knight:** the Squire's Sunder is estimated at 47,000 per hit and may already pass, but the Knight deals almost nothing (452 per second). Make the Knight attack too, and rebuild Act 1, where all 13 non-travel passives are defensive.
 
 - [ ] **Step 1:** Save the old spec and compiled result to `out/<slug>/scratch/before/`.
-- [ ] **Step 2:** Pick the clearing hit. Compile a level 90 draft and show `opening` at 40,000 or more before writing the other stages. If two main skills fail, report back with the figures instead of loosening the settings.
+- [ ] **Step 2:** Pick the clearing skill. Compile a level 90 draft and show it passes either kill route before writing the other stages. If two main skills fail, report back with the figures instead of loosening the settings.
 - [ ] **Step 3:** Write all eight stages and the guide text.
 - [ ] **Step 4:** Run `tools/compile <slug>` (expect `RESULT: OK`), `tools/check_targets.py <slug>` (expect `TARGETS: MET`) and the old `review.py` (no unexplained problems).
 - [ ] **Step 5:** A different agent reviews the build: supports apply, conditions are ones the player can keep up, estimates are recomputed from their source. Fixes go back to the author.
@@ -121,6 +125,6 @@ Starting point for each author:
 
 **Files:** Create `design/trial-results.md`. Modify `STATUS.md`.
 
-- [ ] **Step 1:** For each trial build, table old against new: opening hit, boss damage at levels 65 and 90, hit pool, buttons, damage and defence passives per phase. Compile the old specs with the new compiler so both sides are measured the same way.
+- [ ] **Step 1:** For each trial build, table old against new: kill time and opening hit, boss damage at levels 65 and 90, hit pool, buttons, damage and defence passives per phase. Compile the old specs with the new compiler so both sides are measured the same way.
 - [ ] **Step 2:** Run the checker on the other 23 builds and list them by how far they miss.
 - [ ] **Step 3:** Update `STATUS.md`, commit, and hand the results to the guild leader. Do not push or start another build before their answer.

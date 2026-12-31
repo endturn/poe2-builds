@@ -1,6 +1,6 @@
 # Damage-first rework: design
 
-Approved in conversation on 2026-12-31, with one change by the guild leader: normal Tier 15 monsters must die in a single hit, and blue (Magic) monsters should be close to that.
+Approved in conversation on 2026-12-31, with two changes by the guild leader: normal Tier 15 monsters must die in a single hit and blue (Magic) monsters close to that; then, rapid low-damage hits and damage over time are fine too, as long as the kill is almost immediate.
 
 ## Why
 
@@ -9,16 +9,17 @@ The 26 published guides were written to a brief that set minimum hit pools and p
 ## Goals
 
 **Damage at level 90 (Tier 15)**
-- Normal monsters die in one hit. A normal level 79 monster has 24,852 life in Path of Building's table.
-- The build's main clearing hit averages at least 40,000 against that monster. The margin covers low damage rolls and blue monsters.
-- Blue monsters: the target is one hit, two at most. No source found gives their life. We assume twice normal life (49,704), which makes 40,000 about 80% of a blue monster. Replace the assumption if someone measures it.
+- Normal monsters die almost immediately. A normal level 79 monster has 24,852 life in Path of Building's table. Either route passes:
+  - **Big hit:** the main clearing hit averages at least 40,000 against that monster. The margin covers low damage rolls.
+  - **Fast hits or damage over time:** the monster is dead within 0.25 seconds of the first damage it takes.
+- Blue monsters: two big hits at most, or dead within 0.5 seconds. No source found gives their life. We assume twice normal life (49,704). Replace the assumption if someone measures it.
 - Boss damage of at least 100,000 per second against Path of Building's pinnacle boss.
 
 **Damage at level 65:** 20,000 per second against the same boss.
 
 The boss figures are our own targets; no published threshold was found.
 
-**What counts as one hit:** one use of the main skill, or one attack by one minion, against a monster nothing has touched yet. Withered stacks, poison, broken Armour, ignite and similar effects on the monster do not count unless they are there before the first hit (an aura, for example). Delayed parts such as Aftershocks, ailments and follow-up hits do not count. Culling Strike does not count: its threshold is checked before the hit's damage is applied.
+**How kill time is measured:** against a monster nothing has touched yet, from the first damage it takes. Hits: (hits needed - 1) / hits per second. Damage over time: life / damage per second of what the first use applies. Withered stacks, poison, broken Armour and similar effects count only if they are there before the first hit (an aura, for example) or if the skill itself applies them within that time. A delayed part such as an Aftershock counts from the first damage, so a slow one fails. Culling Strike's threshold is checked before a hit's damage is applied, so it can only shorten the last hit of several. Several minions may count together if they really attack the same monster; the author states how many monsters the group kills per second.
 
 **Tree priorities**
 
@@ -46,10 +47,10 @@ The boss figures are our own targets; no published threshold was found.
 
 ## Left to the builders
 
-Skills, supports, tree routes and gear within these rules. Shaman and Spirit Walker stay zero-button options, but Shaman's Snipers need about three arrows for a normal monster today, so it also needs rework.
+Skills, supports, tree routes and gear within these rules. Shaman and Spirit Walker stay zero-button options, subject to the same kill time. Shaman's Snipers need about three arrows per normal monster, but nineteen of them shoot at once, so it may already pass.
 
 ## Our calls, open to correction
 
-- The 40,000 average, the blue-monster assumption and the boss figures.
-- Rapid-fire skills (Witchhunter, Gemling Legionnaire, Smith of Kitava) are held to the same one-hit rule. None of them is in the trial.
+- The 40,000 average, the 0.25 and 0.5 second limits, the blue-monster assumption and the boss figures.
+- Rapid-fire skills (Witchhunter, Gemling Legionnaire, Smith of Kitava) pass on kill time, not hit size. By their boss figures they take about 0.3 to 0.5 seconds today, so they need more damage, not a new skill. None of them is in the trial.
 - This file is outside `docs/` because GitHub Pages publishes that folder.
