@@ -1,226 +1,56 @@
 {
   "slug": "acolyte-of-chayula",
-  "name": "Keeper's Shadow",
+  "name": "Purple Fissure",
   "class": "Monk",
   "ascendancy": "Acolyte of Chayula",
-  "default_attribute": "Strength",
-  "tagline": "Your Keeper of the Flame fights with three quarterstaff attacks of its own. You hold a sceptre, walk behind it and pick up purple flames that make it hit harder. From level 36 you press nothing.",
-  "buttons": {
-    "maps": "0",
-    "bosses": "0-1",
-    "maps_detail": "From level 36: nothing. Walk near the Keeper. It attacks on its own, Ravenous Swarm bites anything within 4 metres, the curse aura is always on, and flames are collected by walking over them. Levels 1-35: hold one attack (Falling Thunder, then Tempest Flurry from level 22).",
-    "bosses_detail": "Nothing is required: stay close enough that the Keeper is in your Presence, walk small circles to collect flames, and dodge. Optional: press Pain Offering about every 8 seconds. It skewers one of the sceptre's Skeletal Warriors on a spike, and while the spike stands minions within 6 metres have 29% increased Attack and Cast Speed and 56% increased damage (gem level 19). A player who never presses it still kills the boss, more slowly."
-  },
-  "summary": [
-    "Keeper's Shadow is a one-companion build. Order of the Keepers grants Keeper of the Flame, a companion that uses the quarterstaff attacks you socket into it, at no mana cost, and deals 20% more damage for each different attack socketed. This build gives it Storm Wave, Falling Thunder and Tempest Flurry and lets it do the killing. It revives by itself when it dies.",
-    "You are the support. Into the Breach makes a Flame of Chayula appear near you about every 1.2 seconds. Lucid Dreaming turns them all purple, and the Selfless Remnants support hands the purple buff to your allies: each flame you walk over gives the Keeper about 16% of its damage as extra chaos damage for 8 seconds, up to 10 flames. A sceptre adds minion levels and damage for allies near you, a curse aura lowers enemy resistances and slows them, and Ravenous Swarm cleans up what reaches you.",
-    "Be clear about what you are choosing. The zero is real: nothing in this build has to be pressed after level 36, in maps or on bosses. One optional press, Pain Offering, shortens boss fights. The price is damage you cannot check and cannot push. Path of Building does not compute the Keeper at all; the figure it prints is one Ravenous Swarm. By the gem text and Path of Building's ally tables a Storm Wave hit at the last stage is roughly 20,000 with five flames held, against about 25,000 life on a normal tier 15 monster. Packs die at walking pace. Bosses take minutes. Choose this for relaxed mapping, not for boss farming."
-  ],
-  "how_it_works": [
-    {
-      "title": "The Keeper of the Flame does the killing",
-      "text": "Order of the Keepers (first ascendancy, level 22) grants Keeper of the Flame: a reviving Companion and a Meta gem. Its text: the Keeper will use socketed Quarterstaff Skills, socketed attacks do not cost mana, and the minion deals 20% more damage per different socketed skill. Path of Building's data says only melee attacks can go in. It has two sockets at level 22, three at 36, four at 64 and five at 90. The gem page lists no Spirit reservation."
-    },
-    {
-      "title": "Three lightning attacks",
-      "text": "Storm Wave (level 22) is the main hit: 343% of attack damage at gem level 20 in a line 8 metres long, mostly lightning, with a doubled chance to Shock. Falling Thunder is a slam in a 4 metre cone. Tempest Flurry is a fast strike chain whose fourth hit throws a shocking bolt. Three different skills is 60% more Keeper damage. They are also the attacks you level with yourself, so every gem you cut ends up in the Keeper."
-    },
-    {
-      "title": "Its level comes from gems and gear, not your weapon",
-      "text": "In Path of Building's data the Keeper is a minion with its own base damage and life, set by its level, which is twice the gem level. The gem follows your character level to 20. + to Level of all Minion Skills on sceptre, helmet and amulet and the Minion Mastery support add to that: the listed gear reaches gem level 29 at the last stage. By those tables each level is worth about 11% more Keeper damage and 7% more Keeper life near the top. Nothing on your weapon's damage lines matters, which is why you can hold a sceptre."
-    },
-    {
-      "title": "Purple flames are the damage multiplier",
-      "text": "Waking Dream (second ascendancy) grants Into the Breach: a Flame of Chayula appears within 8.5 metres of you every 1.4 seconds, 1.21 at gem level 20, and stays for 25 seconds. You collect it by walking near it. Lucid Dreaming (third ascendancy, Choice of Power) makes every flame purple and 50% stronger. A purple flame is a stacking buff: 7% of damage gained as extra chaos damage for 8 seconds, up to 10 stacks. Selfless Remnants (level 55) makes remnants affect Allies in your Presence instead of you. By the gem text, with Remnant Resonance and a level 20 gem each flame is about 16%, so 5 flames is about 80% more Keeper damage and 10 flames about 160%: a hand calculation, like every Keeper figure here. Path of Building models this buff and passes it to allies."
-    },
-    {
-      "title": "The sceptre and the layers around you",
-      "text": "A sceptre gives 100 Spirit, + to Level of all Minion Skills, Allies in your Presence deal increased Damage, and two Skeletal Warriors that reserve nothing and take hits. Spirit pays for Ravenous Swarm (3 to 5 untargetable swarms that attack and poison within 4 metres), a Blasphemy aura with Elemental Weakness, a second curse, Temporal Chains, once you take Whispers of Doom, and one Skeletal Cleric that heals the other minions. The Keeper and Into the Breach are free."
-    },
-    {
-      "title": "What keeps you alive",
-      "text": "You never stand still to attack, which is the first defence. The second is Energy Shield: 5,859 at the last stage over 2,877 life. Chayula's Gift (fourth ascendancy) doubles your chaos resistance and raises its cap to 85%, which matters because chaos damage removes twice as much Energy Shield, and it makes 20% of physical damage taken arrive as chaos. Temporal Chains and Zone of Control slow everything near you. Vigorous Remnants regenerates 2% of life per second while you keep collecting flames, and 26% of damage taken is recouped as life."
-    },
-    {
-      "title": "The one optional press: Pain Offering",
-      "text": "Pain Offering (level 14, 104 mana at gem level 19) skewers one of your Skeletons on a bone spike. While the spike stands, minions within 6 metres have 29% increased Attack and Cast Speed and 56% increased damage; the spike lasts 6 seconds, about 8 with Prolonged Duration II. The sceptre's two Skeletal Warriors are the Skeletons, and Sacrificial Lamb I on them keeps the spell away from the Cleric. Both bonuses are increased, not more, so they add to the 211% increased damage and 26% attack speed the Keeper already has: by hand arithmetic about 45% more Keeper damage per second, not 56%. It is for bosses and tough rares. Maps never need it."
-    },
-    {
-      "title": "Why the rest of the ascendancy is skipped",
-      "text": "We checked every other Acolyte notable for a use with no press. Herald of Chayula needs your own attack hits. Archon of Chayula needs 100 Glory and a press, and Glory comes from your chaos hits. Void Illusion needs a dodge roll per use. Shared Teachings needs you to hit in melee, and its Dreamer's Path is a press that sacrifices the Keeper. Sap of Nightmares and Threads of Chaos need your chaos damage. With a sceptre in hand none of them does anything, so the four notables are Order of the Keepers, Waking Dream, Lucid Dreaming and Chayula's Gift. We also checked the other presses a sceptre allows. Voltaic Mark and Freezing Mark give their buff to you, not to allies. Sniper's Mark needs critical hits and the Keeper has 5% critical chance. Banners need Glory from your own attack hits. Soul Offering says it does not affect minions. A third curse does not fit: both curse slots are in the aura."
-    }
-  ],
-  "strengths": [
-    "Zero skills required from level 36, in maps and on bosses. One held key before that, and one optional press on bosses.",
-    "The Keeper and Into the Breach reserve no Spirit, and the Keeper's attacks cost no mana. 200 Spirit is enough; no Spirit modifier is needed on gear.",
-    "85% chaos resistance, 75% elemental resistances, 5,859 Energy Shield and 2,877 life at the last stage with the listed rares.",
-    "Enemies near you are slowed twice: Temporal Chains and the Hinder from Zone of Control.",
-    "No unique item and no rare gem. Every gem is cut from ordinary Uncut gems by level 55.",
-    "A simple upgrade path: + to Level of all Minion Skills on three slots.",
-    "The companion revives by itself, about twice as fast with the tree's revive speed (98% faster)."
-  ],
-  "weaknesses": [
-    "Path of Building cannot compute the Keeper. Every Keeper damage figure in this guide is a hand estimate from gem text and ally tables.",
-    "Low damage for tier 15. By hand estimate about two Storm Wave hits per normal monster with five flames held, and Storm Wave is a line 1 metre wide. Rare monsters and bosses are slow.",
-    "One companion carries the build. While it is dead, about 8 seconds if revive speed applies and 15 if not, only the swarms and two Skeletal Warriors fight.",
-    "The flame buff depends on you walking over flames. Standing still or running in a straight line loses stacks.",
-    "The Keeper must stay in your Presence for the flames and the sceptre to count. If it chases something off screen, it fights at base damage.",
-    "The only button that helps in a hard fight is Pain Offering, and it is a modest one: its bonuses add to increases the Keeper already has. There is no attack on your bar.",
-    "Acts 3 to 5 are slow: no flame buff for the Keeper before level 55 and none worth the name before the third ascendancy.",
-    "Attributes are tight: the level 19 quarterstaff gems need 80 Dexterity and the Intelligence gems 147. The listed gear carries Dexterity on both rings."
-  ],
-  "originality": "Published 1.0 Acolyte builds either attack themselves (Whirling Blades with Decay, Eclipse, Ice Shot) or run an undead army (the Minion Army and Lightning Minion Acolytes). None makes the Keeper of the Flame the damage dealer, and the ladder barely uses it: 55 of 10,422 self-found characters. Honest overlap: the Maxroll Minion Army guide also holds a sceptre, runs Ravenous Swarm and uses Selfless Remnants with Into the Breach, and it adds the Keeper late as one more body. It also presses Pain Offering, which this build keeps only as an optional boss button. Here there is no army, no spectre and no mark. The Keeper with three attacks is the whole offence, the tree is built for one companion, and nothing has to be pressed.",
-  "evidence": "Acolyte of Chayula is 6.5% of the self-found ladder. Herald of Chayula is on 288 self-found characters and Keeper of the Flame on 55 of 10,422, so nothing on the ladder shows this build clearing tier 15. What is known comes from game data: the gem text for Keeper of the Flame, Into the Breach and Selfless Remnants, the patch 0.5.0 note that Selfless Remnants works with Into the Breach, and patch 1.0.0c, which fixed the Keeper attacking at half speed. Path of Building's data gives the Keeper's base damage, life and attack time, and its calculation passes purple flame stacks to allies when Selfless Remnants is socketed. That the Keeper works while you hold a sceptre rests on two things: its gem page lists no weapon requirement at all (only a level), where Hollow Form's page lists Requires: Any Melee Martial Weapon, and a published guide sockets Whirling Assault into it on a sceptre build. Whether its damage is enough for tier 15 is untested.",
-  "verify_in_game": [
-    {
-      "claim": "The Keeper's damage is enough for tier 15 maps. Hand estimate at the last stage: about 11,000 per Storm Wave hit before flames, 20,000 with 5 flames, 28,000 with 10, at about 1.3 attacks per second, before Elemental Weakness and Shock. A normal level 79 monster has about 25,000 life.",
-      "status": "unverified",
-      "if_false": "Stay in tiers 10 to 13 until the sceptre has +4 and the amulet +3 minion levels. Swap Minion Mastery for Whirling Assault as a fourth attack if levels do not apply. On bosses swap Elemental Weakness for Despair once you hold 8 or more flames, because most of the damage is then chaos."
-    },
-    {
-      "claim": "The Keeper uses its socketed quarterstaff attacks while you hold a sceptre, and its damage does not come from your weapon. Its gem page lists no weapon requirement (Hollow Form's lists Any Melee Martial Weapon), Path of Building gives it its own base damage, and a published sceptre guide sockets Whirling Assault into it.",
-      "status": "inferred",
-      "if_false": "Wield a quarterstaff. You lose the sceptre's 100 Spirit, its minion levels and the Skeletal Warriors: keep Ravenous Swarm and one curse (100 Spirit from the three skulls) and drop the Skeletal Cleric and Temporal Chains."
-    },
-    {
-      "claim": "The Keeper uses all three socketed attacks and picks among them sensibly. The gem only says it will use socketed Quarterstaff Skills.",
-      "status": "unverified",
-      "if_false": "The 20% more damage per different socketed skill still counts by the gem wording. If it will not use Storm Wave, replace it with Ice Strike or Glacial Cascade; if it wastes time on Tempest Flurry, replace that with Whirling Assault."
-    },
-    {
-      "claim": "+ to Level of all Minion Skills, Minion Mastery, minion and Companion modifiers and Gigantic Following all apply to the Keeper. Its gem is tagged Minion and Companion, and the gem page lists Minion Mastery, Feeding Frenzy and Elemental Army as supports.",
-      "status": "inferred",
-      "if_false": "Value Allies in your Presence deal increased Damage on the sceptre above minion levels and replace Minion Mastery with Whirling Assault. If Gigantic Following does nothing for the Keeper, refund its seven points and take Dead can Dance and Deadly Swarm earlier."
-    },
-    {
-      "claim": "With Selfless Remnants, purple flames stack on Allies in your Presence exactly as they would on you: 8 seconds each, up to 10. The support text, the 0.5.0 patch note and Path of Building agree that flames pass to allies; none states the stack limit for allies.",
-      "status": "inferred",
-      "if_false": "If allies get one stack only, the Keeper loses most of its multiplier and the first claim fails. If flames do not pass at all, remove Selfless Remnants and Remnant Resonance, take Choice of Life at Lucid Dreaming so red flames heal you, and treat the build as a tier 10 mapper."
-    },
-    {
-      "claim": "You hold about 5 flame stacks while walking through a map and close to 10 while circling a boss. At the last stage flames appear about 1.3 times per second counting extra remnants, and you collect them from more than three times the normal distance.",
-      "status": "unverified",
-      "if_false": "Walk in loops instead of straight lines, and take the jewel modifier or passives for remnant pickup range first. The Path of Building figures in this guide assume 5 stacks."
-    },
-    {
-      "claim": "Keeper of the Flame and Into the Breach reserve no Spirit. Path of Building reserves none and the gem pages list none. (The two Skeletal Warriors are confirmed free: the gem says the first 2 minions summoned have no base Spirit reservation.)",
-      "status": "inferred",
-      "if_false": "You have 200 Spirit and use 184. Drop the Skeletal Cleric first, then Temporal Chains."
-    },
-    {
-      "claim": "The Keeper survives tier 15 often enough. Hand estimate: about 29,000 life, 83% elemental resistances, 3% life regeneration and 15% recoup, while taking 30% more damage from Feeding Frenzy II.",
-      "status": "unverified",
-      "if_false": "Swap Feeding Frenzy II for Last Gasp (it fights on for 4 seconds after a killing blow) or for Meat Shield II, which costs 40% of its damage."
-    },
-    {
-      "claim": "Minions Revive faster (98% on the tree) shortens the Keeper's 15 second companion revive to about 8 seconds.",
-      "status": "inferred",
-      "if_false": "Nothing to change in play. If you respec, the two points that finish Restless Dead can go to the second jewel socket and Rapid Recharge earlier."
-    },
-    {
-      "claim": "Pain Offering's aura reaches the Keeper, and the Skeletal Warriors come back fast enough to cast it about every 8 seconds. The gem says nearby Minions and the Keeper's gem is tagged Minion; it does not say what happens to the skewered Skeleton. We assume it dies and revives like any Warrior.",
-      "status": "inferred",
-      "if_false": "If the Keeper is not buffed, remove Pain Offering: bosses are 0 buttons and nothing else changes. If Warriors return too slowly, cast it whenever one is standing, or try Bone Offering (level 41) in the same slot for 25% reduced hit damage on your minions."
-    },
-    {
-      "claim": "The Skeletal Cleric heals the Keeper. Its text says it heals other minions.",
-      "status": "inferred",
-      "if_false": "Remove it. The 28 Spirit has no better use in this setup."
-    },
-    {
-      "claim": "One Blasphemy holds two curses with Whispers of Doom for 120 Spirit, and the keystone's doubled activation delay does not touch an aura. Path of Building accepts both curses.",
-      "status": "inferred",
-      "if_false": "Run Elemental Weakness alone and take the five Whispers of Doom points back for Dead can Dance and Rapid Recharge earlier."
-    },
-    {
-      "claim": "Vigorous Remnants still gives you 2% life regeneration when Selfless Remnants sends the flame's effect to allies. You still collect the remnant.",
-      "status": "inferred",
-      "if_false": "Nothing to change. You lose the regeneration and rely on Energy Shield recharge and recoup."
-    }
-  ],
-  "guild_handoffs": [
-    {
-      "item": "Sceptre with +2 or more to Level of all Minion Skills",
-      "why": "The modifier is rare and it is this build's largest single upgrade: +2 rolls from item level 25, +3 from 55, +4 from 78. Any sceptre base works. Optional: the build runs on any sceptre."
-    },
-    {
-      "item": "Amulet or helmet with + to Level of all Minion Skills",
-      "why": "Amulets roll +2 from item level 41 and +3 from 75, helmets +2 from 41. Worth nothing to attack and spell builds. Optional."
-    }
-  ],
-  "crafting": [
-    {
-      "slot": "Weapon 1",
-      "steps": [
-        "Any sceptre gives 100 Spirit. Prefer the bases whose implicit grants Skeletal Warrior: Rattling (level 1), Lupine (12), Ochre (21), Devouring (33), Aromatic (54) or Hallowed (61). They differ only in the level of the Warriors. Avoid Devotional Sceptre: it needs 26 Strength.",
-        "Prefixes to want: + to Level of all Minion Skills (+1 from item level 2, +2 from 25, +3 from 55, +4 from 78) and Allies in your Presence deal increased Damage (55-64% from item level 33, 75-89% from 60, 90-104% from 70). You do not need increased Spirit.",
-        "Suffixes to want: Allies in your Presence have increased Attack Speed (14-16% from item level 55), Allies in your Presence have + to all Elemental Resistances, Minions have increased maximum Life, or increased Presence Area of Effect.",
-        "Check every vendor after each level-up for minion levels. No essence is known to guarantee them.",
-        "On a white base: Orb of Transmutation, Orb of Augmentation, Regal Orb. Keep it if it shows minion levels or ally damage.",
-        "Put Forgemarks on the modifiers you do not want before the first reforge at Varric's bench. Then fill open slots with Exalted Orbs."
-      ]
-    },
-    {
-      "slot": "Amulet and helmet",
-      "steps": [
-        "Both can roll + to Level of all Minion Skills as a suffix: +1 from item level 5 and +2 from 41 on either, +3 from 75 on amulets only.",
-        "Use a Lapis Amulet for its Intelligence implicit; the curses need 147 Intelligence by the last stage.",
-        "Then life and + to all Elemental Resistances on the amulet, life and Energy Shield on the helmet."
-      ]
-    },
-    {
-      "slot": "Body Armour, gloves, boots, focus",
-      "steps": [
-        "Wear Energy Shield bases from Act 3: robes, tiaras, gloves and sandals that need only Intelligence. Vile Robe (level 65) is the best robe.",
-        "Prefixes: + to maximum Energy Shield, increased Energy Shield, + to maximum Life. Suffixes: the resistances you are missing.",
-        "Use Greater resistance essences on magic items for a guaranteed 31-35% roll, then a Regal Orb.",
-        "Boots need movement speed before anything else. You walk for a living."
-      ]
-    },
-    {
-      "slot": "Rings and belt",
-      "steps": [
-        "Ruby, Sapphire and Topaz Rings give 20-30% resistance from the implicit.",
-        "Put + to Dexterity on both rings: 25-27 rolls from item level 55. The Keeper's quarterstaff gems need 80 Dexterity at level 19 and you start with 11.",
-        "Chaos resistance on rings and gloves counts double after Chayula's Gift. You need 36% from gear to reach the 85% cap."
-      ]
-    },
-    {
-      "slot": "Jewels",
-      "steps": [
-        "Two sockets on this tree: one taken in Act 3 and one with the last passive point.",
-        "On a Diamond look for Companions deal increased Damage (12-18%), Companions have increased maximum Life (12-18%), Minions deal increased Damage (8-12%) and Minions have + to all Elemental Resistances (6-9%).",
-        "Increased Presence Area of Effect (16-24%) is also good: the flames and the sceptre only reach allies inside your Presence."
-      ]
-    }
-  ],
-  "endgame": {
-    "atlas": "Favour open maps where the Keeper can reach packs and you can walk loops over your flames. Dense content such as Breach suits the swarms and the curse aura. Extra chaos damage is a safe modifier for you at 85% chaos resistance. Avoid modifiers that reduce curse effect, give monsters elemental resistance or speed monsters up: fast packs reach you before the Keeper turns around. Skip maps that slow or curse you with Temporal Chains, because walking is how you deal damage. Skip maps with several unique bosses.",
-    "upgrades": [
-      "Sceptre with +4 to Level of all Minion Skills (item level 78). Each level is about 11% more Keeper damage and 7% more Keeper life by Path of Building's ally tables.",
-      "Sceptre with 105-119% Allies in your Presence deal increased Damage (item level 82).",
-      "66-80% increased Presence Area of Effect on the sceptre (item level 72), so the Keeper stays buffed at range.",
-      "Quality on the Storm Wave, Falling Thunder and Tempest Flurry gems, and gem level 20 on all three at level 90.",
-      "Try Despair in place of Elemental Weakness on bosses when you can hold 8 or more flames.",
-      "More Energy Shield: the listed rares are middling rolls.",
-      "Passive points after level 90: the Minion Damage nodes on the way to Lord of Horrors (five travel points, then 12% each)."
-    ],
-    "pinnacle": "The quest versions of the Arbiters allow unlimited revives. Nothing changes in how you play: stay near the Keeper, walk tight circles to hold 10 flames, and dodge what is telegraphed. Press Pain Offering whenever its spike is gone if you want the fight shorter. The Keeper revives by itself, but each death costs time. Expect very long fights. Repeatable pinnacle versions are out of reach for this build as written."
-  },
-  "config": {
-    "purpleFlameStacks": 5
-  },
+  "default_attribute": "Intelligence",
+  "config": {},
   "stages": [
     {
       "id": "act1",
       "label": "Act 1",
       "level": 15,
-      "goal": "Level as a normal Monk with a quarterstaff: one held attack, plus Ravenous Swarm from level 10.",
+      "goal": "Kill with Falling Thunder and spend every point on damage.",
       "passives": [
-        "Mindful Awareness",
-        "Pure Energy",
-        "#15358",
-        "#44255"
+        "Flow Like Water",
+        "Concussive Attack",
+        "Blinding Strike",
+        {
+          "node": 55342,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 17248,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 53960,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 8975,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 61196,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 56045,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 24647,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 43691,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 21746,
+          "attr": "Dexterity"
+        }
       ],
       "ascendancy": [],
       "quest": [
@@ -228,460 +58,415 @@
         "Head of the Winter Wolf",
         "Candlemass' Essence"
       ],
-      "passive_notes": "Flow Like Water, Mindful Awareness and Pure Energy are on the road to the minion wheel and give Energy Shield on the way. No attack nodes: they would be refunded at level 36. Travel nodes are set to Strength for life unless a gem needs Dexterity or Intelligence.",
+      "passive_notes": "Flow Like Water (skill speed), Concussive Attack and Blinding Strike with the attack damage around them. All of it stays in the final tree. The nine travel points here are Dexterity, for the staff.",
       "skills": [
         {
           "gem": "Falling Thunder",
           "level": 5,
           "supports": [
             "Lightning Attunement",
-            "Elemental Armament I"
+            "Rapid Attacks I"
           ],
           "main": true,
-          "note": "Held. Your one button: a slam in a cone in front of you. Cut it from your first Uncut Skill Gem. It moves into the Keeper at level 22."
+          "label": "Main button",
+          "note": "Held. A slam in front of you. Use it until Storm Wave at level 22."
         },
         {
-          "gem": "Ravenous Swarm",
-          "level": 5,
+          "gem": "Herald of Thunder",
+          "level": 4,
           "supports": [],
-          "note": "Automatic. 30 Spirit. Take it with the Uncut Spirit Gem and the Gembloom Skull from the King in the Mists. Swarms attack anything within 4 metres of you."
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit. Killing a shocked monster strikes others nearby."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nThunder Reed\nGothic Quarterstaff\nItem Level: 15\n52% increased Physical Damage\nAdds 4 to 8 Physical Damage\n8% increased Attack Speed",
-          "advice": "Any quarterstaff with increased or added Physical Damage. Check the vendor every few levels: the weapon is your Act 1 damage."
+          "item": "Rarity: RARE\nDusk Pillar\nGothic Quarterstaff\nItem Level: 15\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Iron Rune\n55% increased Physical Damage\nAdds 6 to 11 Physical Damage\n9% increased Attack Speed",
+          "advice": "Your damage is the staff. Take any quarterstaff with increased or added Physical Damage; replace it every 5 to 6 levels. Two sockets with Lesser Iron Runes."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: MAGIC\nFace Mask\nItem Level: 14\n+24 to maximum Life\n+12% to Fire Resistance",
-          "advice": "Life and a resistance on any base."
+          "advice": "Face Mask. Life and two resistances."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDream Wrap\nWaxed Jacket\nItem Level: 15\n+26 to maximum Life\n+13% to Lightning Resistance",
-          "advice": "Life and a resistance. Evasion and Energy Shield bases are what a Monk finds."
+          "item": "Rarity: MAGIC\nWaxed Jacket\nItem Level: 15\n+26 to maximum Life\n+13% to Lightning Resistance",
+          "advice": "Waxed Jacket. Life first, then resistances."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nGauze Wraps\nItem Level: 14\n+22 to maximum Life\n6% increased Attack Speed",
-          "advice": "Life. Attack speed helps until level 36."
+          "item": "Rarity: MAGIC\nGauze Wraps\nItem Level: 14\nAdds 2 to 5 Physical Damage to Attacks\n+1 to Level of all Melee Skills",
+          "advice": "Added Physical Damage and a melee level. Damage beats life on gloves this early."
         },
         {
           "slot": "Boots",
           "item": "Rarity: MAGIC\nFrayed Shoes\nItem Level: 15\n10% increased Movement Speed\n+12% to Fire Resistance",
-          "advice": "Movement speed as soon as you see it."
+          "advice": "Frayed Shoes. Movement speed, then resistances."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 14\nImplicits: 1\n+12 to Intelligence\n+24 to maximum Life\n+10 to Dexterity",
-          "advice": "Lapis Amulet for Intelligence, with life."
+          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 14\nImplicits: 1\n+12 to Intelligence\n+24 to maximum Life\n+1 to Level of all Melee Skills",
+          "advice": "Lapis Amulet for Intelligence. A melee skill level is a large gain at this point."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 14\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+12% to Cold Resistance",
-          "advice": "Iron Ring for flat attack damage this early."
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 14\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 2 to 5 Physical Damage to Attacks\n+12% to Cold Resistance",
+          "advice": "Iron Ring. Added Physical Damage to Attacks, then life or a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 14\nImplicits: 1\n+25 to maximum Mana\n+22 to maximum Life\n+12% to Lightning Resistance",
-          "advice": "Any ring with life or a resistance."
+          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 14\nImplicits: 1\n+25 to maximum Mana\nAdds 2 to 5 Physical Damage to Attacks\n+12% to Lightning Resistance",
+          "advice": "Lazuli Ring. Added Physical Damage and spare mana from the base."
         },
         {
           "slot": "Belt",
           "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 14\n+25 to maximum Life\n+12% to Cold Resistance",
-          "advice": "Life."
+          "advice": "Rawhide Belt. Life and a resistance."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nMedium Life Flask",
-          "advice": "The best life flask your level allows. It is not a skill button; use it when you need it."
+          "advice": "The best life flask your level allows."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nMedium Mana Flask",
-          "advice": "A mana flask. You only need one until level 36."
+          "advice": "The best mana flask your level allows. You will use it on bosses."
         }
       ],
       "gear_priorities": [
-        "A quarterstaff with Physical Damage: your own attack is the damage until level 22.",
-        "Life on every piece.",
+        "A better quarterstaff at every vendor visit.",
+        "Added Physical Damage on rings and gloves.",
         "Movement speed on boots.",
-        "Cold resistance before Count Geonor."
+        "Life."
       ],
       "notes": [
-        "This stage is 1 button: hold Falling Thunder. The build has no automatic damage before level 10 and no ascendancy before level 22.",
-        "The Gembloom Skull (+30 Spirit) comes from the King in the Mists. Use it at once and turn on Ravenous Swarm.",
-        "The compiler shows 30.2 damage per second for Falling Thunder against a pinnacle boss. That figure is low because the tree has no attack nodes; Act 1 monsters still die in one or two slams with a fresh quarterstaff.",
-        "Resistances are 24% fire, 34% cold and 25% lightning. Act 1 has no penalty, so this is enough.",
-        "Keep any sceptre that drops. You will want one at level 36."
+        "Buttons: 1. Hold Falling Thunder. Storm Wave needs level 22.",
+        "One hit averages 439 and a normal level 15 monster has 134 life. Boss damage prints 132 per second: the chance to hit a boss is 70%.",
+        "The effective hit pool is 428. Step out of big slams; the life flask does the rest.",
+        "Falling Thunder uses 25 mana per second while held and you regenerate about 7: some nine seconds of holding, so tap between packs. A full mana flask holds six uses of 70 mana, which is about 23 seconds more.",
+        "Rewards: Gembloom Skull (30 Spirit for Herald of Thunder), Head of the Winter Wolf, Candlemass' Essence."
       ],
-      "config": {}
+      "config": {},
+      "opening_config": {}
     },
     {
       "id": "act2",
       "label": "Act 2",
       "level": 31,
-      "goal": "Take Order of the Keepers at level 22 and give the Keeper its first two attacks. You still hold one key.",
+      "goal": "Switch to Storm Wave at level 22. It stays your main button to the end.",
       "passives": [
-        "Necrotised Flesh",
-        "Gravedigger",
-        "Relentless Fallen",
-        "#63545",
-        "#47155",
-        "#57710",
-        "Vile Mending",
-        "Dampening Shield",
+        "Essence of the Storm",
+        "Reaching Strike",
+        "Chakra of Impact",
         {
-          "node": 57710,
-          "attr": "Intelligence"
+          "node": 32701,
+          "attr": "Dexterity"
         },
         {
-          "node": 8616,
-          "attr": "Intelligence"
+          "node": 26598,
+          "attr": "Dexterity"
         },
         {
-          "node": 46819,
-          "attr": "Intelligence"
+          "node": 14658,
+          "attr": "Dexterity"
         },
         {
-          "node": 14543,
-          "attr": "Intelligence"
+          "node": 12253,
+          "attr": "Dexterity"
         },
         {
-          "node": 49512,
-          "attr": "Intelligence"
+          "node": 35696,
+          "attr": "Dexterity"
         },
         {
-          "node": 15885,
-          "attr": "Intelligence"
-        }
-      ],
-      "ascendancy": [
-        "Order of the Keepers"
-      ],
-      "quest": [
-        "Sisters of Garukhan",
-        {
-          "node": "Clan Relics",
-          "choice": "Kabala Clan Relic"
-        }
-      ],
-      "passive_notes": "Necrotised Flesh, Vile Mending and Relentless Fallen give the Keeper life, life regeneration and attack speed. Gravedigger shortens its revive. Dampening Shield is Energy Shield and stun threshold for you. Six travel nodes are set to Intelligence for the curses that come in Act 3.",
-      "skills": [
-        {
-          "gem": "Tempest Flurry",
-          "level": 9,
-          "supports": [
-            "Lightning Attunement",
-            "Elemental Armament II",
-            "Lasting Shock"
-          ],
-          "main": true,
-          "note": "Held. Your one button from level 22. A fast strike chain; the fourth hit throws a shocking bolt. It moves into the Keeper at level 36."
+          "node": 2408,
+          "attr": "Dexterity"
         },
         {
-          "granted": "Keeper of the Flame",
-          "level": 9,
-          "supports": [
-            {
-              "gem": "Storm Wave",
-              "level": 9
-            },
-            {
-              "gem": "Falling Thunder",
-              "level": 9
-            }
-          ],
-          "note": "Automatic. Granted by Order of the Keepers after the Trial of the Sekhemas (level 22). Socket Storm Wave (new at level 22) and your Falling Thunder gem. Two different attacks is 40% more Keeper damage. It reserves no Spirit and its attacks cost no mana."
-        },
-        {
-          "gem": "Ravenous Swarm",
-          "level": 9,
-          "supports": [
-            "Escalating Poison"
-          ],
-          "note": "Automatic. 30 Spirit."
-        }
-      ],
-      "gear": [
-        {
-          "slot": "Weapon 1",
-          "item": "Rarity: RARE\nThunder Reed\nSteelpoint Quarterstaff\nItem Level: 30\n72% increased Physical Damage\nAdds 8 to 15 Physical Damage\n9% increased Attack Speed",
-          "advice": "A quarterstaff with Physical Damage. This is the last one you need: stop upgrading it after level 30."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nDusk Cowl\nVeiled Mask\nItem Level: 30\n+48 to maximum Life\n+18% to Fire Resistance\n+17% to Cold Resistance",
-          "advice": "Life and two resistances."
-        },
-        {
-          "slot": "Body Armour",
-          "item": "Rarity: RARE\nDream Wrap\nWayfarer Jacket\nItem Level: 30\n+50 to maximum Life\n+18% to Lightning Resistance\n+17% to Fire Resistance",
-          "advice": "Life and two resistances."
-        },
-        {
-          "slot": "Gloves",
-          "item": "Rarity: RARE\nAsh Hold\nLinen Wraps\nItem Level: 29\n+46 to maximum Life\n+18% to Fire Resistance\n8% increased Attack Speed",
-          "advice": "Life and a resistance."
-        },
-        {
-          "slot": "Boots",
-          "item": "Rarity: RARE\nMist Step\nThreaded Shoes\nItem Level: 30\n15% increased Movement Speed\n+18% to Cold Resistance\n+17% to Lightning Resistance",
-          "advice": "15% movement speed and two resistances."
-        },
-        {
-          "slot": "Amulet",
-          "item": "Rarity: RARE\nStill Eye\nLapis Amulet\nItem Level: 30\nImplicits: 1\n+12 to Intelligence\n+7% to all Elemental Resistances\n+48 to maximum Life\n+14 to Dexterity",
-          "advice": "Lapis Amulet with life, + to all Elemental Resistances and Dexterity."
-        },
-        {
-          "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Band\nRuby Ring\nItem Level: 30\nImplicits: 1\n+25% to Fire Resistance\n+17% to Cold Resistance\n+45 to maximum Life\n+13 to Dexterity",
-          "advice": "Ruby Ring for the fire implicit, with life and Dexterity."
-        },
-        {
-          "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 30\nImplicits: 1\n+25% to Lightning Resistance\n+16% to Cold Resistance\n+44 to maximum Life",
-          "advice": "Topaz Ring for the lightning implicit, with life and cold resistance."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nPilgrim Cord\nRawhide Belt\nItem Level: 30\n+50 to maximum Life\n+17% to Cold Resistance\n+16% to Lightning Resistance",
-          "advice": "Life and two resistances."
-        },
-        {
-          "slot": "Flask 1",
-          "item": "Rarity: NORMAL\nGiant Life Flask",
-          "advice": "The best life flask your level allows. It is not a skill button; use it when you need it."
-        },
-        {
-          "slot": "Flask 2",
-          "item": "Rarity: NORMAL\nGiant Mana Flask",
-          "advice": "A mana flask for Tempest Flurry."
-        },
-        {
-          "slot": "Charm 1",
-          "item": "Rarity: NORMAL\nThawing Charm",
-          "advice": "Thawing Charm: being frozen is how a walking character dies."
-        }
-      ],
-      "gear_priorities": [
-        "Resistances: Act 2 takes 10% off each. The listed gear reaches 75% in all three.",
-        "Life.",
-        "Dexterity: Storm Wave and Tempest Flurry need 41 at gem level 9.",
-        "Buy or keep a sceptre for level 36. Any base."
-      ],
-      "notes": [
-        "Levels 16-21: play as in Act 1. Cut Tempest Flurry at level 14 if you want a faster attack. Do the Trial of the Sekhemas as soon as it opens.",
-        "At level 22 take Order of the Keepers. Move Falling Thunder into the Keeper, add Storm Wave, and hold Tempest Flurry yourself.",
-        "The Keeper is weak here. Hand estimate: a Storm Wave hit of about 110 against 590 life on a normal level 30 monster. It is a helper until it has three attacks and a sceptre behind it.",
-        "The compiler's 88.35 damage per second is your own Tempest Flurry against a pinnacle boss. Path of Building does not compute the Keeper.",
-        "Spirit is 30, all of it on Ravenous Swarm."
-      ],
-      "config": {}
-    },
-    {
-      "id": "act3",
-      "label": "Act 3",
-      "level": 45,
-      "goal": "At level 36 put Tempest Flurry into the Keeper, equip a sceptre and stop pressing anything. Take Waking Dream at level 38.",
-      "passives": [
-        "Gigantic Following",
-        "Vigorous Remnants",
-        "Zone of Control",
-        "#28544",
-        "#13909",
-        {
-          "node": 8569,
-          "attr": "Intelligence"
-        },
-        {
-          "node": 47177,
-          "attr": "Intelligence"
-        },
-        {
-          "node": 11679,
-          "attr": "Intelligence"
-        },
-        {
-          "node": 61042,
-          "attr": "Intelligence"
+          "node": 41017,
+          "attr": "Dexterity"
         }
       ],
       "ascendancy": [
         "Waking Dream"
       ],
       "quest": [
-        "Gemrot Skull",
-        "The Flame Core",
+        "Sisters of Garukhan",
         {
-          "node": "Venom Draught",
-          "choice": "Venom Draught of Stone"
+          "node": "Clan Relics",
+          "choice": "Sun Clan Relic"
         }
       ],
-      "passive_notes": "Gigantic Following makes minions Gigantic: 20% more life and damage for the Keeper, and Ravenous Swarm reserves 40 Spirit, not 30. Zone of Control widens the curse aura and Hinders cursed enemies. Vigorous Remnants gives you 2% life regeneration while you collect flames. The jewel socket is one point off the path, and one small node adds 20% remnant pickup range. Four travel nodes are set to Intelligence.",
+      "passive_notes": "Essence of the Storm, Reaching Strike and Chakra of Impact: attack damage, skill speed and melee damage. Waking Dream gives Into the Breach, whose flames you walk through. The ascendancy points come from the first trial.",
       "skills": [
         {
-          "gem": "Ravenous Swarm",
-          "level": 11,
+          "gem": "Storm Wave",
+          "level": 9,
           "supports": [
-            "Deadly Poison I",
-            "Escalating Poison"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Efficiency I"
           ],
           "main": true,
-          "note": "Automatic. 40 Spirit with Gigantic Following. Path of Building's damage figure is one of these swarms."
-        },
-        {
-          "granted": "Keeper of the Flame",
-          "level": 11,
-          "supports": [
-            {
-              "gem": "Storm Wave",
-              "level": 11
-            },
-            {
-              "gem": "Falling Thunder",
-              "level": 11
-            },
-            {
-              "gem": "Tempest Flurry",
-              "level": 11
-            }
-          ],
-          "note": "Automatic. Third socket at level 36: Storm Wave, Falling Thunder, Tempest Flurry. Three different attacks is 60% more damage. This is your damage from here on."
+          "label": "Main button",
+          "note": "Held. Aim along the pack. You can walk while attacking."
         },
         {
           "granted": "Into the Breach",
-          "level": 11,
+          "level": 9,
           "supports": [
-            "Abundant Remnants I",
-            "Harmonic Remnants II",
-            "Remnant Potency"
+            "Harmonic Remnants I"
           ],
-          "note": "Automatic. Granted by Waking Dream after the Trial of Chaos (level 38). Flames appear near you; walk over them. Red ones leech life for you, blue ones mana, purple ones do nothing useful yet."
+          "label": "Automatic",
+          "note": "Automatic, from Waking Dream. Walk near the flames to pick them up."
         },
         {
-          "gem": "Blasphemy",
-          "level": 11,
-          "supports": [
-            {
-              "gem": "Elemental Weakness",
-              "level": 11
-            }
-          ],
-          "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit, from level 26. Elemental Weakness lowers the resistances of enemies near you. The Keeper's attacks are mostly lightning."
-        },
-        {
-          "granted": "Skeletal Warrior",
-          "level": 11,
-          "supports": [
-            "Sacrificial Lamb I"
-          ],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They take hits, and one is skewered each time you press Pain Offering. Sacrificial Lamb I makes your skills pick them before the Cleric."
-        },
-        {
-          "gem": "Pain Offering",
-          "level": 11,
-          "supports": [
-            "Prolonged Duration II",
-            "Meat Shield II"
-          ],
-          "enabled": false,
-          "label": "Optional boss button",
-          "note": "Pressed, optional, bosses only. 64 mana before supports. Skewers a Skeletal Warrior; for 6 seconds (about 8 with Prolonged Duration II) minions within 6 metres have 25% increased Attack and Cast Speed and 40% increased damage. Meat Shield II keeps the spike alive: if it dies the effect ends. Switched off in the Path of Building file, so the printed figures are without it."
+          "gem": "Herald of Thunder",
+          "level": 6,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit. Killing a shocked monster strikes others nearby."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nDream Call\nDevouring Sceptre\nItem Level: 44\nImplicits: 1\nGrants Skill: Level 11 Skeletal Warrior Minion\n+1 to Level of all Minion Skills\nAllies in your Presence deal 58% increased Damage\nMinions have 33% increased maximum Life",
-          "advice": "Any sceptre at level 36; a Devouring Sceptre from level 33 if you can. Minion levels and Allies in your Presence deal increased Damage are the two prefixes to look for."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nVeil Ward\nPlumed Focus\nItem Level: 42\n+38 to maximum Energy Shield\n+23% to Fire Resistance\n+22% to Lightning Resistance",
-          "advice": "Any focus with Energy Shield and two resistances."
+          "item": "Rarity: RARE\nDusk Pillar\nSteelpoint Quarterstaff\nItem Level: 30\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n74% increased Physical Damage\nAdds 9 to 17 Physical Damage\n+2 to Level of all Melee Skills",
+          "advice": "Physical Damage first, then melee skill levels. Storm Wave turns 80% of the physical part into lightning. Two Iron Runes."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDusk Veil\nGold Circlet\nItem Level: 43\n+70 to maximum Life\n+22% to Lightning Resistance\n+12% to Cold Resistance",
-          "advice": "Switch to Energy Shield bases as they drop. Life and resistances."
+          "item": "Rarity: RARE\nDusk Cowl\nVeiled Mask\nItem Level: 30\nSockets: S\nRune: Body Rune\n+48 to maximum Life\n+18% to Fire Resistance\n+17% to Cold Resistance",
+          "advice": "Veiled Mask. Life and two resistances. One Body Rune: 60 life."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDream Shroud\nAltar Robe\nItem Level: 44\n+38 to maximum Energy Shield\n+72 to maximum Life\n+23% to Cold Resistance",
-          "advice": "Energy Shield robe with life and a resistance."
+          "item": "Rarity: RARE\nDream Wrap\nWayfarer Jacket\nItem Level: 30\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+50 to maximum Life\n+18% to Lightning Resistance\n+17% to Fire Resistance",
+          "advice": "Wayfarer Jacket. Life first, then resistances. Two Body Runes."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nIntricate Gloves\nItem Level: 40\n+66 to maximum Life\n+12% to Fire Resistance",
-          "advice": "Life and one resistance."
+          "item": "Rarity: RARE\nAsh Hold\nLinen Wraps\nItem Level: 29\nSockets: S\nRune: Body Rune\nAdds 3 to 6 Physical Damage to Attacks\n+1 to Level of all Melee Skills\n+18% to Fire Resistance",
+          "advice": "Linen Wraps. +Level of all Melee Skills is the modifier to look for. One Body Rune: 60 life."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nMist Trail\nFeathered Sandals\nItem Level: 40\n20% increased Movement Speed\n+23% to Cold Resistance\n+21% to Lightning Resistance",
-          "advice": "20% movement speed and two resistances."
+          "item": "Rarity: RARE\nMist Step\nThreaded Shoes\nItem Level: 30\nSockets: S\nRune: Body Rune\n15% increased Movement Speed\n+18% to Cold Resistance\n+17% to Lightning Resistance",
+          "advice": "Threaded Shoes. Movement speed, then resistances. One Body Rune: 60 life."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nStill Heart\nLapis Amulet\nItem Level: 42\nImplicits: 1\n+13 to Intelligence\n+1 to Level of all Minion Skills\n+8% to all Elemental Resistances\n+64 to maximum Life",
-          "advice": "+1 to Level of all Minion Skills rolls from item level 5. Then life and resistances."
+          "item": "Rarity: RARE\nStill Eye\nLapis Amulet\nItem Level: 30\nImplicits: 1\n+12 to Intelligence\n+1 to Level of all Melee Skills\n+7% to all Elemental Resistances\n+48 to maximum Life",
+          "advice": "Lapis Amulet for Intelligence. +Level of all Melee Skills raises Storm Wave directly."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 40\nImplicits: 1\n+25% to Fire Resistance\n+64 to maximum Life\n+15% to Lightning Resistance\n+17 to Dexterity",
-          "advice": "Ruby Ring with life, a resistance and Dexterity."
+          "item": "Rarity: RARE\nEmber Band\nRuby Ring\nItem Level: 30\nImplicits: 1\n+25% to Fire Resistance\nAdds 3 to 6 Physical Damage to Attacks\n+17% to Cold Resistance\n+45 to maximum Life",
+          "advice": "Ruby Ring. Added Physical Damage to Attacks, then life or a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 40\nImplicits: 1\n+25% to Cold Resistance\n+62 to maximum Life\n+16 to Dexterity",
-          "advice": "Sapphire Ring with life and Dexterity."
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 30\nImplicits: 1\n+25% to Lightning Resistance\nAdds 3 to 6 Physical Damage to Attacks\n+16% to Cold Resistance\n25% increased Mana Regeneration Rate",
+          "advice": "Topaz Ring. Added Physical Damage to Attacks, then mana regeneration: at this level it returns far more than mana leech."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: MAGIC\nOrnate Belt\nItem Level: 40\n+70 to maximum Life\n+23% to Fire Resistance",
-          "advice": "Life and a resistance."
+          "item": "Rarity: RARE\nPilgrim Cord\nRawhide Belt\nItem Level: 30\n+50 to maximum Life\n+17% to Cold Resistance\n+16% to Lightning Resistance",
+          "advice": "Rawhide Belt. Life and a resistance."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: NORMAL\nGargantuan Life Flask",
-          "advice": "The best life flask your level allows. It is not a skill button; use it when you need it."
+          "item": "Rarity: NORMAL\nGiant Life Flask",
+          "advice": "The best life flask your level allows."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGiant Mana Flask",
+          "advice": "The best mana flask your level allows. You will use it on bosses."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nThawing Charm",
-          "advice": "Thawing Charm: being frozen is how a walking character dies."
+          "advice": "Thawing Charm: freeze is what kills a melee character."
         }
       ],
       "gear_priorities": [
-        "A sceptre: 100 Spirit turns on the curse aura, and its modifiers are the Keeper's damage.",
-        "Resistances at 75% with the Act 3 penalty of 20%.",
-        "+1 to Level of all Minion Skills on sceptre and amulet.",
-        "Intelligence 74 for the level 11 curse; Dexterity 41 for the Keeper's gems.",
-        "Life and Energy Shield: 1,168 and 654 listed."
+        "Physical Damage on the staff.",
+        "+Level of all Melee Skills on staff, gloves and amulet.",
+        "Fire, cold and lightning resistance at 75%.",
+        "Mana regeneration on one ring."
       ],
       "notes": [
-        "From level 36 this is 0 buttons. If the Keeper feels too slow with a sceptre, stay on the quarterstaff and keep holding Tempest Flurry until Waking Dream at level 38; the Keeper is then on two attacks.",
-        "Use the Gemrot Skull (+30 Spirit) and The Flame Core (+10% fire resistance) at once. Spirit is 160: Ravenous Swarm 40 and the curse aura 60, with 60 spare.",
-        "The compiler's 51.84 damage per second (166.82 with poison) is one Ravenous Swarm against a pinnacle boss. The Keeper is not computed.",
-        "Hand estimate for the Keeper here: gem level 13 with the listed gear, a Storm Wave hit of about 520 before the curse, against about 1,600 life on a normal level 43 monster. Three hits a monster, and about 6,000 Keeper life. Act bosses take a few minutes.",
-        "The Keeper has no elemental resistance yet and will die to act bosses. It comes back after about 10 seconds if the tree's revive speed applies to it. Pain Offering is your optional press on act bosses from here on; it is never needed between them.",
-        "Pick Venom Draught of Stone for stun threshold."
+        "Buttons: 1. Change from Falling Thunder to Storm Wave as soon as the gem allows it.",
+        "One hit averages 2,270 and a normal level 31 monster has 637 life. Boss damage prints 1,411 per second with an 85% chance to hit.",
+        "The flames are random at this point: red heals, blue restores mana, purple gives chaos damage.",
+        "The effective hit pool is 2,035, of which the Body Runes in your armour are 300 life. Held on a boss, the mana lasts about 13 seconds. A full mana flask, seven uses of 165, adds about a minute.",
+        "Rewards: Sisters of Garukhan, and the Sun Clan Relic from the Clan Relics."
       ],
-      "config": {}
+      "config": {},
+      "opening_config": {}
+    },
+    {
+      "id": "act3",
+      "label": "Act 3",
+      "level": 45,
+      "goal": "Turn every flame purple and move to a branching staff.",
+      "passives": [
+        "Rapid Strike",
+        "Wild Storm",
+        "Nature's Bite",
+        "General Electric",
+        "Flow State"
+      ],
+      "ascendancy": [
+        {
+          "node": "Lucid Dreaming",
+          "choice": "Choice of Power"
+        }
+      ],
+      "quest": [
+        "Gemrot Skull",
+        "The Flame Core",
+        {
+          "node": "Venom Draught",
+          "choice": "Venom Draught of Clarity"
+        }
+      ],
+      "passive_notes": "Rapid Strike, Wild Storm, Nature's Bite, General Electric and Flow State: speed and lightning damage. In the ascendancy, Lucid Dreaming with Choice of Power makes all flames purple and 50% stronger.",
+      "skills": [
+        {
+          "gem": "Storm Wave",
+          "level": 11,
+          "supports": [
+            "Lightning Attunement",
+            "Elemental Focus",
+            "Efficiency II"
+          ],
+          "main": true,
+          "label": "Main button",
+          "note": "Held. Aim along the pack. You can walk while attacking."
+        },
+        {
+          "granted": "Into the Breach",
+          "level": 11,
+          "supports": [
+            "Remnant Potency",
+            "Harmonic Remnants II",
+            "Abundant Remnants I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic, from Waking Dream. Walk over the flames that lie on your way. A bonus: no figure here counts one."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 5,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit. Small: overkill damage ignites monsters within 1.2 metres of the body. It weakens neighbours but does not kill them. Replaced by Wind Dancer in Act 5."
+        },
+        {
+          "gem": "War Banner",
+          "level": 8,
+          "supports": [],
+          "enabled": false,
+          "label": "Boss button",
+          "note": "Pressed on bosses when Glory is full, 30 Spirit. 25% more attack damage and 25% increased attack speed. It should refill about as fast as it runs out. Shown switched off so the printed damage leaves it out."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Weapon 1",
+          "item": "Rarity: RARE\nDusk Pillar\nSlicing Quarterstaff\nItem Level: 44\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n97% increased Physical Damage\nAdds 13 to 23 Physical Damage\n+3 to Level of all Melee Skills",
+          "advice": "Slicing Quarterstaff (level 33) makes fissures branch, which should widen Storm Wave. Physical Damage, then melee levels. Two Iron Runes."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nDusk Veil\nTribal Mask\nItem Level: 43\nSockets: S\nRune: Body Rune\n+70 to maximum Life\n+23% to Lightning Resistance\n+22% to Cold Resistance",
+          "advice": "Tribal Mask. Life and two resistances. One Body Rune: 60 life."
+        },
+        {
+          "slot": "Body Armour",
+          "item": "Rarity: RARE\nDream Shroud\nScalper's Jacket\nItem Level: 44\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+72 to maximum Life\n+23% to Cold Resistance\n+22% to Fire Resistance",
+          "advice": "Scalper's Jacket. Life first, then resistances. Two Body Runes."
+        },
+        {
+          "slot": "Gloves",
+          "item": "Rarity: RARE\nAsh Grip\nSpiral Wraps\nItem Level: 42\nSockets: S\nRune: Body Rune\nAdds 5 to 9 Physical Damage to Attacks\n+2 to Level of all Melee Skills\n+22% to Fire Resistance",
+          "advice": "Spiral Wraps. +Level of all Melee Skills is the modifier to look for. One Body Rune: 60 life."
+        },
+        {
+          "slot": "Boots",
+          "item": "Rarity: RARE\nMist Trail\nHunting Shoes\nItem Level: 40\nSockets: S\nRune: Body Rune\n20% increased Movement Speed\n+23% to Cold Resistance\n+21% to Lightning Resistance",
+          "advice": "Hunting Shoes. Movement speed, then resistances. One Body Rune: 60 life."
+        },
+        {
+          "slot": "Amulet",
+          "item": "Rarity: RARE\nStill Heart\nLapis Amulet\nItem Level: 42\nImplicits: 1\n+13 to Intelligence\n+2 to Level of all Melee Skills\n+8% to all Elemental Resistances\n+64 to maximum Life",
+          "advice": "Lapis Amulet for Intelligence. +Level of all Melee Skills raises Storm Wave directly."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\nAdds 5 to 9 Physical Damage to Attacks\n+18% to Lightning Resistance\n+66 to maximum Life",
+          "advice": "Ruby Ring. Added Physical Damage to Attacks, then life or a resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nStorm Loop\nSapphire Ring\nItem Level: 42\nImplicits: 1\n+25% to Cold Resistance\nAdds 5 to 9 Physical Damage to Attacks\n35% increased Mana Regeneration Rate\n+20% to Lightning Resistance",
+          "advice": "Sapphire Ring. Added Physical Damage to Attacks, then mana regeneration: at this level it returns far more than mana leech."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nPilgrim Cord\nOrnate Belt\nItem Level: 40\n+70 to maximum Life\n+23% to Fire Resistance\n+16 to Strength",
+          "advice": "Ornate Belt. Life and a resistance. The Strength is for the Herald gem and War Banner."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: NORMAL\nGargantuan Life Flask",
+          "advice": "The best life flask your level allows."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nGargantuan Mana Flask",
+          "advice": "The best mana flask your level allows. You will use it on bosses."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: NORMAL\nThawing Charm",
+          "advice": "Thawing Charm: freeze is what kills a melee character."
+        }
+      ],
+      "gear_priorities": [
+        "Slicing Quarterstaff with Physical Damage.",
+        "+2 melee levels on gloves and amulet.",
+        "Strength on the belt for Herald of Ash.",
+        "Life on every piece."
+      ],
+      "notes": [
+        "Buttons: 1 while clearing, 2 on bosses once you have War Banner.",
+        "One hit averages 3,668 and a normal level 45 monster has 1,841 life. Boss damage prints 2,243 per second with a 91% chance to hit; about 3,700 with War Banner down.",
+        "Efficiency II takes the third socket because mana is short in this act: 39 per second spent, about 22 regenerated, about 19 seconds on a boss. A full mana flask, seven uses of 185, adds a little over a minute.",
+        "Herald of Ash replaces Herald of Thunder, because Elemental Focus stops you from shocking.",
+        "The effective hit pool is 2,689.",
+        "Rewards: Gemrot Skull (30 Spirit), The Flame Core, and Venom Draught of Clarity for mana."
+      ],
+      "config": {
+        "purpleFlameStacks": 0
+      },
+      "opening_config": {}
     },
     {
       "id": "act4",
       "label": "Act 4",
       "level": 53,
-      "goal": "Keep walking. Add the Skeletal Cleric at level 52 and give the Keeper its first resistances.",
+      "goal": "Fourth socket: Elemental Armament II joins Storm Wave.",
       "passives": [
-        "Crystalline Flesh",
-        "Regenerative Flesh",
-        "Empowering Remnants"
+        "Exposed to the Storm",
+        "Storm Surge",
+        "Martial Artistry",
+        "Essence of the Mountain"
       ],
       "ascendancy": [],
       "quest": [
@@ -704,942 +489,935 @@
           "choice": "Kaom's Lesson"
         }
       ],
-      "passive_notes": "Crystalline Flesh is +20% elemental resistances and +5% maximum resistances for the Keeper, with revive speed on the way. Regenerative Flesh lets it recoup 15% of damage taken and gives you 8%. Empowering Remnants gives each flame a 15% chance to count twice.",
+      "passive_notes": "Exposed to the Storm and Storm Surge bring lightning penetration, Martial Artistry and Essence of the Mountain more damage and speed.",
       "skills": [
         {
-          "gem": "Ravenous Swarm",
+          "gem": "Storm Wave",
           "level": 13,
           "supports": [
-            "Deadly Poison II",
-            "Rapid Attacks II"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Automatic. 40 Spirit."
-        },
-        {
-          "granted": "Keeper of the Flame",
-          "level": 13,
-          "supports": [
-            {
-              "gem": "Storm Wave",
-              "level": 13
-            },
-            {
-              "gem": "Falling Thunder",
-              "level": 13
-            },
-            {
-              "gem": "Tempest Flurry",
-              "level": 13
-            }
-          ],
-          "note": "Automatic. Storm Wave, Falling Thunder, Tempest Flurry. Keep the three gems at your level."
+          "label": "Main button",
+          "note": "Held. Aim along the pack. You can walk while attacking."
         },
         {
           "granted": "Into the Breach",
           "level": 13,
           "supports": [
-            "Abundant Remnants II",
+            "Remnant Potency",
             "Harmonic Remnants II",
-            "Remnant Potency"
+            "Abundant Remnants II"
           ],
-          "note": "Automatic. Abundant Remnants II from level 45: 35% chance of an extra flame."
+          "label": "Automatic",
+          "note": "Automatic, from Waking Dream. Walk over the flames that lie on your way. A bonus: no figure here counts one."
         },
         {
-          "gem": "Blasphemy",
-          "level": 13,
-          "supports": [
-            {
-              "gem": "Elemental Weakness",
-              "level": 13
-            }
-          ],
-          "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness."
+          "gem": "Herald of Ash",
+          "level": 6,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit. Small: overkill damage ignites monsters within 1.2 metres of the body. It weakens neighbours but does not kill them. Replaced by Wind Dancer in Act 5."
         },
         {
-          "gem": "Skeletal Cleric",
-          "level": 13,
-          "supports": [
-            "Elemental Army",
-            "Last Gasp"
-          ],
-          "note": "Automatic. One Cleric from level 52, 28 Spirit with Gigantic Following. It heals the Keeper and the Warriors."
-        },
-        {
-          "granted": "Skeletal Warrior",
-          "level": 13,
-          "supports": [
-            "Sacrificial Lamb I"
-          ],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They take hits, and one is skewered each time you press Pain Offering. Sacrificial Lamb I makes your skills pick them before the Cleric."
-        },
-        {
-          "gem": "Pain Offering",
-          "level": 13,
-          "supports": [
-            "Prolonged Duration II",
-            "Meat Shield II"
-          ],
+          "gem": "War Banner",
+          "level": 10,
+          "supports": [],
           "enabled": false,
-          "label": "Optional boss button",
-          "note": "Pressed, optional, bosses only. 73 mana before supports. Skewers a Skeletal Warrior; for 6 seconds (about 8 with Prolonged Duration II) minions within 6 metres have 26% increased Attack and Cast Speed and 44% increased damage. Meat Shield II keeps the spike alive: if it dies the effect ends. Switched off in the Path of Building file, so the printed figures are without it."
+          "label": "Boss button",
+          "note": "Pressed on bosses when Glory is full, 30 Spirit. 25% more attack damage and 25% increased attack speed. It should refill about as fast as it runs out. Shown switched off so the printed damage leaves it out."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nDream Call\nDevouring Sceptre\nItem Level: 44\nImplicits: 1\nGrants Skill: Level 13 Skeletal Warrior Minion\n+1 to Level of all Minion Skills\nAllies in your Presence deal 58% increased Damage\nMinions have 33% increased maximum Life",
-          "advice": "Keep the Act 3 sceptre unless a vendor shows +2 minion levels (item level 25 and up)."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nVeil Ward\nWhorl Focus\nItem Level: 52\n+45 to maximum Energy Shield\n+27% to Fire Resistance\n+26% to Lightning Resistance",
-          "advice": "Focus with Energy Shield and two resistances."
+          "item": "Rarity: RARE\nDusk Pillar\nBarbarous Quarterstaff\nItem Level: 52\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\n+3 to Level of all Melee Skills",
+          "advice": "More raw physical damage than the Slicing Quarterstaff. If you miss the branching fissures, keep a well rolled Slicing one. 20% quality. Two Iron Runes."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDusk Veil\nJade Tiara\nItem Level: 52\n+102 to maximum Life\n+27% to Lightning Resistance\n+10% to Cold Resistance",
-          "advice": "Life and two resistances. +1 minion levels if you find it."
+          "item": "Rarity: RARE\nDusk Veil\nSkulking Mask\nItem Level: 52\nQuality: 20\nSockets: S\nRune: Body Rune\n+102 to maximum Life\n+27% to Lightning Resistance\n+26% to Cold Resistance",
+          "advice": "Skulking Mask. Life and two resistances. One Body Rune: 60 life. 20% quality."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDream Shroud\nMystic Raiment\nItem Level: 52\n+45 to maximum Energy Shield\n+105 to maximum Life\n+27% to Cold Resistance",
-          "advice": "Energy Shield robe with life and a resistance."
+          "item": "Rarity: RARE\nDream Shroud\nEvangelist Garb\nItem Level: 52\nQuality: 20\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+105 to maximum Life\n+27% to Cold Resistance\n+26% to Fire Resistance",
+          "advice": "Evangelist Garb. Life first, then resistances. Two Body Runes. 20% quality."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nPauascale Gloves\nItem Level: 50\n+100 to maximum Life\n+12% to Fire Resistance",
-          "advice": "Life and one resistance."
+          "item": "Rarity: RARE\nAsh Grip\nCambric Wraps\nItem Level: 50\nQuality: 20\nSockets: S\nRune: Body Rune\nAdds 6 to 11 Physical Damage to Attacks\n+2 to Level of all Melee Skills\n+27% to Fire Resistance",
+          "advice": "Cambric Wraps. +Level of all Melee Skills is the modifier to look for. One Body Rune: 60 life. 20% quality."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nMist Trail\nFlax Sandals\nItem Level: 50\n25% increased Movement Speed\n+26% to Cold Resistance\n+26% to Lightning Resistance",
-          "advice": "25% movement speed and two resistances."
+          "item": "Rarity: RARE\nMist Trail\nSilverbuckled Shoes\nItem Level: 50\nQuality: 20\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+26% to Cold Resistance\n+26% to Lightning Resistance",
+          "advice": "Silverbuckled Shoes. Movement speed, then resistances. One Body Rune: 60 life. 20% quality."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nStill Heart\nLapis Amulet\nItem Level: 42\nImplicits: 1\n+13 to Intelligence\n+1 to Level of all Minion Skills\n+8% to all Elemental Resistances\n+64 to maximum Life",
-          "advice": "The Act 3 amulet still does the job."
+          "item": "Rarity: RARE\nStill Heart\nLapis Amulet\nItem Level: 50\nImplicits: 1\n+13 to Intelligence\n+2 to Level of all Melee Skills\n+10% to all Elemental Resistances\n+84 to maximum Life",
+          "advice": "Lapis Amulet for Intelligence. +Level of all Melee Skills raises Storm Wave directly."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+85 to maximum Life\n+10% to Lightning Resistance\n+21 to Dexterity",
-          "advice": "Ruby Ring with life, a resistance and Dexterity."
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\nAdds 6 to 11 Physical Damage to Attacks\n+22% to Lightning Resistance\n+85 to maximum Life",
+          "advice": "Ruby Ring. Added Physical Damage to Attacks, then life or a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 50\nImplicits: 1\n+25% to Cold Resistance\n+82 to maximum Life\n+21 to Dexterity",
-          "advice": "Sapphire Ring with life and Dexterity."
+          "item": "Rarity: RARE\nStorm Loop\nSapphire Ring\nItem Level: 50\nImplicits: 1\n+25% to Cold Resistance\nAdds 6 to 11 Physical Damage to Attacks\n45% increased Mana Regeneration Rate\n+18% to Lightning Resistance",
+          "advice": "Sapphire Ring. Added Physical Damage to Attacks, then mana regeneration: at this level it returns far more than mana leech."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: MAGIC\nDouble Belt\nItem Level: 50\n+102 to maximum Life\n+27% to Fire Resistance",
-          "advice": "Life and a resistance."
-        },
-        {
-          "slot": "Jewel 28544",
-          "item": "Rarity: MAGIC\nDiamond\nItem Level: 45\nCompanions deal 14% increased Damage",
-          "advice": "Any jewel with Companions deal increased Damage, minion damage or minion life. A magic one is fine."
+          "item": "Rarity: RARE\nPilgrim Cord\nDouble Belt\nItem Level: 50\n+102 to maximum Life\n+27% to Fire Resistance\n+22 to Strength",
+          "advice": "Double Belt. Life and a resistance. The Strength is for the Herald gem and War Banner."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nTranscendent Life Flask",
-          "advice": "The best life flask your level allows. It is not a skill button; use it when you need it."
+          "advice": "The best life flask your level allows."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nTranscendent Mana Flask",
+          "advice": "The best mana flask your level allows. You will use it on bosses."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nThawing Charm",
-          "advice": "Thawing Charm: being frozen is how a walking character dies."
+          "advice": "Thawing Charm: freeze is what kills a melee character."
         }
       ],
       "gear_priorities": [
-        "Resistances at 75% with the Act 4 penalty of 30%.",
-        "Intelligence 92 for the Skeletal Cleric and the level 13 curse; Dexterity 51.",
-        "Minion levels on any of sceptre, amulet, helmet.",
-        "Life and Energy Shield: 1,476 and 907 listed."
+        "A new staff base.",
+        "Fire, cold and lightning resistance at 75%.",
+        "About 100 life per armour piece.",
+        "Mana regeneration on one ring."
       ],
       "notes": [
-        "Quest choices: the Strength Tattoo of Ngamahu, the lightning and cold resistance tattoos, and Kaom's Lesson for 30% increased Energy Shield.",
-        "Spirit is 160 with 128 reserved.",
-        "The compiler's 76.49 damage per second (178.14 with poison) is one Ravenous Swarm.",
-        "Hand estimate for the Keeper: gem level 15, a Storm Wave hit of about 810 against about 2,700 life on a normal level 51 monster.",
-        "Keeper resistances are 20% to each element from here."
+        "Buttons: 1, and War Banner on bosses.",
+        "One hit averages 8,740 and a normal level 53 monster has 3,102 life. Boss damage prints 11,660 per second; about 17,200 with War Banner down.",
+        "Held on a boss, the mana lasts about 15 seconds: 54 spent per second, 29 returned. A full mana flask, seven uses of 285, adds a little over a minute.",
+        "The effective hit pool is 3,474. Kill from range and keep moving.",
+        "Start putting quality on the staff and the armour.",
+        "Rewards: Eye of Hinekora, Goddess of Justice, Strength Tattoo of Ngamahu, Lightning Tattoo of Tawhoa, Cold Tattoo of Tasalio, Kaom's Lesson."
       ],
-      "config": {}
+      "config": {
+        "purpleFlameStacks": 0
+      },
+      "opening_config": {}
     },
     {
       "id": "act5",
       "label": "Act 5",
       "level": 60,
-      "goal": "Socket Selfless Remnants at level 55 so flames start to feed the Keeper, and add Temporal Chains with Whispers of Doom.",
+      "goal": "First Approach: the first hit on an untouched monster becomes much bigger.",
       "passives": [
-        "Whispers of Doom",
-        "Melding",
-        "Infused Flesh",
-        {
-          "node": 59362,
-          "attr": "Intelligence"
-        },
-        {
-          "node": 62677,
-          "attr": "Intelligence"
-        }
+        "Honed Blade",
+        "First Approach",
+        "Mindful Awareness",
+        "Subterfuge Mask"
       ],
       "ascendancy": [],
       "quest": [
         "Gemcrust Skull",
         "Mysterious Vial"
       ],
-      "passive_notes": "Whispers of Doom lets the Blasphemy aura carry a second curse. Melding and Infused Flesh are for you: 40% Energy Shield, 20 life and 10% of damage taken recouped as life. Two travel nodes are set to Intelligence.",
+      "passive_notes": "Honed Blade and First Approach raise the hit that opens a fight. Mindful Awareness and Subterfuge Mask are the first defence points: Evasion and Energy Shield together.",
       "skills": [
         {
-          "gem": "Ravenous Swarm",
+          "gem": "Storm Wave",
           "level": 14,
           "supports": [
-            "Deadly Poison II",
-            "Rapid Attacks II"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Automatic. 40 Spirit."
-        },
-        {
-          "granted": "Keeper of the Flame",
-          "level": 14,
-          "supports": [
-            {
-              "gem": "Storm Wave",
-              "level": 14
-            },
-            {
-              "gem": "Falling Thunder",
-              "level": 14
-            },
-            {
-              "gem": "Tempest Flurry",
-              "level": 14
-            }
-          ],
-          "note": "Automatic. Storm Wave, Falling Thunder, Tempest Flurry."
+          "label": "Main button",
+          "note": "Held. Aim along the pack. You can walk while attacking."
         },
         {
           "granted": "Into the Breach",
           "level": 14,
           "supports": [
-            "Selfless Remnants",
-            "Abundant Remnants II",
-            "Harmonic Remnants II"
+            "Remnant Potency",
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
           ],
-          "note": "Automatic. Selfless Remnants from level 55: flames now affect allies near you. Red flames give life to the Keeper, purple flames add chaos damage to it. About one flame in three is purple until Lucid Dreaming."
+          "label": "Automatic",
+          "note": "Automatic, from Waking Dream. Walk over the flames that lie on your way. A bonus: no figure here counts one."
         },
         {
-          "gem": "Blasphemy",
-          "level": 14,
-          "supports": [
-            {
-              "gem": "Elemental Weakness",
-              "level": 14
-            },
-            {
-              "gem": "Temporal Chains",
-              "level": 14
-            }
-          ],
-          "label": "Curse aura",
-          "note": "Automatic aura, 120 Spirit with two curses. Elemental Weakness for damage, Temporal Chains to slow everything near you."
+          "gem": "Wind Dancer",
+          "level": 10,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit. More Evasion per stage, up to 3 stages; a hit on you removes them and strikes back. The printed Evasion leaves the stages out."
         },
         {
-          "gem": "Skeletal Cleric",
-          "level": 14,
+          "gem": "Attrition",
+          "level": 10,
           "supports": [
-            "Elemental Army",
-            "Last Gasp"
+            "Clarity I"
           ],
-          "note": "Automatic. 28 Spirit."
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit, 40 with Clarity I, which adds 30% mana regeneration. You deal more damage to rares and bosses the longer you fight them. The printed figure counts none of it."
         },
         {
-          "granted": "Skeletal Warrior",
-          "level": 14,
-          "supports": [
-            "Sacrificial Lamb I"
-          ],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They take hits, and one is skewered each time you press Pain Offering. Sacrificial Lamb I makes your skills pick them before the Cleric."
-        },
-        {
-          "gem": "Pain Offering",
-          "level": 14,
-          "supports": [
-            "Prolonged Duration II",
-            "Meat Shield II"
-          ],
+          "gem": "War Banner",
+          "level": 10,
+          "supports": [],
           "enabled": false,
-          "label": "Optional boss button",
-          "note": "Pressed, optional, bosses only. 78 mana before supports. Skewers a Skeletal Warrior; for 6 seconds (about 8 with Prolonged Duration II) minions within 6 metres have 26% increased Attack and Cast Speed and 46% increased damage. Meat Shield II keeps the spike alive: if it dies the effect ends. Switched off in the Path of Building file, so the printed figures are without it."
+          "label": "Boss button",
+          "note": "Pressed on bosses when Glory is full, 30 Spirit. 25% more attack damage and 25% increased attack speed. It should refill about as fast as it runs out. Shown switched off so the printed damage leaves it out."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nDream Call\nAromatic Sceptre\nItem Level: 58\nImplicits: 1\nGrants Skill: Level 14 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\nAllies in your Presence deal 68% increased Damage\nMinions have 38% increased maximum Life",
-          "advice": "Aromatic Sceptre (level 54). +2 minion levels and ally damage. +3 can roll from item level 55."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nVeil Ward\nRadiant Focus\nItem Level: 58\n+52 to maximum Energy Shield\n+29% to Fire Resistance\n+28% to Lightning Resistance",
-          "advice": "Focus with Energy Shield and two resistances."
+          "item": "Rarity: RARE\nDusk Pillar\nBladed Quarterstaff\nItem Level: 60\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n126% increased Physical Damage\nAdds 22 to 37 Physical Damage\n+4 to Level of all Melee Skills",
+          "advice": "Bladed Quarterstaff (level 59). Physical Damage, added Physical Damage and melee levels. 20% quality. Two Iron Runes."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDusk Veil\nTwilight Tiara\nItem Level: 59\n+125 to maximum Life\n+29% to Lightning Resistance\n+8% to Cold Resistance",
-          "advice": "Life and two resistances. +2 minion levels rolls from item level 41."
+          "item": "Rarity: RARE\nDusk Veil\nAvian Mask\nItem Level: 59\nQuality: 20\nSockets: S\nRune: Body Rune\n+125 to maximum Life\n+29% to Lightning Resistance\n+28% to Cold Resistance",
+          "advice": "Avian Mask. Life and two resistances. One Body Rune: 60 life. 20% quality."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDream Shroud\nScholar's Raiment\nItem Level: 59\n+55 to maximum Energy Shield\n+125 to maximum Life\n+29% to Cold Resistance",
-          "advice": "Energy Shield robe with life and a resistance."
+          "item": "Rarity: RARE\nDream Shroud\nMonastic Garb\nItem Level: 59\nQuality: 20\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+128 to maximum Life\n+29% to Cold Resistance\n+28% to Fire Resistance",
+          "advice": "Monastic Garb. Life first, then resistances. Two Body Runes. 20% quality."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nGold Gloves\nItem Level: 59\n+122 to maximum Life\n+12% to Fire Resistance",
-          "advice": "Life and one resistance."
+          "item": "Rarity: RARE\nAsh Grip\nAdorned Wraps\nItem Level: 59\nQuality: 20\nSockets: S\nRune: Body Rune\n+115 to maximum Life\n+2 to Level of all Melee Skills\n+29% to Fire Resistance",
+          "advice": "Adorned Wraps. +Level of all Melee Skills is the modifier to look for. One Body Rune: 60 life. 20% quality."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nMist Trail\nDunerunner Sandals\nItem Level: 59\n25% increased Movement Speed\n+28% to Cold Resistance\n+27% to Lightning Resistance",
-          "advice": "25% movement speed and two resistances."
+          "item": "Rarity: RARE\nMist Trail\nTreerunner Shoes\nItem Level: 59\nQuality: 20\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+          "advice": "Treerunner Shoes. Movement speed, then resistances. One Body Rune: 60 life. 20% quality."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nStill Heart\nLapis Amulet\nItem Level: 58\nImplicits: 1\n+15 to Intelligence\n+2 to Level of all Minion Skills\n+12% to all Elemental Resistances\n+105 to maximum Life",
-          "advice": "+2 to Level of all Minion Skills rolls from item level 41. Keep any amulet that has it."
+          "item": "Rarity: RARE\nStill Heart\nLapis Amulet\nItem Level: 58\nImplicits: 1\n+15 to Intelligence\n+2 to Level of all Melee Skills\n+12% to all Elemental Resistances\n+105 to maximum Life",
+          "advice": "Lapis Amulet for Intelligence. +Level of all Melee Skills raises Storm Wave directly."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+26% to Fire Resistance\n+110 to maximum Life\n+8% to Lightning Resistance\n+25 to Dexterity",
-          "advice": "Ruby Ring with life, a resistance and Dexterity."
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 60\nImplicits: 1\n+26% to Fire Resistance\nAdds 8 to 14 Physical Damage to Attacks\n+27% to Lightning Resistance\n+115 to maximum Mana",
+          "advice": "Ruby Ring. Added Physical Damage to Attacks, maximum Mana and a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 58\nImplicits: 1\n+26% to Cold Resistance\n+105 to maximum Life\n+25 to Dexterity",
-          "advice": "Sapphire Ring with life and Dexterity."
+          "item": "Rarity: RARE\nStorm Loop\nSapphire Ring\nItem Level: 58\nImplicits: 1\n+26% to Cold Resistance\nAdds 8 to 14 Physical Damage to Attacks\nLeech 6.5% of Physical Attack Damage as Mana\n+20% to Lightning Resistance",
+          "advice": "Sapphire Ring. Added Physical Damage and mana leech: Storm Wave costs mana on every swing."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: MAGIC\nUtility Belt\nItem Level: 58\n+125 to maximum Life\n+29% to Fire Resistance",
-          "advice": "Life and a resistance."
-        },
-        {
-          "slot": "Jewel 28544",
-          "item": "Rarity: MAGIC\nDiamond\nItem Level: 45\nCompanions deal 14% increased Damage",
-          "advice": "Companions deal increased Damage, minion damage or minion life."
+          "item": "Rarity: RARE\nPilgrim Cord\nUtility Belt\nItem Level: 58\n+128 to maximum Life\n+29% to Fire Resistance\n+26 to Strength",
+          "advice": "Utility Belt. Life and a resistance. The Strength is for the Attrition gem."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nUltimate Life Flask",
-          "advice": "The best life flask your level allows. It is not a skill button; use it when you need it."
+          "advice": "The best life flask your level allows."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "The best mana flask your level allows. You will use it on bosses."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nThawing Charm",
-          "advice": "Thawing Charm: being frozen is how a walking character dies."
+          "advice": "Thawing Charm: freeze is what kills a melee character."
         }
       ],
       "gear_priorities": [
-        "Resistances at 75% with the Act 5 penalty of 40%.",
-        "+2 minion levels on sceptre and amulet.",
-        "Intelligence 103 and Dexterity 57 for the level 14 gems.",
-        "Life and Energy Shield: 1,866 and 1,391 listed."
+        "Bladed Quarterstaff (level 59).",
+        "Life on every armour piece.",
+        "Maximum Mana on one ring.",
+        "Strength 37 and Dexterity 37 for Attrition."
       ],
       "notes": [
-        "Use the Gemcrust Skull (+40 Spirit). Spirit is 200 with 187 reserved: swarm 40, Cleric 28, two curses 120.",
-        "With Selfless Remnants the red flames stop healing you. Your recovery is Energy Shield recharge, Vigorous Remnants and recoup.",
-        "The compiler's 209.59 damage per second (401.46 with poison) is one Ravenous Swarm with 2 purple flames assumed. The Keeper is not computed.",
-        "Hand estimate for the Keeper: gem level 18, a Storm Wave hit of about 1,300 before flames against about 4,300 life on a normal level 58 monster.",
-        "Selfless Remnants is a red support: 5 Strength. You have 92."
+        "Buttons: 1, and War Banner on bosses.",
+        "The opening hit averages 15,071 and a normal level 60 monster has 4,834 life. Boss damage prints 18,751 per second; about 27,700 with War Banner down.",
+        "Attrition with Clarity I, Wind Dancer and War Banner use all 100 Spirit. Herald of Ash goes.",
+        "The mana lasts about 21 seconds on a boss; a full mana flask adds well over a minute. The effective hit pool is 4,516.",
+        "Rewards: Gemcrust Skull (40 Spirit) and Mysterious Vial."
       ],
       "config": {
-        "purpleFlameStacks": 2
+        "purpleFlameStacks": 0
+      },
+      "opening_config": {
+        "conditionOpeningBlow": true
       }
     },
     {
       "id": "act6",
       "label": "Act 6 and first maps",
       "level": 65,
-      "goal": "Take Lucid Dreaming with Choice of Power: every flame is purple and, by hand estimate, the Keeper's damage roughly doubles. Fourth Keeper socket at level 64.",
+      "goal": "Finish the campaign and start maps with resistances capped.",
       "passives": [
-        "One For All",
-        "Restless Dead"
+        "Inspiring Ally",
+        "#53779",
+        "Chakra of Rhythm"
       ],
       "ascendancy": [
-        {
-          "node": "Lucid Dreaming",
-          "choice": "Choice of Power"
-        }
+        "Sap of Nightmares"
       ],
       "quest": [],
-      "passive_notes": "One For All and the nodes before it are 89% increased Presence Area of Effect. The flame buff and the sceptre's damage only reach allies in your Presence, so this is what lets the Keeper fight at Storm Wave range and stay buffed. Restless Dead brings minion revive speed to 98%.",
+      "passive_notes": "Inspiring Ally makes companion damage apply to you, and the four small nodes on the way to it give companion damage. A jewel socket and Chakra of Rhythm follow. Sap of Nightmares lets leech work on chaos damage, so every purple flame also returns mana.",
       "skills": [
         {
-          "gem": "Ravenous Swarm",
+          "gem": "Storm Wave",
           "level": 15,
           "supports": [
-            "Deadly Poison II",
-            "Rapid Attacks II"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Automatic. 40 Spirit."
-        },
-        {
-          "granted": "Keeper of the Flame",
-          "level": 15,
-          "supports": [
-            {
-              "gem": "Storm Wave",
-              "level": 15
-            },
-            {
-              "gem": "Falling Thunder",
-              "level": 15
-            },
-            {
-              "gem": "Tempest Flurry",
-              "level": 15
-            },
-            "Elemental Army"
-          ],
-          "note": "Automatic. Fourth socket at level 64: Elemental Army for +30% elemental resistances, 58% in all by adding the tree and jewel."
+          "label": "Main button",
+          "note": "Held. Aim along the pack. You can walk while attacking."
         },
         {
           "granted": "Into the Breach",
           "level": 15,
           "supports": [
-            "Selfless Remnants",
-            "Abundant Remnants II",
+            "Remnant Potency",
             "Harmonic Remnants II",
-            "Remnant Resonance"
+            "Abundant Remnants II"
           ],
-          "note": "Automatic. Fourth socket at level 64: Selfless Remnants, Abundant Remnants II, Harmonic Remnants II, Remnant Resonance. Resonance is 40% more effect with a 5 second delay, which a standing buff does not notice."
+          "label": "Automatic",
+          "note": "Automatic, from Waking Dream. Walk over the flames that lie on your way. A bonus: no figure here counts one."
         },
         {
-          "gem": "Blasphemy",
-          "level": 15,
-          "supports": [
-            {
-              "gem": "Elemental Weakness",
-              "level": 15
-            },
-            {
-              "gem": "Temporal Chains",
-              "level": 15
-            }
-          ],
-          "label": "Curse aura",
-          "note": "Automatic aura, 120 Spirit. Elemental Weakness and Temporal Chains."
+          "gem": "Wind Dancer",
+          "level": 12,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit. More Evasion per stage, up to 3 stages; a hit on you removes them and strikes back. The printed Evasion leaves the stages out."
         },
         {
-          "gem": "Skeletal Cleric",
-          "level": 15,
+          "gem": "Attrition",
+          "level": 10,
           "supports": [
-            "Elemental Army",
-            "Last Gasp"
+            "Clarity I"
           ],
-          "note": "Automatic. 28 Spirit."
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit, 40 with Clarity I, which adds 30% mana regeneration. You deal more damage to rares and bosses the longer you fight them. The printed figure counts none of it."
         },
         {
-          "granted": "Skeletal Warrior",
-          "level": 15,
-          "supports": [
-            "Sacrificial Lamb I"
-          ],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They take hits, and one is skewered each time you press Pain Offering. Sacrificial Lamb I makes your skills pick them before the Cleric."
-        },
-        {
-          "gem": "Pain Offering",
-          "level": 15,
-          "supports": [
-            "Prolonged Duration II",
-            "Meat Shield II"
-          ],
+          "gem": "War Banner",
+          "level": 10,
+          "supports": [],
           "enabled": false,
-          "label": "Optional boss button",
-          "note": "Pressed, optional, bosses only. 83 mana before supports. Skewers a Skeletal Warrior; for 6 seconds (about 8 with Prolonged Duration II) minions within 6 metres have 27% increased Attack and Cast Speed and 48% increased damage. Meat Shield II keeps the spike alive: if it dies the effect ends. Switched off in the Path of Building file, so the printed figures are without it."
+          "label": "Boss button",
+          "note": "Pressed on bosses when Glory is full, 30 Spirit. 25% more attack damage and 25% increased attack speed. It should refill about as fast as it runs out. Shown switched off so the printed damage leaves it out."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nDream Call\nHallowed Sceptre\nItem Level: 65\nImplicits: 1\nGrants Skill: Level 15 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\nAllies in your Presence deal 80% increased Damage\nMinions have 42% increased maximum Life",
-          "advice": "Hallowed Sceptre (level 61). Minion levels, ally damage, minion life."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nVeil Ward\nDruidic Focus\nItem Level: 65\n+66 to maximum Energy Shield\n+28% to Fire Resistance\n+30% to Lightning Resistance",
-          "advice": "Focus with Energy Shield and two resistances."
+          "item": "Rarity: RARE\nDusk Pillar\nBladed Quarterstaff\nItem Level: 65\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n144% increased Physical Damage\nAdds 26 to 45 Physical Damage\n+4 to Level of all Melee Skills",
+          "advice": "The same base with better rolls. This one item decides whether early maps feel fast. 20% quality. Two Iron Runes."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDusk Veil\nSkycrown Tiara\nItem Level: 65\n+145 to maximum Life\n+60 to maximum Energy Shield\n+28% to Cold Resistance",
-          "advice": "Life, Energy Shield and a resistance."
+          "item": "Rarity: RARE\nDusk Veil\nBrigand Mask\nItem Level: 65\nQuality: 20\nSockets: S\nRune: Body Rune\n+145 to maximum Life\n+33% to Lightning Resistance\n+32% to Cold Resistance",
+          "advice": "Brigand Mask. Life and two resistances. One Body Rune: 60 life. 20% quality."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDream Shroud\nVile Robe\nItem Level: 65\n+70 to maximum Energy Shield\n+150 to maximum Life\n+30% to Cold Resistance",
-          "advice": "Vile Robe (level 65) with Energy Shield, life and a resistance."
+          "item": "Rarity: RARE\nDream Shroud\nSleek Jacket\nItem Level: 65\nQuality: 20\nSockets: S S\nRune: Storm Rune\nRune: Body Rune\n+150 to maximum Life\n+32% to Cold Resistance\n+33% to Fire Resistance",
+          "advice": "Sleek Jacket. Life first, then resistances. One Storm Rune, one Body Rune. 20% quality."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nAsh Grip\nGrim Gloves\nItem Level: 65\n+142 to maximum Life\n+48 to maximum Energy Shield\n+30% to Fire Resistance",
-          "advice": "Life, Energy Shield and a resistance."
+          "item": "Rarity: RARE\nAsh Grip\nWar Wraps\nItem Level: 65\nQuality: 20\nSockets: S\nRune: Body Rune\n+142 to maximum Life\n+2 to Level of all Melee Skills\n+32% to Fire Resistance",
+          "advice": "War Wraps. +Level of all Melee Skills is the modifier to look for. One Body Rune: 60 life. 20% quality."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nMist Trail\nBound Sandals\nItem Level: 65\n30% increased Movement Speed\n+28% to Cold Resistance\n+28% to Lightning Resistance",
-          "advice": "30% movement speed and two resistances."
+          "item": "Rarity: RARE\nMist Trail\nWanderer Shoes\nItem Level: 65\nQuality: 20\nSockets: S\nRune: Body Rune\n30% increased Movement Speed\n+32% to Cold Resistance\n+32% to Lightning Resistance",
+          "advice": "Wanderer Shoes. Movement speed, then resistances. One Body Rune: 60 life. 20% quality."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nStill Heart\nLapis Amulet\nItem Level: 62\nImplicits: 1\n+15 to Intelligence\n+2 to Level of all Minion Skills\n+13% to all Elemental Resistances\n+112 to maximum Life",
-          "advice": "+2 minion levels, + to all Elemental Resistances and life."
+          "item": "Rarity: RARE\nStill Heart\nLapis Amulet\nItem Level: 62\nImplicits: 1\n+15 to Intelligence\n+2 to Level of all Melee Skills\n+13% to all Elemental Resistances\n+112 to maximum Life",
+          "advice": "Lapis Amulet for Intelligence. +Level of all Melee Skills raises Storm Wave directly."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 64\nImplicits: 1\n+27% to Fire Resistance\n+125 to maximum Life\n+24% to Cold Resistance\n+26 to Dexterity",
-          "advice": "Ruby Ring with life, cold resistance and Dexterity."
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 65\nImplicits: 1\n+27% to Fire Resistance\nAdds 9 to 17 Physical Damage to Attacks\n+32% to Lightning Resistance\n+130 to maximum Mana",
+          "advice": "Ruby Ring. Added Physical Damage to Attacks, maximum Mana and a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 64\nImplicits: 1\n+27% to Lightning Resistance\n+120 to maximum Life\n+26 to Dexterity\n+17% to Chaos Resistance",
-          "advice": "Topaz Ring with life, Dexterity and chaos resistance."
+          "item": "Rarity: RARE\nStorm Loop\nSapphire Ring\nItem Level: 64\nImplicits: 1\n+27% to Cold Resistance\nAdds 9 to 17 Physical Damage to Attacks\n55% increased Mana Regeneration Rate\n+17% to Chaos Resistance",
+          "advice": "Sapphire Ring. Added Physical Damage, mana regeneration and chaos resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nPilgrim Cord\nFine Belt\nItem Level: 64\n+150 to maximum Life\n+30% to Fire Resistance\n+28% to Lightning Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nPilgrim Cord\nFine Belt\nItem Level: 64\n+150 to maximum Life\n+32% to Fire Resistance\n+26 to Strength",
+          "advice": "Fine Belt. Life and a resistance. The Strength is for the Attrition gem."
         },
         {
-          "slot": "Jewel 28544",
-          "item": "Rarity: MAGIC\nDiamond\nItem Level: 60\nCompanions deal 15% increased Damage\nMinions have +8% to all Elemental Resistances",
-          "advice": "Companions deal increased Damage and Minions have + to all Elemental Resistances."
+          "slot": "Jewel 53779",
+          "item": "Rarity: MAGIC\nEmerald\nItem Level: 62\n10% increased Attack Damage\n3% increased Attack Speed",
+          "advice": "Attack damage and attack speed."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nUltimate Life Flask",
-          "advice": "The best life flask your level allows. It is not a skill button; use it when you need it."
+          "advice": "The best life flask your level allows."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "The best mana flask your level allows. You will use it on bosses."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nThawing Charm",
-          "advice": "Thawing Charm: being frozen is how a walking character dies."
+          "advice": "Thawing Charm: freeze is what kills a melee character."
         }
       ],
       "gear_priorities": [
-        "Resistances at 75% with the full 60% penalty.",
-        "Minion levels: +2 sceptre, +2 amulet.",
-        "Energy Shield: 1,999 listed over 2,062 life.",
-        "Intelligence 121 and Dexterity 62 for the level 15 gems. The listed gear meets the Intelligence exactly.",
-        "Chaos resistance on one ring. It doubles at the next ascendancy."
+        "Physical Damage on the staff, and 20% quality.",
+        "Fire, cold and lightning resistance at 75%.",
+        "Life: about 145 per armour piece.",
+        "Mana and mana regeneration on the rings.",
+        "Chaos resistance: 17% listed."
       ],
       "notes": [
-        "Lucid Dreaming is the build's turning point. Before it, one flame in three is purple. After it all are, and each is 50% stronger.",
-        "Walk in loops, not lines. A flame lasts 25 seconds on the ground but its buff lasts 8, so you want to pass a few flames every couple of seconds.",
-        "The compiler's 586.77 damage per second (927.98 with poison) is one Ravenous Swarm with 5 purple flames assumed. The Keeper is not computed.",
-        "Hand estimate for the Keeper: gem level 19, a Storm Wave hit of about 1,700 before flames and about 2,900 with 5 flames, against about 6,600 life on a normal level 65 monster.",
-        "Remnant Resonance is the second red support: 10 Strength needed, 92 listed.",
-        "Chaos resistance is 17%."
+        "Buttons: 1, and War Banner on bosses.",
+        "The opening hit averages 19,978 and a normal level 65 monster has 6,555 life. Boss damage prints 26,866 per second; about 39,300 with War Banner down.",
+        "The effective hit pool is 5,063 and the largest physical hit you survive is 2,370. This is the weakest moment for defence. Do low map tiers until the level 76 armour is on.",
+        "The mana lasts about 28 seconds on a boss: 75 spent per second, 54 returned. A full mana flask adds well over a minute."
       ],
-      "config": {}
+      "config": {
+        "purpleFlameStacks": 0
+      },
+      "opening_config": {
+        "conditionOpeningBlow": true
+      }
     },
     {
       "id": "maps-early",
       "label": "Maps, tiers 1–10",
       "level": 78,
-      "goal": "Take Chayula's Gift, cap chaos resistance at 85%, and bring the Keeper to 78% resistances so it can run Feeding Frenzy II.",
+      "goal": "Now defence: Energy Shield, Evasion and chaos resistance. Falling Thunder joins as a second button.",
       "passives": [
-        "Living Death",
-        "Dead can Dance",
-        "Deadly Swarm",
-        "Rapid Recharge",
-        "#46034"
+        "First Principle of the Hollow",
+        "Lucidity",
+        "Agile Succession",
+        "#4536"
       ],
       "ascendancy": [
         "Chayula's Gift"
       ],
       "quest": [],
-      "passive_notes": "Living Death and the nodes before it are +38% elemental resistances and +3% maximum for minions. Dead can Dance is 25% minion life. Deadly Swarm and its small node are 25% minion damage. Rapid Recharge speeds up your Energy Shield recharge.",
+      "passive_notes": "Lucidity takes 16% of damage from mana before life, counting the two points before it. First Principle of the Hollow and Agile Succession add Evasion, Energy Shield and attack speed. Chayula's Gift raises maximum chaos resistance and doubles what you wear.",
       "skills": [
         {
-          "gem": "Ravenous Swarm",
+          "gem": "Storm Wave",
           "level": 18,
           "supports": [
-            "Deadly Poison II",
-            "Rapid Attacks II",
-            "Chaos Mastery"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Automatic. 40 Spirit. Chaos Mastery adds a gem level."
+          "label": "Main button",
+          "note": "Held. Aim along the pack. You can walk while attacking."
         },
         {
-          "granted": "Keeper of the Flame",
+          "gem": "Falling Thunder",
           "level": 18,
           "supports": [
-            {
-              "gem": "Storm Wave",
-              "level": 18
-            },
-            {
-              "gem": "Falling Thunder",
-              "level": 18
-            },
-            {
-              "gem": "Tempest Flurry",
-              "level": 18
-            },
-            "Feeding Frenzy II"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Efficiency II"
           ],
-          "note": "Automatic. Swap Elemental Army for Feeding Frenzy II once Living Death is taken: 35% more damage dealt, 30% more taken. Keeper resistances are 78% without Elemental Army."
+          "label": "Pack button",
+          "note": "Pressed when a pack stands around you: a 4 metre cone. Not for bosses."
         },
         {
           "granted": "Into the Breach",
           "level": 18,
           "supports": [
-            "Selfless Remnants",
-            "Abundant Remnants II",
+            "Remnant Potency",
             "Harmonic Remnants II",
-            "Remnant Resonance"
+            "Abundant Remnants II"
           ],
-          "note": "Automatic. Selfless Remnants, Abundant Remnants II, Harmonic Remnants II, Remnant Resonance."
+          "label": "Automatic",
+          "note": "Automatic, from Waking Dream. Walk over the flames that lie on your way. A bonus: no figure here counts one."
         },
         {
-          "gem": "Blasphemy",
-          "level": 18,
-          "supports": [
-            {
-              "gem": "Elemental Weakness",
-              "level": 18
-            },
-            {
-              "gem": "Temporal Chains",
-              "level": 18
-            }
-          ],
-          "label": "Curse aura",
-          "note": "Automatic aura, 120 Spirit. Elemental Weakness and Temporal Chains."
+          "gem": "Wind Dancer",
+          "level": 12,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit. More Evasion per stage, up to 3 stages; a hit on you removes them and strikes back. The printed Evasion leaves the stages out."
         },
         {
-          "gem": "Skeletal Cleric",
-          "level": 18,
+          "gem": "Attrition",
+          "level": 10,
           "supports": [
-            "Elemental Army",
-            "Last Gasp"
+            "Clarity I"
           ],
-          "note": "Automatic. 28 Spirit."
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit, 40 with Clarity I, which adds 30% mana regeneration. You deal more damage to rares and bosses the longer you fight them. The printed figure counts none of it."
         },
         {
-          "granted": "Skeletal Warrior",
-          "level": 18,
-          "supports": [
-            "Sacrificial Lamb I"
-          ],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They take hits, and one is skewered each time you press Pain Offering. Sacrificial Lamb I makes your skills pick them before the Cleric."
-        },
-        {
-          "gem": "Pain Offering",
-          "level": 18,
-          "supports": [
-            "Prolonged Duration II",
-            "Meat Shield II"
-          ],
+          "gem": "War Banner",
+          "level": 10,
+          "supports": [],
           "enabled": false,
-          "label": "Optional boss button",
-          "note": "Pressed, optional, bosses only. 99 mana before supports. Skewers a Skeletal Warrior; for 6 seconds (about 8 with Prolonged Duration II) minions within 6 metres have 28% increased Attack and Cast Speed and 54% increased damage. Meat Shield II keeps the spike alive: if it dies the effect ends. Switched off in the Path of Building file, so the printed figures are without it."
+          "label": "Boss button",
+          "note": "Pressed on bosses when Glory is full, 30 Spirit. 25% more attack damage and 25% increased attack speed. It should refill about as fast as it runs out. Shown switched off so the printed damage leaves it out."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nDream Call\nHallowed Sceptre\nItem Level: 76\nImplicits: 1\nGrants Skill: Level 18 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\nAllies in your Presence deal 84% increased Damage\nMinions have 43% increased maximum Life\nAllies in your Presence have +12% to all Elemental Resistances",
-          "advice": "+3 to Level of all Minion Skills rolls from item level 55. Then ally damage, minion life, and Allies in your Presence have + to all Elemental Resistances."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nVeil Ward\nSacred Focus\nItem Level: 76\n+75 to maximum Energy Shield\n84% increased Energy Shield\n+30% to Fire Resistance\n+32% to Lightning Resistance",
-          "advice": "Focus with flat and increased Energy Shield and two resistances."
+          "item": "Rarity: RARE\nDusk Pillar\nRazor Quarterstaff\nItem Level: 78\nQuality: 20\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\n145% increased Physical Damage\nAdds 33 to 56 Physical Damage\n+4 to Level of all Melee Skills\n24% increased Attack Speed",
+          "advice": "Razor Quarterstaff (level 77): fissures branch once more. Attack speed is the fourth modifier. 20% quality. Two Greater Iron Runes."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDusk Veil\nKamasan Tiara\nItem Level: 76\n+1 to Level of all Minion Skills\n+150 to maximum Life\n+64 to maximum Energy Shield\n+30% to Cold Resistance",
-          "advice": "+1 or +2 minion levels, life, Energy Shield and a resistance."
+          "item": "Rarity: RARE\nDusk Veil\nSoaring Mask\nItem Level: 76\nQuality: 20\nSockets: S\nRune: Iron Rune\n+150 to maximum Life\n84% increased Evasion and Energy Shield\n+34% to Lightning Resistance\n+32% to Cold Resistance",
+          "advice": "Soaring Mask: Evasion and Energy Shield, with life and two resistances. One Iron Rune. 20% quality."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDream Shroud\nVile Robe\nItem Level: 76\n+82 to maximum Energy Shield\n+165 to maximum Life\n86% increased Energy Shield\n+32% to Cold Resistance",
-          "advice": "Vile Robe with flat and increased Energy Shield, life and a resistance."
+          "item": "Rarity: RARE\nDream Shroud\nAssassin Garb\nItem Level: 76\nQuality: 20\nSockets: S S\nRune: Desert Rune\nRune: Glacial Rune\n+165 to maximum Life\n88% increased Evasion and Energy Shield\n+34% to Fire Resistance\n+34% to Lightning Resistance",
+          "advice": "Assassin Garb. Life first, then resistances. One Desert Rune, one Glacial Rune. 20% quality."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nAsh Grip\nVaal Gloves\nItem Level: 76\n+146 to maximum Life\n82% increased Energy Shield\n+32% to Fire Resistance\n+19% to Chaos Resistance",
-          "advice": "Life, Energy Shield, a resistance and chaos resistance."
+          "item": "Rarity: RARE\nAsh Grip\nVaal Wraps\nItem Level: 76\nQuality: 20\nSockets: S\nRune: Iron Rune\n+140 to maximum Life\n82% increased Evasion and Energy Shield\n+2 to Level of all Melee Skills\nLeech 8.3% of Physical Attack Damage as Mana",
+          "advice": "Vaal Wraps. +Level of all Melee Skills is the modifier to look for. Mana leech rolls higher here than on rings. One Iron Rune. 20% quality."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nMist Trail\nSandsworn Sandals\nItem Level: 76\n30% increased Movement Speed\n+140 to maximum Life\n+30% to Cold Resistance\n+30% to Lightning Resistance",
-          "advice": "30% movement speed, life and two resistances."
+          "item": "Rarity: RARE\nMist Trail\nQuickslip Shoes\nItem Level: 76\nQuality: 20\nSockets: S\nRune: Iron Rune\n30% increased Movement Speed\n+140 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+          "advice": "Quickslip Shoes. Movement speed, then resistances. One Iron Rune. 20% quality."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nStill Heart\nLapis Amulet\nItem Level: 76\nImplicits: 1\n+15 to Intelligence\n+2 to Level of all Minion Skills\n+14% to all Elemental Resistances\n+130 to maximum Life\n36% increased maximum Energy Shield",
-          "advice": "+2 minion levels, + to all Elemental Resistances, life and increased maximum Energy Shield."
+          "item": "Rarity: RARE\nStill Heart\nLapis Amulet\nItem Level: 76\nImplicits: 1\n+15 to Intelligence\n+2 to Level of all Melee Skills\n+14% to all Elemental Resistances\n+125 to maximum Life\n36% increased maximum Energy Shield",
+          "advice": "Lapis Amulet for Intelligence. +Level of all Melee Skills raises Storm Wave directly."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 76\nImplicits: 1\n+27% to Fire Resistance\n+130 to maximum Life\n+22% to Cold Resistance\n+28 to Dexterity\n+17% to Chaos Resistance",
-          "advice": "Ruby Ring with life, a resistance, Dexterity and chaos resistance."
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 76\nImplicits: 1\n+27% to Fire Resistance\nAdds 11 to 20 Physical Damage to Attacks\n+155 to maximum Mana\n55% increased Mana Regeneration Rate\n+20% to Chaos Resistance",
+          "advice": "Ruby Ring. Added Physical Damage to Attacks and maximum Mana, then mana regeneration and chaos resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+27% to Lightning Resistance\n+125 to maximum Life\n+28 to Dexterity\n+16% to Fire Resistance\n+20 to Intelligence",
-          "advice": "Topaz Ring with life, Dexterity, Intelligence and a resistance."
+          "item": "Rarity: RARE\nStorm Loop\nSapphire Ring\nItem Level: 76\nImplicits: 1\n+27% to Cold Resistance\nAdds 11 to 20 Physical Damage to Attacks\n+155 to maximum Mana\nLeech 6.5% of Physical Attack Damage as Mana\n55% increased Mana Regeneration Rate",
+          "advice": "Sapphire Ring. Added Physical Damage to Attacks and maximum Mana, then mana regeneration and mana leech."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nPilgrim Cord\nFine Belt\nItem Level: 76\n+165 to maximum Life\n+30% to Fire Resistance\n+28% to Lightning Resistance\n+220 to Stun Threshold",
-          "advice": "Life, two resistances and stun threshold."
+          "item": "Rarity: RARE\nPilgrim Cord\nFine Belt\nItem Level: 76\n+165 to maximum Life\n+36% to Fire Resistance\n+28 to Strength\n+20% to Chaos Resistance",
+          "advice": "Fine Belt. Life and a resistance. The Strength is for the Attrition gem. Chaos resistance counts double with Chayula's Gift."
         },
         {
-          "slot": "Jewel 28544",
-          "item": "Rarity: RARE\nKeeper's Spark\nDiamond\nItem Level: 70\nCompanions deal 15% increased Damage\nMinions have +8% to all Elemental Resistances\nMinions have 3% increased Attack and Cast Speed",
-          "advice": "Companions deal increased Damage, minion resistances and minion attack speed."
+          "slot": "Jewel 53779",
+          "item": "Rarity: RARE\nStorm Shard\nEmerald\nItem Level: 70\n10% increased Attack Damage\n10% increased Lightning Damage\n3% increased Attack Speed",
+          "advice": "Attack damage, lightning damage, attack speed."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nUltimate Life Flask",
-          "advice": "The best life flask your level allows. It is not a skill button; use it when you need it."
+          "advice": "The best life flask your level allows."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "The best mana flask your level allows. You will use it on bosses."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nThawing Charm",
-          "advice": "Thawing Charm: being frozen is how a walking character dies."
+          "advice": "Thawing Charm: freeze is what kills a melee character."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: NORMAL\nStone Charm",
-          "advice": "Stone Charm: an Energy Shield character is stunned more easily than a life one."
+          "advice": "Stone Charm: used when you are stunned."
         }
       ],
       "gear_priorities": [
-        "Chaos resistance: 36% from gear becomes 85% with Chayula's Gift. Gloves and one ring carry it here.",
-        "Minion levels: +3 sceptre, +1 helmet, +2 amulet. The Keeper's gem is level 24 with these.",
-        "Energy Shield and life: 3,617 and 2,475 listed.",
-        "Intelligence 137 and Dexterity 75 for the level 18 gems.",
-        "Elemental resistances at 75%."
+        "Razor Quarterstaff (level 77), 20% quality, two Greater Iron Runes.",
+        "Evasion and Energy Shield armour with life.",
+        "Mana and mana regeneration on both rings.",
+        "Mana leech on the gloves.",
+        "Chaos resistance on ring and belt: 85% here."
       ],
       "notes": [
-        "Chayula's Gift doubles chaos resistance, adds 10% to its cap, and makes 20% of physical damage taken arrive as chaos. Chaos resistance is 85% listed.",
-        "Spirit is 200 with 185 reserved.",
-        "The compiler's 1,776.89 damage per second (2,617.76 with poison) is one Ravenous Swarm with 5 purple flames assumed. The Keeper is not computed.",
-        "Hand estimate for the Keeper: gem level 24, a Storm Wave hit of about 5,500 before flames and about 9,900 with 5, against about 12,900 life on a normal level 72 monster. Keeper life is about 19,500 by the same method.",
-        "If the Keeper dies more than now and then, put Elemental Army back in place of Feeding Frenzy II until your sceptre has ally resistances.",
-        "Minion resistances are 78% to each element and 27% chaos."
+        "Buttons: 2 in maps, Storm Wave and Falling Thunder. War Banner on bosses.",
+        "The opening hit averages 29,402 and a normal level 78 monster has 23,118 life, so most normal monsters die to one hit. Low rolls need a second. Falling Thunder averages about 34,600 against a level 79 monster.",
+        "Boss damage prints 53,407 per second; about 77,200 with War Banner down.",
+        "Mana on a boss: 127 spent per second, about 120 returned. It lasts about two minutes.",
+        "Defence: 2,044 life, 1,158 Energy Shield, 4,387 Evasion, an effective hit pool of 13,079. The largest physical hit you survive is 4,176."
       ],
-      "config": {}
+      "config": {
+        "purpleFlameStacks": 0
+      },
+      "opening_config": {
+        "conditionOpeningBlow": true
+      }
     },
     {
       "id": "maps-late",
       "label": "Maps, tier 15",
       "level": 90,
-      "goal": "Tier 15 maps with five Keeper sockets, gem level 29 on the Keeper, and as many flames held as your route allows.",
+      "goal": "Fifth socket: Deliberation. Normal Tier 15 monsters die to one hit, blue ones to two.",
       "passives": [
-        "Remnant Attraction",
-        "Insightfulness",
-        "Step Like Mist",
-        "#36130"
+        "One with the River",
+        "#51396",
+        "#28475",
+        "Life from Death",
+        "#34717"
       ],
       "ascendancy": [],
       "quest": [],
-      "passive_notes": "Remnant Attraction and its small nodes are 20% chance of an extra flame and 50% more pickup range. Insightfulness is 18% Energy Shield. Step Like Mist is 4% movement speed, and the last point opens a second jewel socket.",
+      "passive_notes": "One with the River for quarterstaff speed, two more jewel sockets, Life from Death: recover 3% of life for every kill, and one mana regeneration node.",
       "skills": [
         {
-          "gem": "Ravenous Swarm",
+          "gem": "Storm Wave",
           "level": 19,
           "supports": [
-            "Deadly Poison II",
-            "Rapid Attacks II",
-            "Chaos Mastery"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Efficiency II",
+            "Deliberation"
           ],
           "main": true,
-          "note": "Automatic. 40 Spirit. Path of Building shows 3,229.99 damage per second per swarm (4,535.42 with poison) against a pinnacle boss with 5 flames."
+          "quality": 20,
+          "label": "Main button",
+          "note": "Held. Aim along the pack. Fifth socket at level 80: Deliberation, 20% more damage and slower steps while attacking. Listed with 20% quality, which makes the line 2 metres wide."
         },
         {
-          "granted": "Keeper of the Flame",
-          "level": 20,
+          "gem": "Falling Thunder",
+          "level": 19,
           "supports": [
-            {
-              "gem": "Storm Wave",
-              "level": 19
-            },
-            {
-              "gem": "Falling Thunder",
-              "level": 19
-            },
-            {
-              "gem": "Tempest Flurry",
-              "level": 19
-            },
-            "Feeding Frenzy II",
-            "Minion Mastery"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Efficiency II",
+            "Magnified Area II"
           ],
-          "note": "Automatic. Fifth socket at level 90: Minion Mastery for one more level. Gem level 29 with the listed gear."
+          "label": "Pack button",
+          "note": "Pressed when a pack stands around you: a 4 metre cone. Magnified Area II makes the cone larger. Not for bosses."
         },
         {
           "granted": "Into the Breach",
           "level": 20,
           "supports": [
-            "Selfless Remnants",
-            "Abundant Remnants II",
+            "Remnant Potency",
             "Harmonic Remnants II",
-            "Remnant Resonance"
+            "Abundant Remnants II"
           ],
-          "note": "Automatic. Four supports. No fifth support worth socketing exists: Remnant Potency shares a category with Remnant Resonance."
+          "label": "Automatic",
+          "note": "Automatic, from Waking Dream. Walk over the flames that lie on your way. A bonus: no figure here counts one."
         },
         {
-          "gem": "Blasphemy",
-          "level": 19,
-          "supports": [
-            {
-              "gem": "Elemental Weakness",
-              "level": 19
-            },
-            {
-              "gem": "Temporal Chains",
-              "level": 19
-            }
-          ],
-          "label": "Curse aura",
-          "note": "Automatic aura, 120 Spirit. Elemental Weakness and Temporal Chains. On bosses Despair can replace Elemental Weakness."
+          "gem": "Wind Dancer",
+          "level": 12,
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit. More Evasion per stage, up to 3 stages; a hit on you removes them and strikes back. The printed Evasion leaves the stages out."
         },
         {
-          "gem": "Skeletal Cleric",
-          "level": 19,
+          "gem": "Attrition",
+          "level": 10,
           "supports": [
-            "Elemental Army",
-            "Last Gasp"
+            "Clarity I"
           ],
-          "note": "Automatic. 28 Spirit."
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit, 40 with Clarity I, which adds 30% mana regeneration. You deal more damage to rares and bosses the longer you fight them. The printed figure counts none of it."
         },
         {
-          "granted": "Skeletal Warrior",
-          "level": 19,
-          "supports": [
-            "Sacrificial Lamb I"
-          ],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They take hits, and one is skewered each time you press Pain Offering. Sacrificial Lamb I makes your skills pick them before the Cleric."
-        },
-        {
-          "gem": "Pain Offering",
-          "level": 19,
-          "supports": [
-            "Prolonged Duration II",
-            "Meat Shield II"
-          ],
+          "gem": "War Banner",
+          "level": 10,
+          "supports": [],
           "enabled": false,
-          "label": "Optional boss button",
-          "note": "Pressed, optional, bosses only. 104 mana before supports. Skewers a Skeletal Warrior; for 6 seconds (about 8 with Prolonged Duration II) minions within 6 metres have 29% increased Attack and Cast Speed and 56% increased damage. Meat Shield II keeps the spike alive: if it dies the effect ends. Switched off in the Path of Building file, so the printed figures are without it."
+          "label": "Boss button",
+          "note": "Pressed on bosses when Glory is full, 30 Spirit. 25% more attack damage and 25% increased attack speed. It should refill about as fast as it runs out. Shown switched off so the printed damage leaves it out."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nDream Call\nHallowed Sceptre\nItem Level: 82\nImplicits: 1\nGrants Skill: Level 19 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\nAllies in your Presence deal 96% increased Damage\nMinions have 44% increased maximum Life\nAllies in your Presence have +15% to all Elemental Resistances\nAllies in your Presence have 15% increased Attack Speed",
-          "advice": "The build's one chase item. Minion levels first (+4 needs item level 78), then Allies in your Presence deal increased Damage, ally attack speed, ally resistances and minion life."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nVeil Ward\nTasalian Focus\nItem Level: 82\n+84 to maximum Energy Shield\n92% increased Energy Shield\n+32% to Fire Resistance\n+34% to Lightning Resistance\n+26 to Intelligence",
-          "advice": "Focus with flat and increased Energy Shield, two resistances and Intelligence."
+          "item": "Rarity: RARE\nDusk Pillar\nRazor Quarterstaff\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\n158% increased Physical Damage\nAdds 40 to 66 Physical Damage\n58% increased Physical Damage\n+136 to Accuracy Rating\n+4 to Level of all Melee Skills\n24% increased Attack Speed",
+          "advice": "Five chosen modifiers: two for increased Physical Damage (one also gives Accuracy), added Physical Damage, melee levels and attack speed. Without the second one you still have most of the damage. 20% quality. Two Greater Iron Runes."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDusk Veil\nAncestral Tiara\nItem Level: 82\n+2 to Level of all Minion Skills\n+162 to maximum Life\n+66 to maximum Energy Shield\n85% increased Energy Shield\n+32% to Cold Resistance",
-          "advice": "+2 to Level of all Minion Skills rolls on helmets from item level 41. Then life and Energy Shield."
+          "item": "Rarity: RARE\nDusk Veil\nSoaring Mask\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Iron Rune\n+158 to maximum Life\n86% increased Evasion and Energy Shield\n+36% to Lightning Resistance\n+36% to Cold Resistance",
+          "advice": "Soaring Mask: Evasion and Energy Shield, with life and two resistances. One Iron Rune. 20% quality."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDream Shroud\nVile Robe\nItem Level: 82\n+88 to maximum Energy Shield\n+185 to maximum Life\n95% increased Energy Shield\n+34% to Cold Resistance\n+28 to Intelligence",
-          "advice": "Vile Robe with both Energy Shield prefixes, life, a resistance and Intelligence."
+          "item": "Rarity: RARE\nDream Shroud\nAssassin Garb\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Desert Rune\nRune: Iron Rune\n+185 to maximum Life\n+150 to Evasion Rating\n+45 to maximum Energy Shield\n104% increased Evasion and Energy Shield\n+36% to Fire Resistance\n+34% to Lightning Resistance",
+          "advice": "Five chosen modifiers here: life, both kinds of flat and increased defence, and two resistances. Drop the flat defence if you cannot get all five. One Desert Rune, one Iron Rune. 20% quality."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nAsh Grip\nSirenscale Gloves\nItem Level: 82\n+150 to maximum Life\n+52 to maximum Energy Shield\n88% increased Energy Shield\n+34% to Fire Resistance\n+20% to Chaos Resistance",
-          "advice": "Life, Energy Shield, a resistance and chaos resistance."
+          "item": "Rarity: RARE\nAsh Grip\nVaal Wraps\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Iron Rune\n+140 to maximum Life\n84% increased Evasion and Energy Shield\n+2 to Level of all Melee Skills\n15% increased Attack Speed\nLeech 8.3% of Physical Attack Damage as Mana",
+          "advice": "Vaal Wraps. +Level of all Melee Skills is the modifier to look for. Mana leech rolls higher here than on rings. One Iron Rune. 20% quality."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nMist Trail\nSekhema Sandals\nItem Level: 82\n30% increased Movement Speed\n+148 to maximum Life\n86% increased Energy Shield\n+32% to Cold Resistance\n+32% to Lightning Resistance",
-          "advice": "30% movement speed first. Then life, Energy Shield and resistances."
+          "item": "Rarity: RARE\nMist Trail\nQuickslip Shoes\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Iron Rune\n30% increased Movement Speed\n+145 to maximum Life\n+36% to Lightning Resistance\n+35% to Cold Resistance",
+          "advice": "Quickslip Shoes. Movement speed, then resistances. One Iron Rune. 20% quality."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nStill Heart\nLapis Amulet\nItem Level: 82\nImplicits: 1\n+15 to Intelligence\n+3 to Level of all Minion Skills\n+15% to all Elemental Resistances\n+135 to maximum Life\n6% increased maximum Life\n42% increased maximum Energy Shield",
-          "advice": "+3 minion levels needs item level 75. Then + to all Elemental Resistances, life and increased maximum Energy Shield."
+          "item": "Rarity: RARE\nStill Heart\nLapis Amulet\nItem Level: 82\nImplicits: 1\n+15 to Intelligence\n+2 to Level of all Melee Skills\n+16% to all Elemental Resistances\n+130 to maximum Life\n42% increased maximum Energy Shield",
+          "advice": "Lapis Amulet for Intelligence. +Level of all Melee Skills raises Storm Wave directly."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 82\nImplicits: 1\n+28% to Fire Resistance\n+132 to maximum Life\n+20% to Cold Resistance\n+30 to Dexterity\n+20% to Chaos Resistance",
-          "advice": "Ruby Ring with life, a resistance, Dexterity and chaos resistance."
+          "item": "Rarity: RARE\nEmber Loop\nRuby Ring\nItem Level: 82\nImplicits: 1\n+28% to Fire Resistance\nAdds 11 to 21 Physical Damage to Attacks\n+155 to maximum Mana\n55% increased Mana Regeneration Rate\n+22% to Chaos Resistance",
+          "advice": "Ruby Ring. Added Physical Damage to Attacks and maximum Mana, then mana regeneration and chaos resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+28% to Lightning Resistance\n+128 to maximum Life\n+30 to Dexterity\n+18% to Fire Resistance",
-          "advice": "Topaz Ring with life, Dexterity and a resistance."
+          "item": "Rarity: RARE\nStorm Loop\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+28% to Cold Resistance\nAdds 11 to 21 Physical Damage to Attacks\n+155 to maximum Mana\nLeech 6.5% of Physical Attack Damage as Mana\n55% increased Mana Regeneration Rate",
+          "advice": "Sapphire Ring. Added Physical Damage to Attacks and maximum Mana, then mana regeneration and mana leech."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nPilgrim Cord\nFine Belt\nItem Level: 82\n+172 to maximum Life\n+26% to Fire Resistance\n+22% to Lightning Resistance\n+260 to Stun Threshold\n25 Life Regeneration per second",
-          "advice": "Life, resistances, stun threshold and life regeneration."
+          "item": "Rarity: RARE\nPilgrim Cord\nFine Belt\nItem Level: 82\n+165 to maximum Life\n+35% to Fire Resistance\n+30 to Strength\n+22% to Chaos Resistance",
+          "advice": "Fine Belt. Life and a resistance. The Strength is for the Attrition gem. Chaos resistance counts double with Chayula's Gift."
         },
         {
-          "slot": "Jewel 28544",
-          "item": "Rarity: RARE\nKeeper's Spark\nDiamond\nItem Level: 80\nCompanions deal 16% increased Damage\nMinions deal 10% increased Damage\nMinions have +8% to all Elemental Resistances\nMinions have 3% increased Attack and Cast Speed",
-          "advice": "Diamond with Companions deal increased Damage, minion damage, minion resistances and minion attack speed."
+          "slot": "Jewel 53779",
+          "item": "Rarity: RARE\nStorm Shard\nEmerald\nItem Level: 80\n10% increased Attack Damage\n10% increased Lightning Damage\n3% increased Attack Speed",
+          "advice": "Attack damage, lightning damage, attack speed."
         },
         {
-          "slot": "Jewel 36130",
-          "item": "Rarity: MAGIC\nDiamond\nItem Level: 78\nCompanions have 15% increased maximum Life\nMinions have +8% to all Elemental Resistances",
-          "advice": "Companions have increased maximum Life and minion resistances."
+          "slot": "Jewel 51396",
+          "item": "Rarity: RARE\nFault Shard\nEmerald\nItem Level: 80\nDamage Penetrates 7% Lightning Resistance\n10% increased Lightning Damage\n3% increased Attack Speed",
+          "advice": "Lightning penetration is worth most on bosses."
+        },
+        {
+          "slot": "Jewel 28475",
+          "item": "Rarity: RARE\nCalm Shard\nEmerald\nItem Level: 80\n10% increased Attack Damage\n15% increased Damage with Hits against Rare and Unique Enemies\n3% increased Attack Speed",
+          "advice": "Damage against rare and unique enemies, for bosses."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nUltimate Life Flask",
-          "advice": "The best life flask your level allows. It is not a skill button; use it when you need it."
+          "advice": "The best life flask your level allows."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: NORMAL\nUltimate Mana Flask",
+          "advice": "The best mana flask your level allows. You will use it on bosses."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nThawing Charm",
-          "advice": "Thawing Charm: being frozen is how a walking character dies."
+          "advice": "Thawing Charm: freeze is what kills a melee character."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: NORMAL\nStone Charm",
-          "advice": "Stone Charm against stuns."
+          "advice": "Stone Charm: used when you are stunned."
         }
       ],
       "gear_priorities": [
-        "Minion levels: +3 sceptre, +2 helmet, +3 amulet, +1 from Minion Mastery. Keeper gem level 29.",
-        "Allies in your Presence deal increased Damage on the sceptre: 96% listed.",
-        "Energy Shield and life: 5,859 and 2,877 listed.",
-        "Chaos resistance at 85%: 40% from gloves and one ring, doubled.",
-        "Dexterity 80 and Intelligence 147 for the level 19 gems."
+        "A Razor Quarterstaff with five good modifiers, 20% quality and two Greater Iron Runes.",
+        "20% quality on the Storm Wave gem: it doubles the width of the line.",
+        "+Level of all Melee Skills on staff, gloves and amulet.",
+        "Mana and mana regeneration on both rings.",
+        "Jewels with lightning penetration and attack speed."
       ],
       "notes": [
-        "Spirit is 200 with 184 reserved: Ravenous Swarm 40, Skeletal Cleric 28, two curses 120.",
-        "Path of Building's damage figure for this build (3,229.99 per second) is one Ravenous Swarm. It does not compute the Keeper of the Flame, which is the build.",
-        "Hand estimate for the Keeper from gem text and Path of Building's ally tables: base hit 411 at minion level 58, Storm Wave 327% at gem level 19, 211% increased damage from tree, sceptre and jewels, and 60% more for three skills, 20% more for Gigantic, 35% more for Feeding Frenzy II. That is about 10,800 per Storm Wave hit, about 19,500 with 5 flames and about 28,000 with 10, at roughly 1.3 attacks per second, before Elemental Weakness and Shock.",
-        "A normal level 79 monster has about 25,000 life. Expect two hits per normal monster and long fights with rares and bosses.",
-        "Keeper life by the same method is about 29,000. Minion resistances are 83% to each element, the cap with the tree's +8% maximum, and 27% chaos.",
-        "Your own numbers: 75% elemental and 85% chaos resistance, 21,006 effective hit pool in the compiler's terms, 26% of damage taken recouped as life.",
-        "On a boss, do not stand still. Circle the Keeper so you keep passing flames, and stay close enough that it is inside your Presence. Optional: press Pain Offering when its spike is gone, about every 8 seconds. By hand arithmetic it is about 45% more Keeper damage per second while it stands, because its 56% increased damage and 29% increased speed add to what the Keeper already has."
+        "Buttons: 2 in maps, 2 on bosses.",
+        "The opening hit averages 51,127 on an untouched normal level 79 monster with 24,852 life, 2.42 times per second. The weakest roll without a critical is about 33,300, so every hit kills. A blue monster takes two hits, about 0.4 seconds apart: the second averages about 42,200.",
+        "Falling Thunder averages about 50,000 on an untouched normal monster, lowest roll about 32,600, and hits everything in its cone.",
+        "Boss damage prints 112,962 per second with no flame and no banner; about 159,900 while War Banner stands. One flame: 120,000 and a first hit of 54,200.",
+        "Fewer runes on the staff: about 107,400 with one, 101,900 with none. The first hit is then about 48,600 or 46,200.",
+        "War Banner is switched off in the listed setup so that the printed figure does not include it. Socket it and use it on bosses.",
+        "Mana on a boss: 160 spent per second, about 145 returned, about 65 seconds. With the banner 180 spent, about 30 seconds.",
+        "Defence: 2,240 life, 1,773 Energy Shield, 6,418 Evasion (41% to evade), all resistances capped with chaos at 85%, an effective hit pool of 18,778. Wind Dancer's stages are not in it. The largest physical hit you survive is 5,161. No armour, no block.",
+        "Storm Wave gem level 20 drops only from area level 80, so level 19 is listed."
       ],
-      "config": {}
+      "config": {
+        "purpleFlameStacks": 0
+      },
+      "opening_config": {
+        "conditionOpeningBlow": true
+      }
     }
-  ]
+  ],
+  "tagline": "Hold Storm Wave and send lightning down an 8 metre line. When a pack surrounds you, Falling Thunder hits everything in front of you.",
+  "buttons": {
+    "maps": "2",
+    "bosses": "2",
+    "maps_detail": "Storm Wave is held for almost everything: one hit averages 51,127 on an untouched normal Tier 15 monster. Falling Thunder, from maps on, is for a pack that already stands around you: one hit averages about 50,000 on everything in a 4 metre cone. You can play with Storm Wave alone; packs then take longer.",
+    "bosses_detail": "Storm Wave does 112,962 per second at level 90. War Banner, pressed when its Glory is full, raises that to about 159,900 while it stands. Falling Thunder is not used on bosses."
+  },
+  "summary": [
+    "Purple Fissure is a quarterstaff Monk that kills with its own attack. Storm Wave sends a bolt of lightning 8 metres along the ground, about twice per second, for as long as you hold the key.",
+    "At level 90 the first hit on a normal Tier 15 monster averages 51,127, against 24,852 life. Path of Building shows 112,962 damage per second on a pinnacle boss, before War Banner. The effective hit pool is 18,778.",
+    "The Acolyte's purple flames are a bonus on top. No figure on this page counts one. Each flame you hold adds about 3,100 to a hit and 6,800 to boss damage at level 90."
+  ],
+  "how_it_works": [
+    {
+      "title": "Why Storm Wave",
+      "text": "It reaches 8 metres, needs no setup and can be used while walking. The line is 1 metre wide, so aim along the pack, not across it. Gem quality widens it: at 20% it is 2 metres. 80% of its physical damage becomes lightning, so a staff with plain Physical Damage is what you look for."
+    },
+    {
+      "title": "Falling Thunder for what stands beside you",
+      "text": "From early maps Falling Thunder is a second button. It slams a 4 metre cone and is about as strong per hit as Storm Wave, but it is slower, costs more mana (85 per use at level 78, 119 at level 90) and roots you. Use it when monsters are already around you, then go back to Storm Wave."
+    },
+    {
+      "title": "Opening Blows",
+      "text": "A hit on a normal monster with at least 65% of its life left counts as an Opening Blow. First Approach makes those hits much stronger. Almost every normal monster you meet is untouched, so nearly every first hit gets it. Bosses hardly do, and the boss figure does not count it."
+    },
+    {
+      "title": "Staff quality and runes",
+      "text": "20% quality on the staff is part of the build. The staff has two rune sockets with Greater Iron Runes. With one rune the level 90 boss figure is about 107,400, with none about 101,900. Without quality it is about 94,900, so spend Blacksmith's Whetstones on the staff first."
+    },
+    {
+      "title": "Mana",
+      "text": "Storm Wave costs 66 mana per hit at level 90, 160 per second. Mana leech only pays one hit at a time and bosses resist it, so regeneration carries the build: rings with mana and mana regeneration, and Clarity on Attrition. Path of Building gives back about 145 per second on a boss. Your 958 mana then lasts about a minute, or half a minute with War Banner up, before the mana flask."
+    },
+    {
+      "title": "Purple flames",
+      "text": "At level 20 Into the Breach creates a flame every 1.21 seconds within 8.5 metres. You collect it by walking over it, and it adds chaos damage for 8 seconds. While you clear maps you walk into some; standing at a boss you may have none. Take them when they lie on your way."
+    }
+  ],
+  "strengths": [
+    "Your own attack does the killing. No minion to wait for and no flame needed.",
+    "One hit for normal Tier 15 monsters, even on the lowest roll. Two for blue ones.",
+    "The mana lasts about a minute of holding the key on a boss at level 90.",
+    "The tree is damage first from level 1, and nothing is taken back later.",
+    "No unique items needed.",
+    "Chaos resistance at 85% from level 78."
+  ],
+  "weaknesses": [
+    "Storm Wave is a line. A pack spread over 8 metres takes three to four swings, a little over a second from first to last kill, and that needs 20% quality on the Storm Wave gem. Without it: about five swings, one and a half to two seconds.",
+    "Thin in the campaign: an effective hit pool of 3,474 at level 53 and 5,063 at level 65.",
+    "No armour and no block. The largest physical hit you survive at level 90 is 5,161. There is no life leech: you rely on life per kill, Energy Shield and the flask.",
+    "In Acts 1 to 4 the mana lasts 9 to 19 seconds of holding the key on a boss, so you depend on the mana flask there.",
+    "Damage follows the staff. An old staff is felt at once, and it needs quality.",
+    "You slow down while attacking, and Deliberation makes that worse."
+  ],
+  "originality": "Quarterstaff Monks are common. The published Acolyte guides we know use Whirling Blades, Eclipse, Ice Shot, Poisonburst Arrow or minions; the Whirling Blades one is a melee attack build with the same ascendancy. We know of none built on Storm Wave, but we did not search everything. It replaces our earlier Keeper of the Flame version, which was too slow in Tier 15.",
+  "evidence": "The damage comes from Path of Building, for a skill it computes fully. Storm Wave's range, width, cost and speed are from its gem page. The number of swings per pack is our own model of 12 monsters spread evenly over a circle of 4 metres radius, not a measurement. Not proven: that Acolytes on the ladder play Storm Wave. We have no such figure.",
+  "verify_in_game": [
+    {
+      "claim": "War Banner can be up all the time on a boss. A unique monster is worth 20 Power, the gem halves its Glory, and one monster gives Glory at most every half second. At our attack speed that fills the 100 Glory in about 8 seconds, and the banner stands for 10.",
+      "status": "inferred",
+      "if_false": "No printed figure counts the banner. Boss damage stays at 112,962."
+    },
+    {
+      "claim": "20% quality makes Storm Wave 2 metres wide. The gem page says up to 1 metre of extra width.",
+      "status": "inferred",
+      "if_false": "A spread pack takes about five swings in place of four. Use Falling Thunder more often."
+    },
+    {
+      "claim": "Fissures on the Slicing and Razor Quarterstaff branch for Storm Wave.",
+      "status": "inferred",
+      "if_false": "No figure counts it. Use the base with the best physical damage."
+    },
+    {
+      "claim": "Falling Thunder's cone is wide enough to hit monsters at your sides. The gem says a large cone and gives only its length, 4 metres.",
+      "status": "unverified",
+      "if_false": "Step back and use Storm Wave along the pack."
+    },
+    {
+      "claim": "Harmonic Remnants II, Remnant Potency and Abundant Remnants II work on Into the Breach. The game recommends them for it.",
+      "status": "inferred",
+      "if_false": "You get fewer or weaker flames. No figure on this page changes."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "A quarterstaff with high Physical Damage: Slicing (level 33), Bladed (59) or Razor (77)",
+      "why": "The staff is most of your damage at every stage. Optional."
+    },
+    {
+      "item": "Amulet or gloves with +2 to Level of all Melee Skills",
+      "why": "Raises Storm Wave directly. Optional."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Weapon 1",
+      "steps": [
+        "Pick up a white or magic quarterstaff when a better base unlocks: Slicing (level 33), Bladed (59), Razor (77). Only Slicing and Razor make fissures branch.",
+        "Use an Orb of Transmutation, then an Orb of Augmentation. Keep it if you see increased or added Physical Damage.",
+        "Make it rare with an Essence of Abrasion, which adds Physical Damage.",
+        "Fill open slots with Exalted Orbs. You want Physical Damage as prefixes, then +Level of all Melee Skills and attack speed as suffixes.",
+        "Raise it to 20% quality with Blacksmith's Whetstones from Act 4 on.",
+        "Two sockets from Artificer's Orbs: Lesser Iron Runes in Act 1, Iron Runes from level 15, Greater Iron Runes in maps."
+      ]
+    },
+    {
+      "slot": "Storm Wave gem",
+      "steps": [
+        "Save every Gemcutter's Prism for Storm Wave. They drop at random, so expect to finish the 20% some time during maps, not on the day you arrive.",
+        "At 20% the line is twice as wide. The damage does not change."
+      ]
+    },
+    {
+      "slot": "Gloves and amulet",
+      "steps": [
+        "Look for +Level of all Melee Skills first; everything else can be added.",
+        "In maps, mana leech belongs on the gloves: above 6.9% it does not roll on rings."
+      ]
+    },
+    {
+      "slot": "Rings",
+      "steps": [
+        "Added Physical Damage to Attacks first.",
+        "From Act 5, maximum Mana on one ring and in maps on both. Then mana regeneration.",
+        "Chaos resistance on one ring: Chayula's Gift doubles it."
+      ]
+    },
+    {
+      "slot": "Armour",
+      "steps": [
+        "Wear Evasion and Energy Shield bases: they need Dexterity and Intelligence, which you have.",
+        "Life first, then increased Evasion and Energy Shield, then resistances.",
+        "The listed sockets are two on the body armour and one each on helmet, gloves and boots. Body Runes in the campaign, Iron Runes in maps, and a resistance rune where you are short.",
+        "20% quality with Armourer's Scraps from Act 4. With a single rune on the whole set, the level 90 hit pool is about 17,500."
+      ]
+    }
+  ],
+  "endgame": {
+    "atlas": "Choose maps with corridors: the line hits everything in them. Dense packs suit Falling Thunder. Avoid modifiers that lower your resistances, add physical damage, or reduce mana regeneration.",
+    "upgrades": [
+      "Storm Wave gem level 20, from area level 80, and 20% quality.",
+      "A staff with better Physical Damage rolls and a higher melee level.",
+      "More Evasion and Energy Shield on helmet, gloves and boots.",
+      "Life back on one ring once you find your mana never runs out.",
+      "After level 90: Siphon, which recovers 2% of mana for each kill."
+    ],
+    "pinnacle": "Keep the boss at the far end of the line and hold Storm Wave. Plant War Banner as soon as Glory is full, and again when it runs out. Attrition adds 1% more damage every 2 seconds and is not in the printed 112,962. The mana lasts about a minute, half that with the banner. Dodge the big physical slams: you survive 5,161 and have no armour."
+  }
 }
