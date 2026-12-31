@@ -146,15 +146,16 @@ Skills and damage:
   damage, hit chance and leech therefore read low. Where that matters (Acts 1 to 3), also give
   the figure against a boss of the stage's level in the notes, and say which is which.
 - **A page that shows no damage.** If Path of Building cannot compute the clearing skill, the
-  level 90 page shows no damage per second for it. Do not mark another skill as `main` there:
+  level 90 page shows no damage per second for it unless you give a `boss_dps` estimate. Do not mark another skill as `main` there:
   the checker would read that skill's hit as the clearing hit. Give sourced `estimates`, and
   say in the text what they cover. A `calc_only` copy of the same skill is fine. In earlier
   stages another skill may be `main`, if the text says what its number covers.
 - **The page figure, not another one.** The page prints the largest of the main skill's
   combined damage per second (which includes Culling Strike), plain damage per second and
-  damage over time. Quote that figure. The checker also accepts Full DPS and `boss_dps`, which
-  the page does not print: if you pass by one of those, give it in the notes. If a figure rests
-  on a condition (Rage, an Ignited enemy, a charge), say so in one place, and do not include a
+  damage over time. Quote that figure. If the stage has a `boss_dps` estimate, the page prints
+  that instead, marked as an estimate: quote it, and say in the notes what it covers. The
+  checker also accepts Full DPS, which the page does not print: if you pass by it, give it in
+  the notes. If a figure rests on a condition (Rage, an Ignited enemy, a charge), say so in one place, and do not include a
   condition the build cannot keep up.
 - **A skill with several modes.** Put `"mode": "<label>"` on it, so that the page shows the
   mode the build really uses.

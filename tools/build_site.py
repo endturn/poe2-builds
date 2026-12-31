@@ -442,8 +442,8 @@ def skills_table(authored_stage, compiled_stage):
         note = notes.get(key) or ""
         source = ""
         if not enabled:
-            # an optional skill the author kept out of the computed numbers
-            source = ' <span class="muted small">(optional, not in the numbers)</span>'
+            # The author kept it out of the computed numbers; an estimated boss figure may include it.
+            source = ' <span class="muted small">(not in the computed numbers)</span>'
         if group.get("source") or active.get("from_tree") or active.get("from_item"):
             source = ' <span class="muted small">(granted)</span>' + source
         inside = [g for g in gems[1:] if not g.get("support")]
@@ -538,7 +538,11 @@ def stats_block(compiled_stage, authored_stage):
     minion_dps = max(minion.get("CombinedDPS", 0), minion.get("TotalDPS", 0))
     if minion_dps > 0:
         damage.append(f"each minion of the main skill: about {minion_dps:,.0f} damage per second")
-    if damage:
+    boss_estimate = read_estimates(authored_stage, []).get("boss_dps")
+    if boss_estimate is not None:
+        # The author gives one where the computed figure is wrong or missing, so it stands alone.
+        note += f" Boss damage: about {boss_estimate:,.0f} damage per second against a pinnacle boss (estimate)."
+    elif damage:
         note += " Its damage estimate (" + "; ".join(damage) + ") covers one skill only and leaves out anything it cannot model, so read it as a floor."
     note += kill_note(compiled_stage, authored_stage)
     return f'<dl class="stats">{"".join(rows)}</dl><p class="stats-note">{esc(note)}</p>'
