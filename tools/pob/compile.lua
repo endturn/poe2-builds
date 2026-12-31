@@ -58,6 +58,62 @@ local function frame()
 	runCallback("OnFrame")
 end
 
+-- The opening hit is measured against a normal monster of at most this level (a Tier 15 map).
+local OPENING_MAX_ENEMY_LEVEL = 79
+-- Enemy debuffs a config can set, besides the conditionEnemy* boxes and the *OnEnemy counts.
+local OPENING_CLEARED = {
+	multiplierWitheredStackCount = true, multiplierArmourBreak = true,
+	multiplierEnemyAffectedByGraspingVines = true,
+}
+
+local function replaceContents(target, source)
+	for key in pairs(target) do target[key] = nil end
+	for key, value in pairs(source) do target[key] = value end
+end
+
+-- The main skill (and its minion) against a normal monster nothing has touched yet: the
+-- stage's config without enemy debuffs, plus the stage's "opening_config" (what is true
+-- before the first hit). The config is put back afterwards, so call this once every boss
+-- figure has been read.
+local function measureOpening(stage)
+	local configTab = build.configTab
+	local configSet = configTab.configSets[configTab.activeConfigSetId]
+	local input, placeholder = configSet.input, configSet.placeholder
+	local savedInput, savedPlaceholder = copyTable(input, true), copyTable(placeholder, true)
+
+	for key in pairs(savedInput) do
+		if key:match("^conditionEnemy") or key:match("OnEnemy$") or OPENING_CLEARED[key] then input[key] = nil end
+	end
+	local enemyLevel = math.min(stage.level, OPENING_MAX_ENEMY_LEVEL)
+	input.enemyIsBoss = "None"
+	input.enemyLevel = enemyLevel
+	for key, value in pairs(stage.opening_config or {}) do input[key] = value end
+	configTab:BuildModList()
+	frame()
+
+	local function figure(value)
+		if type(value) ~= "number" or value ~= value or value == math.huge or value == -math.huge then return 0 end
+		return math.floor(value * 100 + 0.5) / 100
+	end
+	local output = build.calcsTab.mainOutput or {}
+	local minion = output.Minion or {}
+	-- HitSpeed, where Path of Building sets it, is the rate it uses for damage per second.
+	-- TotalDotDPS is the skill's own damage over time plus every ailment.
+	local opening = {
+		enemy_level = enemyLevel, enemy_life = data.monsterLifeTable[enemyLevel],
+		average = figure(output.AverageDamage), speed = figure(output.HitSpeed or output.Speed),
+		dot = figure(output.TotalDotDPS),
+		minion_average = figure(minion.AverageDamage), minion_speed = figure(minion.HitSpeed or minion.Speed),
+		minion_dot = figure(minion.TotalDotDPS),
+	}
+
+	replaceContents(input, savedInput)
+	replaceContents(placeholder, savedPlaceholder)
+	configTab:BuildModList()
+	frame()
+	return opening
+end
+
 -- Applies stages 1..stageIndex of the tree, and the skills, gear and config of stage
 -- stageIndex, to the active loadout. Returns the result table for that stage.
 local function applyStage(stageIndex, record)
@@ -498,6 +554,8 @@ local function applyStage(stageIndex, record)
 			push(res.warnings, string.format("Path of Building does not model this line on %s: %s", entry.slot, line))
 		end
 	end
+	-- Last: it recalculates the build. The combined file's pass (record false) discards results.
+	if record then res.opening = measureOpening(stage) end
 	return res
 end
 

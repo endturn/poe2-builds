@@ -22,7 +22,7 @@ TOP_TEXT = {
     "tagline", "buttons", "summary", "how_it_works", "strengths", "weaknesses", "originality",
     "evidence", "verify_in_game", "guild_handoffs", "crafting", "endgame",
 }
-STAGE_TEXT = {"goal", "passive_notes", "gear_priorities", "notes"}
+STAGE_TEXT = {"goal", "passive_notes", "gear_priorities", "notes", "estimates"}
 SKILL_TEXT = {"note", "calc_only"}
 
 # The compiler itself: a change to any of these makes every saved result stale.
