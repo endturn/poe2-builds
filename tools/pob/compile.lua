@@ -493,7 +493,7 @@ local function applyStage(stageIndex, record)
 		"EvadeChance", "TotalEHP", "PhysicalMaximumHitTaken", "FireMaximumHitTaken", "ColdMaximumHitTaken",
 		"LightningMaximumHitTaken", "ChaosMaximumHitTaken", "EffectiveMovementSpeedMod",
 		"TotalDPS", "TotalDot", "CombinedDPS", "FullDPS", "AverageDamage", "Speed", "HitChance", "CritChance",
-		"IgniteDPS", "BleedDPS", "PoisonDPS", "ManaCost", "SpiritCost", "ActiveMinionLimit", "ActiveTotemLimit", "TotemPlacementTime",
+		"IgniteDPS", "BleedDPS", "PoisonDPS", "CullMultiplier", "ManaCost", "SpiritCost", "ActiveMinionLimit", "ActiveTotemLimit", "TotemPlacementTime",
 	}
 	res.stats = {}
 	for _, key in ipairs(keys) do
@@ -505,7 +505,7 @@ local function applyStage(stageIndex, record)
 	if output.Minion then
 		res.minion = {}
 		for _, key in ipairs({ "Life", "EnergyShield", "TotalDPS", "TotalDot", "CombinedDPS", "AverageDamage", "Speed",
-			"FireResist", "ColdResist", "LightningResist", "ChaosResist", "Armour", "IgniteDPS", "PoisonDPS", "BleedDPS" }) do
+			"FireResist", "ColdResist", "LightningResist", "ChaosResist", "Armour", "IgniteDPS", "PoisonDPS", "BleedDPS", "CullMultiplier" }) do
 			local value = output.Minion[key]
 			if type(value) == "number" and value == value and value ~= math.huge then
 				res.minion[key] = math.floor(value * 100 + 0.5) / 100
@@ -525,6 +525,19 @@ local function applyStage(stageIndex, record)
 		local label = set and set.index and set.index > 1 and mainSkill.activeEffect.grantedEffect.statSets[set.index]
 			and mainSkill.activeEffect.grantedEffect.statSets[set.index].label
 		if label then res.main_mode = label end
+		-- Every mode of a skill that has several; without main_mode, the first is calculated.
+		local sets = mainSkill.activeEffect.grantedEffect.statSets or {}
+		if #sets > 1 then
+			res.main_modes = {}
+			for _, each in ipairs(sets) do push(res.main_modes, tostring(each.label)) end
+		end
+		-- Path of Building shows some skills as average damage: their CombinedDPS is one use,
+		-- not a rate (see tools/check_targets.py). The flag is 1 or true where it is set.
+		res.stats.showAverage = mainSkill.skillData.showAverage and true or false
+		local minionSkill = mainSkill.minion and mainSkill.minion.mainSkill
+		if res.minion and minionSkill then
+			res.minion.showAverage = minionSkill.skillData.showAverage and true or false
+		end
 	end
 
 	local stats = res.stats

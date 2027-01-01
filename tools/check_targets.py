@@ -21,6 +21,7 @@ HIT_TARGET = 40000           # an average hit this big kills a normal monster de
 NORMAL_SECONDS = 0.25
 BLUE_SECONDS = 0.5
 BOSS_TARGETS = {"act6": 20000, "maps-late": 100000}     # damage per second on the boss
+COMBINED_MARGIN = 1.15       # a combined figure this far above its parts gets a warning
 KILL_STAGE = "maps-late"     # the stage the kill-time targets apply to
 # Every build has these stages, in this order, at these levels (tools/AUTHORING.md, "Spec format").
 STAGE_LEVELS = {"act1": 15, "act2": 31, "act3": 45, "act4": 53, "act5": 60, "act6": 65,
@@ -164,19 +165,44 @@ def best_seconds(opening, life, with_dot=False):
                for average, speed, dot in opening_routes(opening))
 
 
+def shows_one_use(source):
+    """Whether CombinedDPS is the damage of ONE use, with no damage over time: not a rate.
+
+    Path of Building does that for a skill it shows as average damage (showAverage).
+    """
+    if "showAverage" in source:
+        return source["showAverage"]
+    # A result from before the compiler recorded it: one use is the average hit.
+    combined, hits, average = (source.get(key) or 0 for key in ("CombinedDPS", "TotalDPS", "AverageDamage"))
+    return average > 0 and abs(combined - average) <= 1 and abs(combined - hits) > 1
+
+
+def parts_per_second(source):
+    """The hits, the skill's own damage over time (TotalDot holds no ailment) and each ailment."""
+    return sum(source.get(key) or 0 for key in ("TotalDPS", "TotalDot", "IgniteDPS", "BleedDPS", "PoisonDPS"))
+
+
 def damage_per_second(source, full=True):
     """The largest damage per second in one set of Path of Building figures (stats or minion).
 
     full: count FullDPS too. The page does not print it.
     """
-    combined, hits, average, dot = (source.get(key) or 0 for key in
-                                    ("CombinedDPS", "TotalDPS", "AverageDamage", "TotalDot"))
-    # For a skill Path of Building shows as average damage (showAverage), the combined figure is
-    # ONE use of it, with no damage over time: not a number per second.
-    one_use = average > 0 and abs(combined - average) <= 1 and abs(combined - hits) > 1
-    # The hits, the skill's own damage over time (TotalDot holds no ailment) and each ailment.
-    parts = hits + dot + sum(source.get(key) or 0 for key in ("IgniteDPS", "BleedDPS", "PoisonDPS"))
-    return max(0 if one_use else combined, hits, dot, parts, (source.get("FullDPS") or 0) if full else 0)
+    combined, hits, dot = (source.get(key) or 0 for key in ("CombinedDPS", "TotalDPS", "TotalDot"))
+    return max(0 if shows_one_use(source) else combined, hits, dot, parts_per_second(source),
+               (source.get("FullDPS") or 0) if full else 0)
+
+
+def combined_warnings(compiled):
+    """Main skills whose CombinedDPS is well above its parts: it may hold damage nobody checked."""
+    for stage in compiled.get("stages") or []:
+        for key, who in (("stats", "the main skill"), ("minion", "the main skill's minion")):
+            source = stage.get(key) or {}
+            combined = source.get("CombinedDPS") or 0
+            parts = parts_per_second(source) * max(source.get("CullMultiplier") or 1, 1)
+            # One use is no rate, so there is nothing to compare; it is left out already.
+            if not shows_one_use(source) and combined > COMBINED_MARGIN * parts:
+                yield (f"{stage.get('id')}: {who}'s combined damage is {combined:,.0f} per second, but its hits, damage "
+                       f"over time, ailments and Culling Strike come to {parts:,.0f}: find out what the rest is")
 
 
 def boss_dps(compiled_stage):
@@ -371,15 +397,17 @@ def table(spec, compiled):
         estimates = read_estimates(spec_stages.get(stage.get("id"), {}), [])
         # Kill time of a normal monster of this stage's own level, from hits alone.
         life = opening.get("enemy_life") or NORMAL_LIFE
+        # A delayed mode's hit lands late, so a time worked out from it means nothing.
+        seconds = None if delayed_mode(stage) else best_seconds(opening, life)
         counts = stage_passives(stage, index)
         lines.append(row.format(
             str(stage.get("id")), number(average), number(speed, "{:.2f}"), number(dot),
-            number(estimates.get("hit")), number(best_seconds(opening, life), "{:.2f}"),
+            number(estimates.get("hit")), number(seconds, "{:.2f}"),
             number(estimates.get("kill_time"), "{:.2f}"), number(estimates.get("kill_time_blue"), "{:.2f}"),
             number(boss_dps(stage)),
             number(estimates.get("boss_dps")), *counts.values()))
     lines.append("hit, /s, dot/s: the player or the minion, by hit then damage over time. kill s: a normal monster of the stage's\n"
-                 "level from computed hits alone. est: the spec's estimates. dmg/def/mix/trv: passives first taken here.")
+                 "level from computed hits alone (- if they land late). est: the spec's estimates. dmg/def/mix/trv: passives first taken here.")
     return "\n".join(lines)
 
 
@@ -419,6 +447,13 @@ def main(argv, root=ROOT):
           f"bosses {(spec.get('buttons') or {}).get('bosses')}")
     print(table(spec, compiled))
     problems, explained, relied = judge(spec, compiled)
+    for stage in compiled.get("stages") or []:
+        modes = stage.get("main_modes") or []
+        if stage.get("id") == KILL_STAGE and len(modes) > 1:
+            print(f"main skill's mode ({KILL_STAGE}): {stage.get('main_skill')}, "
+                  f"{stage.get('main_mode') or modes[0]} (of: {', '.join(modes)})")
+    for text in combined_warnings(compiled):
+        print(f"warning: {text}")
     sources = {stage.get("id"): stage.get("estimates") for stage in spec.get("stages") or []}
     for name, stage_id in relied:
         print(f"relies on estimates.{name} ({stage_id}): {sources[stage_id][name]['source']}")

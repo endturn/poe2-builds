@@ -3,6 +3,7 @@
 Run with `pytest tests/test_check_targets.py`.
 """
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -413,6 +414,9 @@ def run_cli(tmp_path, capsys, spec=None, compiled=None, stamp="now"):
     return code, captured.out + captured.err
 
 
+REAL_FINGERPRINT = check_targets.fingerprint
+
+
 @pytest.fixture(autouse=True)
 def current_fingerprint(monkeypatch):
     monkeypatch.setattr(check_targets, "fingerprint", lambda path: "now")
@@ -477,6 +481,53 @@ def test_one_hit_is_not_damage_per_second():
     assert check_targets.boss_dps({"stats": {"AverageDamage": 500, "CombinedDPS": 9000, "TotalDPS": 4000}}) == 9000
 
 
+def test_one_use_is_known_from_the_compilers_flag():
+    # Culling Strike or Impale lifts one use above the average hit, so only the flag tells.
+    culled = one_hit_stats(100000, 10000, showAverage=True, CullMultiplier=1.05)
+    culled["CombinedDPS"] = 105263
+    assert check_targets.boss_dps({"stats": culled}) == 10000
+    assert check_targets.boss_dps({"stats": {}, "minion": culled}) == 10000
+    one(problems(boss={"maps-late": culled}), "maps-late", "10,000 per second")
+    # Without the flag set, a combined figure that happens to equal the average is a rate.
+    assert check_targets.boss_dps({"stats": one_hit_stats(100000, 10000, showAverage=False)}) == 100000
+
+
+def combined_warnings(tmp_path, capsys, key="stats", **stats):
+    spec, compiled = build({"boss_dps": estimate(150000)}, {"act6": {"TotalDPS": 20000}, "maps-late": {}})
+    compiled["stages"][-1][key] = {"showAverage": False, **stats}
+    code, text = run_cli(tmp_path, capsys, spec, compiled)
+    assert code == 0 and "TARGETS: MET" in text  # a warning never fails a build
+    return [line for line in text.splitlines() if line.startswith("warning: ")]
+
+
+def test_command_warns_when_the_combined_figure_exceeds_its_parts(tmp_path, capsys):
+    def warnings(**stats):
+        return combined_warnings(tmp_path, capsys, **stats)
+
+    one(warnings(CombinedDPS=116000, TotalDPS=100000), "maps-late", "116,000", "100,000")
+    assert warnings(CombinedDPS=114900, TotalDPS=100000) == []
+    # Every part counts once: hits, damage over time and each ailment, bleeding included.
+    parts = {"TotalDPS": 60000, "TotalDot": 10000, "IgniteDPS": 10000, "BleedDPS": 10000, "PoisonDPS": 10000}
+    assert warnings(CombinedDPS=114900, **parts) == []
+    one(warnings(CombinedDPS=116000, **parts), "100,000")
+    # Culling Strike multiplies them all.
+    assert warnings(CombinedDPS=125000, TotalDPS=100000, CullMultiplier=1.11) == []
+    one(warnings(CombinedDPS=130000, TotalDPS=100000, CullMultiplier=1.11), "111,000")
+    # One use is not compared with a rate: the checker leaves it out already.
+    assert warnings(CombinedDPS=300000, TotalDPS=100000, AverageDamage=300000, showAverage=True) == []
+    one(warnings(key="minion", CombinedDPS=116000, TotalDPS=100000), "minion")
+
+
+def test_command_prints_the_mode_of_a_skill_with_several(tmp_path, capsys):
+    spec, compiled = build()
+    assert "mode" not in run_cli(tmp_path, capsys, spec, compiled)[1]
+    late = compiled["stages"][-1]
+    late.update(main_skill="Furious Slam", main_modes=["Base", "Enraged"])
+    assert "main skill's mode (maps-late): Furious Slam, Base (of: Base, Enraged)" in run_cli(tmp_path, capsys, spec, compiled)[1]
+    late["main_mode"] = "Enraged"
+    assert "main skill's mode (maps-late): Furious Slam, Enraged (of: Base, Enraged)" in run_cli(tmp_path, capsys, spec, compiled)[1]
+
+
 def test_ailments_are_added_to_the_hits():
     stats = one_hit_stats(13043.98, 10389.37, BleedDPS=141338.01, TotalDot=0)
     assert check_targets.boss_dps({"stats": stats}) == pytest.approx(151727.38)
@@ -501,6 +552,16 @@ def test_a_delayed_hit_needs_a_kill_time():
     spec, compiled = build(average=60000, speed=1)
     compiled["stages"][-1]["main_mode"] = "Enraged"
     assert check(spec, compiled) == []
+
+
+def test_table_has_no_kill_time_for_a_delayed_hit():
+    def kill_seconds(spec, compiled):
+        lines = check_targets.table(spec, compiled).splitlines()
+        row = next(line for line in lines if line.startswith("maps-late")).split()
+        return row[5]  # no header before it has a space except "est hit"
+
+    assert kill_seconds(*build(average=60000, speed=1)) == "0.00"
+    assert kill_seconds(*aftershock()) == "-"
 
 
 def test_command_shows_points_overrides(tmp_path, capsys):
@@ -533,3 +594,21 @@ def test_command_refuses_a_stale_result(tmp_path, capsys):
     for stamp in (None, "old"):
         code, text = run_cli(tmp_path, capsys, spec, compiled, stamp=stamp)
         assert code == 1 and "run tools/compile x" in text and "TARGETS" not in text
+
+
+def test_command_with_the_real_fingerprint(tmp_path, capsys, monkeypatch):
+    monkeypatch.setattr(check_targets, "fingerprint", REAL_FINGERPRINT)
+    spec, compiled = build()
+    (tmp_path / "builds").mkdir()
+    path = tmp_path / "builds" / "x.json"
+    path.write_text(json.dumps(spec), encoding="utf-8")
+    # The stamp as tools/compile writes it: the output of tools/fingerprint.py.
+    script = Path(check_targets.__file__).with_name("fingerprint.py")
+    stamp = subprocess.check_output([sys.executable, str(script), str(path)], text=True).strip()
+    code, text = run_cli(tmp_path, capsys, spec, compiled, stamp=stamp)
+    assert code == 0 and "TARGETS: MET" in text
+    spec["stages"][-1]["notes"] = "Guide text does not make the result stale."
+    assert run_cli(tmp_path, capsys, spec, compiled, stamp=stamp)[0] == 0
+    spec["stages"][-1]["config"] = {"multiplierRage": 20}
+    code, text = run_cli(tmp_path, capsys, spec, compiled, stamp=stamp)
+    assert code == 1 and "run tools/compile x" in text and "TARGETS" not in text

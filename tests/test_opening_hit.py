@@ -50,6 +50,7 @@ def opening_spec():
         level_90("hit_debuffed", hit_skills, config=DEBUFFS),
         level_90("hit_opening", hit_skills, opening_config={"conditionEnemyArmourBroken": True}),
         level_90("minion", minion_skills),
+        level_90("average", [{"gem": "Fire Trap", "level": 9, "main": True}], config={"customMods": "Culling Strike"}),
     ]
     return spec
 
@@ -114,6 +115,22 @@ def test_minion_figures(compiled):
     assert opening["minion_average"] > 0 and opening["minion_speed"] > 0
     assert compiled["hit"]["opening"]["minion_average"] == 0
     assert not compiled["minion"]["errors"]
+
+
+def test_shown_as_average_is_recorded(compiled):
+    stats = compiled["average"]["stats"]
+    assert stats["showAverage"] is True
+    # One use times the Culling Strike multiplier: neither the average hit nor a rate.
+    assert stats["CullMultiplier"] > 1
+    assert stats["CombinedDPS"] == pytest.approx(stats["AverageDamage"] * stats["CullMultiplier"], rel=0.01)
+    assert compiled["hit"]["stats"]["showAverage"] is False
+    assert compiled["minion"]["minion"]["showAverage"] is False
+
+
+def test_modes_are_recorded_only_when_there_are_several(compiled):
+    assert compiled["hit"]["main_modes"] == ["Projectile", "Explosion"]
+    assert "main_mode" not in compiled["hit"]  # the first mode is not named on the page
+    assert "main_modes" not in compiled["average"]
 
 
 def test_debuffs_do_not_count(compiled):
