@@ -27,7 +27,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 | oracle (Totem Grove Oracle) | Published. One button from level 52; a two-button mace character before that |
 | knight (Hammer and Squire) | Published. Reworked for damage on 2026-12-31. Leap Slam timing is unpublished; the level 90 boss figure needs about a fifth of the Aftershocks to land |
 | witchhunter (Chain-Reaction Inquisitor) | Published. One held key |
-| invoker (Bonefire Comet) | Published. The trigger loop rests on one untested reading of the game data (a skeleton that burns itself to death counts as a kill); the guide says to test it at level 26 |
+| invoker (Perfect Storm) | Published. Reworked for damage on 2027-01-01. The boss figure is an estimate with one release in four mistimed; it needs War Banner and a dash cycle of about 1.26 seconds, both untested |
 | deadeye (Frostmark Archer) | Published. One held key |
 | spirit-walker (Beast Pack) | Published. Nothing pressed from level 22. Nobody has confirmed it clears tier 15 |
 | smith-of-kitava (Anvil Song) | Published. Reworked for damage on 2027-01-01. Targets hold on Mace Strike alone; the pack speed rests on Earthshatter setting off Combust at range and on charges surviving the walk, both untested |
@@ -63,7 +63,6 @@ All 26 ascendancies have a published guide.
 
 ## Known leftovers
 
-- The Invoker page shows a misleading "Spirit left over" figure: its spec lacks the `spirit` skill option the compiler now supports.
 - The guides published before Warbringer give early-act damage only against the pinnacle boss. The later ones also give the figure against a boss of the character's level.
 - Master at Arms: Path of Building cannot take a Weapon Mastery or weapon set points, so neither is in the downloaded files. The guide says to do both by hand.
 - Gemling Legionnaire: a zero-button variant (wolves and swarms, about 65,000 on paper) was found in review and not written.
