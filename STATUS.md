@@ -11,7 +11,7 @@ Working notes for whoever picks this up next. Every ascendancy now has a publish
 
 ## Damage-first rework
 
-The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter and Smith of Kitava are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
+The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter, Smith of Kitava and Amazon are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
 
 ## Builds
 
@@ -34,7 +34,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 | stormweaver (Three Storms) | Published. One held key |
 | titan (Hungry Bear) | Published. One held key. A cut-down variant of the published Ancestral Bear; deals less than a mace Titan and says so |
 | blood-mage (Blood for Bones) | Published. One held key. A pre-1.0 published idea rebuilt for 1.0; the page figure assumes a skeleton to explode on every cast, and the guide gives the lower long-fight estimate |
-| amazon (Weak Point Javelin) | Published. One held key; an optional mark on bosses. Elemental Surge was tested and left out |
+| amazon (Lucky Javelin) | Published. Reworked for damage on 2027-01-01. Lightning Spear clears packs in the campaign. The level 90 boss target needs the lucky spear listed, or War Banner with an ordinary one |
 | tactician (Rank and File) | Published. Nothing pressed from level 26. The swarms reach only 4 metres, so the character stands in the crowd. Nobody has confirmed it clears tier 15 |
 | chronomancer (Slow Thunder) | Published. One held key. The page figure counts one orb; whether several orbs strike the same boss is untested |
 | warbringer (Wall Breaker) | Published. Reworked for damage on 2026-12-31. The level 90 boss figure rests on Fortifying Cry supplying the Shield Wave (inferred) or on the doubled wall (inferred); with neither it is about 61,000 per second |

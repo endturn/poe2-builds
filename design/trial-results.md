@@ -142,3 +142,13 @@ Below target: the Knight's boss damage at 90 is 84,376 if no Aftershock lands. T
 - **Invoker:** one release in four is counted as mistimed. Without War Banner 83,902, without Elemental Conflux 94,603, with a dash cycle 0.2 s longer 89,584, never on time 41,419.
 - **Witchhunter:** without the Fresh Clip bonus 22,825 at 65 and 111,469 at 90. With Rapid Shot alone the pack takes 2.3 s.
 - **Smith of Kitava:** Mace Strike alone does 26,074 at 65 and 106,147 at 90. If Earthshatter does not set off Combust at range, the pack takes 3.3 s.
+
+## Later builds, one at a time
+
+Old figure, then new. Pack: 12 monsters spread over a 4 metre radius at level 90, from the key press.
+
+| Build | Normal at 90 | Blue at 90 | Boss 65 | Boss 90 | Pack | Hit pool 90 | Buttons, maps / bosses |
+|---|---|---|---|---|---|---|---|
+| Amazon: Weak Point Javelin, now Lucky Javelin | 0.36 s, one throw | 0.71 s, two throws at most | 15,233, 29,507 | 80,255, 130,795 | 2.2 s | 25,777, 24,619 | 1 / 1-2, 1-2 / 1-2 |
+
+- **Amazon:** with an ordinary spear 88,872 to 98,799 on a level 90 boss, and 121,600 to 135,400 with War Banner over a minute standing still, or 83,000 to 93,000 throwing 70% of the time.

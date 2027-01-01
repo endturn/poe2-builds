@@ -1,6 +1,6 @@
 {
   "slug": "amazon",
-  "name": "Weak Point Javelin",
+  "name": "Lucky Javelin",
   "class": "Huntress",
   "ascendancy": "Amazon",
   "default_attribute": "Dexterity",
@@ -51,18 +51,29 @@
           "note": "Held. Cold Attunement adds a quarter of your damage as cold, the best early gain. Chain I sends the spear to a second enemy."
         },
         {
-          "gem": "Wind Dancer",
+          "gem": "Lightning Spear",
           "level": 5,
+          "supports": [
+            "Lightning Attunement",
+            "Elemental Armament I"
+          ],
+          "label": "Pack button",
+          "note": "Held on packs, from level 6. The bolts hit up to five more enemies. Lightning Attunement and Elemental Armament I raise its damage."
+        },
+        {
+          "gem": "War Banner",
+          "level": 4,
           "supports": [],
-          "label": "Automatic",
-          "note": "Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
+          "enabled": false,
+          "label": "Boss button",
+          "note": "Pressed on bosses when its Glory is full. 25% more Attack damage, 25% increased Attack Speed and 50% increased Accuracy Rating for 10 seconds. The listed spear reaches the targets without it; an ordinary spear at level 90 does not."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: MAGIC\nHunting Spear\nItem Level: 14\nImplicits: 2\nGrants Skill: Spear Throw\n20% chance to Maim on Hit\n55% increased Physical Damage\n6% increased Attack Speed",
-          "advice": "Hunting Spear (level 10). Increased Physical Damage first. Its chance to Maim slows what you hit."
+          "item": "Rarity: RARE\nGale Point\nHunting Spear\nItem Level: 14\nSockets: S\nRune: Lesser Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n20% chance to Maim on Hit\n55% increased Physical Damage\nAdds 5 to 9 Physical Damage\n6% increased Attack Speed",
+          "advice": "Hunting Spear (level 10). Increased Physical Damage first, then added Physical Damage. Its chance to Maim slows what you hit."
         },
         {
           "slot": "Weapon 2",
@@ -91,8 +102,8 @@
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 2 to 5 Physical Damage to Attacks\n+8% to Lightning Resistance",
-          "advice": "Added Physical Damage and lightning resistance."
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 2 to 5 Physical Damage to Attacks\nGain 5 Mana per enemy killed",
+          "advice": "Added Physical Damage and Mana per enemy killed. The mana pays for Lightning Spear."
         },
         {
           "slot": "Ring 2",
@@ -117,7 +128,7 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nGreater Mana Flask",
-          "advice": "Hardly used: nothing on the main key costs mana."
+          "advice": "For Lightning Spear when a pack does not refill your mana."
         },
         {
           "slot": "Charm 1",
@@ -125,20 +136,22 @@
           "advice": "Used by itself when you are frozen."
         }
       ],
-      "goal": "Hold one key, take Primal Instinct and walk to Honed Blade.",
-      "passive_notes": "Primal Instinct gives attack speed. Honed Blade gives 50% increased damage against rares and bosses.",
+      "goal": "Get Lightning Spear at level 6 and reach Honed Blade.",
+      "passive_notes": "Mostly travel to the spear side of the tree. Primal Instinct gives attack speed. Honed Blade gives 50% increased damage against rares and bosses.",
       "gear_priorities": [
-        "Hunting Spear (level 10).",
-        "Physical damage on rings and gloves.",
-        "Life."
+        "A spear with increased and added Physical Damage.",
+        "Mana per enemy killed on one ring.",
+        "Added Physical Damage on rings and gloves."
       ],
       "notes": [
-        "Buttons: 1.",
-        "Printed: 50 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 161.",
-        "Hit chance: 74% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 104 mana stays full with or without a target.",
-        "Defence: 373 life, 256 Evasion, 25% block, 0% chaos resistance, 569 effective hit pool. Largest physical hit survived: 375.",
-        "Wind Dancer can be used from level 10.",
-        "You have no chaos resistance yet. Dodge poison and chaos ground instead of standing in it."
+        "Buttons: Lightning Spear on packs and Spear Throw on single targets; Spear Throw and War Banner on bosses. Spear Throw costs 0 mana.",
+        "A Spear Throw averages 170 and a normal level 15 monster has 134 life: about 3 in 4 die to one throw. A Lightning Spear bolt averages 127.",
+        "Pack of 12 normal monsters, from the key press: about 4.0 seconds with Lightning Spear, 7.3 with Spear Throw alone; a blue pack about 6.1 with Lightning Spear (estimates). A pack costs about 65 mana of your 104, and its kills and regeneration return about 76.",
+        "Before level 6 use Spear Throw alone.",
+        "War Banner needs 30 Spirit from the Gembloom Skull. Use it on every boss: it also raises your hit chance.",
+        "Boss damage prints 69 per second against Path of Building's level 82 pinnacle boss, with 74% hit chance; about 122 with War Banner down (our draft). Against a normal level 15 monster it is 223 per second (the throw's average times its speed).",
+        "Defence: 373 life, 0 Runic Ward, 256 Evasion, 25% block, 0% chaos resistance, 557 effective hit pool. Largest physical hit survived: 375.",
+        "War Banner is switched off in the listed setup so that the printed figure leaves it out. It uses 30 Spirit, which is all you have left."
       ]
     },
     {
@@ -192,27 +205,36 @@
           "level": 8,
           "supports": [
             "Brutality II",
-            "Pin"
+            "Chain II"
           ],
           "main": true,
           "label": "Main button",
-          "note": "Held. Brutality II adds 30% of the damage as physical. Pin replaces Chain I: a pinned enemy cannot move, and the pin feeds Combat Frenzy."
+          "note": "Held. Brutality II raises physical damage. Chain II hits two more enemies for half damage."
         },
         {
-          "gem": "Combat Frenzy",
+          "gem": "Lightning Spear",
           "level": 8,
           "supports": [
-            "Charge Profusion I"
+            "Lightning Attunement",
+            "Elemental Armament II"
           ],
-          "label": "Automatic",
-          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion I gives a 30% chance for a second one."
+          "label": "Pack button",
+          "note": "Held on packs. Elemental Armament II replaces I."
+        },
+        {
+          "gem": "War Banner",
+          "level": 8,
+          "supports": [],
+          "enabled": false,
+          "label": "Boss button",
+          "note": "Pressed on bosses when its Glory is full. 25% more Attack damage, 25% increased Attack Speed and 50% increased Accuracy Rating for 10 seconds. The listed spear reaches the targets without it; an ordinary spear at level 90 does not."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Point\nWar Spear\nItem Level: 29\nSockets: S\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n75% increased Physical Damage\n+105 to Accuracy Rating\n12% increased Attack Speed",
-          "advice": "War Spear (level 21). Accuracy raises your hit chance here."
+          "item": "Rarity: RARE\nGale Point\nWar Spear\nItem Level: 29\nQuality: 10\nSockets: S\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n75% increased Physical Damage\nAdds 8 to 13 Physical Damage\n12% increased Attack Speed",
+          "advice": "War Spear (level 21). Increased and added Physical Damage, then attack speed. Accuracy can wait for Penetrate."
         },
         {
           "slot": "Weapon 2",
@@ -246,8 +268,8 @@
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nDusk Band\nRuby Ring\nItem Level: 29\nImplicits: 1\n+25% to Fire Resistance\n+48 to maximum Life\nAdds 3 to 6 Physical Damage to Attacks\nLeech 6.4% of Physical Attack Damage as Life",
-          "advice": "Life, added Physical Damage and life leech. The leech is your steady recovery."
+          "item": "Rarity: RARE\nDusk Band\nRuby Ring\nItem Level: 29\nImplicits: 1\n+25% to Fire Resistance\n+48 to maximum Life\nAdds 3 to 6 Physical Damage to Attacks\nGain 8 Mana per enemy killed",
+          "advice": "Life, added Physical Damage and Mana per enemy killed. The mana pays for Lightning Spear."
         },
         {
           "slot": "Amulet",
@@ -267,7 +289,7 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nGiant Mana Flask",
-          "advice": "Hardly used: nothing on the main key costs mana."
+          "advice": "For Lightning Spear when a pack does not refill your mana."
         },
         {
           "slot": "Charm 1",
@@ -275,21 +297,21 @@
           "advice": "Used by itself when you are frozen."
         }
       ],
-      "goal": "Take Critical Strike, start pinning and get your first Frenzy Charges.",
-      "passive_notes": "Attack and physical damage on the way north of Honed Blade.",
+      "goal": "Take the physical damage cluster and your first ascendancy.",
+      "passive_notes": "Attack and physical damage by short paths. Material Solidification gives 8% of damage as extra physical damage.",
       "gear_priorities": [
-        "War Spear with increased Physical Damage.",
-        "Accuracy on the spear.",
-        "Life and resistances."
+        "Increased and added Physical Damage on the spear.",
+        "Resistances at 75%.",
+        "Life."
       ],
       "notes": [
-        "Buttons: 1.",
-        "First ascendancy: Critical Strike. It does nothing until your hit chance passes 100%, but Penetrate needs it.",
-        "Printed: 304 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 666.",
-        "Hit chance: 91% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 168 mana stays full with or without a target.",
-        "Defence: 1,212 life, 503 Evasion, 25% block, 0% chaos resistance, 3,309 effective hit pool. Largest physical hit survived: 1,216.",
-        "Until level 26 keep Wind Dancer. Then swap it for Combat Frenzy, which needs the same 30 Spirit.",
-        "You have no chaos resistance yet. Dodge poison and chaos ground instead of standing in it."
+        "Buttons: Lightning Spear on packs and Spear Throw on single targets; Spear Throw and War Banner on bosses. Spear Throw costs 0 mana.",
+        "A Spear Throw averages 692 and a normal level 31 monster has 637 life: about half die to one throw. A Lightning Spear bolt averages 434.",
+        "Pack of 12 normal monsters, from the key press: about 4.2 seconds with Lightning Spear, 6.3 with Spear Throw alone; a blue pack about 7.4 with Lightning Spear (estimates). A pack costs about 106 of your 168 mana and returns about 124. A blue pack costs about 183, so finish it with Spear Throw.",
+        "First ascendancy: Critical Strike. Hit chance above 100% becomes critical chance.",
+        "Boss damage prints 525 per second against Path of Building's level 82 pinnacle boss, with 88% hit chance; about 968 with War Banner down (our draft). Against a normal level 31 monster it is 990 per second (the throw's average times its speed).",
+        "Defence: 1,212 life, 0 Runic Ward, 503 Evasion, 25% block, 0% chaos resistance, 3,309 effective hit pool. Largest physical hit survived: 1,216.",
+        "War Banner is switched off in the listed setup so that the printed figure leaves it out. It uses 30 Spirit, which is all you have left."
       ]
     },
     {
@@ -341,22 +363,32 @@
           "granted": "Spear Throw",
           "level": 11,
           "supports": [
-            "Pin",
             "Brutality II",
+            "Deliberation",
             "Chain II"
           ],
           "main": true,
           "label": "Main button",
-          "note": "Held. The third socket opens at level 36: Chain II, two more enemies."
+          "note": "Held. Deliberation (from level 33) gives 20% more damage for slower steps. Chain II hits two more enemies."
         },
         {
-          "gem": "Combat Frenzy",
+          "gem": "Lightning Spear",
           "level": 11,
           "supports": [
-            "Charge Profusion I"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Elemental Focus"
           ],
-          "label": "Automatic",
-          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion I gives a 30% chance for a second one."
+          "label": "Pack button",
+          "note": "Held on packs. Elemental Focus adds 25% more elemental damage; the skill can then no longer Shock."
+        },
+        {
+          "gem": "War Banner",
+          "level": 10,
+          "supports": [],
+          "enabled": false,
+          "label": "Boss button",
+          "note": "Pressed on bosses when its Glory is full. 25% more Attack damage, 25% increased Attack Speed and 50% increased Accuracy Rating for 10 seconds. The listed spear reaches the targets without it; an ordinary spear at level 90 does not."
         },
         {
           "gem": "Wind Dancer",
@@ -369,8 +401,8 @@
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Point\nCrossblade Spear\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\nPrevent +5% of Damage from Deflected Hits\n97% increased Physical Damage\n+146 to Accuracy Rating\n+2 to Level of all Projectile Skills",
-          "advice": "Crossblade Spear (level 45). Accuracy is now damage through Penetrate."
+          "item": "Rarity: RARE\nGale Point\nCrossblade Spear\nItem Level: 45\nQuality: 15\nSockets: S S\nRune: Vision Rune\nRune: Vision Rune\nImplicits: 2\nGrants Skill: Spear Throw\nPrevent +5% of Damage from Deflected Hits\n97% increased Physical Damage\n+146 to Accuracy Rating\n+2 to Level of all Projectile Skills",
+          "advice": "Crossblade Spear (level 45). Accuracy counts as damage once you have Penetrate, so socket Vision Runes."
         },
         {
           "slot": "Weapon 2",
@@ -399,8 +431,8 @@
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 45\nImplicits: 1\n+25% to Lightning Resistance\n+88 to maximum Life\nAdds 5 to 9 Physical Damage to Attacks\n+13% to Chaos Resistance",
-          "advice": "Life, added Physical Damage and chaos resistance."
+          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 45\nImplicits: 1\n+25% to Lightning Resistance\n+88 to maximum Life\nAdds 5 to 9 Physical Damage to Attacks\nGain 12 Mana per enemy killed",
+          "advice": "Life, added Physical Damage and Mana per enemy killed. The mana pays for Lightning Spear."
         },
         {
           "slot": "Ring 2",
@@ -425,7 +457,7 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nGargantuan Mana Flask",
-          "advice": "Hardly used: nothing on the main key costs mana."
+          "advice": "For Lightning Spear when a pack does not refill your mana."
         },
         {
           "slot": "Charm 1",
@@ -439,24 +471,26 @@
         },
         {
           "slot": "Jewel 46882",
-          "item": "Rarity: MAGIC\nEmerald\nItem Level: 45\n10% increased Damage with Spears\n15% increased Pin Buildup",
-          "advice": "The socket is on the path to Roll and Strike. Spear damage first."
+          "item": "Rarity: MAGIC\nEmerald\nItem Level: 45\n10% increased Damage with Spears\n3% increased Attack Speed",
+          "advice": "The socket is on the path to Roll and Strike. Spear damage first, then attack speed."
         }
       ],
-      "goal": "Take Penetrate and find accuracy on your spear.",
-      "passive_notes": "Focused Thrust works while no enemy is within 3 metres. A jewel socket opens on the way.",
+      "goal": "Take Penetrate at level 38 and swap to Vision Runes.",
+      "passive_notes": "The spear cluster: Focused Thrust, Precise Point, Roll and Strike. Then Maiming Strike and Agile Succession.",
       "gear_priorities": [
-        "Crossblade Spear with accuracy.",
-        "+2 to Level of all Projectile Skills.",
+        "Accuracy on the spear, from Penetrate on.",
+        "Level of all Projectile Skills on spear and amulet.",
         "Life and resistances."
       ],
       "notes": [
-        "Buttons: 1.",
-        "Second ascendancy: Penetrate.",
-        "Printed: 3,559 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 4,080.",
-        "Hit chance: 100% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 224 mana stays full with or without a target.",
-        "Defence: 1,814 life, 1,464 Evasion, 25% block, 26% chaos resistance, 5,746 effective hit pool. Largest physical hit survived: 1,821.",
-        "The shield and Ring 1 carry chaos resistance. An Amethyst Ring adds more if your other resistances allow it."
+        "Buttons: Lightning Spear on packs and Spear Throw on single targets; Spear Throw and War Banner on bosses. Spear Throw costs 0 mana.",
+        "A Spear Throw averages 4,160, a Lightning Spear bolt 2,898, and a normal level 45 monster has 1,841 life: any hit kills.",
+        "Pack of 12 normal monsters, from the key press: about 2.0 seconds with Lightning Spear, 3.6 with Spear Throw alone; a blue pack about 3.6 with Lightning Spear (estimates). A pack costs about 97 of your 224 mana and returns about 161.",
+        "Second ascendancy: Penetrate, at about level 38. Change the spear's runes to Vision Runes then, not before.",
+        "Spear Throw's third socket opens at level 36.",
+        "Boss damage prints 6,155 per second against Path of Building's level 82 pinnacle boss, with 100% hit chance; about 9,419 with War Banner down (our draft).",
+        "Defence: 1,814 life, 0 Runic Ward, 1,464 Evasion, 25% block, 13% chaos resistance, 5,609 effective hit pool. Largest physical hit survived: 1,821.",
+        "War Banner is switched off in the listed setup so that the printed figure leaves it out. It uses 30 Spirit, which is all you have left."
       ]
     },
     {
@@ -518,22 +552,32 @@
           "granted": "Spear Throw",
           "level": 13,
           "supports": [
-            "Pin",
             "Brutality II",
+            "Deliberation",
             "Chain II"
           ],
           "main": true,
           "label": "Main button",
-          "note": "Held. No change to the supports; the new spear does the work."
+          "note": "Held. Same supports as in Act 3."
         },
         {
-          "gem": "Combat Frenzy",
+          "gem": "Lightning Spear",
           "level": 13,
           "supports": [
-            "Charge Profusion I"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Elemental Focus"
           ],
-          "label": "Automatic",
-          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion I gives a 30% chance for a second one."
+          "label": "Pack button",
+          "note": "Held on packs. Same supports as in Act 3."
+        },
+        {
+          "gem": "War Banner",
+          "level": 13,
+          "supports": [],
+          "enabled": false,
+          "label": "Boss button",
+          "note": "Pressed on bosses when its Glory is full. 25% more Attack damage, 25% increased Attack Speed and 50% increased Accuracy Rating for 10 seconds. The listed spear reaches the targets without it; an ordinary spear at level 90 does not."
         },
         {
           "gem": "Wind Dancer",
@@ -546,8 +590,8 @@
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Point\nSwift Spear\nItem Level: 53\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n122% increased Physical Damage\n+200 to Accuracy Rating\n+2 to Level of all Projectile Skills",
-          "advice": "Swift Spear (level 51). Accuracy next to physical damage; an Essence of Battle guarantees 124 to 167."
+          "item": "Rarity: RARE\nGale Point\nSwift Spear\nItem Level: 53\nQuality: 20\nSockets: S S\nRune: Vision Rune\nRune: Vision Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n122% increased Physical Damage\n+200 to Accuracy Rating\n+2 to Level of all Projectile Skills",
+          "advice": "Swift Spear (level 51). Physical damage, accuracy and Level of all Projectile Skills. 20% quality."
         },
         {
           "slot": "Weapon 2",
@@ -576,8 +620,8 @@
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 53\nImplicits: 1\n+25% to Lightning Resistance\n+108 to maximum Life\nAdds 6 to 11 Physical Damage to Attacks\n+14% to Chaos Resistance",
-          "advice": "Life, added Physical Damage and chaos resistance."
+          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 53\nImplicits: 1\n+25% to Lightning Resistance\n+108 to maximum Life\nAdds 6 to 11 Physical Damage to Attacks\nGain 18 Mana per enemy killed",
+          "advice": "Life, added Physical Damage and Mana per enemy killed. The mana pays for Lightning Spear."
         },
         {
           "slot": "Ring 2",
@@ -602,7 +646,7 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nGargantuan Mana Flask",
-          "advice": "Hardly used: nothing on the main key costs mana."
+          "advice": "For Lightning Spear when a pack does not refill your mana."
         },
         {
           "slot": "Charm 1",
@@ -616,25 +660,25 @@
         },
         {
           "slot": "Jewel 46882",
-          "item": "Rarity: MAGIC\nEmerald\nItem Level: 45\n10% increased Damage with Spears\n15% increased Pin Buildup",
-          "advice": "The socket is on the path to Roll and Strike. Spear damage first."
+          "item": "Rarity: MAGIC\nEmerald\nItem Level: 45\n10% increased Damage with Spears\n3% increased Attack Speed",
+          "advice": "The socket is on the path to Roll and Strike. Spear damage first, then attack speed."
         }
       ],
-      "goal": "Keep the spear current and hold resistances at 75%.",
-      "passive_notes": "Take Strength on the travel points of this act: the tower shield in Act 5 needs it. Inspiring Ally makes the companion damage on its path count for you. You need no companion.",
+      "goal": "Take Inspiring Ally and reach the Verisium Anvil.",
+      "passive_notes": "Inspiring Ally turns the companion damage passives on its path into your own damage.",
       "gear_priorities": [
-        "Swift Spear (level 51).",
-        "Life.",
+        "Swift Spear (level 51) with accuracy.",
+        "Life on every piece.",
         "Resistances at 75%."
       ],
       "notes": [
-        "Buttons: 1.",
-        "Printed: 6,046 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 6,444.",
-        "Hit chance: 100% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 269 mana stays full with or without a target.",
-        "Defence: 2,140 life, 191 Runic Ward, 1,942 Evasion, 25% block, 28% chaos resistance, 7,778 effective hit pool. Largest physical hit survived: 2,342.",
-        "Rewards: Strength tattoo from Ngamahu for the shield, which is a tower shield from Act 5, lightning and cold resistance from the other two, Goddess of Justice for life flasks, Kaom's Lesson for 30% increased Evasion.",
-        "The shield and Ring 1 carry chaos resistance. An Amethyst Ring adds more if your other resistances allow it.",
-        "The four armour pieces are Runeforged: at this level that is free or nearly free. Before you reach the Verisium Anvil in Act 4, wear the same pieces unforged."
+        "Buttons: Lightning Spear on packs and Spear Throw on single targets; Spear Throw and War Banner on bosses. Spear Throw costs 0 mana.",
+        "A Spear Throw averages 6,346, a Lightning Spear bolt 4,446, and a normal level 53 monster has 3,102 life: any hit kills.",
+        "Pack of 12 normal monsters, from the key press: about 2.1 seconds with Lightning Spear, 4.2 with Spear Throw alone; a blue pack about 3.7 with Lightning Spear (estimates). A pack costs about 129 of your 269 mana and returns about 239.",
+        "The Strength choices on the travel points pay for the tower shield in Act 5.",
+        "Boss damage prints 9,988 per second against Path of Building's level 82 pinnacle boss, with 100% hit chance; about 15,069 with War Banner down (our draft).",
+        "Defence: 2,140 life, 191 Runic Ward, 1,942 Evasion, 25% block, 14% chaos resistance, 7,578 effective hit pool. Largest physical hit survived: 2,342.",
+        "War Banner is switched off in the listed setup so that the printed figure leaves it out. It uses 30 Spirit, which is all you have left."
       ]
     },
     {
@@ -664,22 +708,33 @@
           "granted": "Spear Throw",
           "level": 14,
           "supports": [
-            "Pin",
-            "Brutality II",
+            "Pure Brutality",
+            "Heft",
             "Chain III"
           ],
           "main": true,
           "label": "Main button",
-          "note": "Held. Chain III replaces Chain II from level 55: chained hits lose less damage."
+          "note": "Held. Pure Brutality is 30% more physical damage, Heft 30% more maximum physical damage. Chain III hits two more enemies."
         },
         {
-          "gem": "Combat Frenzy",
+          "gem": "Lightning Spear",
           "level": 14,
           "supports": [
-            "Charge Profusion II"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Heavy Projectiles II"
           ],
-          "label": "Automatic",
-          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion II gives a 30% chance for a second one."
+          "label": "Pack button",
+          "note": "Held on packs. Fourth support: Heavy Projectiles II."
+        },
+        {
+          "gem": "War Banner",
+          "level": 14,
+          "supports": [],
+          "enabled": false,
+          "label": "Boss button",
+          "note": "Pressed on bosses when its Glory is full. 25% more Attack damage, 25% increased Attack Speed and 50% increased Accuracy Rating for 10 seconds. The listed spear reaches the targets without it; an ordinary spear at level 90 does not."
         },
         {
           "gem": "Wind Dancer",
@@ -693,44 +748,44 @@
           "level": 4,
           "supports": [],
           "label": "Automatic",
-          "note": "Automatic. More damage the longer a rare or boss stays near you. Level 4 is enough and needs little Strength."
+          "note": "Automatic. More damage the longer a rare or boss stays near you. Not in the printed figures. Level 4 is enough and needs little Strength."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Point\nBladed Spear\nItem Level: 60\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n17% of Blood Loss on enemies Leeched as Life on Killing Blow\n142% increased Physical Damage\n+290 to Accuracy Rating\n+3 to Level of all Projectile Skills",
-          "advice": "Bladed Spear (level 54). +3 to Level of all Projectile Skills rolls from item level 55."
+          "item": "Rarity: RARE\nGale Point\nBladed Spear\nItem Level: 60\nQuality: 20\nSockets: S S\nRune: Vision Rune\nRune: Vision Rune\nImplicits: 2\nGrants Skill: Spear Throw\n17% of Blood Loss on enemies Leeched as Life on Killing Blow\n142% increased Physical Damage\n+290 to Accuracy Rating\n+3 to Level of all Projectile Skills",
+          "advice": "Bladed Spear (level 54). Same three lines. Change to a Helix Spear at level 61."
         },
         {
           "slot": "Weapon 2",
-          "item": "Rarity: RARE\nDusk Ward\nDefiant Tower Shield\nItem Level: 60\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+145 to maximum Life\n+33% to Fire Resistance\n6% additional Physical Damage Reduction",
+          "item": "Rarity: RARE\nDusk Ward\nDefiant Tower Shield\nItem Level: 60\nQuality: 10\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+145 to maximum Life\n+33% to Fire Resistance\n6% additional Physical Damage Reduction",
           "advice": "Life, additional Physical Damage Reduction and fire resistance. A tower shield: 26% block. Leave Raise Shield unused."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Hide\nRuneforged Layered Vest\nItem Level: 60\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+145 to maximum Life\n+33% to Cold Resistance\n+17% to Chaos Resistance",
+          "item": "Rarity: RARE\nDusk Hide\nRuneforged Layered Vest\nItem Level: 60\nQuality: 10\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+145 to maximum Life\n+33% to Cold Resistance\n+17% to Chaos Resistance",
           "advice": "Life and cold and chaos resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Layered Vest unforged."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDusk Crown\nRuneforged Velvet Cap\nItem Level: 60\nSockets: S\nRune: Body Rune\n+145 to maximum Life\n85% increased Evasion Rating\n+33% to Lightning Resistance",
+          "item": "Rarity: RARE\nDusk Crown\nRuneforged Velvet Cap\nItem Level: 60\nQuality: 10\nSockets: S\nRune: Body Rune\n+145 to maximum Life\n85% increased Evasion Rating\n+33% to Lightning Resistance",
           "advice": "Life, increased Evasion and lightning resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Velvet Cap unforged."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nDusk Grip\nRuneforged Hardened Bracers\nItem Level: 60\nSockets: S\nRune: Body Rune\n+145 to maximum Life\nAdds 9 to 17 Physical Damage to Attacks\n+33% to Fire Resistance",
+          "item": "Rarity: RARE\nDusk Grip\nRuneforged Hardened Bracers\nItem Level: 60\nQuality: 10\nSockets: S\nRune: Body Rune\n+145 to maximum Life\nAdds 9 to 17 Physical Damage to Attacks\n+33% to Fire Resistance",
           "advice": "Life, added Physical Damage and fire resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Hardened Bracers unforged."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nDusk Stride\nRuneforged Leatherplate Boots\nItem Level: 60\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+145 to maximum Life\n+33% to Cold Resistance",
+          "item": "Rarity: RARE\nDusk Stride\nRuneforged Leatherplate Boots\nItem Level: 60\nQuality: 10\nSockets: S\nRune: Body Rune\n25% increased Movement Speed\n+145 to maximum Life\n+33% to Cold Resistance",
           "advice": "Movement speed, life and cold resistance. Runeforged at the Verisium Anvil in Kingsmarch (Act 4), free or nearly free on a base below level 55. Until then wear Leatherplate Boots unforged."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 60\nImplicits: 1\n+25% to Lightning Resistance\n+128 to maximum Life\nAdds 9 to 17 Physical Damage to Attacks\n+17% to Chaos Resistance",
-          "advice": "Life, added Physical Damage and chaos resistance."
+          "item": "Rarity: RARE\nDusk Loop\nTopaz Ring\nItem Level: 60\nImplicits: 1\n+25% to Lightning Resistance\n+128 to maximum Life\nAdds 9 to 17 Physical Damage to Attacks\nGain 24 Mana per enemy killed",
+          "advice": "Life, added Physical Damage and Mana per enemy killed. The mana pays for Lightning Spear."
         },
         {
           "slot": "Ring 2",
@@ -755,7 +810,7 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nUltimate Mana Flask",
-          "advice": "Hardly used: nothing on the main key costs mana."
+          "advice": "For Lightning Spear when a pack does not refill your mana."
         },
         {
           "slot": "Charm 1",
@@ -769,23 +824,25 @@
         },
         {
           "slot": "Jewel 46882",
-          "item": "Rarity: MAGIC\nEmerald\nItem Level: 45\n10% increased Damage with Spears\n15% increased Pin Buildup",
-          "advice": "The socket is on the path to Roll and Strike. Spear damage first."
+          "item": "Rarity: MAGIC\nEmerald\nItem Level: 45\n10% increased Damage with Spears\n3% increased Attack Speed",
+          "advice": "The socket is on the path to Roll and Strike. Spear damage first, then attack speed."
         }
       ],
-      "goal": "Attack speed, a new spear, and the first chaos resistance.",
-      "passive_notes": "Chakra of Thought needs you above low mana, which is always true: nothing spends it.",
+      "goal": "Swap in the level 55 supports and a tower shield.",
+      "passive_notes": "Chakra of Thought, Stylebender and Tenfold Attacks: attack speed and physical damage.",
       "gear_priorities": [
-        "Bladed Spear with accuracy.",
-        "Life on every piece.",
-        "Chaos resistance on two pieces."
+        "Bladed Spear (level 54), then Helix Spear at 61.",
+        "Tower shield with life.",
+        "Resistances at 75%."
       ],
       "notes": [
-        "Buttons: 1.",
-        "Printed: 10,768 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 10,898.",
-        "Hit chance: 100% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 298 mana stays full with or without a target.",
-        "Defence: 2,671 life, 212 Runic Ward, 2,052 Evasion, 26% block, 34% chaos resistance, 11,163 effective hit pool. Largest physical hit survived: 3,339.",
-        "10 Spirit is left over; nothing useful costs that little."
+        "Buttons: Lightning Spear on packs and Spear Throw on single targets; Spear Throw and War Banner on bosses. Spear Throw costs 0 mana.",
+        "A Spear Throw averages 9,806, a Lightning Spear bolt 7,177, and a normal level 60 monster has 4,834 life: one hit.",
+        "Pack of 12 normal monsters, from the key press: about 1.9 seconds with Lightning Spear, 3.3 with Spear Throw alone; a blue pack about 3.5 with Lightning Spear (estimates). A pack costs about 140 of your 298 mana and returns about 314.",
+        "Pure Brutality, Heft and Chain III drop from level 55.",
+        "Boss damage prints 16,627 per second against Path of Building's level 82 pinnacle boss, with 100% hit chance; about 24,635 with War Banner down (our draft).",
+        "Defence: 2,671 life, 233 Runic Ward, 2,255 Evasion, 26% block, 17% chaos resistance, 11,064 effective hit pool. Largest physical hit survived: 3,363.",
+        "War Banner is switched off in the listed setup so that the printed figure leaves it out. It uses 30 Spirit, and 10 stays free: nothing useful costs that little."
       ]
     },
     {
@@ -794,17 +851,17 @@
       "level": 65,
       "passives": [
         "Autumn Forest",
-        44776,
-        1841,
-        9405,
-        "Beastial Skin",
         {
           "node": 14267,
           "attr": "Strength"
         },
         3640,
         17724,
-        17101
+        17101,
+        44776,
+        1841,
+        9405,
+        "Beastial Skin"
       ],
       "ascendancy": [
         "Predatory Instinct"
@@ -815,23 +872,34 @@
           "granted": "Spear Throw",
           "level": 15,
           "supports": [
-            "Pin",
-            "Brutality II",
-            "Chain III",
-            "Rapid Attacks II"
+            "Pure Brutality",
+            "Deliberation",
+            "Heft",
+            "Chain III"
           ],
           "main": true,
           "label": "Main button",
-          "note": "Held. The fourth socket opens at level 64: Rapid Attacks II."
+          "note": "Held. The fourth socket opens at level 64: Deliberation returns."
         },
         {
-          "gem": "Combat Frenzy",
+          "gem": "Lightning Spear",
           "level": 15,
           "supports": [
-            "Charge Profusion II"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Heavy Projectiles II"
           ],
-          "label": "Automatic",
-          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion II gives a 30% chance for a second one."
+          "label": "Pack button (optional)",
+          "note": "Optional. Two throws into a pack, then hold Spear Throw. Same supports as in Act 5."
+        },
+        {
+          "gem": "War Banner",
+          "level": 15,
+          "supports": [],
+          "enabled": false,
+          "label": "Boss button",
+          "note": "Pressed on bosses when its Glory is full. 25% more Attack damage, 25% increased Attack Speed and 50% increased Accuracy Rating for 10 seconds. The listed spear reaches the targets without it; an ordinary spear at level 90 does not."
         },
         {
           "gem": "Wind Dancer",
@@ -845,38 +913,38 @@
           "level": 4,
           "supports": [],
           "label": "Automatic",
-          "note": "Automatic. More damage the longer a rare or boss stays near you. Level 4 is enough and needs little Strength."
+          "note": "Automatic. More damage the longer a rare or boss stays near you. Not in the printed figures. Level 4 is enough and needs little Strength."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Point\nMassive Spear\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n25% increased Melee Strike Range with this weapon\n145% increased Physical Damage\n+300 to Accuracy Rating\n+3 to Level of all Projectile Skills",
-          "advice": "Massive Spear (level 62). Highest physical base here, slower attacks."
+          "item": "Rarity: RARE\nGale Point\nHelix Spear\nItem Level: 65\nQuality: 20\nSockets: S S\nRune: Vision Rune\nRune: Vision Rune\nImplicits: 2\nGrants Skill: Spear Throw\nPhysical Damage with Hits is Lucky\n145% increased Physical Damage\n+300 to Accuracy Rating\n24% increased Attack Speed",
+          "advice": "Helix Spear (level 61): its physical damage is lucky. Increased Physical Damage, accuracy and attack speed from a Greater Essence of Haste."
         },
         {
           "slot": "Weapon 2",
-          "item": "Rarity: RARE\nDusk Ward\nRoyal Tower Shield\nItem Level: 65\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+165 to maximum Life\n+33% to Fire Resistance\n6% additional Physical Damage Reduction",
+          "item": "Rarity: RARE\nDusk Ward\nRoyal Tower Shield\nItem Level: 65\nQuality: 10\nSockets: S\nRune: Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+165 to maximum Life\n+33% to Fire Resistance\n6% additional Physical Damage Reduction",
           "advice": "Life, additional Physical Damage Reduction and fire resistance. A tower shield: 26% block. Leave Raise Shield unused."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Hide\nLizardscale Coat\nItem Level: 65\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+168 to maximum Life\n+33% to Cold Resistance\n+18% to Chaos Resistance",
+          "item": "Rarity: RARE\nDusk Hide\nLizardscale Coat\nItem Level: 65\nQuality: 10\nSockets: S S\nRune: Body Rune\nRune: Body Rune\n+168 to maximum Life\n+33% to Cold Resistance\n+18% to Chaos Resistance",
           "advice": "Life and cold and chaos resistance."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDusk Crown\nRuneforged Plumed Cap\nItem Level: 65\nSockets: S\nRune: Body Rune\n+150 to maximum Life\n+33% to Fire Resistance\n+33% to Lightning Resistance",
+          "item": "Rarity: RARE\nDusk Crown\nRuneforged Plumed Cap\nItem Level: 65\nQuality: 10\nSockets: S\nRune: Body Rune\n+150 to maximum Life\n+33% to Fire Resistance\n+33% to Lightning Resistance",
           "advice": "Life and fire and lightning resistance. Runeforged for 280 Verisium, from Expedition Remnants. Until you have it, wear Plumed Cap unforged."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nDusk Grip\nRuneforged Engraved Bracers\nItem Level: 65\nSockets: S\nRune: Body Rune\n+148 to maximum Life\nAdds 9 to 17 Physical Damage to Attacks\n+33% to Fire Resistance",
+          "item": "Rarity: RARE\nDusk Grip\nRuneforged Engraved Bracers\nItem Level: 65\nQuality: 10\nSockets: S\nRune: Body Rune\n+148 to maximum Life\nAdds 9 to 17 Physical Damage to Attacks\n+33% to Fire Resistance",
           "advice": "Life, added Physical Damage and fire resistance. Runeforged for 165 Verisium, from Expedition Remnants. Until you have it, wear Engraved Bracers unforged."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nDusk Stride\nRuneforged Embroidered Boots\nItem Level: 65\nSockets: S\nRune: Body Rune\n30% increased Movement Speed\n+148 to maximum Life\n+33% to Cold Resistance",
+          "item": "Rarity: RARE\nDusk Stride\nRuneforged Embroidered Boots\nItem Level: 65\nQuality: 10\nSockets: S\nRune: Body Rune\n30% increased Movement Speed\n+148 to maximum Life\n+33% to Cold Resistance",
           "advice": "Movement speed, life and cold resistance. Runeforged for 180 Verisium, from Expedition Remnants. Until you have it, wear Embroidered Boots unforged."
         },
         {
@@ -907,7 +975,7 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nUltimate Mana Flask",
-          "advice": "Hardly used: nothing on the main key costs mana."
+          "advice": "For Lightning Spear when a pack does not refill your mana."
         },
         {
           "slot": "Charm 1",
@@ -926,25 +994,28 @@
         },
         {
           "slot": "Jewel 46882",
-          "item": "Rarity: MAGIC\nEmerald\nItem Level: 45\n10% increased Damage with Spears\n15% increased Pin Buildup",
-          "advice": "The socket is on the path to Roll and Strike. Spear damage first."
+          "item": "Rarity: MAGIC\nEmerald\nItem Level: 45\n10% increased Damage with Spears\n3% increased Attack Speed",
+          "advice": "The socket is on the path to Roll and Strike. Spear damage first, then attack speed."
         }
       ],
-      "goal": "Take Predatory Instinct and Beastial Skin, and enter maps with a real hit pool.",
-      "passive_notes": "Beastial Skin gives 100% increased Evasion Rating from the body armour.",
+      "goal": "Equip a Helix Spear and enter maps.",
+      "passive_notes": "Autumn Forest for damage. Beastial Skin gives 100% increased Evasion Rating from the body armour.",
       "gear_priorities": [
-        "Massive Spear (level 62).",
+        "Helix Spear (level 61) with attack speed.",
         "Life and high Evasion on the body armour.",
         "Resistances at 75%."
       ],
       "notes": [
-        "Buttons: 1.",
-        "Third ascendancy: Predatory Instinct. Rares and bosses now show weak points.",
-        "Printed: 15,233 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 15,103.",
-        "Hit chance: 100% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 319 mana stays full with or without a target.",
-        "Defence: 2,822 life, 251 Runic Ward, 2,633 Evasion, 26% block, 35% chaos resistance, 12,604 effective hit pool. Largest physical hit survived: 3,558.",
-        "10 Spirit is left over; nothing useful costs that little.",
-        "Without Runeforged armour the largest physical hit is 3,291 and the hit pool 11,805."
+        "Buttons: Spear Throw, with Lightning Spear first on packs if you like; Spear Throw and War Banner on bosses. Spear Throw costs 0 mana.",
+        "A Spear Throw averages 13,903, a Lightning Spear bolt 7,438, and a normal level 65 monster has 6,555 life: one Spear Throw, and most bolts kill too.",
+        "Pack of 12 normal monsters, from the key press: about 2.5 seconds with Spear Throw alone. Lightning Spear is optional here: two throws first, then Spear Throw, take about 2.2 seconds and 86 of your 319 mana, mostly covered by regeneration of about 15 a second. A blue pack takes 4.0 or 3.6 seconds (estimates).",
+        "The ring that carried mana has chaos resistance again. It is worth more here than the 0.3 seconds.",
+        "With no enemy within 3 metres the boss figure is 31,566 (our draft). If you throw 70% of the time it is about 20,700.",
+        "Third ascendancy: Predatory Instinct. Rares and bosses show weak points. This is a bonus that no figure counts.",
+        "With a Massive Spear instead of the Helix Spear the boss figure is 26,248 (our draft).",
+        "Boss damage prints 29,507 per second against Path of Building's level 82 pinnacle boss, with 100% hit chance; about 43,393 with War Banner down (our draft).",
+        "Defence: 2,822 life, 276 Runic Ward, 2,894 Evasion, 26% block, 35% chaos resistance, 12,868 effective hit pool. Largest physical hit survived: 3,587.",
+        "War Banner is switched off in the listed setup so that the printed figure leaves it out. It uses 30 Spirit, and 10 stays free: nothing useful costs that little."
       ]
     },
     {
@@ -967,11 +1038,13 @@
           "node": 20952,
           "attr": "Strength"
         },
+        35359,
         {
           "node": 17702,
           "attr": "Strength"
         },
-        "Catalysis"
+        51048,
+        58814
       ],
       "ascendancy": [
         "In for the Kill"
@@ -982,23 +1055,34 @@
           "granted": "Spear Throw",
           "level": 18,
           "supports": [
-            "Pin",
-            "Brutality II",
-            "Chain III",
-            "Rapid Attacks II"
+            "Pure Brutality",
+            "Deliberation",
+            "Heft",
+            "Chain III"
           ],
           "main": true,
           "label": "Main button",
-          "note": "Held. No change to the supports."
+          "note": "Held. Same supports as at level 65."
         },
         {
-          "gem": "Combat Frenzy",
+          "gem": "Lightning Spear",
           "level": 18,
           "supports": [
-            "Charge Profusion II"
+            "Lightning Attunement",
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Heavy Projectiles II"
           ],
-          "label": "Automatic",
-          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion II gives a 30% chance for a second one."
+          "label": "Pack button (optional)",
+          "note": "Optional but useful. Three throws into a pack, then hold Spear Throw. Not used in Tier 15."
+        },
+        {
+          "gem": "War Banner",
+          "level": 18,
+          "supports": [],
+          "enabled": false,
+          "label": "Boss button",
+          "note": "Pressed on bosses when its Glory is full. 25% more Attack damage, 25% increased Attack Speed and 50% increased Accuracy Rating for 10 seconds. The listed spear reaches the targets without it; an ordinary spear at level 90 does not."
         },
         {
           "gem": "Wind Dancer",
@@ -1008,52 +1092,42 @@
           "note": "Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
         },
         {
-          "gem": "Sniper's Mark",
-          "level": 18,
-          "supports": [
-            "Prolonged Duration II"
-          ],
-          "enabled": false,
-          "label": "Optional boss press",
-          "note": "Optional. Press it on a boss when it is ready, every 6 seconds. It is the only thing that costs mana: 94 per press at level 20, which regeneration covers."
-        },
-        {
           "gem": "Attrition",
           "level": 4,
           "supports": [],
           "label": "Automatic",
-          "note": "Automatic. More damage the longer a rare or boss stays near you. Level 4 is enough and needs little Strength."
+          "note": "Automatic. More damage the longer a rare or boss stays near you. Not in the printed figures. Level 4 is enough and needs little Strength."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Point\nFlying Spear\nItem Level: 78\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n145% increased Physical Damage\nAdds 24 to 42 Physical Damage\n+400 to Accuracy Rating\n+3 to Level of all Projectile Skills",
-          "advice": "Flying Spear (level 78). Before that, keep the Massive Spear. Next line: attack speed."
+          "item": "Rarity: RARE\nGale Point\nHelix Spear\nItem Level: 78\nQuality: 20\nSockets: S S\nRune: Greater Vision Rune\nRune: Greater Vision Rune\nImplicits: 2\nGrants Skill: Spear Throw\nPhysical Damage with Hits is Lucky\n145% increased Physical Damage\nAdds 24 to 42 Physical Damage\n+400 to Accuracy Rating\n24% increased Attack Speed",
+          "advice": "Helix Spear with a fourth line, added Physical Damage. Attack speed beats Level of all Projectile Skills here: packs die sooner. Greater Vision Runes."
         },
         {
           "slot": "Weapon 2",
-          "item": "Rarity: RARE\nDusk Ward\nFortress Tower Shield\nItem Level: 78\nSockets: S\nRune: Greater Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+170 to maximum Life\n95% increased Armour\n+34% to Fire Resistance\n7% additional Physical Damage Reduction",
+          "item": "Rarity: RARE\nDusk Ward\nFortress Tower Shield\nItem Level: 78\nQuality: 20\nSockets: S\nRune: Greater Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+170 to maximum Life\n95% increased Armour\n+34% to Fire Resistance\n7% additional Physical Damage Reduction",
           "advice": "Life, increased Armour, additional Physical Damage Reduction and fire resistance. A tower shield: 26% block. Leave Raise Shield unused."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Hide\nSlipstrike Vest\nItem Level: 78\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Body Rune\n+185 to maximum Life\n95% increased Evasion Rating\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+          "item": "Rarity: RARE\nDusk Hide\nSlipstrike Vest\nItem Level: 78\nQuality: 20\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Body Rune\n+185 to maximum Life\n95% increased Evasion Rating\n+34% to Cold Resistance\n+21% to Chaos Resistance",
           "advice": "Life, increased Evasion and cold and chaos resistance."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDusk Crown\nRuneforged Desert Cap\nItem Level: 78\nSockets: S\nRune: Greater Body Rune\n+150 to maximum Life\n85% increased Evasion Rating\n+34% to Fire Resistance\n+34% to Lightning Resistance",
+          "item": "Rarity: RARE\nDusk Crown\nRuneforged Desert Cap\nItem Level: 78\nQuality: 20\nSockets: S\nRune: Greater Body Rune\n+150 to maximum Life\n85% increased Evasion Rating\n+34% to Fire Resistance\n+34% to Lightning Resistance",
           "advice": "Life, increased Evasion and fire and lightning resistance. Runeforged for 375 Verisium, from Expedition Remnants. Until you have it, wear Desert Cap unforged."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nDusk Grip\nRuneforged Grand Bracers\nItem Level: 78\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n15% increased Attack Speed\n+34% to Fire Resistance",
+          "item": "Rarity: RARE\nDusk Grip\nRuneforged Grand Bracers\nItem Level: 78\nQuality: 20\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n15% increased Attack Speed\n+34% to Fire Resistance",
           "advice": "Life, added Physical Damage, attack speed and fire resistance. Runeforged for 275 Verisium, from Expedition Remnants. Until you have it, wear Grand Bracers unforged."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nDusk Stride\nRuneforged Cavalry Boots\nItem Level: 78\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+145 to maximum Life\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+          "item": "Rarity: RARE\nDusk Stride\nRuneforged Cavalry Boots\nItem Level: 78\nQuality: 20\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+145 to maximum Life\n+34% to Cold Resistance\n+21% to Chaos Resistance",
           "advice": "Movement speed, life and cold and chaos resistance. Runeforged for 335 Verisium, from Expedition Remnants. Until you have it, wear Cavalry Boots unforged."
         },
         {
@@ -1063,8 +1137,8 @@
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nDusk Band\nRuby Ring\nItem Level: 78\nImplicits: 1\n+25% to Fire Resistance\n+125 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\nLeech 7.4% of Physical Attack Damage as Life\n+34% to Lightning Resistance",
-          "advice": "Life, added Physical Damage, life leech and lightning resistance. The leech is your steady recovery."
+          "item": "Rarity: RARE\nDusk Band\nPrismatic Ring\nItem Level: 78\nImplicits: 1\n+9% to all Elemental Resistances\n+125 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\nLeech 7.4% of Physical Attack Damage as Life\nGain 24 Mana per enemy killed",
+          "advice": "Life, added Physical Damage and Mana per enemy killed. The mana pays for Lightning Spear. The life leech is your steady recovery."
         },
         {
           "slot": "Amulet",
@@ -1084,7 +1158,7 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nUltimate Mana Flask",
-          "advice": "Hardly used: nothing on the main key costs mana."
+          "advice": "For Lightning Spear when a pack does not refill your mana."
         },
         {
           "slot": "Charm 1",
@@ -1103,24 +1177,27 @@
         },
         {
           "slot": "Jewel 46882",
-          "item": "Rarity: RARE\nDusk Eye\nEmerald\nItem Level: 78\n11% increased Damage with Spears\n10% increased Attack Damage\n3% increased Attack Speed\n15% increased Pin Buildup",
-          "advice": "The socket is on the path to Roll and Strike. Spear damage first."
+          "item": "Rarity: RARE\nDusk Eye\nEmerald\nItem Level: 78\n11% increased Damage with Spears\n10% increased Attack Damage\n3% increased Attack Speed\n15% increased Critical Damage Bonus",
+          "advice": "The socket is on the path to Roll and Strike. Spear damage first, then attack speed."
         }
       ],
-      "goal": "Finish the ascendancy and raise Evasion.",
-      "passive_notes": "Enhanced Reflexes adds Evasion and Deflection. Catalysis takes 5% of physical hits as another element, which your resistances reduce.",
+      "goal": "Raise life, Evasion and chaos resistance, then walk toward the last damage cluster.",
+      "passive_notes": "Chakra of Impact and Chakra of Rhythm for attack damage and speed, and Enhanced Reflexes for defence. The last points travel to Swift Flight.",
       "gear_priorities": [
-        "Flying Spear with four good lines.",
-        "Slipstrike Vest with increased Evasion.",
-        "Chaos resistance."
+        "Chaos resistance at 75%.",
+        "Attack speed and added Physical Damage on the spear.",
+        "Increased Evasion on armour."
       ],
       "notes": [
-        "Buttons: 1.",
-        "Fourth ascendancy: In for the Kill. 40% increased Skill Speed and 20% increased Movement Speed while a weak point is open.",
-        "Printed: 37,935 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 35,939.",
-        "Hit chance: 100% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 374 mana stays full with or without a target.",
-        "Defence: 3,303 life, 278 Runic Ward, 5,512 Evasion, 26% block, 75% chaos resistance, 20,813 effective hit pool. Largest physical hit survived: 4,374.",
-        "10 Spirit is left over; nothing useful costs that little."
+        "Buttons: Spear Throw, with Lightning Spear first on packs if you like; Spear Throw and War Banner on bosses. Spear Throw costs 0 mana.",
+        "A Spear Throw averages 25,449 and a normal level 78 monster has 23,118 life: about 6 in 10 die to one throw. A Lightning Spear bolt averages 13,522, so bolts need two hits.",
+        "Pack of 12 normal monsters, from the key press: about 3.5 seconds with Spear Throw alone. Lightning Spear is optional but useful: throw it three times, then hold Spear Throw. That takes about 2.9 seconds and 165 of your 374 mana. A blue pack takes 5.9 or 5.3 seconds (estimates).",
+        "Do not hold Lightning Spear throughout: a blue pack would cost about 560 mana and empty the pool.",
+        "Monster life rises faster than your damage here, so this is the slowest part of maps.",
+        "Fourth ascendancy: In for the Kill.",
+        "Boss damage prints 63,883 per second against Path of Building's level 82 pinnacle boss, with 100% hit chance; about 91,725 with War Banner down (our draft).",
+        "Defence: 3,303 life, 334 Runic Ward, 6,606 Evasion, 26% block, 75% chaos resistance, 22,796 effective hit pool. Largest physical hit survived: 4,291.",
+        "War Banner is switched off in the listed setup so that the printed figure leaves it out. It uses 30 Spirit, and 10 stays free: nothing useful costs that little."
       ]
     },
     {
@@ -1128,18 +1205,18 @@
       "label": "Maps, tier 15",
       "level": 90,
       "passives": [
-        51048,
-        58814,
-        244,
-        63731,
-        37767,
-        "Giantslayer",
-        15625,
-        23253,
-        "The Wild Cat",
-        32891,
-        331,
-        "Enduring Deflection"
+        43843,
+        17417,
+        3652,
+        "Swift Flight",
+        12465,
+        30040,
+        "Passthrough Rounds",
+        55802,
+        23702,
+        57196,
+        3660,
+        "Quick Sand"
       ],
       "ascendancy": [],
       "quest": [],
@@ -1148,79 +1225,68 @@
           "granted": "Spear Throw",
           "level": 20,
           "supports": [
-            "Pin",
-            "Brutality II",
-            "Chain III",
-            "Rapid Attacks II",
-            "Heft"
+            "Pure Brutality",
+            "Deliberation",
+            "Heft",
+            "Heavy Projectiles II",
+            "Chain III"
           ],
           "main": true,
           "label": "Main button",
-          "note": "Held. The fifth socket opens at level 90: Heft, 30% more maximum physical damage."
+          "note": "Held. The fifth socket opens at level 90: Heavy Projectiles II, 15% more damage."
         },
         {
-          "gem": "Combat Frenzy",
+          "gem": "War Banner",
           "level": 20,
-          "supports": [
-            "Charge Profusion II"
-          ],
-          "label": "Automatic",
-          "note": "Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion II gives a 30% chance for a second one."
+          "supports": [],
+          "enabled": false,
+          "label": "Boss button",
+          "note": "Pressed on bosses when its Glory is full. 25% more Attack damage, 25% increased Attack Speed and 50% increased Accuracy Rating for 10 seconds. The listed spear reaches the targets without it; an ordinary spear at level 90 does not."
         },
         {
           "gem": "Wind Dancer",
-          "level": 20,
+          "level": 19,
           "supports": [],
           "label": "Automatic",
           "note": "Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
-        },
-        {
-          "gem": "Sniper's Mark",
-          "level": 20,
-          "supports": [
-            "Prolonged Duration II"
-          ],
-          "enabled": false,
-          "label": "Optional boss press",
-          "note": "Optional. Press it on a boss when it is ready, every 6 seconds. It is the only thing that costs mana: 94 per press at level 20, which regeneration covers."
         },
         {
           "gem": "Attrition",
           "level": 4,
           "supports": [],
           "label": "Automatic",
-          "note": "Automatic. More damage the longer a rare or boss stays near you. Level 4 is enough and needs little Strength."
+          "note": "Automatic. More damage the longer a rare or boss stays near you. Not in the printed figures. Level 4 is enough and needs little Strength."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Point\nFlying Spear\nItem Level: 82\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 2\nGrants Skill: Spear Throw\n30% increased Projectile Speed with this Weapon\n158% increased Physical Damage\nAdds 32 to 54 Physical Damage\n+480 to Accuracy Rating\n+3 to Level of all Projectile Skills\n24% increased Attack Speed",
-          "advice": "Flying Spear with five good lines. This is the piece to spend on."
+          "item": "Rarity: RARE\nGale Point\nHelix Spear\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Greater Vision Rune\nRune: Greater Vision Rune\nImplicits: 2\nGrants Skill: Spear Throw\nPhysical Damage with Hits is Lucky\n158% increased Physical Damage\nAdds 32 to 54 Physical Damage\n+480 to Accuracy Rating\n+3 to Level of all Projectile Skills\n24% increased Attack Speed",
+          "advice": "Helix Spear with five good lines. This is the piece to spend on, and it takes luck."
         },
         {
           "slot": "Weapon 2",
-          "item": "Rarity: RARE\nDusk Ward\nVaal Tower Shield\nItem Level: 82\nSockets: S\nRune: Greater Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+185 to maximum Life\n97% increased Armour\n+34% to Fire Resistance\n7% additional Physical Damage Reduction",
+          "item": "Rarity: RARE\nDusk Ward\nVaal Tower Shield\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Greater Body Rune\nImplicits: 1\nGrants Skill: Raise Shield\n+185 to maximum Life\n97% increased Armour\n+34% to Fire Resistance\n7% additional Physical Damage Reduction",
           "advice": "Life, increased Armour, additional Physical Damage Reduction and fire resistance. A tower shield: 26% block. Leave Raise Shield unused."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Hide\nSlipstrike Vest\nItem Level: 82\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Body Rune\n+205 to maximum Life\n97% increased Evasion Rating\n+34% to Cold Resistance\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
+          "item": "Rarity: RARE\nDusk Hide\nSlipstrike Vest\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Greater Body Rune\nRune: Greater Body Rune\n+205 to maximum Life\n97% increased Evasion Rating\n+34% to Cold Resistance\n+34% to Lightning Resistance\n+21% to Chaos Resistance",
           "advice": "Life, increased Evasion and cold, lightning and chaos resistance."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDusk Crown\nRuneforged Freebooter Cap\nItem Level: 82\nSockets: S\nRune: Greater Body Rune\n+165 to maximum Life\n95% increased Evasion Rating\n+34% to Fire Resistance\n+34% to Lightning Resistance",
+          "item": "Rarity: RARE\nDusk Crown\nRuneforged Freebooter Cap\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Greater Body Rune\n+165 to maximum Life\n95% increased Evasion Rating\n+34% to Fire Resistance\n+34% to Lightning Resistance",
           "advice": "Life, increased Evasion and fire and lightning resistance. Runeforged for 470 Verisium, from Expedition Remnants. Until you have it, wear Freebooter Cap unforged."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nDusk Grip\nRuneforged Polished Bracers\nItem Level: 82\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n15% increased Attack Speed\n+34% to Fire Resistance",
+          "item": "Rarity: RARE\nDusk Grip\nRuneforged Polished Bracers\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Greater Body Rune\n+145 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n15% increased Attack Speed\n+34% to Fire Resistance",
           "advice": "Life, added Physical Damage, attack speed and fire resistance. Runeforged for 335 Verisium, from Expedition Remnants. Until you have it, wear Polished Bracers unforged."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nDusk Stride\nRuneforged Drakeskin Boots\nItem Level: 82\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+145 to maximum Life\n+34% to Cold Resistance\n+21% to Chaos Resistance",
+          "item": "Rarity: RARE\nDusk Stride\nRuneforged Drakeskin Boots\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Greater Body Rune\n30% increased Movement Speed\n+145 to maximum Life\n+34% to Cold Resistance\n+21% to Chaos Resistance",
           "advice": "Movement speed, life and cold and chaos resistance. Runeforged for 415 Verisium, from Expedition Remnants. Until you have it, wear Drakeskin Boots unforged."
         },
         {
@@ -1270,149 +1336,171 @@
         },
         {
           "slot": "Jewel 46882",
-          "item": "Rarity: RARE\nDusk Eye\nEmerald\nItem Level: 78\n11% increased Damage with Spears\n10% increased Attack Damage\n3% increased Attack Speed\n15% increased Pin Buildup",
-          "advice": "The socket is on the path to Roll and Strike. Spear damage first."
+          "item": "Rarity: RARE\nDusk Eye\nEmerald\nItem Level: 78\n11% increased Damage with Spears\n10% increased Attack Damage\n3% increased Attack Speed\n15% increased Critical Damage Bonus",
+          "advice": "The socket is on the path to Roll and Strike. Spear damage first, then attack speed."
         }
       ],
-      "goal": "Fill the fifth socket and finish the tree.",
-      "passive_notes": "Giantslayer for rares and bosses, The Wild Cat and Enduring Deflection for defence.",
+      "goal": "Kill normal Tier 15 monsters with one throw, and drop Lightning Spear.",
+      "passive_notes": "All damage: Swift Flight, Passthrough Rounds and Quick Sand add physical damage.",
       "gear_priorities": [
-        "Fifth line on the spear.",
-        "Better rolls on the body armour.",
-        "Chaos resistance at 75%."
+        "Fifth line on the spear: +3 to Level of all Projectile Skills.",
+        "Accuracy of +450 or more on the spear.",
+        "Better rolls on the body armour."
       ],
       "notes": [
-        "Buttons: 1.",
-        "Printed: 80,255 damage per second against a pinnacle boss. Against a normal monster Path of Building gives 66,476.",
-        "Hit chance: 100% against a pinnacle boss, 100% against a normal monster. Spear Throw costs 0 mana, so your 424 mana stays full with or without a target.",
-        "Defence: 3,535 life, 529 Runic Ward, 6,025 Evasion, 26% block, 75% chaos resistance, 25,777 effective hit pool. Largest physical hit survived: 4,939.",
-        "10 Spirit is left over; nothing useful costs that little."
+        "Buttons: Spear Throw in maps, plus War Banner on bosses. Spear Throw costs 0 mana.",
+        "A throw averages 51,634 at 2.41 per second. A normal Tier 15 monster has 24,852 life and a blue one about 49,704.",
+        "Pack of 12 normal monsters, from the key press: about 2.2 seconds, a blue pack about 3.6 (estimates).",
+        "Ordinary spear (145%, 24 to 42, +300 accuracy, 18% attack speed): 37,015 a throw, a pack in about 3.4 seconds, 88,872 on a boss. With +400 accuracy and +3 levels but no attack speed: 45,204, 3.1 seconds and 92,413. Both miss 100,000 and need War Banner, which brings them to 127,153 and 132,118 while it stands (our drafts). Over 60 seconds, standing still, that averages about 121,600 and 128,700; throwing 70% of the time, about 83,000 and 89,000 (estimates).",
+        "Lightning Spear is not used here. Give the mana ring back to resistance.",
+        "Boss damage prints 130,795 per second against Path of Building's level 82 pinnacle boss, with 100% hit chance; about 186,917 with War Banner down (our draft).",
+        "Defence: 3,535 life, 635 Runic Ward, 6,016 Evasion, 26% block, 75% chaos resistance, 24,619 effective hit pool. Largest physical hit survived: 4,893.",
+        "War Banner is switched off in the listed setup so that the printed figure leaves it out. It uses 30 Spirit, and 10 stays free: nothing useful costs that little."
       ]
     }
   ],
-  "tagline": "Hold the free spear throw. The Amazon turns the accuracy on your spear into damage, then hits rares and bosses harder and faster while a weak point is open.",
+  "tagline": "Lightning Spear clears packs while you level and in early maps. Spear Throw, which is free, kills bosses and clears Tier 15. Accuracy on the spear becomes damage for both.",
   "buttons": {
-    "maps": "1",
+    "maps": "1-2",
     "bosses": "1-2",
-    "maps_detail": "Hold Spear Throw, the attack every spear comes with. It costs 0 mana and works while you walk. Wind Dancer, Combat Frenzy and the revealed weaknesses need no key. The count is 1 from level 1.",
-    "bosses_detail": "The same held key. Sniper's Mark is an optional second press from level 78: it gives three charged throws when the marked boss takes a critical hit. You still aim, dodge and use a life flask."
+    "maps_detail": "Spear Throw alone clears every stage. The second button, Lightning Spear on packs, is worth pressing from level 6 to the end of Act 5. It cuts a pack of 12 from 7.3 to 4.0 seconds in Act 1, 6.3 to 4.2 in Act 2, 3.6 to 2.0 in Act 3, 4.2 to 2.1 in Act 4 and 3.3 to 1.9 in Act 5. It is optional at level 65 (2.5 to 2.2 with two throws first) and at level 78 (3.5 to 2.9 with three throws first). It is not used in Tier 15, where Spear Throw is as fast. The times are our estimates, from the key press.",
+    "bosses_detail": "Hold Spear Throw: 130,795 damage per second at level 90 with the listed gear. War Banner is the second button: press it when its Glory is full. While it stands you do about 186,900 (our draft with the banner planted), so it adds about 56,000. With an ordinary spear you need the banner to pass 100,000, and you must keep throwing."
   },
   "summary": [
-    "Weak Point Javelin is a physical spear thrower with one key. The held attack is Spear Throw, granted by any spear. It costs 0 mana, grows with your character (125% attack damage at gem level 1, 390% at 20 in the gem text) and takes support gems.",
-    "The Amazon supplies the damage. Penetrate adds physical damage equal to 25% of the accuracy written on your spear, a modifier most attackers skip. Critical Strike turns spare hit chance into critical chance. Predatory Instinct and In for the Kill reveal weak points on rares and bosses: more damage and 40% increased skill speed while one is open.",
-    "Path of Building shows 80,255 damage per second against a pinnacle boss at level 90, for the thrown spear alone. It leaves out weak points, charged throws, Attrition's ramp and Wind Dancer. Defence at level 90 is 3,535 life, 529 Runic Ward, 6,025 Evasion, 26% block and an effective hit pool of 25,777."
+    "Lucky Javelin is a spear thrower. Spear Throw, granted by any spear, costs 0 mana and takes support gems. It is the boss attack at every level and the only attack you need in Tier 15. Lightning Spear, a normal skill gem, clears the packs until the end of Act 5 and stays optional in early maps.",
+    "At level 90 a throw averages 51,634 on a normal Tier 15 monster, which has 24,852 life, at 2.41 throws per second. Even the lowest roll kills it. A blue monster, assumed to have 49,704 life, takes one or two throws. The spear then chains to two more enemies at 60% damage.",
+    "Path of Building shows 130,795 damage per second on a pinnacle boss at level 90 with the listed gear and no charge, mark, banner or open weak point. An ordinary spear gives 88,872 to 98,799 (our drafts). With War Banner it averages 121,600 to 135,400 over a 60 second fight if you stand still. Defence there is 3,535 life, 635 Runic Ward, 6,016 Evasion, 26% block and an effective hit pool of 24,619."
   ],
   "how_it_works": [
     {
-      "title": "Can it kill with nothing pressed? No",
-      "text": "No Amazon passive deals damage by itself, reacts to being hit or helps companions. Elemental Surge only fires when you use a projectile attack. What Spirit buys on this character at level 90 is too small in Path of Building: Ravenous Swarm shows 154 damage per second for each of up to five swarms, and Wind Dancer's Gale Force shows an average hit of 2,526, only when an enemy hits you. Companions gain nothing here, so that is the Spirit Walker's job. One held key is the honest floor."
-    },
-    {
-      "title": "Why Spear Throw",
-      "text": "We compared held spear attacks on the level 90 character. With five damage supports each, Path of Building shows 111,582 for Spear Throw and 86,934 for Spear Stab, the free melee attack. Lightning Spear, Storm Lance and Whirlwind Lance would cost about 232 mana per second and Glacial Lance about 281, against about 21 regenerated. The listed setup gives up two damage supports for Pin and Chain III."
-    },
-    {
       "title": "Accuracy is damage",
-      "text": "Penetrate reads the accuracy on the weapon only, not on rings or gloves. The level 90 spear has +480, worth 120 added physical damage. Take that one line off and the page figure drops from 80,255 to 59,553 in our test. Critical Strike asks for a hit chance above 100%: you have 109% against a pinnacle boss at level 90, so 2.25% is added to your critical chance."
+      "text": "Penetrate adds physical damage equal to 25% of the accuracy on your spear. The level 90 spear has +480 from its modifier and +240 from two Greater Vision Runes: 720 accuracy, or 180 added damage. Accuracy on rings or gloves does not count. Without the modifier the boss figure falls from 130,795 to 102,184 (our draft)."
     },
     {
-      "title": "Weak points",
-      "text": "The game text says weaknesses cover 45% of an enemy's maximum life, in random segments. While the life bar is inside one, the weakness is open, and then two bonuses apply. The keyword text says 'Enemies with an Open Weakness you can see take 20% more damage from you'. Predatory Instinct adds '25% more damage against enemies with an Open Weakness'. Together that is 1.25 times 1.2, or 1.5 times the damage. In for the Kill adds 40% increased skill speed, which is 1.19 times the attacks on this character. Averaged over a whole boss fight we estimate 1.25 times, or about 100,000 damage per second at level 90. No printed figure includes this. It works on rare and unique enemies only."
+      "title": "Every roll is taken twice",
+      "text": "Helix Spear (level 61) has 'Physical Damage with Hits is Lucky': the game rolls the damage twice and keeps the better one. Spear Throw deals only physical damage, so all of it is lucky. Heft raises only the top of the range, and lucky rolls land near the top more often."
     },
     {
-      "title": "What makes and spends charges",
-      "text": "Pin lets your physical hits pin enemies. Combat Frenzy gives a Frenzy Charge when you pin something, at most once every 7.3 seconds at gem level 8 and 6.1 at level 20. The next throw spends it and explodes in a 2 metre radius. At level 90 a throw fills about 57% of a normal monster's pin bar, so maps feed this; we estimate up to one charge every 5 seconds, or about 14% more damage. A pinnacle boss takes about 1.4% per throw, so expect one charge in 25 seconds at best."
+      "title": "One throw, three enemies",
+      "text": "Chain III sends the spear to two more enemies. They take 40% less damage. At level 90 a chained hit deals 17,753 to 33,420 before critical hits (60% of Path of Building's range), and kills a normal monster about 4 times in 5. Our small simulation of 12 normal monsters spread over a 4 metre radius gives 2.2 seconds and 5 throws from the key press to the last kill. That is an estimate. It assumes the spear can chain 4 metres; the game data does not give the reach. At 3 metres it is 2.4 seconds."
     },
     {
-      "title": "Why not Elemental Surge",
-      "text": "It is the Amazon's best known passive, and we tested it. With both Surge passives a charge is worth about 108,000 damage at level 90 instead of 53,000. But charges are capped at one per 6.1 seconds and nearly absent on bosses. The weak point pair comes to about 100,000 damage per second on a boss by our estimate; the Surge pair stays at 77,227 plus its rare charges. Surge is only ahead against packs of weak monsters, by about 9% in our estimate, and those already die in two throws."
+      "title": "Lightning Spear clears packs while you level",
+      "text": "The spear hits one enemy and bursts into up to five lightning bolts, each at another enemy. The gem text gives the bolts a 5 metre radius. Penetrate's added damage counts for it. 80% of the spear's physical damage becomes Lightning, and all of the bolts' damage. At level 45 a bolt deals at least 2,153 and a normal monster has 1,841 life, so one throw can kill six. At level 90, with Lightning Attunement, Elemental Armament II, Elemental Focus, Heavy Projectiles II and Deliberation, a bolt averages 22,833 against 24,852 life (our draft). A pack takes 2.3 seconds against 2.2 for Spear Throw, and each throw costs 74 mana. That is when you drop it."
+    },
+    {
+      "title": "Kills pay for the mana",
+      "text": "Lightning Spear costs 14 mana in Act 1 and 55 at level 78. In Acts 1 to 5 and at level 78 one ring carries Mana per enemy killed. At level 65 chaos resistance is worth more there, and two throws a pack cost 86 mana. At level 78 throw three, then hold Spear Throw: 165 mana a pack. Holding Lightning Spear throughout costs about 330, and about 560 on a blue pack, which empties the pool of 374. On bosses there is nothing to kill, so use Spear Throw, which costs nothing."
+    },
+    {
+      "title": "Weak points are a bonus",
+      "text": "Predatory Instinct reveals weaknesses on rares and bosses only. By the keyword text they cover 45% of maximum life, in random segments. They open by themselves as the life bar passes through, so held throws do hit them. An open one means 20% more damage (keyword), 25% more (Predatory Instinct) and, from In for the Kill, 1.21 times the throws. Over a whole boss fight that is 1 / (0.55 + 0.45 / 1.81) = 1.25 times the damage from the fourth ascendancy on. At level 65, without In for the Kill, it is 1 / (0.55 + 0.45 / 1.5) = 1.18 times. Both are estimates, and no printed figure or target uses them."
+    },
+    {
+      "title": "War Banner on bosses",
+      "text": "The banner gives 25% more Attack damage and 25% increased Attack Speed for 10 seconds. A boss is worth 20 Power, the gem halves it, so a hit gives 10 Glory, at most once every half second. At level 90 every second throw counts: 10 x 0.83 s = about 8 seconds for 100 Glory. Banners keep filling while one stands. So it should stay up after the first 8 seconds."
+    },
+    {
+      "title": "Why no Frenzy Charges",
+      "text": "A charge makes a throw explode, but Combat Frenzy gives one at most every 6.1 seconds and needs the Pin support. Pin in place of Heavy Projectiles II lowers the throw from 51,634 to 44,841. Elemental Surge needs the same charges. Steady damage on every throw is worth more."
     }
   ],
   "strengths": [
-    "One held key from level 1 to Tier 15, on bosses too.",
-    "No mana cost at any stage, so no mana problem in the campaign or against bosses.",
-    "Full hit chance against a pinnacle boss from Act 3 on.",
-    "Effective hit pool of 12,604 at level 65, 20,813 at 78 and 25,777 at 90, with 75% in all four resistances from level 78.",
-    "A tower shield and Runic Ward for large physical hits: you survive 3,558 at level 65, 4,374 at 78 and 4,939 at 90.",
-    "Normal monsters in the campaign are pinned by a single hit from Act 2.",
-    "No unique item needed. Accuracy on a spear is often cheap."
+    "At most two buttons at every stage, and one in Tier 15 maps.",
+    "A normal Tier 15 monster dies to one throw: 51,634 average against 24,852 life.",
+    "130,795 damage per second on a pinnacle boss at level 90 and 29,507 at level 65, before the banner.",
+    "Spear Throw costs no mana, so bosses never run you dry.",
+    "100% hit chance against a pinnacle boss from Act 3 on.",
+    "Effective hit pool of 12,868 at level 65, 22,796 at 78 and 24,619 at 90.",
+    "No unique item needed."
   ],
   "weaknesses": [
-    "A physical hit above 4,939 at level 90 kills you. That figure needs full Runic Ward, which takes about 20 seconds to refill. Without Runeforged armour it is 4,350, and 3,291 at level 65.",
-    "We left these out for their price at level 90: a Runeforged body armour (largest hit 5,360, hit pool down to 22,672), a hybrid Armour and Evasion body, Death Mail (5,027 and 22,833), and the Iron Reflexes keystone, which turns Evasion into Armour (5,147, but the hit pool falls to 15,725 and it needs four more points).",
-    "Chakra of Life in place of Chakra of Rhythm and The Wild Cat gives 5,054 and 3,631 life, but costs damage (77,984) and hit pool (24,848). Deflection on the body armour instead of chaos resistance does not change the largest hit.",
-    "Clear is a chaining spear, not an explosion on every throw. Wide packs take several throws.",
-    "Damage follows the spear. An old one is felt at once.",
-    "Act 1 is slow: 50 damage per second in Path of Building and 74% hit chance, both measured against a pinnacle boss.",
-    "Weak points and Honed Blade do nothing against normal and magic monsters.",
-    "No chaos resistance in Acts 1 and 2, 26% at level 45 and 35% at level 65.",
-    "Life is modest: 3,535 at level 90. Damage over time ignores Evasion and block."
+    "An ordinary spear misses 100,000 on a boss at level 90. Three drafts of ours: 145% physical, 24 to 42, +300 accuracy and 18% attack speed gives 37,015 a throw and 88,872; 24 to 42, +400 and +3 levels gives 45,204 and 92,413; your level 78 spear kept gives 38,971 and 98,799. War Banner brings them to 127,153, 132,118 and 141,323, but only while it stands, and the first one comes after 5 to 9 seconds. Over a 60 second fight, standing still, the averages are about 121,600, 128,700 and 135,400. If you throw only 70% of the time they are about 83,000, 89,000 and 93,000, which miss 100,000 (estimates).",
+    "The level 90 spear is a lucky item: five wanted lines, with accuracy and added damage of the top tier.",
+    "Packs are slow in Acts 1 and 2: about 4 seconds for 12 normal monsters with Lightning Spear. At level 78 it is about 3.5 seconds, or 2.9 if you open with the optional Lightning Spear (estimates).",
+    "You nearly stand still while throwing: Spear Throw slows you by 70%, and Deliberation raises that penalty by 30%. Lightning Spear slows you by 50%.",
+    "If you throw only 70% of the time, boss damage is about 20,700 at level 65 and 91,600 at level 90 (70% of the printed figures).",
+    "A physical hit above 4,893 at level 90 kills you, and that needs full Runic Ward. Without Runeforged armour it is 4,210 (our draft).",
+    "The spear no longer pins enemies, so nothing stops a pack except killing it.",
+    "Life is modest: 3,535 at level 90. Damage over time ignores Evasion and block. Chaos resistance is 0% in Acts 1 and 2. At level 45 it is 13% and at level 60 17%, because one ring carries mana there. At level 65 it is 35%."
   ],
-  "originality": "We compared it with the published guides in our research report: none is a held Spear Throw. The report has no ladder share for the Amazon, so we cannot say how rare this is among players. The engine is accuracy on the spear turned into physical damage by Penetrate, weak points on rares and bosses, and pins that pay for exploding throws. Treat it as an untested variant of a spear thrower.",
-  "evidence": "The passive, gem and modifier texts were read in Path of Building 1.0 data and on poe2db. The 45% weakness rule is the game's own keyword text. Damage, hit chance and defence are Path of Building figures. Nobody has played this exact build to our knowledge; pin rate, weak point uptime and charge rate are our estimates.",
+  "originality": "We compared it with the published guides in our research report: none is a held Spear Throw. Published Amazon guides use Lightning Spear and Explosive Spear; we use Lightning Spear only before Tier 15. The report has no ladder share for the Amazon, so we cannot say how rare this is among players. The engine is accuracy runes turned into damage by Penetrate, on a spear whose physical rolls are lucky. Treat it as an untested variant of a spear thrower.",
+  "evidence": "The passive, gem, rune and modifier texts were read in Path of Building's 1.0 data and on poe2db. Vision Runes carry the same game stat as the accuracy modifier on spears. Damage, hit chance and defence are Path of Building figures. Pack times come from a small simulation of ours that starts at the key press. Nobody has played this exact build to our knowledge.",
   "verify_in_game": [
     {
       "claim": "Spear Throw takes support gems and costs 0 mana at every level.",
       "status": "inferred",
-      "if_false": "Use Explosive Spear with the same damage supports and Mana Leech on a ring, and release the key when mana runs out."
+      "if_false": "The build does not work as listed then. Lightning Spear becomes the only attack: our level 90 draft with Lightning Attunement, Elemental Armament II, Deliberation, Heavy Projectiles II and Rapid Attacks II shows 42,259 on a boss for 74 mana a throw, so it misses these targets and needs pauses."
     },
     {
-      "claim": "Penetrate counts only the flat accuracy written on the spear. Path of Building does it this way.",
+      "claim": "Penetrate counts the accuracy from Vision Runes in the spear. They carry the same stat as the spear's own modifier, and Path of Building counts them.",
       "status": "inferred",
-      "if_false": "If it counts all your accuracy, you simply deal more. If it counts none, take the added physical line first; our test without accuracy on the spear still shows 59,553."
+      "if_false": "Socket two Greater Iron Runes. In our draft the level 90 throw then averages 50,216 and the boss figure is 127,519."
     },
     {
-      "claim": "A chaining, pinning Spear Throw keeps normal packs under control at Tier 15 with one key.",
-      "status": "unverified",
-      "if_false": "Swap Heft for Fork in dense maps, run maps two tiers lower, and buy the next spear first."
-    },
-    {
-      "claim": "Weak points stay open for the whole life segment and raise damage by 1.25 and 1.2 multiplied.",
+      "claim": "The lucky line on Helix Spear covers all physical damage of the throw, including the part added by Penetrate.",
       "status": "inferred",
-      "if_false": "You still have the printed 80,255 on bosses. Swap the pair for Elemental Surge and Surging Avatar at a respec: each charge is then worth about twice as much."
+      "if_false": "Use a Flying Spear (level 78) with the same modifiers: 49,102 per throw and 132,634 on a boss in our draft."
     },
     {
-      "claim": "Combat Frenzy triggers from pins caused by Spear Throw with the Pin support.",
+      "claim": "A chain reaches 4 metres. Our pack times assume it, and the data gives no reach.",
+      "status": "unverified",
+      "if_false": "At 3 metres a pack takes 2.4 seconds at level 90 instead of 2.2. Let the pack come closer together before you throw."
+    },
+    {
+      "claim": "The five bolts of Lightning Spear hit five different enemies. The 5 metre radius and the five bolts are in the gem text.",
       "status": "inferred",
-      "if_false": "Remove Combat Frenzy and Pin. Put Heavy Projectiles II in the free socket and Trail of Caltrops on the free Spirit."
+      "if_false": "Use Spear Throw alone: 7.3 seconds a pack in Act 1, 3.6 in Act 3 and 3.5 at level 78. If the bolts reached only 3 metres, a pack would take 5.7 seconds in Act 1, 6.1 in Act 2, 2.9 in Act 3 and 4.3 at level 78; drop Lightning Spear at level 78 then."
     },
     {
-      "claim": "A spear that chains still explodes when it carries a charge.",
-      "status": "unverified",
-      "if_false": "Swap Chain III for Heavy Projectiles II on bosses. The mapping plan does not change."
+      "claim": "Mana per enemy killed keeps Lightning Spear going from pack to pack.",
+      "status": "inferred",
+      "if_false": "Use the mana flask, or throw Lightning Spear two or three times and finish with Spear Throw."
     },
     {
-      "claim": "A pinnacle boss can be pinned about once in 25 seconds while you attack without a break.",
-      "status": "unverified",
-      "if_false": "Nothing printed depends on it. Use Sniper's Mark if you want charges on bosses."
+      "claim": "War Banner refills within its 10 seconds on a boss.",
+      "status": "inferred",
+      "if_false": "Place it whenever it lights up. The listed spear meets the boss targets without it; an ordinary one at level 90 then stays under 100,000."
+    },
+    {
+      "claim": "Weak points stay open for a whole life segment and multiply damage by 1.25 and 1.2.",
+      "status": "inferred",
+      "if_false": "Nothing changes in the printed figures. They leave weak points out."
     }
   ],
   "guild_handoffs": [
     {
-      "item": "A spear with high physical damage and accuracy together",
-      "why": "The spear is most of your damage at every stage. Optional."
+      "item": "Helix Spear with high physical damage and accuracy",
+      "why": "The spear is most of your damage from level 61. Optional."
     },
     {
-      "item": "Valako's Roar (unique Topaz Charm)",
-      "why": "Used by itself when lightning damage hits you, and it grants a Frenzy Charge: one free exploding throw. Optional."
+      "item": "Greater Vision Runes, or Vision Runes to combine three to one",
+      "why": "Two of them add 60 physical damage to the attack through Penetrate. Optional."
     }
   ],
   "crafting": [
     {
       "slot": "Weapon 1",
       "steps": [
-        "Pick up a white or magic spear whenever a better base unlocks: Hunting Spear (level 10), War Spear (21), Crossblade Spear (45), Swift Spear (51), Bladed Spear (54), Massive Spear (62), Flying Spear (78).",
-        "Use an Orb of Transmutation, then an Orb of Augmentation. Keep it if you see increased Physical Damage.",
-        "Make it rare with an Essence of Battle, which guarantees +124 to 167 accuracy on the spear. Do not rely on the Greater one: in the game data its accuracy line is the kind found on armour, and Penetrate may not count it. From level 58 look for +237 or more with Exalted Orbs.",
-        "Fill the open slots with Exalted Orbs. You want increased Physical Damage, added Physical Damage and accuracy as prefixes, then Level of all Projectile Skills and attack speed as suffixes.",
-        "Socket two Iron Runes, Greater Iron Runes in maps."
+        "Pick up a white or magic spear whenever a better base unlocks: Hunting Spear (level 10), War Spear (21), Crossblade Spear (45), Swift Spear (51), Bladed Spear (54), Helix Spear (61). Keep the Helix Spear base to the end.",
+        "Use Blacksmith's Whetstones before you craft. 20% quality is worth about 11% boss damage at level 90.",
+        "The start is always the same: Orb of Transmutation, then Orb of Augmentation, until a magic spear shows high increased Physical Damage. The essence then makes it rare and adds one line for certain. Fill the rest with Exalted Orbs.",
+        "Act 1: a Lesser Essence of Abrasion adds 4 to 6, up to 7 to 11 Physical Damage.",
+        "Act 2: a Lesser Essence of Haste gives 11-13% attack speed. Then look for added Physical Damage. Accuracy is worth little before Penetrate.",
+        "Act 3: an Essence of Battle gives +124 to 167 accuracy. Do not use it later: it takes the accuracy line, and the spears you want from Act 4 on carry more.",
+        "Acts 4 and 5: no essence gives the lines you want. Use a Regal Orb on a magic spear with increased Physical Damage and Level of all Projectile Skills, then Exalted Orbs for accuracy: +168 or more from item level 48, +237 from 58.",
+        "Level 65 and up, on a Helix Spear: a Greater Essence of Haste gives 23-25% attack speed. Then Exalted Orbs for accuracy (+347 from item level 67, +451 from 76) and added Physical Damage (21 to 31, up to 36 to 53, from item level 65). A Greater Essence of Abrasion gives 16 to 24, up to 28 to 42, if you already have attack speed.",
+        "Level 90: the same route, but start from a magic spear with both increased Physical Damage and +3 to Level of all Projectile Skills. Accuracy and added damage must both land, so expect many tries, or an ordinary spear and War Banner.",
+        "Avoid the Greater Essence of Battle on a spear: in the data its accuracy is the kind found on gloves, and Penetrate may not count it.",
+        "Before Penetrate (level 38) socket Iron Runes. After it, socket Vision Runes, and Greater Vision Runes in maps. Three Vision Runes reforge into a Greater one."
       ]
     },
     {
       "slot": "Body Armour, helmet, gloves and boots",
       "steps": [
         "Buy Evasion bases for the body, helmet, gloves and boots. Beastial Skin doubles the Evasion of the body armour base from level 65, so take a high one: Lizardscale Coat (62), Slipstrike Vest (70).",
-        "Life first, then the resistance you miss. Essences can fill a missing resistance."
+        "Life first, then the resistance you miss. Essences can fill a missing resistance.",
+        "Bring armour to 20% quality with Armourer's Scraps in maps."
       ]
     },
     {
@@ -1422,7 +1510,7 @@
         "Runeforging adds Runic Ward. On armour below level 55 it costs nothing or nearly nothing, so forge all four pieces in Acts 4 and 5.",
         "Level 65: Plumed Cap 280, Embroidered Boots 180, Engraved Bracers 165 Verisium.",
         "Level 78: Desert Cap 375, Cavalry Boots 335, Grand Bracers 275. Level 90: Freebooter Cap 470, Drakeskin Boots 415, Polished Bracers 335.",
-        "Short of Verisium? Wear the same piece unforged. At level 65 the largest physical hit is then 3,291 with a hit pool of 11,805; at level 90 it is 4,350 with 25,668."
+        "Short of Verisium? Wear the same piece unforged. In our drafts the largest physical hit is then 3,293 with a hit pool of 12,127 at level 65, and 4,210 with 24,087 at level 90."
       ]
     },
     {
@@ -1437,21 +1525,22 @@
       "slot": "Rings",
       "steps": [
         "Life and added Physical Damage on both.",
-        "One ring carries Leech of Physical Attack Damage as Life. That is your steady recovery."
+        "In Acts 1 to 5 one ring carries Mana per enemy killed: 4-5 from item level 12, 6-9 from 23, 10-14 from 34, 15-20 from 45, 21-27 from 56. At level 65 use chaos resistance there instead. At level 78 a Prismatic Ring has room for the mana again. In Tier 15 use resistance.",
+        "From Act 3 the other ring carries Leech of Physical Attack Damage as Life. That is your steady recovery on bosses."
       ]
     }
   ],
   "endgame": {
-    "atlas": "Take dense maps with room to stand back. Avoid modifiers that add extra physical damage or lower your resistances, and modifiers that make monsters hard to hit.",
+    "atlas": "Take dense maps with room to stand back. Avoid modifiers that add extra physical damage, lower your resistances or make monsters hard to hit.",
     "upgrades": [
-      "+545 accuracy on the spear instead of +480: the page figure rises from 80,255 to 83,304.",
-      "Adds 38 to 64 Physical Damage on the spear: 84,316.",
-      "+4 to Level of all Projectile Skills on the spear, or +3 on the amulet: 84,226 each.",
-      "Soul Core of Jiquani in the body armour instead of one Greater Body Rune: life 3,608, largest physical hit 5,028, hit pool 26,245, no damage lost.",
-      "Rune of Vitality in the spear instead of one Greater Iron Rune: life 3,624, largest hit 5,045, hit pool 26,347, page figure 76,957.",
-      "At level 65, Runeforge the body armour as well if you have the Verisium: largest hit 3,711 and hit pool 12,814.",
-      "For a pinnacle boss only, swap Pin and Chain III for Heavy Projectiles II and Deliberation: 111,582, with a slower walk while attacking and no charges from Combat Frenzy."
+      "Adds 38 to 64 Physical Damage on the spear: 137,135 on a boss. This and the next four are drafts of ours.",
+      "+4 to Level of all Projectile Skills on the spear, or +3 on the amulet: 137,189 each.",
+      "+545 accuracy on the spear: 135,092.",
+      "Two Perfect Vision Runes: 134,628.",
+      "Soul Core of Jiquani in the body armour instead of one Greater Body Rune: life 3,608, largest physical hit 4,979, hit pool 25,055, no damage lost.",
+      "Chakra of Life with your next passive point: life 3,654, largest physical hit 5,032, hit pool 25,330.",
+      "For a boss alone, swap Chain III for Rapid Attacks II: 144,491. Swap it back for maps."
     ],
-    "pinnacle": "Stay 3 to 5 metres away and hold the key. The page figure of 80,255 assumes a rare or unique target and no enemy within 3 metres of you; with an enemy that close it is 75,512. It includes nothing you have to keep up by hand. Attrition adds 1% more damage per 2 seconds, up to 43% at gem level 4 by the gem text, and is not in it. With Sniper's Mark, each mark that a critical hit activates gives three charged throws, about 159,000 extra damage by our estimate. Dodge telegraphed physical slams: anything above 4,939 kills you."
+    "pinnacle": "Stand 4 to 5 metres away and hold the key. The page figure of 130,795 assumes a boss you can hit without a break. It leaves out Focused Thrust: with no enemy within 3 metres of you a throw is 54,548 and the boss figure 137,732 (our draft). If you throw 70% of the time it is about 91,600. Place War Banner when its Glory is full and stay inside it. Attrition adds 1% more damage for every 2 seconds the boss has been near you, up to 43% at gem level 4, and is not printed. Dodge telegraphed physical slams: anything above 4,893 kills you."
   }
 }

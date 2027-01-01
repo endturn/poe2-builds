@@ -1,7 +1,7 @@
 {
- "name": "Weak Point Javelin",
+ "name": "Lucky Javelin",
  "author": "Low-button builds",
- "description": "Hold the free spear throw. The Amazon turns the accuracy on your spear into damage, then hits rares and bosses harder and faster while a weak point is open.",
+ "description": "Lightning Spear clears packs while you level and in early maps. Spear Throw, which is free, kills bosses and clears Tier 15. Accuracy on the spear becomes damage for both.",
  "ascendancy": "Huntress1",
  "passives": [
   {
@@ -707,42 +707,10 @@
    ]
   },
   {
-   "id": "evasion24_",
-   "weapon_set": 0,
-   "level_interval": [
-    62,
-    100
-   ]
-  },
-  {
-   "id": "evasion21",
-   "weapon_set": 0,
-   "level_interval": [
-    62,
-    100
-   ]
-  },
-  {
-   "id": "evasion28",
-   "weapon_set": 0,
-   "level_interval": [
-    62,
-    100
-   ]
-  },
-  {
-   "id": "evasion33",
-   "weapon_set": 0,
-   "level_interval": [
-    63,
-    100
-   ]
-  },
-  {
    "id": "dexterity48",
    "weapon_set": 0,
    "level_interval": [
-    64,
+    62,
     100
    ],
    "additional_text": "Allocate Strength"
@@ -751,7 +719,7 @@
    "id": "unarmed1",
    "weapon_set": 0,
    "level_interval": [
-    64,
+    62,
     100
    ]
   },
@@ -759,12 +727,44 @@
    "id": "unarmed3",
    "weapon_set": 0,
    "level_interval": [
-    64,
+    62,
     100
    ]
   },
   {
    "id": "unarmed4_",
+   "weapon_set": 0,
+   "level_interval": [
+    63,
+    100
+   ]
+  },
+  {
+   "id": "evasion24_",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "evasion21",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "evasion28",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "evasion33",
    "weapon_set": 0,
    "level_interval": [
     65,
@@ -863,38 +863,39 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "dexterity75",
+   "id": "vampire2",
    "weapon_set": 0,
    "level_interval": [
     75,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "dexterity12_",
+   "id": "dexterity75",
    "weapon_set": 0,
    "level_interval": [
     76,
     100
    ],
-   "additional_text": "Allocate Dexterity"
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "elemental_attacks6",
+   "id": "dexterity76",
    "weapon_set": 0,
    "level_interval": [
     77,
     100
-   ]
+   ],
+   "additional_text": "Allocate Dexterity"
   },
   {
-   "id": "elemental_attacks8",
+   "id": "attributes8_",
    "weapon_set": 0,
    "level_interval": [
     78,
     100
-   ]
+   ],
+   "additional_text": "Allocate Dexterity"
   },
   {
    "id": "AscendancyHuntress1Small4_",
@@ -913,25 +914,23 @@
    ]
   },
   {
-   "id": "dexterity76",
+   "id": "projectiles46",
    "weapon_set": 0,
    "level_interval": [
     79,
     100
-   ],
-   "additional_text": "Allocate Dexterity"
+   ]
   },
   {
-   "id": "attributes8_",
+   "id": "projectiles45",
    "weapon_set": 0,
    "level_interval": [
     80,
     100
-   ],
-   "additional_text": "Allocate Dexterity"
+   ]
   },
   {
-   "id": "boss_slaying2_",
+   "id": "projectiles47",
    "weapon_set": 0,
    "level_interval": [
     81,
@@ -939,7 +938,7 @@
    ]
   },
   {
-   "id": "boss_slaying7",
+   "id": "projectiles48",
    "weapon_set": 0,
    "level_interval": [
     82,
@@ -947,7 +946,7 @@
    ]
   },
   {
-   "id": "boss_slaying4",
+   "id": "armour_break17",
    "weapon_set": 0,
    "level_interval": [
     83,
@@ -955,7 +954,7 @@
    ]
   },
   {
-   "id": "boss_slaying10",
+   "id": "armour_break18",
    "weapon_set": 0,
    "level_interval": [
     84,
@@ -963,7 +962,7 @@
    ]
   },
   {
-   "id": "azmerianimals38",
+   "id": "armour_break19",
    "weapon_set": 0,
    "level_interval": [
     85,
@@ -971,15 +970,16 @@
    ]
   },
   {
-   "id": "azmerianimals39",
+   "id": "dexterity77",
    "weapon_set": 0,
    "level_interval": [
     86,
     100
-   ]
+   ],
+   "additional_text": "Allocate Dexterity"
   },
   {
-   "id": "azmerianimals42",
+   "id": "attack_speed42",
    "weapon_set": 0,
    "level_interval": [
     87,
@@ -987,7 +987,7 @@
    ]
   },
   {
-   "id": "deflect39",
+   "id": "attack_speed41",
    "weapon_set": 0,
    "level_interval": [
     88,
@@ -995,7 +995,7 @@
    ]
   },
   {
-   "id": "deflect38",
+   "id": "attack_speed44",
    "weapon_set": 0,
    "level_interval": [
     89,
@@ -1003,7 +1003,7 @@
    ]
   },
   {
-   "id": "deflect41",
+   "id": "attack_speed38",
    "weapon_set": 0,
    "level_interval": [
     90,
@@ -1013,36 +1013,57 @@
  ],
  "skills": [
   {
-   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "id": "Metadata/Items/Gems/SkillGemLightningSpear",
    "level_interval": [
     1,
-    15
+    78
    ],
-   "additional_text": "Level 5. Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
-  },
-  {
-   "id": "Metadata/Items/Gem/SkillGemCombatFrenzy",
-   "level_interval": [
-    16,
-    100
-   ],
-   "additional_text": "Level 20. Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion II gives a 30% chance for a second one.",
+   "additional_text": "Level 18. Optional but useful. Three throws into a pack, then hold Spear Throw. Not used in Tier 15.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gems/SupportGemProfusion",
+     "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
      "level_interval": [
-      16,
-      53
+      1,
+      78
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemProfusionTwo",
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+     "level_interval": [
+      1,
+      15
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+     "level_interval": [
+      16,
+      78
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemElementalFocus",
+     "level_interval": [
+      32,
+      78
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemDecelerationTwo",
      "level_interval": [
       54,
-      100
+      78
      ]
     }
    ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWarBanner",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Level 20. Pressed on bosses when its Glory is full. 25% more Attack damage, 25% increased Attack Speed and 50% increased Accuracy Rating for 10 seconds. The listed spear reaches the targets without it; an ordinary spear at level 90 does not."
   },
   {
    "id": "Metadata/Items/Gem/SkillGemWindDancer",
@@ -1050,7 +1071,7 @@
     32,
     100
    ],
-   "additional_text": "Level 20. Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
+   "additional_text": "Level 19. Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
   },
   {
    "id": "Metadata/Items/Gem/SkillGemAttrition",
@@ -1058,30 +1079,13 @@
     54,
     100
    ],
-   "additional_text": "Level 4. Automatic. More damage the longer a rare or boss stays near you. Level 4 is enough and needs little Strength."
-  },
-  {
-   "id": "Metadata/Items/Gems/SkillGemSnipersMark",
-   "level_interval": [
-    66,
-    100
-   ],
-   "additional_text": "Level 20. Optional. Press it on a boss when it is ready, every 6 seconds. It is the only thing that costs mana: 94 per press at level 20, which regeneration covers.",
-   "support_skills": [
-    {
-     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
-     "level_interval": [
-      66,
-      100
-     ]
-    }
-   ]
+   "additional_text": "Level 4. Automatic. More damage the longer a rare or boss stays near you. Not in the printed figures. Level 4 is enough and needs little Strength."
   }
  ],
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<blue>{<b>{Hunting Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{20% chance to Maim on Hit}\n<grey>{55% increased Physical Damage}\n<grey>{6% increased Attack Speed}\n\nHunting Spear (level 10). Increased Physical Damage first. Its chance to Maim slows what you hit.",
+   "additional_text": "<yellow>{<b>{Hunting Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{20% chance to Maim on Hit}\n<grey>{55% increased Physical Damage}\n<grey>{Adds 5 to 9 Physical Damage}\n<grey>{6% increased Attack Speed}\n\nHunting Spear (level 10). Increased Physical Damage first, then added Physical Damage. Its chance to Maim slows what you hit.",
    "level_interval": [
     1,
     15
@@ -1129,7 +1133,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{Adds 2 to 5 Physical Damage to Attacks}\n<grey>{+8% to Lightning Resistance}\n\nAdded Physical Damage and lightning resistance.",
+   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{Adds 2 to 5 Physical Damage to Attacks}\n<grey>{Gain 5 Mana per enemy killed}\n\nAdded Physical Damage and Mana per enemy killed. The mana pays for Lightning Spear.",
    "level_interval": [
     1,
     15
@@ -1169,7 +1173,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<white>{<b>{Greater Mana Flask}}\n\nHardly used: nothing on the main key costs mana.",
+   "additional_text": "<white>{<b>{Greater Mana Flask}}\n\nFor Lightning Spear when a pack does not refill your mana.",
    "slot_x": 1,
    "level_interval": [
     1,
@@ -1187,7 +1191,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{War Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{30% increased Projectile Speed with this Weapon}\n<grey>{75% increased Physical Damage}\n<grey>{+105 to Accuracy Rating}\n<grey>{12% increased Attack Speed}\n\nWar Spear (level 21). Accuracy raises your hit chance here.",
+   "additional_text": "<yellow>{<b>{War Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{30% increased Projectile Speed with this Weapon}\n<grey>{75% increased Physical Damage}\n<grey>{Adds 8 to 13 Physical Damage}\n<grey>{12% increased Attack Speed}\n\nWar Spear (level 21). Increased and added Physical Damage, then attack speed. Accuracy can wait for Penetrate.",
    "level_interval": [
     16,
     31
@@ -1243,7 +1247,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+48 to maximum Life}\n<grey>{Adds 3 to 6 Physical Damage to Attacks}\n<grey>{Leech 6.4% of Physical Attack Damage as Life}\n\nLife, added Physical Damage and life leech. The leech is your steady recovery.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+48 to maximum Life}\n<grey>{Adds 3 to 6 Physical Damage to Attacks}\n<grey>{Gain 8 Mana per enemy killed}\n\nLife, added Physical Damage and Mana per enemy killed. The mana pays for Lightning Spear.",
    "level_interval": [
     16,
     31
@@ -1275,7 +1279,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<white>{<b>{Giant Mana Flask}}\n\nHardly used: nothing on the main key costs mana.",
+   "additional_text": "<white>{<b>{Giant Mana Flask}}\n\nFor Lightning Spear when a pack does not refill your mana.",
    "slot_x": 1,
    "level_interval": [
     16,
@@ -1284,7 +1288,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Crossblade Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{Prevent +5% of Damage from Deflected Hits}\n<grey>{97% increased Physical Damage}\n<grey>{+146 to Accuracy Rating}\n<grey>{+2 to Level of all Projectile Skills}\n\nCrossblade Spear (level 45). Accuracy is now damage through Penetrate.",
+   "additional_text": "<yellow>{<b>{Crossblade Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{Prevent +5% of Damage from Deflected Hits}\n<grey>{97% increased Physical Damage}\n<grey>{+146 to Accuracy Rating}\n<grey>{+2 to Level of all Projectile Skills}\n\nCrossblade Spear (level 45). Accuracy counts as damage once you have Penetrate, so socket Vision Runes.",
    "level_interval": [
     32,
     45
@@ -1332,7 +1336,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+88 to maximum Life}\n<grey>{Adds 5 to 9 Physical Damage to Attacks}\n<grey>{+13% to Chaos Resistance}\n\nLife, added Physical Damage and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+88 to maximum Life}\n<grey>{Adds 5 to 9 Physical Damage to Attacks}\n<grey>{Gain 12 Mana per enemy killed}\n\nLife, added Physical Damage and Mana per enemy killed. The mana pays for Lightning Spear.",
    "level_interval": [
     32,
     45
@@ -1372,7 +1376,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<white>{<b>{Gargantuan Mana Flask}}\n\nHardly used: nothing on the main key costs mana.",
+   "additional_text": "<white>{<b>{Gargantuan Mana Flask}}\n\nFor Lightning Spear when a pack does not refill your mana.",
    "slot_x": 1,
    "level_interval": [
     32,
@@ -1390,7 +1394,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Swift Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{30% increased Projectile Speed with this Weapon}\n<grey>{122% increased Physical Damage}\n<grey>{+200 to Accuracy Rating}\n<grey>{+2 to Level of all Projectile Skills}\n\nSwift Spear (level 51). Accuracy next to physical damage; an Essence of Battle guarantees 124 to 167.",
+   "additional_text": "<yellow>{<b>{Swift Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{30% increased Projectile Speed with this Weapon}\n<grey>{122% increased Physical Damage}\n<grey>{+200 to Accuracy Rating}\n<grey>{+2 to Level of all Projectile Skills}\n\nSwift Spear (level 51). Physical damage, accuracy and Level of all Projectile Skills. 20% quality.",
    "level_interval": [
     46,
     53
@@ -1438,7 +1442,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+108 to maximum Life}\n<grey>{Adds 6 to 11 Physical Damage to Attacks}\n<grey>{+14% to Chaos Resistance}\n\nLife, added Physical Damage and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+108 to maximum Life}\n<grey>{Adds 6 to 11 Physical Damage to Attacks}\n<grey>{Gain 18 Mana per enemy killed}\n\nLife, added Physical Damage and Mana per enemy killed. The mana pays for Lightning Spear.",
    "level_interval": [
     46,
     53
@@ -1470,7 +1474,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Bladed Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{17% of Blood Loss on enemies Leeched as Life on Killing Blow}\n<grey>{142% increased Physical Damage}\n<grey>{+290 to Accuracy Rating}\n<grey>{+3 to Level of all Projectile Skills}\n\nBladed Spear (level 54). +3 to Level of all Projectile Skills rolls from item level 55.",
+   "additional_text": "<yellow>{<b>{Bladed Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{17% of Blood Loss on enemies Leeched as Life on Killing Blow}\n<grey>{142% increased Physical Damage}\n<grey>{+290 to Accuracy Rating}\n<grey>{+3 to Level of all Projectile Skills}\n\nBladed Spear (level 54). Same three lines. Change to a Helix Spear at level 61.",
    "level_interval": [
     54,
     60
@@ -1518,10 +1522,10 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+128 to maximum Life}\n<grey>{Adds 9 to 17 Physical Damage to Attacks}\n<grey>{+17% to Chaos Resistance}\n\nLife, added Physical Damage and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+128 to maximum Life}\n<grey>{Adds 9 to 17 Physical Damage to Attacks}\n<grey>{Gain 24 Mana per enemy killed}\n\nLife, added Physical Damage and Mana per enemy killed. The mana pays for Lightning Spear.",
    "level_interval": [
     54,
-    65
+    60
    ]
   },
   {
@@ -1558,16 +1562,16 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nHardly used: nothing on the main key costs mana.",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nFor Lightning Spear when a pack does not refill your mana.",
    "slot_x": 1,
    "level_interval": [
     54,
-    100
+    78
    ]
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Massive Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{25% increased Melee Strike Range with this weapon}\n<grey>{145% increased Physical Damage}\n<grey>{+300 to Accuracy Rating}\n<grey>{+3 to Level of all Projectile Skills}\n\nMassive Spear (level 62). Highest physical base here, slower attacks.",
+   "additional_text": "<yellow>{<b>{Helix Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{Physical Damage with Hits is Lucky}\n<grey>{145% increased Physical Damage}\n<grey>{+300 to Accuracy Rating}\n<grey>{24% increased Attack Speed}\n\nHelix Spear (level 61): its physical damage is lucky. Increased Physical Damage, accuracy and attack speed from a Greater Essence of Haste.",
    "level_interval": [
     61,
     65
@@ -1614,6 +1618,14 @@
    ]
   },
   {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+128 to maximum Life}\n<grey>{Adds 9 to 17 Physical Damage to Attacks}\n<grey>{+17% to Chaos Resistance}\n\nLife, added Physical Damage and chaos resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
    "inventory_id": "Ring2",
    "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+128 to maximum Life}\n<grey>{Adds 9 to 17 Physical Damage to Attacks}\n<grey>{Leech 7.4% of Physical Attack Damage as Life}\n\nLife, added Physical Damage and life leech. The leech is your steady recovery. The base gives resistance to all three elements, which frees the shield for Physical Damage Reduction.",
    "level_interval": [
@@ -1648,7 +1660,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Flying Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{30% increased Projectile Speed with this Weapon}\n<grey>{145% increased Physical Damage}\n<grey>{Adds 24 to 42 Physical Damage}\n<grey>{+400 to Accuracy Rating}\n<grey>{+3 to Level of all Projectile Skills}\n\nFlying Spear (level 78). Before that, keep the Massive Spear. Next line: attack speed.",
+   "additional_text": "<yellow>{<b>{Helix Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{Physical Damage with Hits is Lucky}\n<grey>{145% increased Physical Damage}\n<grey>{Adds 24 to 42 Physical Damage}\n<grey>{+400 to Accuracy Rating}\n<grey>{24% increased Attack Speed}\n\nHelix Spear with a fourth line, added Physical Damage. Attack speed beats Level of all Projectile Skills here: packs die sooner. Greater Vision Runes.",
    "level_interval": [
     66,
     78
@@ -1704,10 +1716,10 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+125 to maximum Life}\n<grey>{Adds 12 to 20 Physical Damage to Attacks}\n<grey>{Leech 7.4% of Physical Attack Damage as Life}\n<grey>{+34% to Lightning Resistance}\n\nLife, added Physical Damage, life leech and lightning resistance. The leech is your steady recovery.",
+   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+125 to maximum Life}\n<grey>{Adds 12 to 20 Physical Damage to Attacks}\n<grey>{Leech 7.4% of Physical Attack Damage as Life}\n<grey>{Gain 24 Mana per enemy killed}\n\nLife, added Physical Damage and Mana per enemy killed. The mana pays for Lightning Spear. The life leech is your steady recovery.",
    "level_interval": [
     66,
-    100
+    78
    ]
   },
   {
@@ -1728,7 +1740,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Flying Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{30% increased Projectile Speed with this Weapon}\n<grey>{158% increased Physical Damage}\n<grey>{Adds 32 to 54 Physical Damage}\n<grey>{+480 to Accuracy Rating}\n<grey>{+3 to Level of all Projectile Skills}\n<grey>{24% increased Attack Speed}\n\nFlying Spear with five good lines. This is the piece to spend on.",
+   "additional_text": "<yellow>{<b>{Helix Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{Physical Damage with Hits is Lucky}\n<grey>{158% increased Physical Damage}\n<grey>{Adds 32 to 54 Physical Damage}\n<grey>{+480 to Accuracy Rating}\n<grey>{+3 to Level of all Projectile Skills}\n<grey>{24% increased Attack Speed}\n\nHelix Spear with five good lines. This is the piece to spend on, and it takes luck.",
    "level_interval": [
     79,
     100
@@ -1775,8 +1787,25 @@
    ]
   },
   {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+125 to maximum Life}\n<grey>{Adds 12 to 20 Physical Damage to Attacks}\n<grey>{Leech 7.4% of Physical Attack Damage as Life}\n<grey>{+34% to Lightning Resistance}\n\nLife, added Physical Damage, life leech and lightning resistance. The leech is your steady recovery.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
    "inventory_id": "Belt1",
    "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+165 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife and cold and chaos resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nHardly used: nothing on the main key costs mana.",
+   "slot_x": 1,
    "level_interval": [
     79,
     100

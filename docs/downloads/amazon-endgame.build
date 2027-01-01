@@ -1,7 +1,7 @@
 {
- "name": "Weak Point Javelin (endgame)",
+ "name": "Lucky Javelin (endgame)",
  "author": "Low-button builds",
- "description": "Hold the free spear throw. The Amazon turns the accuracy on your spear into damage, then hits rares and bosses harder and faster while a weak point is open.",
+ "description": "Lightning Spear clears packs while you level and in early maps. Spear Throw, which is free, kills bosses and clears Tier 15. Accuracy on the spear becomes damage for both.",
  "ascendancy": "Huntress1",
  "passives": [
   {
@@ -371,22 +371,6 @@
    "weapon_set": 0
   },
   {
-   "id": "evasion24_",
-   "weapon_set": 0
-  },
-  {
-   "id": "evasion21",
-   "weapon_set": 0
-  },
-  {
-   "id": "evasion28",
-   "weapon_set": 0
-  },
-  {
-   "id": "evasion33",
-   "weapon_set": 0
-  },
-  {
    "id": "dexterity48",
    "weapon_set": 0,
    "additional_text": "Allocate Strength"
@@ -401,6 +385,22 @@
   },
   {
    "id": "unarmed4_",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion24_",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion21",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion28",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion33",
    "weapon_set": 0
   },
   {
@@ -451,30 +451,13 @@
    "additional_text": "Allocate Strength"
   },
   {
+   "id": "vampire2",
+   "weapon_set": 0
+  },
+  {
    "id": "dexterity75",
    "weapon_set": 0,
    "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "dexterity12_",
-   "weapon_set": 0,
-   "additional_text": "Allocate Dexterity"
-  },
-  {
-   "id": "elemental_attacks6",
-   "weapon_set": 0
-  },
-  {
-   "id": "elemental_attacks8",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyHuntress1Small4_",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyHuntress1Notable4",
-   "weapon_set": 0
   },
   {
    "id": "dexterity76",
@@ -487,74 +470,81 @@
    "additional_text": "Allocate Dexterity"
   },
   {
-   "id": "boss_slaying2_",
+   "id": "AscendancyHuntress1Small4_",
    "weapon_set": 0
   },
   {
-   "id": "boss_slaying7",
+   "id": "AscendancyHuntress1Notable4",
    "weapon_set": 0
   },
   {
-   "id": "boss_slaying4",
+   "id": "projectiles46",
    "weapon_set": 0
   },
   {
-   "id": "boss_slaying10",
+   "id": "projectiles45",
    "weapon_set": 0
   },
   {
-   "id": "azmerianimals38",
+   "id": "projectiles47",
    "weapon_set": 0
   },
   {
-   "id": "azmerianimals39",
+   "id": "projectiles48",
    "weapon_set": 0
   },
   {
-   "id": "azmerianimals42",
+   "id": "armour_break17",
    "weapon_set": 0
   },
   {
-   "id": "deflect39",
+   "id": "armour_break18",
    "weapon_set": 0
   },
   {
-   "id": "deflect38",
+   "id": "armour_break19",
    "weapon_set": 0
   },
   {
-   "id": "deflect41",
+   "id": "dexterity77",
+   "weapon_set": 0,
+   "additional_text": "Allocate Dexterity"
+  },
+  {
+   "id": "attack_speed42",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed41",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed44",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed38",
    "weapon_set": 0
   }
  ],
  "skills": [
   {
-   "id": "Metadata/Items/Gem/SkillGemCombatFrenzy",
-   "additional_text": "Level 20. Automatic. A Frenzy Charge when you pin an enemy. Charge Profusion II gives a 30% chance for a second one.",
-   "support_skills": [
-    "Metadata/Items/Gems/SupportGemProfusionTwo"
-   ]
+   "id": "Metadata/Items/Gem/SkillGemWarBanner",
+   "additional_text": "Level 20. Pressed on bosses when its Glory is full. 25% more Attack damage, 25% increased Attack Speed and 50% increased Accuracy Rating for 10 seconds. The listed spear reaches the targets without it; an ordinary spear at level 90 does not."
   },
   {
    "id": "Metadata/Items/Gem/SkillGemWindDancer",
-   "additional_text": "Level 20. Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
-  },
-  {
-   "id": "Metadata/Items/Gems/SkillGemSnipersMark",
-   "additional_text": "Level 20. Optional. Press it on a boss when it is ready, every 6 seconds. It is the only thing that costs mana: 94 per press at level 20, which regeneration covers.",
-   "support_skills": [
-    "Metadata/Items/Gems/SupportGemPersistenceTwo"
-   ]
+   "additional_text": "Level 19. Automatic. Up to 30% more Evasion that the printed figures leave out. Its Gale Force pushes enemies back when you are hit."
   },
   {
    "id": "Metadata/Items/Gem/SkillGemAttrition",
-   "additional_text": "Level 4. Automatic. More damage the longer a rare or boss stays near you. Level 4 is enough and needs little Strength."
+   "additional_text": "Level 4. Automatic. More damage the longer a rare or boss stays near you. Not in the printed figures. Level 4 is enough and needs little Strength."
   }
  ],
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Flying Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{30% increased Projectile Speed with this Weapon}\n<grey>{158% increased Physical Damage}\n<grey>{Adds 32 to 54 Physical Damage}\n<grey>{+480 to Accuracy Rating}\n<grey>{+3 to Level of all Projectile Skills}\n<grey>{24% increased Attack Speed}\n\nFlying Spear with five good lines. This is the piece to spend on."
+   "additional_text": "<yellow>{<b>{Helix Spear}}\n<grey>{Grants Skill: Spear Throw}\n<grey>{Physical Damage with Hits is Lucky}\n<grey>{158% increased Physical Damage}\n<grey>{Adds 32 to 54 Physical Damage}\n<grey>{+480 to Accuracy Rating}\n<grey>{+3 to Level of all Projectile Skills}\n<grey>{24% increased Attack Speed}\n\nHelix Spear with five good lines. This is the piece to spend on, and it takes luck."
   },
   {
    "inventory_id": "Offhand1",
