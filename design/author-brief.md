@@ -16,7 +16,7 @@ hits and damage over time are fine, as long as the kill is that fast.
 
 - Repository checkout: `/home/ziglef/dev/endturn/worktrees/poe2-builds-damage-first`. Run
   every command from that directory.
-- Three authors work here at the same time, each on a different build. Touch only
+- Several authors and reviewers work here at the same time, each on a different build. Touch only
   `builds/<your slug>.json` and `out/<your slug>/`. Compile only your slug.
 - Do not commit. The coordinator commits.
 - Do not read from, write to or run anything in `/home/ziglef/dev/endturn/poe2-builds-site`,
@@ -85,9 +85,8 @@ modifier limits in `tools/AUTHORING.md` hold at every stage.
 
 ## The other builds
 
-Your build must play differently from these. This is each one's main engine. Invoker, Witchhunter
-and Smith of Kitava are missing because they are being reworked now; your own brief says what
-each used to be.
+Your build must play differently from these. This is each one's main engine. A build that is
+being reworked beside yours may be missing; your own brief names it.
 
 - Infiltrator: Null Trap and Fire Trap thrown by hand; on bosses Fire Trap detonates Poison Trap clouds.
 - Lich: held Hexblast, detonating the curses of Blasphemy auras, with Withering Presence.
@@ -96,12 +95,12 @@ each used to be.
 - Infernalist: Infernal Hounds, Demon Magus, Raging Spirits.
 - Oracle: Ancestral Warrior Totems with Earthquake.
 - Knight: Leap Slam with a maul on packs, Sunder on bosses, a Squire beside.
+- Invoker: Gathering Storm with a quarterstaff, released with Perfect Timing.
+- Witchhunter: held Rapid Shot with a crossbow, chaining bolts.
+- Smith of Kitava: Temper Weapon charges, Mace Strike and Combust explosions.
 - Deadeye: Bow Shot, Freezing Mark, Mirage Deadeye with Ice Shot, Herald of Ice.
 - Spirit Walker: Wild Protector and two tamed beasts.
 - Stormweaver: three Firestorms, Elemental Storms.
-- Titan: Furious Slam as a bear.
-- Blood Mage: Detonate Dead on its own Skeletal Warriors.
-- Amazon: Spear Throw with a tower shield, weak points.
 - Tactician: Ravenous Swarm, Wolf Pack and Skeletal Brutes.
 - Chronomancer: slowed Ball Lightning with Archmage.
 - Warbringer: Shield Wall shattered by Fortifying Cry, Shield Wave.
@@ -113,7 +112,7 @@ each used to be.
 - Disciple of Varashta: Reap from a Reaping Staff.
 - Pathfinder: eight kinds of Spirit-reserved skeletons.
 
-Do not open or edit the files of the two builds being written beside yours.
+Do not open or edit the files of the other builds in work.
 
 ## Mechanics come from the data, not from memory
 
