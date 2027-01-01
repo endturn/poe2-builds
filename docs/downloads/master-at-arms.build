@@ -1,7 +1,7 @@
 {
- "name": "Blade Garden",
+ "name": "Stampede and Aftershock",
  "author": "Low-button builds",
- "description": "Hold one mace slam. Every slam plants blades in the ground, chained lightning charges them, and the charged blades keep zapping whatever stands near.",
+ "description": "Charge into each pack with Stampede and flatten it with one leaping slam. Hold Earthquake on bosses that stand still, with a fuse so short that the Aftershock lands almost at once.",
  "ascendancy": "Duelist1",
  "passives": [
   {
@@ -45,43 +45,39 @@
    ]
   },
   {
-   "id": "strength34",
+   "id": "projectiles7",
    "weapon_set": 0,
    "level_interval": [
     7,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength33_",
+   "id": "projectiles6__",
    "weapon_set": 0,
    "level_interval": [
     8,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength32",
+   "id": "projectiles28_",
    "weapon_set": 0,
    "level_interval": [
     8,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength35",
+   "id": "projectiles4__",
    "weapon_set": 0,
    "level_interval": [
     8,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength36",
+   "id": "dexterity30_",
    "weapon_set": 0,
    "level_interval": [
     9,
@@ -90,15 +86,16 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "two_handed7",
+   "id": "dexterity69",
    "weapon_set": 0,
    "level_interval": [
     10,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "two_handed5_",
+   "id": "melee23_",
    "weapon_set": 0,
    "level_interval": [
     11,
@@ -106,7 +103,7 @@
    ]
   },
   {
-   "id": "two_handed6",
+   "id": "melee24_",
    "weapon_set": 0,
    "level_interval": [
     12,
@@ -114,7 +111,7 @@
    ]
   },
   {
-   "id": "two_handed20",
+   "id": "melee37_",
    "weapon_set": 0,
    "level_interval": [
     13,
@@ -122,23 +119,25 @@
    ]
   },
   {
-   "id": "two_handed17",
+   "id": "strength37",
    "weapon_set": 0,
    "level_interval": [
     13,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "two_handed18",
+   "id": "strength36",
    "weapon_set": 0,
    "level_interval": [
     13,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "two_handed15",
+   "id": "two_handed7",
    "weapon_set": 0,
    "level_interval": [
     14,
@@ -146,10 +145,124 @@
    ]
   },
   {
-   "id": "strength38",
+   "id": "two_handed5_",
    "weapon_set": 0,
    "level_interval": [
     15,
+    100
+   ]
+  },
+  {
+   "id": "two_handed6",
+   "weapon_set": 0,
+   "level_interval": [
+    16,
+    100
+   ]
+  },
+  {
+   "id": "two_handed20",
+   "weapon_set": 0,
+   "level_interval": [
+    17,
+    100
+   ]
+  },
+  {
+   "id": "two_handed17",
+   "weapon_set": 0,
+   "level_interval": [
+    18,
+    100
+   ]
+  },
+  {
+   "id": "two_handed18",
+   "weapon_set": 0,
+   "level_interval": [
+    19,
+    100
+   ]
+  },
+  {
+   "id": "two_handed15",
+   "weapon_set": 0,
+   "level_interval": [
+    20,
+    100
+   ]
+  },
+  {
+   "id": "melee21",
+   "weapon_set": 0,
+   "level_interval": [
+    21,
+    100
+   ]
+  },
+  {
+   "id": "melee22",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "melee36_",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "dexterity70",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "dexterity66",
+   "weapon_set": 0,
+   "level_interval": [
+    23,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "attack7",
+   "weapon_set": 0,
+   "level_interval": [
+    24,
+    100
+   ]
+  },
+  {
+   "id": "attack10",
+   "weapon_set": 0,
+   "level_interval": [
+    25,
+    100
+   ]
+  },
+  {
+   "id": "attack11",
+   "weapon_set": 0,
+   "level_interval": [
+    26,
+    100
+   ]
+  },
+  {
+   "id": "strength38",
+   "weapon_set": 0,
+   "level_interval": [
+    27,
     100
    ],
    "additional_text": "Allocate Strength"
@@ -158,131 +271,13 @@
    "id": "strength39_",
    "weapon_set": 0,
    "level_interval": [
-    16,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength40_",
-   "weapon_set": 0,
-   "level_interval": [
-    17,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength50",
-   "weapon_set": 0,
-   "level_interval": [
-    18,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength79",
-   "weapon_set": 0,
-   "level_interval": [
-    19,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength76",
-   "weapon_set": 0,
-   "level_interval": [
-    20,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes44",
-   "weapon_set": 0,
-   "level_interval": [
-    21,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "duelist27",
-   "weapon_set": 0,
-   "level_interval": [
-    22,
-    100
-   ]
-  },
-  {
-   "id": "duelist21_",
-   "weapon_set": 0,
-   "level_interval": [
-    22,
-    100
-   ]
-  },
-  {
-   "id": "duelist22",
-   "weapon_set": 0,
-   "level_interval": [
-    22,
-    100
-   ]
-  },
-  {
-   "id": "duelist33",
-   "weapon_set": 0,
-   "level_interval": [
-    23,
-    100
-   ]
-  },
-  {
-   "id": "duelist36",
-   "weapon_set": 0,
-   "level_interval": [
-    24,
-    100
-   ]
-  },
-  {
-   "id": "duelist28",
-   "weapon_set": 0,
-   "level_interval": [
-    25,
-    100
-   ]
-  },
-  {
-   "id": "attributes18",
-   "weapon_set": 0,
-   "level_interval": [
-    26,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "duelist57",
-   "weapon_set": 0,
-   "level_interval": [
-    27,
-    100
-   ]
-  },
-  {
-   "id": "duelist58",
-   "weapon_set": 0,
-   "level_interval": [
     28,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "duelist64",
+   "id": "armour_break28",
    "weapon_set": 0,
    "level_interval": [
     29,
@@ -290,7 +285,7 @@
    ]
   },
   {
-   "id": "duelist30",
+   "id": "armour_break29",
    "weapon_set": 0,
    "level_interval": [
     29,
@@ -298,7 +293,7 @@
    ]
   },
   {
-   "id": "duelist_mercenary_notable1",
+   "id": "armour_break37",
    "weapon_set": 0,
    "level_interval": [
     29,
@@ -306,7 +301,7 @@
    ]
   },
   {
-   "id": "armour_and_evasion4",
+   "id": "two_handed14",
    "weapon_set": 0,
    "level_interval": [
     30,
@@ -314,12 +309,13 @@
    ]
   },
   {
-   "id": "armour_and_evasion13",
+   "id": "dexterity65_",
    "weapon_set": 0,
    "level_interval": [
     31,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
    "id": "AscendancyDuelist1Style1Choice1Small2",
@@ -338,67 +334,66 @@
    ]
   },
   {
-   "id": "strength31",
+   "id": "accuracy24",
    "weapon_set": 0,
    "level_interval": [
     32,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength86",
+   "id": "accuracy15",
    "weapon_set": 0,
    "level_interval": [
     33,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength27",
+   "id": "accuracy27",
    "weapon_set": 0,
    "level_interval": [
     34,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength24_",
+   "id": "accuracy19",
    "weapon_set": 0,
    "level_interval": [
     35,
     100
+   ]
+  },
+  {
+   "id": "strength40_",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
    ],
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "marauder_brute_notable2",
+   "id": "strength41",
    "weapon_set": 0,
    "level_interval": [
     36,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "armour14",
+   "id": "strength42",
    "weapon_set": 0,
    "level_interval": [
     36,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "armour35",
-   "weapon_set": 0,
-   "level_interval": [
-    36,
-    100
-   ]
-  },
-  {
-   "id": "attributes17_",
+   "id": "strength22",
    "weapon_set": 0,
    "level_interval": [
     37,
@@ -407,7 +402,7 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "attributes85",
+   "id": "strength21",
    "weapon_set": 0,
    "level_interval": [
     38,
@@ -416,61 +411,39 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "strength71",
+   "id": "two_handed1",
    "weapon_set": 0,
    "level_interval": [
     39,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "attributes6",
+   "id": "two_handed2",
    "weapon_set": 0,
    "level_interval": [
     40,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength70",
+   "id": "two_handed3",
    "weapon_set": 0,
    "level_interval": [
     41,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength69",
+   "id": "two_handed4",
    "weapon_set": 0,
    "level_interval": [
     42,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "attributes71",
-   "weapon_set": 0,
-   "level_interval": [
-    43,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength65_",
-   "weapon_set": 0,
-   "level_interval": [
-    43,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "armour23",
+   "id": "two_handed8",
    "weapon_set": 0,
    "level_interval": [
     43,
@@ -478,20 +451,38 @@
    ]
   },
   {
-   "id": "armour25",
+   "id": "armour_and_evasion4",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion13",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "strength15",
    "weapon_set": 0,
    "level_interval": [
     44,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "armour33",
+   "id": "attributes32",
    "weapon_set": 0,
    "level_interval": [
     45,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
    "id": "AscendancyDuelist1Style1Choice2Small1",
@@ -518,73 +509,84 @@
    ]
   },
   {
-   "id": "armour47",
+   "id": "attributes48",
    "weapon_set": 0,
    "level_interval": [
     46,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "armour46",
+   "id": "strength68",
    "weapon_set": 0,
    "level_interval": [
     47,
     100
-   ]
-  },
-  {
-   "id": "armour48",
-   "weapon_set": 0,
-   "level_interval": [
-    48,
-    100
-   ]
-  },
-  {
-   "id": "armour49",
-   "weapon_set": 0,
-   "level_interval": [
-    48,
-    100
-   ]
-  },
-  {
-   "id": "strength23",
-   "weapon_set": 0,
-   "level_interval": [
-    48,
-    100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "strength22",
+   "id": "slow_attacks2_",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "slow_attacks3",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "slow_attacks5",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "slow_attacks10",
    "weapon_set": 0,
    "level_interval": [
     49,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "armour19",
+   "id": "strength67",
    "weapon_set": 0,
    "level_interval": [
     50,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "armour8",
+   "id": "attributes71",
    "weapon_set": 0,
    "level_interval": [
     51,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "armour11",
+   "id": "strength65_",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "armour23",
    "weapon_set": 0,
    "level_interval": [
     52,
@@ -592,7 +594,7 @@
    ]
   },
   {
-   "id": "armour12",
+   "id": "armour25",
    "weapon_set": 0,
    "level_interval": [
     52,
@@ -600,15 +602,7 @@
    ]
   },
   {
-   "id": "fire56",
-   "weapon_set": 0,
-   "level_interval": [
-    52,
-    100
-   ]
-  },
-  {
-   "id": "fire55",
+   "id": "armour33",
    "weapon_set": 0,
    "level_interval": [
     53,
@@ -616,15 +610,16 @@
    ]
   },
   {
-   "id": "fire57",
+   "id": "strength19",
    "weapon_set": 0,
    "level_interval": [
     54,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "duelist105",
+   "id": "melee19",
    "weapon_set": 0,
    "level_interval": [
     55,
@@ -632,7 +627,7 @@
    ]
   },
   {
-   "id": "duelist93",
+   "id": "melee56",
    "weapon_set": 0,
    "level_interval": [
     56,
@@ -640,7 +635,7 @@
    ]
   },
   {
-   "id": "duelist74",
+   "id": "melee55",
    "weapon_set": 0,
    "level_interval": [
     56,
@@ -648,7 +643,7 @@
    ]
   },
   {
-   "id": "duelist77",
+   "id": "melee54",
    "weapon_set": 0,
    "level_interval": [
     56,
@@ -656,7 +651,7 @@
    ]
   },
   {
-   "id": "duelist76",
+   "id": "marauder_brute_notable1",
    "weapon_set": 0,
    "level_interval": [
     57,
@@ -664,7 +659,7 @@
    ]
   },
   {
-   "id": "duelist52",
+   "id": "armour5",
    "weapon_set": 0,
    "level_interval": [
     58,
@@ -672,16 +667,7 @@
    ]
   },
   {
-   "id": "strength21",
-   "weapon_set": 0,
-   "level_interval": [
-    59,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "two_handed1",
+   "id": "armour35",
    "weapon_set": 0,
    "level_interval": [
     59,
@@ -689,7 +675,7 @@
    ]
   },
   {
-   "id": "two_handed2",
+   "id": "area_attacks20",
    "weapon_set": 0,
    "level_interval": [
     59,
@@ -697,7 +683,15 @@
    ]
   },
   {
-   "id": "two_handed3",
+   "id": "area_attacks21",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "area_attacks22",
    "weapon_set": 0,
    "level_interval": [
     60,
@@ -705,7 +699,7 @@
    ]
   },
   {
-   "id": "two_handed4",
+   "id": "area_attacks28",
    "weapon_set": 0,
    "level_interval": [
     61,
@@ -713,7 +707,7 @@
    ]
   },
   {
-   "id": "two_handed8",
+   "id": "area_attacks24",
    "weapon_set": 0,
    "level_interval": [
     62,
@@ -721,16 +715,15 @@
    ]
   },
   {
-   "id": "attributes59_",
+   "id": "area_attacks32",
    "weapon_set": 0,
    "level_interval": [
     62,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "strength75",
+   "id": "strength69",
    "weapon_set": 0,
    "level_interval": [
     62,
@@ -739,7 +732,7 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "attributes82",
+   "id": "strength70",
    "weapon_set": 0,
    "level_interval": [
     63,
@@ -748,172 +741,43 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "strength73",
+   "id": "attributes6",
    "weapon_set": 0,
    "level_interval": [
     64,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "accuracy42",
-   "weapon_set": 0,
-   "level_interval": [
-    64,
-    100
-   ]
-  },
-  {
-   "id": "accuracy44",
-   "weapon_set": 0,
-   "level_interval": [
-    64,
-    100
-   ]
-  },
-  {
-   "id": "accuracy45_",
-   "weapon_set": 0,
-   "level_interval": [
-    65,
-    100
-   ]
-  },
-  {
-   "id": "AscendancyDuelist1Style1Choice2Small2",
-   "weapon_set": 0,
-   "level_interval": [
-    65,
-    100
-   ]
-  },
-  {
-   "id": "AscendancyDuelist1Style3Choice2Notable3",
-   "weapon_set": 0,
-   "level_interval": [
-    65,
-    100
-   ]
-  },
-  {
-   "id": "strength85",
-   "weapon_set": 0,
-   "level_interval": [
-    66,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength84",
-   "weapon_set": 0,
-   "level_interval": [
-    67,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes7",
-   "weapon_set": 0,
-   "level_interval": [
-    68,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength83",
-   "weapon_set": 0,
-   "level_interval": [
-    69,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength81",
-   "weapon_set": 0,
-   "level_interval": [
-    70,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "dexterity77",
-   "weapon_set": 0,
-   "level_interval": [
-    71,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes8_",
-   "weapon_set": 0,
-   "level_interval": [
-    72,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "lightning24",
-   "weapon_set": 0,
-   "level_interval": [
-    73,
-    100
-   ]
-  },
-  {
-   "id": "lightning25",
-   "weapon_set": 0,
-   "level_interval": [
-    74,
-    100
-   ]
-  },
-  {
-   "id": "lightning26_",
-   "weapon_set": 0,
-   "level_interval": [
-    75,
-    100
-   ]
-  },
-  {
-   "id": "lightning35",
-   "weapon_set": 0,
-   "level_interval": [
-    75,
-    100
-   ]
-  },
-  {
-   "id": "attributes58",
-   "weapon_set": 0,
-   "level_interval": [
-    76,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes48",
-   "weapon_set": 0,
-   "level_interval": [
-    77,
     100
    ],
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "passive_keystone_unwavering_stance_",
+   "id": "armour47",
    "weapon_set": 0,
    "level_interval": [
-    78,
+    64,
+    100
+   ]
+  },
+  {
+   "id": "armour46",
+   "weapon_set": 0,
+   "level_interval": [
+    64,
+    100
+   ]
+  },
+  {
+   "id": "armour48",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
+    100
+   ]
+  },
+  {
+   "id": "armour49",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
     100
    ]
   },
@@ -921,7 +785,7 @@
    "id": "AscendancyDuelist1Style1Choice1Small3",
    "weapon_set": 0,
    "level_interval": [
-    75,
+    65,
     100
    ]
   },
@@ -929,71 +793,15 @@
    "id": "AscendancyDuelist1ThreeWeaponSetsNode_",
    "weapon_set": 0,
    "level_interval": [
-    75,
+    65,
     100
    ]
   },
   {
-   "id": "duelist86",
+   "id": "passive_keystone_unwavering_stance_",
    "weapon_set": 0,
    "level_interval": [
-    79,
-    100
-   ]
-  },
-  {
-   "id": "duelist94",
-   "weapon_set": 0,
-   "level_interval": [
-    80,
-    100
-   ]
-  },
-  {
-   "id": "duelist87",
-   "weapon_set": 0,
-   "level_interval": [
-    81,
-    100
-   ]
-  },
-  {
-   "id": "duelist48",
-   "weapon_set": 0,
-   "level_interval": [
-    82,
-    100
-   ]
-  },
-  {
-   "id": "armour42",
-   "weapon_set": 0,
-   "level_interval": [
-    83,
-    100
-   ]
-  },
-  {
-   "id": "armour43",
-   "weapon_set": 0,
-   "level_interval": [
-    84,
-    100
-   ]
-  },
-  {
-   "id": "armour44",
-   "weapon_set": 0,
-   "level_interval": [
-    85,
-    100
-   ]
-  },
-  {
-   "id": "armour45_",
-   "weapon_set": 0,
-   "level_interval": [
-    86,
+    66,
     100
    ]
   },
@@ -1001,7 +809,7 @@
    "id": "armour27",
    "weapon_set": 0,
    "level_interval": [
-    87,
+    67,
     100
    ]
   },
@@ -1009,12 +817,189 @@
    "id": "armour34",
    "weapon_set": 0,
    "level_interval": [
+    68,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion30_",
+   "weapon_set": 0,
+   "level_interval": [
+    69,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion32",
+   "weapon_set": 0,
+   "level_interval": [
+    70,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion29",
+   "weapon_set": 0,
+   "level_interval": [
+    71,
+    100
+   ]
+  },
+  {
+   "id": "armour_and_evasion34",
+   "weapon_set": 0,
+   "level_interval": [
+    72,
+    100
+   ]
+  },
+  {
+   "id": "armour19",
+   "weapon_set": 0,
+   "level_interval": [
+    73,
+    100
+   ]
+  },
+  {
+   "id": "armour8",
+   "weapon_set": 0,
+   "level_interval": [
+    74,
+    100
+   ]
+  },
+  {
+   "id": "strength50",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "fire56",
+   "weapon_set": 0,
+   "level_interval": [
+    76,
+    100
+   ]
+  },
+  {
+   "id": "fire55",
+   "weapon_set": 0,
+   "level_interval": [
+    77,
+    100
+   ]
+  },
+  {
+   "id": "fire57",
+   "weapon_set": 0,
+   "level_interval": [
+    78,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDuelist1Style1Choice2Small2",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDuelist1Style3Choice2Notable3",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "armour11",
+   "weapon_set": 0,
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "id": "armour12",
+   "weapon_set": 0,
+   "level_interval": [
+    80,
+    100
+   ]
+  },
+  {
+   "id": "armour20",
+   "weapon_set": 0,
+   "level_interval": [
+    81,
+    100
+   ]
+  },
+  {
+   "id": "armour22",
+   "weapon_set": 0,
+   "level_interval": [
+    82,
+    100
+   ]
+  },
+  {
+   "id": "armour32",
+   "weapon_set": 0,
+   "level_interval": [
+    83,
+    100
+   ]
+  },
+  {
+   "id": "armour42",
+   "weapon_set": 0,
+   "level_interval": [
+    84,
+    100
+   ]
+  },
+  {
+   "id": "armour43",
+   "weapon_set": 0,
+   "level_interval": [
+    85,
+    100
+   ]
+  },
+  {
+   "id": "armour44",
+   "weapon_set": 0,
+   "level_interval": [
+    86,
+    100
+   ]
+  },
+  {
+   "id": "armour45_",
+   "weapon_set": 0,
+   "level_interval": [
+    87,
+    100
+   ]
+  },
+  {
+   "id": "strength106",
+   "weapon_set": 0,
+   "level_interval": [
     88,
     100
    ]
   },
   {
-   "id": "two_handed14",
+   "id": "strength102",
    "weapon_set": 0,
    "level_interval": [
     89,
@@ -1022,23 +1007,77 @@
    ]
   },
   {
-   "id": "strength64",
+   "id": "area_attacks25_",
    "weapon_set": 0,
    "level_interval": [
     90,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   }
  ],
  "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemRollingSlam",
+   "level_interval": [
+    1,
+    15
+   ],
+   "additional_text": "Level 5. Two slams in one press. The second does about twice the damage of the first.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "level_interval": [
+      1,
+      15
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspiration",
+     "level_interval": [
+      1,
+      15
+     ]
+    }
+   ]
+  },
   {
    "id": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
    "level_interval": [
     1,
     100
    ],
-   "additional_text": "Level 20. Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
+   "additional_text": "Level 20. A kill with enough overkill Ignites enemies nearby. Not in the printed damage."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemLeapSlam",
+   "level_interval": [
+    16,
+    31
+   ],
+   "additional_text": "Level 9. From level 22 until Stampede at 41. Jump into the middle of the pack.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      16,
+      31
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "level_interval": [
+      16,
+      31
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspiration",
+     "level_interval": [
+      16,
+      31
+     ]
+    }
+   ]
   },
   {
    "id": "Metadata/Items/Gems/SkillGemEarthquake",
@@ -1046,13 +1085,13 @@
     16,
     100
    ],
-   "additional_text": "Level 20. Held: your one button. Fifth socket with a Perfect Jeweller's Orb: Heavy Swing.",
+   "additional_text": "Level 20. Held on bosses that stand still. The Aftershock lands 0.8 seconds after the slam with Short Fuse II.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gem/SupportGemLivingLightning",
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
      "level_interval": [
       16,
-      31
+      53
      ]
     },
     {
@@ -1066,11 +1105,70 @@
      "id": "Metadata/Items/Gem/SupportGemExpedite",
      "level_interval": [
       16,
+      31
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemHeavySwing",
+     "level_interval": [
+      32,
       100
      ]
     },
     {
-     "id": "Metadata/Items/Gem/SupportGemLivingLightningTwo",
+     "id": "Metadata/Items/Gem/SupportGemExpediteTwo",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemAftershockTwo",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityThree",
+     "level_interval": [
+      54,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemHeft",
+     "level_interval": [
+      79,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemStampede",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Level 20. Press it at the middle of the pack. The slam at the end does the killing. Heavy Swing has no downside here, because attack speed does not affect the charge. Momentum gives 40% more damage after 2 metres of movement; Path of Building does not count it here.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      32,
+      53
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemHeavySwing",
+     "level_interval": [
+      32,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
      "level_interval": [
       32,
       100
@@ -1079,21 +1177,54 @@
     {
      "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
      "level_interval": [
-      32,
+      46,
       100
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemHeavySwing",
+     "id": "Metadata/Items/Gems/SupportGemBrutalityThree",
      "level_interval": [
-      46,
-      53
+      54,
+      100
      ]
     },
     {
-     "id": "Metadata/Items/Gem/SupportGemRageforgedTwo",
+     "id": "Metadata/Items/Gems/SupportGemMomentum",
      "level_interval": [
-      54,
+      79,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWarBanner",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Level 4. Place it when its Glory is full: 25% more Attack damage and 25% increased Attack Speed for 10 seconds. Stays at level 4: higher levels need Dexterity. The page estimate counts it for the part of the fight it is up."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Level 20. Heals you and removes Curses and Elemental Ailments about every 8 seconds."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemLeapSlam",
+   "level_interval": [
+    79,
+    100
+   ],
+   "additional_text": "Level 20. For a boss that keeps moving. Land within 1 metre of it: Close Combat II gives its full 30% there and nothing from 3.5 metres. Not in the printed damage.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityThree",
+     "level_interval": [
+      79,
       100
      ]
     },
@@ -1103,21 +1234,25 @@
       79,
       100
      ]
-    }
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
-   "level_interval": [
-    32,
-    100
-   ],
-   "additional_text": "Level 20. Automatic. 70 Spirit with Vitality II, which regenerates 2% of Life per second. Time of Need heals and removes curses and ailments.",
-   "support_skills": [
+    },
     {
-     "id": "Metadata/Items/Gems/SupportGemVitalityTwo",
+     "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
      "level_interval": [
-      54,
+      79,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "level_interval": [
+      79,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemHeft",
+     "level_interval": [
+      79,
       100
      ]
     }
@@ -1127,7 +1262,7 @@
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Forge Maul}}\n<grey>{Crushes Enemies on Hit}\n<grey>{50% increased Physical Damage}\n<grey>{Adds 6 to 11 Physical Damage}\n<grey>{+45 to Accuracy Rating}\n\nForge Maul (level 11) with increased and added Physical Damage and Accuracy. Two Lesser Iron Runes.",
+   "additional_text": "<yellow>{<b>{Forge Maul}}\n<grey>{Crushes Enemies on Hit}\n<grey>{55% increased Physical Damage}\n<grey>{Adds 5 to 9 Physical Damage}\n<grey>{9% increased Attack Speed}\n\nForge Maul (level 11). Physical Damage before anything else.",
    "level_interval": [
     1,
     15
@@ -1135,7 +1270,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Iron Cuirass}}\n<grey>{+25 to maximum Life}\n<grey>{20% increased Armour}\n<grey>{+12% to Fire Resistance}\n\nIron Cuirass: Life, Armour, a resistance.",
+   "additional_text": "<blue>{<b>{Iron Cuirass}}\n<grey>{+25 to maximum Life}\n<grey>{+12% to Lightning Resistance}\n\nThe Strength base with the most Armour you can wear. Life first, then increased Armour, then the resistance you miss.",
    "level_interval": [
     1,
     15
@@ -1143,7 +1278,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<blue>{<b>{Soldier Greathelm}}\n<grey>{+25 to maximum Life}\n<grey>{+9% to Cold Resistance}\n\nLife and a resistance.",
+   "additional_text": "<blue>{<b>{Soldier Greathelm}}\n<grey>{+24 to maximum Life}\n<grey>{+12% to Fire Resistance}\n\nLife and two resistances. Increased Armour as well in maps.",
    "level_interval": [
     1,
     15
@@ -1151,7 +1286,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Riveted Mitts}}\n<grey>{Adds 3 to 5 Physical Damage to Attacks}\n<grey>{+24 to maximum Life}\n<grey>{+45 to Accuracy Rating}\n\nAdded Physical Damage, Life, Accuracy.",
+   "additional_text": "<blue>{<b>{Riveted Mitts}}\n<grey>{Adds 2 to 5 Physical Damage to Attacks}\n<grey>{+1 to Level of all Melee Skills}\n\n+ to Level of all Melee Skills at every stage. Life and a resistance after it.",
    "level_interval": [
     1,
     15
@@ -1159,15 +1294,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Iron Greaves}}\n<grey>{10% increased Movement Speed}\n<grey>{+24 to maximum Life}\n<grey>{+9% to Lightning Resistance}\n\nMovement speed and Life.",
-   "level_interval": [
-    1,
-    15
-   ]
-  },
-  {
-   "inventory_id": "Belt1",
-   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{+25 to maximum Life}\n<grey>{+10 to Strength}\n\nLife and Strength.",
+   "additional_text": "<blue>{<b>{Iron Greaves}}\n<grey>{10% increased Movement Speed}\n<grey>{+12% to Lightning Resistance}\n\nMovement speed first, then life and resistances.",
    "level_interval": [
     1,
     15
@@ -1175,7 +1302,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+24 to maximum Life}\n<grey>{+1 to Level of all Melee Skills}\n<grey>{+45 to Accuracy Rating}\n\nAmber Amulet: Life, Accuracy, + to Level of all Melee Skills.",
+   "additional_text": "<blue>{<b>{Amber Amulet}}\n<grey>{+12 to Strength}\n<grey>{+24 to maximum Life}\n<grey>{+1 to Level of all Melee Skills}\n\nAmber Amulet with life and + to Level of all Melee Skills.",
    "level_interval": [
     1,
     15
@@ -1183,7 +1310,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{Adds 3 to 5 Physical Damage to Attacks}\n<grey>{+24 to maximum Life}\n<grey>{+45 to Accuracy Rating}\n\nIron Ring: added Physical Damage, Life, Accuracy.",
+   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{Adds 2 to 5 Physical Damage to Attacks}\n<grey>{+12% to Cold Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
    "level_interval": [
     1,
     15
@@ -1191,7 +1318,15 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{Adds 3 to 5 Physical Damage to Attacks}\n<grey>{+24 to maximum Life}\n<grey>{+9% to Fire Resistance}\n\nIron Ring: added Physical Damage, Life, a resistance.",
+   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{Adds 2 to 5 Physical Damage to Attacks}\n<grey>{+12% to Fire Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
+   "level_interval": [
+    1,
+    15
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{+25 to maximum Life}\n<grey>{+12% to Cold Resistance}\n\nAny belt with life and a resistance. Plate Belts come in Act 2.",
    "level_interval": [
     1,
     15
@@ -1199,7 +1334,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Greater Life Flask}}\n\nLife flask. Upgrade the base when you can.",
+   "additional_text": "<white>{<b>{Medium Life Flask}}\n\nThe newest life flask your level allows.",
    "level_interval": [
     1,
     15
@@ -1207,7 +1342,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Greater Mana Flask}}\n\nMana flask. Upgrade the base each act.",
+   "additional_text": "<white>{<b>{Medium Mana Flask}}\n\nThe newest mana flask your level allows. Use it on long boss fights in the campaign.",
    "slot_x": 1,
    "level_interval": [
     1,
@@ -1216,7 +1351,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Temple Maul}}\n<grey>{72% increased Physical Damage}\n<grey>{Adds 9 to 17 Physical Damage}\n<grey>{Leeches 5.4% of Physical Damage as Mana}\n\nTemple Maul (level 28) with physical damage and Mana leech. One Lesser Storm Rune, one Lesser Vision Rune. Before it a Cultist Greathammer (22).",
+   "additional_text": "<yellow>{<b>{Temple Maul}}\n<grey>{74% increased Physical Damage}\n<grey>{Adds 9 to 16 Physical Damage}\n<grey>{Leeches 5.5% of Physical Damage as Mana}\n\nTemple Maul (level 28). Mana leech here pays for your slams.",
    "level_interval": [
     16,
     31
@@ -1224,7 +1359,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Steel Plate}}\n<grey>{+50 to maximum Life}\n<grey>{36% increased Armour}\n<grey>{+88 to Armour}\n\nSteel Plate (level 27): Life, increased and flat Armour, 20% quality. One Body Rune, one Storm Rune.",
+   "additional_text": "<yellow>{<b>{Steel Plate}}\n<grey>{+50 to maximum Life}\n<grey>{+18% to Lightning Resistance}\n<grey>{+17% to Fire Resistance}\n\nThe Strength base with the most Armour you can wear. Life first, then increased Armour, then the resistance you miss.",
    "level_interval": [
     16,
     31
@@ -1232,7 +1367,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Spired Greathelm}}\n<grey>{+50 to maximum Life}\n<grey>{+19% to Fire Resistance}\n<grey>{+19% to Lightning Resistance}\n\nLife, fire and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Spired Greathelm}}\n<grey>{+48 to maximum Life}\n<grey>{+18% to Fire Resistance}\n<grey>{+17% to Cold Resistance}\n\nLife and two resistances. Increased Armour as well in maps.",
    "level_interval": [
     16,
     31
@@ -1240,7 +1375,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Bolstered Mitts}}\n<grey>{+100 to Accuracy Rating}\n<grey>{+50 to maximum Life}\n<grey>{+18% to Cold Resistance}\n\nAccuracy, Life and cold resistance.",
+   "additional_text": "<yellow>{<b>{Bolstered Mitts}}\n<grey>{Adds 3 to 6 Physical Damage to Attacks}\n<grey>{+1 to Level of all Melee Skills}\n<grey>{+18% to Lightning Resistance}\n\n+ to Level of all Melee Skills at every stage. Life and a resistance after it.",
    "level_interval": [
     16,
     31
@@ -1248,15 +1383,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Trimmed Greaves}}\n<grey>{15% increased Movement Speed}\n<grey>{+19% to Fire Resistance}\n<grey>{+18% to Cold Resistance}\n\nMovement speed, fire and cold resistance. A Body Rune.",
-   "level_interval": [
-    16,
-    31
-   ]
-  },
-  {
-   "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+150 to Armour}\n<grey>{+50 to maximum Life}\n<grey>{+17% to Cold Resistance}\n<grey>{+18% to Lightning Resistance}\n\nPlate Belt: Life and resistances.",
+   "additional_text": "<yellow>{<b>{Trimmed Greaves}}\n<grey>{15% increased Movement Speed}\n<grey>{+42 to maximum Life}\n<grey>{+18% to Cold Resistance}\n\nMovement speed first, then life and resistances.",
    "level_interval": [
     16,
     31
@@ -1264,7 +1391,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+50 to maximum Life}\n<grey>{+16 to Intelligence}\n<grey>{25% increased Mana Regeneration Rate}\n\nAzure Amulet: Mana regeneration, Life, Intelligence.",
+   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+12 to Strength}\n<grey>{+48 to maximum Life}\n<grey>{+1 to Level of all Melee Skills}\n<grey>{+7% to all Elemental Resistances}\n\nAmber Amulet with life and + to Level of all Melee Skills.",
    "level_interval": [
     16,
     31
@@ -1272,7 +1399,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Lazuli Ring}}\n<grey>{+25 to maximum Mana}\n<grey>{+50 to maximum Mana}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+17% to Fire Resistance}\n\nLazuli Ring: Mana, Mana regeneration and a resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{Adds 3 to 6 Physical Damage to Attacks}\n<grey>{+42 to maximum Life}\n<grey>{+17% to Lightning Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
    "level_interval": [
     16,
     31
@@ -1280,7 +1407,15 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+50 to maximum Life}\n<grey>{+16% to Cold Resistance}\n<grey>{+17% to Fire Resistance}\n\nTopaz Ring with Life and resistances.",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{Adds 3 to 6 Physical Damage to Attacks}\n<grey>{+42 to maximum Life}\n<grey>{+17% to Lightning Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
+   "level_interval": [
+    16,
+    31
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+150 to Armour}\n<grey>{+50 to maximum Life}\n<grey>{+17% to Cold Resistance}\n<grey>{+18% to Fire Resistance}\n\nPlate Belt with life and resistances.",
    "level_interval": [
     16,
     31
@@ -1288,7 +1423,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Colossal Life Flask}}\n\nLife flask. Upgrade the base when you can.",
+   "additional_text": "<white>{<b>{Giant Life Flask}}\n\nThe newest life flask your level allows.",
    "level_interval": [
     16,
     31
@@ -1296,7 +1431,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Colossal Mana Flask}}\n\nMana flask. Upgrade the base each act.",
+   "additional_text": "<white>{<b>{Giant Mana Flask}}\n\nThe newest mana flask your level allows. Use it on long boss fights in the campaign.",
    "slot_x": 1,
    "level_interval": [
     16,
@@ -1305,7 +1440,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Thawing Charm}}\n\nThawing Charm: removes Freeze by itself.",
+   "additional_text": "<white>{<b>{Stone Charm}}\n\nStone Charm against Stuns.",
    "slot_x": 2,
    "level_interval": [
     16,
@@ -1314,7 +1449,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Pointed Maul}}\n<grey>{96% increased Physical Damage}\n<grey>{Adds 13 to 23 Physical Damage}\n<grey>{Leeches 6.4% of Physical Damage as Mana}\n\nPointed Maul (level 45) with physical damage and Mana leech. One Storm Rune, one Vision Rune. Any good mace from 33 on works before it.",
+   "additional_text": "<yellow>{<b>{Leaden Greathammer}}\n<grey>{97% increased Physical Damage}\n<grey>{Adds 13 to 22 Physical Damage}\n<grey>{Leeches 6.5% of Physical Damage as Mana}\n\nLeaden Greathammer (level 33). Keep the mana leech.",
    "level_interval": [
     32,
     45
@@ -1322,7 +1457,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Vaal Cuirass}}\n<grey>{+88 to maximum Life}\n<grey>{50% increased Armour}\n<grey>{+24% to Fire Resistance}\n\nVaal Cuirass: Life, increased Armour, fire resistance. Two Body Runes.",
+   "additional_text": "<yellow>{<b>{Vaal Cuirass}}\n<grey>{+88 to maximum Life}\n<grey>{50% increased Armour}\n<grey>{+24% to Fire Resistance}\n\nThe Strength base with the most Armour you can wear. Life first, then increased Armour, then the resistance you miss.",
    "level_interval": [
     32,
     45
@@ -1330,7 +1465,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Warrior Greathelm}}\n<grey>{+88 to maximum Life}\n<grey>{+23% to Cold Resistance}\n<grey>{+24% to Lightning Resistance}\n\nLife, cold and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Warrior Greathelm}}\n<grey>{+88 to maximum Life}\n<grey>{+23% to Cold Resistance}\n<grey>{+24% to Lightning Resistance}\n\nLife and two resistances. Increased Armour as well in maps.",
    "level_interval": [
     32,
     45
@@ -1338,7 +1473,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Moulded Mitts}}\n<grey>{+145 to Accuracy Rating}\n<grey>{+85 to maximum Life}\n<grey>{+13% to Chaos Resistance}\n\nAccuracy, Life, chaos resistance. A Body Rune.",
+   "additional_text": "<yellow>{<b>{Moulded Mitts}}\n<grey>{+82 to maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+22% to Lightning Resistance}\n\n+ to Level of all Melee Skills at every stage. Life and a resistance after it.",
    "level_interval": [
     32,
     45
@@ -1346,15 +1481,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Stone Greaves}}\n<grey>{20% increased Movement Speed}\n<grey>{+85 to maximum Life}\n<grey>{+13% to Chaos Resistance}\n\nMovement speed, Life, chaos resistance.",
-   "level_interval": [
-    32,
-    45
-   ]
-  },
-  {
-   "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+88 to maximum Life}\n<grey>{+23% to Cold Resistance}\n<grey>{+24% to Lightning Resistance}\n\nPlate Belt: Life and resistances.",
+   "additional_text": "<yellow>{<b>{Stone Greaves}}\n<grey>{20% increased Movement Speed}\n<grey>{+85 to maximum Life}\n<grey>{+13% to Chaos Resistance}\n\nMovement speed first: it makes the charge itself faster. Then life and resistances.",
    "level_interval": [
     32,
     45
@@ -1362,7 +1489,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+85 to maximum Life}\n<grey>{+24 to Intelligence}\n<grey>{25% increased Mana Regeneration Rate}\n\nAzure Amulet: Mana regeneration, Life, Intelligence.",
+   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+82 to maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+8% to all Elemental Resistances}\n\nAmber Amulet with life and + to Level of all Melee Skills.",
    "level_interval": [
     32,
     45
@@ -1370,7 +1497,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+85 to maximum Life}\n<grey>{+13% to Chaos Resistance}\n<grey>{+23% to Cold Resistance}\n\nRuby Ring: Life, chaos and cold resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+85 to maximum Life}\n<grey>{+13% to Chaos Resistance}\n<grey>{+23% to Cold Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
    "level_interval": [
     32,
     45
@@ -1378,7 +1505,15 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+85 to maximum Life}\n<grey>{+23% to Cold Resistance}\n<grey>{+24% to Fire Resistance}\n\nTopaz Ring: Life, cold and fire resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+85 to maximum Life}\n<grey>{+23% to Cold Resistance}\n<grey>{+24% to Fire Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+88 to maximum Life}\n<grey>{+23% to Cold Resistance}\n<grey>{+24% to Lightning Resistance}\n\nPlate Belt with life and resistances.",
    "level_interval": [
     32,
     45
@@ -1386,7 +1521,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Gargantuan Life Flask}}\n\nLife flask. Upgrade the base when you can.",
+   "additional_text": "<white>{<b>{Colossal Life Flask}}\n\nThe newest life flask your level allows.",
    "level_interval": [
     32,
     45
@@ -1394,7 +1529,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Gargantuan Mana Flask}}\n\nMana flask. Upgrade the base each act.",
+   "additional_text": "<white>{<b>{Colossal Mana Flask}}\n\nThe newest mana flask your level allows. Use it on long boss fights in the campaign.",
    "slot_x": 1,
    "level_interval": [
     32,
@@ -1403,7 +1538,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Stone Charm}}\n\nStone Charm: breaks Stun by itself.",
+   "additional_text": "<white>{<b>{Thawing Charm}}\n\nThawing Charm against Freeze.",
    "slot_x": 3,
    "level_interval": [
     32,
@@ -1412,7 +1547,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Totemic Greatclub}}\n<grey>{Warcries Empower an additional Attack}\n<grey>{120% increased Physical Damage}\n<grey>{Adds 16 to 28 Physical Damage}\n<grey>{Leeches 6.6% of Physical Damage as Mana}\n\nTotemic Greatclub (level 50) with physical damage and Mana leech. One Iron Rune, one Storm Rune.",
+   "additional_text": "<yellow>{<b>{Totemic Greatclub}}\n<grey>{120% increased Physical Damage}\n<grey>{Adds 16 to 27 Physical Damage}\n<grey>{+3 to Level of all Melee Skills}\n\nTotemic Greatclub (level 50). The mana leech moves to the gloves for two stages.",
    "level_interval": [
     46,
     53
@@ -1420,7 +1555,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Chieftain Cuirass}}\n<grey>{+110 to maximum Life}\n<grey>{62% increased Armour}\n<grey>{+28% to Fire Resistance}\n\nChieftain Cuirass: Life, increased Armour, fire resistance. Two Body Runes.",
+   "additional_text": "<yellow>{<b>{Chieftain Cuirass}}\n<grey>{+110 to maximum Life}\n<grey>{62% increased Armour}\n<grey>{+28% to Fire Resistance}\n\nThe Strength base with the most Armour you can wear. Life first, then increased Armour, then the resistance you miss.",
    "level_interval": [
     46,
     53
@@ -1428,7 +1563,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Commander Greathelm}}\n<grey>{+110 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+28% to Lightning Resistance}\n\nLife, cold and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Commander Greathelm}}\n<grey>{+110 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+28% to Lightning Resistance}\n\nLife and two resistances. Increased Armour as well in maps.",
    "level_interval": [
     46,
     53
@@ -1436,7 +1571,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Plated Mitts}}\n<grey>{+200 to Accuracy Rating}\n<grey>{+108 to maximum Life}\n<grey>{61% increased Armour}\n\nAccuracy, Life, increased Armour.",
+   "additional_text": "<yellow>{<b>{Detailed Mitts}}\n<grey>{Adds 6 to 11 Physical Damage to Attacks}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{Leech 6.5% of Physical Attack Damage as Mana}\n\n+ to Level of all Melee Skills and mana leech. The mace has no leech at this stage.",
    "level_interval": [
     46,
     53
@@ -1444,15 +1579,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Plated Greaves}}\n<grey>{25% increased Movement Speed}\n<grey>{+108 to maximum Life}\n<grey>{+13% to Chaos Resistance}\n\nMovement speed, Life, chaos resistance.",
-   "level_interval": [
-    46,
-    53
-   ]
-  },
-  {
-   "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+110 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+28% to Lightning Resistance}\n\nPlate Belt: Life and resistances.",
+   "additional_text": "<yellow>{<b>{Plated Greaves}}\n<grey>{25% increased Movement Speed}\n<grey>{+108 to maximum Life}\n<grey>{+13% to Chaos Resistance}\n\nMovement speed first: it makes the charge itself faster. Then life and resistances.",
    "level_interval": [
     46,
     53
@@ -1460,7 +1587,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+108 to maximum Life}\n<grey>{+13% to Chaos Resistance}\n<grey>{+22 to Intelligence}\n\nAmber Amulet: Life, chaos resistance, Intelligence.",
+   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+104 to maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+11% to all Elemental Resistances}\n\nAmber Amulet with life and + to Level of all Melee Skills.",
    "level_interval": [
     46,
     53
@@ -1468,7 +1595,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+108 to maximum Life}\n<grey>{+13% to Chaos Resistance}\n<grey>{+28% to Cold Resistance}\n\nRuby Ring: Life, chaos and cold resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+108 to maximum Life}\n<grey>{+13% to Chaos Resistance}\n<grey>{+28% to Cold Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
    "level_interval": [
     46,
     53
@@ -1476,7 +1603,15 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+108 to maximum Life}\n<grey>{+29% to Fire Resistance}\n<grey>{+13% to Chaos Resistance}\n\nTopaz Ring: Life, fire and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+108 to maximum Life}\n<grey>{+29% to Fire Resistance}\n<grey>{+13% to Chaos Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+110 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+28% to Lightning Resistance}\n\nPlate Belt with life and resistances.",
    "level_interval": [
     46,
     53
@@ -1484,24 +1619,24 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Transcendent Life Flask}}\n\nLife flask. Upgrade the base when you can.",
+   "additional_text": "<white>{<b>{Transcendent Life Flask}}\n\nThe newest life flask your level allows.",
    "level_interval": [
     46,
-    53
+    60
    ]
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Transcendent Mana Flask}}\n\nMana flask. Upgrade the base each act.",
+   "additional_text": "<white>{<b>{Transcendent Mana Flask}}\n\nThe newest mana flask your level allows. Use it on long boss fights in the campaign.",
    "slot_x": 1,
    "level_interval": [
     46,
-    53
+    60
    ]
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Greatmace}}\n<grey>{140% increased Physical Damage}\n<grey>{Adds 24 to 42 Physical Damage}\n<grey>{Leeches 7.4% of Physical Damage as Mana}\n\nGreatmace with physical damage and Mana leech. One Iron Rune, one Storm Rune.",
+   "additional_text": "<yellow>{<b>{Heavy Greathammer}}\n<grey>{122% increased Physical Damage}\n<grey>{Adds 21 to 36 Physical Damage}\n<grey>{24% increased Attack Speed}\n\nHeavy Greathammer (level 59) with Physical Damage. Attack Speed helps Earthquake only.",
    "level_interval": [
     54,
     60
@@ -1509,7 +1644,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Heavy Plate}}\n<grey>{+130 to maximum Life}\n<grey>{74% increased Armour}\n<grey>{+29% to Fire Resistance}\n\nHeavy Plate: Life, increased Armour, fire resistance. Two Body Runes.",
+   "additional_text": "<yellow>{<b>{Heavy Plate}}\n<grey>{+130 to maximum Life}\n<grey>{74% increased Armour}\n<grey>{+29% to Fire Resistance}\n\nThe Strength base with the most Armour you can wear. Life first, then increased Armour, then the resistance you miss.",
    "level_interval": [
     54,
     60
@@ -1517,7 +1652,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Sentinel Greathelm}}\n<grey>{+130 to maximum Life}\n<grey>{+29% to Cold Resistance}\n<grey>{+29% to Lightning Resistance}\n\nLife, cold and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Sentinel Greathelm}}\n<grey>{+130 to maximum Life}\n<grey>{+29% to Cold Resistance}\n<grey>{+29% to Lightning Resistance}\n\nLife and two resistances. Increased Armour as well in maps.",
    "level_interval": [
     54,
     60
@@ -1525,7 +1660,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Titan Mitts}}\n<grey>{+290 to Accuracy Rating}\n<grey>{+128 to maximum Life}\n<grey>{+29% to Lightning Resistance}\n\nAccuracy, Life, lightning resistance. A Body Rune.",
+   "additional_text": "<yellow>{<b>{Titan Mitts}}\n<grey>{15% increased Attack Speed}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{Leech 7.4% of Physical Attack Damage as Mana}\n\n+ to Level of all Melee Skills and mana leech. The mace has no leech at this stage.",
    "level_interval": [
     54,
     60
@@ -1533,15 +1668,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Monument Greaves}}\n<grey>{25% increased Movement Speed}\n<grey>{+128 to maximum Life}\n<grey>{+29% to Fire Resistance}\n\nMovement speed, Life, fire resistance. A Body Rune.",
-   "level_interval": [
-    54,
-    60
-   ]
-  },
-  {
-   "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+130 to maximum Life}\n<grey>{+29% to Cold Resistance}\n<grey>{+29% to Lightning Resistance}\n\nPlate Belt: Life and resistances.",
+   "additional_text": "<yellow>{<b>{Monument Greaves}}\n<grey>{25% increased Movement Speed}\n<grey>{+128 to maximum Life}\n<grey>{+29% to Fire Resistance}\n\nMovement speed first: it makes the charge itself faster. Then life and resistances.",
    "level_interval": [
     54,
     60
@@ -1549,7 +1676,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+128 to maximum Life}\n<grey>{+17% to Chaos Resistance}\n<grey>{+26 to Intelligence}\n\nAmber Amulet: Life, chaos resistance, Intelligence.",
+   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+14 to Strength}\n<grey>{+124 to maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+13% to all Elemental Resistances}\n\nAmber Amulet with life and + to Level of all Melee Skills.",
    "level_interval": [
     54,
     60
@@ -1557,7 +1684,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+17% to Chaos Resistance}\n<grey>{+29% to Cold Resistance}\n\nRuby Ring: Life, chaos and cold resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+17% to Chaos Resistance}\n<grey>{+29% to Cold Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
    "level_interval": [
     54,
     60
@@ -1565,104 +1692,112 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+29% to Fire Resistance}\n<grey>{+17% to Chaos Resistance}\n\nTopaz Ring: Life, fire and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+29% to Fire Resistance}\n<grey>{+17% to Chaos Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
    "level_interval": [
     54,
     60
    ]
   },
   {
-   "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nLife flask. Upgrade the base when you can.",
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+130 to maximum Life}\n<grey>{+29% to Cold Resistance}\n<grey>{+29% to Lightning Resistance}\n\nPlate Belt with life and resistances.",
    "level_interval": [
     54,
+    60
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Giant Maul}}\n<grey>{142% increased Physical Damage}\n<grey>{Adds 26 to 45 Physical Damage}\n<grey>{Leeches 8.2% of Physical Damage as Mana}\n\nGiant Maul (level 61) with Physical Damage and mana leech.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Stone Cuirass}}\n<grey>{+168 to maximum Life}\n<grey>{95% increased Armour}\n<grey>{+33% to Cold Resistance}\n\nThe Strength base with the most Armour you can wear. Life first, then increased Armour, then the resistance you miss.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Guardian Greathelm}}\n<grey>{+148 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+33% to Lightning Resistance}\n\nLife and two resistances. Increased Armour as well in maps.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Destroyer Mitts}}\n<grey>{+148 to maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+33% to Lightning Resistance}\n\n+ to Level of all Melee Skills at every stage. Life and a resistance after it.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Totemic Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{+33% to Fire Resistance}\n\nMovement speed first: it makes the charge itself faster. Then life and resistances.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+145 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n<grey>{+2 to Level of all Melee Skills}\n\nAmber Amulet with life and + to Level of all Melee Skills.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n<grey>{+33% to Fire Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+18% to Chaos Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+148 to maximum Life}\n<grey>{+34% to Fire Resistance}\n<grey>{+33% to Lightning Resistance}\n\nPlate Belt with life and resistances.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<white>{<b>{Ultimate Life Flask}}\n\nThe newest life flask your level allows.",
+   "level_interval": [
+    61,
     100
    ]
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Ultimate Mana Flask}}\n\nMana flask. Upgrade the base each act.",
+   "additional_text": "<white>{<b>{Ultimate Mana Flask}}\n\nThe newest mana flask your level allows. Use it on long boss fights in the campaign.",
    "slot_x": 1,
    "level_interval": [
-    54,
+    61,
     100
    ]
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Giant Maul}}\n<grey>{142% increased Physical Damage}\n<grey>{Adds 26 to 45 Physical Damage}\n<grey>{Leeches 8.2% of Physical Damage as Mana}\n\nGiant Maul (level 61): slow with big hits, which suits blades that zap at their own pace. One Iron Rune, one Storm Rune.",
-   "level_interval": [
-    61,
-    65
-   ]
-  },
-  {
-   "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Stone Cuirass}}\n<grey>{+168 to maximum Life}\n<grey>{95% increased Armour}\n<grey>{+232 to Armour}\n\nStone Cuirass: Life, increased and flat Armour. Two Body Runes.",
-   "level_interval": [
-    61,
-    65
-   ]
-  },
-  {
-   "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Guardian Greathelm}}\n<grey>{+148 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+33% to Lightning Resistance}\n\nLife, cold and lightning resistance.",
-   "level_interval": [
-    61,
-    65
-   ]
-  },
-  {
-   "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Destroyer Mitts}}\n<grey>{+148 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+33% to Lightning Resistance}\n\nLife, cold and lightning resistance.",
-   "level_interval": [
-    61,
-    65
-   ]
-  },
-  {
-   "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Totemic Greaves}}\n<grey>{25% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{+33% to Fire Resistance}\n\nMovement speed, Life, fire resistance. A Body Rune.",
-   "level_interval": [
-    61,
-    65
-   ]
-  },
-  {
-   "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+148 to maximum Life}\n<grey>{+34% to Fire Resistance}\n<grey>{+33% to Lightning Resistance}\n\nPlate Belt: Life and resistances.",
-   "level_interval": [
-    61,
-    65
-   ]
-  },
-  {
-   "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+145 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n<grey>{+26 to Intelligence}\n\nAmber Amulet: Life, chaos resistance, Intelligence.",
-   "level_interval": [
-    61,
-    65
-   ]
-  },
-  {
-   "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n<grey>{+33% to Fire Resistance}\n\nRuby Ring: Life, chaos and fire resistance.",
-   "level_interval": [
-    61,
-    65
-   ]
-  },
-  {
-   "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+18% to Chaos Resistance}\n\nTopaz Ring: Life, cold and chaos resistance.",
-   "level_interval": [
-    61,
-    65
-   ]
-  },
-  {
-   "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Massive Greathammer}}\n<grey>{145% increased Physical Damage}\n<grey>{Adds 30 to 55 Physical Damage}\n<grey>{Leeches 8.4% of Physical Damage as Mana}\n\nMassive Greathammer (level 77) with physical damage and Mana leech, 20% quality.",
+   "additional_text": "<yellow>{<b>{Ironwood Greathammer}}\n<grey>{Causes 40% increased Stun Buildup}\n<grey>{140% increased Physical Damage}\n<grey>{Adds 32 to 55 Physical Damage}\n<grey>{+4 to Level of all Melee Skills}\n<grey>{Leeches 8.4% of Physical Damage as Mana}\n\nIronwood Greathammer with Physical Damage, +4 Melee levels and mana leech.",
    "level_interval": [
     66,
     78
@@ -1670,7 +1805,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Abyssal Cuirass}}\n<grey>{+165 to maximum Life}\n<grey>{95% increased Armour}\n<grey>{+33% to Fire Resistance}\n<grey>{+40% of Armour also applies to Elemental Damage}\n\nAbyssal Cuirass: Life, increased Armour, fire resistance, Armour also applies to Elemental Damage.",
+   "additional_text": "<yellow>{<b>{Abyssal Cuirass}}\n<grey>{+165 to maximum Life}\n<grey>{95% increased Armour}\n<grey>{+37% to Fire Resistance}\n<grey>{+40% of Armour also applies to Elemental Damage}\n\nThe Strength base with the most Armour you can wear. Life first, then increased Armour, then the resistance you miss.",
    "level_interval": [
     66,
     78
@@ -1678,7 +1813,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Paragon Greathelm}}\n<grey>{+150 to maximum Life}\n<grey>{80% increased Armour}\n<grey>{+34% to Cold Resistance}\n<grey>{+34% to Lightning Resistance}\n\nLife, increased Armour, cold and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Paragon Greathelm}}\n<grey>{+150 to maximum Life}\n<grey>{80% increased Armour}\n<grey>{+37% to Cold Resistance}\n<grey>{+37% to Lightning Resistance}\n\nLife and two resistances. Increased Armour as well in maps.",
    "level_interval": [
     66,
     78
@@ -1686,7 +1821,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Vaal Mitts}}\n<grey>{+145 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+33% to Lightning Resistance}\n\nLife, cold and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Vaal Mitts}}\n<grey>{+142 to maximum Life}\n<grey>{80% increased Armour}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+37% to Lightning Resistance}\n\n+ to Level of all Melee Skills at every stage. Life and a resistance after it.",
    "level_interval": [
     66,
     78
@@ -1694,15 +1829,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Vaal Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+120 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{+18% to Chaos Resistance}\n\n30% movement speed, Life, fire and chaos resistance.",
-   "level_interval": [
-    66,
-    78
-   ]
-  },
-  {
-   "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+145 to maximum Life}\n<grey>{+240 to Armour}\n<grey>{+33% to Fire Resistance}\n<grey>{+18% to Chaos Resistance}\n\nPlate Belt: Life, added Armour, fire and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Vaal Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+120 to maximum Life}\n<grey>{+37% to Fire Resistance}\n<grey>{+18% to Chaos Resistance}\n\nMovement speed first: it makes the charge itself faster. Then life and resistances.",
    "level_interval": [
     66,
     78
@@ -1710,7 +1837,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+125 to maximum Life}\n<grey>{6% increased maximum Life}\n<grey>{+18% to Chaos Resistance}\n<grey>{+27 to Intelligence}\n\nAmber Amulet: Life, increased maximum Life, chaos resistance, Intelligence.",
+   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+125 to maximum Life}\n<grey>{6% increased maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+18% to Chaos Resistance}\n\nAmber Amulet with life and + to Level of all Melee Skills.",
    "level_interval": [
     66,
     78
@@ -1718,7 +1845,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{+110 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n<grey>{+28% to Fire Resistance}\n\nSapphire Ring: Life, chaos and fire resistance.",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{Adds 10 to 18 Physical Damage to Attacks}\n<grey>{+110 to maximum Life}\n<grey>{Gain 20 Mana per enemy killed}\n<grey>{+18% to Chaos Resistance}\n\nMana per enemy killed pays for the charges between packs. Added Physical Damage, life, chaos resistance.",
    "level_interval": [
     66,
     78
@@ -1726,7 +1853,15 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+110 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n<grey>{Adds 10 to 18 Physical Damage to Attacks}\n\nTopaz Ring: Life, chaos resistance, added Physical Damage.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{Adds 10 to 18 Physical Damage to Attacks}\n<grey>{+110 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+18% to Chaos Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
+   "level_interval": [
+    66,
+    78
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+145 to maximum Life}\n<grey>{+240 to Armour}\n<grey>{+37% to Fire Resistance}\n<grey>{+18% to Chaos Resistance}\n\nPlate Belt with life and resistances.",
    "level_interval": [
     66,
     78
@@ -1734,7 +1869,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Amethyst Charm}}\n\nAmethyst Charm: fires when you take a chaos hit.",
+   "additional_text": "<white>{<b>{Amethyst Charm}}\n\nAmethyst Charm against chaos damage.",
    "slot_x": 4,
    "level_interval": [
     66,
@@ -1743,7 +1878,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Massive Greathammer}}\n<grey>{150% increased Physical Damage}\n<grey>{Adds 38 to 66 Physical Damage}\n<grey>{+4 to Level of all Melee Skills}\n<grey>{Leeches 8.4% of Physical Damage as Mana}\n\nMassive Greathammer with increased and added Physical Damage, + to Level of all Melee Skills and Mana leech.",
+   "additional_text": "<yellow>{<b>{Ironwood Greathammer}}\n<grey>{Causes 40% increased Stun Buildup}\n<grey>{146% increased Physical Damage}\n<grey>{Adds 34 to 58 Physical Damage}\n<grey>{+4 to Level of all Melee Skills}\n<grey>{Leeches 8.4% of Physical Damage as Mana}\n\nThe same base with slightly better prefixes: two good prefixes, +4 Melee levels and mana leech. Only the mana leech is top tier.",
    "level_interval": [
     79,
     100
@@ -1751,7 +1886,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Abyssal Cuirass}}\n<grey>{+185 to maximum Life}\n<grey>{95% increased Armour}\n<grey>{+235 to Armour}\n<grey>{+35% to Fire Resistance}\n<grey>{+40% of Armour also applies to Elemental Damage}\n\nAbyssal Cuirass: Life, increased and flat Armour, fire resistance, Armour also applies to Elemental Damage.",
+   "additional_text": "<yellow>{<b>{Abyssal Cuirass}}\n<grey>{+185 to maximum Life}\n<grey>{95% increased Armour}\n<grey>{+235 to Armour}\n<grey>{+35% to Fire Resistance}\n<grey>{+40% of Armour also applies to Elemental Damage}\n\nThe Strength base with the most Armour you can wear. Life first, then increased Armour, then the resistance you miss.",
    "level_interval": [
     79,
     100
@@ -1759,7 +1894,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Paragon Greathelm}}\n<grey>{+162 to maximum Life}\n<grey>{88% increased Armour}\n<grey>{+36% to Cold Resistance}\n<grey>{+35% to Lightning Resistance}\n<grey>{+18% to Chaos Resistance}\n\nLife, increased Armour, cold, lightning and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Paragon Greathelm}}\n<grey>{+162 to maximum Life}\n<grey>{88% increased Armour}\n<grey>{+36% to Cold Resistance}\n<grey>{+35% to Lightning Resistance}\n\nLife and two resistances. Increased Armour as well in maps.",
    "level_interval": [
     79,
     100
@@ -1767,7 +1902,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Vaal Mitts}}\n<grey>{+135 to maximum Life}\n<grey>{88% increased Armour}\n<grey>{14% increased Attack Speed}\n<grey>{+35% to Lightning Resistance}\n\nLife, increased Armour, attack speed, lightning resistance.",
+   "additional_text": "<yellow>{<b>{Vaal Mitts}}\n<grey>{+135 to maximum Life}\n<grey>{88% increased Armour}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+35% to Lightning Resistance}\n\n+ to Level of all Melee Skills at every stage. Life and a resistance after it.",
    "level_interval": [
     79,
     100
@@ -1775,15 +1910,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Vaal Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{+18% to Chaos Resistance}\n\n30% movement speed, Life, fire and chaos resistance.",
-   "level_interval": [
-    79,
-    100
-   ]
-  },
-  {
-   "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+150 to maximum Life}\n<grey>{+265 to Armour}\n<grey>{+33% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nPlate Belt: Life, added Armour, fire and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Vaal Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{+38% to Fire Resistance}\n<grey>{+18% to Chaos Resistance}\n\nMovement speed first: it makes the charge itself faster. Then life and resistances.",
    "level_interval": [
     79,
     100
@@ -1791,7 +1918,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+135 to maximum Life}\n<grey>{6% increased maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+18% to Chaos Resistance}\n<grey>{+32 to Intelligence}\n\nAmber Amulet: Life, increased maximum Life, + to Level of all Melee Skills, chaos resistance, Intelligence.",
+   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+135 to maximum Life}\n<grey>{6% increased maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+18% to Chaos Resistance}\n\nAmber Amulet with life and + to Level of all Melee Skills.",
    "level_interval": [
     79,
     100
@@ -1799,7 +1926,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{+118 to maximum Life}\n<grey>{+28% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n<grey>{+16% to Cold Resistance}\n\nSapphire Ring: Life, fire, cold and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{Adds 13 to 24 Physical Damage to Attacks}\n<grey>{+118 to maximum Life}\n<grey>{Gain 24 Mana per enemy killed}\n<grey>{+21% to Chaos Resistance}\n\nMana per enemy killed pays for the charges between packs. Added Physical Damage, life, chaos resistance.",
    "level_interval": [
     79,
     100
@@ -1807,7 +1934,15 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+118 to maximum Life}\n<grey>{Adds 12 to 20 Physical Damage to Attacks}\n<grey>{+21% to Chaos Resistance}\n<grey>{+28% to Cold Resistance}\n\nTopaz Ring: Life, added Physical Damage, chaos and cold resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{Adds 13 to 24 Physical Damage to Attacks}\n<grey>{+118 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife and resistances. Added Physical Damage in Acts 1 and 2 and again in maps.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+150 to maximum Life}\n<grey>{+265 to Armour}\n<grey>{+38% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nPlate Belt with life and resistances.",
    "level_interval": [
     79,
     100

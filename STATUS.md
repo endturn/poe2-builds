@@ -11,7 +11,7 @@ Working notes for whoever picks this up next. Every ascendancy now has a publish
 
 ## Damage-first rework
 
-The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter, Smith of Kitava, Amazon, Blood Mage, Titan and Disciple of Varashta are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
+The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter, Smith of Kitava, Amazon, Blood Mage, Titan, Disciple of Varashta and Master at Arms are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
 
 ## Builds
 
@@ -41,7 +41,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 | ritualist (Stormblood Leaper) | Published. One held key. Nearly all damage is bleeding that counts lightning through one passive; if that fails in game the fallback is well under half |
 | assassin (Shade Chorus) | Published. One held key. The page figure is the character's own strikes; the total with seven Shades is a hand estimate and rests on a dagger modifier Path of Building does not count |
 | gemling-legionnaire (Tar Wyvern) | Published. One held key. The page figure (89,266) assumes a volley pace nobody has timed; the worst case is about 28,000, and the guide gives a level 31 test and a crossbow fallback (47,096) |
-| master-at-arms (Blade Garden) | Published. One held key. Whether Living Lightning charges the blades is inferred; without it the level 90 sum is about 90,000 instead of 177,000. The Weapon Mastery and weapon set points are not in the files |
+| master-at-arms (Stampede and Aftershock) | Published. Reworked for damage on 2027-01-01. The level 90 boss figure is an estimate with War Banner up 41% of a fight on a boss that stands still; on a moving boss it is about 56,000 at most |
 | shaman (Silent Volley) | Published. Zero buttons in maps and on bosses. Tier 15 clear speed and Sniper survival are unverified; the page line shows one Sniper, the group figures are in the notes |
 | disciple-of-varashta (Free Reaper) | Published. Reworked for damage on 2027-01-01. Targets hold without full Mana or a recent critical hit; Reap's cast range and the Reap level a level 90 staff carries are unproven |
 | pathfinder (The Regiment) | Published. Nothing pressed from early Act 1. A skeleton army; the ascendancy adds points and defence, not damage. Nobody has confirmed it clears tier 15 |

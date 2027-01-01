@@ -153,8 +153,10 @@ Old figure, then new. Pack: 12 monsters spread over a 4 metre radius at level 90
 | Blood Mage: Blood for Bones | one hit, one hit | two hits, one hit | about 8,500, 21,584 (estimates) | about 47,000, 109,885 (estimates) | 2.2 s, or 3.5 s walking in | 16,645, 15,828 | 1 / 1, 1-2 / 1 |
 | Titan: Hungry Bear | one slam, one slam | two slams, one or two | 7,956, 29,942 | 66,938, 152,543 | 1.8-2.1 s from the edge, 0.9 s from inside | 41,491, 27,828 | 1 / 1, 1-2 / 1-2 |
 | Disciple of Varashta: Free Reaper | one hit, one hit | one hit, one or two | 13,606, 31,325 | 91,832, 214,518 | 0.9 s beside you, 2.0-2.6 s from 6 m | 31,434, 26,084 | 1 / 1, 1 / 1 |
+| Master at Arms: Stampede and Aftershock | about 10,000 at once and 62,084 after 2.4 s, one charge | not measured, two charges | 12,176, 25,642 | 55,260, 115,818 (estimate) | 1.7-2.3 s | 21,034, 22,574 | 1 / 1, 1 / 1-3 |
 
 - **Amazon:** with an ordinary spear 88,872 to 98,799 on a level 90 boss, and 121,600 to 135,400 with War Banner over a minute standing still, or 83,000 to 93,000 throwing 70% of the time.
 - **Blood Mage:** with 1 and 2 s of skeleton running per round 20,134 and 18,866 at 65, 101,188 and 93,766 at 90. The old page printed 16,098 and 88,106, which assumed a corpse for every cast.
 - **Titan:** 21,769 at 65 and 112,484 at 90 without Rageforged; about 85,000 on a level 90 boss that leaves every Aftershock. A first pack with no Rage takes 2.8 s at 90 with the roar.
 - **Disciple of Varashta:** 22,595 at 65 without full Mana; 126,153 at 90 without full Mana or a recent critical hit. With Reap 18 on the level 90 staff 145,609, or 85,446 without both.
+- **Master at Arms:** 95,157 at 90 without War Banner. A moving boss takes 55,982 with Leap Slam from within 1 m, 30,000 to 48,000 with Stampede. Without the Conviction mastery the hit is 43,023.
