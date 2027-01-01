@@ -91,8 +91,8 @@ old engine may be in the list too: you may keep it.
 - Infiltrator: Null Trap and Fire Trap thrown by hand; on bosses Fire Trap detonates Poison Trap clouds.
 - Lich: held Hexblast, detonating the curses of Blasphemy auras, with Withering Presence.
 - Acolyte of Chayula: Storm Wave with a quarterstaff, Falling Thunder up close, War Banner on bosses.
-- Martial Artist: unarmed Hollow Form with Falling Thunder, bells.
-- Infernalist: Infernal Hounds, Demon Magus, Raging Spirits.
+- Martial Artist: in work.
+- Infernalist: in work.
 - Oracle: Ancestral Warrior Totems with Earthquake.
 - Knight: Leap Slam with a maul on packs, Sunder on bosses, a Squire beside.
 - Invoker: Gathering Storm with a quarterstaff, released with Perfect Timing.
@@ -103,11 +103,11 @@ old engine may be in the list too: you may keep it.
 - Blood Mage: Detonate Dead on its own skeletons.
 - Deadeye: Bow Shot, Freezing Mark, Mirage Deadeye with Ice Shot, Herald of Ice.
 - Spirit Walker: Wild Protector and two tamed beasts.
-- Stormweaver: three Firestorms, Elemental Storms.
+- Stormweaver: hand-cast Comet whose cold hits Shock, Elemental Storms.
 - Tactician: Ravenous Swarm, Wolf Pack and Skeletal Brutes.
 - Chronomancer: slowed Ball Lightning with Archmage.
 - Warbringer: Shield Wall shattered by Fortifying Cry, Shield Wave.
-- Ritualist: Thunderous Leap, bleeding from lightning.
+- Ritualist: in work (Thunderous Leap until now).
 - Assassin: Shadow Assault with seven Shades.
 - Gemling Legionnaire: Explosive Shot with a crossbow, Explosive Grenades on bosses.
 - Master at Arms: Stampede with a two-hand mace, Earthquake on bosses.
