@@ -93,7 +93,7 @@ old engine may be in the list too: you may keep it.
 - Acolyte of Chayula: Storm Wave with a quarterstaff, Falling Thunder up close, War Banner on bosses.
 - Martial Artist: in work.
 - Infernalist: in work.
-- Oracle: Ancestral Warrior Totems with Earthquake.
+- Oracle: in work.
 - Knight: Leap Slam with a maul on packs, Sunder on bosses, a Squire beside.
 - Invoker: Gathering Storm with a quarterstaff, released with Perfect Timing.
 - Witchhunter: held Rapid Shot with a crossbow, chaining bolts.
@@ -107,7 +107,7 @@ old engine may be in the list too: you may keep it.
 - Tactician: Ravenous Swarm, Wolf Pack and Skeletal Brutes.
 - Chronomancer: slowed Ball Lightning with Archmage.
 - Warbringer: Shield Wall shattered by Fortifying Cry, Shield Wave.
-- Ritualist: in work (Thunderous Leap until now).
+- Ritualist: Thunderous Leap, bleeding from lightning.
 - Assassin: Shadow Assault with seven Shades.
 - Gemling Legionnaire: Explosive Shot with a crossbow, Explosive Grenades on bosses.
 - Master at Arms: Stampede with a two-hand mace, Earthquake on bosses.
