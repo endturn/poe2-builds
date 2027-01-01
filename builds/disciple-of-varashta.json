@@ -1,1342 +1,1383 @@
 {
-  "slug": "disciple-of-varashta",
-  "name": "Free Reaper",
-  "class": "Sorceress",
-  "ascendancy": "Disciple of Varashta",
-  "default_attribute": "Intelligence",
-  "stages": [
-    {
-      "id": "act1",
-      "label": "Act 1",
-      "level": 15,
-      "passives": [
-        "Raw Power",
-        "Pure Energy",
-        "Dampening Shield",
-        "Potent Incantation"
-      ],
-      "ascendancy": [],
-      "quest": [
-        "Gembloom Skull",
-        "Head of the Winter Wolf",
-        "Candlemass' Essence"
-      ],
-      "skills": [
-        {
-          "granted": "Firebolt",
-          "level": 5,
-          "supports": [
-            "Rapid Casting I",
-            "Fire Attunement"
-          ],
-          "main": true,
-          "label": "Main button",
-          "note": "Held, and your only key until Reap. Free. It explodes on hit."
-        },
-        {
-          "gem": "Arctic Armour",
-          "level": 5,
-          "supports": [],
-          "label": "Automatic",
-          "note": "Automatic, 30 Spirit. An icy barrier that chills and can freeze enemies who hit you in melee."
-        }
-      ],
-      "gear": [
-        {
-          "slot": "Weapon 1",
-          "item": "Rarity: RARE\nFirst Light\nAshen Staff\nItem Level: 13\nSockets: S\nRune: Lesser Desert Rune\nImplicits: 1\nGrants Skill: Level 5 Firebolt\n+1 to Level of all Fire Spell Skills\n40% more Spell Damage\nGain 28% of Damage as Extra Fire Damage",
-          "advice": "Ashen Staff. Fire spell levels, then more Spell Damage. If it has a socket, a Lesser Desert Rune adds fire damage."
-        },
-        {
-          "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nHexer's Robe\nItem Level: 14\n+21 to maximum Energy Shield\n+25 to maximum Life\n+12% to Cold Resistance",
-          "advice": "Energy Shield and Life. This is where most of your shield comes from."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: MAGIC\nWicker Tiara\nItem Level: 12\n+19 to maximum Energy Shield\n+9% to Fire Resistance",
-          "advice": "Energy Shield and a resistance."
-        },
-        {
-          "slot": "Gloves",
-          "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 12\n+22 to maximum Life\n+9% to Fire Resistance",
-          "advice": "Life and a resistance."
-        },
-        {
-          "slot": "Boots",
-          "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 13\n10% increased Movement Speed\n+12% to Lightning Resistance",
-          "advice": "Movement speed before anything else."
-        },
-        {
-          "slot": "Amulet",
-          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 12\nImplicits: 1\n+12 to Intelligence\n+1 to Level of all Spell Skills\n+9% to Fire Resistance",
-          "advice": "+1 to Level of all Spell Skills is worth more than any other modifier."
-        },
-        {
-          "slot": "Ring 1",
-          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 12\nImplicits: 1\n+24% to Fire Resistance\n+20 to maximum Mana\n+9% to Lightning Resistance",
-          "advice": "Ruby Ring for fire resistance."
-        },
-        {
-          "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n+22 to maximum Life\n+9% to Lightning Resistance",
-          "advice": "Mana and Life."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\nImplicits: 2\nHas 1 Charm Slot\n32% increased Life Recovery from Flasks\n+24 to maximum Life",
-          "advice": "Any belt with Life."
-        },
-        {
-          "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
-          "advice": "Your life flask. Other Life recovery is slow."
-        },
-        {
-          "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
-          "advice": "Press it only when Mana is low after a big hit. Casting never needs it."
-        }
-      ],
-      "config": {},
-      "goal": "Find an Ashen Staff and learn the one-key rhythm.",
-      "passive_notes": "Raw Power and Potent Incantation for damage. Pure Energy and Dampening Shield for Energy Shield. All of them stay in the final tree.",
-      "gear_priorities": [
-        "Ashen Staff with fire spell levels or more Spell Damage.",
-        "Movement speed.",
-        "Life and Energy Shield."
-      ],
-      "notes": [
-        "Buttons: 1. Hold Firebolt.",
-        "Mana cost: 0 per second, on a boss or with nothing to hit.",
-        "The page measures 165 per second against a level 82 boss. Against a level 15 boss it is 278 (in Path of Building).",
-        "Defence is thin: effective hit pool 554. Keep your distance.",
-        "Your staff fills both hands until the first trial."
-      ]
-    },
-    {
-      "id": "act2",
-      "label": "Act 2",
-      "level": 31,
-      "passives": [
-        "Insightfulness",
-        "Melding",
-        "Mind Over Matter",
-        "Essence Infusion"
-      ],
-      "ascendancy": [
-        "Instruments of Power"
-      ],
-      "quest": [
-        "Sisters of Garukhan",
-        {
-          "node": "Clan Relics",
-          "choice": "Kabala Clan Relic"
-        }
-      ],
-      "skills": [
-        {
-          "granted": "Firebolt",
-          "level": 8,
-          "supports": [
-            "Elemental Penetration",
-            "Fire Attunement"
-          ],
-          "main": true,
-          "label": "Main button",
-          "note": "Held, and your only key until Reap. Free. It explodes on hit."
-        },
-        {
-          "gem": "Arctic Armour",
-          "level": 8,
-          "supports": [],
-          "label": "Automatic",
-          "note": "Automatic, 30 Spirit. An icy barrier that chills and can freeze enemies who hit you in melee."
-        }
-      ],
-      "gear": [
-        {
-          "slot": "Weapon 1",
-          "item": "Rarity: RARE\nFirst Light\nAshen Staff\nItem Level: 28\nSockets: S\nRune: Lesser Glacial Rune\nImplicits: 1\nGrants Skill: Level 8 Firebolt\n+2 to Level of all Fire Spell Skills\n47% more Spell Damage\nGain 33% of Damage as Extra Fire Damage",
-          "advice": "A newer Ashen Staff with +2 fire levels. A Lesser Glacial Rune adds cold damage."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nCrystal Focus\nItem Level: 28\n+33 to maximum Energy Shield\n34% increased Energy Shield\n16% more Spell Damage",
-          "advice": "Use it as soon as Instruments of Power is taken. Energy Shield first."
-        },
-        {
-          "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nKeth Raiment\nItem Level: 29\nSockets: S\nRune: Lesser Glacial Rune\n+33 to maximum Energy Shield\n+48 to maximum Life\n+18% to Fire Resistance",
-          "advice": "Energy Shield, flat and increased, then fire resistance."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nChain Tiara\nItem Level: 28\n+31 to maximum Energy Shield\n+42 to maximum Life\n+18% to Cold Resistance",
-          "advice": "Energy Shield and cold resistance."
-        },
-        {
-          "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nJewelled Gloves\nItem Level: 28\n+26 to maximum Energy Shield\n+16% to Fire Resistance\n+17% to Lightning Resistance",
-          "advice": "Energy Shield and resistances."
-        },
-        {
-          "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nSilk Slippers\nItem Level: 28\n15% increased Movement Speed\n+18% to Cold Resistance\n+16% to Lightning Resistance",
-          "advice": "Movement speed, Energy Shield and lightning resistance."
-        },
-        {
-          "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nLunar Amulet\nItem Level: 28\nImplicits: 1\n+25 to maximum Energy Shield\n+1 to Level of all Spell Skills\n+44 to maximum Life\n17% increased maximum Energy Shield",
-          "advice": "+1 to Level of all Spell Skills, Life and Energy Shield."
-        },
-        {
-          "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n+18% to Cold Resistance\n+40 to maximum Mana\n+18% to Lightning Resistance",
-          "advice": "Ruby Ring for fire resistance."
-        },
-        {
-          "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+42 to maximum Life\n+40 to maximum Mana\n+18% to Fire Resistance",
-          "advice": "Topaz Ring with Life, Mana and fire resistance."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nWide Belt\nItem Level: 28\nImplicits: 2\nHas 1 Charm Slot\n25% increased Flask Charges gained\n+46 to maximum Life\n+18% to Cold Resistance\n+18% to Fire Resistance",
-          "advice": "Life and resistances."
-        },
-        {
-          "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
-          "advice": "Your life flask. Other Life recovery is slow."
-        },
-        {
-          "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
-          "advice": "Press it only when Mana is low after a big hit. Casting never needs it."
-        },
-        {
-          "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 30",
-          "advice": "Removes Freeze by itself."
-        }
-      ],
-      "config": {},
-      "goal": "Take the first trial, add a focus and cap resistances.",
-      "passive_notes": "Insightfulness, Melding and Essence Infusion are Energy Shield. Mind Over Matter puts your Mana in front of your Life.",
-      "gear_priorities": [
-        "Any focus with Energy Shield, once you have Instruments of Power.",
-        "Fire, cold and lightning resistance.",
-        "+2 fire spell levels on the staff."
-      ],
-      "notes": [
-        "Buttons: 1. Hold Firebolt.",
-        "The page measures 581 per second against a level 82 boss. Against a level 31 boss it is 832 (in Path of Building).",
-        "First ascendancy: Instruments of Power, so you can hold a focus with the staff.",
-        "Mana cost: 0 per second.",
-        "Defence: effective hit pool 3,457. Chaos resistance is 0%, and chaos damage removes Energy Shield twice as fast, so step out of poison clouds."
-      ]
-    },
-    {
-      "id": "act3",
-      "label": "Act 3",
-      "level": 45,
-      "passives": [
-        "Madness in the Bones",
-        {
-          "node": 48552,
-          "attr": "Strength"
-        },
-        "Enhanced Barrier",
-        "Overzealous",
-        "#32427"
-      ],
-      "ascendancy": [
-        "Barya of Ruzhan",
-        "#30265"
-      ],
-      "quest": [
-        "Gemrot Skull",
-        "The Flame Core",
-        {
-          "node": "Venom Draught",
-          "choice": "Venom Draught of Clarity"
-        }
-      ],
-      "skills": [
-        {
-          "granted": "Reap",
-          "level": 11,
-          "supports": [
-            "Considered Casting",
-            "Rapid Casting II",
-            "Cold Attunement"
-          ],
-          "main": true,
-          "label": "Main button",
-          "note": "Held, and your only key. Free. You can walk while casting. Aim at the middle of the pack."
-        },
-        {
-          "granted": "Ruzhan, the Blazing Sword",
-          "level": 11,
-          "supports": [
-            "Potent Exposure",
-            "Fire Attunement",
-            "Heavy Swing"
-          ],
-          "label": "Automatic djinn",
-          "note": "Automatic. He strikes when you cast, at most once every 4 seconds, for about 220 (in Path of Building). The point is the Exposure he leaves. His commands are not used."
-        },
-        {
-          "gem": "Mana Remnants",
-          "level": 11,
-          "supports": [
-            "Abundant Remnants I",
-            "Clarity I"
-          ],
-          "label": "Automatic",
-          "note": "Automatic, 30 Spirit. Critical hits on chilled enemies drop mana orbs. They refill the Mana that protects your Life. Walk over them. The last support, Clarity I or Vitality I, regenerates Mana or Life and costs extra Spirit."
-        },
-        {
-          "gem": "Arctic Armour",
-          "level": 11,
-          "supports": [],
-          "label": "Automatic",
-          "note": "Automatic, 30 Spirit. An icy barrier that chills and can freeze enemies who hit you in melee."
-        }
-      ],
-      "gear": [
-        {
-          "slot": "Weapon 1",
-          "item": "Rarity: RARE\nReaper's Due\nReaping Staff\nItem Level: 42\nSockets: S\nRune: Glacial Rune\nImplicits: 1\nGrants Skill: Level 11 Reap\n+3 to Level of all Physical Spell Skills\n54% more Spell Damage\nGain 39% of Damage as Extra Cold Damage",
-          "advice": "Reaping Staff from level 38. Any one with a spell damage modifier beats your old staff."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nPlumed Focus\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n18% more Spell Damage",
-          "advice": "Both Energy Shield modifiers and more Spell Damage."
-        },
-        {
-          "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nAltar Robe\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n+23% to Fire Resistance",
-          "advice": "Energy Shield, flat and increased, then fire resistance."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nGold Circlet\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n+23% to Cold Resistance",
-          "advice": "Energy Shield and cold resistance."
-        },
-        {
-          "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nIntricate Gloves\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n+23% to Lightning Resistance",
-          "advice": "Energy Shield and resistances."
-        },
-        {
-          "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nFeathered Sandals\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+38 to maximum Energy Shield\n+23% to Lightning Resistance",
-          "advice": "Movement speed, Energy Shield and lightning resistance."
-        },
-        {
-          "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 42\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n23% increased maximum Energy Shield\n+9% to Chaos Resistance",
-          "advice": "Solar Amulet for Spirit. Spell levels, Energy Shield and chaos resistance."
-        },
-        {
-          "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n+23% to Cold Resistance\n+72 to maximum Mana\n+9% to Chaos Resistance",
-          "advice": "Ruby Ring with cold and chaos resistance and Mana."
-        },
-        {
-          "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+23% to Fire Resistance\n+72 to maximum Mana\n+9% to Chaos Resistance",
-          "advice": "Topaz Ring with fire and chaos resistance and Mana."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 42\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+90 to maximum Life\n+23% to Cold Resistance\n+72 to maximum Mana",
-          "advice": "Life, Mana and cold resistance."
-        },
-        {
-          "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 42",
-          "advice": "Your life flask. Other Life recovery is slow."
-        },
-        {
-          "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 42",
-          "advice": "Press it only when Mana is low after a big hit. Casting never needs it."
-        },
-        {
-          "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 42",
-          "advice": "Removes Freeze by itself."
-        },
-        {
-          "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 42",
-          "advice": "Removes Stun by itself."
-        }
-      ],
-      "config": {},
-      "goal": "Switch to Reap at level 38 and meet Ruzhan.",
-      "passive_notes": "Madness in the Bones adds chaos damage to physical hits. Enhanced Barrier is Energy Shield. Overzealous is cast speed; its higher Mana cost does nothing to a free spell.",
-      "gear_priorities": [
-        "A Reaping Staff, the most important item of the build.",
-        "+2 spell levels on the amulet.",
-        "Energy Shield on every piece.",
-        "The first chaos resistance."
-      ],
-      "notes": [
-        "Buttons: 1. Hold Reap from level 38. Aim at the middle of the pack.",
-        "The page measures 2,063 per second against a level 82 boss. Against a level 45 boss it is 2,884 (in Path of Building).",
-        "Second ascendancy: Barya of Ruzhan, plus one Energy Shield passive.",
-        "Mana cost: 0 per second. Mana comes back at 25 per second.",
-        "Defence: effective hit pool 7,029, chaos resistance 27%.",
-        "Clarity I uses 10 Spirit for faster Mana regeneration. 2 Spirit is left over."
-      ]
-    },
-    {
-      "id": "act4",
-      "label": "Act 4",
-      "level": 53,
-      "passives": [
-        {
-          "node": 50423,
-          "attr": "Dexterity"
-        },
-        {
-          "node": 38856,
-          "attr": "Dexterity"
-        },
-        "Lasting Incantations",
-        "Cruel Fate",
-        "Breath of Ice"
-      ],
-      "ascendancy": [],
-      "quest": [
-        "Eye of Hinekora",
-        {
-          "node": "Tattoo of Ngamahu",
-          "choice": "Fire Tattoo of Ngamahu"
-        },
-        {
-          "node": "Tattoo of Tawhoa",
-          "choice": "Lightning Tattoo of Tawhoa"
-        },
-        {
-          "node": "Tattoo of Tasalio",
-          "choice": "Cold Tattoo of Tasalio"
-        },
-        "Goddess of Justice",
-        {
-          "node": "Karui Lesson",
-          "choice": "Kaom's Lesson"
-        }
-      ],
-      "skills": [
-        {
-          "granted": "Reap",
-          "level": 12,
-          "supports": [
-            "Considered Casting",
-            "Rapid Casting II",
-            "Cold Attunement"
-          ],
-          "main": true,
-          "label": "Main button",
-          "note": "Held, and your only key. Free. You can walk while casting. Aim at the middle of the pack."
-        },
-        {
-          "granted": "Ruzhan, the Blazing Sword",
-          "level": 12,
-          "supports": [
-            "Potent Exposure",
-            "Fire Attunement",
-            "Heavy Swing"
-          ],
-          "label": "Automatic djinn",
-          "note": "Automatic. He strikes when you cast, at most once every 4 seconds, for about 300 (in Path of Building). The point is the Exposure he leaves. His commands are not used."
-        },
-        {
-          "gem": "Mana Remnants",
-          "level": 12,
-          "supports": [
-            "Abundant Remnants II",
-            "Harmonic Remnants II",
-            "Clarity I"
-          ],
-          "label": "Automatic",
-          "note": "Automatic, 30 Spirit. Critical hits on chilled enemies drop mana orbs. They refill the Mana that protects your Life. Walk over them. The last support, Clarity I or Vitality I, regenerates Mana or Life and costs extra Spirit."
-        },
-        {
-          "gem": "Arctic Armour",
-          "level": 12,
-          "supports": [],
-          "label": "Automatic",
-          "note": "Automatic, 30 Spirit. An icy barrier that chills and can freeze enemies who hit you in melee."
-        }
-      ],
-      "gear": [
-        {
-          "slot": "Weapon 1",
-          "item": "Rarity: RARE\nReaper's Due\nReaping Staff\nItem Level: 50\nSockets: S\nRune: Greater Glacial Rune\nImplicits: 1\nGrants Skill: Level 12 Reap\n+3 to Level of all Physical Spell Skills\n62% more Spell Damage\nGain 45% of Damage as Extra Cold Damage",
-          "advice": "Look for physical spell levels. Damage gained as extra cold feeds Ruzhan's Exposure."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nWhorl Focus\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n18% more Spell Damage",
-          "advice": "As before, on a newer base."
-        },
-        {
-          "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nMystic Raiment\nItem Level: 50\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n+28% to Fire Resistance",
-          "advice": "Energy Shield, flat and increased, then fire resistance."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nJade Tiara\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n+28% to Cold Resistance",
-          "advice": "Energy Shield and cold resistance."
-        },
-        {
-          "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nPauascale Gloves\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n+28% to Lightning Resistance",
-          "advice": "Energy Shield and resistances."
-        },
-        {
-          "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nFlax Sandals\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+44 to maximum Energy Shield\n+28% to Lightning Resistance",
-          "advice": "Movement speed, Energy Shield and lightning resistance."
-        },
-        {
-          "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 50\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n29% increased maximum Energy Shield\n+13% to Chaos Resistance",
-          "advice": "Solar Amulet for Spirit. Spell levels, Energy Shield and chaos resistance."
-        },
-        {
-          "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+28% to Cold Resistance\n+85 to maximum Mana\n+13% to Chaos Resistance",
-          "advice": "Ruby Ring with cold and chaos resistance and Mana."
-        },
-        {
-          "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+28% to Fire Resistance\n+85 to maximum Mana\n+13% to Chaos Resistance",
-          "advice": "Topaz Ring with fire and chaos resistance and Mana."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 50\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+110 to maximum Life\n+28% to Cold Resistance\n+85 to maximum Mana",
-          "advice": "Life, Mana and cold resistance."
-        },
-        {
-          "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
-          "advice": "Your life flask. Other Life recovery is slow."
-        },
-        {
-          "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
-          "advice": "Press it only when Mana is low after a big hit. Casting never needs it."
-        },
-        {
-          "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
-          "advice": "Removes Freeze by itself."
-        },
-        {
-          "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
-          "advice": "Removes Stun by itself."
-        }
-      ],
-      "config": {},
-      "goal": "Push spell levels and critical damage.",
-      "passive_notes": "Lasting Incantations is spell damage. Cruel Fate and Breath of Ice raise critical hits and cold penetration. Two attribute nodes are set to Dexterity for Attrition later.",
-      "gear_priorities": [
-        "+3 spell levels need item level 55; until then take more Spell Damage.",
-        "Energy Shield and resistances.",
-        "Chaos resistance on rings and amulet."
-      ],
-      "notes": [
-        "Buttons: 1. Hold Reap.",
-        "Mana cost: 0 per second. Mana comes back at 30 per second.",
-        "Defence: effective hit pool 9,371, chaos resistance 39%.",
-        "2 Spirit is left over, as before."
-      ]
-    },
-    {
-      "id": "act5",
-      "label": "Act 5",
-      "level": 60,
-      "passives": [
-        "Spiral into Depression",
-        "#65328"
-      ],
-      "ascendancy": [],
-      "quest": [
-        "Gemcrust Skull",
-        "Mysterious Vial"
-      ],
-      "skills": [
-        {
-          "granted": "Reap",
-          "level": 14,
-          "supports": [
-            "Considered Casting",
-            "Rapid Casting II",
-            "Cold Attunement"
-          ],
-          "main": true,
-          "label": "Main button",
-          "note": "Held, and your only key. Free. You can walk while casting. Aim at the middle of the pack."
-        },
-        {
-          "granted": "Ruzhan, the Blazing Sword",
-          "level": 14,
-          "supports": [
-            "Potent Exposure",
-            "Fire Attunement",
-            "Heavy Swing"
-          ],
-          "label": "Automatic djinn",
-          "note": "Automatic. He strikes when you cast, at most once every 4 seconds, for about 530 (in Path of Building). The point is the Exposure he leaves. His commands are not used."
-        },
-        {
-          "gem": "Mana Remnants",
-          "level": 14,
-          "supports": [
-            "Abundant Remnants II",
-            "Harmonic Remnants II",
-            "Vitality I"
-          ],
-          "label": "Automatic",
-          "note": "Automatic, 30 Spirit. Critical hits on chilled enemies drop mana orbs. They refill the Mana that protects your Life. Walk over them. The last support, Clarity I or Vitality I, regenerates Mana or Life and costs extra Spirit."
-        },
-        {
-          "gem": "Blasphemy",
-          "level": 14,
-          "supports": [
-            {
-              "gem": "Enfeeble",
-              "level": 14
-            }
-          ],
-          "label": "Automatic",
-          "note": "Automatic, 60 Spirit. Enemies near you are Enfeebled and deal less damage."
-        }
-      ],
-      "gear": [
-        {
-          "slot": "Weapon 1",
-          "item": "Rarity: RARE\nReaper's Due\nReaping Staff\nItem Level: 58\nSockets: S\nRune: Greater Glacial Rune\nImplicits: 1\nGrants Skill: Level 14 Reap\n+4 to Level of all Physical Spell Skills\n62% more Spell Damage\nGain 45% of Damage as Extra Cold Damage",
-          "advice": "A higher item level gives a higher Reap. Replace the staff here if you can."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nAttuned Focus\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n20% more Spell Damage",
-          "advice": "As before, on a newer base."
-        },
-        {
-          "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nScholar's Raiment\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n+28% to Fire Resistance",
-          "advice": "Energy Shield, flat and increased, then fire resistance."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nNoble Circlet\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n+28% to Cold Resistance",
-          "advice": "Energy Shield and cold resistance."
-        },
-        {
-          "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nEmbroidered Gloves\nItem Level: 58\nSockets: S\nRune: Glacial Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n+28% to Lightning Resistance",
-          "advice": "Energy Shield and resistances."
-        },
-        {
-          "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nStudded Sandals\nItem Level: 58\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+54 to maximum Energy Shield\n+28% to Lightning Resistance",
-          "advice": "Movement speed, Energy Shield and lightning resistance."
-        },
-        {
-          "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n35% increased maximum Energy Shield\n+17% to Chaos Resistance",
-          "advice": "Solar Amulet for Spirit. Spell levels, Energy Shield and chaos resistance."
-        },
-        {
-          "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+28% to Cold Resistance\n+97 to maximum Mana\n+17% to Chaos Resistance",
-          "advice": "Ruby Ring with cold and chaos resistance and Mana."
-        },
-        {
-          "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+28% to Fire Resistance\n+97 to maximum Mana\n+17% to Chaos Resistance",
-          "advice": "Topaz Ring with fire and chaos resistance and Mana."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 58\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+17% to Chaos Resistance\n+28% to Cold Resistance\n+97 to maximum Mana",
-          "advice": "Chaos and cold resistance, and Mana."
-        },
-        {
-          "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 58",
-          "advice": "Your life flask. Other Life recovery is slow."
-        },
-        {
-          "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 58",
-          "advice": "Press it only when Mana is low after a big hit. Casting never needs it."
-        },
-        {
-          "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 58",
-          "advice": "Removes Freeze by itself."
-        },
-        {
-          "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 58",
-          "advice": "Removes Stun by itself."
-        }
-      ],
-      "config": {},
-      "goal": "Add the Enfeeble aura.",
-      "passive_notes": "Spiral into Depression is five points of Energy Shield and some movement speed. The Sentinels nodes give damage to you and to Ruzhan.",
-      "gear_priorities": [
-        "A new staff with +3 or +4 physical spell levels.",
-        "Chaos resistance on the belt.",
-        "Energy Shield from new bases."
-      ],
-      "notes": [
-        "Buttons: 1. Hold Reap.",
-        "Blasphemy with Enfeeble takes the place of Arctic Armour. Vitality I regenerates Life. 2 Spirit is left over.",
-        "Mana cost: 0 per second. Mana comes back at 27 per second.",
-        "Defence: effective hit pool 15,053, chaos resistance 68%."
-      ]
-    },
-    {
-      "id": "act6",
-      "label": "Act 6 and first maps",
-      "level": 65,
-      "passives": [
-        "Bringer of Order",
-        "Arcane Intensity",
-        "#4748"
-      ],
-      "ascendancy": [
-        "The Fourth Teaching",
-        "#64223"
-      ],
-      "quest": [],
-      "skills": [
-        {
-          "granted": "Reap",
-          "level": 15,
-          "supports": [
-            "Considered Casting",
-            "Rapid Casting II",
-            "Cold Attunement",
-            "Physical Mastery"
-          ],
-          "main": true,
-          "label": "Main button",
-          "note": "Held, and your only key. Free. You can walk while casting. Aim at the middle of the pack."
-        },
-        {
-          "granted": "Ruzhan, the Blazing Sword",
-          "level": 15,
-          "supports": [
-            "Potent Exposure",
-            "Fire Attunement",
-            "Heavy Swing",
-            "Minion Mastery"
-          ],
-          "label": "Automatic djinn",
-          "note": "Automatic. He strikes when you cast, at most once every 4 seconds, for about 870 (in Path of Building). The point is the Exposure he leaves. His commands are not used."
-        },
-        {
-          "gem": "Mana Remnants",
-          "level": 15,
-          "supports": [
-            "Abundant Remnants II",
-            "Harmonic Remnants II",
-            "Vitality I"
-          ],
-          "label": "Automatic",
-          "note": "Automatic, 30 Spirit. Critical hits on chilled enemies drop mana orbs. They refill the Mana that protects your Life. Walk over them. The last support, Clarity I or Vitality I, regenerates Mana or Life and costs extra Spirit."
-        },
-        {
-          "gem": "Blasphemy",
-          "level": 15,
-          "supports": [
-            {
-              "gem": "Enfeeble",
-              "level": 15
-            }
-          ],
-          "label": "Automatic",
-          "note": "Automatic, 60 Spirit. Enemies near you are Enfeebled and deal less damage."
-        }
-      ],
-      "gear": [
-        {
-          "slot": "Weapon 1",
-          "item": "Rarity: RARE\nReaper's Due\nReaping Staff\nItem Level: 63\nSockets: S\nRune: Greater Glacial Rune\nImplicits: 1\nGrants Skill: Level 15 Reap\n+4 to Level of all Physical Spell Skills\n71% more Spell Damage\nGain 51% of Damage as Extra Cold Damage",
-          "advice": "+3 or +4 physical levels, more Spell Damage and extra cold damage."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nOracular Focus\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n20% more Spell Damage",
-          "advice": "As before. Oracular Focus is a good base."
-        },
-        {
-          "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nVile Robe\nItem Level: 63\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Fire Resistance",
-          "advice": "Energy Shield, flat and increased, then fire resistance."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nMagus Tiara\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Cold Resistance",
-          "advice": "Energy Shield and cold resistance."
-        },
-        {
-          "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nAdorned Gloves\nItem Level: 63\nSockets: S\nRune: Glacial Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Lightning Resistance",
-          "advice": "Energy Shield and resistances."
-        },
-        {
-          "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nElaborate Sandals\nItem Level: 63\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+67 to maximum Energy Shield\n+33% to Lightning Resistance",
-          "advice": "Movement speed, Energy Shield and lightning resistance."
-        },
-        {
-          "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 63\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n35% increased maximum Energy Shield\n+11% to all Elemental Resistances",
-          "advice": "Spell levels, Energy Shield and all elemental resistances."
-        },
-        {
-          "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+33% to Cold Resistance\n+115 to maximum Mana\n+17% to Chaos Resistance",
-          "advice": "Ruby Ring with cold and chaos resistance and Mana."
-        },
-        {
-          "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+33% to Fire Resistance\n+115 to maximum Mana\n+17% to Chaos Resistance",
-          "advice": "Topaz Ring with fire and chaos resistance and Mana."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 63\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.25 charges per Second\n+17% to Chaos Resistance\n+33% to Cold Resistance\n+115 to maximum Mana",
-          "advice": "Chaos and cold resistance, and Mana."
-        },
-        {
-          "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 63",
-          "advice": "Your life flask. Other Life recovery is slow."
-        },
-        {
-          "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 63",
-          "advice": "Press it only when Mana is low after a big hit. Casting never needs it."
-        },
-        {
-          "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-          "advice": "Removes Freeze by itself."
-        },
-        {
-          "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-          "advice": "Removes Stun by itself."
-        }
-      ],
-      "config": {},
-      "goal": "Third trial, a fourth support on Reap and first maps.",
-      "passive_notes": "Bringer of Order is damage. Arcane Intensity gives 3% spell damage per 100 maximum Mana. Spent Mana still counts.",
-      "gear_priorities": [
-        "+4 physical spell levels on the staff.",
-        "Capped fire, cold and lightning resistance.",
-        "Mana on rings and belt: its size gives both shield and damage."
-      ],
-      "notes": [
-        "Buttons: 1. Hold Reap.",
-        "Third ascendancy: The Fourth Teaching and a small Energy Shield passive. The shield starts to return after 2.4 seconds, at 827 per second.",
-        "Mana cost: 0 per second. Mana comes back at 34 per second.",
-        "Arcane Intensity counts maximum Mana, so with half your Mana gone the damage is still 13,606. An empty pool refills in about 30 seconds, half of it in 15.",
-        "Defence: effective hit pool 17,949, chaos resistance 51%, largest physical hit 9,198. 2 Spirit is left over."
-      ]
-    },
-    {
-      "id": "maps-early",
-      "label": "Maps, tiers 1–10",
-      "level": 78,
-      "passives": [
-        "Rapid Recharge",
-        "Critical Overload",
-        "Sudden Escalation",
-        "Ruin"
-      ],
-      "ascendancy": [
-        "Sacred Rituals",
-        "#9843"
-      ],
-      "quest": [],
-      "skills": [
-        {
-          "granted": "Reap",
-          "level": 18,
-          "supports": [
-            "Considered Casting",
-            "Rapid Casting II",
-            "Physical Mastery",
-            "Magnified Area II"
-          ],
-          "main": true,
-          "label": "Main button",
-          "note": "Held, and your only key. Free. You can walk while casting. Aim at the middle of the pack."
-        },
-        {
-          "granted": "Ruzhan, the Blazing Sword",
-          "level": 18,
-          "supports": [
-            "Potent Exposure",
-            "Fire Attunement",
-            "Heavy Swing",
-            "Minion Mastery"
-          ],
-          "label": "Automatic djinn",
-          "note": "Automatic. He strikes when you cast, at most once every 4 seconds, for about 1,489 (in Path of Building). The point is the Exposure he leaves. His commands are not used."
-        },
-        {
-          "gem": "Mana Remnants",
-          "level": 18,
-          "supports": [
-            "Abundant Remnants II",
-            "Harmonic Remnants II",
-            "Clarity I"
-          ],
-          "label": "Automatic",
-          "note": "Automatic, 30 Spirit. Critical hits on chilled enemies drop mana orbs. They refill the Mana that protects your Life. Walk over them. The last support, Clarity I or Vitality I, regenerates Mana or Life and costs extra Spirit."
-        },
-        {
-          "gem": "Blasphemy",
-          "level": 18,
-          "supports": [
-            {
-              "gem": "Enfeeble",
-              "level": 18
-            }
-          ],
-          "label": "Automatic",
-          "note": "Automatic, 60 Spirit. Enemies near you are Enfeebled and deal less damage."
-        },
-        {
-          "gem": "Attrition",
-          "level": 4,
-          "supports": [
-            "Vitality I"
-          ],
-          "label": "Automatic",
-          "note": "Automatic, 30 Spirit. You deal more damage to rares and bosses the longer the fight lasts. Level 4 keeps its attribute needs at 13 Strength and 13 Dexterity. Vitality I regenerates 1% of your Life per second for 20 more Spirit."
-        }
-      ],
-      "gear": [
-        {
-          "slot": "Weapon 1",
-          "item": "Rarity: RARE\nReaper's Due\nReaping Staff\nItem Level: 76\nSockets: S\nRune: Greater Glacial Rune\nImplicits: 1\nGrants Skill: Level 18 Reap\n+4 to Level of all Physical Spell Skills\n71% more Spell Damage\nGain 51% of Damage as Extra Cold Damage\n84% increased Critical Hit Chance for Spells",
-          "advice": "The biggest upgrade in maps. Take Critical Hit Chance for Spells as the fourth modifier."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nSacred Focus\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n20% more Spell Damage\n56% increased Critical Hit Chance for Spells",
-          "advice": "Add Critical Hit Chance for Spells."
-        },
-        {
-          "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 76\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+77 to maximum Energy Shield\n85% increased Energy Shield\n+38% to Fire Resistance\n+90 to maximum Life",
-          "advice": "Sacramental Robe for faster recharge. Add Life."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nKamasan Tiara\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n+67 to maximum Energy Shield\n73% increased Energy Shield\n+33% to Cold Resistance\n+97 to maximum Mana",
-          "advice": "Energy Shield, cold resistance and Mana."
-        },
-        {
-          "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nVaal Gloves\nItem Level: 76\nSockets: S\nRune: Greater Glacial Rune\n+54 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Lightning Resistance\n+115 to maximum Mana",
-          "advice": "Energy Shield, lightning resistance and Mana."
-        },
-        {
-          "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nSandsworn Sandals\nItem Level: 76\nSockets: S\nRune: Greater Storm Rune\n25% increased Movement Speed\n+54 to maximum Energy Shield\n+33% to Lightning Resistance\n73% increased Energy Shield",
-          "advice": "Movement speed, Energy Shield and lightning resistance."
-        },
-        {
-          "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+13 to Spirit\n+2 to Level of all Spell Skills\n35% increased maximum Energy Shield\n+17% to Chaos Resistance\n+44 to Spirit",
-          "advice": "Now you need + to Spirit for the third buff. Keep spell levels and Energy Shield."
-        },
-        {
-          "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 76\nImplicits: 1\n+26% to Fire Resistance\n+33% to Cold Resistance\n+115 to maximum Mana\n+13% to Chaos Resistance\n+90 to maximum Life",
-          "advice": "Ruby Ring with cold and chaos resistance and Mana."
-        },
-        {
-          "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+26% to Lightning Resistance\n+38% to Fire Resistance\n+97 to maximum Mana\n+17% to Chaos Resistance\n+70 to maximum Life",
-          "advice": "Topaz Ring with fire and chaos resistance and Mana."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 76\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.28 charges per Second\n+17% to Chaos Resistance\n+28% to Cold Resistance\n+97 to maximum Mana\n+110 to maximum Life",
-          "advice": "Chaos and cold resistance, and Mana."
-        },
-        {
-          "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 70",
-          "advice": "Your life flask. Other Life recovery is slow."
-        },
-        {
-          "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 70",
-          "advice": "Press it only when Mana is low after a big hit. Casting never needs it."
-        },
-        {
-          "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-          "advice": "Removes Freeze by itself."
-        },
-        {
-          "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-          "advice": "Removes Stun by itself."
-        },
-        {
-          "slot": "Charm 3",
-          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
-          "advice": "Chaos resistance by itself when you take chaos damage."
-        }
-      ],
-      "config": {
-        "conditionCritRecently": true
-      },
-      "goal": "Finish the ascendancy and move up the map tiers.",
-      "passive_notes": "Critical Overload and Sudden Escalation need a recent critical hit, which you now have. Ruin is area damage for a slightly smaller area.",
-      "gear_priorities": [
-        "Critical Hit Chance for Spells on staff and focus.",
-        "+ to Spirit on the amulet.",
-        "+2 spell levels on the amulet, +3 in late maps.",
-        "Life and Energy Shield."
-      ],
-      "notes": [
-        "Buttons: 1. Hold Reap.",
-        "Fourth ascendancy: Sacred Rituals. 60% of your Energy Shield now counts as Armour against physical hits.",
-        "Magnified Area II brings the radius to 2.9 metres.",
-        "Mana cost: 0 per second. Mana comes back at 51 per second.",
-        "Arcane Intensity counts maximum Mana, so with half your Mana gone the damage is still 34,214. An empty pool refills in about 25 seconds, half of it in 13.",
-        "Defence: effective hit pool 26,768, chaos resistance 64%, largest physical hit 11,382. 7 Spirit is left over."
-      ]
-    },
-    {
-      "id": "maps-late",
-      "label": "Maps, tier 15",
-      "level": 90,
-      "passives": [
-        "Barbaric Strength",
-        "Ossification"
-      ],
-      "ascendancy": [],
-      "quest": [],
-      "skills": [
-        {
-          "granted": "Reap",
-          "level": 20,
-          "supports": [
-            "Considered Casting",
-            "Rapid Casting II",
-            "Cold Attunement",
-            "Physical Mastery",
-            "Magnified Area II"
-          ],
-          "main": true,
-          "label": "Main button",
-          "note": "Held, and your only key. Free. You can walk while casting. Aim at the middle of the pack."
-        },
-        {
-          "granted": "Ruzhan, the Blazing Sword",
-          "level": 20,
-          "supports": [
-            "Potent Exposure",
-            "Fire Attunement",
-            "Heavy Swing",
-            "Minion Mastery",
-            "Heft"
-          ],
-          "label": "Automatic djinn",
-          "note": "Automatic. He strikes when you cast, at most once every 4 seconds, for about 2,206 (in Path of Building). The point is the Exposure he leaves. His commands are not used."
-        },
-        {
-          "gem": "Mana Remnants",
-          "level": 20,
-          "supports": [
-            "Abundant Remnants II",
-            "Harmonic Remnants II",
-            "Clarity I"
-          ],
-          "label": "Automatic",
-          "note": "Automatic, 30 Spirit. Critical hits on chilled enemies drop mana orbs. They refill the Mana that protects your Life. Walk over them. The last support, Clarity I or Vitality I, regenerates Mana or Life and costs extra Spirit."
-        },
-        {
-          "gem": "Blasphemy",
-          "level": 20,
-          "supports": [
-            {
-              "gem": "Enfeeble",
-              "level": 20
-            }
-          ],
-          "label": "Automatic",
-          "note": "Automatic, 60 Spirit. Enemies near you are Enfeebled and deal less damage."
-        },
-        {
-          "gem": "Attrition",
-          "level": 4,
-          "supports": [
-            "Vitality I"
-          ],
-          "label": "Automatic",
-          "note": "Automatic, 30 Spirit. You deal more damage to rares and bosses the longer the fight lasts. Level 4 keeps its attribute needs at 13 Strength and 13 Dexterity. Vitality I regenerates 1% of your Life per second for 20 more Spirit."
-        }
-      ],
-      "gear": [
-        {
-          "slot": "Weapon 1",
-          "item": "Rarity: RARE\nReaper's Due\nReaping Staff\nItem Level: 82\nSockets: S\nRune: Greater Glacial Rune\nImplicits: 1\nGrants Skill: Level 20 Reap\n+4 to Level of all Physical Spell Skills\n82% more Spell Damage\nGain 51% of Damage as Extra Cold Damage\n35% increased Cast Speed\n84% increased Critical Hit Chance for Spells",
-          "advice": "All three damage prefixes, then Critical Hit Chance and Cast Speed."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nTasalian Focus\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+77 to maximum Energy Shield\n85% increased Energy Shield\n20% more Spell Damage\n56% increased Critical Hit Chance for Spells",
-          "advice": "As before, with higher rolls."
-        },
-        {
-          "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 82\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+85 to maximum Energy Shield\n85% increased Energy Shield\n+38% to Fire Resistance\n+110 to maximum Life",
-          "advice": "Sacramental Robe for faster recharge. Add Life."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nAncestral Tiara\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+77 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Cold Resistance\n+115 to maximum Mana",
-          "advice": "Energy Shield, cold resistance and Mana."
-        },
-        {
-          "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nSirenscale Gloves\nItem Level: 82\nSockets: S\nRune: Greater Glacial Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Lightning Resistance\n+137 to maximum Mana",
-          "advice": "Energy Shield, lightning resistance and Mana."
-        },
-        {
-          "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nSekhema Sandals\nItem Level: 82\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+67 to maximum Energy Shield\n+33% to Lightning Resistance\n73% increased Energy Shield",
-          "advice": "Movement speed, Energy Shield and lightning resistance."
-        },
-        {
-          "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+14 to Spirit\n+3 to Level of all Spell Skills\n35% increased maximum Energy Shield\n+17% to Chaos Resistance\n+44 to Spirit",
-          "advice": "Now you need + to Spirit for the third buff. Keep spell levels and Energy Shield."
-        },
-        {
-          "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\n+33% to Cold Resistance\n+137 to maximum Mana\n+17% to Chaos Resistance\n+90 to maximum Life",
-          "advice": "Ruby Ring with cold and chaos resistance and Mana."
-        },
-        {
-          "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+27% to Lightning Resistance\n+38% to Fire Resistance\n+115 to maximum Mana\n+17% to Chaos Resistance\n+90 to maximum Life",
-          "advice": "Topaz Ring with fire and chaos resistance and Mana."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+17% to Chaos Resistance\n+33% to Cold Resistance\n+97 to maximum Mana\n+110 to maximum Life",
-          "advice": "Chaos and cold resistance, and Mana."
-        },
-        {
-          "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
-          "advice": "Your life flask. Other Life recovery is slow."
-        },
-        {
-          "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
-          "advice": "Press it only when Mana is low after a big hit. Casting never needs it."
-        },
-        {
-          "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-          "advice": "Removes Freeze by itself."
-        },
-        {
-          "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-          "advice": "Removes Stun by itself."
-        },
-        {
-          "slot": "Charm 3",
-          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
-          "advice": "Chaos resistance by itself when you take chaos damage."
-        }
-      ],
-      "config": {
-        "conditionCritRecently": true
-      },
-      "goal": "Farm Tier 15 with one key.",
-      "passive_notes": "Barbaric Strength is critical damage, Ossification is physical damage.",
-      "gear_priorities": [
-        "+4 physical spell levels and more Spell Damage on the staff.",
-        "Cast Speed as the fifth modifier on the staff.",
-        "Energy Shield on every armour piece."
-      ],
-      "notes": [
-        "Buttons: 1. Hold Reap.",
-        "One hit on a normal level 79 monster averages 67,623 against its base 24,852 Life (in Path of Building). Map modifiers raise that Life.",
-        "Mana cost: 0 per second. Mana comes back at 58 per second, more from orbs.",
-        "Arcane Intensity counts maximum Mana, so with half your Mana gone the damage is still 91,832. An empty pool refills in about 25 seconds, half of it in 13.",
-        "Layers against a large physical hit (in Path of Building): 12,935 with everything, 12,412 without Sacred Rituals, 11,771 without Enfeeble, 11,343 without Mind Over Matter.",
-        "8 Spirit is left over."
-      ]
-    }
-  ],
-  "config": {},
-  "tagline": "Hold Reap, a scythe spell that costs no Mana. Your Mana becomes a second shield, and Ruzhan weakens whatever you hit.",
-  "buttons": {
-    "maps": "1",
-    "bosses": "1",
-    "maps_detail": "One held key at every level: Firebolt from an Ashen Staff until level 38, then Reap from a Reaping Staff. You can walk while casting Reap. Ruzhan strikes by himself. No djinn command is used.",
-    "bosses_detail": "The same key. You also aim, dodge and use flasks. Mana orbs from Mana Remnants are picked up by walking over them."
+ "slug": "disciple-of-varashta",
+ "name": "Free Reaper",
+ "class": "Sorceress",
+ "ascendancy": "Disciple of Varashta",
+ "default_attribute": "Intelligence",
+ "tagline": "Hold Reap, a scythe spell that costs no Mana. Your Mana stays full, and a full pool makes every cast hit harder and come faster.",
+ "buttons": {
+  "maps": "1",
+  "bosses": "1",
+  "maps_detail": "From level 38: hold Reap. You can walk while casting, and Blink replaces your dodge roll. Before level 38 it is 2 buttons: Ice Nova on packs and Firebolt on single enemies. At level 31 a pack beside you takes about 2.5 seconds with Ice Nova and about 9 with Firebolt alone (our pack simulation).",
+  "bosses_detail": "The same held key. Before level 38 hold Firebolt. Ruzhan strikes by himself. No djinn command is used: none of them adds damage worth a key."
+ },
+ "summary": [
+  "Free Reaper is a caster with one key. The Reaping Staff gives you Reap at no Mana cost: a scythe sweeps a circle that grows from 3.7 to 3.9 metres in radius, and you can cast it on the move.",
+  "From level 38 nothing costs Mana, so your pool stays full. Two things reward that: the Zenith supports give 30% more spell damage above 90% Mana, and Full Recovery gives 12% cast speed on full Mana. Before that, Ice Nova and its Mana cost clear the packs for you.",
+  "The Disciple of Varashta lets you hold a focus next to the staff, brings the Energy Shield back sooner and turns part of it into Armour. Her djinn Ruzhan lowers the elemental resistance of what you hit. He deals almost no damage himself, so do not choose this build for a djinn army.",
+  "The page shows 214,518 damage per second against a pinnacle boss at level 90, with an effective hit pool of 26,084. A normal pack takes about 0.9 seconds if you stand beside it and 2.0 to 2.6 from 6 metres away; a blue pack beside you takes about 1.5 (our pack simulation)."
+ ],
+ "how_it_works": [
+  {
+   "title": "A spell with no price",
+   "text": "Reap is the skill of the Reaping Staff, not a gem. It costs 0 Mana at every level (gem text). Before level 38 the Ashen Staff gives Firebolt on the same terms. The level of Reap is written on the staff, and a better staff carries a higher one, so replacing the staff is how the skill grows."
   },
-  "summary": [
-    "Free Reaper is a caster with one key. The Reaping Staff gives you Reap at no Mana cost: a scythe sweeps an area about 2.5 metres in radius, and it can be cast on the move. Nothing in this build ever costs Mana, so there is no resource to watch.",
-    "The Disciple of Varashta gives three things here. Instruments of Power lets you hold a focus next to the staff. The Fourth Teaching and Sacred Rituals make the Energy Shield return faster and count as Armour. Barya of Ruzhan summons a djinn who strikes every 4 seconds and leaves Exposure, which lowers elemental resistances.",
-    "The djinn themselves deal very little: about 1% of the damage at level 90. We tested a build that lets them kill alone and it does not work at Tier 15. Choose this build for the free spell and the thick defence, not for a djinn army.",
-    "The page shows 91,832 damage per second against a pinnacle boss at level 90, with an effective hit pool of 31,434. That is with good but not lucky rare items."
-  ],
-  "how_it_works": [
-    {
-      "title": "A spell with no price",
-      "text": "Reap is a base skill of the Reaping Staff, not a gem you cut. It costs 0 Mana at every level. Before level 38 the Ashen Staff gives Firebolt on the same terms. A staff with a higher item level carries a higher level of its spell, so replacing the staff is how the skill grows."
-    },
-    {
-      "title": "Mana as a shield",
-      "text": "Mind Over Matter takes damage from Mana before Life. It also halves Mana recovery, which hurts most casters. Here nothing spends Mana, so the full pool waits behind your Energy Shield. At level 90 it raises the largest physical hit you survive from 11,343 to 12,935 (in Path of Building)."
-    },
-    {
-      "title": "What Ruzhan does",
-      "text": "Ruzhan, the Blazing Sword cannot be hurt and reserves no Spirit. When you use a damaging skill he strikes, at most once every 4 seconds, and the strike inflicts Exposure for 4 seconds. A boss loses 15% elemental resistance to it, or about 19% with Potent Exposure. Much of your damage is cold, so at level 90 that is worth about 10% (in Path of Building). The page figure does not include it."
-    },
-    {
-      "title": "How much of the damage is the djinn",
-      "text": "His strike is 870 at level 65, 1,489 at 78 and 2,206 at 90 (in Path of Building). He also gains 10% more damage for each damaging skill you used recently. With that estimate added he deals 2.3%, 1.6% and 0.9% of the total at those levels."
-    },
-    {
-      "title": "The same spell without the ascendancy",
-      "text": "A Sorceress with no ascendancy, and so no focus, deals 12,037 at level 65, 28,311 at 78 and 75,582 at 90 with the same tree and gear. This build has 13,606, 34,214 and 91,832. The effective hit pool falls from 31,434 to 21,068 at level 90 (all in Path of Building)."
-    },
-    {
-      "title": "Why the page counts a recent critical hit",
-      "text": "In maps some passives need a critical hit in the last 4 seconds. At level 78 you cast 1.19 times per second with a 30% chance, so on a single boss that holds about 81% of the time. At level 90 it is about 87%. Critical Weakness from Reap raises both. Without the condition the figures are 26,120 and 72,331 (in Path of Building)."
-    },
-    {
-      "title": "Why there is no version with zero buttons",
-      "text": "Ruzhan acts only when you use a damaging skill. Navira and Kelari act only on Command. Ruzhan's strike at level 90 is worth about 14% of the Life of a normal level 79 monster, once per 4 seconds. Even with every piece of gear and passive turned to minion damage we reached 22,382 per strike against 24,852 Life, before any map or rarity bonus (in Path of Building)."
-    }
-  ],
-  "strengths": [
-    "One key from level 1 to Tier 15, on bosses too.",
-    "No Mana cost at any stage, so you never run dry.",
-    "Effective hit pool of 17,949 at level 65 and 31,434 at level 90.",
-    "Reap has Culling Strike: it finishes enemies at low Life, and each such kill gives you Life.",
-    "Every item is a common rare. Only the staff type matters."
-  ],
-  "weaknesses": [
-    "Reap is an area at close range, 2.5 to 2.9 metres in radius. You must aim it at the pack.",
-    "Damage is modest between levels 45 and 60: 2,063 to 7,691 per second on the page.",
-    "Life comes back slowly: 1% per second from Vitality I (from act 5 on), kills with Culling Strike, and the life flask.",
-    "The shield needs 2.2 seconds without a hit before it returns at level 90. Constant small hits are worse than one large hit.",
-    "There is no Evasion or block, and no Armour before Sacred Rituals."
-  ],
-  "originality": "On the ladder in our research, Disciples mostly use Frost Bomb, Orb of Storms, Ice Nova and Spark, with several keys. The published guides we found are a plant build, a minion build and an older Frostbolt build. We found none that holds Reap or uses its staff spell as the main skill, but an unlisted one may exist.",
-  "evidence": "Read from game data: the texts of all Disciple passives, the three djinn and their commands, Reap and the supports. From Path of Building: printed damage and defence, and Ruzhan's strike. It does not count his Exposure, his bonus for skills used recently, Critical Weakness, or Mana Remnants. Not tested in the game by us.",
-  "verify_in_game": [
-    {
-      "claim": "The Reap granted by the staff costs no Mana and repeats while you hold the key. Check at level 38: equip a Reaping Staff, read the cost on its skill, hold the key and watch the Mana globe.",
-      "status": "inferred",
-      "if_false": "The game data lists 0 Mana at every level, so there is no listed cost to fall back on. If Reap cost as much as Fireball, a gem with the same cast time, we estimate 189 Mana per second at level 65, 344 at 78 and 595 at 90 with this build's supports and cost passives. You regenerate 34, 51 and 58. A full pool would last about 3 seconds at level 90, so Reap and Mind Over Matter could not stay together. Keep Mind Over Matter and go on with Firebolt from an Ashen Staff, which you have used since level 1: 22,888 page damage at 78 and 54,147 at 90, in Path of Building. If Reap is free but does not repeat, press it once per cast."
-    },
-    {
-      "claim": "Ruzhan strikes when you cast Reap or Firebolt from a staff, and his Exposure is on the boss. Look at the debuff icons at the boss's life bar: an Exposure icon should appear when he strikes, soon after your first cast, and come back about every 4 seconds.",
-      "status": "inferred",
-      "if_false": "No icon means no Exposure. You lose about 10% damage on a boss, none of which is in the page figure. Take Varashta's Mana passive in place of Barya of Ruzhan."
-    },
-    {
-      "claim": "A support socketed in the staff's own spell works as on a gem, and Jeweller's Orbs add sockets to it.",
-      "status": "inferred",
-      "if_false": "Use the first supports in the listed order. Considered Casting and Rapid Casting II matter most."
-    },
-    {
-      "claim": "The cold damage you gain chills enemies often enough for Mana Remnants to drop orbs on critical hits.",
-      "status": "inferred",
-      "if_false": "Mana returns only by regeneration, 58 per second at level 90. Replace Mana Remnants with Arctic Armour, which costs the same Spirit."
-    },
-    {
-      "claim": "Reap applies a stack of Critical Weakness with every hit, up to 10. The gem text says it applies it.",
-      "status": "inferred",
-      "if_false": "The page figure does not count it, so nothing changes."
-    },
-    {
-      "claim": "A persistent or triggered skill does not make Ruzhan strike. The text says he acts when you use a damaging skill.",
-      "status": "inferred",
-      "if_false": "He would strike a little more often while you walk. The build stays the same."
-    }
-  ],
-  "guild_handoffs": [
-    {
-      "item": "Reaping Staff with + to Level of all Physical Spell Skills and more Spell Damage",
-      "why": "The largest upgrade from level 38 on. Optional."
-    },
-    {
-      "item": "Solar Amulet with + to Spirit and + to Level of all Spell Skills",
-      "why": "It lets all three automatic buffs run with their supports in maps. Optional."
-    }
-  ],
-  "crafting": [
-    {
-      "slot": "Weapon 1",
-      "steps": [
-        "Ashen Staff until level 38, then a Reaping Staff. Check vendors for the base at each new act.",
-        "+ to Level of all Physical Spell Skills (fire before level 38): +2 from item level 18, +3 from 36, +4 from 55, +5 from 78.",
-        "Then more Spell Damage and damage gained as extra cold. These three are all prefixes.",
-        "Suffixes: Critical Hit Chance for Spells first in maps, then Cast Speed."
-      ]
-    },
-    {
-      "slot": "Weapon 2",
-      "steps": [
-        "You can hold a focus beside the staff only after Instruments of Power.",
-        "Both Energy Shield modifiers, then more Spell Damage. Add Critical Hit Chance for Spells in maps."
-      ]
-    },
-    {
-      "slot": "Amulet",
-      "steps": [
-        "Solar Amulet for its Spirit.",
-        "+ to Level of all Spell Skills, then increased maximum Energy Shield.",
-        "In maps you need + to Spirit: the three buffs and their supports reserve 150 together."
-      ]
-    }
-  ],
-  "endgame": {
-    "atlas": "Favour content where enemies come to you in groups, such as Breach or Ritual. Avoid maps with less area of effect, reduced Energy Shield recovery or many ranged monsters.",
-    "upgrades": [
-      "A lucky staff with +5 physical spell levels and top rolls on all five modifiers: 122,476 page damage instead of 91,832, in Path of Building.",
-      "Concentrated Area instead of Magnified Area II for bosses only: 120,078 page damage, in Path of Building, but a much smaller area.",
-      "A fifth modifier on body armour, helmet and gloves, and higher Energy Shield rolls. The listed ones have four middling ones."
-    ],
-    "pinnacle": "Stand within reach, keep walking and hold the key. 12,935 is the largest physical hit the page counts, so step out of every slam you can read. When the shield is gone, move away: after 2.2 seconds without a hit it returns at 1,386 per second, so a full shield takes about 8 seconds in all. If a boss forces you out of reach for 3 seconds in every 10, you cast 70% of the time (our estimate) and the page figure becomes about 64,300. For a boss you can stand next to less than about 60% of the time, put on an Ashen Staff before the fight and hold Firebolt from range: 54,147 page damage with the same rolls in fire, in Path of Building. It is also free, and still one key. Attrition adds 1% more damage for each 2 seconds of the fight, up to 43%."
+  {
+   "title": "Why full Mana is worth so much",
+   "text": "At level 90 the page figure is 214,518 with a full pool and 157,624 without (our draft in Path of Building). So never socket anything that spends Mana from level 38 on: no hand-cast curse, no Mana shield."
+  },
+  {
+   "title": "Speed and area instead of a bigger hit",
+   "text": "One hit already kills a normal monster at level 45. More damage would not clear faster, so the area passives and Magnified Area II make the circle larger, and rings, amulet and staff carry Cast Speed. A pack spread over a circle of 4 metres takes two or three casts."
+  },
+  {
+   "title": "What Ruzhan does",
+   "text": "He cannot be hurt and reserves no Spirit. When you use a damaging skill he strikes, at most once every 4 seconds, and leaves Exposure for 4 seconds. A boss loses 15% elemental resistance to it, about 19% with Potent Exposure (gem text). In our draft in Path of Building that is worth about 12% at level 90. The page does not include it."
+  },
+  {
+   "title": "Critical Weakness",
+   "text": "Each Reap hit adds 1% critical hit chance against that enemy, up to 10 stacks for 6 seconds (gem text). You reach 10 in about 4 seconds on a boss. That would raise the page figure from 214,518 to 250,324, and to 280,938 with Ruzhan's Exposure (our drafts in Path of Building). The page includes neither."
+  },
+  {
+   "title": "The same spell without the ascendancy",
+   "text": "With the same tree and gear, but no ascendancy and so no focus, the page would show 179,702 at level 90 and an effective hit pool of 16,860 (our draft in Path of Building). The ascendancy is worth more in defence than in damage."
+  },
+  {
+   "title": "Why the page counts a recent critical hit",
+   "text": "Some passives need a critical hit in the last 4 seconds. On a single boss you cast about 9 times in that span. With an 18% chance at level 78 that holds about 84% of the time, with 30% at level 90 about 96% (our sum). In packs it is higher."
   }
+ ],
+ "strengths": [
+  "One key from level 38 to Tier 15, on bosses too.",
+  "No Mana cost, so you never run dry.",
+  "A pack beside you takes about 1.6 seconds at level 45 and about 0.9 at level 90 (our pack simulation).",
+  "Casting does not stop you from walking.",
+  "Reap has Culling Strike: it finishes enemies at low Life and gives you Life for it.",
+  "Every item is a common rare. Only the staff type matters."
+ ],
+ "weaknesses": [
+  "Close range. You stand near what you kill, and walking up to a pack costs 1 to 2 seconds.",
+  "Acts 1 and 2 need two buttons, and a pack takes 2.5 to 4.4 seconds there (our pack simulation).",
+  "The effective hit pool is low in the campaign: 3,576 at level 45, 7,092 at 60 and 10,474 at 65. The passives you take in early maps fix it.",
+  "Anything that drains Mana costs you about a quarter of your damage.",
+  "No Evasion, no block, and no Armour before Sacred Rituals. Life comes back mostly from the flask and Culling Strike.",
+  "Chaos resistance stops at 47%."
+ ],
+ "originality": "On the ladder in our research, Disciples mostly use Frost Bomb, Orb of Storms, Ice Nova and Spark, with several keys. The published guides we found are a plant build, a minion build and an older Frostbolt build. We found none that holds Reap, or that uses a free staff spell to keep the Zenith supports active. An unlisted one may exist.",
+ "evidence": "Read from game data: the texts of the Disciple passives, the djinn and their commands, Reap, Zenith and the other supports. From Path of Building: damage, area and defence. The pack times are our own simulation: 12 monsters at random places in a circle of 4 metres, an aiming error of half a metre, critical hits rolled, walking at half speed while casting, and the radius, cast speed and hit from Path of Building. Blue monsters are counted at twice the Life of normal ones, which is an assumption. The range from 6 metres away stands for a cast range of 6 down to 3 metres, which we do not know. Blink is not in it. Nothing was tested in the game by us.",
+ "verify_in_game": [
+  {
+   "claim": "The Reap granted by the staff costs no Mana. The game data lists 0 Mana at every level. Check at level 38: read the cost on the staff's skill.",
+   "status": "confirmed",
+   "if_false": "Go back to an Ashen Staff and hold Firebolt with the same tree and rings. In our drafts in Path of Building that is 46,458 page damage at level 78 and 143,141 at 90, but a pack beside you takes about 3.7 seconds (our pack simulation)."
+  },
+  {
+   "claim": "Reap repeats while you hold the key. Nothing in the game data stops it.",
+   "status": "inferred",
+   "if_false": "Press it once per cast."
+  },
+  {
+   "claim": "Reap can be aimed a few metres away. We found no cast range in the game data or the gem text.",
+   "status": "unverified",
+   "if_false": "If it always lands on you, walk into the pack: about 1.3 seconds from beside it at level 90 and 2.6 from 6 metres away (our pack simulation)."
+  },
+  {
+   "claim": "Your staff carries the level of Reap we list: 20 on the level 90 staff. Which item level gives which skill level is not in the game data, so read it on the staff.",
+   "status": "inferred",
+   "if_false": "With Reap 18 and only four supports the page figure at level 90 is 145,609, and 85,446 without full Mana and a recent critical hit. At level 65, Reap 13 in place of 15 gives 23,947 (our drafts in Path of Building). Compare the skill level first when you find a new staff."
+  },
+  {
+   "claim": "You can walk while casting Reap. The game data marks it as usable while moving, but does not say how much it slows you.",
+   "status": "inferred",
+   "if_false": "Stop for each cast and use Blink between packs. On a boss that moves a lot, count on less than the 150,163 per second we give."
+  },
+  {
+   "claim": "Zenith works on a spell granted by a staff and counts a full pool as above 90%. The damage in the skill panel should fall when you spend Mana.",
+   "status": "inferred",
+   "if_false": "Use Considered Casting in its place. Without full Mana, Considered Casting gives 26,366 page damage at level 65 and 181,255 at 90 (our drafts in Path of Building)."
+  },
+  {
+   "claim": "Supports can be socketed in the staff's own spell, and Jeweller's Orbs add sockets to it.",
+   "status": "inferred",
+   "if_false": "Use the first supports in the listed order."
+  },
+  {
+   "claim": "Two rune sockets on a staff. Path of Building accepts them.",
+   "status": "inferred",
+   "if_false": "Leave one rune out. At level 65 you lose 50% increased Spell Damage. At level 90 the boss figure falls about 7%, to 198,747 in Path of Building."
+  },
+  {
+   "claim": "Ruzhan strikes when you cast Reap, and his Exposure is on the boss. Look for an Exposure icon at the boss's life bar about every 4 seconds.",
+   "status": "inferred",
+   "if_false": "You lose about 12% on bosses, none of which is in the page figure. Take the small Mana passive instead of Barya of Ruzhan."
+  },
+  {
+   "claim": "Reap applies one stack of Critical Weakness per hit, up to 10. The gem text says it applies it.",
+   "status": "inferred",
+   "if_false": "The page figure does not count it, so nothing changes."
+  },
+  {
+   "claim": "Nothing drains your Mana in normal play. Blink costs 0 Mana in the gem text.",
+   "status": "inferred",
+   "if_false": "Avoid maps that burn or leech Mana, and drink the Mana flask when the globe is not full."
+  }
+ ],
+ "guild_handoffs": [
+  {
+   "item": "Reaping Staff with + to Level of all Physical Spell Skills and more Spell Damage",
+   "why": "The largest upgrade from level 38 on. Optional."
+  },
+  {
+   "item": "Ring with +1 to Level of all Spell Skills and Cast Speed",
+   "why": "Good from level 45 to the end. Optional."
+  }
+ ],
+ "crafting": [
+  {
+   "slot": "Weapon 1",
+   "steps": [
+    "Ashen Staff until level 38, then a Reaping Staff. Check vendors for the base at each new act.",
+    "+ to Level of all Physical Spell Skills (fire before level 38): +2 from item level 18, +3 from 36, +4 from 55, +5 from 78.",
+    "Then more Spell Damage and damage gained as extra cold. These three are all prefixes.",
+    "Suffixes in maps: Cast Speed, then Critical Hit Chance for Spells.",
+    "Use Jeweller's Orbs on the staff's Reap for more support sockets, and Artificer's Orbs for two rune sockets.",
+    "At level 65 two Greater Iron Runes beat two Greater Glacial Runes. At Tier 15 the difference is about 2%, so use what you have."
+   ]
+  },
+  {
+   "slot": "Rings",
+   "steps": [
+    "+1 to Level of all Spell Skills can roll on rings from level 45.",
+    "Then Cast Speed, then a resistance. In maps add Spell Damage."
+   ]
+  },
+  {
+   "slot": "Body Armour",
+   "steps": [
+    "In maps look for + to Spirit first. Without it the Enfeeble aura and Arctic Armour do not fit beside Blink.",
+    "Then flat and increased Energy Shield, then fire resistance."
+   ]
+  }
+ ],
+ "endgame": {
+  "atlas": "Favour content that brings dense groups to you, such as Breach or Ritual. Avoid maps that drain Mana, reduce area of effect or stop Energy Shield recovery.",
+  "upgrades": [
+   "A lucky staff with +5 physical spell levels and high rolls: 270,783 page damage instead of 214,518 (our draft in Path of Building).",
+   "For a boss only, Concentrated Area in place of Magnified Area II: 279,448 page damage (our draft in Path of Building), with a much smaller circle.",
+   "If you want more safety, take Crypt Acolyte and the Energy Shield passives near it instead of the passives of the last stage: effective hit pool 28,567 and largest physical hit 12,247, for 181,816 page damage (our draft in Path of Building).",
+   "Chaos resistance on any piece with a free suffix.",
+   "Unverified: Crushing Earth, from a good Druidic Staff in your second weapon set, may beat Reap on a boss that stands still. It costs no Mana and gains 80% more damage per stage, up to 4 stages, but you channel at least 1.5 seconds and walk 70% slower (gem text). The time per stage is not in the game data. We do not count it."
+  ],
+  "pinnacle": "Stand within reach, keep walking and hold the key. 11,859 is the largest physical hit the page counts, and only with a full Energy Shield, so leave every slam you can read, with Blink if needed. When the shield is gone, move away for 3 seconds and it returns in about 7 more. If a boss keeps you away 3 seconds in every 10, expect about 150,163 damage per second (70% of the page figure)."
+ },
+ "config": {},
+ "stages": [
+  {
+   "id": "act1",
+   "label": "Act 1",
+   "level": 15,
+   "goal": "Find an Ashen Staff: Firebolt for single enemies, Ice Nova for packs.",
+   "passives": [
+    "#4739",
+    "#18845",
+    "#1755",
+    "#51184",
+    "#36302",
+    "#19125",
+    "#14033"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gembloom Skull",
+    "Head of the Winter Wolf",
+    "Candlemass' Essence"
+   ],
+   "config": {
+    "conditionFullMana": true
+   },
+   "passive_notes": "All damage. Raw Power and Potent Incantation raise every spell, Practiced Signs is cast speed. All of it stays in the final tree.",
+   "skills": [
+    {
+     "granted": "Firebolt",
+     "level": 5,
+     "supports": [
+      "Zenith I",
+      "Fire Attunement"
+     ],
+     "main": true,
+     "label": "Boss button",
+     "note": "Held against single enemies and bosses. Free."
+    },
+    {
+     "gem": "Ice Nova",
+     "level": 5,
+     "supports": [
+      "Cold Attunement",
+      "Magnified Area I"
+     ],
+     "label": "Pack button",
+     "note": "Held for 3 to 5 casts from inside a pack. Costs 19 Mana."
+    },
+    {
+     "gem": "Mana Remnants",
+     "level": 5,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic, from level 10. Chilled enemies that die may leave Mana orbs."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nFirst Light\nAshen Staff\nItem Level: 13\nSockets: S\nRune: Lesser Desert Rune\nImplicits: 1\nGrants Skill: Level 5 Firebolt\n16% increased Cast Speed\n40% more Spell Damage\nGain 28% of Damage as Extra Fire Damage",
+     "advice": "Ashen Staff, for Firebolt. More Spell Damage, extra fire damage and Cast Speed. Cast Speed also works on Ice Nova; fire spell levels do not. Put a Lesser Desert Rune in the socket."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nDusk Shroud\nHexer's Robe\nItem Level: 14\n+21 to maximum Energy Shield\n+25 to maximum Life\n+12% to Cold Resistance",
+     "advice": "Energy Shield and Life."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: MAGIC\nWicker Tiara\nItem Level: 12\n+19 to maximum Energy Shield\n+9% to Fire Resistance",
+     "advice": "Energy Shield and a resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 12\n+22 to maximum Life\n+9% to Fire Resistance",
+     "advice": "Life and a resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 13\n10% increased Movement Speed\n+12% to Lightning Resistance",
+     "advice": "Movement Speed before anything else."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 12\nImplicits: 1\n+12 to Intelligence\n+1 to Level of all Spell Skills",
+     "advice": "+1 to Level of all Spell Skills beats every other modifier. Lapis Amulet also covers the Intelligence your gems need."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 12\nImplicits: 1\n+24% to Fire Resistance\n+20 to maximum Mana\n10% increased Cast Speed",
+     "advice": "Ruby Ring for fire resistance. Cast Speed and Mana."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n+22 to maximum Life\n10% increased Cast Speed",
+     "advice": "Cast Speed and Life."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\nImplicits: 2\nHas 1 Charm Slot\n32% increased Life Recovery from Flasks\n+24 to maximum Life",
+     "advice": "Any belt with Life."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
+     "advice": "Your life flask. Very little else restores Life."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
+     "advice": "For long Ice Nova fights. Firebolt never needs it."
+    }
+   ],
+   "gear_priorities": [
+    "+ to Level of all Spell Skills on the amulet.",
+    "More Spell Damage on the staff.",
+    "Cast Speed on the staff and both rings.",
+    "Movement Speed on boots.",
+    "Life."
+   ],
+   "notes": [
+    "Buttons: 2. Hold Firebolt on single enemies and bosses. Use Ice Nova inside packs.",
+    "The page measures Firebolt: 247 per second against a level 82 boss. Against a level 15 boss it is 293 (in Path of Building).",
+    "A pack of 12 takes about 2.8 seconds with Ice Nova alone if you start beside it, and 4.4 from 6 metres away (our pack simulation). Firebolt alone would take about 11, because its explosion is only 0.7 metres in radius.",
+    "Mana: Firebolt is free. Ice Nova costs 19, and one pack uses about 80 of your 259. That comes back in about 8 seconds (our sum).",
+    "Zenith I needs more than 90% Mana. After an Ice Nova, Firebolt does 190 per second instead of 247 until the Mana is back (our draft in Path of Building).",
+    "Defence is thin: effective hit pool 463. Lightning resistance is only 12%, because both rings carry Cast Speed instead. If a lightning boss kills you, wear a Topaz Ring for that fight."
+   ]
+  },
+  {
+   "id": "act2",
+   "label": "Act 2",
+   "level": 31,
+   "goal": "Take the first trial, add a focus and build cast speed.",
+   "passives": [
+    "#41130",
+    "#26821",
+    "#54612",
+    "#47307",
+    "#15618",
+    "#5501",
+    "#14934",
+    "#60269"
+   ],
+   "ascendancy": [
+    "Instruments of Power"
+   ],
+   "quest": [
+    "Sisters of Garukhan",
+    {
+     "node": "Clan Relics",
+     "choice": "Kabala Clan Relic"
+    }
+   ],
+   "config": {
+    "conditionFullMana": true
+   },
+   "passive_notes": "Critical Overload and Spiral into Mania are damage and cast speed. Roil makes spells 25% larger, which Ice Nova uses now and Reap later. Defence comes from gear.",
+   "skills": [
+    {
+     "granted": "Firebolt",
+     "level": 8,
+     "supports": [
+      "Zenith I",
+      "Fire Attunement"
+     ],
+     "main": true,
+     "label": "Boss button",
+     "note": "Held against single enemies and bosses. Free."
+    },
+    {
+     "gem": "Ice Nova",
+     "level": 9,
+     "supports": [
+      "Cold Attunement",
+      "Magnified Area I",
+      "Efficiency I"
+     ],
+     "label": "Pack button",
+     "note": "Held for about 5 casts inside a pack. Costs 23 Mana."
+    },
+    {
+     "gem": "Mana Remnants",
+     "level": 9,
+     "supports": [
+      "Abundant Remnants I"
+     ],
+     "label": "Automatic",
+     "note": "Automatic. Walk over the orbs."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nFirst Light\nAshen Staff\nItem Level: 29\nSockets: S S\nRune: Lesser Desert Rune\nRune: Lesser Desert Rune\nImplicits: 1\nGrants Skill: Level 8 Firebolt\n+2 to Level of all Fire Spell Skills\n47% more Spell Damage\nGain 33% of Damage as Extra Fire Damage",
+     "advice": "A newer Ashen Staff with +2 fire levels and a spell damage modifier. Two Lesser Desert Runes."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nPale Whisper\nCrystal Focus\nItem Level: 28\n+33 to maximum Energy Shield\n34% increased Energy Shield\n16% more Spell Damage",
+     "advice": "Usable once you have Instruments of Power. More Spell Damage first."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nDusk Shroud\nKeth Raiment\nItem Level: 29\nSockets: S\nRune: Lesser Glacial Rune\n+33 to maximum Energy Shield\n+48 to maximum Life\n+18% to Fire Resistance",
+     "advice": "Energy Shield, Life and fire resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRune Crest\nChain Tiara\nItem Level: 28\nSockets: S\nRune: Lesser Desert Rune\n+31 to maximum Energy Shield\n+42 to maximum Life\n+18% to Cold Resistance",
+     "advice": "Energy Shield, Life and cold resistance. A Lesser Desert Rune closes the last of the fire resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nGrim Clutches\nJewelled Gloves\nItem Level: 28\n+26 to maximum Energy Shield\n+16% to Fire Resistance\n+17% to Lightning Resistance",
+     "advice": "Energy Shield and two resistances."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Trail\nSilk Slippers\nItem Level: 28\n15% increased Movement Speed\n+18% to Cold Resistance\n+16% to Lightning Resistance",
+     "advice": "Movement Speed and two resistances."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nHex Locket\nLunar Amulet\nItem Level: 28\nImplicits: 1\n+25 to maximum Energy Shield\n+1 to Level of all Spell Skills\n13% increased Cast Speed\n21% increased Spell Damage",
+     "advice": "+1 to Level of all Spell Skills, Cast Speed and Spell Damage. Energy Shield can wait."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n13% increased Cast Speed\n+40 to maximum Mana\n+18% to Lightning Resistance",
+     "advice": "Ruby Ring. Cast Speed works on both your spells; Mana pays for Ice Nova."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n13% increased Cast Speed\n+40 to maximum Mana\n+18% to Cold Resistance",
+     "advice": "Topaz Ring, same modifiers."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTide Cord\nWide Belt\nItem Level: 28\nImplicits: 2\nHas 1 Charm Slot\n25% increased Flask Charges gained\n+46 to maximum Life\n+18% to Cold Resistance\n+18% to Fire Resistance",
+     "advice": "Life and two resistances."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
+     "advice": "Your life flask. Very little else restores Life."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
+     "advice": "Casting never needs it. It is there in case something drains your Mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 30",
+     "advice": "Removes Freeze by itself."
+    }
+   ],
+   "gear_priorities": [
+    "Spell levels on staff and amulet.",
+    "Cast Speed on rings and amulet.",
+    "More Spell Damage on staff and focus.",
+    "Resistances to the cap."
+   ],
+   "notes": [
+    "Buttons: 2. Firebolt held on single enemies and bosses, Ice Nova on packs.",
+    "First ascendancy: Instruments of Power, so you can hold a focus with the staff.",
+    "The page measures Firebolt: 1,262 per second against a level 82 boss. Against a level 31 boss it is 1,423 (in Path of Building).",
+    "Ice Nova now has a radius of 4.2 metres, thanks to Roil (in Path of Building). A pack of 12 takes about 2.5 seconds with Ice Nova alone if you start beside it, and 4.0 from 6 metres away (our pack simulation).",
+    "Mana: Ice Nova costs 23. A pack takes about 5 casts, or 115 of your 364, which comes back in about 8 seconds (our sum), sooner with orbs. Use the flask when packs come back to back.",
+    "Defence: effective hit pool 1,500, chaos resistance 13%. Ice Nova knocks enemies back and chills them, which is your protection."
+   ]
+  },
+  {
+   "id": "act3",
+   "label": "Act 3",
+   "level": 45,
+   "goal": "Switch to Reap at level 38. From here you hold one key.",
+   "passives": [
+    "#2254",
+    "#18086",
+    "#3215",
+    "#15408",
+    "#34006",
+    "#43854",
+    "#24035",
+    "#22290"
+   ],
+   "ascendancy": [
+    "Barya of Ruzhan",
+    "Area of Effect"
+   ],
+   "quest": [
+    "Gemrot Skull",
+    "The Flame Core",
+    {
+     "node": "Venom Draught",
+     "choice": "Venom Draught of Clarity"
+    }
+   ],
+   "config": {
+    "conditionFullMana": true
+   },
+   "passive_notes": "Breath of Ice is cold damage and penetration. Pure Energy and Melding are your first Energy Shield passives. All For One is area.",
+   "skills": [
+    {
+     "granted": "Reap",
+     "level": 11,
+     "supports": [
+      "Zenith II",
+      "Magnified Area II",
+      "Cold Attunement"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held, and your only attack key. Free. You can walk while casting. Aim at the middle of the pack."
+    },
+    {
+     "granted": "Ruzhan, the Blazing Sword",
+     "level": 11,
+     "supports": [
+      "Potent Exposure",
+      "Fire Attunement",
+      "Heavy Swing"
+     ],
+     "label": "Automatic djinn",
+     "note": "Automatic. He strikes when you cast, at most once every 4 seconds. His own damage hardly matters; the Exposure he leaves does. His commands are not used."
+    },
+    {
+     "gem": "Blink",
+     "level": 11,
+     "supports": [],
+     "label": "Dodge replacement",
+     "note": "Replaces your dodge roll, so it adds no key. Use it to jump to the next pack. At gem level 20 it goes 4.9 metres every 3.5 seconds (gem text). Its cast takes 0.7 seconds, and you cannot cast Reap during it."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nReaper's Due\nReaping Staff\nItem Level: 42\nSockets: S\nRune: Glacial Rune\nImplicits: 1\nGrants Skill: Level 11 Reap\n+3 to Level of all Physical Spell Skills\n54% more Spell Damage\nGain 39% of Damage as Extra Cold Damage",
+     "advice": "Reaping Staff from level 38. Any one with a spell damage modifier beats your old staff."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nPale Whisper\nPlumed Focus\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n18% more Spell Damage",
+     "advice": "More Spell Damage and both Energy Shield modifiers. It counts at half strength next to a staff."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nDusk Shroud\nAltar Robe\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n+23% to Fire Resistance",
+     "advice": "Energy Shield, flat and increased, then fire resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRune Crest\nGold Circlet\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n+23% to Cold Resistance",
+     "advice": "Energy Shield, flat and increased, then cold resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nGrim Clutches\nIntricate Gloves\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n+23% to Lightning Resistance",
+     "advice": "Energy Shield, flat and increased, then lightning resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Trail\nFeathered Sandals\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+38 to maximum Energy Shield\n+23% to Lightning Resistance",
+     "advice": "Movement Speed, Energy Shield and lightning resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 42\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n15% increased Cast Speed\n26% increased Spell Damage",
+     "advice": "Solar Amulet: its Spirit pays for Blink. +2 spell levels, Cast Speed, Spell Damage."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n15% increased Cast Speed\n16% increased Spell Damage\n+23% to Cold Resistance",
+     "advice": "Ruby Ring with Cast Speed, Spell Damage and cold resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n15% increased Cast Speed\n16% increased Spell Damage\n+23% to Fire Resistance",
+     "advice": "Topaz Ring with Cast Speed, Spell Damage and fire resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 42\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+90 to maximum Life\n+23% to Cold Resistance\n+72 to maximum Mana",
+     "advice": "Life and cold resistance. Mana is no use any more, so any third modifier will do."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 42",
+     "advice": "Your life flask. Very little else restores Life."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 42",
+     "advice": "Casting never needs it. It is there in case something drains your Mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 42",
+     "advice": "Removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 42",
+     "advice": "Removes Stun by itself."
+    }
+   ],
+   "gear_priorities": [
+    "A Reaping Staff with spell levels and more Spell Damage.",
+    "+2 spell levels on the amulet.",
+    "Cast Speed on rings and amulet.",
+    "Energy Shield and resistances on armour."
+   ],
+   "notes": [
+    "Buttons: 1. Hold Reap from level 38. Before that, go on as in Act 2.",
+    "No Reaping Staff at level 38? Keep the Ashen Staff with Firebolt, Ice Nova and Mana Remnants. The tree works for both. Look at every vendor and ask your guildmates; we do not know how often the base drops.",
+    "Put Ice Nova and Mana Remnants away at level 38. From now on nothing may cost Mana, because Zenith II needs more than 90% of it.",
+    "Second ascendancy: Barya of Ruzhan, then the small Area of Effect passive.",
+    "The page measures 5,392 per second against a level 82 boss. Against a level 45 boss Path of Building gives the same figure.",
+    "Reap has a radius of 3.7 metres (in Path of Building). One hit averages 4,203 against 1,841 Life for a normal monster of your level. A pack of 12 takes about 1.6 seconds if you start beside it, and 2.7 to 3.5 from 6 metres away (our pack simulation).",
+    "Mana cost: 0 per second.",
+    "Defence: effective hit pool 3,576, chaos resistance 13%. 12 Spirit is left over; nothing useful costs that little."
+   ]
+  },
+  {
+   "id": "act4",
+   "label": "Act 4",
+   "level": 53,
+   "goal": "More cast speed and spell levels.",
+   "passives": [
+    "#58096",
+    "#34096",
+    "#37543",
+    "#9642"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Eye of Hinekora",
+    {
+     "node": "Tattoo of Ngamahu",
+     "choice": "Fire Tattoo of Ngamahu"
+    },
+    {
+     "node": "Tattoo of Tawhoa",
+     "choice": "Lightning Tattoo of Tawhoa"
+    },
+    {
+     "node": "Tattoo of Tasalio",
+     "choice": "Cold Tattoo of Tasalio"
+    },
+    "Goddess of Justice",
+    {
+     "node": "Karui Lesson",
+     "choice": "Kaom's Lesson"
+    }
+   ],
+   "config": {
+    "conditionFullMana": true
+   },
+   "passive_notes": "Full Recovery is 12% cast speed while your Mana is full, and it always is. Lasting Incantations is spell damage. Dampening Shield also protects against Stun.",
+   "skills": [
+    {
+     "granted": "Reap",
+     "level": 12,
+     "supports": [
+      "Zenith II",
+      "Magnified Area II",
+      "Rapid Casting II"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held, and your only attack key. Free. You can walk while casting. Aim at the middle of the pack."
+    },
+    {
+     "granted": "Ruzhan, the Blazing Sword",
+     "level": 12,
+     "supports": [
+      "Potent Exposure",
+      "Fire Attunement",
+      "Heavy Swing"
+     ],
+     "label": "Automatic djinn",
+     "note": "Automatic. He strikes when you cast, at most once every 4 seconds. His own damage hardly matters; the Exposure he leaves does. His commands are not used."
+    },
+    {
+     "gem": "Blink",
+     "level": 12,
+     "supports": [],
+     "label": "Dodge replacement",
+     "note": "Replaces your dodge roll, so it adds no key. Use it to jump to the next pack. At gem level 20 it goes 4.9 metres every 3.5 seconds (gem text). Its cast takes 0.7 seconds, and you cannot cast Reap during it."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nReaper's Due\nReaping Staff\nItem Level: 50\nSockets: S\nRune: Greater Glacial Rune\nImplicits: 1\nGrants Skill: Level 12 Reap\n+3 to Level of all Physical Spell Skills\n62% more Spell Damage\nGain 45% of Damage as Extra Cold Damage",
+     "advice": "Look for physical spell levels first. A higher item level also brings a higher Reap."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nPale Whisper\nWhorl Focus\nItem Level: 51\nSockets: S\nRune: Desert Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n18% more Spell Damage",
+     "advice": "More Spell Damage and both Energy Shield modifiers."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nDusk Shroud\nMystic Raiment\nItem Level: 50\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n+28% to Fire Resistance",
+     "advice": "Energy Shield, flat and increased, then fire resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRune Crest\nJade Tiara\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n+28% to Cold Resistance",
+     "advice": "Energy Shield, flat and increased, then cold resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nGrim Clutches\nPauascale Gloves\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n+28% to Lightning Resistance",
+     "advice": "Energy Shield, flat and increased, then lightning resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Trail\nFlax Sandals\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+44 to maximum Energy Shield\n+28% to Lightning Resistance",
+     "advice": "Movement Speed, Energy Shield and lightning resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 51\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n17% increased Cast Speed\n29% increased maximum Energy Shield",
+     "advice": "Solar Amulet with +2 spell levels, Cast Speed and increased maximum Energy Shield."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 51\nImplicits: 1\n+25% to Fire Resistance\n+1 to Level of all Spell Skills\n15% increased Cast Speed\n+28% to Cold Resistance",
+     "advice": "Rings can now roll +1 to Level of all Spell Skills. Take it, then Cast Speed, then cold resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 51\nImplicits: 1\n+25% to Lightning Resistance\n+1 to Level of all Spell Skills\n15% increased Cast Speed\n+28% to Fire Resistance",
+     "advice": "The same on a Topaz Ring, with fire resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 50\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+110 to maximum Life\n+28% to Cold Resistance\n+85 to maximum Mana",
+     "advice": "Life and cold resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
+     "advice": "Your life flask. Very little else restores Life."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
+     "advice": "Casting never needs it. It is there in case something drains your Mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
+     "advice": "Removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
+     "advice": "Removes Stun by itself."
+    }
+   ],
+   "gear_priorities": [
+    "+1 spell level on both rings.",
+    "Physical spell levels on the staff.",
+    "Cast Speed.",
+    "Resistances."
+   ],
+   "notes": [
+    "Buttons: 1. Hold Reap.",
+    "Rapid Casting II takes the place of Cold Attunement until you have a fourth socket.",
+    "9,231 page damage. One hit averages 5,781 against 3,102 Life. A pack of 12 takes about 1.4 seconds from beside it, and 2.4 to 3.1 from 6 metres away (our pack simulation).",
+    "Mana cost: 0 per second.",
+    "Defence: effective hit pool 5,907, chaos resistance 13%. It is thin for this level: walk while you cast and Blink out of slams."
+   ]
+  },
+  {
+   "id": "act5",
+   "label": "Act 5",
+   "level": 60,
+   "goal": "Critical damage and cast speed.",
+   "passives": [
+    "#32404",
+    "#10398",
+    "#56640",
+    "#8631",
+    "#59256",
+    "#32660"
+   ],
+   "ascendancy": [],
+   "quest": [
+    "Gemcrust Skull",
+    "Mysterious Vial"
+   ],
+   "config": {
+    "conditionFullMana": true
+   },
+   "passive_notes": "Sudden Escalation and the small nodes before it need a critical hit in the last 4 seconds. The page does not count them yet, but on packs you have it often. The others are critical damage.",
+   "skills": [
+    {
+     "granted": "Reap",
+     "level": 14,
+     "supports": [
+      "Zenith II",
+      "Magnified Area II",
+      "Rapid Casting II"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held, and your only attack key. Free. You can walk while casting. Aim at the middle of the pack."
+    },
+    {
+     "granted": "Ruzhan, the Blazing Sword",
+     "level": 14,
+     "supports": [
+      "Potent Exposure",
+      "Fire Attunement",
+      "Heavy Swing"
+     ],
+     "label": "Automatic djinn",
+     "note": "Automatic. He strikes when you cast, at most once every 4 seconds. His own damage hardly matters; the Exposure he leaves does. His commands are not used."
+    },
+    {
+     "gem": "Blink",
+     "level": 14,
+     "supports": [],
+     "label": "Dodge replacement",
+     "note": "Replaces your dodge roll, so it adds no key. Use it to jump to the next pack. At gem level 20 it goes 4.9 metres every 3.5 seconds (gem text). Its cast takes 0.7 seconds, and you cannot cast Reap during it."
+    },
+    {
+     "gem": "Arctic Armour",
+     "level": 14,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. Chills what hits you in melee."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nReaper's Due\nReaping Staff\nItem Level: 58\nSockets: S\nRune: Greater Glacial Rune\nImplicits: 1\nGrants Skill: Level 14 Reap\n+4 to Level of all Physical Spell Skills\n62% more Spell Damage\nGain 45% of Damage as Extra Cold Damage",
+     "advice": "Replace the staff here if you can: +4 physical levels can roll from level 55."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nPale Whisper\nAttuned Focus\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n20% more Spell Damage",
+     "advice": "More Spell Damage and both Energy Shield modifiers."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nDusk Shroud\nScholar's Raiment\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n+28% to Fire Resistance",
+     "advice": "Energy Shield, flat and increased, then fire resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRune Crest\nNoble Circlet\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n+28% to Cold Resistance",
+     "advice": "Energy Shield, flat and increased, then cold resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nGrim Clutches\nEmbroidered Gloves\nItem Level: 58\nSockets: S\nRune: Glacial Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n+28% to Lightning Resistance",
+     "advice": "Energy Shield, flat and increased, then lightning resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Trail\nStudded Sandals\nItem Level: 58\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+54 to maximum Energy Shield\n+28% to Lightning Resistance",
+     "advice": "Movement Speed, Energy Shield and lightning resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n17% increased Cast Speed\n35% increased maximum Energy Shield",
+     "advice": "Solar Amulet with +2 spell levels, Cast Speed and increased maximum Energy Shield."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+1 to Level of all Spell Skills\n17% increased Cast Speed\n+28% to Cold Resistance",
+     "advice": "+1 spell level, Cast Speed, cold resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+1 to Level of all Spell Skills\n17% increased Cast Speed\n+28% to Fire Resistance",
+     "advice": "+1 spell level, Cast Speed, fire resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 58\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+17% to Chaos Resistance\n+28% to Cold Resistance\n+97 to maximum Mana",
+     "advice": "Cold and chaos resistance."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 58",
+     "advice": "Your life flask. Very little else restores Life."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 58",
+     "advice": "Casting never needs it. It is there in case something drains your Mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 58",
+     "advice": "Removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 58",
+     "advice": "Removes Stun by itself."
+    }
+   ],
+   "gear_priorities": [
+    "A staff with +4 physical spell levels.",
+    "Energy Shield on all armour.",
+    "Chaos resistance on the belt.",
+    "Cast Speed."
+   ],
+   "notes": [
+    "Buttons: 1. Hold Reap.",
+    "Gemcrust Skull gives 40 Spirit: it pays for Arctic Armour. 22 Spirit is left over; no buff that helps costs that little.",
+    "15,786 page damage. One hit averages 9,295 against 4,834 Life. A pack of 12 takes about 1.4 seconds from beside it, and 2.4 to 3.1 from 6 metres away (our pack simulation).",
+    "Mana cost: 0 per second.",
+    "Defence: effective hit pool 7,092, chaos resistance 30%."
+   ]
+  },
+  {
+   "id": "act6",
+   "label": "Act 6 and first maps",
+   "level": 65,
+   "goal": "Third trial, a fourth support on Reap and first maps.",
+   "passives": [
+    "#57791",
+    "#1823"
+   ],
+   "ascendancy": [
+    "#30265",
+    "The Fourth Teaching"
+   ],
+   "quest": [],
+   "config": {
+    "conditionFullMana": true
+   },
+   "passive_notes": "The path to the cast speed passives finishes the core damage. Illuminated Crown raises the Energy Shield of your helmet.",
+   "skills": [
+    {
+     "granted": "Reap",
+     "level": 15,
+     "supports": [
+      "Zenith II",
+      "Magnified Area II",
+      "Rapid Casting II",
+      "Cold Attunement"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held, and your only attack key. Free. You can walk while casting. Aim at the middle of the pack."
+    },
+    {
+     "granted": "Ruzhan, the Blazing Sword",
+     "level": 15,
+     "supports": [
+      "Potent Exposure",
+      "Fire Attunement",
+      "Elemental Focus",
+      "Minion Mastery"
+     ],
+     "label": "Automatic djinn",
+     "note": "Automatic. He strikes when you cast, at most once every 4 seconds. His own damage hardly matters; the Exposure he leaves does. His commands are not used."
+    },
+    {
+     "gem": "Blink",
+     "level": 15,
+     "supports": [],
+     "label": "Dodge replacement",
+     "note": "Replaces your dodge roll, so it adds no key. Use it to jump to the next pack. At gem level 20 it goes 4.9 metres every 3.5 seconds (gem text). Its cast takes 0.7 seconds, and you cannot cast Reap during it."
+    },
+    {
+     "gem": "Arctic Armour",
+     "level": 15,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. Chills what hits you in melee."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nReaper's Due\nReaping Staff\nItem Level: 63\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 15 Reap\n+4 to Level of all Physical Spell Skills\n71% more Spell Damage\nGain 51% of Damage as Extra Cold Damage",
+     "advice": "+4 physical levels, more Spell Damage and damage gained as extra cold, with two Greater Iron Runes (50% increased Spell Damage each)."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nPale Whisper\nOracular Focus\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n20% more Spell Damage",
+     "advice": "More Spell Damage and both Energy Shield modifiers."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nDusk Shroud\nVile Robe\nItem Level: 65\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+35% to Fire Resistance",
+     "advice": "Energy Shield, flat and increased, then fire resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRune Crest\nMagus Tiara\nItem Level: 63\nSockets: S\nRune: Greater Desert Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Cold Resistance",
+     "advice": "Energy Shield, flat and increased, then cold resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nGrim Clutches\nAdorned Gloves\nItem Level: 63\nSockets: S\nRune: Greater Glacial Rune\n+54 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Lightning Resistance",
+     "advice": "Energy Shield, flat and increased, then lightning resistance."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Trail\nElaborate Sandals\nItem Level: 63\nSockets: S\nRune: Greater Storm Rune\n25% increased Movement Speed\n+54 to maximum Energy Shield\n+33% to Lightning Resistance",
+     "advice": "Movement Speed, Energy Shield and lightning resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 63\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n19% increased Cast Speed\n35% increased maximum Energy Shield",
+     "advice": "Solar Amulet with +2 spell levels, Cast Speed and increased maximum Energy Shield."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+1 to Level of all Spell Skills\n19% increased Cast Speed\n+33% to Cold Resistance",
+     "advice": "+1 spell level, Cast Speed, cold resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+26% to Lightning Resistance\n+1 to Level of all Spell Skills\n19% increased Cast Speed\n+35% to Fire Resistance",
+     "advice": "+1 spell level, Cast Speed, fire resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 63\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.25 charges per Second\n+17% to Chaos Resistance\n+33% to Cold Resistance\n+130 to maximum Life",
+     "advice": "Cold and chaos resistance, then Life."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 63",
+     "advice": "Your life flask. Very little else restores Life."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 63",
+     "advice": "Casting never needs it. It is there in case something drains your Mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+     "advice": "Removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+     "advice": "Removes Stun by itself."
+    }
+   ],
+   "gear_priorities": [
+    "Resistances to 75%.",
+    "Staff: +4 physical levels, more Spell Damage, extra cold damage.",
+    "+1 spell level on both rings.",
+    "Energy Shield, also on the amulet."
+   ],
+   "notes": [
+    "Buttons: 1. Hold Reap.",
+    "Third ascendancy: a small Energy Shield passive, then The Fourth Teaching. The shield starts to return after 3 seconds without a hit, at about 582 per second (in Path of Building).",
+    "31,325 page damage. Without full Mana it is 22,595 (our draft in Path of Building). If the boss keeps you away 3 seconds in every 10 it is about 21,928 (70% of the page figure, our sum).",
+    "One hit averages 17,175 against 6,555 Life. A pack of 12 takes about 1.3 seconds from beside it, and 2.3 to 3.0 from 6 metres away. A blue pack takes about 2.1 from beside it (our pack simulation), which counts blue monsters at twice the Life.",
+    "Mana cost: 0 per second.",
+    "Defence: effective hit pool 10,474, chaos resistance 30%, largest physical hit 5,671. This is the thinnest point of the build for its content: stay in low map tiers and take Spiral into Depression, Heavy Buffer and Insightfulness first, in that order. 22 Spirit is left over."
+   ]
+  },
+  {
+   "id": "maps-early",
+   "label": "Maps, tiers 1–10",
+   "level": 78,
+   "goal": "Finish the ascendancy, add the Enfeeble aura and move up the map tiers.",
+   "passives": [
+    "#1546",
+    "#27491",
+    "#36994",
+    "#116",
+    "#3823"
+   ],
+   "ascendancy": [
+    "#64223",
+    "Sacred Rituals"
+   ],
+   "quest": [],
+   "config": {
+    "conditionFullMana": true,
+    "conditionCritRecently": true
+   },
+   "passive_notes": "Nearly all Energy Shield: Spiral into Depression, Heavy Buffer and Insightfulness. Heavy Buffer lets 5% of damage past the shield, so keep the life flask filled. Elemental Force is damage.",
+   "skills": [
+    {
+     "granted": "Reap",
+     "level": 18,
+     "supports": [
+      "Zenith II",
+      "Magnified Area II",
+      "Rapid Casting II",
+      "Cold Attunement"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held, and your only attack key. Free. You can walk while casting. Aim at the middle of the pack."
+    },
+    {
+     "granted": "Ruzhan, the Blazing Sword",
+     "level": 18,
+     "supports": [
+      "Potent Exposure",
+      "Fire Attunement",
+      "Elemental Focus",
+      "Minion Mastery"
+     ],
+     "label": "Automatic djinn",
+     "note": "Automatic. He strikes when you cast, at most once every 4 seconds. His own damage hardly matters; the Exposure he leaves does. His commands are not used."
+    },
+    {
+     "gem": "Blink",
+     "level": 18,
+     "supports": [],
+     "label": "Dodge replacement",
+     "note": "Replaces your dodge roll, so it adds no key. Use it to jump to the next pack. At gem level 20 it goes 4.9 metres every 3.5 seconds (gem text). Its cast takes 0.7 seconds, and you cannot cast Reap during it."
+    },
+    {
+     "gem": "Blasphemy",
+     "level": 18,
+     "supports": [
+      {
+       "gem": "Enfeeble",
+       "level": 18
+      }
+     ],
+     "label": "Curse aura",
+     "note": "Automatic aura. Enemies near you deal less damage."
+    },
+    {
+     "gem": "Arctic Armour",
+     "level": 18,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. Chills what hits you in melee."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nReaper's Due\nReaping Staff\nItem Level: 76\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Glacial Rune\nImplicits: 1\nGrants Skill: Level 18 Reap\n+4 to Level of all Physical Spell Skills\n71% more Spell Damage\nGain 51% of Damage as Extra Cold Damage\n35% increased Cast Speed",
+     "advice": "Add Cast Speed as the fourth modifier. Speed clears packs faster than a bigger hit does."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nPale Whisper\nSacred Focus\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n20% more Spell Damage\n56% increased Critical Hit Chance for Spells",
+     "advice": "As before, and Critical Hit Chance for Spells."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 76\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\n+50 to Spirit\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+38% to Fire Resistance",
+     "advice": "You need + to Spirit here: it pays for the Enfeeble aura. Then both Energy Shield modifiers and fire resistance."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRune Crest\nKamasan Tiara\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Cold Resistance\n+17% to Chaos Resistance",
+     "advice": "Energy Shield, cold and chaos resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nGrim Clutches\nVaal Gloves\nItem Level: 76\nSockets: S\nRune: Greater Glacial Rune\n+54 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Lightning Resistance\n+110 to maximum Life",
+     "advice": "Energy Shield, lightning resistance and Life."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Trail\nSandsworn Sandals\nItem Level: 76\nSockets: S\nRune: Greater Storm Rune\n25% increased Movement Speed\n+54 to maximum Energy Shield\n+33% to Lightning Resistance\n73% increased Energy Shield",
+     "advice": "Movement Speed, both Energy Shield modifiers, lightning resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+13 to Spirit\n+2 to Level of all Spell Skills\n19% increased Cast Speed\n38% increased Spell Damage\n35% increased maximum Energy Shield",
+     "advice": "Add Spell Damage as the fourth modifier."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 76\nImplicits: 1\n+26% to Fire Resistance\n+1 to Level of all Spell Skills\n19% increased Cast Speed\n27% increased Spell Damage\n+33% to Cold Resistance",
+     "advice": "+1 spell level, Cast Speed, Spell Damage, cold resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+26% to Lightning Resistance\n+1 to Level of all Spell Skills\n19% increased Cast Speed\n27% increased Spell Damage\n+33% to Fire Resistance",
+     "advice": "+1 spell level, Cast Speed, Spell Damage, fire resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 76\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.28 charges per Second\n+17% to Chaos Resistance\n+28% to Cold Resistance\n+114 to maximum Mana\n+130 to maximum Life",
+     "advice": "Chaos and cold resistance, and Life."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 70",
+     "advice": "Your life flask. Very little else restores Life."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 70",
+     "advice": "Casting never needs it. It is there in case something drains your Mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+     "advice": "Removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+     "advice": "Removes Stun by itself."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
+     "advice": "Chaos resistance by itself when you take chaos damage."
+    }
+   ],
+   "gear_priorities": [
+    "+ to Spirit on the body armour.",
+    "Cast Speed on staff, rings and amulet.",
+    "Energy Shield and chaos resistance.",
+    "Critical Hit Chance for Spells on the focus."
+   ],
+   "notes": [
+    "Buttons: 1. Hold Reap.",
+    "Fourth ascendancy: Energy Shield, then Sacred Rituals. 60% of your Energy Shield now counts as Armour against physical hits.",
+    "85,298 page damage. One hit averages 39,728 against 23,118 Life for a normal monster of level 78. A pack of 12 takes about 1.1 seconds from beside it, and 2.1 to 2.7 from 6 metres away. A blue pack takes about 2.1 from beside it (our pack simulation).",
+    "The page counts a critical hit in the last 4 seconds. Without one it is 68,220 (our draft in Path of Building).",
+    "Mana cost: 0 per second.",
+    "Defence: effective hit pool 23,327, chaos resistance 47%, largest physical hit 10,643 with a full Energy Shield.",
+    "Layers against a large physical hit (our drafts in Path of Building): 10,643 with everything, 10,133 without Sacred Rituals, 9,674 without Enfeeble. 13 Spirit is left over."
+   ]
+  },
+  {
+   "id": "maps-late",
+   "label": "Maps, tier 15",
+   "level": 90,
+   "goal": "Farm Tier 15 with one key.",
+   "passives": [
+    "#21206",
+    "#18465",
+    "#36602",
+    "#24483",
+    "#4061",
+    "#29432"
+   ],
+   "ascendancy": [],
+   "quest": [],
+   "config": {
+    "conditionFullMana": true,
+    "conditionCritRecently": true
+   },
+   "passive_notes": "Explosive Impact is area. Cruel Fate is critical damage, Direct Approach the same against bosses only. Two Energy Shield passives at the end.",
+   "skills": [
+    {
+     "granted": "Reap",
+     "level": 20,
+     "supports": [
+      "Zenith II",
+      "Magnified Area II",
+      "Rapid Casting II",
+      "Cold Attunement",
+      "Physical Mastery"
+     ],
+     "main": true,
+     "label": "Main button",
+     "note": "Held, and your only attack key. Free. You can walk while casting. Aim at the middle of the pack."
+    },
+    {
+     "granted": "Ruzhan, the Blazing Sword",
+     "level": 20,
+     "supports": [
+      "Potent Exposure",
+      "Fire Attunement",
+      "Elemental Focus",
+      "Minion Mastery",
+      "Heavy Swing"
+     ],
+     "label": "Automatic djinn",
+     "note": "Automatic. He strikes when you cast, at most once every 4 seconds. His own damage hardly matters; the Exposure he leaves does. His commands are not used."
+    },
+    {
+     "gem": "Blink",
+     "level": 20,
+     "supports": [],
+     "label": "Dodge replacement",
+     "note": "Replaces your dodge roll, so it adds no key. Use it to jump to the next pack. At gem level 20 it goes 4.9 metres every 3.5 seconds (gem text). Its cast takes 0.7 seconds, and you cannot cast Reap during it."
+    },
+    {
+     "gem": "Blasphemy",
+     "level": 20,
+     "supports": [
+      {
+       "gem": "Enfeeble",
+       "level": 20
+      }
+     ],
+     "label": "Curse aura",
+     "note": "Automatic aura. Enemies near you deal less damage. Against a boss you know well, Elemental Weakness in its place gives 240,787 page damage (our draft in Path of Building)."
+    },
+    {
+     "gem": "Arctic Armour",
+     "level": 20,
+     "supports": [],
+     "label": "Automatic",
+     "note": "Automatic. Chills what hits you in melee."
+    }
+   ],
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "item": "Rarity: RARE\nReaper's Due\nReaping Staff\nItem Level: 82\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Glacial Rune\nImplicits: 1\nGrants Skill: Level 20 Reap\n+4 to Level of all Physical Spell Skills\n82% more Spell Damage\nGain 51% of Damage as Extra Cold Damage\n35% increased Cast Speed\n84% increased Critical Hit Chance for Spells",
+     "advice": "The one piece worth five good modifiers: all three damage prefixes, Cast Speed, Critical Hit Chance for Spells. Two Greater Glacial Runes."
+    },
+    {
+     "slot": "Weapon 2",
+     "item": "Rarity: RARE\nPale Whisper\nTasalian Focus\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+77 to maximum Energy Shield\n85% increased Energy Shield\n20% more Spell Damage\n56% increased Critical Hit Chance for Spells",
+     "advice": "More Spell Damage, Critical Hit Chance for Spells and both Energy Shield modifiers."
+    },
+    {
+     "slot": "Body Armour",
+     "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 82\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+50 to Spirit\n+77 to maximum Energy Shield\n85% increased Energy Shield\n+38% to Fire Resistance",
+     "advice": "Keep + to Spirit for the Enfeeble aura. Sacramental Robe recharges faster."
+    },
+    {
+     "slot": "Helmet",
+     "item": "Rarity: RARE\nRune Crest\nAncestral Tiara\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Cold Resistance\n+17% to Chaos Resistance",
+     "advice": "Energy Shield, cold and chaos resistance."
+    },
+    {
+     "slot": "Gloves",
+     "item": "Rarity: RARE\nGrim Clutches\nSirenscale Gloves\nItem Level: 82\nSockets: S\nRune: Greater Glacial Rune\n+54 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Lightning Resistance\n+110 to maximum Life",
+     "advice": "Energy Shield, lightning resistance and Life."
+    },
+    {
+     "slot": "Boots",
+     "item": "Rarity: RARE\nGale Trail\nSekhema Sandals\nItem Level: 82\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+54 to maximum Energy Shield\n+38% to Lightning Resistance\n73% increased Energy Shield",
+     "advice": "Movement Speed, both Energy Shield modifiers, lightning resistance."
+    },
+    {
+     "slot": "Amulet",
+     "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+14 to Spirit\n+3 to Level of all Spell Skills\n19% increased Cast Speed\n38% increased Spell Damage\n35% increased maximum Energy Shield",
+     "advice": "+3 spell levels, which needs level 75, then Cast Speed, Spell Damage and Energy Shield."
+    },
+    {
+     "slot": "Ring 1",
+     "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\n+1 to Level of all Spell Skills\n19% increased Cast Speed\n27% increased Spell Damage\n+33% to Cold Resistance",
+     "advice": "+1 spell level, Cast Speed, Spell Damage, cold resistance."
+    },
+    {
+     "slot": "Ring 2",
+     "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+27% to Lightning Resistance\n+1 to Level of all Spell Skills\n19% increased Cast Speed\n27% increased Spell Damage\n+33% to Fire Resistance",
+     "advice": "+1 spell level, Cast Speed, Spell Damage, fire resistance."
+    },
+    {
+     "slot": "Belt",
+     "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+17% to Chaos Resistance\n+33% to Cold Resistance\n+114 to maximum Mana\n+130 to maximum Life",
+     "advice": "Chaos and cold resistance, and Life."
+    },
+    {
+     "slot": "Flask 1",
+     "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
+     "advice": "Your life flask. Very little else restores Life."
+    },
+    {
+     "slot": "Flask 2",
+     "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
+     "advice": "Casting never needs it. It is there in case something drains your Mana."
+    },
+    {
+     "slot": "Charm 1",
+     "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+     "advice": "Removes Freeze by itself."
+    },
+    {
+     "slot": "Charm 2",
+     "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+     "advice": "Removes Stun by itself."
+    },
+    {
+     "slot": "Charm 3",
+     "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
+     "advice": "Chaos resistance by itself when you take chaos damage."
+    }
+   ],
+   "gear_priorities": [
+    "A staff with five good modifiers.",
+    "+3 spell levels on the amulet.",
+    "Cast Speed.",
+    "Energy Shield and chaos resistance."
+   ],
+   "notes": [
+    "Buttons: 1. Hold Reap.",
+    "214,518 page damage. One hit averages 93,189 against 24,852 Life for a normal level 79 monster (in Path of Building). Map modifiers raise that Life.",
+    "Reap has a radius of 3.9 metres and you cast 2.37 times per second (in Path of Building). A pack of 12 takes about 0.9 seconds from beside it, and 2.0 to 2.6 from 6 metres away. A blue pack takes about 1.5 from beside it, because about 3 blue monsters in 10 need a second hit (our pack simulation).",
+    "The page counts a full Mana pool and a critical hit in the last 4 seconds. Without the first it is 157,624, without the second 171,994, without both 126,153 (our drafts in Path of Building). One hit still averages 59,214 then.",
+    "A boss that keeps you away 3 seconds in every 10 takes about 150,163 (70% of the page figure, our sum).",
+    "Mana cost: 0 per second.",
+    "Defence: effective hit pool 26,084, chaos resistance 47%, largest physical hit 11,859 with a full Energy Shield. The shield returns after 3 seconds, at about 1,348 per second (in Path of Building).",
+    "Layers against a large physical hit (our drafts in Path of Building): 11,859 with everything, 11,293 without Sacred Rituals, 10,782 without Enfeeble. 14 Spirit is left over."
+   ]
+  }
+ ]
 }
