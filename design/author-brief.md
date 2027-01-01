@@ -102,13 +102,13 @@ old engine may be in the list too: you may keep it.
 - Titan: Furious Slam as a bear.
 - Blood Mage: Detonate Dead on its own skeletons.
 - Deadeye: Lightning Arrow on packs, perfectly timed Snipe on bosses.
-- Spirit Walker: Wild Protector and two tamed beasts.
+- Spirit Walker: in work (Wild Protector and two tamed beasts until now).
 - Stormweaver: hand-cast Comet whose cold hits Shock, Elemental Storms.
 - Tactician: Supporting Fire on command (Unleash Hell!), with minions between volleys.
 - Chronomancer: held Flameblast centred on Solar Orb, Inevitable Agony on bosses.
 - Warbringer: Shield Wall shattered by Fortifying Cry, Shield Wave.
 - Ritualist: Thunderous Leap, bleeding from lightning.
-- Assassin: in work (Shadow Assault with Shades until now).
+- Assassin: held Shadow Assault with two daggers, Final Strikes through Crescendo.
 - Gemling Legionnaire: Explosive Shot with a crossbow, Explosive Grenades on bosses.
 - Master at Arms: Stampede with a two-hand mace, Earthquake on bosses.
 - Shaman: in work (nineteen Skeletal Snipers until now).
