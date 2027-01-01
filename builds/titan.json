@@ -4,122 +4,143 @@
  "class": "Warrior",
  "ascendancy": "Titan",
  "default_attribute": "Strength",
- "tagline": "A bear that slams the ground for as long as you hold one key. Each big slam costs Rage, and one passive gives that Rage back. Stone-thick Armour and a large Life pool do the rest.",
+ "tagline": "A bear that slams the ground for as long as you hold one key. Every slam spends Rage to grow bigger, and Rage refills by itself. At Tier 15 one slam kills a normal monster and about seven in ten blue ones.",
  "buttons": {
-  "maps": "1",
-  "bosses": "1",
-  "maps_detail": "Hold one attack: Mace Strike with a two-hand mace until about level 28, then Furious Slam to Tier 15. Release it to walk. It is not zero because nothing on a Titan deals damage by itself: the best automatic sources we tried together stay under 8,000 damage per second in Path of Building.",
-  "bosses_detail": "The same held key. Release it to dodge or to change position. Nothing else to press."
+  "maps": "1-2",
+  "bosses": "1-2",
+  "maps_detail": "From about level 28 you hold Furious Slam. In Acts 2 to 4 Ferocious Roar is a regular second button: press it at the first pack of an area and after a long walk. From level 58 Eternal Rage fills your Rage while you walk, so press it only if you have under about 10 Rage, such as right after entering an area. By our estimate it shortens a first pack with no Rage from 5.3 to 3.8 seconds at level 65, from 4.9 to 3.2 at 78 and from 3.2 to 2.8 at 90. Act 1 has Rolling Slam on packs and Mace Strike on what is left.",
+  "bosses_detail": "Hold Furious Slam. In Acts 2 to 4 press Ferocious Roar at the start of the fight. From level 58 it is only worth it below about 25 Rage. By our estimate the roar lifts the first ten seconds of a fight that starts with no Rage from about 102,000 to about 136,000 damage per second at level 90. With more Rage than that, skip it. In Act 1 hold only Mace Strike: 285 per second in Path of Building. Rolling Slam gives 309, which is not worth a second button on a boss."
  },
  "summary": [
-  "Hungry Bear is a Titan who fights as a bear with a two-handed talisman. You hold Furious Slam. A slam that can spend 10 Rage becomes Enraged: more damage and a 3 metre shockwave. The Primal Hunger passive gives spent Rage back over the next seconds, so after a short start almost every slam is Enraged. Until about level 28 you hold a plain mace attack instead.",
-  "Being hard to kill is the reason to play it. In Path of Building the effective hit pool is 13,935 at level 65, 29,274 at 78 and 41,491 at 90. The largest single physical hit you survive is 3,869, 5,365 and 6,496 at the same levels. Titan is 12% of self-found ladder characters and 4% of trade ones.",
-  "The damage on this page is against a pinnacle boss: 66,938 per second at level 90. From Act 2 on it is the Enraged slam. From Act 3 on it also assumes 20 Rage in hand, so that every slam gets Rageforged. The small slam gives 42,150 at level 90 in Path of Building. By our simulation 95 of 100 slams in a one-minute fight are Enraged."
+  "Hungry Bear is a Titan who fights as a bear with a two-handed talisman. You hold Furious Slam, and press Ferocious Roar when you have almost no Rage. A slam that can spend 10 Rage becomes Enraged: more damage and a wider shockwave. Primal Hunger gives spent Rage back, and from level 58 Eternal Rage refills it between packs.",
+  "At level 90 an Enraged slam deals 60,829 on average to a normal Tier 15 monster, 1.41 times per second. That monster has 24,852 Life and a blue one 49,704, so a slam always kills a normal one. Damage varies from slam to slam, and about 3 in 10 blue monsters survive the first slam by our estimate: 9% of those within 2 metres of you and 36% of those further away. A pinnacle boss that stands still takes 152,543 damage per second in Path of Building, and about 85,000 if it keeps walking out of the Aftershocks.",
+  "The effective hit pool is 7,511 at level 65, 21,619 at 78 and 27,828 at 90 in Path of Building. The largest single physical hit you survive is 3,004, 4,795 and 5,266. That is enough for maps, but large physical hits are still the thing to dodge."
  ],
  "how_it_works": [
   {
    "title": "One held key",
-   "text": "Furious Slam turns you into a bear and hits 2 metres around the impact, or 3 metres when Enraged. At gem level 20 the small slam deals 254% of weapon damage and the Enraged one 398% (gem text). It adds 0.4 seconds if you were moving, so stop, slam, then walk on."
+   "text": "Furious Slam turns you into a bear and hits an area around the impact. At gem level 20 the small slam deals 254% of weapon damage and the Enraged one 398% (gem text). At level 90 the Enraged slam reaches 4.4 metres in Path of Building. A slam right after walking takes 0.4 seconds longer before attack speed (gem text), so walk in, then hold."
   },
   {
    "title": "Rage that pays for itself",
-   "text": "Primal Hunger doubles your maximum Rage to 60 and regenerates 1 Rage per second for every 4 Rage spent in the last 4 seconds. Spending 10 therefore returns 10. Rage II adds 5 per slam that hits. Our own simulation uses the slam speed and hit chance of each stage. Over one minute on a boss it gives 92% Enraged slams in Act 2 and 94 to 95% later, with Rageforged on 85 to 88%. In the first ten seconds it is about 6 slams in 10. Without the keystone it is 26% in Act 2 and under 50% later. The price is that Rage itself no longer adds damage."
+   "text": "An Enraged slam spends 10 Rage, and Rageforged spends 10 more for 35% more damage. Rageforged II is free 30% of the time. Primal Hunger doubles maximum Rage to 60 and gives 1 Rage per second for every 4 Rage spent in the last 4 seconds, so what you spend comes back. The price is that Rage itself no longer adds damage."
   },
   {
-   "title": "What Rage buys",
-   "text": "The Enraged slam does about 1.6 times the damage of the small one in Path of Building. Rageforged adds 35% more damage for another 10 Rage, and version II is free 30% of the time (gem text)."
+   "title": "Eternal Rage",
+   "text": "This buff takes 100 Spirit and regenerates 3.5 Rage per second at gem level 14 and 5 at level 20 (gem text). It fills your Rage while you walk. In our own simulation every slam is then Enraged and Rageforged, on bosses and on the first slam of each pack, once Rage has filled. If you start a fight with no Rage and do not roar, about 7 of the first 13 slams are Enraged at level 65 and 10 of 15 at level 90."
   },
   {
-   "title": "Mana from the talisman",
-   "text": "The slam costs 72 Mana at level 90, or 76.5 per second. The talisman's Mana leech returns up to 226 per second on a boss in Path of Building and you regenerate 23.8. In Acts 2 and 3 Mana jewellery and Efficiency do the same job. Every stage's notes give the figures."
+   "title": "Ferocious Roar fills an empty bar",
+   "text": "The roar gives 2 Rage per enemy Power within 7 metres, and Raging Cry adds 4 for every 5 Power (gem text). A normal monster has 1 Power and a boss 20, so a pack of 12 gives about 30 Rage and a boss 56. The roar takes 1.1 seconds, so from level 58 it only pays below about 10 Rage in a pack and 25 on a boss. Weak monsters have less Power and give less Rage. The roar costs 42 Mana at gem level 9 and 85 at level 20 (gem text). It is available from level 22 and needs no passive points."
   },
   {
-   "title": "A wall of Armour",
-   "text": "Stone Skin gives 50% more Armour from the body armour, and Sturdy Metal and Ancient Aegis add to the same piece. Chillproof, Prism Guard, Cirel of Tarth's Light and a body armour modifier make a large part of that Armour work against fire, cold and lightning. Mysterious Lineage gives 15% more Life. Kaom's Lesson, the Act 4 reward, is 30% increased Armour."
+   "title": "Before level 58",
+   "text": "Without Eternal Rage you need hits to gain Rage. In the same simulation 86% of slams in a one-minute boss fight are Enraged in Act 2, and 95 to 96% in Acts 3 and 4. Rage stays full for about 8 seconds after the last slam and is gone after a walk of 16 to 20 seconds. Then press Ferocious Roar at the next pack."
+  },
+  {
+   "title": "How fast a pack dies",
+   "text": "Our own estimate is for 12 monsters spread over a circle with a 4 metre radius, standing still, with ordinary aim. With Rage up and started from the edge it takes 2.7 to 3.1 seconds at level 65, 2.1 to 2.5 at 78 and 1.8 to 2.1 at 90. From inside the pack it takes 2.2 to 2.3, 1.2 to 1.5 and about 0.9. A pack of only blue monsters takes about 2.7 from the edge at 90. Level 65 is slower because the slam is narrower there: Brutality II takes the place of Magnified Area II. Aftershocks are not counted."
+  },
+  {
+   "title": "Aftershocks",
+   "text": "Earthbreaker and several passives give your slams a 79% chance of an Aftershock at level 90 in Path of Building. It lands about half a second later. It is worth 67,321 of the 152,543 per second on a boss that stands still (152,543 minus the 85,222 of the slams alone). Without Earthbreaker the boss figure is 122,716."
   },
   {
    "title": "Hulking Form",
-   "text": "Small passives are 50% stronger. Without it Path of Building drops from 66,938 to 53,520 damage per second and from 41,491 to 36,490 hit pool. Earthbreaker and Ancestral Empowerment in place of Colossal Capacity and Hulking Form give the same damage (67,930) but a hit pool of 36,270."
+   "text": "Small passives are 50% stronger. Without it Path of Building drops from 152,543 to 116,778 damage per second. Colossal Capacity, the step before it, only gives inventory space."
   },
   {
-   "title": "Automatic layers",
-   "text": "Time of Need heals 628 Life and removes curses and ailments about every 8 seconds (gem text). Vitality II regenerates 2% of Life per second. Herald of Ash burns the neighbours of what you overkill: by a hand estimate about 40% of a normal Tier 15 monster's Life after an Enraged kill. It adds nothing on a boss."
+   "title": "Mana comes from hitting",
+   "text": "The slam costs 143 Mana at level 90, or 201 per second. Gloves that leech 8.4% of Physical Attack Damage return up to 230 per second on a boss in Path of Building, and you regenerate 24. In maps a ring also gives 24 Mana for each kill, so a pack of 12 pays back 288."
   },
   {
-   "title": "Why not zero buttons",
-   "text": "No Titan passive deals damage. On a level 90 test tree built for allies, Path of Building gives 267 per second for each Wolf Pack wolf, 116 for each Ravenous Swarm, and 1,467 and 4,223 for the two strongest tamed beasts. All of them together, which is more Spirit than you can have, stay under 8,000. A normal Tier 15 monster has 24,852 Life. Thorns return about 350 per melee hit taken by a hand estimate, or some 70 hits per monster. Totems last 8 to 12 seconds, so they are a button."
+   "title": "Armour and Life",
+   "text": "Mysterious Lineage gives 15% more Life. Sturdy Metal and Ancient Aegis add Armour from the body armour. Prism Guard, Cirel of Tarth's Light and one body armour modifier let Armour work against fire, cold and lightning. Time of Need heals 628 Life and removes curses and ailments every 8 to 9 seconds at gem level 20 (gem text)."
   },
   {
-   "title": "Why this skill",
-   "text": "We tried the mace slams on the same armour and jewellery, with an equal mace, 30 Rage and a tree of their own. In Path of Building Supercharged Slam reaches 184,100 per second, Earthshatter 127,200, Sunder 109,400, Boneshatter's shockwave 105,000, Stampede's slam 94,350 and Leap Slam 77,310. Supercharged Slam must be released and pressed again each time. Earthshatter needs a warcry and Boneshatter a stunned target. Sunder is the standard Titan. Stampede and Leap Slam move you when you want to stand. Rampage on the bear tree gives 64,510 and also needs a new press. Furious Slam deals less than most of them and asks for the least."
+   "title": "What we tried instead",
+   "text": "Rampage as a travel skill must run for at least 3 seconds (gem text) and gains no Rage. In Path of Building it reached 64,510 per second on the older version of this tree. Pounce has a 6 second cooldown (gem text). Mountain Splitter adds Aftershocks that Path of Building does not compute, so we do not count on it. War Banner would be a third boss button, but placing it means leaving bear form, and the target is met without it."
   }
  ],
  "strengths": [
-  "One held key in maps and on bosses, at every level. It changes once, at about level 28.",
-  "An effective hit pool of 41,491 at level 90 in Path of Building, with all four resistances at 75%.",
-  "In Path of Building you survive a single elemental hit of about 17,000 and a chaos hit of about 14,400 at level 90.",
+  "One held key from about level 28, and a second press only when Rage is empty.",
+  "One slam kills any normal Tier 15 monster at level 90 in Path of Building, even without the Aftershock. Blue ones take one or two.",
+  "Still 112,484 damage per second on a boss at level 90 in Path of Building if you never use Rageforged.",
   "No unique item, no Verisium, no rare drop needed.",
-  "Mana holds in every campaign stage with the listed jewellery. The mace attack of Act 1 costs none.",
-  "Regenerates 108 Life per second at level 90, plus Time of Need.",
-  "Twenty more inventory slots from Colossal Capacity on the way to Hulking Form."
+  "From level 65 Mana leech and regeneration cover the slam on a boss for as long as you keep hitting.",
+  "All four resistances at 75% in maps, and 32.8 Life regenerated per second at level 90."
  ],
  "weaknesses": [
-  "You stand still in melee range while you slam. There is no ranged answer to a boss that keeps away.",
-  "On a single target the mace attack keeps up for most of the campaign. At level 45 Path of Building gives it 2,564 per second against 1,872 for the slam, and at level 60 8,765 against 6,995. The slam wins on packs: it hits everything within 3 metres.",
+  "You stand still in melee range while you slam. There is no answer to a boss that keeps away.",
+  "Large physical hits: 5,266 is the most you survive at level 90 in Path of Building.",
+  "Level 65 is the thinnest point: a hit pool of 7,511 and 36% chaos resistance.",
+  "With no Rage and no roar the first pack is slow: 5.3 seconds at level 65, 4.9 at 78 and 3.2 at 90 by our estimate. In our simulation only 3 of the first 11 slams of a fight are then Enraged in Act 2, and 10 of 13 in Act 3.",
   "Damage hangs on one weapon. An old one is felt at once.",
-  "A long walk drains Rage, and the first few slams after it can be small ones.",
-  "Most mace slams deal more damage on paper. This build trades that for one key and Armour.",
-  "Big physical hits are the limit: 6,496 at level 90, because Armour does least against the largest hits.",
-  "What we tried for physical hits at level 90 and left out, in Path of Building. Scavenged Plating in place of Herald of Ash: 7,205 with ten stacks, but nothing here reliably Breaks Armour. Mind Over Matter: 7,133, but it costs two points too many and hits would drain the Mana your slam needs. Unwavering Stance in place of the last six points: 6,292, though it stops Light Stuns. Rakiata's Lesson: 6,419. Clawed Hammer in place of the last six points: 6,272 for 79,175 damage."
+  "If leech stops, 599 Mana lasts about 3 seconds at level 90."
  ],
- "originality": "A variant of a published build. Furious Slam Titans have been around since patch 0.4 under the name Ancestral Bear, and guides for them were updated for 1.0. The versions we could read rotate several skills (Pounce, Ferocious Roar, Furious Slam, a totem, Walking Calamity) and use two weapon sets. What is different here is Primal Hunger as the Rage source and everything else removed, so that one held key is the whole build. We found no published version that names Primal Hunger.",
- "evidence": "Titan is about 12% of self-found and hardcore self-found ladder characters and 4% of trade ones. Stone Skin is on more than 200 characters in each self-found ladder, with level 100 reached in both. That supports the defence. Most of those Titans play Sunder and Earthshatter with a mace. Bear skills reach level 99 self-found, mostly on Shamans, with Furious Slam as a common part. The exact combination on this page is untested. Damage and defence figures come from Path of Building unless the text says otherwise.",
+ "originality": "A variant of a published build. Furious Slam Titans have been around since patch 0.4 under the name Ancestral Bear, and guides for them were updated for 1.0. The versions we could read rotate several skills (Pounce, Ferocious Roar, Furious Slam, a totem, Walking Calamity) and use two weapon sets. What is different here is Primal Hunger and Eternal Rage as the Rage source and nearly everything else removed: one held key, and a roar when Rage is empty. We found no published version that names Primal Hunger.",
+ "evidence": "Titan is about 12% of self-found and hardcore self-found ladder characters and 4% of trade ones. Most of those Titans play Sunder and Earthshatter with a mace. Bear skills reach level 99 self-found, mostly on Shamans, with Furious Slam as a common part. The exact combination on this page is untested. Damage and defence figures come from Path of Building unless the text says otherwise.",
  "verify_in_game": [
   {
-   "claim": "Rage spent by the Enraged slam and by Rageforged both count as Rage spent for Primal Hunger, so spent Rage comes back within 4 seconds.",
+   "claim": "Rage spent by the Enraged slam and by Rageforged both count as Rage spent for Primal Hunger.",
    "status": "inferred",
-   "if_false": "From level 58 take Eternal Rage (100 Spirit) in place of Herald of Ash and Time of Need, drop the keystone and swap Rageforged II for Aftershock II. With 15 Rage Path of Building gives 72,180. Before level 58 expect about half of the slams to be Enraged."
+   "if_false": "If only the Enraged slam counts, our simulation still gives 100% Enraged slams and 47% Rageforged at level 90. Path of Building gives 112,484 per second with no Rageforged at all."
   },
   {
-   "claim": "Holding the key repeats Furious Slam without a new press, and each slam becomes Enraged by itself when you have 10 Rage.",
+   "claim": "Primal Hunger and Eternal Rage add up, and together keep every slam Enraged.",
    "status": "inferred",
-   "if_false": "The build becomes one key pressed about once per second. Nothing on the tree or gear changes."
+   "if_false": "Change nothing. By a simulation every slam at level 90 is still Enraged and 83% are Rageforged, which is about 145,700 damage per second on a boss."
+  },
+  {
+   "claim": "Regenerating Rage counts as gaining Rage, so the loss of 5 Rage per second stays paused while Eternal Rage runs.",
+   "status": "inferred",
+   "if_false": "Your Rage is then empty at most packs up to level 78, and a pack takes 6.4 to 7.5 seconds from the edge by our estimate. Put Rage II in place of Rageforged II and keep Primal Hunger. Every slam is then Enraged and a pack takes about 2.9 seconds at level 65, 3.2 at 78 and 1.9 at 90. Path of Building gives 21,769 per second on a boss at 65 and 112,484 at 90 with no Rageforged."
+  },
+  {
+   "claim": "Ferocious Roar gives its Rage at once, and the Rage of Raging Cry is added to it.",
+   "status": "inferred",
+   "if_false": "Leave the roar out. Nothing else on the page depends on it. Only the first pack of an area and the first seconds of a boss fight are slower."
+  },
+  {
+   "claim": "Holding the key repeats Furious Slam, and each slam becomes Enraged by itself when you have 10 Rage.",
+   "status": "inferred",
+   "if_false": "Press the key once per slam, about 1.4 times per second. Nothing on the tree or gear changes."
+  },
+  {
+   "claim": "Aftershocks hit a boss that stands still, as Path of Building counts them.",
+   "status": "inferred",
+   "if_false": "Count on about 85,000 per second at level 90 (the slams alone). Skip the Aftershock II swap and spend upgrades on the talisman."
+  },
+  {
+   "claim": "In Your Face and the two passives before it need the enemy within 2 metres of you. Path of Building assumes that.",
+   "status": "confirmed",
+   "if_false": "Without all three Path of Building gives 133,056 per second and 53,101 per slam at level 90. Monsters at the far edge of a slam take that lower hit: still a kill for normal ones, while about a third of blue ones survive."
+  },
+  {
+   "claim": "You stay a bear while you walk and dodge.",
+   "status": "unverified",
+   "if_false": "The first slam of a pack takes 0.4 seconds longer before attack speed, and Hide of the Bear's Armour is missing while you walk."
   },
   {
    "claim": "The two-hand mace attack Mace Strike accepts support gems like a cut skill. Path of Building allows it.",
    "status": "inferred",
-   "if_false": "Cut Rolling Slam in Act 1 with Heightened Accuracy I and Efficiency I. At level 15 it costs 10.4 Mana per second, so wear a Lazuli Ring."
+   "if_false": "Use it without supports for single targets, and drink a Mana flask for Rolling Slam."
   },
   {
    "claim": "You find a talisman of level 16 or higher by level 28. Any class can equip one, but we could not confirm which vendor sells them to a Warrior.",
    "status": "unverified",
-   "if_false": "Stay on the mace. Nothing on the tree is lost except Sharpened Claw and Swift Claw, and it is no weaker on a single target."
-  },
-  {
-   "claim": "You stay a bear while you walk and dodge, so Hide of the Bear's Armour and fire resistance stay on between slams.",
-   "status": "unverified",
-   "if_false": "You lose that notable's 40% increased Armour while walking. Slam once at the edge of a pack before you step in."
-  },
-  {
-   "claim": "In Your Face counts for enemies hit within 2 metres of you. Path of Building assumes they are.",
-   "status": "inferred",
-   "if_false": "Path of Building gives 57,730 without it at level 90. Move its three points elsewhere, and stand close to bosses either way."
+   "if_false": "Stay on Rolling Slam and Mace Strike. Only Primal Hunger, Sharpened Claw and the two passives before it wait for the bear."
   },
   {
    "claim": "Mana leech keeps up on real bosses as it does in Path of Building.",
    "status": "inferred",
-   "if_false": "Keep Efficiency II in its socket, drink the Mana flask and wear one Lazuli Ring."
-  },
-  {
-   "claim": "Boss fights last long enough at this damage to stay safe. Nobody has tested the build on a pinnacle boss.",
-   "status": "unverified",
-   "if_false": "Swap Efficiency II for Aftershock II before the fight and carry a full Mana flask."
+   "if_false": "Put Efficiency II in place of Pure Brutality and drink the Mana flask. Path of Building gives 123,992 per second and a cost of 72 Mana."
   }
  ],
  "guild_handoffs": [
   {
    "item": "A rare talisman with high physical damage",
-   "why": "It is the one slot that decides your damage. The first one matters most, around level 28: a Primal Talisman, or a Frenzied one from level 22. A Jade Talisman (level 78) is the best base for the last stages."
+   "why": "It is the one slot that decides your damage. The first one matters most, around level 28: a Primal Talisman, or a Frenzied one from level 22. A Jade Talisman (level 78) is the best base for maps."
   },
   {
    "item": "An Azure Amulet and a Lazuli Ring",
@@ -130,13 +151,11 @@
   {
    "slot": "Weapon 1",
    "steps": [
-    "Until about level 28 a two-hand mace. Bases by level: Felled Greatclub and Oak Greathammer 1, Forge Maul 11, Studded Greatclub 16, Cultist Greathammer 22 (its strikes splash).",
-    "Then always a talisman: Furious Slam needs one. Keep every one that drops from level 16 on. Bases by level: Familial 16, Frenzied 22, Primal 28, Vicious 40, Lumbering 52, Fury 59, Cruel 63, Jade 78.",
-    "A slow talisman with big hits is fine: fewer slams cost less Rage and Mana.",
-    "Prefixes: increased Physical Damage (65-84% from item level 16, 85-109% from 33, 110-134% from 46, 135-154% from 60) and added Physical Damage.",
-    "Accuracy matters in the campaign: a missed slam gains no Rage. Put a Lesser Vision Rune (+60 Accuracy) in one socket in Acts 1 and 2 and a Vision Rune (+90) in Act 3.",
-    "Suffixes: leeches Physical Damage as Mana (6-6.9% from item level 38, 7-7.9% from 54, 8-8.9% from 65), then + to Level of all Melee Skills (+4 from 55).",
-    "On a white base: Orb of Transmutation, Orb of Augmentation, Regal Orb, then Exalted Orbs. Two sockets with Artificer's Orbs, Iron Runes in both from Act 4."
+    "Until about level 28 a two-hand mace. Bases by level: Felled Greatclub and Oak Greathammer 1, Forge Maul 11, Studded Greatclub 16, Cultist Greathammer 22.",
+    "Then always a talisman: Furious Slam needs one. Keep every one that drops from level 16 on. Bases by level: Familial 16, Frenzied 22, Primal 28, Vicious 40, Lumbering 52, Cruel 63, Jade 78.",
+    "Prefixes: increased Physical Damage (85-109% from item level 33, 110-134% from 46, 135-154% from 60, 155-169% from 75) and added Physical Damage. A third prefix has increased Physical Damage and Accuracy together.",
+    "Suffixes: attack speed (20-22% from item level 45, 23-25% from 60) and + to Level of all Melee Skills (+4 from 55).",
+    "On a white base: Orb of Transmutation, Orb of Augmentation, Regal Orb, then Exalted Orbs. Two sockets with Artificer's Orbs, Iron Runes in both from Act 3."
    ]
   },
   {
@@ -151,17 +170,17 @@
   {
    "slot": "Rings and amulet",
    "steps": [
-    "Act 1: Iron Rings with Accuracy, and some Dexterity on the amulet for Heightened Accuracy I. Act 2: an Azure Amulet and a Lazuli Ring for Mana. Act 3: keep the Azure Amulet.",
-    "Then an Amber Amulet with Life and Intelligence: the slam asks for 86 at level 90. Set attribute passives to Intelligence for the rest. In maps add increased maximum Life (5-6% from item level 60).",
-    "Ruby, Topaz and Sapphire Rings for resistances, with chaos resistance from Act 3."
+    "Act 1: Iron Rings with Accuracy, and some Dexterity on the amulet for Heightened Accuracy I. Act 2: an Azure Amulet and a Lazuli Ring for Mana.",
+    "From Act 3 both rings carry added Physical Damage to attacks where you can find it. One carries Mana per enemy killed (15-20 from item level 45, 21-27 from 56).",
+    "At level 90 an Amber Amulet needs at least 30 Spirit, so that Eternal Rage (100) and Time of Need (30) both fit, and about 28 Intelligence."
    ]
   },
   {
    "slot": "Helmet, gloves, boots, belt",
    "steps": [
-    "Strength bases with Life and two resistances. Heavy Armour turns the Strength requirement of helmet, gloves and boots into Armour, so take the highest base you can wear.",
-    "From maps add chaos resistance (16-19% from item level 56, 20-23% from 68) and increased Armour.",
-    "Boots need movement speed. Gloves carry Accuracy from Act 2 to Act 4 and attack speed at the end. The belt is a Plate Belt: its implicit and a second modifier are both Armour."
+    "Helmet, boots and belt: Strength bases with Life and two resistances.",
+    "Gloves are your Mana: look for Leech of Physical Attack Damage as Mana (6-6.9% from item level 38, 7-7.9% from 54, 8-8.9% from 65). At level 90 add attack speed and added Physical Damage.",
+    "From maps add chaos resistance (16-19% from item level 56, 20-23% from 68) and increased Armour. Boots need movement speed."
    ]
   },
   {
@@ -175,13 +194,14 @@
  "endgame": {
   "atlas": "Content that brings enemies to you suits a build that stands and slams: Breach and Ritual. Avoid map modifiers that cut Mana leech or recovery, and be careful with extra physical damage and Armour-breaking modifiers.",
   "upgrades": [
-   "A better talisman: with 162% increased Physical Damage, 42 to 72 added and +5 Melee levels Path of Building gives 76,700.",
-   "Aftershock II in place of Efficiency II once your Mana holds: 84,960 in Path of Building. The cost rises from 76.5 to 127.5 Mana per second.",
-   "88% increased Armour as a fifth modifier on the boots: largest physical hit 6,564, hit pool about 300 higher.",
-   "20% quality on Furious Slam.",
-   "Levels 91 to 100: Blade Catcher is 1 point away (largest physical hit 6,555), then Tempered Defences or Clawed Hammer."
+   "A better talisman: with 162% increased Physical Damage, 44 to 76 added, a hybrid of 70% and 160 Accuracy, +5 Melee levels and 27% attack speed Path of Building gives 183,553.",
+   "+2 to Level of all Melee Skills as a fifth modifier on the amulet: 173,806 in Path of Building. The slam then costs 166 Mana, or 234 per second. Leech counts at most 40,000 damage of a hit, so more damage brings no more Mana: about 254 per second still come in.",
+   "20% quality on Furious Slam: 183,450 in Path of Building.",
+   "For a long boss fight, Aftershock II in place of Magnified Area II: 182,370 in Path of Building, for a smaller slam. Change back for maps.",
+   "More defence instead: refund Earthbreaker and take Stone Skin. Path of Building gives a hit pool of 31,770, a largest physical hit of 5,567 and 122,716 damage per second.",
+   "88% increased Armour as a fifth modifier on the boots: hit pool 28,842, largest physical hit 5,343 in Path of Building."
   ],
-  "pinnacle": "Stand next to the boss, hold the key, release it to dodge. By our own estimate, which mixes the Enraged share from the simulation with Path of Building's two figures, you deal about 64,000 per second at level 90. The largest physical hit you survive is 6,496, so dodge the marked slams. Nobody has tested this build on a pinnacle boss."
+  "pinnacle": "Stand next to the boss, press Ferocious Roar if you have under about 25 Rage, hold the key, release it to dodge. Path of Building gives 152,543 per second at level 90 if the boss stands still and about 85,000 if it leaves every Aftershock. The largest physical hit you survive is 5,266, so dodge the marked slams. Nobody has tested this build on a pinnacle boss."
  },
  "config": {},
  "stages": [
@@ -189,10 +209,25 @@
    "id": "act1",
    "label": "Act 1",
    "level": 15,
-   "goal": "Hold one free mace attack to the end of the act, and start looking for a talisman.",
    "passives": [
-    "Smash",
-    "Battle Fever"
+    "#3936",
+    "#13397",
+    "#1207",
+    "#38323",
+    "#5710",
+    "#58528",
+    "#45363",
+    "#46325",
+    "#53443",
+    "#59767",
+    "#20645",
+    "#6015",
+    "#35426",
+    "#48631",
+    "#22616",
+    "#14654",
+    "#58295",
+    "#1170"
    ],
    "ascendancy": [],
    "quest": [
@@ -200,8 +235,17 @@
     "Head of the Winter Wolf",
     "Candlemass' Essence"
    ],
-   "passive_notes": "Smash and Battle Fever: melee and physical damage that work with the mace now and with the bear later. The path is the first half of the way to Primal Hunger.",
    "skills": [
+    {
+     "gem": "Rolling Slam",
+     "level": 5,
+     "mode": "Second Slam",
+     "supports": [
+      "Brutality I"
+     ],
+     "main": true,
+     "note": "Press it once per pack: two slams in a row, the second much stronger. Brutality I adds 25% of damage as extra physical."
+    },
     {
      "granted": "Mace Strike",
      "level": 5,
@@ -209,8 +253,7 @@
       "Brutality I",
       "Heightened Accuracy I"
      ],
-     "main": true,
-     "note": "Held: your one button. The attack every two-hand mace has, at 0 Mana. Brutality I adds 25% of damage as extra physical. Heightened Accuracy I gives 50% more Accuracy."
+     "note": "Hold it between Rolling Slams and when Mana is gone. Every two-hand mace has this attack, at 0 Mana."
     },
     {
      "gem": "Herald of Ash",
@@ -221,8 +264,8 @@
    "gear": [
     {
      "slot": "Weapon 1",
-     "item": "Rarity: RARE\nGrim Bane\nForge Maul\nItem Level: 15\nSockets: S\nRune: Lesser Vision Rune\nImplicits: 1\nCrushes Enemies on Hit\n50% increased Physical Damage\nAdds 6 to 11 Physical Damage\n+45 to Accuracy Rating",
-     "advice": "The most important slot. A two-hand mace with increased and added Physical Damage and Accuracy. Forge Maul from level 11. A Lesser Vision Rune if it has a socket."
+     "item": "Rarity: RARE\nGrim Bane\nForge Maul\nItem Level: 15\nSockets: S\nRune: Lesser Iron Rune\nImplicits: 1\nCrushes Enemies on Hit\n55% increased Physical Damage\nAdds 6 to 11 Physical Damage\n+45 to Accuracy Rating",
+     "advice": "The most important slot. A two-hand mace with increased and added Physical Damage and Accuracy. Forge Maul from level 11. A Lesser Iron Rune if it has a socket."
     },
     {
      "slot": "Body Armour",
@@ -275,6 +318,9 @@
      "advice": "Mana flask. Upgrade the base each act."
     }
    ],
+   "config": {},
+   "goal": "Slam packs with a mace, finish with a free attack, and start looking for a talisman.",
+   "passive_notes": "Smash, Brutal and Reverberating Impact: melee damage and area that work with the mace now and with the bear later. The Strength passives are the road to Primal Hunger.",
    "gear_priorities": [
     "A two-hand mace with Physical Damage. Check the vendor at every level-up.",
     "Accuracy on mace, gloves and rings.",
@@ -282,32 +328,42 @@
     "Life elsewhere."
    ],
    "notes": [
-    "Buttons: 1. Hold Mace Strike.",
-    "Step 1, level 1: equip any two-hand mace (Felled Greatclub or Oak Greathammer) and hold its own attack. It needs no gem and no Mana.",
-    "Step 2, first support gems: Brutality I, then Heightened Accuracy I.",
-    "Step 3, level 11: change to a Forge Maul.",
-    "Step 4: pick up every talisman you see, but do not switch yet. The bases below level 15 are Changeling (level 1), Nettle (5) and Cinderbark (10). None of them grants a skill in the game data, and all hit softer than a mace of the same level.",
-    "Step 5, the Act 1 boss: the same held Mace Strike, released to dodge.",
-    "Why not the bear yet: before Primal Hunger only about 1 slam in 4 is Enraged. At level 15, both without a rune, Path of Building gives the small slam 95 per second and the Enraged one 155 against a normal monster. A plain Mace Strike with no supports gives 127 for no Mana.",
-    "Hit chance is 81% against a pinnacle boss, which is what the page figure of 76 per second uses, and 100% against a normal level 15 monster. That monster has 134 Life and one hit deals about 250 in Path of Building."
-   ],
-   "config": {}
+    "Buttons: 2 in packs, Rolling Slam and Mace Strike. On a boss 1, Mace Strike.",
+    "Until you cut Rolling Slam, hold the mace's own attack. Get a Forge Maul at level 11.",
+    "The second slam of Rolling Slam deals 396 on average to a normal level 15 monster with 134 Life, and one Mace Strike 259, both in Path of Building. Either kills in one hit. By a rough estimate a pack of 12 dies in about 6 seconds with Rolling Slam. Mace Strike kills one monster per swing and needs at least 11. That is why the second button is worth it in packs.",
+    "The page figure, 99, is the second slam of one Rolling Slam against a level 82 pinnacle boss with a 64% chance to hit. Against a normal boss of level 15 Path of Building gives 194 and 396 for the two slams. One use takes 1.91 seconds, so that is 309 per second. Mace Strike gives 285 there for no Mana, so just hold it on bosses.",
+    "Mana: 104 pays for three or four Rolling Slams, about one pack. Drink a Mana flask or hold Mace Strike after that.",
+    "Pick up every talisman you see, but do not switch yet: before Primal Hunger few slams are Enraged."
+   ]
   },
   {
    "id": "act2",
    "label": "Act 2",
    "level": 31,
-   "goal": "First ascension and Primal Hunger, then become the bear at about level 28.",
    "passives": [
-    "Primal Hunger",
-    "Sharpened Claw",
-    "Swift Claw",
-    "Resolute Technique",
-    "In Your Face",
-    "#6529"
+    "#47263",
+    "#18448",
+    "#30141",
+    "#20874",
+    "#41768",
+    "#37484",
+    "#41126",
+    "#64443",
+    "#6222",
+    "#57608",
+    "#61703",
+    "#60064",
+    "#3027",
+    "#54228",
+    "#64240",
+    "#28982",
+    "#8800",
+    "#39190",
+    "#57379",
+    "#15427"
    ],
    "ascendancy": [
-    "Mysterious Lineage"
+    "Earthbreaker"
    ],
    "quest": [
     "Sisters of Garukhan",
@@ -316,7 +372,6 @@
      "choice": "Kabala Clan Relic"
     }
    ],
-   "passive_notes": "Primal Hunger is 6 points from where Act 1 ended. Then Resolute Technique, which doubles Accuracy and gives up critical hits you do not have anyway. In Your Face helps the mace too. Leave Sharpened Claw and Swift Claw until you hold a talisman. The last point starts Sturdy Metal. Ascension: Mysterious Lineage, 15% more Life.",
    "skills": [
     {
      "gem": "Furious Slam",
@@ -324,11 +379,19 @@
      "mode": "Enraged",
      "supports": [
       "Rage I",
-      "Efficiency I",
-      "Brutality II"
+      "Magnified Area I",
+      "Heightened Accuracy I"
      ],
      "main": true,
-     "note": "Held from about level 28: your one button. Until then keep holding Mace Strike with Brutality II and Heightened Accuracy I. Third socket around level 30: Brutality II."
+     "note": "Held from about level 28: your main button. Until then keep Rolling Slam and Mace Strike. Rage I gives 3 Rage per slam that hits."
+    },
+    {
+     "gem": "Ferocious Roar",
+     "level": 9,
+     "supports": [
+      "Raging Cry"
+     ],
+     "note": "Press it when your Rage is empty and enemies are near: the first pack of an area, the start of a boss fight, or after a long walk. 2 Rage per enemy Power within 7 metres, and Raging Cry adds 4 per 5 Power (gem text). Weak monsters give less. 8 second cooldown. Costs 42 Mana at gem level 9 and 85 at level 20 (gem text)."
     },
     {
      "gem": "Herald of Ash",
@@ -339,8 +402,8 @@
    "gear": [
     {
      "slot": "Weapon 1",
-     "item": "Rarity: RARE\nGrim Bane\nPrimal Talisman\nItem Level: 30\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Vision Rune\nImplicits: 1\n+16% to Block chance\n72% increased Physical Damage\nAdds 9 to 17 Physical Damage\n+2 to Level of all Melee Skills",
-     "advice": "Primal Talisman (level 28) with increased and added Physical Damage and + to Level of all Melee Skills. One Lesser Iron Rune, one Lesser Vision Rune. Before it a Studded Greatclub (16) or Cultist Greathammer (22)."
+     "item": "Rarity: RARE\nGrim Bane\nPrimal Talisman\nItem Level: 31\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Iron Rune\nImplicits: 1\n+16% to Block chance\n72% increased Physical Damage\nAdds 9 to 17 Physical Damage\n15% increased Attack Speed",
+     "advice": "Primal Talisman (level 28) with increased and added Physical Damage and attack speed. Two Lesser Iron Runes. Before it a Studded Greatclub (16) or Cultist Greathammer (22)."
     },
     {
      "slot": "Body Armour",
@@ -354,8 +417,8 @@
     },
     {
      "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nBolstered Mitts\nItem Level: 28\nSockets: S\nRune: Lesser Glacial Rune\n+100 to Accuracy Rating\n+42 to maximum Life\n+17% to Cold Resistance",
-     "advice": "Accuracy, Life and cold resistance."
+     "item": "Rarity: RARE\nDoom Grip\nBolstered Mitts\nItem Level: 28\nSockets: S\nRune: Lesser Glacial Rune\n+100 to Accuracy Rating\n+42 to maximum Life\nGain 7 Mana per enemy killed",
+     "advice": "Accuracy, Life and Mana per enemy killed."
     },
     {
      "slot": "Boots",
@@ -374,8 +437,8 @@
     },
     {
      "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nLazuli Ring\nItem Level: 26\nImplicits: 1\n+25 to maximum Mana\n+50 to maximum Mana\n25% increased Mana Regeneration Rate\n+17% to Fire Resistance",
-     "advice": "Lazuli Ring for the bear: Mana, Mana regeneration and a resistance."
+     "item": "Rarity: RARE\nDoom Loop\nLazuli Ring\nItem Level: 26\nImplicits: 1\n+25 to maximum Mana\n+50 to maximum Mana\nGain 7 Mana per enemy killed\n+17% to Cold Resistance",
+     "advice": "Lazuli Ring for the bear: Mana, Mana per enemy killed and cold resistance."
     },
     {
      "slot": "Ring 2",
@@ -398,40 +461,69 @@
      "advice": "Thawing Charm: removes Freeze by itself."
     }
    ],
+   "config": {
+    "multiplierRage": 20
+   },
+   "goal": "First ascension and Primal Hunger, then become the bear at about level 28.",
+   "passive_notes": "Primal Hunger first, then In Your Face, Sharpened Claw, Battle Fever and Impact Force, all damage. Ascension: Earthbreaker, which gives every slam a chance of an Aftershock.",
    "gear_priorities": [
     "A mace first, then the first good talisman of level 22 or higher.",
-    "An Azure Amulet and a Lazuli Ring, ready for the switch.",
-    "Accuracy on gloves and as a rune.",
+    "An Azure Amulet and a Lazuli Ring for Mana, ready for the switch.",
+    "Accuracy on gloves.",
     "Life and resistances on the rest.",
     "32 Intelligence for the slam."
    ],
    "notes": [
-    "Buttons: 1. Hold Mace Strike, and from about level 28 Furious Slam.",
-    "Switch when you have Primal Hunger, Resolute Technique and a talisman of your level. Before Primal Hunger about 1 slam in 4 is Enraged, with it about 9 in 10 (our simulation, misses included).",
-    "What the switch buys is area. At level 28 Path of Building gives Mace Strike 1,141 per second against one normal monster and the Enraged slam 734, but the slam hits everything within 3 metres. If the Act 2 boss gives you trouble, fight it with the mace.",
-    "Talismans drop for every class. If none has dropped by level 25, check the weapon vendors and the act's gambler, or ask the guild. Turn a white one into a rare with orbs.",
-    "The slam costs 27.2 Mana per second and you regenerate 20.7. The pool of 295 lasts about 45 seconds of nonstop slamming.",
-    "Hit chance is 86% against a pinnacle boss and 100% against a normal level 31 monster. That monster has 637 Life. An Enraged slam deals 980 to it in Path of Building.",
-    "The page figure, 480 per second, is the Enraged slam. The small slam gives 242."
-   ],
-   "config": {}
+    "Buttons: 2. Rolling Slam and Mace Strike with the mace, then Furious Slam and Ferocious Roar from about level 28.",
+    "Switch when you have Primal Hunger and a talisman of your level. In our simulation 21% of slams are Enraged without the keystone in a one-minute fight and 86% with it.",
+    "An Enraged slam deals 997 to a normal level 31 monster with 637 Life and a small slam 626, both in Path of Building. So an Enraged slam always kills, and about three in four monsters within 2 metres survive a small one. Further away all of them do.",
+    "The page figure, 585 per second, is the Enraged slam against a level 82 pinnacle boss with a 72% chance to hit. Against a normal boss of level 31 Path of Building gives 1,463.",
+    "A pack of 12 takes about 3.4 seconds from the edge with Rage up, by our estimate. From zero Rage it takes 6.9, or 4.1 with Ferocious Roar first.",
+    "Mana: 39 per second spent, 17.7 regenerated. 295 Mana lasts about 14 seconds on a boss without a flask, so bring one. In packs 7 Mana per kill helps.",
+    "Fire resistance is 70% here. A better roll on any piece closes it."
+   ]
   },
   {
    "id": "act3",
    "label": "Act 3",
    "level": 45,
-   "goal": "Second ascension: Stone Skin turns the body armour into a wall.",
    "passives": [
-    "Sturdy Metal",
-    "Impact Force",
-    "Groundbreaking",
-    "Behemoth",
-    "Relentless",
-    "Projectile Bulwark",
-    "#25315"
+    "#9037",
+    "#32353",
+    "#38345",
+    "#50444",
+    "#40539",
+    "#56959",
+    "#64807",
+    "#57405",
+    "#5642",
+    {
+     "node": 29611,
+     "attr": "Intelligence"
+    },
+    "#61393",
+    "#43941",
+    "#48314",
+    {
+     "node": 10100,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 23307,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 59945,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 4527,
+     "attr": "Intelligence"
+    },
+    "#44017"
    ],
    "ascendancy": [
-    "Stone Skin"
+    "Mysterious Lineage"
    ],
    "quest": [
     "Gemrot Skull",
@@ -441,7 +533,6 @@
      "choice": "Venom Draught of Stone"
     }
    ],
-   "passive_notes": "Impact Force, Groundbreaking and Behemoth for damage and aftershocks. Sturdy Metal, Relentless and Projectile Bulwark for Armour. The last two points start Chillproof. Ascension: Stone Skin, 50% more Armour from the body armour.",
    "skills": [
     {
      "gem": "Furious Slam",
@@ -449,11 +540,19 @@
      "mode": "Enraged",
      "supports": [
       "Rage II",
-      "Efficiency II",
-      "Rageforged I"
+      "Rageforged I",
+      "Magnified Area II"
      ],
      "main": true,
-     "note": "Held: your one button. Rage II from level 45 gives 5 Rage per hit. Rageforged I spends 10 more Rage for 35% more damage."
+     "note": "Held: your main button. Rage II gives 5 Rage per hit. Rageforged I spends 10 more Rage for 35% more damage."
+    },
+    {
+     "gem": "Ferocious Roar",
+     "level": 11,
+     "supports": [
+      "Raging Cry"
+     ],
+     "note": "Press it when your Rage is empty and enemies are near: the first pack of an area, the start of a boss fight, or after a long walk. 2 Rage per enemy Power within 7 metres, and Raging Cry adds 4 per 5 Power (gem text). Weak monsters give less. 8 second cooldown. Costs 42 Mana at gem level 9 and 85 at level 20 (gem text)."
     },
     {
      "gem": "Herald of Ash",
@@ -469,8 +568,8 @@
    "gear": [
     {
      "slot": "Weapon 1",
-     "item": "Rarity: RARE\nGrim Bane\nVicious Talisman\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Vision Rune\n96% increased Physical Damage\nAdds 13 to 23 Physical Damage\nLeeches 6.4% of Physical Damage as Mana",
-     "advice": "Vicious Talisman (level 40) with increased and added Physical Damage and Mana leech from item level 38. One Iron Rune, one Vision Rune."
+     "item": "Rarity: RARE\nGrim Bane\nVicious Talisman\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n96% increased Physical Damage\nAdds 13 to 23 Physical Damage\n21% increased Attack Speed",
+     "advice": "Vicious Talisman (level 40) with increased and added Physical Damage and attack speed. Two Iron Runes."
     },
     {
      "slot": "Body Armour",
@@ -484,8 +583,8 @@
     },
     {
      "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nMoulded Mitts\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+145 to Accuracy Rating\n+72 to maximum Life\n+22% to Fire Resistance",
-     "advice": "Accuracy, Life and fire resistance."
+     "item": "Rarity: RARE\nDoom Grip\nMoulded Mitts\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+145 to Accuracy Rating\n+72 to maximum Life\nLeech 6.4% of Physical Attack Damage as Mana",
+     "advice": "Accuracy, Life and Leech of Physical Attack Damage as Mana."
     },
     {
      "slot": "Boots",
@@ -504,8 +603,8 @@
     },
     {
      "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\nAdds 5 to 9 Physical Damage to Attacks\n+10% to Chaos Resistance\n+22% to Cold Resistance",
-     "advice": "Ruby Ring with added Physical Damage and the first chaos resistance."
+     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 45\nImplicits: 1\n+25% to Fire Resistance\nAdds 5 to 9 Physical Damage to Attacks\nGain 17 Mana per enemy killed\n+22% to Cold Resistance",
+     "advice": "Ruby Ring with added Physical Damage, Mana per enemy killed and cold resistance."
     },
     {
      "slot": "Ring 2",
@@ -533,32 +632,50 @@
      "advice": "Stone Charm: breaks Stun by itself."
     }
    ],
+   "config": {
+    "multiplierRage": 20
+   },
+   "goal": "Second ascension, more speed, and hits that rarely miss.",
+   "passive_notes": "Swift Claw and two bear speed passives, Groundbreaking for Aftershocks, Behemoth for area, and Resolute Technique, which doubles Accuracy. Ascension: Mysterious Lineage, 15% more Life.",
    "gear_priorities": [
-    "Talisman with Mana leech: it starts to matter now.",
-    "Body armour base and increased Armour, because Stone Skin multiplies it.",
+    "Talisman with increased Physical Damage and attack speed.",
+    "Gloves with Mana leech, from item level 38.",
     "Life and resistances.",
     "41 Intelligence."
    ],
    "notes": [
-    "Buttons: 1. Hold Furious Slam.",
-    "The slam costs 20.1 Mana per second with Efficiency II. You regenerate 17.5 and leech up to 7 on a boss.",
-    "Before level 45 use Rage I, Efficiency I and Brutality II.",
-    "Armour rises from 1,273 to 5,475 since Act 2. Hit chance is 94% against a pinnacle boss.",
-    "The page figure, 1,872 per second, is the Enraged slam and from here on assumes 20 Rage, so that Rageforged counts. The small slam gives 1,024."
-   ],
-   "config": {
-    "multiplierRage": 20
-   }
+    "Buttons: 2. Hold Furious Slam, and press Ferocious Roar when Rage is empty.",
+    "An Enraged slam with Rageforged deals 2,507 to a normal level 45 monster with 1,841 Life in Path of Building. Without Rageforged it deals 1,842, so about half of them survive within 2 metres, and about 81% further away by our estimate. A small slam with no Rage deals 1,150. In our simulation 96% of slams in a one-minute fight are Enraged and 88% Rageforged.",
+    "The page figure, 3,929 per second, assumes at least 10 spare Rage for Rageforged. Without it Path of Building gives 2,685. Against a normal boss of level 45 it gives 5,611.",
+    "Before level 45 use Rage I and Brutality II in place of Rage II and Rageforged I.",
+    "A pack of 12 takes about 3.2 seconds from the edge with Rage up, by our estimate. From zero Rage it takes 5.4, or 4.1 with Ferocious Roar first.",
+    "Mana: 52 per second spent, 20.5 regenerated, 9 leeched. 342 Mana lasts about 15 seconds on a pinnacle boss without a flask. Each kill gives 17.",
+    "Hit chance is 90% against a pinnacle boss."
+   ]
   },
   {
    "id": "act4",
    "label": "Act 4",
    "level": 53,
-   "goal": "Fourth socket and the bear's thick hide.",
    "passives": [
-    "Chillproof",
-    "Hide of the Bear",
-    "Ancient Aegis"
+    "#3348",
+    {
+     "node": 52298,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 16845,
+     "attr": "Intelligence"
+    },
+    "#22975",
+    "#5800",
+    "#43149",
+    "#40292",
+    "#32845",
+    "#31746",
+    "#41012",
+    "#11392",
+    "#6529"
    ],
    "ascendancy": [],
    "quest": [
@@ -580,7 +697,6 @@
      "choice": "Kaom's Lesson"
     }
    ],
-   "passive_notes": "Chillproof makes 30% of Armour work against cold. Hide of the Bear and Ancient Aegis are both large Armour notables. Karui Lesson: take Kaom's Lesson, 30% increased Armour.",
    "skills": [
     {
      "gem": "Furious Slam",
@@ -588,12 +704,20 @@
      "mode": "Enraged",
      "supports": [
       "Rage II",
-      "Efficiency II",
       "Rageforged I",
+      "Magnified Area II",
       "Heavy Swing"
      ],
      "main": true,
-     "note": "Held: your one button. Fourth socket: Heavy Swing, 35% more physical damage for 10% less attack speed."
+     "note": "Held: your main button. Fourth socket: Heavy Swing, 35% more physical damage for 10% less attack speed."
+    },
+    {
+     "gem": "Ferocious Roar",
+     "level": 13,
+     "supports": [
+      "Raging Cry"
+     ],
+     "note": "Press it when your Rage is empty and enemies are near: the first pack of an area, the start of a boss fight, or after a long walk. 2 Rage per enemy Power within 7 metres, and Raging Cry adds 4 per 5 Power (gem text). Weak monsters give less. 8 second cooldown. Costs 42 Mana at gem level 9 and 85 at level 20 (gem text)."
     },
     {
      "gem": "Herald of Ash",
@@ -609,8 +733,8 @@
    "gear": [
     {
      "slot": "Weapon 1",
-     "item": "Rarity: RARE\nGrim Bane\nLumbering Talisman\nItem Level: 52\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\nLeeches 6.6% of Physical Damage as Mana",
-     "advice": "Lumbering Talisman (level 52): slow and heavy, which saves Rage and Mana."
+     "item": "Rarity: RARE\nGrim Bane\nLumbering Talisman\nItem Level: 53\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\n21% increased Attack Speed",
+     "advice": "Lumbering Talisman (level 52) with increased and added Physical Damage and attack speed."
     },
     {
      "slot": "Body Armour",
@@ -624,13 +748,13 @@
     },
     {
      "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nPlated Mitts\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+200 to Accuracy Rating\n+85 to maximum Life\n+28% to Fire Resistance",
-     "advice": "Accuracy, Life and fire resistance."
+     "item": "Rarity: RARE\nDoom Grip\nPlated Mitts\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+200 to Accuracy Rating\n+85 to maximum Life\nLeech 6.5% of Physical Attack Damage as Mana",
+     "advice": "Accuracy, Life and Leech of Physical Attack Damage as Mana. A cold rune."
     },
     {
      "slot": "Boots",
      "item": "Rarity: RARE\nDoom Tread\nPlated Greaves\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+28% to Fire Resistance\n+28% to Cold Resistance",
-     "advice": "25% movement speed, fire and cold resistance."
+     "advice": "25% movement speed, fire and cold resistance. A lightning rune."
     },
     {
      "slot": "Belt",
@@ -644,8 +768,8 @@
     },
     {
      "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\nAdds 6 to 11 Physical Damage to Attacks\n+13% to Chaos Resistance\n+28% to Cold Resistance",
-     "advice": "Ruby Ring: added Physical Damage, chaos and cold resistance."
+     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\nAdds 6 to 11 Physical Damage to Attacks\nGain 17 Mana per enemy killed\n+28% to Cold Resistance",
+     "advice": "Ruby Ring: added Physical Damage, Mana per enemy killed and cold resistance."
     },
     {
      "slot": "Ring 2",
@@ -673,71 +797,87 @@
      "advice": "Stone Charm: breaks Stun by itself."
     }
    ],
+   "config": {
+    "multiplierRage": 20
+   },
+   "goal": "Fourth socket and more damage: the last big step before Eternal Rage.",
+   "passive_notes": "Spirit of the Wolf and Nimble Strength for damage and hit chance, Molten Being for fire damage and less physical damage taken. Karui Lesson: take Kaom's Lesson, 30% increased Armour.",
    "gear_priorities": [
     "Talisman.",
-    "Chaos resistance on amulet and rings: 39% listed.",
+    "Gloves with Mana leech.",
     "Life on every piece.",
     "51 Intelligence."
    ],
    "notes": [
-    "Buttons: 1. Hold Furious Slam.",
-    "The slam costs 18.2 Mana per second. You regenerate 14.7 and leech up to 20 on a boss, so the Azure Amulet can go. Hit chance is 95% on a boss.",
-    "The page figure, 4,502 per second, is the Enraged slam. The small slam gives 2,661 in Path of Building."
-   ],
-   "config": {
-    "multiplierRage": 20
-   }
+    "Buttons: 2. Hold Furious Slam, and press Ferocious Roar when Rage is empty.",
+    "An Enraged slam deals 6,168 to a normal level 53 monster with 3,102 Life in Path of Building. A small slam with no Rage deals 2,855, and about seven in ten within 2 metres survive it. Further away all of them do.",
+    "The page figure, 10,213 per second, assumes Rageforged. Without it Path of Building gives 7,274.",
+    "A pack of 12 takes about 2.9 seconds from the edge with Rage up, by our estimate. From zero Rage it takes 4.9, or 3.6 with Ferocious Roar first.",
+    "Mana: 52 per second spent, 16.4 regenerated, 25 leeched on a boss. 410 Mana lasts about 40 seconds without a flask.",
+    "Hit chance is 100%."
+   ]
   },
   {
    "id": "act5",
    "label": "Act 5",
    "level": 60,
-   "goal": "Rageforged II, more Spirit and Armour against lightning.",
    "passives": [
-    "Spirit of the Wolf",
-    "Prism Guard",
-    "Cirel of Tarth's Light",
-    "#1200"
+    "#32416",
+    "#51702",
+    "#25482",
+    {
+     "node": 32474,
+     "attr": "Intelligence"
+    },
+    {
+     "node": 47931,
+     "attr": "Intelligence"
+    },
+    "#19563",
+    "#6735",
+    "#43460",
+    "#63085",
+    "#36100",
+    "#41935"
    ],
    "ascendancy": [],
    "quest": [
     "Gemcrust Skull",
     "Mysterious Vial"
    ],
-   "passive_notes": "Spirit of the Wolf adds skill speed. Prism Guard and Cirel of Tarth's Light make 40% more of your Armour work against elemental damage. The last point walks to Heavy Armour.",
    "skills": [
     {
      "gem": "Furious Slam",
      "level": 14,
      "mode": "Enraged",
      "supports": [
-      "Rage II",
-      "Efficiency II",
       "Rageforged II",
-      "Heavy Swing"
+      "Heavy Swing",
+      "Magnified Area II",
+      "Rapid Attacks II"
      ],
      "main": true,
-     "note": "Held: your one button. Rageforged II skips its Rage cost 30% of the time."
+     "note": "Held: your main button. Eternal Rage replaces the Rage support, so Rageforged II, Heavy Swing, Magnified Area II and Rapid Attacks II all fit."
     },
     {
-     "gem": "Herald of Ash",
-     "level": 14,
-     "note": "Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
-    },
-    {
-     "gem": "Time of Need",
+     "gem": "Ferocious Roar",
      "level": 14,
      "supports": [
-      "Vitality II"
+      "Raging Cry"
      ],
-     "note": "Automatic. 70 Spirit with Vitality II, which regenerates 2% of Life per second."
+     "note": "Press it only if you have under about 10 Rage, such as right after entering an area, or under about 25 at the start of a boss fight. 2 Rage per enemy Power within 7 metres, and Raging Cry adds 4 per 5 Power (gem text). Weak monsters give less. 8 second cooldown. Costs 42 Mana at gem level 9 and 85 at level 20 (gem text)."
+    },
+    {
+     "gem": "Eternal Rage",
+     "level": 14,
+     "note": "Automatic. 100 Spirit. Regenerates Rage all the time, so once Rage has filled, the first slam of every pack is Enraged."
     }
    ],
    "gear": [
     {
      "slot": "Weapon 1",
-     "item": "Rarity: RARE\nGrim Bane\nFury Talisman\nItem Level: 60\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\n+8 to Maximum Rage\n140% increased Physical Damage\nAdds 24 to 42 Physical Damage\nLeeches 7.4% of Physical Damage as Mana",
-     "advice": "Fury Talisman (level 59). Its implicit adds maximum Rage, which Primal Hunger doubles."
+     "item": "Rarity: RARE\nGrim Bane\nLumbering Talisman\nItem Level: 60\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n140% increased Physical Damage\nAdds 24 to 42 Physical Damage\n23% increased Attack Speed",
+     "advice": "Lumbering Talisman with 135% or more increased Physical Damage, added Physical Damage and attack speed."
     },
     {
      "slot": "Body Armour",
@@ -751,8 +891,8 @@
     },
     {
      "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nTitan Mitts\nItem Level: 58\nSockets: S\nRune: Storm Rune\n+110 to maximum Life\n+29% to Lightning Resistance\n+29% to Fire Resistance",
-     "advice": "Life, lightning and fire resistance."
+     "item": "Rarity: RARE\nDoom Grip\nTitan Mitts\nItem Level: 58\nSockets: S\nRune: Storm Rune\n+110 to maximum Life\n+29% to Lightning Resistance\nLeech 7.4% of Physical Attack Damage as Mana",
+     "advice": "Life, lightning resistance and Mana leech. A lightning rune."
     },
     {
      "slot": "Boots",
@@ -771,8 +911,8 @@
     },
     {
      "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+290 to Accuracy Rating\n+17% to Chaos Resistance\n+29% to Cold Resistance",
-     "advice": "Ruby Ring: Accuracy, chaos and cold resistance."
+     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\nAdds 6 to 13 Physical Damage to Attacks\nGain 18 Mana per enemy killed\n+29% to Fire Resistance",
+     "advice": "Ruby Ring: added Physical Damage, Mana per enemy killed and fire resistance."
     },
     {
      "slot": "Ring 2",
@@ -800,70 +940,78 @@
      "advice": "Stone Charm: breaks Stun by itself."
     }
    ],
+   "config": {
+    "multiplierRage": 20
+   },
+   "goal": "Eternal Rage at level 58: every slam is a big one.",
+   "passive_notes": "Sturdy Metal and Hide of the Bear start the Armour. Molten Claw and the bear damage passives keep the damage growing. Beef is 25 Strength.",
    "gear_priorities": [
     "Talisman with 135% or more increased Physical Damage from item level 60.",
+    "Gloves with 7% or more Mana leech.",
     "Body armour base and increased Armour.",
-    "Chaos resistance: 51% listed.",
     "57 Intelligence."
    ],
    "notes": [
-    "Buttons: 1. Hold Furious Slam.",
-    "Gemcrust Skull brings Spirit to 100: 30 for Herald of Ash, 70 for Time of Need with Vitality II. Nothing is left over.",
-    "The slam costs 24.9 Mana per second. You regenerate 16.2 and leech up to 29 on a boss. Hit chance is 100%.",
-    "Life regeneration rises to 65 per second."
-   ],
-   "config": {
-    "multiplierRage": 20
-   }
+    "Buttons: 1-2. Hold Furious Slam. Press Ferocious Roar only with under about 10 Rage in a pack, such as right after entering an area, or under about 25 on a boss.",
+    "Until level 58 keep the gems of Act 4. Then drop Herald of Ash and Time of Need: Gemcrust Skull brings Spirit to 100 and Eternal Rage takes all of it.",
+    "An Enraged slam deals 8,566 to a normal level 60 monster with 4,834 Life in Path of Building. A small slam with no Rage deals 3,955. The page figure is 16,515 per second.",
+    "A pack of 12 takes about 2.5 seconds from the edge with Rage up, by our estimate. From zero Rage it takes 5.3, or 3.4 with Ferocious Roar first.",
+    "Mana: 67 per second spent, 18.7 regenerated, 40 leeched on a boss. 468 Mana lasts about 55 seconds without a flask.",
+    "Hit chance is 97%."
+   ]
   },
   {
    "id": "act6",
    "label": "Act 6 and first maps",
    "level": 65,
-   "goal": "Third ascension and into maps with a hit pool near 14,000.",
    "passives": [
-    "Heavy Armour",
-    "Made to Last",
-    "#32845"
+    "#30457",
+    "#13293",
+    "#60274",
+    "#6872",
+    "#33939",
+    "#62034",
+    "#9918",
+    "#53308",
+    "#17138"
    ],
    "ascendancy": [
     "Colossal Capacity"
    ],
    "quest": [],
-   "passive_notes": "Heavy Armour turns the Strength requirement of helmet, gloves and boots into Armour. Made to Last is 30% increased Armour. Ascension: Colossal Capacity, the step before Hulking Form. It gives 20 inventory slots and nothing in a fight.",
    "skills": [
     {
      "gem": "Furious Slam",
      "level": 15,
      "mode": "Enraged",
      "supports": [
-      "Rage II",
-      "Efficiency II",
       "Rageforged II",
-      "Heavy Swing"
+      "Heavy Swing",
+      "Brutality II",
+      "Rapid Attacks II"
      ],
      "main": true,
-     "note": "Held: your one button."
+     "note": "Held: your main button. Brutality II takes the place of Magnified Area II here, for boss damage. Put Magnified Area II back at level 78."
     },
     {
-     "gem": "Herald of Ash",
-     "level": 15,
-     "note": "Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
-    },
-    {
-     "gem": "Time of Need",
+     "gem": "Ferocious Roar",
      "level": 15,
      "supports": [
-      "Vitality II"
+      "Raging Cry"
      ],
-     "note": "Automatic. 70 Spirit with Vitality II, which regenerates 2% of Life per second."
+     "note": "Press it only if you have under about 10 Rage, such as right after entering an area, or under about 25 at the start of a boss fight. 2 Rage per enemy Power within 7 metres, and Raging Cry adds 4 per 5 Power (gem text). Weak monsters give less. 8 second cooldown. Costs 42 Mana at gem level 9 and 85 at level 20 (gem text)."
+    },
+    {
+     "gem": "Eternal Rage",
+     "level": 15,
+     "note": "Automatic. 100 Spirit. Regenerates Rage all the time, so once Rage has filled, the first slam of every pack is Enraged."
     }
    ],
    "gear": [
     {
      "slot": "Weapon 1",
-     "item": "Rarity: RARE\nGrim Bane\nCruel Talisman\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n142% increased Physical Damage\nAdds 26 to 45 Physical Damage\nLeeches 8.2% of Physical Damage as Mana",
-     "advice": "Cruel Talisman (level 63). 8% or more Mana leech from item level 65."
+     "item": "Rarity: RARE\nGrim Bane\nCruel Talisman\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n142% increased Physical Damage\nAdds 26 to 45 Physical Damage\n23% increased Attack Speed",
+     "advice": "Cruel Talisman (level 63) with increased and added Physical Damage and attack speed. Two Iron Runes."
     },
     {
      "slot": "Body Armour",
@@ -877,8 +1025,8 @@
     },
     {
      "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nDestroyer Mitts\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+145 to maximum Life\n+32% to Cold Resistance\n+32% to Lightning Resistance",
-     "advice": "Life, cold and lightning resistance, fire rune."
+     "item": "Rarity: RARE\nDoom Grip\nDestroyer Mitts\nItem Level: 65\nSockets: S\nRune: Desert Rune\n+145 to maximum Life\n+32% to Cold Resistance\nLeech 8.2% of Physical Attack Damage as Mana",
+     "advice": "Life, cold resistance and 8% or more Mana leech. A fire rune."
     },
     {
      "slot": "Boots",
@@ -897,13 +1045,13 @@
     },
     {
      "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+122 to maximum Life\n+18% to Chaos Resistance\n+30% to Lightning Resistance",
-     "advice": "Ruby Ring: Life, chaos and lightning resistance."
+     "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\nAdds 8 to 15 Physical Damage to Attacks\n+18% to Chaos Resistance\n+30% to Lightning Resistance",
+     "advice": "Ruby Ring: added Physical Damage, chaos and lightning resistance."
     },
     {
      "slot": "Ring 2",
-     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+122 to maximum Life\n+20% to Cold Resistance\n+18% to Chaos Resistance",
-     "advice": "Topaz Ring: Life, cold and chaos resistance."
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\nAdds 8 to 15 Physical Damage to Attacks\nGain 24 Mana per enemy killed\n+28% to Cold Resistance",
+     "advice": "Topaz Ring: added Physical Damage, Mana per enemy killed and cold resistance."
     },
     {
      "slot": "Flask 1",
@@ -926,73 +1074,84 @@
      "advice": "Stone Charm: breaks Stun by itself."
     }
    ],
+   "config": {
+    "multiplierRage": 20
+   },
+   "goal": "Into maps with one slam per normal monster and over 20,000 boss damage per second.",
+   "passive_notes": "Three damage passives, then Armour and Prism Guard, which makes Armour work against elements. Ascension: Colossal Capacity, the step before Hulking Form. It gives inventory slots and nothing in a fight.",
    "gear_priorities": [
+    "Talisman.",
     "Resistances at 75% with the map penalty.",
-    "Chaos resistance: 54% listed.",
-    "The highest Strength bases on helmet, gloves and boots, for Heavy Armour.",
-    "Life: 2,581 listed.",
+    "Gloves with 8% Mana leech from item level 65.",
+    "Life, then chaos resistance: 36% listed.",
     "62 Intelligence."
    ],
    "notes": [
-    "Buttons: 1 in maps and on bosses.",
-    "The hit pool is 13,935 and the largest physical hit you survive is 3,869 in Path of Building.",
-    "The page figure, 7,956 per second, is the Enraged slam at 91% hit chance. The small slam gives 4,808 in Path of Building.",
-    "The slam costs 25.7 Mana per second. You regenerate 17.5 and leech up to 42 on a boss.",
-    "A normal level 65 monster has 6,555 Life. An Enraged slam deals 7,864 to it in Path of Building: one slam.",
-    "Spirit: all 100 used."
-   ],
-   "config": {
-    "multiplierRage": 20
-   }
+    "Buttons: 1-2. Hold Furious Slam. Press Ferocious Roar only with under about 10 Rage in a pack, such as right after entering an area, or under about 25 on a boss.",
+    "An Enraged slam deals 14,086 to a normal level 65 monster with 6,555 Life in Path of Building: one slam. A small slam with no Rage deals 6,531, so about half survive it within 2 metres, and more than 80% further away.",
+    "The page figure is 29,942 per second. With the boss 3 metres away it is 24,998, and without Rageforged 21,769, both in Path of Building. If only the Enraged cost feeds Primal Hunger it is about 25,400, and if regeneration does not pause the Rage loss about 22,800, both our estimates. A boss that walks out of every Aftershock takes about 17,100, our sum from 13,128 per slam and 1.30 slams per second.",
+    "A pack of 12 takes 2.7 to 3.1 seconds from the edge and 2.2 to 2.3 from inside with Rage up, by our estimate. From zero Rage it takes about 5.3, or 3.8 with Ferocious Roar first. Magnified Area II in place of Brutality II widens the slam from 3.4 to 3.9 metres and brings the edge to about 2.4, but the boss figure falls to 23,516 in Path of Building and then depends on Rageforged.",
+    "Hit pool 7,511, largest physical hit 3,004. This is the thinnest point of the build.",
+    "Mana: 72 per second spent, 19.6 regenerated and up to 81 leeched on a boss, so it lasts as long as you hit.",
+    "Spirit: Eternal Rage takes all 100."
+   ]
   },
   {
    "id": "maps-early",
    "label": "Maps, tiers 1–10",
    "level": 78,
-   "goal": "Hulking Form, and the body armour modifier that stops elemental hits.",
    "passives": [
-    "Molten Being",
-    "Blood Rush",
-    "#36027"
+    "#63678",
+    "#60620",
+    "#45992",
+    "#21286",
+    "#4128",
+    "#54283",
+    "#26324",
+    "#27950",
+    "#10474",
+    "#16626",
+    "#27726",
+    "#7721",
+    "#19236"
    ],
    "ascendancy": [
     "Hulking Form"
    ],
    "quest": [],
-   "passive_notes": "Molten Being takes 5% of physical damage as fire. Blood Rush is skill speed. The rest walks to Crushing Verdict. Ascension: Hulking Form, small passives 50% stronger.",
    "skills": [
     {
      "gem": "Furious Slam",
      "level": 18,
      "mode": "Enraged",
      "supports": [
-      "Rage II",
-      "Efficiency II",
       "Rageforged II",
-      "Heavy Swing"
+      "Heavy Swing",
+      "Magnified Area II",
+      "Rapid Attacks II"
      ],
      "main": true,
-     "note": "Held: your one button."
+     "note": "Held: your main button."
     },
     {
-     "gem": "Herald of Ash",
+     "gem": "Ferocious Roar",
      "level": 18,
-     "note": "Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
+     "supports": [
+      "Raging Cry"
+     ],
+     "note": "Press it only if you have under about 10 Rage, such as right after entering an area, or under about 25 at the start of a boss fight. 2 Rage per enemy Power within 7 metres, and Raging Cry adds 4 per 5 Power (gem text). Weak monsters give less. 8 second cooldown. Costs 42 Mana at gem level 9 and 85 at level 20 (gem text)."
     },
     {
-     "gem": "Time of Need",
-     "level": 17,
-     "supports": [
-      "Vitality II"
-     ],
-     "note": "Automatic. 70 Spirit with Vitality II, which regenerates 2% of Life per second."
+     "gem": "Eternal Rage",
+     "level": 18,
+     "note": "Automatic. 100 Spirit. Regenerates Rage all the time, so once Rage has filled, the first slam of every pack is Enraged."
     }
    ],
    "gear": [
     {
      "slot": "Weapon 1",
-     "item": "Rarity: RARE\nGrim Bane\nJade Talisman\nItem Level: 78\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n145% increased Physical Damage\nAdds 30 to 55 Physical Damage\nLeeches 8.4% of Physical Damage as Mana",
-     "advice": "Jade Talisman (level 78) with increased and added Physical Damage and Mana leech. 20% quality."
+     "item": "Rarity: RARE\nGrim Bane\nJade Talisman\nItem Level: 78\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n145% increased Physical Damage\nAdds 36 to 62 Physical Damage\n+4 to Level of all Melee Skills\n24% increased Attack Speed",
+     "advice": "Jade Talisman (level 78) with increased and added Physical Damage, +4 Melee levels and attack speed. 20% quality. Until then keep the Cruel Talisman."
     },
     {
      "slot": "Body Armour",
@@ -1006,8 +1165,8 @@
     },
     {
      "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 76\nSockets: S\nRune: Desert Rune\n+145 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
-     "advice": "Life, cold and lightning resistance, fire rune."
+     "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 76\nSockets: S\nRune: Desert Rune\n+145 to maximum Life\n+33% to Lightning Resistance\n+33% to Cold Resistance\nLeech 8.4% of Physical Attack Damage as Mana",
+     "advice": "Life, cold and lightning resistance, Mana leech. A fire rune."
     },
     {
      "slot": "Boots",
@@ -1026,13 +1185,13 @@
     },
     {
      "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 76\nImplicits: 1\n+25% to Cold Resistance\n+110 to maximum Life\n+18% to Chaos Resistance\n+28% to Fire Resistance",
-     "advice": "Sapphire Ring: Life, chaos and fire resistance."
+     "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 76\nImplicits: 1\n+25% to Cold Resistance\n+110 to maximum Life\n+18% to Chaos Resistance\n+28% to Fire Resistance\nAdds 12 to 20 Physical Damage to Attacks",
+     "advice": "Sapphire Ring: Life, added Physical Damage, chaos and fire resistance."
     },
     {
      "slot": "Ring 2",
-     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+25% to Lightning Resistance\n+110 to maximum Life\n+18% to Chaos Resistance\nAdds 10 to 18 Physical Damage to Attacks",
-     "advice": "Topaz Ring: Life, chaos resistance, added Physical Damage."
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+25% to Lightning Resistance\n+110 to maximum Life\n+18% to Chaos Resistance\nAdds 12 to 20 Physical Damage to Attacks\nGain 24 Mana per enemy killed",
+     "advice": "Topaz Ring: Life, added Physical Damage, chaos resistance, Mana per enemy killed."
     },
     {
      "slot": "Flask 1",
@@ -1060,6 +1219,11 @@
      "advice": "Amethyst Charm: fires when you take a chaos hit."
     }
    ],
+   "config": {
+    "multiplierRage": 20
+   },
+   "goal": "Hulking Form, and a hit pool above 20,000 before you go back to damage.",
+   "passive_notes": "Relentless, Projectile Bulwark and the Armour passives around Polished Iron. Impact Area makes the slam wider. Ascension: Hulking Form, small passives 50% stronger.",
    "gear_priorities": [
     "Body armour with + of Armour also applies to Elemental Damage.",
     "Chaos resistance to 75% on boots, belt, amulet and rings.",
@@ -1067,103 +1231,113 @@
     "75 Intelligence."
    ],
    "notes": [
-    "Buttons: 1 in maps and on bosses.",
-    "The hit pool is 29,274 and the largest physical hit you survive is 5,365 in Path of Building.",
-    "The slam costs 33 Mana per second. You regenerate 21 and leech up to 107 on a boss.",
-    "The page figure, 23,048 per second, is the Enraged slam at 95% hit chance. The small slam gives 14,315 in Path of Building.",
-    "Spirit: all 100 used."
-   ],
-   "config": {
-    "multiplierRage": 20
-   }
+    "Buttons: 1-2. Hold Furious Slam. Press Ferocious Roar only with under about 10 Rage in a pack, such as right after entering an area, or under about 25 on a boss.",
+    "An Enraged slam deals 33,844 to a normal level 78 monster with 23,118 Life in Path of Building. A small slam with no Rage deals 15,720 and does not.",
+    "The page figure is 75,769 per second. Hit chance is 100%.",
+    "A pack of 12 takes 2.1 to 2.5 seconds from the edge and 1.2 to 1.5 from inside with Rage up, by our estimate. From zero Rage it takes 4.9, or 3.2 with Ferocious Roar first.",
+    "Hit pool 21,619, largest physical hit 4,795. The stage below lists the layers we tried for large physical hits.",
+    "Mana: 134 per second spent, 21.8 regenerated and up to 193 leeched on a boss. Packs pay for themselves: 24 Mana per kill.",
+    "Spirit: Eternal Rage takes all 100."
+   ]
   },
   {
    "id": "maps-late",
    "label": "Maps, tier 15",
    "level": 90,
-   "goal": "Fifth socket, +4 Melee levels, and Tier 15 with one key.",
    "passives": [
-    "Crushing Verdict",
-    "Unbending",
-    "#45992"
+    "#32071",
+    "#31290",
+    "#37609",
+    "#21213",
+    "#49256",
+    "#14439",
+    "#5728",
+    "#25591",
+    "#25315",
+    "#14540",
+    "#41657"
    ],
    "ascendancy": [],
    "quest": [],
-   "passive_notes": "Crushing Verdict is 50% increased attack damage. Unbending is Life and Stun Threshold. The last six points are Strength and Armour on the way to Blade Catcher.",
    "skills": [
     {
      "gem": "Furious Slam",
      "level": 20,
      "mode": "Enraged",
      "supports": [
-      "Rage II",
       "Rageforged II",
       "Heavy Swing",
-      "Pure Brutality",
-      "Efficiency II"
+      "Magnified Area II",
+      "Rapid Attacks II",
+      "Pure Brutality"
      ],
      "main": true,
-     "note": "Held: your one button. Fifth socket with a Perfect Jeweller's Orb: Pure Brutality, 30% more physical damage."
+     "note": "Held: your main button. Fifth socket with a Perfect Jeweller's Orb: Pure Brutality, 30% more physical damage and no elemental damage. Molten Being and Molten Claw then add no damage, but Molten Being still lowers physical damage taken."
     },
     {
-     "gem": "Herald of Ash",
+     "gem": "Ferocious Roar",
      "level": 20,
-     "note": "Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
+     "supports": [
+      "Raging Cry"
+     ],
+     "note": "Press it only if you have under about 10 Rage, such as right after entering an area, or under about 25 at the start of a boss fight. 2 Rage per enemy Power within 7 metres, and Raging Cry adds 4 per 5 Power (gem text). Weak monsters give less. 8 second cooldown. Costs 42 Mana at gem level 9 and 85 at level 20 (gem text)."
+    },
+    {
+     "gem": "Eternal Rage",
+     "level": 20,
+     "note": "Automatic. 100 Spirit. Regenerates Rage all the time, so once Rage has filled, the first slam of every pack is Enraged."
     },
     {
      "gem": "Time of Need",
      "level": 20,
-     "supports": [
-      "Vitality II"
-     ],
-     "note": "Automatic. 70 Spirit with Vitality II, which regenerates 2% of Life per second."
+     "note": "Automatic. 30 Spirit. Heals you and removes curses and ailments every 8 to 9 seconds."
     }
    ],
    "gear": [
     {
      "slot": "Weapon 1",
-     "item": "Rarity: RARE\nGrim Bane\nJade Talisman\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n150% increased Physical Damage\nAdds 38 to 66 Physical Damage\n+4 to Level of all Melee Skills\nLeeches 8.4% of Physical Damage as Mana",
-     "advice": "Jade Talisman with increased and added Physical Damage, + to Level of all Melee Skills and Mana leech."
+     "item": "Rarity: RARE\nGrim Bane\nJade Talisman\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n150% increased Physical Damage\nAdds 40 to 68 Physical Damage\n60% increased Physical Damage\n+135 to Accuracy Rating\n+4 to Level of all Melee Skills\n24% increased Attack Speed",
+     "advice": "Jade Talisman with increased and added Physical Damage, the Physical Damage and Accuracy hybrid, +4 Melee levels and attack speed."
     },
     {
      "slot": "Body Armour",
-     "item": "Rarity: RARE\nEmber Shell\nAbyssal Cuirass\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+185 to maximum Life\n95% increased Armour\n+235 to Armour\n+35% to Fire Resistance\n+40% of Armour also applies to Elemental Damage",
-     "advice": "Abyssal Cuirass: Life, increased and flat Armour, fire resistance, Armour also applies to Elemental Damage."
+     "item": "Rarity: RARE\nEmber Shell\nAbyssal Cuirass\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+185 to maximum Life\n95% increased Armour\n+36% to Fire Resistance\n+36% to Cold Resistance\n+40% of Armour also applies to Elemental Damage",
+     "advice": "Abyssal Cuirass: Life, increased Armour, fire and cold resistance, Armour also applies to Elemental Damage."
     },
     {
      "slot": "Helmet",
-     "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 82\nSockets: S\nRune: Glacial Rune\n+162 to maximum Life\n88% increased Armour\n+36% to Cold Resistance\n+35% to Lightning Resistance\n+18% to Chaos Resistance",
-     "advice": "Life, increased Armour, cold, lightning and chaos resistance."
+     "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 82\nSockets: S\nRune: Glacial Rune\n+160 to maximum Life\n88% increased Armour\n+36% to Cold Resistance\n+36% to Lightning Resistance",
+     "advice": "Life, increased Armour, cold and lightning resistance."
     },
     {
      "slot": "Gloves",
-     "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 82\nSockets: S\nRune: Desert Rune\n+135 to maximum Life\n88% increased Armour\n14% increased Attack Speed\n+35% to Lightning Resistance",
-     "advice": "Life, increased Armour, attack speed, lightning resistance."
+     "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 82\nSockets: S\nRune: Desert Rune\nAdds 14 to 24 Physical Damage to Attacks\n+135 to maximum Life\n14% increased Attack Speed\nLeech 8.4% of Physical Attack Damage as Mana\n+36% to Lightning Resistance",
+     "advice": "Life, added Physical Damage, attack speed, Mana leech, lightning resistance."
     },
     {
      "slot": "Boots",
-     "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 82\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+148 to maximum Life\n+33% to Fire Resistance\n+18% to Chaos Resistance",
+     "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 82\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+148 to maximum Life\n+34% to Fire Resistance\n+21% to Chaos Resistance",
      "advice": "30% movement speed, Life, fire and chaos resistance."
     },
     {
      "slot": "Belt",
-     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 82\nImplicits: 1\n+160 to Armour\n+150 to maximum Life\n+265 to Armour\n+33% to Fire Resistance\n+21% to Chaos Resistance",
+     "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 82\nImplicits: 1\n+160 to Armour\n+150 to maximum Life\n+265 to Armour\n+34% to Fire Resistance\n+21% to Chaos Resistance",
      "advice": "Plate Belt: Life, added Armour, fire and chaos resistance."
     },
     {
      "slot": "Amulet",
-     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 82\nImplicits: 1\n+13 to Strength\n+135 to maximum Life\n6% increased maximum Life\n+2 to Level of all Melee Skills\n+18% to Chaos Resistance\n+32 to Intelligence",
-     "advice": "Amber Amulet: Life, increased maximum Life, + to Level of all Melee Skills, chaos resistance, Intelligence."
+     "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 82\nImplicits: 1\n+13 to Strength\n+32 to Spirit\n+135 to maximum Life\n+28 to Intelligence\n+18% to Chaos Resistance",
+     "advice": "Amber Amulet: at least 30 Spirit, Life, Intelligence, chaos resistance."
     },
     {
      "slot": "Ring 1",
-     "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+25% to Cold Resistance\n+118 to maximum Life\n+28% to Fire Resistance\n+21% to Chaos Resistance\n+16% to Cold Resistance",
-     "advice": "Sapphire Ring: Life, fire, cold and chaos resistance."
+     "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+25% to Cold Resistance\n+118 to maximum Life\nAdds 14 to 24 Physical Damage to Attacks\n+33% to Lightning Resistance\n+18% to Chaos Resistance",
+     "advice": "Sapphire Ring: Life, added Physical Damage, lightning and chaos resistance."
     },
     {
      "slot": "Ring 2",
-     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+25% to Lightning Resistance\n+118 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n+21% to Chaos Resistance\n+28% to Cold Resistance",
-     "advice": "Topaz Ring: Life, added Physical Damage, chaos and cold resistance."
+     "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+25% to Lightning Resistance\n+118 to maximum Life\nAdds 14 to 24 Physical Damage to Attacks\nGain 24 Mana per enemy killed\n+33% to Fire Resistance",
+     "advice": "Topaz Ring: Life, added Physical Damage, Mana per enemy killed, fire resistance."
     },
     {
      "slot": "Flask 1",
@@ -1191,24 +1365,29 @@
      "advice": "Amethyst Charm: fires when you take a chaos hit."
     }
    ],
-   "gear_priorities": [
-    "The talisman, physical damage first.",
-    "Body armour: Armour, Life and the elemental modifier.",
-    "All four resistances at 75%.",
-    "Life: 3,607 listed.",
-    "86 Intelligence."
-   ],
-   "notes": [
-    "Buttons: 1 in maps and on bosses.",
-    "The page figure, 66,938 per second, is the Enraged slam at 98% hit chance. The small slam gives 42,150 in Path of Building.",
-    "A normal Tier 15 monster has 24,852 Life. A small slam deals 31,300 to a normal monster in Path of Building and an Enraged one 49,610, so one slam kills it.",
-    "The slam costs 76.5 Mana per second. You regenerate 23.8 and leech up to 226 on a boss. With nothing to hit, the pool of 596 lasts about 11 seconds: release the key between packs.",
-    "The hit pool is 41,491 and the largest physical hit you survive is 6,496.",
-    "Spirit: all 100 used."
-   ],
    "config": {
     "multiplierRage": 20
-   }
+   },
+   "goal": "Fifth socket and one slam per normal Tier 15 monster.",
+   "passive_notes": "Heavier Armour around Cirel of Tarth's Light and Ancient Aegis, Primal Growth for area after a kill, and Unwavering Stance, so that a hit cannot interrupt your slam with a Light Stun. It also halves the speed bonus of sprinting.",
+   "gear_priorities": [
+    "The talisman, physical damage first.",
+    "Gloves with 8% Mana leech.",
+    "Body armour: Armour, Life and the elemental modifier.",
+    "All four resistances at 75%.",
+    "Life: 3,275 listed.",
+    "86 Intelligence and 30 Spirit on the amulet."
+   ],
+   "notes": [
+    "Buttons: 1-2. Hold Furious Slam. Press Ferocious Roar only with under about 10 Rage in a pack, such as right after entering an area, or under about 25 on a boss.",
+    "An Enraged slam deals 60,829 to a normal monster in Path of Building. A normal Tier 15 monster has 24,852 Life and a blue one 49,704: one slam for a normal one, one or two for a blue one. By our estimate 9% of blue monsters within 2 metres survive a slam and 36% of those further away, about 3 in 10 overall. A small slam with no Rage deals 28,408, which still kills a normal one on average.",
+    "Without the three passives that need the enemy within 2 metres an Enraged slam still deals 53,101 in Path of Building.",
+    "The page figure is 152,543 per second on a pinnacle boss that stands still. It is 133,056 without those three passives and 112,484 without Rageforged, both in Path of Building. A boss that leaves every Aftershock takes about 85,000, our sum from 60,484 per slam and 1.41 slams per second.",
+    "A pack of 12 takes 1.8 to 2.1 seconds from the edge and about 0.9 from inside with Rage up, by our estimate. From zero Rage it takes 3.2, or 2.8 with Ferocious Roar first. At this level the roar matters more on bosses.",
+    "Hit pool 27,828, largest physical hit 5,266. What we tried for that hit in Path of Building: Stone Skin in place of Mysterious Lineage 5,036, no Mysterious Lineage 4,751, 88% increased Armour on the boots 5,343. Scavenged Plating in place of Time of Need adds nothing unless you fully Break Armour. Only the slams after a roar Break any, so do not count on it.",
+    "Mana: 201 per second spent, 24 regenerated and up to 230 leeched on a boss. With nothing to leech from, 599 Mana lasts about 3 seconds, so release the key between packs.",
+    "Spirit: 130 of 132 used, and nothing useful costs 2."
+   ]
   }
  ]
 }

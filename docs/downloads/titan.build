@@ -1,7 +1,7 @@
 {
  "name": "Hungry Bear",
  "author": "Low-button builds",
- "description": "A bear that slams the ground for as long as you hold one key. Each big slam costs Rage, and one passive gives that Rage back. Stone-thick Armour and a large Life pool do the rest.",
+ "description": "A bear that slams the ground for as long as you hold one key. Every slam spends Rage to grow bigger, and Rage refills by itself. At Tier 15 one slam kills a normal monster and about seven in ten blue ones.",
  "ascendancy": "Warrior1",
  "passives": [
   {
@@ -64,43 +64,39 @@
    ]
   },
   {
-   "id": "strength16",
+   "id": "melee18",
    "weapon_set": 0,
    "level_interval": [
     8,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength89",
+   "id": "area_attacks24",
    "weapon_set": 0,
    "level_interval": [
     8,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "attributes65",
+   "id": "area_attacks32",
    "weapon_set": 0,
    "level_interval": [
     9,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength11",
+   "id": "area_attacks25_",
    "weapon_set": 0,
    "level_interval": [
     10,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength2",
+   "id": "strength16",
    "weapon_set": 0,
    "level_interval": [
     11,
@@ -109,7 +105,7 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "strength45_",
+   "id": "strength89",
    "weapon_set": 0,
    "level_interval": [
     12,
@@ -118,7 +114,7 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "strength54",
+   "id": "attributes65",
    "weapon_set": 0,
    "level_interval": [
     13,
@@ -127,31 +123,34 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "physical26",
+   "id": "strength11",
    "weapon_set": 0,
    "level_interval": [
     13,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "physical28",
+   "id": "strength2",
    "weapon_set": 0,
    "level_interval": [
     13,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "physical29",
+   "id": "strength45_",
    "weapon_set": 0,
    "level_interval": [
     14,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "physical37",
+   "id": "area_attacks12",
    "weapon_set": 0,
    "level_interval": [
     15,
@@ -159,7 +158,7 @@
    ]
   },
   {
-   "id": "attributes16",
+   "id": "strength54",
    "weapon_set": 0,
    "level_interval": [
     16,
@@ -168,7 +167,7 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes15",
+   "id": "attributes16",
    "weapon_set": 0,
    "level_interval": [
     17,
@@ -177,7 +176,7 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes84",
+   "id": "attributes15",
    "weapon_set": 0,
    "level_interval": [
     18,
@@ -186,7 +185,7 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "strength48",
+   "id": "attributes84",
    "weapon_set": 0,
    "level_interval": [
     19,
@@ -195,7 +194,7 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "strength47",
+   "id": "strength48",
    "weapon_set": 0,
    "level_interval": [
     20,
@@ -204,10 +203,35 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "passive_keystone_acrobatics",
+   "id": "strength47",
    "weapon_set": 0,
    "level_interval": [
     21,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "passive_keystone_acrobatics",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "area_attacks6__",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "area_attacks29",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
     100
    ]
   },
@@ -215,7 +239,7 @@
    "id": "shapeshifting1",
    "weapon_set": 0,
    "level_interval": [
-    22,
+    23,
     100
    ]
   },
@@ -223,7 +247,7 @@
    "id": "shapeshifting3",
    "weapon_set": 0,
    "level_interval": [
-    22,
+    24,
     100
    ]
   },
@@ -231,64 +255,36 @@
    "id": "shapeshifting12",
    "weapon_set": 0,
    "level_interval": [
-    22,
-    100
-   ]
-  },
-  {
-   "id": "shapeshifting2",
-   "weapon_set": 0,
-   "level_interval": [
-    23,
-    100
-   ]
-  },
-  {
-   "id": "shapeshifting5",
-   "weapon_set": 0,
-   "level_interval": [
-    24,
-    100
-   ]
-  },
-  {
-   "id": "attributes50",
-   "weapon_set": 0,
-   "level_interval": [
     25,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength59_",
+   "id": "physical26",
    "weapon_set": 0,
    "level_interval": [
     26,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "attributes81",
+   "id": "physical28",
    "weapon_set": 0,
    "level_interval": [
     27,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "attributes51",
+   "id": "physical29",
    "weapon_set": 0,
    "level_interval": [
     28,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "passive_keystone_resolute_technique",
+   "id": "physical37",
    "weapon_set": 0,
    "level_interval": [
     29,
@@ -320,7 +316,7 @@
    ]
   },
   {
-   "id": "armour5",
+   "id": "melee12",
    "weapon_set": 0,
    "level_interval": [
     31,
@@ -328,7 +324,7 @@
    ]
   },
   {
-   "id": "AscendancyWarrior1Small7",
+   "id": "AscendancyWarrior1Small1",
    "weapon_set": 0,
    "level_interval": [
     22,
@@ -336,7 +332,7 @@
    ]
   },
   {
-   "id": "AscendancyWarrior1Notable7",
+   "id": "AscendancyWarrior1Notable1",
    "weapon_set": 0,
    "level_interval": [
     22,
@@ -344,7 +340,7 @@
    ]
   },
   {
-   "id": "armour35",
+   "id": "shapeshifting2",
    "weapon_set": 0,
    "level_interval": [
     32,
@@ -352,7 +348,7 @@
    ]
   },
   {
-   "id": "area_attacks12",
+   "id": "shapeshifting5",
    "weapon_set": 0,
    "level_interval": [
     33,
@@ -360,7 +356,7 @@
    ]
   },
   {
-   "id": "area_attacks6__",
+   "id": "aftershock12",
    "weapon_set": 0,
    "level_interval": [
     34,
@@ -368,7 +364,7 @@
    ]
   },
   {
-   "id": "area_attacks29",
+   "id": "aftershock8",
    "weapon_set": 0,
    "level_interval": [
     35,
@@ -376,15 +372,7 @@
    ]
   },
   {
-   "id": "aftershock12",
-   "weapon_set": 0,
-   "level_interval": [
-    36,
-    100
-   ]
-  },
-  {
-   "id": "aftershock9",
+   "id": "aftershock10",
    "weapon_set": 0,
    "level_interval": [
     36,
@@ -400,23 +388,34 @@
    ]
   },
   {
-   "id": "slam_area1",
+   "id": "attributes50",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "strength59_",
    "weapon_set": 0,
    "level_interval": [
     37,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "slam_area4",
+   "id": "attributes81",
    "weapon_set": 0,
    "level_interval": [
     38,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "slam_area5",
+   "id": "slam_area1",
    "weapon_set": 0,
    "level_interval": [
     39,
@@ -424,7 +423,7 @@
    ]
   },
   {
-   "id": "armour14",
+   "id": "slam_area4",
    "weapon_set": 0,
    "level_interval": [
     40,
@@ -432,7 +431,7 @@
    ]
   },
   {
-   "id": "marauder_brute_notable2",
+   "id": "slam_area5",
    "weapon_set": 0,
    "level_interval": [
     41,
@@ -440,15 +439,16 @@
    ]
   },
   {
-   "id": "armour1",
+   "id": "strength46",
    "weapon_set": 0,
    "level_interval": [
     42,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "armour2__",
+   "id": "wolf1",
    "weapon_set": 0,
    "level_interval": [
     43,
@@ -456,7 +456,7 @@
    ]
   },
   {
-   "id": "armour4_",
+   "id": "wolf2_",
    "weapon_set": 0,
    "level_interval": [
     43,
@@ -464,7 +464,7 @@
    ]
   },
   {
-   "id": "armour31",
+   "id": "wolf5",
    "weapon_set": 0,
    "level_interval": [
     43,
@@ -472,15 +472,16 @@
    ]
   },
   {
-   "id": "armour39",
+   "id": "attributes51",
    "weapon_set": 0,
    "level_interval": [
     44,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "armour38",
+   "id": "passive_keystone_resolute_technique",
    "weapon_set": 0,
    "level_interval": [
     45,
@@ -488,7 +489,7 @@
    ]
   },
   {
-   "id": "AscendancyWarrior1Small8",
+   "id": "AscendancyWarrior1Small7",
    "weapon_set": 0,
    "level_interval": [
     38,
@@ -496,7 +497,7 @@
    ]
   },
   {
-   "id": "AscendancyWarrior1Notable8",
+   "id": "AscendancyWarrior1Notable7",
    "weapon_set": 0,
    "level_interval": [
     38,
@@ -504,7 +505,7 @@
    ]
   },
   {
-   "id": "armour40",
+   "id": "wolf11",
    "weapon_set": 0,
    "level_interval": [
     46,
@@ -512,15 +513,16 @@
    ]
   },
   {
-   "id": "armour41",
+   "id": "strength61_",
    "weapon_set": 0,
    "level_interval": [
     47,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "strength46",
+   "id": "attributes48",
    "weapon_set": 0,
    "level_interval": [
     48,
@@ -529,10 +531,107 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes4",
+   "id": "attributes58",
    "weapon_set": 0,
    "level_interval": [
     48,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "accuracy41",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "accuracy43_",
+   "weapon_set": 0,
+   "level_interval": [
+    49,
+    100
+   ]
+  },
+  {
+   "id": "accuracy45_",
+   "weapon_set": 0,
+   "level_interval": [
+    50,
+    100
+   ]
+  },
+  {
+   "id": "ignite_mitigation1",
+   "weapon_set": 0,
+   "level_interval": [
+    51,
+    100
+   ]
+  },
+  {
+   "id": "ignite_mitigation3",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "fire49_",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "ignite_mitigation8",
+   "weapon_set": 0,
+   "level_interval": [
+    52,
+    100
+   ]
+  },
+  {
+   "id": "armour5",
+   "weapon_set": 0,
+   "level_interval": [
+    53,
+    100
+   ]
+  },
+  {
+   "id": "armour35",
+   "weapon_set": 0,
+   "level_interval": [
+    54,
+    100
+   ]
+  },
+  {
+   "id": "strength104",
+   "weapon_set": 0,
+   "level_interval": [
+    55,
+    100
+   ]
+  },
+  {
+   "id": "strength102",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
+    100
+   ]
+  },
+  {
+   "id": "attributes4",
+   "weapon_set": 0,
+   "level_interval": [
+    56,
     100
    ],
    "additional_text": "Allocate Intelligence"
@@ -541,7 +640,7 @@
    "id": "intelligence8",
    "weapon_set": 0,
    "level_interval": [
-    48,
+    56,
     100
    ],
    "additional_text": "Allocate Intelligence"
@@ -550,7 +649,7 @@
    "id": "bear1",
    "weapon_set": 0,
    "level_interval": [
-    49,
+    57,
     100
    ]
   },
@@ -558,7 +657,31 @@
    "id": "bear4",
    "weapon_set": 0,
    "level_interval": [
-    50,
+    58,
+    100
+   ]
+  },
+  {
+   "id": "bear9",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "bear6",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
+    100
+   ]
+  },
+  {
+   "id": "bear8",
+   "weapon_set": 0,
+   "level_interval": [
+    59,
     100
    ]
   },
@@ -566,71 +689,31 @@
    "id": "bear11",
    "weapon_set": 0,
    "level_interval": [
-    51,
+    60,
     100
    ]
   },
   {
-   "id": "energy_shield_and_armour8",
+   "id": "armour1",
    "weapon_set": 0,
    "level_interval": [
-    52,
+    61,
     100
    ]
   },
   {
-   "id": "energy_shield_and_armour6_",
+   "id": "armour2__",
    "weapon_set": 0,
    "level_interval": [
-    52,
+    62,
     100
    ]
   },
   {
-   "id": "energy_shield_and_armour7",
+   "id": "armour4_",
    "weapon_set": 0,
    "level_interval": [
-    52,
-    100
-   ]
-  },
-  {
-   "id": "energy_shield_and_armour11",
-   "weapon_set": 0,
-   "level_interval": [
-    53,
-    100
-   ]
-  },
-  {
-   "id": "wolf1",
-   "weapon_set": 0,
-   "level_interval": [
-    54,
-    100
-   ]
-  },
-  {
-   "id": "wolf2_",
-   "weapon_set": 0,
-   "level_interval": [
-    55,
-    100
-   ]
-  },
-  {
-   "id": "wolf5",
-   "weapon_set": 0,
-   "level_interval": [
-    56,
-    100
-   ]
-  },
-  {
-   "id": "wolf11",
-   "weapon_set": 0,
-   "level_interval": [
-    56,
+    62,
     100
    ]
   },
@@ -638,7 +721,7 @@
    "id": "maximum_resistances7_",
    "weapon_set": 0,
    "level_interval": [
-    56,
+    62,
     100
    ]
   },
@@ -646,7 +729,7 @@
    "id": "maximum_resistances6",
    "weapon_set": 0,
    "level_interval": [
-    57,
+    63,
     100
    ]
   },
@@ -654,88 +737,12 @@
    "id": "maximum_resistances21",
    "weapon_set": 0,
    "level_interval": [
-    58,
+    64,
     100
    ]
   },
   {
-   "id": "energy_shield_and_armour52",
-   "weapon_set": 0,
-   "level_interval": [
-    59,
-    100
-   ]
-  },
-  {
-   "id": "energy_shield_and_armour53",
-   "weapon_set": 0,
-   "level_interval": [
-    59,
-    100
-   ]
-  },
-  {
-   "id": "energy_shield_and_armour56_",
-   "weapon_set": 0,
-   "level_interval": [
-    59,
-    100
-   ]
-  },
-  {
-   "id": "attributes70",
-   "weapon_set": 0,
-   "level_interval": [
-    60,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes5",
-   "weapon_set": 0,
-   "level_interval": [
-    61,
-    100
-   ],
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "strength64",
-   "weapon_set": 0,
-   "level_interval": [
-    62,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength65_",
-   "weapon_set": 0,
-   "level_interval": [
-    62,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "armour23",
-   "weapon_set": 0,
-   "level_interval": [
-    62,
-    100
-   ]
-  },
-  {
-   "id": "armour25",
-   "weapon_set": 0,
-   "level_interval": [
-    63,
-    100
-   ]
-  },
-  {
-   "id": "armour33",
+   "id": "area_attacks9",
    "weapon_set": 0,
    "level_interval": [
     64,
@@ -743,7 +750,7 @@
    ]
   },
   {
-   "id": "armour27",
+   "id": "melee47",
    "weapon_set": 0,
    "level_interval": [
     64,
@@ -751,15 +758,7 @@
    ]
   },
   {
-   "id": "armour34",
-   "weapon_set": 0,
-   "level_interval": [
-    64,
-    100
-   ]
-  },
-  {
-   "id": "ignite_mitigation1",
+   "id": "melee45_",
    "weapon_set": 0,
    "level_interval": [
     65,
@@ -783,7 +782,7 @@
    ]
   },
   {
-   "id": "ignite_mitigation3",
+   "id": "bear13",
    "weapon_set": 0,
    "level_interval": [
     66,
@@ -791,7 +790,7 @@
    ]
   },
   {
-   "id": "fire49_",
+   "id": "strength106",
    "weapon_set": 0,
    "level_interval": [
     67,
@@ -799,7 +798,7 @@
    ]
   },
   {
-   "id": "ignite_mitigation8",
+   "id": "armour22",
    "weapon_set": 0,
    "level_interval": [
     68,
@@ -807,25 +806,23 @@
    ]
   },
   {
-   "id": "strength57",
+   "id": "armour21_",
    "weapon_set": 0,
    "level_interval": [
     69,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "strength58",
+   "id": "armour18",
    "weapon_set": 0,
    "level_interval": [
     70,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "attack_speed53",
+   "id": "armour10",
    "weapon_set": 0,
    "level_interval": [
     71,
@@ -833,7 +830,7 @@
    ]
   },
   {
-   "id": "attack_speed54",
+   "id": "armour11",
    "weapon_set": 0,
    "level_interval": [
     72,
@@ -841,7 +838,7 @@
    ]
   },
   {
-   "id": "attack_speed55",
+   "id": "armour12",
    "weapon_set": 0,
    "level_interval": [
     73,
@@ -849,34 +846,31 @@
    ]
   },
   {
-   "id": "attributes71",
+   "id": "area_attacks7",
    "weapon_set": 0,
    "level_interval": [
     74,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "strength67",
+   "id": "area_attacks27",
    "weapon_set": 0,
    "level_interval": [
     75,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength68",
+   "id": "armour14",
    "weapon_set": 0,
    "level_interval": [
     76,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "slow_attacks2_",
+   "id": "marauder_brute_notable2",
    "weapon_set": 0,
    "level_interval": [
     77,
@@ -884,7 +878,7 @@
    ]
   },
   {
-   "id": "slow_attacks3",
+   "id": "armour31",
    "weapon_set": 0,
    "level_interval": [
     78,
@@ -908,7 +902,7 @@
    ]
   },
   {
-   "id": "slow_attacks5",
+   "id": "area_attacks26",
    "weapon_set": 0,
    "level_interval": [
     79,
@@ -916,7 +910,7 @@
    ]
   },
   {
-   "id": "slow_attacks10",
+   "id": "energy_shield_and_armour52",
    "weapon_set": 0,
    "level_interval": [
     80,
@@ -924,16 +918,15 @@
    ]
   },
   {
-   "id": "strength61_",
+   "id": "energy_shield_and_armour53",
    "weapon_set": 0,
    "level_interval": [
     81,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "stun_threshold25",
+   "id": "energy_shield_and_armour56_",
    "weapon_set": 0,
    "level_interval": [
     82,
@@ -941,7 +934,7 @@
    ]
   },
   {
-   "id": "stun_threshold27",
+   "id": "energy_shield_and_armour8",
    "weapon_set": 0,
    "level_interval": [
     83,
@@ -949,7 +942,7 @@
    ]
   },
   {
-   "id": "stun_threshold31",
+   "id": "energy_shield_and_armour6_",
    "weapon_set": 0,
    "level_interval": [
     84,
@@ -957,34 +950,31 @@
    ]
   },
   {
-   "id": "strength19",
+   "id": "energy_shield_and_armour7",
    "weapon_set": 0,
    "level_interval": [
     85,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength21",
+   "id": "energy_shield_and_armour11",
    "weapon_set": 0,
    "level_interval": [
     86,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength22",
+   "id": "armour39",
    "weapon_set": 0,
    "level_interval": [
     87,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "armour19",
+   "id": "armour38",
    "weapon_set": 0,
    "level_interval": [
     88,
@@ -992,7 +982,7 @@
    ]
   },
   {
-   "id": "armour20",
+   "id": "passive_keystone_unwavering_stance_",
    "weapon_set": 0,
    "level_interval": [
     89,
@@ -1000,7 +990,7 @@
    ]
   },
   {
-   "id": "armour22",
+   "id": "armour20",
    "weapon_set": 0,
    "level_interval": [
     90,
@@ -1010,12 +1000,29 @@
  ],
  "skills": [
   {
+   "id": "Metadata/Items/Gems/SkillGemRollingSlam",
+   "level_interval": [
+    1,
+    15
+   ],
+   "additional_text": "Level 5. Press it once per pack: two slams in a row, the second much stronger. Brutality I adds 25% of damage as extra physical.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "level_interval": [
+      1,
+      15
+     ]
+    }
+   ]
+  },
+  {
    "id": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
    "level_interval": [
     1,
-    100
+    53
    ],
-   "additional_text": "Level 20. Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
+   "additional_text": "Level 13. Automatic. 30 Spirit. Enemies you kill with 20% overkill explode and Ignite others."
   },
   {
    "id": "Metadata/Items/Gems/SkillGemFuriousSlam",
@@ -1023,7 +1030,7 @@
     16,
     100
    ],
-   "additional_text": "Level 20. Held: your one button. Fifth socket with a Perfect Jeweller's Orb: Pure Brutality, 30% more physical damage.",
+   "additional_text": "Level 20. Held: your main button. Fifth socket with a Perfect Jeweller's Orb: Pure Brutality, 30% more physical damage and no elemental damage. Molten Being and Molten Claw then add no damage, but Molten Being still lowers physical damage taken.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemRage",
@@ -1033,14 +1040,14 @@
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemInspiration",
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
      "level_interval": [
       16,
       31
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "id": "Metadata/Items/Gems/SupportGemBullseye",
      "level_interval": [
       16,
       31
@@ -1050,14 +1057,7 @@
      "id": "Metadata/Items/Gems/SupportGemRageTwo",
      "level_interval": [
       32,
-      100
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
-     "level_interval": [
-      32,
-      100
+      53
      ]
     },
     {
@@ -1065,6 +1065,13 @@
      "level_interval": [
       32,
       53
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "level_interval": [
+      32,
+      60
      ]
     },
     {
@@ -1082,6 +1089,27 @@
      ]
     },
     {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+     "level_interval": [
+      54,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      61,
+      65
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "level_interval": [
+      66,
+      100
+     ]
+    },
+    {
      "id": "Metadata/Items/Gems/SupportGemBrutalityThree",
      "level_interval": [
       79,
@@ -1091,27 +1119,51 @@
    ]
   },
   {
-   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+   "id": "Metadata/Items/Gems/SkillGemFerociousRoar",
    "level_interval": [
-    32,
+    16,
     100
    ],
-   "additional_text": "Level 20. Automatic. 70 Spirit with Vitality II, which regenerates 2% of Life per second.",
+   "additional_text": "Level 20. Press it only if you have under about 10 Rage, such as right after entering an area, or under about 25 at the start of a boss fight. 2 Rage per enemy Power within 7 metres, and Raging Cry adds 4 per 5 Power (gem text). Weak monsters give less. 8 second cooldown. Costs 42 Mana at gem level 9 and 85 at level 20 (gem text).",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gems/SupportGemVitalityTwo",
+     "id": "Metadata/Items/Gem/SupportGemRagingCry",
      "level_interval": [
-      54,
+      16,
       100
      ]
     }
    ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+   "level_interval": [
+    32,
+    53
+   ],
+   "additional_text": "Level 13. Automatic. 30 Spirit. Heals you and removes curses and ailments every 8 to 9 seconds."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEternalRage",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Level 20. Automatic. 100 Spirit. Regenerates Rage all the time, so once Rage has filled, the first slam of every pack is Enraged."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+   "level_interval": [
+    79,
+    100
+   ],
+   "additional_text": "Level 20. Automatic. 30 Spirit. Heals you and removes curses and ailments every 8 to 9 seconds."
   }
  ],
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Forge Maul}}\n<grey>{Crushes Enemies on Hit}\n<grey>{50% increased Physical Damage}\n<grey>{Adds 6 to 11 Physical Damage}\n<grey>{+45 to Accuracy Rating}\n\nThe most important slot. A two-hand mace with increased and added Physical Damage and Accuracy. Forge Maul from level 11. A Lesser Vision Rune if it has a socket.",
+   "additional_text": "<yellow>{<b>{Forge Maul}}\n<grey>{Crushes Enemies on Hit}\n<grey>{55% increased Physical Damage}\n<grey>{Adds 6 to 11 Physical Damage}\n<grey>{+45 to Accuracy Rating}\n\nThe most important slot. A two-hand mace with increased and added Physical Damage and Accuracy. Forge Maul from level 11. A Lesser Iron Rune if it has a socket.",
    "level_interval": [
     1,
     15
@@ -1200,7 +1252,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Primal Talisman}}\n<grey>{+16% to Block chance}\n<grey>{72% increased Physical Damage}\n<grey>{Adds 9 to 17 Physical Damage}\n<grey>{+2 to Level of all Melee Skills}\n\nPrimal Talisman (level 28) with increased and added Physical Damage and + to Level of all Melee Skills. One Lesser Iron Rune, one Lesser Vision Rune. Before it a Studded Greatclub (16) or Cultist Greathammer (22).",
+   "additional_text": "<yellow>{<b>{Primal Talisman}}\n<grey>{+16% to Block chance}\n<grey>{72% increased Physical Damage}\n<grey>{Adds 9 to 17 Physical Damage}\n<grey>{15% increased Attack Speed}\n\nPrimal Talisman (level 28) with increased and added Physical Damage and attack speed. Two Lesser Iron Runes. Before it a Studded Greatclub (16) or Cultist Greathammer (22).",
    "level_interval": [
     16,
     31
@@ -1224,7 +1276,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Bolstered Mitts}}\n<grey>{+100 to Accuracy Rating}\n<grey>{+42 to maximum Life}\n<grey>{+17% to Cold Resistance}\n\nAccuracy, Life and cold resistance.",
+   "additional_text": "<yellow>{<b>{Bolstered Mitts}}\n<grey>{+100 to Accuracy Rating}\n<grey>{+42 to maximum Life}\n<grey>{Gain 7 Mana per enemy killed}\n\nAccuracy, Life and Mana per enemy killed.",
    "level_interval": [
     16,
     31
@@ -1256,7 +1308,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Lazuli Ring}}\n<grey>{+25 to maximum Mana}\n<grey>{+50 to maximum Mana}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+17% to Fire Resistance}\n\nLazuli Ring for the bear: Mana, Mana regeneration and a resistance.",
+   "additional_text": "<yellow>{<b>{Lazuli Ring}}\n<grey>{+25 to maximum Mana}\n<grey>{+50 to maximum Mana}\n<grey>{Gain 7 Mana per enemy killed}\n<grey>{+17% to Cold Resistance}\n\nLazuli Ring for the bear: Mana, Mana per enemy killed and cold resistance.",
    "level_interval": [
     16,
     31
@@ -1298,7 +1350,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Vicious Talisman}}\n<grey>{96% increased Physical Damage}\n<grey>{Adds 13 to 23 Physical Damage}\n<grey>{Leeches 6.4% of Physical Damage as Mana}\n\nVicious Talisman (level 40) with increased and added Physical Damage and Mana leech from item level 38. One Iron Rune, one Vision Rune.",
+   "additional_text": "<yellow>{<b>{Vicious Talisman}}\n<grey>{96% increased Physical Damage}\n<grey>{Adds 13 to 23 Physical Damage}\n<grey>{21% increased Attack Speed}\n\nVicious Talisman (level 40) with increased and added Physical Damage and attack speed. Two Iron Runes.",
    "level_interval": [
     32,
     45
@@ -1322,7 +1374,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Moulded Mitts}}\n<grey>{+145 to Accuracy Rating}\n<grey>{+72 to maximum Life}\n<grey>{+22% to Fire Resistance}\n\nAccuracy, Life and fire resistance.",
+   "additional_text": "<yellow>{<b>{Moulded Mitts}}\n<grey>{+145 to Accuracy Rating}\n<grey>{+72 to maximum Life}\n<grey>{Leech 6.4% of Physical Attack Damage as Mana}\n\nAccuracy, Life and Leech of Physical Attack Damage as Mana.",
    "level_interval": [
     32,
     45
@@ -1354,7 +1406,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{Adds 5 to 9 Physical Damage to Attacks}\n<grey>{+10% to Chaos Resistance}\n<grey>{+22% to Cold Resistance}\n\nRuby Ring with added Physical Damage and the first chaos resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{Adds 5 to 9 Physical Damage to Attacks}\n<grey>{Gain 17 Mana per enemy killed}\n<grey>{+22% to Cold Resistance}\n\nRuby Ring with added Physical Damage, Mana per enemy killed and cold resistance.",
    "level_interval": [
     32,
     45
@@ -1396,7 +1448,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Lumbering Talisman}}\n<grey>{120% increased Physical Damage}\n<grey>{Adds 16 to 28 Physical Damage}\n<grey>{Leeches 6.6% of Physical Damage as Mana}\n\nLumbering Talisman (level 52): slow and heavy, which saves Rage and Mana.",
+   "additional_text": "<yellow>{<b>{Lumbering Talisman}}\n<grey>{120% increased Physical Damage}\n<grey>{Adds 16 to 28 Physical Damage}\n<grey>{21% increased Attack Speed}\n\nLumbering Talisman (level 52) with increased and added Physical Damage and attack speed.",
    "level_interval": [
     46,
     53
@@ -1420,7 +1472,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Plated Mitts}}\n<grey>{+200 to Accuracy Rating}\n<grey>{+85 to maximum Life}\n<grey>{+28% to Fire Resistance}\n\nAccuracy, Life and fire resistance.",
+   "additional_text": "<yellow>{<b>{Plated Mitts}}\n<grey>{+200 to Accuracy Rating}\n<grey>{+85 to maximum Life}\n<grey>{Leech 6.5% of Physical Attack Damage as Mana}\n\nAccuracy, Life and Leech of Physical Attack Damage as Mana. A cold rune.",
    "level_interval": [
     46,
     53
@@ -1428,7 +1480,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Plated Greaves}}\n<grey>{25% increased Movement Speed}\n<grey>{+28% to Fire Resistance}\n<grey>{+28% to Cold Resistance}\n\n25% movement speed, fire and cold resistance.",
+   "additional_text": "<yellow>{<b>{Plated Greaves}}\n<grey>{25% increased Movement Speed}\n<grey>{+28% to Fire Resistance}\n<grey>{+28% to Cold Resistance}\n\n25% movement speed, fire and cold resistance. A lightning rune.",
    "level_interval": [
     46,
     53
@@ -1452,7 +1504,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{Adds 6 to 11 Physical Damage to Attacks}\n<grey>{+13% to Chaos Resistance}\n<grey>{+28% to Cold Resistance}\n\nRuby Ring: added Physical Damage, chaos and cold resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{Adds 6 to 11 Physical Damage to Attacks}\n<grey>{Gain 17 Mana per enemy killed}\n<grey>{+28% to Cold Resistance}\n\nRuby Ring: added Physical Damage, Mana per enemy killed and cold resistance.",
    "level_interval": [
     46,
     53
@@ -1485,7 +1537,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Fury Talisman}}\n<grey>{+8 to Maximum Rage}\n<grey>{140% increased Physical Damage}\n<grey>{Adds 24 to 42 Physical Damage}\n<grey>{Leeches 7.4% of Physical Damage as Mana}\n\nFury Talisman (level 59). Its implicit adds maximum Rage, which Primal Hunger doubles.",
+   "additional_text": "<yellow>{<b>{Lumbering Talisman}}\n<grey>{140% increased Physical Damage}\n<grey>{Adds 24 to 42 Physical Damage}\n<grey>{23% increased Attack Speed}\n\nLumbering Talisman with 135% or more increased Physical Damage, added Physical Damage and attack speed.",
    "level_interval": [
     54,
     60
@@ -1509,7 +1561,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Titan Mitts}}\n<grey>{+110 to maximum Life}\n<grey>{+29% to Lightning Resistance}\n<grey>{+29% to Fire Resistance}\n\nLife, lightning and fire resistance.",
+   "additional_text": "<yellow>{<b>{Titan Mitts}}\n<grey>{+110 to maximum Life}\n<grey>{+29% to Lightning Resistance}\n<grey>{Leech 7.4% of Physical Attack Damage as Mana}\n\nLife, lightning resistance and Mana leech. A lightning rune.",
    "level_interval": [
     54,
     60
@@ -1541,7 +1593,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+290 to Accuracy Rating}\n<grey>{+17% to Chaos Resistance}\n<grey>{+29% to Cold Resistance}\n\nRuby Ring: Accuracy, chaos and cold resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{Adds 6 to 13 Physical Damage to Attacks}\n<grey>{Gain 18 Mana per enemy killed}\n<grey>{+29% to Fire Resistance}\n\nRuby Ring: added Physical Damage, Mana per enemy killed and fire resistance.",
    "level_interval": [
     54,
     60
@@ -1574,7 +1626,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Cruel Talisman}}\n<grey>{142% increased Physical Damage}\n<grey>{Adds 26 to 45 Physical Damage}\n<grey>{Leeches 8.2% of Physical Damage as Mana}\n\nCruel Talisman (level 63). 8% or more Mana leech from item level 65.",
+   "additional_text": "<yellow>{<b>{Cruel Talisman}}\n<grey>{142% increased Physical Damage}\n<grey>{Adds 26 to 45 Physical Damage}\n<grey>{23% increased Attack Speed}\n\nCruel Talisman (level 63) with increased and added Physical Damage and attack speed. Two Iron Runes.",
    "level_interval": [
     61,
     65
@@ -1598,7 +1650,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Destroyer Mitts}}\n<grey>{+145 to maximum Life}\n<grey>{+32% to Cold Resistance}\n<grey>{+32% to Lightning Resistance}\n\nLife, cold and lightning resistance, fire rune.",
+   "additional_text": "<yellow>{<b>{Destroyer Mitts}}\n<grey>{+145 to maximum Life}\n<grey>{+32% to Cold Resistance}\n<grey>{Leech 8.2% of Physical Attack Damage as Mana}\n\nLife, cold resistance and 8% or more Mana leech. A fire rune.",
    "level_interval": [
     61,
     65
@@ -1630,7 +1682,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+122 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n<grey>{+30% to Lightning Resistance}\n\nRuby Ring: Life, chaos and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{Adds 8 to 15 Physical Damage to Attacks}\n<grey>{+18% to Chaos Resistance}\n<grey>{+30% to Lightning Resistance}\n\nRuby Ring: added Physical Damage, chaos and lightning resistance.",
    "level_interval": [
     61,
     65
@@ -1638,7 +1690,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+122 to maximum Life}\n<grey>{+20% to Cold Resistance}\n<grey>{+18% to Chaos Resistance}\n\nTopaz Ring: Life, cold and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{Adds 8 to 15 Physical Damage to Attacks}\n<grey>{Gain 24 Mana per enemy killed}\n<grey>{+28% to Cold Resistance}\n\nTopaz Ring: added Physical Damage, Mana per enemy killed and cold resistance.",
    "level_interval": [
     61,
     65
@@ -1646,7 +1698,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Jade Talisman}}\n<grey>{145% increased Physical Damage}\n<grey>{Adds 30 to 55 Physical Damage}\n<grey>{Leeches 8.4% of Physical Damage as Mana}\n\nJade Talisman (level 78) with increased and added Physical Damage and Mana leech. 20% quality.",
+   "additional_text": "<yellow>{<b>{Jade Talisman}}\n<grey>{145% increased Physical Damage}\n<grey>{Adds 36 to 62 Physical Damage}\n<grey>{+4 to Level of all Melee Skills}\n<grey>{24% increased Attack Speed}\n\nJade Talisman (level 78) with increased and added Physical Damage, +4 Melee levels and attack speed. 20% quality. Until then keep the Cruel Talisman.",
    "level_interval": [
     66,
     78
@@ -1670,7 +1722,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Vaal Mitts}}\n<grey>{+145 to maximum Life}\n<grey>{+33% to Cold Resistance}\n<grey>{+33% to Lightning Resistance}\n\nLife, cold and lightning resistance, fire rune.",
+   "additional_text": "<yellow>{<b>{Vaal Mitts}}\n<grey>{+145 to maximum Life}\n<grey>{+33% to Lightning Resistance}\n<grey>{+33% to Cold Resistance}\n<grey>{Leech 8.4% of Physical Attack Damage as Mana}\n\nLife, cold and lightning resistance, Mana leech. A fire rune.",
    "level_interval": [
     66,
     78
@@ -1702,7 +1754,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{+110 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n<grey>{+28% to Fire Resistance}\n\nSapphire Ring: Life, chaos and fire resistance.",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{+110 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n<grey>{+28% to Fire Resistance}\n<grey>{Adds 12 to 20 Physical Damage to Attacks}\n\nSapphire Ring: Life, added Physical Damage, chaos and fire resistance.",
    "level_interval": [
     66,
     78
@@ -1710,7 +1762,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+110 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n<grey>{Adds 10 to 18 Physical Damage to Attacks}\n\nTopaz Ring: Life, chaos resistance, added Physical Damage.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+110 to maximum Life}\n<grey>{+18% to Chaos Resistance}\n<grey>{Adds 12 to 20 Physical Damage to Attacks}\n<grey>{Gain 24 Mana per enemy killed}\n\nTopaz Ring: Life, added Physical Damage, chaos resistance, Mana per enemy killed.",
    "level_interval": [
     66,
     78
@@ -1727,7 +1779,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Jade Talisman}}\n<grey>{150% increased Physical Damage}\n<grey>{Adds 38 to 66 Physical Damage}\n<grey>{+4 to Level of all Melee Skills}\n<grey>{Leeches 8.4% of Physical Damage as Mana}\n\nJade Talisman with increased and added Physical Damage, + to Level of all Melee Skills and Mana leech.",
+   "additional_text": "<yellow>{<b>{Jade Talisman}}\n<grey>{150% increased Physical Damage}\n<grey>{Adds 40 to 68 Physical Damage}\n<grey>{60% increased Physical Damage}\n<grey>{+135 to Accuracy Rating}\n<grey>{+4 to Level of all Melee Skills}\n<grey>{24% increased Attack Speed}\n\nJade Talisman with increased and added Physical Damage, the Physical Damage and Accuracy hybrid, +4 Melee levels and attack speed.",
    "level_interval": [
     79,
     100
@@ -1735,7 +1787,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Abyssal Cuirass}}\n<grey>{+185 to maximum Life}\n<grey>{95% increased Armour}\n<grey>{+235 to Armour}\n<grey>{+35% to Fire Resistance}\n<grey>{+40% of Armour also applies to Elemental Damage}\n\nAbyssal Cuirass: Life, increased and flat Armour, fire resistance, Armour also applies to Elemental Damage.",
+   "additional_text": "<yellow>{<b>{Abyssal Cuirass}}\n<grey>{+185 to maximum Life}\n<grey>{95% increased Armour}\n<grey>{+36% to Fire Resistance}\n<grey>{+36% to Cold Resistance}\n<grey>{+40% of Armour also applies to Elemental Damage}\n\nAbyssal Cuirass: Life, increased Armour, fire and cold resistance, Armour also applies to Elemental Damage.",
    "level_interval": [
     79,
     100
@@ -1743,7 +1795,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Paragon Greathelm}}\n<grey>{+162 to maximum Life}\n<grey>{88% increased Armour}\n<grey>{+36% to Cold Resistance}\n<grey>{+35% to Lightning Resistance}\n<grey>{+18% to Chaos Resistance}\n\nLife, increased Armour, cold, lightning and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Paragon Greathelm}}\n<grey>{+160 to maximum Life}\n<grey>{88% increased Armour}\n<grey>{+36% to Cold Resistance}\n<grey>{+36% to Lightning Resistance}\n\nLife, increased Armour, cold and lightning resistance.",
    "level_interval": [
     79,
     100
@@ -1751,7 +1803,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Vaal Mitts}}\n<grey>{+135 to maximum Life}\n<grey>{88% increased Armour}\n<grey>{14% increased Attack Speed}\n<grey>{+35% to Lightning Resistance}\n\nLife, increased Armour, attack speed, lightning resistance.",
+   "additional_text": "<yellow>{<b>{Vaal Mitts}}\n<grey>{Adds 14 to 24 Physical Damage to Attacks}\n<grey>{+135 to maximum Life}\n<grey>{14% increased Attack Speed}\n<grey>{Leech 8.4% of Physical Attack Damage as Mana}\n<grey>{+36% to Lightning Resistance}\n\nLife, added Physical Damage, attack speed, Mana leech, lightning resistance.",
    "level_interval": [
     79,
     100
@@ -1759,7 +1811,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Vaal Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{+33% to Fire Resistance}\n<grey>{+18% to Chaos Resistance}\n\n30% movement speed, Life, fire and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Vaal Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{+34% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\n30% movement speed, Life, fire and chaos resistance.",
    "level_interval": [
     79,
     100
@@ -1767,7 +1819,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+150 to maximum Life}\n<grey>{+265 to Armour}\n<grey>{+33% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nPlate Belt: Life, added Armour, fire and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+150 to maximum Life}\n<grey>{+265 to Armour}\n<grey>{+34% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nPlate Belt: Life, added Armour, fire and chaos resistance.",
    "level_interval": [
     79,
     100
@@ -1775,7 +1827,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+135 to maximum Life}\n<grey>{6% increased maximum Life}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+18% to Chaos Resistance}\n<grey>{+32 to Intelligence}\n\nAmber Amulet: Life, increased maximum Life, + to Level of all Melee Skills, chaos resistance, Intelligence.",
+   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+32 to Spirit}\n<grey>{+135 to maximum Life}\n<grey>{+28 to Intelligence}\n<grey>{+18% to Chaos Resistance}\n\nAmber Amulet: at least 30 Spirit, Life, Intelligence, chaos resistance.",
    "level_interval": [
     79,
     100
@@ -1783,7 +1835,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{+118 to maximum Life}\n<grey>{+28% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n<grey>{+16% to Cold Resistance}\n\nSapphire Ring: Life, fire, cold and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{+118 to maximum Life}\n<grey>{Adds 14 to 24 Physical Damage to Attacks}\n<grey>{+33% to Lightning Resistance}\n<grey>{+18% to Chaos Resistance}\n\nSapphire Ring: Life, added Physical Damage, lightning and chaos resistance.",
    "level_interval": [
     79,
     100
@@ -1791,7 +1843,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+118 to maximum Life}\n<grey>{Adds 12 to 20 Physical Damage to Attacks}\n<grey>{+21% to Chaos Resistance}\n<grey>{+28% to Cold Resistance}\n\nTopaz Ring: Life, added Physical Damage, chaos and cold resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+118 to maximum Life}\n<grey>{Adds 14 to 24 Physical Damage to Attacks}\n<grey>{Gain 24 Mana per enemy killed}\n<grey>{+33% to Fire Resistance}\n\nTopaz Ring: Life, added Physical Damage, Mana per enemy killed, fire resistance.",
    "level_interval": [
     79,
     100
