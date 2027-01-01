@@ -1,7 +1,7 @@
 {
- "name": "Totem Grove Oracle",
+ "name": "Ember Wyrm",
  "author": "Low-button builds",
- "description": "Two Ancestral Warrior Totems conjure spirit warriors that Earthquake everything near them. You place the totems and stand behind them.",
+ "description": "A wyvern that bounces balls of magma through packs while it walks, and breathes fire on bosses. One button in maps, one or two on bosses.",
  "ascendancy": "Druid1",
  "passives": [
   {
@@ -51,10 +51,10 @@
     7,
     100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "strength12",
+   "id": "strength7",
    "weapon_set": 0,
    "level_interval": [
     8,
@@ -63,7 +63,7 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "strength89",
+   "id": "strength8",
    "weapon_set": 0,
    "level_interval": [
     8,
@@ -72,7 +72,7 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "strength16",
+   "id": "intelligence34",
    "weapon_set": 0,
    "level_interval": [
     8,
@@ -81,16 +81,15 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "strength17",
+   "id": "melee5",
    "weapon_set": 0,
    "level_interval": [
     9,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "marauder_brute_notable1",
+   "id": "melee7",
    "weapon_set": 0,
    "level_interval": [
     10,
@@ -98,7 +97,7 @@
    ]
   },
   {
-   "id": "melee54",
+   "id": "melee32",
    "weapon_set": 0,
    "level_interval": [
     11,
@@ -106,7 +105,7 @@
    ]
   },
   {
-   "id": "melee55",
+   "id": "auras3",
    "weapon_set": 0,
    "level_interval": [
     12,
@@ -114,25 +113,7 @@
    ]
   },
   {
-   "id": "attributes65",
-   "weapon_set": 0,
-   "level_interval": [
-    13,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength11",
-   "weapon_set": 0,
-   "level_interval": [
-    13,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "totems22",
+   "id": "auras4",
    "weapon_set": 0,
    "level_interval": [
     13,
@@ -140,7 +121,24 @@
    ]
   },
   {
-   "id": "totems23",
+   "id": "auras18",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "attributes31",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ],
+   "additional_text": "Allocate Strength"
+  },
+  {
+   "id": "projectiles37",
    "weapon_set": 0,
    "level_interval": [
     14,
@@ -148,7 +146,7 @@
    ]
   },
   {
-   "id": "totems27",
+   "id": "projectiles38_",
    "weapon_set": 0,
    "level_interval": [
     15,
@@ -156,61 +154,78 @@
    ]
   },
   {
-   "id": "strength20",
+   "id": "projectiles39",
    "weapon_set": 0,
    "level_interval": [
     16,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "strength19",
+   "id": "strength13",
    "weapon_set": 0,
    "level_interval": [
     17,
     100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "strength21",
+   "id": "intelligence33_",
    "weapon_set": 0,
    "level_interval": [
     18,
     100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "strength15",
+   "id": "intelligence40",
    "weapon_set": 0,
    "level_interval": [
     19,
     100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes32",
+   "id": "intelligence39",
    "weapon_set": 0,
    "level_interval": [
     20,
     100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes48",
+   "id": "intelligence37",
    "weapon_set": 0,
    "level_interval": [
     21,
     100
    ],
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "strength68",
+   "id": "intelligence38",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence2",
+   "weapon_set": 0,
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence49",
    "weapon_set": 0,
    "level_interval": [
     22,
@@ -219,7 +234,7 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "slow_attacks2_",
+   "id": "elemental12",
    "weapon_set": 0,
    "level_interval": [
     22,
@@ -227,15 +242,7 @@
    ]
   },
   {
-   "id": "slow_attacks3",
-   "weapon_set": 0,
-   "level_interval": [
-    22,
-    100
-   ]
-  },
-  {
-   "id": "slow_attacks5",
+   "id": "elemental11_",
    "weapon_set": 0,
    "level_interval": [
     23,
@@ -243,7 +250,7 @@
    ]
   },
   {
-   "id": "slow_attacks10",
+   "id": "elemental39",
    "weapon_set": 0,
    "level_interval": [
     24,
@@ -251,15 +258,16 @@
    ]
   },
   {
-   "id": "totems29",
+   "id": "attributes14",
    "weapon_set": 0,
    "level_interval": [
     25,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "totems2",
+   "id": "criticals2_",
    "weapon_set": 0,
    "level_interval": [
     26,
@@ -267,235 +275,72 @@
    ]
   },
   {
-   "id": "totems4_",
+   "id": "attributes13",
    "weapon_set": 0,
    "level_interval": [
     27,
     100
-   ]
+   ],
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "totems7",
+   "id": "attributes83",
    "weapon_set": 0,
    "level_interval": [
     28,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "totems1",
+   "id": "intelligence51",
    "weapon_set": 0,
    "level_interval": [
     29,
     100
-   ]
+   ],
+   "additional_text": "Allocate Dexterity"
   },
   {
-   "id": "totems6",
+   "id": "intelligence52",
    "weapon_set": 0,
    "level_interval": [
     29,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "totems3",
+   "id": "intelligence53_",
    "weapon_set": 0,
    "level_interval": [
     29,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "totems20",
+   "id": "intelligence54",
    "weapon_set": 0,
    "level_interval": [
     30,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes58",
+   "id": "fire13",
    "weapon_set": 0,
    "level_interval": [
     31,
     100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "AscendancyDruid1Small6",
-   "weapon_set": 0,
-   "level_interval": [
-    22,
-    100
    ]
-  },
-  {
-   "id": "AscendancyDruid1Notable6",
-   "weapon_set": 0,
-   "level_interval": [
-    22,
-    100
-   ]
-  },
-  {
-   "id": "accuracy41",
-   "weapon_set": 0,
-   "level_interval": [
-    32,
-    100
-   ]
-  },
-  {
-   "id": "accuracy43_",
-   "weapon_set": 0,
-   "level_interval": [
-    33,
-    100
-   ]
-  },
-  {
-   "id": "accuracy45_",
-   "weapon_set": 0,
-   "level_interval": [
-    34,
-    100
-   ]
-  },
-  {
-   "id": "strength73",
-   "weapon_set": 0,
-   "level_interval": [
-    35,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes82",
-   "weapon_set": 0,
-   "level_interval": [
-    36,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "totems49",
-   "weapon_set": 0,
-   "level_interval": [
-    36,
-    100
-   ]
-  },
-  {
-   "id": "totems53",
-   "weapon_set": 0,
-   "level_interval": [
-    36,
-    100
-   ]
-  },
-  {
-   "id": "totems14",
-   "weapon_set": 0,
-   "level_interval": [
-    37,
-    100
-   ]
-  },
-  {
-   "id": "totems12_",
-   "weapon_set": 0,
-   "level_interval": [
-    38,
-    100
-   ]
-  },
-  {
-   "id": "totems34",
-   "weapon_set": 0,
-   "level_interval": [
-    39,
-    100
-   ]
-  },
-  {
-   "id": "totems51",
-   "weapon_set": 0,
-   "level_interval": [
-    40,
-    100
-   ]
-  },
-  {
-   "id": "totems15",
-   "weapon_set": 0,
-   "level_interval": [
-    41,
-    100
-   ]
-  },
-  {
-   "id": "strength7",
-   "weapon_set": 0,
-   "level_interval": [
-    42,
-    100
-   ],
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "strength8",
-   "weapon_set": 0,
-   "level_interval": [
-    43,
-    100
-   ],
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence34",
-   "weapon_set": 0,
-   "level_interval": [
-    43,
-    100
-   ],
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "attributes31",
-   "weapon_set": 0,
-   "level_interval": [
-    43,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "strength13",
-   "weapon_set": 0,
-   "level_interval": [
-    44,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes49",
-   "weapon_set": 0,
-   "level_interval": [
-    45,
-    100
-   ],
-   "additional_text": "Allocate Intelligence"
   },
   {
    "id": "AscendancyDruid1Small1",
    "weapon_set": 0,
    "level_interval": [
-    38,
+    22,
     100
    ]
   },
@@ -503,63 +348,218 @@
    "id": "AscendancyDruid1Notable2",
    "weapon_set": 0,
    "level_interval": [
+    22,
+    100
+   ]
+  },
+  {
+   "id": "oracle_damage_and_minions3",
+   "weapon_set": 0,
+   "level_interval": [
+    32,
+    100
+   ]
+  },
+  {
+   "id": "oracle_damage_and_minions2",
+   "weapon_set": 0,
+   "level_interval": [
+    33,
+    100
+   ]
+  },
+  {
+   "id": "oracle_damage_and_minions1",
+   "weapon_set": 0,
+   "level_interval": [
+    34,
+    100
+   ]
+  },
+  {
+   "id": "oracle_damage_and_minions4",
+   "weapon_set": 0,
+   "level_interval": [
+    35,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield42__",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield43",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield38",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ]
+  },
+  {
+   "id": "oracle_hierarchy1",
+   "weapon_set": 0,
+   "level_interval": [
+    37,
+    100
+   ]
+  },
+  {
+   "id": "oracle_hierarchy3",
+   "weapon_set": 0,
+   "level_interval": [
     38,
     100
    ]
   },
   {
-   "id": "intelligence74",
+   "id": "oracle_hierarchy7",
+   "weapon_set": 0,
+   "level_interval": [
+    39,
+    100
+   ]
+  },
+  {
+   "id": "fire8",
+   "weapon_set": 0,
+   "level_interval": [
+    40,
+    100
+   ]
+  },
+  {
+   "id": "fire11_",
+   "weapon_set": 0,
+   "level_interval": [
+    41,
+    100
+   ]
+  },
+  {
+   "id": "fire12",
+   "weapon_set": 0,
+   "level_interval": [
+    42,
+    100
+   ]
+  },
+  {
+   "id": "fire37",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "fire18",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "fire_penetration10",
+   "weapon_set": 0,
+   "level_interval": [
+    43,
+    100
+   ]
+  },
+  {
+   "id": "fire_penetration11_",
+   "weapon_set": 0,
+   "level_interval": [
+    44,
+    100
+   ]
+  },
+  {
+   "id": "fire_penetration24",
+   "weapon_set": 0,
+   "level_interval": [
+    45,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDruid1Small7",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "AscendancyDruid1Notable7",
+   "weapon_set": 0,
+   "level_interval": [
+    38,
+    100
+   ]
+  },
+  {
+   "id": "criticals25_",
    "weapon_set": 0,
    "level_interval": [
     46,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength44",
+   "id": "intelligence41__",
    "weapon_set": 0,
    "level_interval": [
     47,
     100
    ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "intelligence8",
-   "weapon_set": 0,
-   "level_interval": [
-    48,
-    100
-   ],
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "attributes4",
-   "weapon_set": 0,
-   "level_interval": [
-    48,
-    100
-   ],
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence72",
+   "id": "fire78_",
    "weapon_set": 0,
    "level_interval": [
     48,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "attributes3",
+   "id": "fire77",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "fire74",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "fire85",
    "weapon_set": 0,
    "level_interval": [
     49,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
    "id": "intelligence71",
@@ -571,15 +571,16 @@
    "additional_text": "Allocate Strength"
   },
   {
-   "id": "passive_keystone_ancestral_bond",
+   "id": "attributes3",
    "weapon_set": 0,
    "level_interval": [
     51,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "totems37",
+   "id": "wyvern18",
    "weapon_set": 0,
    "level_interval": [
     52,
@@ -587,7 +588,7 @@
    ]
   },
   {
-   "id": "totems19",
+   "id": "wyvern1",
    "weapon_set": 0,
    "level_interval": [
     52,
@@ -595,7 +596,7 @@
    ]
   },
   {
-   "id": "totems21",
+   "id": "wyvern12__",
    "weapon_set": 0,
    "level_interval": [
     52,
@@ -603,7 +604,7 @@
    ]
   },
   {
-   "id": "totems52_",
+   "id": "wyvern5",
    "weapon_set": 0,
    "level_interval": [
     53,
@@ -611,25 +612,23 @@
    ]
   },
   {
-   "id": "strength46",
+   "id": "elemental10",
    "weapon_set": 0,
    "level_interval": [
     54,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength47",
+   "id": "elemental6",
    "weapon_set": 0,
    "level_interval": [
     55,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "totems58",
+   "id": "elemental33",
    "weapon_set": 0,
    "level_interval": [
     56,
@@ -637,7 +636,7 @@
    ]
   },
   {
-   "id": "totems60",
+   "id": "energy_shield9",
    "weapon_set": 0,
    "level_interval": [
     56,
@@ -645,7 +644,7 @@
    ]
   },
   {
-   "id": "totems59",
+   "id": "energy_shield22",
    "weapon_set": 0,
    "level_interval": [
     56,
@@ -653,7 +652,7 @@
    ]
   },
   {
-   "id": "totems76",
+   "id": "energy_shield36",
    "weapon_set": 0,
    "level_interval": [
     57,
@@ -661,7 +660,7 @@
    ]
   },
   {
-   "id": "totems78",
+   "id": "energy_shield_and_armour20",
    "weapon_set": 0,
    "level_interval": [
     58,
@@ -669,7 +668,7 @@
    ]
   },
   {
-   "id": "totems77_",
+   "id": "energy_shield_and_armour19",
    "weapon_set": 0,
    "level_interval": [
     59,
@@ -677,7 +676,7 @@
    ]
   },
   {
-   "id": "totems79_",
+   "id": "energy_shield_and_armour18",
    "weapon_set": 0,
    "level_interval": [
     59,
@@ -685,7 +684,7 @@
    ]
   },
   {
-   "id": "area_of_effect1",
+   "id": "energy_shield_and_armour17",
    "weapon_set": 0,
    "level_interval": [
     59,
@@ -693,7 +692,7 @@
    ]
   },
   {
-   "id": "auras1",
+   "id": "energy_shield_and_armour14",
    "weapon_set": 0,
    "level_interval": [
     60,
@@ -701,7 +700,7 @@
    ]
   },
   {
-   "id": "auras18",
+   "id": "minion_offence1",
    "weapon_set": 0,
    "level_interval": [
     61,
@@ -709,7 +708,7 @@
    ]
   },
   {
-   "id": "two_handed1",
+   "id": "minion_offence13",
    "weapon_set": 0,
    "level_interval": [
     62,
@@ -717,7 +716,7 @@
    ]
   },
   {
-   "id": "two_handed2",
+   "id": "ignite1",
    "weapon_set": 0,
    "level_interval": [
     62,
@@ -725,7 +724,7 @@
    ]
   },
   {
-   "id": "two_handed3",
+   "id": "ignite13",
    "weapon_set": 0,
    "level_interval": [
     62,
@@ -733,7 +732,7 @@
    ]
   },
   {
-   "id": "two_handed4",
+   "id": "ignite14",
    "weapon_set": 0,
    "level_interval": [
     63,
@@ -741,7 +740,7 @@
    ]
   },
   {
-   "id": "two_handed8",
+   "id": "ignite17",
    "weapon_set": 0,
    "level_interval": [
     64,
@@ -749,7 +748,7 @@
    ]
   },
   {
-   "id": "oracle_damage_and_minions3",
+   "id": "energy_shield24",
    "weapon_set": 0,
    "level_interval": [
     64,
@@ -757,7 +756,7 @@
    ]
   },
   {
-   "id": "oracle_damage_and_minions2",
+   "id": "energy_shield41",
    "weapon_set": 0,
    "level_interval": [
     64,
@@ -765,7 +764,7 @@
    ]
   },
   {
-   "id": "oracle_damage_and_minions1",
+   "id": "wyvern14",
    "weapon_set": 0,
    "level_interval": [
     65,
@@ -773,7 +772,7 @@
    ]
   },
   {
-   "id": "AscendancyDruid1Small2",
+   "id": "AscendancyDruid1Small8",
    "weapon_set": 0,
    "level_interval": [
     65,
@@ -781,7 +780,7 @@
    ]
   },
   {
-   "id": "AscendancyDruid1Notable1",
+   "id": "AscendancyDruid1Notable8",
    "weapon_set": 0,
    "level_interval": [
     65,
@@ -789,67 +788,66 @@
    ]
   },
   {
-   "id": "oracle_damage_and_minions4",
+   "id": "intelligence45",
    "weapon_set": 0,
    "level_interval": [
     66,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "physical68__",
+   "id": "intelligence58",
    "weapon_set": 0,
    "level_interval": [
     67,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "totems36",
+   "id": "intelligence59",
    "weapon_set": 0,
    "level_interval": [
     68,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "strength67",
+   "id": "intelligence102",
    "weapon_set": 0,
    "level_interval": [
     69,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "attributes71",
+   "id": "energy_shield46_",
    "weapon_set": 0,
    "level_interval": [
     70,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength65_",
+   "id": "energy_shield33_",
    "weapon_set": 0,
    "level_interval": [
     71,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "strength64",
+   "id": "energy_shield23",
    "weapon_set": 0,
    "level_interval": [
     72,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "totems61",
+   "id": "energy_shield29",
    "weapon_set": 0,
    "level_interval": [
     73,
@@ -857,7 +855,7 @@
    ]
   },
   {
-   "id": "totems56",
+   "id": "energy_shield39",
    "weapon_set": 0,
    "level_interval": [
     74,
@@ -865,7 +863,7 @@
    ]
   },
   {
-   "id": "totems55",
+   "id": "sentinels5",
    "weapon_set": 0,
    "level_interval": [
     75,
@@ -873,7 +871,15 @@
    ]
   },
   {
-   "id": "totems63",
+   "id": "sentinels4",
+   "weapon_set": 0,
+   "level_interval": [
+    75,
+    100
+   ]
+  },
+  {
+   "id": "sentinels1",
    "weapon_set": 0,
    "level_interval": [
     76,
@@ -881,7 +887,7 @@
    ]
   },
   {
-   "id": "totems57",
+   "id": "sentinels2",
    "weapon_set": 0,
    "level_interval": [
     77,
@@ -889,16 +895,15 @@
    ]
   },
   {
-   "id": "intelligence41__",
+   "id": "sentinels10",
    "weapon_set": 0,
    "level_interval": [
     78,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "AscendancyDruid1Small7",
+   "id": "AscendancyDruid1Small2",
    "weapon_set": 0,
    "level_interval": [
     75,
@@ -906,7 +911,7 @@
    ]
   },
   {
-   "id": "AscendancyDruid1Notable7",
+   "id": "AscendancyDruid1Small3",
    "weapon_set": 0,
    "level_interval": [
     75,
@@ -914,7 +919,7 @@
    ]
   },
   {
-   "id": "oracle_beast_corruption10",
+   "id": "criticals5_",
    "weapon_set": 0,
    "level_interval": [
     79,
@@ -922,7 +927,7 @@
    ]
   },
   {
-   "id": "oracle_beast_corruption11_",
+   "id": "criticals6",
    "weapon_set": 0,
    "level_interval": [
     80,
@@ -930,7 +935,7 @@
    ]
   },
   {
-   "id": "oracle_beast_corruption12",
+   "id": "criticals4",
    "weapon_set": 0,
    "level_interval": [
     81,
@@ -938,7 +943,7 @@
    ]
   },
   {
-   "id": "oracle_beast_corruption14",
+   "id": "criticals27",
    "weapon_set": 0,
    "level_interval": [
     82,
@@ -946,16 +951,15 @@
    ]
   },
   {
-   "id": "attributes83",
+   "id": "wyvern6",
    "weapon_set": 0,
    "level_interval": [
     83,
     100
-   ],
-   "additional_text": "Allocate Strength"
+   ]
   },
   {
-   "id": "oracle_hierarchy1",
+   "id": "shapeshifting24_",
    "weapon_set": 0,
    "level_interval": [
     84,
@@ -963,7 +967,7 @@
    ]
   },
   {
-   "id": "oracle_hierarchy2",
+   "id": "shapeshifting23",
    "weapon_set": 0,
    "level_interval": [
     85,
@@ -971,7 +975,7 @@
    ]
   },
   {
-   "id": "oracle_hierarchy7",
+   "id": "shapeshifting26",
    "weapon_set": 0,
    "level_interval": [
     86,
@@ -979,7 +983,7 @@
    ]
   },
   {
-   "id": "oracle_totems9",
+   "id": "oracle_beast_corruption10",
    "weapon_set": 0,
    "level_interval": [
     87,
@@ -987,7 +991,7 @@
    ]
   },
   {
-   "id": "oracle_totems4",
+   "id": "oracle_beast_corruption11_",
    "weapon_set": 0,
    "level_interval": [
     88,
@@ -995,7 +999,7 @@
    ]
   },
   {
-   "id": "oracle_totems3_",
+   "id": "oracle_beast_corruption12",
    "weapon_set": 0,
    "level_interval": [
     89,
@@ -1003,7 +1007,7 @@
    ]
   },
   {
-   "id": "oracle_totems8",
+   "id": "oracle_beast_corruption14",
    "weapon_set": 0,
    "level_interval": [
     90,
@@ -1013,77 +1017,74 @@
  ],
  "skills": [
   {
-   "id": "Metadata/Items/Gems/SkillGemRollingSlam",
+   "id": "Metadata/Items/Gems/SkillGemRollingMagma",
    "level_interval": [
     1,
-    53
+    100
    ],
-   "additional_text": "Level 13. Optional second button until the second totem in Act 5. 64 Mana per use.",
+   "additional_text": "Level 20. Held: your map button. You can walk while you throw. Fifth socket with a Perfect Jeweller's Orb: Deliberation, 20% more damage.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "id": "Metadata/Items/Gems/SupportGemScattershot",
      "level_interval": [
       1,
       15
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemInspiration",
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion",
      "level_interval": [
       1,
-      53
+      100
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "id": "Metadata/Items/Gems/SupportGemScattershotTwo",
      "level_interval": [
       16,
-      53
+      31
      ]
     },
-    {
-     "id": "Metadata/Items/Gems/SupportGemSoulThief",
-     "level_interval": [
-      16,
-      53
-     ]
-    }
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gems/SkillGemShockwaveTotem",
-   "level_interval": [
-    1,
-    45
-   ],
-   "additional_text": "Level 11. Pressed on rares, big packs and bosses. Two totems, 15.6 seconds each with Escalating Totems.",
-   "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
      "level_interval": [
-      1,
-      15
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gem/SupportGemAncestralUrgency",
-     "level_interval": [
       16,
-      45
+      31
      ]
     },
     {
-     "id": "Metadata/Items/Gem/SupportGemHardyTotems",
-     "level_interval": [
-      16,
-      45
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemEscalatingTotems",
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
      "level_interval": [
       32,
-      45
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "level_interval": [
+      32,
+      65
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemElementalFocus",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemDeliberation",
+     "level_interval": [
+      66,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "level_interval": [
+      79,
+      100
      ]
     }
    ]
@@ -1092,91 +1093,76 @@
    "id": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
    "level_interval": [
     1,
-    45
+    53
    ],
-   "additional_text": "Level 11. Automatic, 30 Spirit. Remove it at level 52: the first Ancestral Warrior Totem needs the Spirit."
+   "additional_text": "Level 9. Automatic. 30 Spirit. Kills with a lot of damage to spare burn the monsters nearby. Not counted in any figure. Stays at level 9 for its Strength need."
   },
   {
    "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
    "level_interval": [
-    16,
-    100
+    32,
+    53
    ],
-   "additional_text": "Level 20. Automatic, 70 Spirit with Clarity II and Vitality I. Heals 628 Life every 8.1 seconds and removes curses and elemental ailments.",
-   "support_skills": [
-    {
-     "id": "Metadata/Items/Gems/SupportGemClarity",
-     "level_interval": [
-      32,
-      65
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemVitality",
-     "level_interval": [
-      32,
-      45
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemVitality",
-     "level_interval": [
-      54,
-      100
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemClarityTwo",
-     "level_interval": [
-      66,
-      100
-     ]
-    }
-   ]
+   "additional_text": "Level 12. Automatic. 30 Spirit. Heals you and removes curses and ailments every few seconds."
   },
   {
-   "id": "Metadata/Items/Gems/SkillGemAncestralWarriorTotem",
+   "id": "Metadata/Items/Gem/SkillGemWyvernFlameBreath",
    "level_interval": [
     46,
     100
    ],
-   "additional_text": "Level 20. Pressed: two totems per pack, re-placed every 10 seconds on bosses. Five sockets: Earthquake, Escalating Totems, Short Fuse I, Heavy Swing, Unstable Ground. Earthquake is level 28 with the listed gear.",
+   "additional_text": "Level 20. Boss button. Press it whenever it is ready and keep the key down for at least 4 seconds. Keep the boss inside the burning area. 6 second cooldown.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gems/SupportGemEscalatingTotems",
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
      "level_interval": [
       46,
       100
      ]
     },
     {
-     "id": "Metadata/Items/Gem/SupportGemExpedite",
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion",
      "level_interval": [
       46,
       100
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemHeavySwing",
+     "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
      "level_interval": [
       46,
       100
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemUnstableGround",
+     "id": "Metadata/Items/Gems/SupportGemElementalFocus",
+     "level_interval": [
+      46,
+      100
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemDeliberation",
      "level_interval": [
       79,
       100
      ]
     }
    ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEternalRage",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Level 19. Automatic. 100 Spirit, all you have. Regenerates Rage all the time."
   }
  ],
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<blue>{<b>{Forge Maul}}\n<grey>{55% increased Physical Damage}\n<grey>{8% increased Attack Speed}\n\nAny two-hand mace with increased Physical Damage. Check the vendor at every level-up; a white mace and an Orb of Transmutation are enough.",
+   "additional_text": "<yellow>{<b>{Cinderbark Talisman}}\n<grey>{58% increased Physical Damage}\n<grey>{Adds 6 to 11 Physical Damage}\n<grey>{41% increased Elemental Damage with Attacks}\n\nCinderbark Talisman: increased Physical Damage, added Physical Damage, increased Elemental Damage with Attacks. Its Physical Damage comes first: every skill turns it into fire. Socket Lesser Iron Rune.",
    "level_interval": [
     1,
     15
@@ -1184,7 +1170,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Iron Cuirass}}\n<grey>{+25 to maximum Life}\n<grey>{+12% to Fire Resistance}\n\nStrength body armour with Life and any resistance.",
+   "additional_text": "<yellow>{<b>{Hexer's Robe}}\n<grey>{+25 to maximum Life}\n<grey>{+12% to Fire Resistance}\n\nHexer's Robe: Life, fire resistance. Any Intelligence robe works; take the highest Energy Shield base.",
    "level_interval": [
     1,
     15
@@ -1192,7 +1178,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<blue>{<b>{Rusted Greathelm}}\n<grey>{+22 to maximum Life}\n\nAny helmet with Life.",
+   "additional_text": "<blue>{<b>{Wicker Tiara}}\n<grey>{+22 to maximum Life}\n\nWicker Tiara: Life.",
    "level_interval": [
     1,
     15
@@ -1200,7 +1186,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<blue>{<b>{Stocky Mitts}}\n<grey>{+20 to maximum Life}\n\nAny gloves with Life.",
+   "additional_text": "<blue>{<b>{Sombre Gloves}}\n<grey>{+45 to Accuracy Rating}\n<grey>{+9% to Cold Resistance}\n\nSombre Gloves: Accuracy, cold resistance. Accuracy matters: these skills can miss.",
    "level_interval": [
     1,
     15
@@ -1208,7 +1194,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<blue>{<b>{Rough Greaves}}\n<grey>{10% increased Movement Speed}\n<grey>{+9% to Cold Resistance}\n\nMovement speed first, then Life and a resistance.",
+   "additional_text": "<blue>{<b>{Wrapped Sandals}}\n<grey>{10% increased Movement Speed}\n<grey>{+9% to Lightning Resistance}\n\nWrapped Sandals: movement speed, lightning resistance.",
    "level_interval": [
     1,
     15
@@ -1216,7 +1202,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{+24 to maximum Life}\n\nAny belt with Life.",
+   "additional_text": "<blue>{<b>{Rawhide Belt}}\n<grey>{+24 to maximum Life}\n\nRawhide Belt: Life.",
    "level_interval": [
     1,
     15
@@ -1224,7 +1210,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<blue>{<b>{Azure Amulet}}\n<grey>{24% increased Mana Regeneration Rate}\n<grey>{+8 to Strength}\n\nAzure Amulet for the Mana regeneration implicit. Any useful modifier.",
+   "additional_text": "<blue>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+18 to maximum Mana}\n<grey>{+10 to Intelligence}\n\nAmber Amulet: maximum Mana, Intelligence.",
    "level_interval": [
     1,
     15
@@ -1232,7 +1218,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<blue>{<b>{Lazuli Ring}}\n<grey>{+25 to maximum Mana}\n<grey>{+9% to Lightning Resistance}\n\nLazuli Ring for Mana, with any resistance.",
+   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{13% increased Fire Damage}\n<grey>{Gain 4 Mana per enemy killed}\n\nIron Ring: increased Fire Damage, Mana per enemy killed.",
    "level_interval": [
     1,
     15
@@ -1240,7 +1226,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{+18 to maximum Life}\n\nIron Ring for attack damage, with Life.",
+   "additional_text": "<blue>{<b>{Iron Ring}}\n<grey>{Adds 1 to 4 Physical Damage to Attacks}\n<grey>{13% increased Fire Damage}\n<grey>{+9% to Fire Resistance}\n\nIron Ring: increased Fire Damage, fire resistance.",
    "level_interval": [
     1,
     15
@@ -1256,7 +1242,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Greater Mana Flask}}\n\nMana flask. Rolling Slam is expensive at this level; drink freely.",
+   "additional_text": "<blue>{<b>{Greater Mana Flask}}\n\nMana flask. Use it when a boss fight runs long. Upgrade the base each act.",
    "slot_x": 1,
    "level_interval": [
     1,
@@ -1265,7 +1251,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Temple Maul}}\n<grey>{72% increased Physical Damage}\n<grey>{Adds 8 to 16 Physical Damage}\n<grey>{9% increased Attack Speed}\n\nTwo-hand mace with increased Physical Damage (65-84% from item level 16) and added Physical Damage. Replace it every 8 to 10 levels.",
+   "additional_text": "<yellow>{<b>{Frenzied Talisman}}\n<grey>{74% increased Physical Damage}\n<grey>{Adds 9 to 17 Physical Damage}\n<grey>{58% increased Elemental Damage with Attacks}\n\nFrenzied Talisman: increased Physical Damage, added Physical Damage, increased Elemental Damage with Attacks. Its Physical Damage comes first: every skill turns it into fire. Socket Lesser Iron Rune and Lesser Inspiration Rune.",
    "level_interval": [
     16,
     31
@@ -1273,7 +1259,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Steel Plate}}\n<grey>{+46 to maximum Life}\n<grey>{+18% to Fire Resistance}\n<grey>{+14 to Strength}\n\nLife and a resistance. Two sockets with Artificer's Orbs; Lesser runes for the resistances you lack.",
+   "additional_text": "<yellow>{<b>{Keth Raiment}}\n<grey>{+46 to maximum Life}\n<grey>{34% increased Energy Shield}\n<grey>{+18% to Fire Resistance}\n\nKeth Raiment: Life, increased Energy Shield, fire resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Lesser Glacial Rune and Lesser Storm Rune.",
    "level_interval": [
     16,
     31
@@ -1281,7 +1267,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Wrapped Greathelm}}\n<grey>{+34 to maximum Life}\n<grey>{+18% to Lightning Resistance}\n<grey>{+17% to Fire Resistance}\n\nStrength helmet with Life and two resistances. A rune in the socket for whichever resistance is lowest.",
+   "additional_text": "<yellow>{<b>{Chain Tiara}}\n<grey>{+45 to maximum Life}\n<grey>{+18% to Fire Resistance}\n<grey>{+17% to Lightning Resistance}\n\nChain Tiara: Life, fire resistance, lightning resistance. Socket Lesser Desert Rune.",
    "level_interval": [
     16,
     31
@@ -1289,7 +1275,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Tempered Mitts}}\n<grey>{+32 to maximum Life}\n<grey>{+17% to Cold Resistance}\n<grey>{+1 to Level of all Melee Skills}\n\nLife, a resistance and + to Level of all Melee Skills (+1 from item level 5, +2 from 41).",
+   "additional_text": "<yellow>{<b>{Jewelled Gloves}}\n<grey>{+100 to Accuracy Rating}\n<grey>{+42 to maximum Life}\n<grey>{Gain 7 Mana per enemy killed}\n\nJewelled Gloves: Accuracy, Life, Mana per enemy killed. Socket Lesser Glacial Rune. Accuracy matters: these skills can miss.",
    "level_interval": [
     16,
     31
@@ -1297,7 +1283,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Bronze Greaves}}\n<grey>{15% increased Movement Speed}\n<grey>{+18% to Fire Resistance}\n<grey>{+30 to maximum Life}\n\nMovement speed first, then Life and a resistance.",
+   "additional_text": "<yellow>{<b>{Silk Slippers}}\n<grey>{15% increased Movement Speed}\n<grey>{+18% to Fire Resistance}\n<grey>{+18% to Cold Resistance}\n\nSilk Slippers: movement speed, fire resistance, cold resistance. Socket Lesser Storm Rune.",
    "level_interval": [
     16,
     31
@@ -1305,7 +1291,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+150 to Armour}\n<grey>{+45 to maximum Life}\n<grey>{+17% to Cold Resistance}\n<grey>{+18% to Lightning Resistance}\n\nLife and resistances. A Sinew Belt adds Strength.",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+150 to Armour}\n<grey>{+45 to maximum Life}\n<grey>{+17% to Cold Resistance}\n<grey>{+18% to Lightning Resistance}\n\nPlate Belt: Life, cold resistance, lightning resistance.",
    "level_interval": [
     16,
     31
@@ -1313,7 +1299,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{24% increased Mana Regeneration Rate}\n<grey>{+32 to Spirit}\n<grey>{+12 to Strength}\n\n+ to Spirit (30-33 from item level 16) on any amulet: it pays for Time of Need at level 26. Check vendors after every level-up.",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+42 to maximum Life}\n<grey>{+16 to Strength}\n<grey>{25% increased Mana Regeneration Rate}\n\nAzure Amulet: Life, Strength, Mana regeneration.",
    "level_interval": [
     16,
     31
@@ -1321,7 +1307,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+35 to maximum Mana}\n<grey>{+5% to all Elemental Resistances}\n<grey>{+15% to Cold Resistance}\n\nRuby Ring: fire resistance implicit, more resistances and Mana.",
+   "additional_text": "<yellow>{<b>{Lazuli Ring}}\n<grey>{+25 to maximum Mana}\n<grey>{17% increased Fire Damage}\n<grey>{Gain 7 Mana per enemy killed}\n<grey>{+17% to Cold Resistance}\n\nLazuli Ring: increased Fire Damage, Mana per enemy killed, cold resistance.",
    "level_interval": [
     16,
     31
@@ -1329,7 +1315,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+32 to maximum Life}\n<grey>{+16% to Cold Resistance}\n\nTopaz Ring: lightning resistance implicit, cold resistance and Life.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{17% increased Fire Damage}\n<grey>{+16% to Cold Resistance}\n<grey>{+16% to Fire Resistance}\n\nTopaz Ring: increased Fire Damage, cold resistance, fire resistance.",
    "level_interval": [
     16,
     31
@@ -1345,7 +1331,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Colossal Mana Flask}}\n\nMana flask. You will use it: every totem attack is paid from your Mana. Upgrade the base each act.",
+   "additional_text": "<blue>{<b>{Colossal Mana Flask}}\n\nMana flask. Use it when a boss fight runs long. Upgrade the base each act.",
    "slot_x": 1,
    "level_interval": [
     16,
@@ -1354,7 +1340,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Thawing Charm}}\n\nThawing Charm: removes Freeze by itself.",
+   "additional_text": "<blue>{<b>{Thawing Charm}}\n\nRemoves Freeze by itself.",
    "slot_x": 2,
    "level_interval": [
     16,
@@ -1363,7 +1349,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Pointed Maul}}\n<grey>{95% increased Physical Damage}\n<grey>{Adds 13 to 23 Physical Damage}\n<grey>{15% increased Attack Speed}\n\nSame priorities, near your level. Two sockets with Artificer's Orbs and an Iron Rune in each.",
+   "additional_text": "<yellow>{<b>{Vicious Talisman}}\n<grey>{96% increased Physical Damage}\n<grey>{Adds 13 to 23 Physical Damage}\n<grey>{78% increased Elemental Damage with Attacks}\n\nVicious Talisman: increased Physical Damage, added Physical Damage, increased Elemental Damage with Attacks. Its Physical Damage comes first: every skill turns it into fire. Socket Iron Rune and Inspiration Rune.",
    "level_interval": [
     32,
     45
@@ -1371,7 +1357,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Vaal Cuirass}}\n<grey>{+70 to maximum Life}\n<grey>{+23% to Fire Resistance}\n<grey>{+18 to Strength}\n\nLife, a resistance and Strength. Runes in both sockets.",
+   "additional_text": "<yellow>{<b>{Altar Robe}}\n<grey>{+85 to maximum Life}\n<grey>{48% increased Energy Shield}\n<grey>{+23% to Fire Resistance}\n\nAltar Robe: Life, increased Energy Shield, fire resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Glacial Rune and Storm Rune.",
    "level_interval": [
     32,
     45
@@ -1379,55 +1365,55 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Elite Greathelm}}\n<grey>{+65 to maximum Life}\n<grey>{+23% to Lightning Resistance}\n<grey>{+22% to Cold Resistance}\n\nStrength helmet with Life and two resistances. A rune in the socket for whichever resistance is lowest.",
+   "additional_text": "<yellow>{<b>{Gold Circlet}}\n<grey>{+82 to maximum Life}\n<grey>{+23% to Cold Resistance}\n<grey>{+23% to Lightning Resistance}\n\nGold Circlet: Life, cold resistance, lightning resistance. Socket Desert Rune.",
    "level_interval": [
     32,
-    53
+    45
    ]
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Moulded Mitts}}\n<grey>{+62 to maximum Life}\n<grey>{+22% to Cold Resistance}\n<grey>{+1 to Level of all Melee Skills}\n\nLife, a resistance and + to Level of all Melee Skills (+1 from item level 5, +2 from 41).",
+   "additional_text": "<yellow>{<b>{Intricate Gloves}}\n<grey>{+145 to Accuracy Rating}\n<grey>{+82 to maximum Life}\n<grey>{Gain 12 Mana per enemy killed}\n\nIntricate Gloves: Accuracy, Life, Mana per enemy killed. Socket Body Rune. Accuracy matters: these skills can miss.",
    "level_interval": [
     32,
-    53
+    45
    ]
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Stone Greaves}}\n<grey>{20% increased Movement Speed}\n<grey>{+23% to Fire Resistance}\n<grey>{+60 to maximum Life}\n\nMovement speed first, then Life and a resistance.",
+   "additional_text": "<yellow>{<b>{Feathered Sandals}}\n<grey>{20% increased Movement Speed}\n<grey>{49% increased Energy Shield}\n<grey>{+23% to Fire Resistance}\n\nFeathered Sandals: movement speed, increased Energy Shield, fire resistance. Socket Storm Rune.",
    "level_interval": [
     32,
-    53
+    45
    ]
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Sinew Belt}}\n<grey>{+17 to Strength}\n<grey>{+70 to maximum Life}\n<grey>{+22% to Lightning Resistance}\n\nLife and resistances. A Sinew Belt adds Strength.",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+82 to maximum Life}\n<grey>{+22% to Cold Resistance}\n<grey>{+23% to Lightning Resistance}\n\nPlate Belt: Life, cold resistance, lightning resistance.",
    "level_interval": [
     32,
-    53
-   ]
-  },
-  {
-   "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+60 to maximum Mana}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+22% to Fire Resistance}\n\nPrismatic Ring with increased Mana Regeneration Rate, maximum Mana and a resistance. This ring feeds the totems.",
-   "level_interval": [
-    32,
-    53
-   ]
-  },
-  {
-   "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+45 to maximum Life}\n<grey>{+22% to Cold Resistance}\n<grey>{+22% to Lightning Resistance}\n\nPrismatic Ring with Life and two resistances.",
-   "level_interval": [
-    32,
-    53
+    45
    ]
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+40 to Spirit}\n<grey>{32% increased Mana Regeneration Rate}\n<grey>{+7% to all Elemental Resistances}\n\nSolar Amulet (+10-15 Spirit) with + to Spirit and increased Mana Regeneration Rate.",
+   "additional_text": "<yellow>{<b>{Azure Amulet}}\n<grey>{25% increased Mana Regeneration Rate}\n<grey>{+72 to maximum Life}\n<grey>{+22 to Strength}\n<grey>{+2 to Level of all Projectile Skills}\n\nAzure Amulet: Life, Strength, + to Level of all Projectile Skills. The Projectile levels raise Rolling Magma.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{21% increased Fire Damage}\n<grey>{Gain 17 Mana per enemy killed}\n<grey>{+22% to Cold Resistance}\n\nRuby Ring: increased Fire Damage, Mana per enemy killed, cold resistance.",
+   "level_interval": [
+    32,
+    45
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{21% increased Fire Damage}\n<grey>{+72 to maximum Life}\n<grey>{+22% to Cold Resistance}\n\nTopaz Ring: increased Fire Damage, Life, cold resistance.",
    "level_interval": [
     32,
     45
@@ -1443,7 +1429,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Gargantuan Mana Flask}}\n\nMana flask. You will use it: every totem attack is paid from your Mana. Upgrade the base each act.",
+   "additional_text": "<blue>{<b>{Gargantuan Mana Flask}}\n\nMana flask. Use it when a boss fight runs long. Upgrade the base each act.",
    "slot_x": 1,
    "level_interval": [
     32,
@@ -1452,7 +1438,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Stone Charm}}\n\nStone Charm: breaks Stun by itself.",
+   "additional_text": "<blue>{<b>{Stone Charm}}\n\nBreaks Stun by itself.",
    "slot_x": 3,
    "level_interval": [
     32,
@@ -1461,7 +1447,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Totemic Greatclub}}\n<grey>{120% increased Physical Damage}\n<grey>{Adds 16 to 28 Physical Damage}\n<grey>{+3 to Level of all Melee Skills}\n\n+3 to Level of all Melee Skills (suffix, from item level 36) with physical damage. The levels raise the Earthquake inside the totem.",
+   "additional_text": "<yellow>{<b>{Vicious Talisman}}\n<grey>{120% increased Physical Damage}\n<grey>{Adds 16 to 28 Physical Damage}\n<grey>{92% increased Elemental Damage with Attacks}\n\nVicious Talisman: increased Physical Damage, added Physical Damage, increased Elemental Damage with Attacks. Its Physical Damage comes first: every skill turns it into fire. Socket Iron Rune and Inspiration Rune.",
    "level_interval": [
     46,
     53
@@ -1469,7 +1455,39 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Vaal Cuirass}}\n<grey>{+70 to maximum Life}\n<grey>{+23% to Fire Resistance}\n<grey>{+18 to Strength}\n\nKeep the Act 3 piece. Start looking for + to Spirit on a Strength body armour (43-46 from item level 46).",
+   "additional_text": "<yellow>{<b>{Cursespeaker's Robe}}\n<grey>{+108 to maximum Life}\n<grey>{61% increased Energy Shield}\n<grey>{+28% to Fire Resistance}\n\nCursespeaker's Robe: Life, increased Energy Shield, fire resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Glacial Rune and Storm Rune.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Jade Tiara}}\n<grey>{+105 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+28% to Lightning Resistance}\n\nJade Tiara: Life, cold resistance, lightning resistance. Socket Desert Rune.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Embellished Gloves}}\n<grey>{+200 to Accuracy Rating}\n<grey>{+105 to maximum Life}\n<grey>{Gain 17 Mana per enemy killed}\n\nEmbellished Gloves: Accuracy, Life, Mana per enemy killed. Socket Body Rune. Accuracy matters: these skills can miss.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Bangled Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{61% increased Energy Shield}\n<grey>{+28% to Fire Resistance}\n\nBangled Sandals: movement speed, increased Energy Shield, fire resistance. Socket Storm Rune.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+105 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+28% to Lightning Resistance}\n\nPlate Belt: Life, cold resistance, lightning resistance.",
    "level_interval": [
     46,
     53
@@ -1477,7 +1495,23 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+44 to Spirit}\n<grey>{42% increased Mana Regeneration Rate}\n<grey>{+10% to all Elemental Resistances}\n\nSolar Amulet with + to Spirit (43-46 from item level 46) and Mana regeneration. One totem and Time of Need with Clarity I need 108 Spirit.",
+   "additional_text": "<yellow>{<b>{Amber Amulet}}\n<grey>{+13 to Strength}\n<grey>{+90 to maximum Life}\n<grey>{29% increased maximum Energy Shield}\n<grey>{+2 to Level of all Projectile Skills}\n\nAmber Amulet: Life, increased maximum Energy Shield, + to Level of all Projectile Skills. The Projectile levels raise Rolling Magma.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{26% increased Fire Damage}\n<grey>{Gain 17 Mana per enemy killed}\n<grey>{+28% to Cold Resistance}\n\nRuby Ring: increased Fire Damage, Mana per enemy killed, cold resistance.",
+   "level_interval": [
+    46,
+    53
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{26% increased Fire Damage}\n<grey>{+105 to maximum Life}\n<grey>{+13% to Chaos Resistance}\n\nTopaz Ring: increased Fire Damage, Life, chaos resistance.",
    "level_interval": [
     46,
     53
@@ -1488,21 +1522,21 @@
    "additional_text": "<blue>{<b>{Transcendent Life Flask}}\n\nLife flask. Upgrade the base each act.",
    "level_interval": [
     46,
-    60
+    53
    ]
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Transcendent Mana Flask}}\n\nMana flask. You will use it: every totem attack is paid from your Mana. Upgrade the base each act.",
+   "additional_text": "<blue>{<b>{Transcendent Mana Flask}}\n\nMana flask. Use it when a boss fight runs long. Upgrade the base each act.",
    "slot_x": 1,
    "level_interval": [
     46,
-    60
+    53
    ]
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Heavy Greathammer}}\n<grey>{125% increased Physical Damage}\n<grey>{Adds 20 to 36 Physical Damage}\n<grey>{+3 to Level of all Melee Skills}\n\nThe best two-hand mace base you can wield, with physical damage and + to Level of all Melee Skills. Attack speed is not needed.",
+   "additional_text": "<yellow>{<b>{Fury Talisman}}\n<grey>{+8 to Maximum Rage}\n<grey>{115% increased Physical Damage}\n<grey>{Adds 20 to 34 Physical Damage}\n<grey>{14% increased Attack Speed}\n\nFury Talisman: increased Physical Damage, added Physical Damage, attack speed. Its Physical Damage comes first: every skill turns it into fire. Socket Iron Rune and Inspiration Rune.",
    "level_interval": [
     54,
     60
@@ -1510,96 +1544,160 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Elegant Plate}}\n<grey>{+110 to maximum Life}\n<grey>{+47 to Spirit}\n<grey>{+28% to Fire Resistance}\n\n+ to Spirit (47-50 from item level 54) is the modifier to find: it pays for Time of Need next to two totems. Then Life and a resistance.",
+   "additional_text": "<yellow>{<b>{Adherent's Raiment}}\n<grey>{+128 to maximum Life}\n<grey>{84% increased Energy Shield}\n<grey>{+30% to Fire Resistance}\n\nAdherent's Raiment: Life, increased Energy Shield, fire resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Glacial Rune and Storm Rune.",
    "level_interval": [
     54,
-    65
+    60
    ]
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Sentinel Greathelm}}\n<grey>{+105 to maximum Life}\n<grey>{+28% to Lightning Resistance}\n<grey>{+27% to Cold Resistance}\n\nStrength helmet with Life and two resistances. A rune in the socket for whichever resistance is lowest.",
+   "additional_text": "<yellow>{<b>{Jungle Tiara}}\n<grey>{+125 to maximum Life}\n<grey>{84% increased Energy Shield}\n<grey>{+32% to Cold Resistance}\n\nJungle Tiara: Life, increased Energy Shield, cold resistance. Socket Storm Rune.",
    "level_interval": [
     54,
-    65
+    60
    ]
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Ancient Mitts}}\n<grey>{+100 to maximum Life}\n<grey>{+27% to Cold Resistance}\n<grey>{+2 to Level of all Melee Skills}\n\nLife, a resistance and + to Level of all Melee Skills (+1 from item level 5, +2 from 41).",
+   "additional_text": "<yellow>{<b>{Gold Gloves}}\n<grey>{+260 to Accuracy Rating}\n<grey>{+125 to maximum Life}\n<grey>{84% increased Energy Shield}\n\nGold Gloves: Accuracy, Life, increased Energy Shield. Socket Desert Rune. Accuracy matters: these skills can miss.",
    "level_interval": [
     54,
-    65
+    60
    ]
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Elegant Greaves}}\n<grey>{25% increased Movement Speed}\n<grey>{+27% to Fire Resistance}\n<grey>{+95 to maximum Life}\n\nMovement speed first, then Life and a resistance.",
+   "additional_text": "<yellow>{<b>{Dunerunner Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{84% increased Energy Shield}\n<grey>{+32% to Cold Resistance}\n\nDunerunner Sandals: movement speed, increased Energy Shield, cold resistance. Socket Storm Rune.",
    "level_interval": [
     54,
-    65
+    60
    ]
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Sinew Belt}}\n<grey>{+17 to Strength}\n<grey>{+110 to maximum Life}\n<grey>{+27% to Lightning Resistance}\n<grey>{+20 to Strength}\n\nLife and resistances. A Sinew Belt adds Strength.",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+125 to maximum Life}\n<grey>{+26 to Strength}\n<grey>{+32% to Lightning Resistance}\n\nPlate Belt: Life, Strength, lightning resistance.",
    "level_interval": [
     54,
-    65
+    60
    ]
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+45 to Spirit}\n<grey>{45% increased Mana Regeneration Rate}\n<grey>{+10% to all Elemental Resistances}\n\nSolar Amulet with + to Spirit and Mana regeneration.",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+13 to Intelligence}\n<grey>{35% increased maximum Energy Shield}\n<grey>{+26 to Strength}\n<grey>{+2 to Level of all Projectile Skills}\n\nLapis Amulet: increased maximum Energy Shield, Strength, + to Level of all Projectile Skills. The Projectile levels raise Rolling Magma.",
    "level_interval": [
     54,
-    65
+    60
    ]
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+75 to maximum Mana}\n<grey>{36% increased Mana Regeneration Rate}\n<grey>{+27% to Fire Resistance}\n\nPrismatic Ring with increased Mana Regeneration Rate, maximum Mana and a resistance. This ring feeds the totems.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{26% increased Fire Damage}\n<grey>{Gain 24 Mana per enemy killed}\n<grey>{+32% to Cold Resistance}\n\nRuby Ring: increased Fire Damage, Mana per enemy killed, cold resistance.",
    "level_interval": [
     54,
-    65
+    60
    ]
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+70 to maximum Life}\n<grey>{+27% to Cold Resistance}\n<grey>{+27% to Lightning Resistance}\n\nPrismatic Ring with Life and two resistances.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{26% increased Fire Damage}\n<grey>{+17% to Chaos Resistance}\n<grey>{+32% to Fire Resistance}\n\nTopaz Ring: increased Fire Damage, chaos resistance, fire resistance.",
    "level_interval": [
     54,
-    65
-   ]
-  },
-  {
-   "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Giant Maul}}\n<grey>{140% increased Physical Damage}\n<grey>{Adds 24 to 42 Physical Damage}\n<grey>{+3 to Level of all Melee Skills}\n\nThe best two-hand mace base you can wield, with physical damage and + to Level of all Melee Skills. Attack speed is not needed.",
-   "level_interval": [
-    61,
-    65
+    60
    ]
   },
   {
    "inventory_id": "Flask1",
    "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nLife flask. Upgrade the base each act.",
    "level_interval": [
-    61,
+    54,
     100
    ]
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Ultimate Mana Flask}}\n\nMana flask. You will use it: every totem attack is paid from your Mana. Upgrade the base each act.",
+   "additional_text": "<blue>{<b>{Ultimate Mana Flask}}\n\nMana flask. Use it when a boss fight runs long. Upgrade the base each act.",
    "slot_x": 1,
    "level_interval": [
-    61,
+    54,
     100
    ]
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Massive Greathammer}}\n<grey>{145% increased Physical Damage}\n<grey>{Adds 30 to 52 Physical Damage}\n<grey>{+4 to Level of all Melee Skills}\n<grey>{18% increased Attack Speed}\n\n+4 to Level of all Melee Skills (from item level 55), 135%+ increased Physical Damage, added Physical Damage. Attack speed makes totems attack faster and spend more Mana.",
+   "additional_text": "<yellow>{<b>{Fury Talisman}}\n<grey>{+8 to Maximum Rage}\n<grey>{120% increased Physical Damage}\n<grey>{Adds 22 to 37 Physical Damage}\n<grey>{17% increased Attack Speed}\n\nFury Talisman: increased Physical Damage, added Physical Damage, attack speed. Its Physical Damage comes first: every skill turns it into fire. Socket Iron Rune and Inspiration Rune.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Adherent's Raiment}}\n<grey>{+148 to maximum Life}\n<grey>{95% increased Energy Shield}\n<grey>{+33% to Fire Resistance}\n\nAdherent's Raiment: Life, increased Energy Shield, fire resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Glacial Rune and Storm Rune.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Skycrown Tiara}}\n<grey>{+145 to maximum Life}\n<grey>{95% increased Energy Shield}\n<grey>{+33% to Cold Resistance}\n\nSkycrown Tiara: Life, increased Energy Shield, cold resistance. Socket Glacial Rune.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Grim Gloves}}\n<grey>{+290 to Accuracy Rating}\n<grey>{+145 to maximum Life}\n<grey>{+33% to Lightning Resistance}\n\nGrim Gloves: Accuracy, Life, lightning resistance. Socket Desert Rune. Accuracy matters: these skills can miss.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Bound Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{95% increased Energy Shield}\n<grey>{+33% to Cold Resistance}\n\nBound Sandals: movement speed, increased Energy Shield, cold resistance. Socket Storm Rune.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+142 to maximum Life}\n<grey>{+26 to Strength}\n<grey>{+33% to Lightning Resistance}\n\nPlate Belt: Life, Strength, lightning resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+13 to Intelligence}\n<grey>{41% increased maximum Energy Shield}\n<grey>{+26 to Strength}\n<grey>{+2 to Level of all Projectile Skills}\n\nLapis Amulet: increased maximum Energy Shield, Strength, + to Level of all Projectile Skills. The Projectile levels raise Rolling Magma.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{31% increased Fire Damage}\n<grey>{Gain 24 Mana per enemy killed}\n<grey>{+33% to Cold Resistance}\n\nRuby Ring: increased Fire Damage, Mana per enemy killed, cold resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{31% increased Fire Damage}\n<grey>{+18% to Chaos Resistance}\n<grey>{+33% to Fire Resistance}\n\nTopaz Ring: increased Fire Damage, chaos resistance, fire resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Fungal Talisman}}\n<grey>{140% increased Physical Damage}\n<grey>{Adds 30 to 52 Physical Damage}\n<grey>{18% increased Attack Speed}\n\nFungal Talisman: increased Physical Damage, added Physical Damage, attack speed. Its Physical Damage comes first: every skill turns it into fire. Socket Iron Rune and Inspiration Rune.",
    "level_interval": [
     66,
     78
@@ -1607,7 +1705,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Soldier Cuirass}}\n<grey>{+150 to maximum Life}\n<grey>{+48 to Spirit}\n<grey>{+33% to Fire Resistance}\n<grey>{+25 to Strength}\n\n+ to Spirit and Life first, then a resistance and Strength.",
+   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{22% increased Energy Shield Recharge Rate}\n<grey>{+185 to maximum Life}\n<grey>{+83 to maximum Energy Shield}\n<grey>{95% increased Energy Shield}\n<grey>{+36% to Fire Resistance}\n\nSacramental Robe: Life, flat Energy Shield, increased Energy Shield, fire resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Glacial Rune and Storm Rune.",
    "level_interval": [
     66,
     78
@@ -1615,7 +1713,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Warmonger Greathelm}}\n<grey>{+140 to maximum Life}\n<grey>{+32% to Lightning Resistance}\n<grey>{+32% to Cold Resistance}\n<grey>{+25 to Strength}\n\nStrength helmet with Life and two resistances. A rune in the socket for whichever resistance is lowest.",
+   "additional_text": "<yellow>{<b>{Kamasan Tiara}}\n<grey>{+160 to maximum Life}\n<grey>{95% increased Energy Shield}\n<grey>{+36% to Cold Resistance}\n<grey>{+36% to Lightning Resistance}\n\nKamasan Tiara: Life, increased Energy Shield, cold resistance, lightning resistance. Socket Glacial Rune.",
    "level_interval": [
     66,
     78
@@ -1623,7 +1721,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Knightly Mitts}}\n<grey>{+125 to maximum Life}\n<grey>{+32% to Cold Resistance}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+22 to Strength}\n\nLife, a resistance and + to Level of all Melee Skills (+1 from item level 5, +2 from 41).",
+   "additional_text": "<yellow>{<b>{Vaal Gloves}}\n<grey>{+370 to Accuracy Rating}\n<grey>{+142 to maximum Life}\n<grey>{95% increased Energy Shield}\n<grey>{+36% to Lightning Resistance}\n\nVaal Gloves: Accuracy, Life, increased Energy Shield, lightning resistance. Socket Resolve Rune. Accuracy matters: these skills can miss.",
    "level_interval": [
     66,
     78
@@ -1631,7 +1729,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Bulwark Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+32% to Fire Resistance}\n<grey>{+120 to maximum Life}\n<grey>{+30% to Lightning Resistance}\n\n30% movement speed, Life and two resistances.",
+   "additional_text": "<yellow>{<b>{Sandsworn Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{95% increased Energy Shield}\n<grey>{+36% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nSandsworn Sandals: movement speed, increased Energy Shield, cold resistance, chaos resistance. Socket Storm Rune.",
    "level_interval": [
     66,
     78
@@ -1639,15 +1737,15 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Sinew Belt}}\n<grey>{+17 to Strength}\n<grey>{+150 to maximum Life}\n<grey>{+32% to Lightning Resistance}\n<grey>{+25 to Strength}\n<grey>{+16% to Chaos Resistance}\n\nLife, a resistance, Strength and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Plate Belt}}\n<grey>{+160 to Armour}\n<grey>{+148 to maximum Life}\n<grey>{+31 to Strength}\n<grey>{+36% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nPlate Belt: Life, Strength, fire resistance, chaos resistance.",
    "level_interval": [
     66,
-    78
+    100
    ]
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+48 to Spirit}\n<grey>{45% increased Mana Regeneration Rate}\n<grey>{+12% to all Elemental Resistances}\n<grey>{+2 to Level of all Melee Skills}\n\nSolar Amulet: + to Spirit, Mana regeneration, +2 to Level of all Melee Skills (from item level 41).",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+13 to Intelligence}\n<grey>{+130 to maximum Life}\n<grey>{46% increased maximum Energy Shield}\n<grey>{+29 to Strength}\n<grey>{+3 to Level of all Projectile Skills}\n\nLapis Amulet: Life, increased maximum Energy Shield, Strength, + to Level of all Projectile Skills. The Projectile levels raise Rolling Magma.",
    "level_interval": [
     66,
     78
@@ -1655,7 +1753,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+95 to maximum Mana}\n<grey>{45% increased Mana Regeneration Rate}\n<grey>{+32% to Fire Resistance}\n<grey>{+80 to maximum Life}\n\nPrismatic Ring with increased Mana Regeneration Rate, maximum Mana and a resistance. This ring feeds the totems.",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{36% increased Fire Damage}\n<grey>{+110 to maximum Life}\n<grey>{+31 to Strength}\n<grey>{+21% to Chaos Resistance}\n\nSapphire Ring: increased Fire Damage, Life, Strength, chaos resistance.",
    "level_interval": [
     66,
     78
@@ -1663,7 +1761,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+8% to all Elemental Resistances}\n<grey>{+85 to maximum Life}\n<grey>{+32% to Cold Resistance}\n<grey>{42% increased Mana Regeneration Rate}\n<grey>{+15% to Chaos Resistance}\n\nPrismatic Ring with Life, Mana regeneration, a resistance and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{36% increased Fire Damage}\n<grey>{+110 to maximum Life}\n<grey>{Gain 24 Mana per enemy killed}\n<grey>{+36% to Fire Resistance}\n\nTopaz Ring: increased Fire Damage, Life, Mana per enemy killed, fire resistance.",
    "level_interval": [
     66,
     78
@@ -1671,7 +1769,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Amethyst Charm}}\n\nAmethyst Charm: fires when you take a chaos hit.",
+   "additional_text": "<blue>{<b>{Amethyst Charm}}\n\nFires when you take a chaos hit.",
    "slot_x": 4,
    "level_interval": [
     66,
@@ -1680,7 +1778,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Massive Greathammer}}\n<grey>{150% increased Physical Damage}\n<grey>{Adds 32 to 55 Physical Damage}\n<grey>{+4 to Level of all Melee Skills}\n<grey>{20% increased Attack Speed}\n<grey>{+25 to Strength}\n\n+4 to Level of all Melee Skills, 150% increased Physical Damage and added Physical Damage. Upgrade any of the three when a better mace drops.",
+   "additional_text": "<yellow>{<b>{Fungal Talisman}}\n<grey>{145% increased Physical Damage}\n<grey>{Adds 34 to 57 Physical Damage}\n<grey>{20% increased Attack Speed}\n\nFungal Talisman: increased Physical Damage, added Physical Damage, attack speed. Its Physical Damage comes first: every skill turns it into fire. Socket Iron Rune and Inspiration Rune.",
    "level_interval": [
     79,
     100
@@ -1688,7 +1786,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Soldier Cuirass}}\n<grey>{+175 to maximum Life}\n<grey>{+52 to Spirit}\n<grey>{+36% to Fire Resistance}\n<grey>{+27 to Strength}\n<grey>{85% increased Armour}\n\n+ to Spirit (51-53 from item level 60), Life and increased Armour as prefixes; a resistance and Strength as suffixes.",
+   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{22% increased Energy Shield Recharge Rate}\n<grey>{+205 to maximum Life}\n<grey>{+85 to maximum Energy Shield}\n<grey>{104% increased Energy Shield}\n<grey>{+37% to Fire Resistance}\n<grey>{+37% to Cold Resistance}\n\nSacramental Robe: Life, flat Energy Shield, increased Energy Shield, fire resistance, cold resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Glacial Rune and Body Rune.",
    "level_interval": [
     79,
     100
@@ -1696,7 +1794,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Paragon Greathelm}}\n<grey>{+165 to maximum Life}\n<grey>{+36% to Lightning Resistance}\n<grey>{+35% to Cold Resistance}\n<grey>{+27 to Strength}\n<grey>{+170 to Armour}\n\nLife, two resistances and Strength. Flat Armour if a prefix is free.",
+   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+165 to maximum Life}\n<grey>{96% increased Energy Shield}\n<grey>{+37% to Cold Resistance}\n<grey>{+37% to Lightning Resistance}\n\nAncestral Tiara: Life, increased Energy Shield, cold resistance, lightning resistance. Socket Glacial Rune.",
    "level_interval": [
     79,
     100
@@ -1704,7 +1802,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Vaal Mitts}}\n<grey>{+135 to maximum Life}\n<grey>{+120 to Armour}\n<grey>{+35% to Cold Resistance}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+25 to Strength}\n\nLife, cold resistance, +2 to Level of all Melee Skills and Strength. Flat Armour if a prefix is free.",
+   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+400 to Accuracy Rating}\n<grey>{+148 to maximum Life}\n<grey>{96% increased Energy Shield}\n<grey>{+37% to Lightning Resistance}\n\nSirenscale Gloves: Accuracy, Life, increased Energy Shield, lightning resistance. Socket Storm Rune. Accuracy matters: these skills can miss.",
    "level_interval": [
     79,
     100
@@ -1712,15 +1810,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Vaal Greaves}}\n<grey>{30% increased Movement Speed}\n<grey>{+35% to Fire Resistance}\n<grey>{+135 to maximum Life}\n<grey>{+34% to Lightning Resistance}\n<grey>{+18% to Chaos Resistance}\n\n30% movement speed, Life, two resistances and chaos resistance.",
-   "level_interval": [
-    79,
-    100
-   ]
-  },
-  {
-   "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Sinew Belt}}\n<grey>{+18 to Strength}\n<grey>{+165 to maximum Life}\n<grey>{+35% to Lightning Resistance}\n<grey>{+27 to Strength}\n<grey>{+19% to Chaos Resistance}\n<grey>{+110 to maximum Mana}\n\nLife and maximum Mana as prefixes; lightning, chaos resistance and Strength as suffixes.",
+   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{96% increased Energy Shield}\n<grey>{+21% to Chaos Resistance}\n\nSekhema Sandals: movement speed, Life, increased Energy Shield, chaos resistance. Socket Storm Rune.",
    "level_interval": [
     79,
     100
@@ -1728,7 +1818,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+13 to Spirit}\n<grey>{+49 to Spirit}\n<grey>{52% increased Mana Regeneration Rate}\n<grey>{+13% to all Elemental Resistances}\n<grey>{+2 to Level of all Melee Skills}\n<grey>{+95 to maximum Life}\n\nSolar Amulet: + to Spirit, Life, Mana regeneration, +2 to Level of all Melee Skills.",
+   "additional_text": "<yellow>{<b>{Lapis Amulet}}\n<grey>{+13 to Intelligence}\n<grey>{+130 to maximum Life}\n<grey>{46% increased maximum Energy Shield}\n<grey>{+31 to Strength}\n<grey>{+3 to Level of all Projectile Skills}\n\nLapis Amulet: Life, increased maximum Energy Shield, Strength, + to Level of all Projectile Skills. The Projectile levels raise Rolling Magma.",
    "level_interval": [
     79,
     100
@@ -1736,7 +1826,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+110 to maximum Mana}\n<grey>{52% increased Mana Regeneration Rate}\n<grey>{+34% to Fire Resistance}\n<grey>{+90 to maximum Life}\n<grey>{+17% to Chaos Resistance}\n\nPrismatic Ring: Mana regeneration (50-59% from item level 55), maximum Mana, Life, fire and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+25% to Cold Resistance}\n<grey>{36% increased Fire Damage}\n<grey>{+110 to maximum Life}\n<grey>{+31 to Strength}\n<grey>{Gain 24 Mana per enemy killed}\n<grey>{+21% to Chaos Resistance}\n\nSapphire Ring: increased Fire Damage, Life, Strength, Mana per enemy killed, chaos resistance.",
    "level_interval": [
     79,
     100
@@ -1744,7 +1834,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Prismatic Ring}}\n<grey>{+9% to all Elemental Resistances}\n<grey>{+95 to maximum Life}\n<grey>{+34% to Cold Resistance}\n<grey>{50% increased Mana Regeneration Rate}\n<grey>{+17% to Chaos Resistance}\n<grey>{+100 to maximum Mana}\n\nPrismatic Ring: Mana regeneration, maximum Mana, Life, cold and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{36% increased Fire Damage}\n<grey>{Adds 16 to 29 Fire damage to Attacks}\n<grey>{+110 to maximum Life}\n<grey>{Gain 24 Mana per enemy killed}\n<grey>{+36% to Fire Resistance}\n\nTopaz Ring: increased Fire Damage, added Fire Damage to attacks, Life, Mana per enemy killed, fire resistance.",
    "level_interval": [
     79,
     100

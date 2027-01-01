@@ -1,211 +1,197 @@
 {
   "slug": "oracle",
-  "name": "Totem Grove Oracle",
+  "name": "Ember Wyrm",
   "class": "Druid",
   "ascendancy": "Oracle",
   "default_attribute": "Strength",
-  "tagline": "Two Ancestral Warrior Totems conjure spirit warriors that Earthquake everything near them. You place the totems and stand behind them.",
+  "tagline": "A wyvern that bounces balls of magma through packs while it walks, and breathes fire on bosses. One button in maps, one or two on bosses.",
   "buttons": {
     "maps": "1",
-    "bosses": "1",
-    "maps_detail": "Hold the totem key at each pack: two Ancestral Warrior Totems go down in about 0.75 seconds and fight for 10.4 seconds. Time of Need runs by itself. This starts at level 52. Before that it is a mace character: Rolling Slam held, Shockwave Totem on rares and big packs (1-2 buttons).",
-    "bosses_detail": "Re-place both totems every 10 seconds, or when the boss walks away from them. Nothing else is pressed. Before level 52: Rolling Slam and Shockwave Totem (2 buttons)."
+    "bosses": "1-2",
+    "maps_detail": "Hold Rolling Magma and walk. From level 6 it is the only key you need in maps. Before that, hold Rend, the basic attack a talisman gives you in Wyvern form.",
+    "bosses_detail": "From level 52 press Flame Breath each time it is ready and keep it down for 4 seconds. By our estimate that alone is 21,772 per second at level 65 and 111,302 at 90. Between two breaths you can hold Rend, the free basic attack: by our sum it adds about 3,900 per second at 65 and 19,300 at 90. In Acts 1 and 2 hold only Rend on a boss. In Act 3 throw Rolling Magma and use Rend when your Mana is gone."
   },
   "summary": [
-    "Totem Grove Oracle is a Strength totem build with a two-hand mace. From level 52 the Ancestral Bond keystone lets you place Ancestral Warrior Totems for Spirit, with no Endurance Charges. Each totem conjures spirit warriors that use the Earthquake socketed in it with your weapon damage: a small Impact, then a large Aftershock 2.4 seconds later.",
-    "Since 1.0 you pay the cost of every skill a totem uses. Oracle is the ascendancy built for that: Unnamed Heartwood and the totem passives cut Earthquake to well under half price, and Mana regeneration on rings and amulet pays the rest. The same passives are your defence. 23% of hit damage goes to the nearest totem, totems cannot die in their first 4 seconds, and The Lesser Harm makes enemy damage rolls unlucky.",
-    "Choose it for a one-button character that fights from behind its totems in ordinary Strength gear. Do not choose it if you want something proven. Nobody has played this, Path of Building prints 0 damage because it cannot add up the totems, and the hit pool is one of the smaller ones in this guide set (10,733 at level 90, with the totem share counted). Totems expire, so this is one button and not zero. Read \"Verify in game\" before you commit: the two tests that matter take a minute at level 52."
+    "Ember Wyrm is a shapeshifter with a talisman in Wyvern form. Rolling Magma throws a ball that bounces forward and hits an area at every landing. At level 90 it deals 43,707 a hit to a normal Tier 15 monster in Path of Building, with an ordinary talisman. That monster has 24,852 Life and a blue one 49,704. A normal one dies to one hit. About 8 in 10 blue ones need a second hit.",
+    "On bosses Flame Breath does most of the work. It hits about 15 times a second at level 90, moves with you, and runs for 4 seconds before it costs Rage. Rend, the free basic attack, fills the time until it is ready again.",
+    "Defence is Energy Shield. The hit pool in Path of Building is 8,618 at level 65, 17,683 at 78 and 19,522 at 90. Choose this for a mobile build that needs no unique item. Do not choose it if you dislike fighting bosses at close range."
   ],
   "how_it_works": [
     {
-      "title": "Ancestral Bond swaps charges for Spirit",
-      "text": "Ancestral Warrior Totem (level 52, maces only) normally consumes 3 Endurance Charges per totem. Ancestral Bond: \"Your Totem Limit is doubled / No Charge requirement for placing Totems / Totems reserve 75 Spirit each\". Placing has cost no Mana since 1.0. Path of Building counts 68 Spirit per totem, because Ikiaho's Teachings gives Meta Skills 10% reservation efficiency. Spirit decides how many totems you have: one at level 52, two from Act 5."
+      "title": "Wyvern form",
+      "text": "A talisman lets you use the skills of its current form and gives you a basic attack for that form. You can change the form at any time (talisman text). Set it to Wyvern form: Rolling Magma, Flame Breath and Rend only work in that form."
     },
     {
-      "title": "Spirit warriors use your Earthquake",
-      "text": "The totem conjures a spirit warrior every 150% of the socketed skill's attack time. Each warrior uses Earthquake once, with your mace and your passives. Earthquake hits for 125% of weapon damage at gem level 20 and leaves Jagged Ground that erupts as an Aftershock for 666%. The delay is 4 seconds; Short Fuse I makes it 2.4. + to Level of all Melee Skills on mace, gloves and amulet raises the socketed Earthquake: level 28 at the last stage in Path of Building."
+      "title": "Rolling Magma bounces",
+      "text": "The gem text says 3 to 5 chains, so up to six landings at gem level 20, in a line away from you. The ball moves at 7.5 metres per second. One landing reaches 1.8 metres, or about 2.1 with Magnified Area II in Path of Building. Aim through the middle of the pack, and throw the next ball a little to the side."
     },
     {
-      "title": "Totems last 10.4 seconds",
-      "text": "The gem says 8 seconds. Escalating Totems adds 30% and speeds a totem up by 5% per second, to 20%. Placing one takes 0.37 seconds. Ancestral Bond says nothing about duration, so assume totems still expire. Unnamed Heartwood's \"Totems die 6 seconds after their Life is reduced to 0\" delays death from damage; it does not extend the timer. Hinekora's Protection adds \"Your Totems cannot die if they have been Summoned Recently\". Together a totem that a boss destroys should still work for about 10 seconds."
+      "title": "All Physical Damage becomes fire",
+      "text": "Rolling Magma and Flame Breath convert 100% of their Physical Damage to fire (gem text). So the Physical Damage of the talisman, increased Fire Damage and fire penetration all work on the same hit."
     },
     {
-      "title": "You pay for every totem attack",
-      "text": "1.0 rule: the costs of skills used by totems are spent by the player each time. Unnamed Heartwood (50%), Ancestral Boon (30%), Ikiaho's Teachings (10%) and four small nodes (40%) add up to 130% increased cost efficiency, so Earthquake costs 1/2.3 of its price. At the last stage that is 45 Mana per totem attack, plus 12 Life from Relinquish Your Life. Two totems spend 61 to 74 Mana per second against 116.3 regenerated. If Mana runs out the totems stop attacking (inferred)."
+      "title": "Flame Breath, 4 seconds in 10",
+      "text": "It has a 6 second cooldown. Its Rage cost is ignored for the first 4 seconds, then it takes 6 Rage per second (gem text). Our boss figures count 4 seconds of fire and then the full cooldown. If the boss stands still and your Rage is high, hold it longer. You move 30% slower while it runs, and about 39% slower with Deliberation at level 90."
     },
     {
-      "title": "The totems are also your armour",
-      "text": "Ancestral Blockade and two small nodes: 23% of damage from hits is taken from your nearest totem's Life before you (13% until maps). Tawhoa's Cultivation: 1% Life regeneration, +10% to elemental resistances and +1% to their maximum while you have a totem. Rongokurai's Grace halves the bonus damage of critical hits against you. The Lesser Harm makes enemy critical hit chance and enemy hit damage unlucky; Path of Building does not model it."
+      "title": "Rend between two breaths",
+      "text": "Rend costs no Mana and is not in the skill list, because the talisman gives it. If the game lets you put supports on it, use Rage II, Fire Attunement, Heavy Swing and later Heft and Elemental Armament II. Path of Building then gives it 7,789 per second on a boss at level 65 and 38,605 at 90. We count it for 5 of the 6 seconds of cooldown: about 3,900 and 19,300 per second over a whole fight. Without any support it adds about 2,300 and 12,300."
     },
     {
-      "title": "Time of Need uses the rest of the Spirit",
-      "text": "Time of Need (30 Spirit) heals you every 8 to 9 seconds, 628 Life at gem level 20, and removes curses and elemental ailments. Clarity and Vitality supports on it add Mana and Life regeneration for 10 to 20 Spirit each. At the last stage 206 of 214 Spirit is used: 136 for two totems, 70 for Time of Need with Clarity II and Vitality I."
+      "title": "Rage from Eternal Rage",
+      "text": "Each point of Rage gives 1% more Attack Damage. Eternal Rage regenerates 3.5 per second at gem level 14 and 5 at level 20 (gem text), for 100 Spirit. Rage does not decay while it regenerates (patch 0.4.0 notes), so it climbs to the maximum and stays there between packs. Our figures count 30 Rage from level 60. Flame Breath blocks Rage gain while it runs, but spends none in its first 4 seconds."
     },
     {
-      "title": "Levels 1 to 51",
-      "text": "Rolling Slam with a two-hand mace kills; a Shockwave Totem (level 6) switches on your \"while you have a Totem\" passives and draws attacks. Unnamed Heartwood at the first ascension gives a second Shockwave Totem and cuts their cost by a third. Every passive taken on the way is part of the final tree: nothing is refunded."
+      "title": "The first pack without Rage",
+      "text": "Only after a cold start, such as after a login. At level 90 a hit then deals 33,622 in Path of Building and about 17% of normal monsters survive it. After about 4 seconds you have the 19 Rage that bring it to 40,000, and after about 6 seconds all 30. At level 78 the first hit deals 23,177, and more than half of the normal monsters need a second one. At level 65 it deals 8,635 and about 1 in 6 normal monsters survive it. Wait a few seconds before that first pack."
+    },
+    {
+      "title": "The Unseen Path",
+      "text": "It opens passives that only an Oracle can take. Two of its clusters are in this tree: Comradery, and Cower Before the First Ones. Without those seven passives the hit at level 90 falls from 43,707 to 36,052 in Path of Building."
+    },
+    {
+      "title": "Forced Outcome",
+      "text": "Critical hits become inevitable: a hit that is not critical rolls again until it is, and loses half of its critical damage bonus for each extra roll (game text). In Path of Building it lifts the hit at level 90 from 40,989 to 43,707."
+    },
+    {
+      "title": "The Lesser Harm",
+      "text": "Enemy damage rolls and enemy critical hit chance against you are unlucky. Path of Building counts only a little of it: the hit pool is 19,229 without this branch and 19,522 with it."
+    },
+    {
+      "title": "How fast a pack dies",
+      "text": "Our own simulation has 12 monsters spread over a circle with a 4 metre radius. You start 2 metres outside, and the time runs from the key press. One ball hits a monster only once. Standing monsters, careful to plain aim: 4.4 to 5.4 seconds at level 15, 4.4 to 5.0 at 31, 3.1 to 3.8 at 45, 2.8 to 3.4 at 53, 2.3 to 3.0 at 60, 2.2 to 3.0 at 65, 2.9 to 3.5 at 78 and 1.9 to 2.6 at 90. Monsters that walk at you come together: 2.1, 2.0, 1.7, 1.5, 1.3, 1.3, 1.6 and 1.2 seconds. So let a pack notice you first."
+    },
+    {
+      "title": "A pack of blue monsters",
+      "text": "The same simulation with twice the Life. Standing: 6.1 seconds at level 15, 6.0 to 6.1 at 31, 5.5 to 5.9 at 45, 4.5 to 4.8 at 53, 3.7 to 4.1 at 60, 3.8 to 4.2 at 65, 4.1 to 4.6 at 78 and 3.2 to 3.7 at 90. Walking at you: 2.5, 2.5, 2.6, 2.1, 1.8, 1.8, 2.0 and 1.7. At level 90 about 10 of the 12 need a second hit, and two hits always kill."
+    },
+    {
+      "title": "Mana",
+      "text": "A throw costs 173 Mana at level 90. Kills pay it back: 20 Mana each from the Inspiration Rune on the talisman and 24 from each of two rings, so a pack of 12 gives 816. Our simulation throws 4 to 5.2 times at a standing pack, or 690 to 900 Mana, and about 2.8 times at a walking one, or 484. With regeneration of about 35 per second both break even. At level 78 one ring has the modifier: a standing pack costs 690 to 830 and gives back 528 plus about 100. That is a loss of 60 to 200, so press the Mana flask about every third standing pack. Walking packs pay for themselves at every level."
+    },
+    {
+      "title": "What we tried instead",
+      "text": "On an earlier version of this tree with a better talisman at level 90 in Path of Building, Rolling Magma gave 57,458 a hit, Crushing Earth 17,098, Volcano 4,968 per eruption, Lunar Assault 15,858 and Entangle 1,859. None of the others kills a Tier 15 monster in one hit, so none could be the map skill."
     }
   ],
   "strengths": [
-    "One button from level 52, in maps and on bosses. Nothing to aim, no combo and no buff to refresh.",
-    "You stand behind the totems. They take 23% of every hit aimed at you and keep working for about 10 seconds even when destroyed.",
-    "No unique item. The gear is Strength armour, a two-hand mace and Mana regeneration jewellery.",
-    "The leveling tree is the final tree. No respec at any point.",
-    "Elemental resistances are capped from Act 2 with the listed gear, and chaos resistance is 75% at the last stage while a totem stands.",
-    "Mana is planned, not hoped for: every stage lists what the totems spend against what you regenerate.",
-    "Time of Need clears curses and elemental ailments by itself."
+    "One held key in maps, usable while walking.",
+    "One hit kills every normal Tier 15 monster at level 90 once you have 30 Rage, with an ordinary talisman.",
+    "The same skills from Act 1 to the end. There is no switch to another weapon type.",
+    "Flame Breath moves with you, so a boss that walks still burns.",
+    "Flame Breath alone meets our boss targets at level 65 and 90. Rend comes on top.",
+    "Hit pool of 19,522 and largest physical hit 9,268 at level 90 in Path of Building.",
+    "No unique item, no Verisium, no rare drop needed."
   ],
   "weaknesses": [
-    "Unproven. Oracle is about 1% of the self-found ladder and no published 1.0 build uses Ancestral Bond. Two rules the build depends on are untested (see \"Verify in game\").",
-    "Path of Building shows 0 damage at every stage. It can read one Earthquake hit from a totem but cannot add up warriors, totems and Aftershocks. The figures in the stage notes are hand calculations from those hits.",
-    "Damage is late. The Aftershock lands 2.4 seconds after a warrior's slam, about 4 seconds after you place the totem, and only on enemies still standing on the patch. A boss that keeps moving takes only the Impact.",
-    "Totems expire every 10.4 seconds. A boss fight is re-placing two totems and dodging.",
-    "A small hit pool: 2,973 Life and 2,012 Armour at level 90. The 10,733 effective hit pool counts 23% of hits going to a totem; with no totem standing it is about a quarter lower. The largest physical hit you survive is 4,052.",
-    "Mana is fuel. In early maps two totems spend 58 to 70 Mana per second against 73.3 regenerated. Lose a Mana regeneration ring and they stall.",
-    "Spirit is tight: 206 of 214 at the last stage. From Act 5 the plan needs + to Spirit on both amulet and body armour.",
-    "Levels 1 to 51 are an ordinary two-button mace character that is short on Mana.",
-    "Relinquish Your Life makes every totem attack cost you 12 Life at the last stage, 16 to 20 Life per second in all. Regeneration (77.3 per second) covers it."
+    "Flame Breath burns a small area, so a boss that leaves it takes less. If it is out of the fire for 1 second in 4, count about 83,500 per second at level 90 and 16,300 at 65, or 102,800 and 20,200 with Rend.",
+    "Standing packs in Acts 1 and 2 take 4 to 5 seconds by our estimate.",
+    "At level 78 about 1 normal monster in 7 survives the first hit.",
+    "Mana holds about 2 seconds of steady throwing at level 90 when nothing dies.",
+    "Damage depends on the talisman. An old one is felt at once.",
+    "Energy Shield needs a pause to recharge, and chaos damage removes twice as much of it.",
+    "Chaos resistance is only 18% at level 65, and 63% at 78 and 90."
   ],
-  "originality": "The published 1.0 totem build is the Shockwave Totem Warbringer. The Oracle builds in print are a Plant caster and the old Grim Pillars Spell Totem Oracle, which did not survive the 1.0 totem changes. This build is none of them: an Oracle that takes Ancestral Bond to run Ancestral Warrior Totems on Spirit, sockets Earthquake in them, pays the 1.0 totem cost with Unnamed Heartwood, and uses the Warrior-side totem passives (Rongokurai's Grace, Hinekora's Protection) as its defence. The research found no published 1.0 build with Ancestral Bond.",
-  "evidence": "Thin. Oracle is about 1% of self-found characters on poe.ninja, and \"Totem\" is the main-skill trait of 0.6%. Ancestral Warrior Totem is on 36 of 10,422 self-found characters and Shockwave Totem on 152, some of them at level 98. The mechanic texts are confirmed: the 1.0 rule that the player pays totem skill costs, Ancestral Bond, Unnamed Heartwood and the gem text. Path of Building checks the tree, gear, attributes, Spirit and costs at all eight stages. Nothing shows that the combination works in play.",
+  "originality": "Wyvern Oracles are not new. We found Perra's Oil Barrage Wyvern and Oiled Up Wyvern Oracle, papavonfrey's Crit Wyvern Oracle and the Wyvern Oracle Druid League Starter on Mobalytics, and a Rend and Oil Barrage Oracle on maxdps.com. We could read only the last one in full. By a search summary, papavonfrey's guide uses Rolling Magma early to soften packs for Rend. Here Rolling Magma is the map skill at every level, Flame Breath is the boss skill, and Power Charges, Oil Barrage and Pounce are left out. We found no published guide with that pair as its engine.",
+  "evidence": "Oracle is about 1% of self-found ladder characters. In the self-found ladder sample we have, 20 characters use Flame Breath and 8 use Rolling Magma, so both work but are rare. The exact combination on this page is untested. Damage and defence figures come from Path of Building unless the text says otherwise.",
   "verify_in_game": [
     {
-      "claim": "With Spirit for two totems, placing a third replaces the oldest one. The alternative is that the game refuses until a totem expires. Test at level 52: place a totem, walk on, place another.",
-      "status": "unverified",
-      "if_false": "Remove Time of Need and its supports (70 Spirit) so a third totem fits: place two at one pack and one at the next, and the first pair has expired by the pack after. If that is too clumsy, refund Ancestral Bond and play two Shockwave Totems with your own Earthquake: 2 buttons."
-    },
-    {
-      "claim": "Totems placed under Ancestral Bond still expire after their duration (10.4 seconds). The keystone text does not mention duration.",
-      "status": "unverified",
-      "if_false": "Good news: bosses need the totems placed once, and maps only when you move on. Swap Escalating Totems for Unstable Ground."
-    },
-    {
-      "claim": "Each totem reserves 68 Spirit: 75 from Ancestral Bond, less Ikiaho's Teachings' 10% reservation efficiency for Meta Skills. Path of Building counts it this way.",
-      "status": "inferred",
-      "if_false": "At 75 each, two totems are 150. Remove Vitality I from Time of Need (20 Spirit) at every stage from Act 5. Act 4 still fits."
-    },
-    {
-      "claim": "You may have at least two Ancestral Warrior Totems. The gem has no \"Limit\" line, only \"Cannot have more than 10\"; Unnamed Heartwood adds 1 to the maximum, Ancestral Artifice 1 for melee totems, and Ancestral Bond doubles the limit. How these add up is not documented; the build needs two.",
-      "status": "inferred",
-      "if_false": "With one totem the damage halves. Use the Shockwave Totem fallback from the first entry."
-    },
-    {
-      "claim": "Jagged Ground left by a spirit warrior stays and erupts after the warrior disappears, and the patch limit (4 at gem level 20) is shared by all your totems. Two totems with Short Fuse I keep about 4 patches alive.",
-      "status": "unverified",
-      "if_false": "If patches vanish with the warrior, 85% of the damage is gone: socket Sunder in the totem in place of Earthquake and drop Short Fuse I and Unstable Ground. If Aftershocks are skipped because the limit is reached, use Short Fuse II (80% less Detonation Time, 30% less damage)."
-    },
-    {
-      "claim": "Supports in the totem's sockets apply to the socketed Earthquake: Short Fuse I, Heavy Swing and Unstable Ground. Path of Building applies Heavy Swing to it and raises it with + to Level of all Melee Skills. All three list Earthquake as a supported gem.",
-      "status": "inferred",
-      "if_false": "Read the Earthquake tooltip inside the totem. Replace a support that does nothing with Urgent Totems II or Efficiency II."
-    },
-    {
-      "claim": "You pay Mana for each warrior's Earthquake (confirmed by the 1.0 notes), and the Life part from Relinquish Your Life as well (inferred). Costs are Path of Building's: 28 Mana in Acts 4 and 6, 44 in early maps, 45 plus 12 Life at level 90.",
-      "status": "inferred",
-      "if_false": "If Mana runs dry, put Efficiency II (40% less cost) in the totem in place of Unstable Ground or Short Fuse I. If the Life cost hurts, skip Relinquish Your Life and take Sturdy Mind."
-    },
-    {
-      "claim": "A totem whose Life reaches 0 keeps attacking for 6 seconds (Unnamed Heartwood), and cannot reach 0 in its first 4 seconds (Hinekora's Protection, if \"Recently\" is 4 seconds as elsewhere).",
-      "status": "inferred",
-      "if_false": "Nothing to change. Re-place totems sooner on bosses that destroy them."
-    },
-    {
-      "claim": "\"23% of Damage from Hits is taken from your nearest Totem's Life before you\" works at any distance from the totem. Path of Building counts it in the hit pool, with one totem's Life as the buffer.",
-      "status": "inferred",
-      "if_false": "Stand next to a totem instead of far behind it. Without the share the hit pool is about a quarter lower."
-    },
-    {
-      "claim": "Skill Effect Duration does not lengthen totems; only Totem Duration does. Path of Building keeps them separate, which is why Prolonged Duration is not used.",
-      "status": "inferred",
-      "if_false": "Socket Prolonged Duration II in place of Unstable Ground: 35% more duration, about 14 seconds per totem."
-    },
-    {
-      "claim": "Ancestral Artifice allows a third Shockwave Totem in Acts 3 and 4. The gem has the Melee tag; Path of Building counts two.",
-      "status": "unverified",
-      "if_false": "Nothing to change. Two is what the guide assumes."
-    },
-    {
-      "claim": "The two Oracle \"Passive Point\" nodes on the way to The Unseen Path and Entwined Realities each grant one passive point (game data: \"Grants 1 Passive Skill Point\"). The planner on this page does not count them, so you are one point ahead of the list from Act 3 and two from Act 6.",
+      "claim": "A talisman in Wyvern form gives you Rend as its basic attack.",
       "status": "confirmed",
-      "if_false": "Nothing to change."
+      "if_false": "The talisman text says so. If you do not see Rend, change the form of the talisman."
+    },
+    {
+      "claim": "Rend accepts support gems.",
+      "status": "inferred",
+      "if_false": "It then adds about 12,300 per second at level 90 in our sum. The page figure does not count Rend at all."
+    },
+    {
+      "claim": "The cooldown of Flame Breath starts when the channel ends.",
+      "status": "unverified",
+      "if_false": "Then it starts earlier and the boss damage is higher than we say. Nothing to change."
+    },
+    {
+      "claim": "The 4 seconds of Flame Breath do not include its start of about 0.3 seconds.",
+      "status": "unverified",
+      "if_false": "Count about 103,500 per second at level 90 and 20,200 at 65."
+    },
+    {
+      "claim": "Flame Breath pays its Mana once per use and not every second.",
+      "status": "inferred",
+      "if_false": "The data lists a plain Mana cost beside a Rage cost per minute. If it is per second, use the Mana flask during each breath."
+    },
+    {
+      "claim": "Flame Breath burns 2 metres around the point it hits, and reaches further from you than that.",
+      "status": "inferred",
+      "if_false": "The data has a 2 metre burning area and a separate 7 metre radius. If the reach is short, stand next to the boss."
+    },
+    {
+      "claim": "Rage does not decay while Eternal Rage regenerates it.",
+      "status": "confirmed",
+      "if_false": "The 0.4.0 patch notes say so. With no Rage a hit is 33,622 at level 90 and 23,177 at 78 in Path of Building, and Flame Breath alone about 85,600 per second at 90 and 16,700 at 65."
+    },
+    {
+      "claim": "The ball lands about every metre after its first bounce.",
+      "status": "inferred",
+      "if_false": "The data has a bounce range that fits 1 metre. If it lands further apart, packs take longer. Stand so that the first landing is in the middle of the pack."
+    },
+    {
+      "claim": "The three balls of Multishot fly about 12 degrees apart, and each can hit the same monster.",
+      "status": "unverified",
+      "if_false": "The angle is our assumption. Our pack times change little between 12 and 25 degrees. The pack times of Acts 1 and 2 also count each of the three balls as able to hit the same monster. If one throw hits a monster only once, a standing pack takes about 7 to 8 seconds by our simulation: use Elemental Armament I in Act 1 or II in Act 2 instead (5.5 to 6.2 seconds)."
+    },
+    {
+      "claim": "One ball can hit the same monster at more than one landing.",
+      "status": "unverified",
+      "if_false": "Nothing on this page counts on it, and the pack times leave it out. It would only add damage."
     }
   ],
   "guild_handoffs": [
     {
-      "item": "Torchoak Step",
-      "why": "Boots, level 45: \"Your Totems Ignite Enemies within a radius of 2 metres as though dealing Base Fire Damage equal to 160-200% of their maximum Life\", and 20-30% increased Totem Placement speed. A totem has 9,086 Life at the last stage. Optional: the boots have no Life and only fire resistance."
+      "item": "A talisman with two high Physical Damage modifiers",
+      "why": "It is the largest upgrade at every level. Optional: every figure here uses an ordinary one."
     },
     {
-      "item": "Soul Mantle",
-      "why": "Body armour, level 36: +75 to Spirit and +1 to maximum number of Summoned Totems, enough for a third totem. It also curses you when a totem dies; Time of Need removes curses. Optional and risky: it has no Life or resistances, and nobody has checked whether an expiring totem counts as dying."
+      "item": "An amulet with + to Level of all Projectile Skills",
+      "why": "Raises Rolling Magma. Optional."
     }
   ],
   "crafting": [
     {
-      "slot": "Weapon 1",
+      "slot": "Weapon",
       "steps": [
-        "A two-hand mace. All totem damage is weapon damage, so replace it every 8 to 10 levels in the campaign. Check every vendor after each level-up.",
-        "Prefixes: increased Physical Damage (65-84% from item level 16, 85-109% from 33, 110-134% from 46, 135-154% from 60, 155-169% from 75) and added Physical Damage.",
-        "Suffix: + to Level of all Melee Skills (+2 from item level 18, +3 from 36, +4 from 55, +5 from 81). It raises the Earthquake inside the totem.",
-        "On a white mace of the best base you can wield: Orb of Transmutation, Orb of Augmentation, Regal Orb. Put Forgemarks on what you do not want before the first reforge at Varric's bench, then Exalted Orbs.",
-        "Two sockets with Artificer's Orbs, Iron Runes in both. Attack speed is optional: it makes totems attack faster and spend more Mana."
+        "Pick up every talisman of the best base your level allows. Use Orbs of Transmutation and Augmentation until one has increased Physical Damage.",
+        "Use a Regal Orb, then Exalted Orbs. You want added Physical Damage and attack speed.",
+        "Socket an Iron Rune and an Inspiration Rune. The second one pays for Rolling Magma.",
+        "Use quality on the talisman from early maps."
       ]
     },
     {
-      "slot": "Amulet",
+      "slot": "Energy Shield armour",
       "steps": [
-        "Use a Solar Amulet for the +10-15 Spirit implicit as soon as you find one.",
-        "+ to Spirit is a prefix: 30-33 from item level 16, 38-42 from 33, 43-46 from 46, 47-50 from 54. In Act 2 it pays for Time of Need next to Herald of Ash, at level 52 for the first totem.",
-        "Suffixes: increased Mana Regeneration Rate (30-39% from item level 29, 40-49% from 42, 50-59% from 55) and + to Level of all Melee Skills (+1 from 5, +2 from 41, +3 from 75)."
+        "Keep white Intelligence bases with high Energy Shield.",
+        "Essences give you one sure modifier: Life or a resistance.",
+        "Fill gaps in resistance with runes before you replace a piece."
       ]
     },
     {
-      "slot": "Body Armour",
+      "slot": "Amulet and rings",
       "steps": [
-        "A Strength body armour. + to Spirit is a prefix here too: 43-46 from item level 46, 47-50 from 54, 51-53 from 60, 54-56 from 65.",
-        "From Act 5 this modifier decides whether Time of Need fits next to two totems. Transmute and Augment white body armours until it shows, then Regal.",
-        "Then maximum Life and one resistance. Two rune sockets for the resistances you lack."
-      ]
-    },
-    {
-      "slot": "Rings",
-      "steps": [
-        "Ruby and Topaz Rings in Act 2 for the resistance implicit, Prismatic Rings from Act 3.",
-        "One ring carries increased Mana Regeneration Rate from Act 3, both from the first maps (same tiers as the amulet). This is what the totems run on.",
-        "Then maximum Mana, Life and resistances. A Greater resistance essence on a magic ring guarantees 31-35% of one resistance."
-      ]
-    },
-    {
-      "slot": "Helmet, gloves, boots, belt",
-      "steps": [
-        "Strength bases. Life and two resistances on each. Runes in sockets close the last gaps.",
-        "Gloves: + to Level of all Melee Skills (+1 from item level 5, +2 from 41).",
-        "Boots: movement speed. Belt: Life, then Mana.",
-        "From the first maps add chaos resistance (16-19% rolls from item level 56). Hinekora's Protection gives 10% while a totem stands."
-      ]
-    },
-    {
-      "slot": "Gems",
-      "steps": [
-        "Lesser Jeweller's Orb: Rolling Slam in the campaign, then Time of Need.",
-        "Greater Jeweller's Orb: Ancestral Warrior Totem at level 52. It needs four sockets, because Earthquake takes one.",
-        "Perfect Jeweller's Orb: Ancestral Warrior Totem, for Unstable Ground.",
-        "Gemcutter's Prisms: Ancestral Warrior Totem first. The gem data gives +2 seconds of Totem duration at 20% quality."
+        "Check vendors for + to Level of all Projectile Skills from Act 3.",
+        "Keep one ring with Mana per enemy killed at all times, and two at Tier 15."
       ]
     }
   ],
   "endgame": {
-    "atlas": "Favour content where monsters come to you or stand still: Ritual, Breach and boss arenas. Totems placed at your feet do the work. Avoid map modifiers that reduce Mana or Life recovery: Mana is what the totems attack with. Be careful with extra physical damage and extra critical hits, because Armour does little here. Fast open layouts where you never stop are the worst case: every pack costs a new pair of totems and 4 seconds.",
+    "atlas": "Favour content with many monsters in a small space, such as Breach: kills pay your Mana, and monsters that run at you die fastest. Avoid maps with reduced Mana recovery or increased fire resistance on monsters.",
     "upgrades": [
-      "Ancestral Warrior Totem to 20% quality: +2 seconds of duration by the gem data, about 13 seconds per totem.",
-      "Spend the two bonus Oracle passive points the planner does not count: Arohongui's Crescent, then the Jewel Socket next to Hinekora's Protection.",
-      "A better mace: 155%+ increased Physical Damage, higher added Physical Damage, +5 to Level of all Melee Skills (item level 81).",
-      "+3 to Level of all Melee Skills on the amulet (item level 75).",
-      "A third totem in place of Time of Need: three totems reserve 204 of 214 Spirit. You lose the healing and Clarity II, so it needs Efficiency II in place of Unstable Ground. Not checked in Path of Building; test the Jagged Ground limit first.",
-      "Levels 91 to 100: Radial Force, Rustle of the Leaves, then Sturdy Mind.",
-      "Torchoak Step from a guildmate, if one drops."
+      "A Maji Talisman with 160% increased Physical Damage, 42 to 72 added, 110% Elemental Damage with Attacks, 15 maximum Rage and 24% attack speed: 60,686 a hit in Path of Building with 45 Rage, and about 148,500 per second on a boss with Flame Breath alone by the same sum.",
+      "Greater Inspiration Rune: 30 Mana per kill in place of 20.",
+      "More chaos resistance on rings and boots.",
+      "Quality on Flame Breath: up to 1 more second with no Rage cost (gem text).",
+      "Entwined Realities in place of a smaller Oracle branch. Path of Building cannot compute it, so plan it in the game first."
     ],
-    "pinnacle": "The quest Arbiters give unlimited revives; expect a slow fight. Place both totems beside the boss, stand on the far side of them and re-place every 10 seconds or whenever the boss moves. Aftershocks only land if the boss is still on the patch 2.4 seconds after the slam, so the damage comes in its standing phases. By hand from Path of Building's hits, two totems deal at most about 105,000 per second when every Aftershock lands and about 14,000 when none does. Repeatable pinnacle versions are a stretch with 2,973 Life."
+    "pinnacle": "Walk in with full Rage, press Flame Breath at once, then Rend until it is ready again. Save the dodge for the big slams: 9,268 is the largest physical hit you survive in Path of Building. If a phase keeps you away, throw Rolling Magma and use the Mana flask."
   },
   "config": {},
   "stages": [
@@ -213,12 +199,28 @@
       "id": "act1",
       "label": "Act 1",
       "level": 15,
-      "goal": "Level as a two-hand mace character. Get Shockwave Totem at level 6 and Herald of Ash at level 10.",
       "passives": [
-        "Guardian of the Wilds",
-        "Brutal",
-        "Smash",
-        "Tasalio's Torrent"
+        "#50084",
+        "#1143",
+        "#58170",
+        "#61067",
+        "#6898",
+        {
+          "node": 48305,
+          "attr": "Intelligence"
+        },
+        "#37629",
+        "#55933",
+        "#32194",
+        "#36478",
+        "#43014",
+        "#34308",
+        "#50558",
+        "#12462",
+        "#64299",
+        "#28002",
+        "#2955",
+        "#28800"
       ],
       "ascendancy": [],
       "quest": [
@@ -226,77 +228,68 @@
         "Head of the Winter Wolf",
         "Candlemass' Essence"
       ],
-      "passive_notes": "Guardian of the Wilds, Brutal and Smash are plain damage that your totems inherit later. Tasalio's Torrent, taken last, is the first totem notable: 10% of damage as extra cold while you have a totem.",
       "skills": [
         {
-          "gem": "Rolling Slam",
+          "gem": "Rolling Magma",
           "level": 5,
           "supports": [
-            "Brutality I",
-            "Efficiency I"
+            "Multishot I",
+            "Fire Attunement"
           ],
-          "note": "Held: your attack until level 52. Efficiency I is 30% less cost.",
-          "main": true
-        },
-        {
-          "gem": "Shockwave Totem",
-          "level": 5,
-          "supports": [
-            "Magnified Area I"
-          ],
-          "note": "Pressed on rares and bosses from level 6. It lasts 12 seconds, draws attacks and switches on Tasalio's Torrent. You pay for each of its slams."
+          "main": true,
+          "note": "Held: your map button. You can walk while you throw. Chains three times at gem level 5. The talisman must be in Wyvern form."
         },
         {
           "gem": "Herald of Ash",
           "level": 5,
-          "note": "Automatic from level 10, 30 Spirit. Overkills ignite nearby enemies."
+          "note": "Automatic. 30 Spirit. Kills with a lot of damage to spare burn the monsters nearby. Not counted in any figure. Level 5 here."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: MAGIC\nForge Maul\nItem Level: 14\n55% increased Physical Damage\n8% increased Attack Speed",
-          "advice": "Any two-hand mace with increased Physical Damage. Check the vendor at every level-up; a white mace and an Orb of Transmutation are enough."
+          "item": "Rarity: RARE\nEmber Claw\nCinderbark Talisman\nItem Level: 15\nSockets: S\nRune: Lesser Iron Rune\n58% increased Physical Damage\nAdds 6 to 11 Physical Damage\n41% increased Elemental Damage with Attacks",
+          "advice": "Cinderbark Talisman: increased Physical Damage, added Physical Damage, increased Elemental Damage with Attacks. Its Physical Damage comes first: every skill turns it into fire. Socket Lesser Iron Rune."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nIron Cuirass\nItem Level: 13\n+25 to maximum Life\n+12% to Fire Resistance",
-          "advice": "Strength body armour with Life and any resistance."
+          "item": "Rarity: RARE\nEmber Shroud\nHexer's Robe\nItem Level: 13\n+25 to maximum Life\n+12% to Fire Resistance",
+          "advice": "Hexer's Robe: Life, fire resistance. Any Intelligence robe works; take the highest Energy Shield base."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: MAGIC\nRusted Greathelm\nItem Level: 12\n+22 to maximum Life",
-          "advice": "Any helmet with Life."
+          "item": "Rarity: MAGIC\nWicker Tiara\nItem Level: 12\n+22 to maximum Life",
+          "advice": "Wicker Tiara: Life."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nStocky Mitts\nItem Level: 12\n+20 to maximum Life",
-          "advice": "Any gloves with Life."
+          "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 12\n+45 to Accuracy Rating\n+9% to Cold Resistance",
+          "advice": "Sombre Gloves: Accuracy, cold resistance. Accuracy matters: these skills can miss."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: MAGIC\nRough Greaves\nItem Level: 12\n10% increased Movement Speed\n+9% to Cold Resistance",
-          "advice": "Movement speed first, then Life and a resistance."
+          "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 12\n10% increased Movement Speed\n+9% to Lightning Resistance",
+          "advice": "Wrapped Sandals: movement speed, lightning resistance."
         },
         {
           "slot": "Belt",
           "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\n+24 to maximum Life",
-          "advice": "Any belt with Life."
+          "advice": "Rawhide Belt: Life."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: MAGIC\nAzure Amulet\nItem Level: 12\nImplicits: 1\n24% increased Mana Regeneration Rate\n+8 to Strength",
-          "advice": "Azure Amulet for the Mana regeneration implicit. Any useful modifier."
+          "item": "Rarity: MAGIC\nAmber Amulet\nItem Level: 12\nImplicits: 1\n+13 to Strength\n+18 to maximum Mana\n+10 to Intelligence",
+          "advice": "Amber Amulet: maximum Mana, Intelligence."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 10\nImplicits: 1\n+25 to maximum Mana\n+9% to Lightning Resistance",
-          "advice": "Lazuli Ring for Mana, with any resistance."
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 12\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n13% increased Fire Damage\nGain 4 Mana per enemy killed",
+          "advice": "Iron Ring: increased Fire Damage, Mana per enemy killed."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+18 to maximum Life",
-          "advice": "Iron Ring for attack damage, with Life."
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 12\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n13% increased Fire Damage\n+9% to Fire Resistance",
+          "advice": "Iron Ring: increased Fire Damage, fire resistance."
         },
         {
           "slot": "Flask 1",
@@ -306,37 +299,90 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
-          "advice": "Mana flask. Rolling Slam is expensive at this level; drink freely."
+          "advice": "Mana flask. Use it when a boss fight runs long. Upgrade the base each act."
         }
       ],
+      "config": {},
+      "goal": "Get Rolling Magma at level 6 and let it clear.",
+      "passive_notes": "Short path to attack, area and general damage: Guardian of the Wilds, Personal Touch and Harbinger of Disaster.",
       "gear_priorities": [
-        "A two-hand mace with increased Physical Damage. Replace it whenever a vendor has a better one.",
-        "Life on every piece.",
-        "Mana regeneration: an Azure Amulet, and a Lazuli Ring for Mana.",
-        "Any resistance. Movement speed on boots."
+        "A talisman with Physical Damage, set to Wyvern form.",
+        "Mana per enemy killed on a ring.",
+        "Life on everything else."
       ],
       "notes": [
-        "Buttons: 1 while clearing (hold Rolling Slam), 2 on rares and bosses (place Shockwave Totem first).",
-        "Equip the first two-hand mace you find or can buy. Cut Rolling Slam from your first Uncut Skill Gem.",
-        "Rolling Slam costs 20 Mana with Efficiency I, and you regenerate 7.3 per second. Use the Mana flask freely.",
-        "Gembloom Skull gives 30 Spirit: turn on Herald of Ash at level 10.",
-        "Path of Building prints 0 for Rolling Slam because its default view is the skill header, not the two slams. This is true in Acts 1 to 3."
-      ],
-      "config": {}
+        "Buttons: 1 in maps, 1 on bosses.",
+        "Set the talisman to Wyvern form: its form can be changed at any time, and Rolling Magma, Flame Breath and Rend only work in that form.",
+        "Multishot I throws three balls and lowers the damage of each. In our simulation a standing pack takes 4.4 to 5.4 seconds with it and 5.0 to 6.2 with Elemental Armament I, for a 12 degree angle that we assume. This needs each ball to hit the same monster separately, which is unverified: if one throw hits a monster only once, a pack takes about 7 to 8 seconds, so use Elemental Armament I instead.",
+        "On a boss hold Rend, which is free: 279 per second against a boss of level 15 in Path of Building with Rage I and Fire Attunement on it. One ball of Rolling Magma gives 163. The page figure is one ball against a level 82 boss.",
+        "Mana: about 23 seconds of steady throwing. A standing pack takes 72 to 85 and about 80 comes back. A walking one leaves you with more."
+      ]
     },
     {
       "id": "act2",
       "label": "Act 2",
       "level": 31,
-      "goal": "Ascend at about level 22 for Unnamed Heartwood, cap resistances and add Time of Need at level 26.",
       "passives": [
-        "Crushing Verdict",
-        "Valako's Tempest",
-        "Ngamahu's Scorching",
-        "#22975"
+        "#55308",
+        {
+          "node": 49938,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 49357,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 38856,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 50423,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 46358,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 30979,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 44733,
+          "attr": "Intelligence"
+        },
+        "#1433",
+        "#43893",
+        "#55101",
+        "#58016",
+        "#31238",
+        "#39540",
+        "#48552",
+        {
+          "node": 44495,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 50104,
+          "attr": "Dexterity"
+        },
+        {
+          "node": 47168,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 54521,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 45885,
+          "attr": "Intelligence"
+        },
+        "#23091"
       ],
       "ascendancy": [
-        "Unnamed Heartwood"
+        "The Unseen Path"
       ],
       "quest": [
         "Sisters of Garukhan",
@@ -345,84 +391,69 @@
           "choice": "Kabala Clan Relic"
         }
       ],
-      "passive_notes": "Crushing Verdict first: 50% increased Attack Damage that is always on, for 5% reduced attack speed. Valako's Tempest and Ngamahu's Scorching add 10% of damage as extra lightning and fire while you have a totem. Unnamed Heartwood: a second totem, totem skills at 50% better cost efficiency.",
       "skills": [
         {
-          "gem": "Rolling Slam",
+          "gem": "Rolling Magma",
           "level": 9,
           "supports": [
-            "Brutality II",
-            "Mana Leech",
-            "Efficiency I"
+            "Multishot II",
+            "Fire Attunement",
+            "Magnified Area I"
           ],
-          "note": "Held. Mana Leech returns 8% of the physical damage as Mana.",
-          "main": true
-        },
-        {
-          "gem": "Shockwave Totem",
-          "level": 9,
-          "supports": [
-            "Urgent Totems I",
-            "Hardy Totems I"
-          ],
-          "note": "Pressed on rares, big packs and bosses. Two totems after the first ascension. Urgent Totems I places them 80% faster; Hardy Totems I keeps them alive as decoys."
+          "main": true,
+          "note": "Held: your map button. You can walk while you throw. Each ball lands several times as it bounces forward."
         },
         {
           "gem": "Herald of Ash",
           "level": 9,
-          "note": "Automatic, 30 Spirit."
-        },
-        {
-          "gem": "Time of Need",
-          "level": 8,
-          "note": "Automatic from level 26, 30 Spirit. Heals you and removes curses and elemental ailments every 9 seconds."
+          "note": "Automatic. 30 Spirit. Kills with a lot of damage to spare burn the monsters nearby. Not counted in any figure. Stays at level 9 for its Strength need."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Thunder\nTemple Maul\nItem Level: 29\n72% increased Physical Damage\nAdds 8 to 16 Physical Damage\n9% increased Attack Speed",
-          "advice": "Two-hand mace with increased Physical Damage (65-84% from item level 16) and added Physical Damage. Replace it every 8 to 10 levels."
+          "item": "Rarity: RARE\nEmber Claw\nFrenzied Talisman\nItem Level: 31\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Inspiration Rune\n74% increased Physical Damage\nAdds 9 to 17 Physical Damage\n58% increased Elemental Damage with Attacks",
+          "advice": "Frenzied Talisman: increased Physical Damage, added Physical Damage, increased Elemental Damage with Attacks. Its Physical Damage comes first: every skill turns it into fire. Socket Lesser Iron Rune and Lesser Inspiration Rune."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nSteel Plate\nItem Level: 28\nSockets: S S\nRune: Lesser Glacial Rune\nRune: Lesser Storm Rune\n+46 to maximum Life\n+18% to Fire Resistance\n+14 to Strength",
-          "advice": "Life and a resistance. Two sockets with Artificer's Orbs; Lesser runes for the resistances you lack."
+          "item": "Rarity: RARE\nEmber Shroud\nKeth Raiment\nItem Level: 28\nSockets: S S\nRune: Lesser Glacial Rune\nRune: Lesser Storm Rune\n+46 to maximum Life\n34% increased Energy Shield\n+18% to Fire Resistance",
+          "advice": "Keth Raiment: Life, increased Energy Shield, fire resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Lesser Glacial Rune and Lesser Storm Rune."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nBrood Crest\nWrapped Greathelm\nItem Level: 26\nSockets: S\nRune: Lesser Desert Rune\n+34 to maximum Life\n+18% to Lightning Resistance\n+17% to Fire Resistance",
-          "advice": "Strength helmet with Life and two resistances. A rune in the socket for whichever resistance is lowest."
+          "item": "Rarity: RARE\nDoom Crown\nChain Tiara\nItem Level: 28\nSockets: S\nRune: Lesser Desert Rune\n+45 to maximum Life\n+18% to Fire Resistance\n+17% to Lightning Resistance",
+          "advice": "Chain Tiara: Life, fire resistance, lightning resistance. Socket Lesser Desert Rune."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nHate Grip\nTempered Mitts\nItem Level: 26\n+32 to maximum Life\n+17% to Cold Resistance\n+1 to Level of all Melee Skills",
-          "advice": "Life, a resistance and + to Level of all Melee Skills (+1 from item level 5, +2 from 41)."
+          "item": "Rarity: RARE\nDoom Grip\nJewelled Gloves\nItem Level: 28\nSockets: S\nRune: Lesser Glacial Rune\n+100 to Accuracy Rating\n+42 to maximum Life\nGain 7 Mana per enemy killed",
+          "advice": "Jewelled Gloves: Accuracy, Life, Mana per enemy killed. Socket Lesser Glacial Rune. Accuracy matters: these skills can miss."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nStorm Trail\nBronze Greaves\nItem Level: 26\n15% increased Movement Speed\n+18% to Fire Resistance\n+30 to maximum Life",
-          "advice": "Movement speed first, then Life and a resistance."
+          "item": "Rarity: RARE\nDoom Tread\nSilk Slippers\nItem Level: 28\nSockets: S\nRune: Lesser Storm Rune\n15% increased Movement Speed\n+18% to Fire Resistance\n+18% to Cold Resistance",
+          "advice": "Silk Slippers: movement speed, fire resistance, cold resistance. Socket Lesser Storm Rune."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRune Cord\nPlate Belt\nItem Level: 27\nImplicits: 1\n+150 to Armour\n+45 to maximum Life\n+17% to Cold Resistance\n+18% to Lightning Resistance",
-          "advice": "Life and resistances. A Sinew Belt adds Strength."
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 27\nImplicits: 1\n+150 to Armour\n+45 to maximum Life\n+17% to Cold Resistance\n+18% to Lightning Resistance",
+          "advice": "Plate Belt: Life, cold resistance, lightning resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nAzure Amulet\nItem Level: 27\nImplicits: 1\n24% increased Mana Regeneration Rate\n+32 to Spirit\n+12 to Strength",
-          "advice": "+ to Spirit (30-33 from item level 16) on any amulet: it pays for Time of Need at level 26. Check vendors after every level-up."
+          "item": "Rarity: RARE\nDoom Chain\nAzure Amulet\nItem Level: 27\nImplicits: 1\n25% increased Mana Regeneration Rate\n+42 to maximum Life\n+16 to Strength\n25% increased Mana Regeneration Rate",
+          "advice": "Azure Amulet: Life, Strength, Mana regeneration."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nViper Loop\nRuby Ring\nItem Level: 26\nImplicits: 1\n+25% to Fire Resistance\n+35 to maximum Mana\n+5% to all Elemental Resistances\n+15% to Cold Resistance",
-          "advice": "Ruby Ring: fire resistance implicit, more resistances and Mana."
+          "item": "Rarity: RARE\nDoom Loop\nLazuli Ring\nItem Level: 26\nImplicits: 1\n+25 to maximum Mana\n17% increased Fire Damage\nGain 7 Mana per enemy killed\n+17% to Cold Resistance",
+          "advice": "Lazuli Ring: increased Fire Damage, Mana per enemy killed, cold resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nGale Coil\nTopaz Ring\nItem Level: 26\nImplicits: 1\n+25% to Lightning Resistance\n+32 to maximum Life\n+16% to Cold Resistance",
-          "advice": "Topaz Ring: lightning resistance implicit, cold resistance and Life."
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 26\nImplicits: 1\n+25% to Lightning Resistance\n17% increased Fire Damage\n+16% to Cold Resistance\n+16% to Fire Resistance",
+          "advice": "Topaz Ring: increased Fire Damage, cold resistance, fire resistance."
         },
         {
           "slot": "Flask 1",
@@ -432,60 +463,56 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
-          "advice": "Mana flask. You will use it: every totem attack is paid from your Mana. Upgrade the base each act."
+          "advice": "Mana flask. Use it when a boss fight runs long. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "advice": "Removes Freeze by itself."
         }
       ],
+      "config": {},
+      "goal": "Third socket and the first Oracle points.",
+      "passive_notes": "Sling Shots and All Natural for damage. The Unseen Path opens the clusters you take in Act 3.",
       "gear_priorities": [
-        "Resistances to 75% for the -10% penalty: Ruby and Topaz Rings plus one resistance per armour piece.",
-        "+ to Spirit on the amulet (30-33 from item level 16). It pays for Time of Need next to Herald of Ash: 60 of 62 Spirit.",
-        "A new two-hand mace every 8 to 10 levels.",
-        "Life, then Mana on a ring."
+        "Talisman: Physical Damage first.",
+        "Fire, cold and lightning resistance.",
+        "Mana per enemy killed.",
+        "Accuracy on gloves."
       ],
       "notes": [
-        "Buttons: 1 while clearing, 2 on rares, big packs and bosses.",
-        "Level 16: add Mana Leech to Rolling Slam and upgrade to Brutality II. Leech pays for the slam in packs; on a lone boss use the Mana flask (35 Mana per slam, 11.5 regenerated per second).",
-        "After the Trial of the Sekhemas you may have two Shockwave Totems. Their slams cost Mana too: place them for fights, not for every pack.",
-        "Level 26: Time of Need, if the amulet has Spirit. Otherwise keep Herald of Ash alone.",
-        "Clan Relics: take the Kabala Clan Relic for the charm slot."
-      ],
-      "config": {}
+        "Buttons: 1 in maps, 1 on bosses.",
+        "Multishot II takes the place of Elemental Armament: a standing pack takes 4.4 to 5.0 seconds in our simulation instead of 5.2 to 6.2. This needs each ball to hit the same monster separately, which is unverified: if one throw hits a monster only once, a pack takes about 7 to 8 seconds, so use Elemental Armament II instead.",
+        "On a boss hold Rend: 620 per second against a boss of level 31 in Path of Building with Rage I and Fire Attunement on it. One ball of Rolling Magma gives 536 and costs Mana. The page figure is one ball against a level 82 boss.",
+        "Mana: about 21 seconds of steady throwing. A standing pack takes 160 to 195 and gives back 288."
+      ]
     },
     {
       "id": "act3",
       "label": "Act 3",
       "level": 45,
-      "goal": "Second ascension, Mana regeneration on a ring and the amulet, and the Intelligence the later gems need.",
       "passives": [
-        "Nimble Strength",
-        "Ancestral Artifice",
-        "Tawhoa's Cultivation",
-        "Ramako's Solstice",
-        {
-          "node": 37629,
-          "attr": "Intelligence"
-        },
-        {
-          "node": 55933,
-          "attr": "Intelligence"
-        },
-        {
-          "node": 32194,
-          "attr": "Intelligence"
-        },
-        "#28002",
-        "#49938",
-        {
-          "node": 30494,
-          "attr": "Intelligence"
-        }
+        "#15580",
+        "#61977",
+        "#61471",
+        "#49153",
+        "#29432",
+        "#4061",
+        "#27491",
+        "#25570",
+        "#37694",
+        "#12940",
+        "#39515",
+        "#23450",
+        "#558",
+        "#11366",
+        "#63021",
+        "#39228",
+        "#62603",
+        "#19715"
       ],
       "ascendancy": [
-        "The Unseen Path"
+        "The Lesser Harm"
       ],
       "quest": [
         "Gemrot Skull",
@@ -495,141 +522,138 @@
           "choice": "Venom Draught of Clarity"
         }
       ],
-      "passive_notes": "Nimble Strength gives Accuracy equal to Strength; you have no Dexterity. Ancestral Artifice leads to Tawhoa's Cultivation: 1% Life regeneration, +10% elemental resistances and +1% to their maximum while you have a totem. Ramako's Solstice is attack speed. Four Intelligence nodes are for Time of Need and the blue supports. The Unseen Path unlocks the hidden passives you take in maps.",
       "skills": [
         {
-          "gem": "Rolling Slam",
+          "gem": "Rolling Magma",
           "level": 11,
           "supports": [
-            "Brutality II",
-            "Mana Leech",
-            "Efficiency I"
+            "Elemental Armament II",
+            "Fire Attunement",
+            "Magnified Area II"
           ],
-          "note": "Held. Still your damage.",
-          "main": true
-        },
-        {
-          "gem": "Shockwave Totem",
-          "level": 11,
-          "supports": [
-            "Escalating Totems",
-            "Urgent Totems I",
-            "Hardy Totems I"
-          ],
-          "note": "Pressed on rares, big packs and bosses. Two totems, 15.6 seconds each with Escalating Totems."
+          "main": true,
+          "note": "Held: your map button. You can walk while you throw. Each ball lands several times as it bounces forward."
         },
         {
           "gem": "Herald of Ash",
-          "level": 11,
-          "note": "Automatic, 30 Spirit. Remove it at level 52: the first Ancestral Warrior Totem needs the Spirit."
+          "level": 9,
+          "note": "Automatic. 30 Spirit. Kills with a lot of damage to spare burn the monsters nearby. Not counted in any figure. Stays at level 9 for its Strength need."
         },
         {
           "gem": "Time of Need",
           "level": 11,
-          "supports": [
-            "Clarity I",
-            "Vitality I"
-          ],
-          "note": "Automatic, 60 Spirit with Clarity I (30% increased Mana regeneration) and Vitality I (1% of Life per second)."
+          "note": "Automatic. 30 Spirit. Heals you and removes curses and ailments every few seconds."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Thunder\nPointed Maul\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n95% increased Physical Damage\nAdds 13 to 23 Physical Damage\n15% increased Attack Speed",
-          "advice": "Same priorities, near your level. Two sockets with Artificer's Orbs and an Iron Rune in each."
+          "item": "Rarity: RARE\nEmber Claw\nVicious Talisman\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Inspiration Rune\n96% increased Physical Damage\nAdds 13 to 23 Physical Damage\n78% increased Elemental Damage with Attacks",
+          "advice": "Vicious Talisman: increased Physical Damage, added Physical Damage, increased Elemental Damage with Attacks. Its Physical Damage comes first: every skill turns it into fire. Socket Iron Rune and Inspiration Rune."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nVaal Cuirass\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+70 to maximum Life\n+23% to Fire Resistance\n+18 to Strength",
-          "advice": "Life, a resistance and Strength. Runes in both sockets."
+          "item": "Rarity: RARE\nEmber Shroud\nAltar Robe\nItem Level: 42\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+85 to maximum Life\n48% increased Energy Shield\n+23% to Fire Resistance",
+          "advice": "Altar Robe: Life, increased Energy Shield, fire resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Glacial Rune and Storm Rune."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nBrood Crest\nElite Greathelm\nItem Level: 40\nSockets: S\nRune: Desert Rune\n+65 to maximum Life\n+23% to Lightning Resistance\n+22% to Cold Resistance",
-          "advice": "Strength helmet with Life and two resistances. A rune in the socket for whichever resistance is lowest."
+          "item": "Rarity: RARE\nDoom Crown\nGold Circlet\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+82 to maximum Life\n+23% to Cold Resistance\n+23% to Lightning Resistance",
+          "advice": "Gold Circlet: Life, cold resistance, lightning resistance. Socket Desert Rune."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nHate Grip\nMoulded Mitts\nItem Level: 40\nSockets: S\nRune: Storm Rune\n+62 to maximum Life\n+22% to Cold Resistance\n+1 to Level of all Melee Skills",
-          "advice": "Life, a resistance and + to Level of all Melee Skills (+1 from item level 5, +2 from 41)."
+          "item": "Rarity: RARE\nDoom Grip\nIntricate Gloves\nItem Level: 42\nSockets: S\nRune: Body Rune\n+145 to Accuracy Rating\n+82 to maximum Life\nGain 12 Mana per enemy killed",
+          "advice": "Intricate Gloves: Accuracy, Life, Mana per enemy killed. Socket Body Rune. Accuracy matters: these skills can miss."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nStorm Trail\nStone Greaves\nItem Level: 40\nSockets: S\nRune: Glacial Rune\n20% increased Movement Speed\n+23% to Fire Resistance\n+60 to maximum Life",
-          "advice": "Movement speed first, then Life and a resistance."
+          "item": "Rarity: RARE\nDoom Tread\nFeathered Sandals\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n49% increased Energy Shield\n+23% to Fire Resistance",
+          "advice": "Feathered Sandals: movement speed, increased Energy Shield, fire resistance. Socket Storm Rune."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRune Cord\nSinew Belt\nItem Level: 40\nImplicits: 1\n+17 to Strength\n+70 to maximum Life\n+22% to Lightning Resistance",
-          "advice": "Life and resistances. A Sinew Belt adds Strength."
-        },
-        {
-          "slot": "Ring 1",
-          "item": "Rarity: RARE\nViper Loop\nPrismatic Ring\nItem Level: 40\nImplicits: 1\n+8% to all Elemental Resistances\n+60 to maximum Mana\n25% increased Mana Regeneration Rate\n+22% to Fire Resistance",
-          "advice": "Prismatic Ring with increased Mana Regeneration Rate, maximum Mana and a resistance. This ring feeds the totems."
-        },
-        {
-          "slot": "Ring 2",
-          "item": "Rarity: RARE\nGale Coil\nPrismatic Ring\nItem Level: 40\nImplicits: 1\n+8% to all Elemental Resistances\n+45 to maximum Life\n+22% to Cold Resistance\n+22% to Lightning Resistance",
-          "advice": "Prismatic Ring with Life and two resistances."
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 42\nImplicits: 1\n+160 to Armour\n+82 to maximum Life\n+22% to Cold Resistance\n+23% to Lightning Resistance",
+          "advice": "Plate Belt: Life, cold resistance, lightning resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 40\nImplicits: 1\n+12 to Spirit\n+40 to Spirit\n32% increased Mana Regeneration Rate\n+7% to all Elemental Resistances",
-          "advice": "Solar Amulet (+10-15 Spirit) with + to Spirit and increased Mana Regeneration Rate."
+          "item": "Rarity: RARE\nDoom Chain\nAzure Amulet\nItem Level: 45\nImplicits: 1\n25% increased Mana Regeneration Rate\n+72 to maximum Life\n+22 to Strength\n+2 to Level of all Projectile Skills",
+          "advice": "Azure Amulet: Life, Strength, + to Level of all Projectile Skills. The Projectile levels raise Rolling Magma."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 45\nImplicits: 1\n+25% to Fire Resistance\n21% increased Fire Damage\nGain 17 Mana per enemy killed\n+22% to Cold Resistance",
+          "advice": "Ruby Ring: increased Fire Damage, Mana per enemy killed, cold resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n21% increased Fire Damage\n+72 to maximum Life\n+22% to Cold Resistance",
+          "advice": "Topaz Ring: increased Fire Damage, Life, cold resistance."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 42",
+          "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 40",
           "advice": "Life flask. Upgrade the base each act."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 42",
-          "advice": "Mana flask. You will use it: every totem attack is paid from your Mana. Upgrade the base each act."
+          "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 40",
+          "advice": "Mana flask. Use it when a boss fight runs long. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "advice": "Removes Freeze by itself."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": "Stone Charm: breaks Stun by itself."
+          "advice": "Breaks Stun by itself."
         }
       ],
+      "config": {},
+      "goal": "The two hidden clusters and fire penetration.",
+      "passive_notes": "Comradery and Cower Before the First Ones need The Unseen Path. Volcanic Skin and Cremation give extra fire damage and penetration. Heavy Buffer is the first Energy Shield. The Lesser Harm makes enemy damage unlucky.",
       "gear_priorities": [
-        "Resistances to 75% for the -20% penalty: Prismatic Rings and runes in every socket.",
-        "Increased Mana Regeneration Rate on one ring and the amulet. Take Venom Draught of Clarity: 25% increased Mana Regeneration Rate.",
-        "A Solar Amulet with + to Spirit: 112 Spirit in all.",
-        "A two-hand mace near your level with two Iron Runes.",
-        "Life on every armour piece."
+        "A new talisman.",
+        "+2 to Level of all Projectile Skills on the amulet.",
+        "Resistances at 75%.",
+        "Life."
       ],
       "notes": [
-        "Buttons: 1 while clearing, 2 on rares, big packs and bosses.",
-        "Level 33: Escalating Totems on Shockwave Totem. A totem now lasts 15.6 seconds.",
-        "Time of Need takes Clarity I and Vitality I: 60 Spirit. With Herald of Ash that is 90 of 112.",
-        "Keep one totem standing in fights. The listed resistances do not count Tawhoa's Cultivation; with a totem up you have 10% to spare.",
-        "The Passive Point node before The Unseen Path grants a passive point this page does not count: take the next passive on the list one level early.",
-        "Rolling Slam costs 41 Mana; you regenerate 29.8 per second before leech."
-      ],
-      "config": {}
+        "Buttons: 1 in maps, 2 on bosses.",
+        "Elemental Armament II replaces Multishot II: one ball now kills a normal monster.",
+        "Against a boss of level 45 Rolling Magma deals 5,077 per second and Rend 2,610 in Path of Building.",
+        "Mana: about 6 seconds of steady throwing on a boss. A standing pack takes 270 to 330 and gives back 588."
+      ]
     },
     {
       "id": "act4",
       "label": "Act 4",
       "level": 53,
-      "goal": "At level 52 take Ancestral Bond and switch to one Ancestral Warrior Totem. This is where the build starts.",
       "passives": [
+        "#18465",
         {
-          "node": 32474,
+          "node": 23382,
           "attr": "Intelligence"
         },
-        "Ancestral Bond",
-        "Ikiaho's Teachings",
-        "#48979"
+        "#9884",
+        "#38696",
+        "#54868",
+        "#14265",
+        {
+          "node": 59093,
+          "attr": "Strength"
+        },
+        {
+          "node": 4140,
+          "attr": "Intelligence"
+        },
+        "#57273",
+        "#33562",
+        "#27611",
+        "#26104"
       ],
       "ascendancy": [],
       "quest": [
@@ -651,88 +675,86 @@
           "choice": "Rakiata's Lesson"
         }
       ],
-      "passive_notes": "Seven attribute nodes lead to Ancestral Bond. Do not allocate the keystone until the Ancestral Warrior Totem gem is cut: with it every Shockwave Totem would reserve 75 Spirit. Ikiaho's Teachings and two small nodes behind it give 26% cost efficiency for totem skills and 10% reservation efficiency for the totem.",
       "skills": [
         {
-          "gem": "Ancestral Warrior Totem",
+          "gem": "Rolling Magma",
           "level": 13,
-          "count": 1,
           "supports": [
-            {
-              "gem": "Earthquake",
-              "level": 13
-            },
-            "Escalating Totems",
-            "Short Fuse I",
-            "Heavy Swing"
+            "Elemental Armament II",
+            "Fire Attunement",
+            "Elemental Focus",
+            "Magnified Area II"
           ],
           "main": true,
-          "note": "Pressed: one totem per pack, 10.4 seconds. Reserves 68 Spirit while it stands. Earthquake is socketed inside it; the three supports need four sockets in all."
+          "note": "Held: your map button. You can walk while you throw. Each ball lands several times as it bounces forward."
         },
         {
-          "gem": "Rolling Slam",
+          "gem": "Flame Breath",
           "level": 13,
           "supports": [
-            "Brutality II",
-            "Mana Leech",
-            "Efficiency I"
+            "Elemental Armament II",
+            "Fire Attunement",
+            "Elemental Penetration",
+            "Elemental Focus"
           ],
-          "note": "Optional second button until the second totem in Act 5. 64 Mana per use."
+          "note": "Boss button. Press it whenever it is ready and keep the key down for at least 4 seconds. Keep the boss inside the burning area. 6 second cooldown."
+        },
+        {
+          "gem": "Herald of Ash",
+          "level": 9,
+          "note": "Automatic. 30 Spirit. Kills with a lot of damage to spare burn the monsters nearby. Not counted in any figure. Stays at level 9 for its Strength need."
         },
         {
           "gem": "Time of Need",
-          "level": 13,
-          "supports": [
-            "Clarity I"
-          ],
-          "note": "Automatic, 40 Spirit with Clarity I."
+          "level": 12,
+          "note": "Automatic. 30 Spirit. Heals you and removes curses and ailments every few seconds."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Thunder\nTotemic Greatclub\nItem Level: 52\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\n+3 to Level of all Melee Skills",
-          "advice": "+3 to Level of all Melee Skills (suffix, from item level 36) with physical damage. The levels raise the Earthquake inside the totem."
+          "item": "Rarity: RARE\nEmber Claw\nVicious Talisman\nItem Level: 53\nSockets: S S\nRune: Iron Rune\nRune: Inspiration Rune\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\n92% increased Elemental Damage with Attacks",
+          "advice": "Vicious Talisman: increased Physical Damage, added Physical Damage, increased Elemental Damage with Attacks. Its Physical Damage comes first: every skill turns it into fire. Socket Iron Rune and Inspiration Rune."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nVaal Cuirass\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+70 to maximum Life\n+23% to Fire Resistance\n+18 to Strength",
-          "advice": "Keep the Act 3 piece. Start looking for + to Spirit on a Strength body armour (43-46 from item level 46)."
+          "item": "Rarity: RARE\nEmber Shroud\nCursespeaker's Robe\nItem Level: 52\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+108 to maximum Life\n61% increased Energy Shield\n+28% to Fire Resistance",
+          "advice": "Cursespeaker's Robe: Life, increased Energy Shield, fire resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Glacial Rune and Storm Rune."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nBrood Crest\nElite Greathelm\nItem Level: 40\nSockets: S\nRune: Desert Rune\n+65 to maximum Life\n+23% to Lightning Resistance\n+22% to Cold Resistance",
-          "advice": "Strength helmet with Life and two resistances. A rune in the socket for whichever resistance is lowest."
+          "item": "Rarity: RARE\nDoom Crown\nJade Tiara\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+105 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+          "advice": "Jade Tiara: Life, cold resistance, lightning resistance. Socket Desert Rune."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nHate Grip\nMoulded Mitts\nItem Level: 40\nSockets: S\nRune: Storm Rune\n+62 to maximum Life\n+22% to Cold Resistance\n+1 to Level of all Melee Skills",
-          "advice": "Life, a resistance and + to Level of all Melee Skills (+1 from item level 5, +2 from 41)."
+          "item": "Rarity: RARE\nDoom Grip\nEmbellished Gloves\nItem Level: 52\nSockets: S\nRune: Body Rune\n+200 to Accuracy Rating\n+105 to maximum Life\nGain 17 Mana per enemy killed",
+          "advice": "Embellished Gloves: Accuracy, Life, Mana per enemy killed. Socket Body Rune. Accuracy matters: these skills can miss."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nStorm Trail\nStone Greaves\nItem Level: 40\nSockets: S\nRune: Glacial Rune\n20% increased Movement Speed\n+23% to Fire Resistance\n+60 to maximum Life",
-          "advice": "Movement speed first, then Life and a resistance."
+          "item": "Rarity: RARE\nDoom Tread\nBangled Sandals\nItem Level: 52\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n61% increased Energy Shield\n+28% to Fire Resistance",
+          "advice": "Bangled Sandals: movement speed, increased Energy Shield, fire resistance. Socket Storm Rune."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRune Cord\nSinew Belt\nItem Level: 40\nImplicits: 1\n+17 to Strength\n+70 to maximum Life\n+22% to Lightning Resistance",
-          "advice": "Life and resistances. A Sinew Belt adds Strength."
-        },
-        {
-          "slot": "Ring 1",
-          "item": "Rarity: RARE\nViper Loop\nPrismatic Ring\nItem Level: 40\nImplicits: 1\n+8% to all Elemental Resistances\n+60 to maximum Mana\n25% increased Mana Regeneration Rate\n+22% to Fire Resistance",
-          "advice": "Prismatic Ring with increased Mana Regeneration Rate, maximum Mana and a resistance. This ring feeds the totems."
-        },
-        {
-          "slot": "Ring 2",
-          "item": "Rarity: RARE\nGale Coil\nPrismatic Ring\nItem Level: 40\nImplicits: 1\n+8% to all Elemental Resistances\n+45 to maximum Life\n+22% to Cold Resistance\n+22% to Lightning Resistance",
-          "advice": "Prismatic Ring with Life and two resistances."
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 50\nImplicits: 1\n+160 to Armour\n+105 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
+          "advice": "Plate Belt: Life, cold resistance, lightning resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 50\nImplicits: 1\n+12 to Spirit\n+44 to Spirit\n42% increased Mana Regeneration Rate\n+10% to all Elemental Resistances",
-          "advice": "Solar Amulet with + to Spirit (43-46 from item level 46) and Mana regeneration. One totem and Time of Need with Clarity I need 108 Spirit."
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 50\nImplicits: 1\n+13 to Strength\n+90 to maximum Life\n29% increased maximum Energy Shield\n+2 to Level of all Projectile Skills",
+          "advice": "Amber Amulet: Life, increased maximum Energy Shield, + to Level of all Projectile Skills. The Projectile levels raise Rolling Magma."
+        },
+        {
+          "slot": "Ring 1",
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n26% increased Fire Damage\nGain 17 Mana per enemy killed\n+28% to Cold Resistance",
+          "advice": "Ruby Ring: increased Fire Damage, Mana per enemy killed, cold resistance."
+        },
+        {
+          "slot": "Ring 2",
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n26% increased Fire Damage\n+105 to maximum Life\n+13% to Chaos Resistance",
+          "advice": "Topaz Ring: increased Fire Damage, Life, chaos resistance."
         },
         {
           "slot": "Flask 1",
@@ -742,575 +764,637 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
-          "advice": "Mana flask. You will use it: every totem attack is paid from your Mana. Upgrade the base each act."
+          "advice": "Mana flask. Use it when a boss fight runs long. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
+          "advice": "Removes Freeze by itself."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": "Stone Charm: breaks Stun by itself."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
+          "advice": "Breaks Stun by itself."
         }
       ],
+      "config": {},
+      "goal": "Flame Breath at level 52.",
+      "passive_notes": "Primal Spirit and Spirit of the Wyvern work in wyvern form, and Pyromancer adds fire damage.",
       "gear_priorities": [
-        "+3 to Level of all Melee Skills on the mace (suffix, from item level 36). It raises the Earthquake in the totem.",
-        "Spirit on the amulet: 116 in all, 108 used.",
-        "Resistances for the -30% penalty. Take the three tattoos as resistances.",
-        "Mana regeneration on one ring and the amulet.",
-        "Life."
+        "A talisman of this level.",
+        "Accuracy on gloves.",
+        "Resistances at 75%.",
+        "Life and Energy Shield."
       ],
       "notes": [
-        "Buttons: 1 to 2. Place the totem at every pack; Rolling Slam alongside it is optional. Before level 52 play as in Act 3.",
-        "At level 52: cut Ancestral Warrior Totem, socket Earthquake, Escalating Totems, Short Fuse I and Heavy Swing (Greater Jeweller's Orb), then allocate Ancestral Bond. Remove Shockwave Totem and Herald of Ash.",
-        "Do the two tests from \"Verify in game\" now: does a new totem replace the old one, and does the totem expire.",
-        "One totem and Time of Need with Clarity I use 108 of 116 Spirit.",
-        "Path of Building, by hand: each Earthquake costs you 28 Mana and a warrior appears every 1.65 seconds, about 17 to 20 Mana per second against 36.8 regenerated.",
-        "The damage line stays at 0 from here on: Path of Building's main skill is the totem, not the Earthquake inside it.",
-        "Quest rewards: the three tattoos as resistances, and Rakiata's Lesson as the Karui Lesson (15% of Armour also applies to elemental damage)."
+        "Buttons: 1 in maps, 1-2 on bosses. Flame Breath when ready, Rend between.",
+        "The page figure of 8,261 per second on a boss is an estimate for Flame Breath alone: 4 seconds in 10. Rend adds about 1,300. Against a boss of level 53 Flame Breath deals 25,241 per second while it runs in Path of Building.",
+        "Mana: one Flame Breath costs 126 and about 210 come back in 10 seconds. Steady Rolling Magma lasts about 5 seconds. A standing pack takes 340 to 410 and gives back 648."
       ],
-      "config": {
-        "TotemsSummoned": 1
+      "estimates": {
+        "boss_dps": {
+          "value": 8261,
+          "source": "Path of Building, this stage, level 82 pinnacle boss: Flame Breath 20,653 per second while it runs. It is counted for 4 seconds in 10: 4 seconds is the time its gem text gives before Rage is spent, then its 6 second cooldown, counted from the end of the channel. 20,653 x 0.4 = 8,261. Nothing else is counted. No Rage."
+        }
       }
     },
     {
       "id": "act5",
       "label": "Act 5",
       "level": 60,
-      "goal": "Gemcrust Skull and + to Spirit on the body armour: two totems and Time of Need. From here it is one button.",
       "passives": [
-        "Ancestral Boon",
-        "Ancestral Blockade",
-        "#17517",
-        "#17655"
+        "#5088",
+        "#16596",
+        "#38535",
+        "#6006",
+        "#38105",
+        "#44299",
+        "#21081",
+        "#25745",
+        "#31890",
+        "#38827",
+        "#1546"
       ],
       "ascendancy": [],
       "quest": [
         "Gemcrust Skull",
         "Mysterious Vial"
       ],
-      "passive_notes": "Ancestral Boon and its two small nodes are 54% cost efficiency for totem skills: this pays for the second totem. Ancestral Blockade and the node before it send 13% of hit damage to your nearest totem and give totems 2% Life regeneration.",
       "skills": [
         {
-          "gem": "Ancestral Warrior Totem",
+          "gem": "Rolling Magma",
           "level": 14,
-          "count": 2,
           "supports": [
-            {
-              "gem": "Earthquake",
-              "level": 14
-            },
-            "Escalating Totems",
-            "Short Fuse I",
-            "Heavy Swing"
+            "Elemental Armament II",
+            "Fire Attunement",
+            "Elemental Focus",
+            "Magnified Area II"
           ],
           "main": true,
-          "note": "Pressed: two totems per pack, re-placed every 10 seconds on bosses. 136 Spirit while both stand."
+          "note": "Held: your map button. You can walk while you throw. Each ball lands several times as it bounces forward."
         },
         {
-          "gem": "Time of Need",
+          "gem": "Flame Breath",
           "level": 14,
           "supports": [
-            "Clarity I",
-            "Vitality I"
+            "Elemental Armament II",
+            "Fire Attunement",
+            "Elemental Penetration",
+            "Elemental Focus"
           ],
-          "note": "Automatic, 60 Spirit with Clarity I and Vitality I. Needs the Spirit body armour."
+          "note": "Boss button. Press it whenever it is ready and keep the key down for at least 4 seconds. Keep the boss inside the burning area. 6 second cooldown."
+        },
+        {
+          "gem": "Eternal Rage",
+          "level": 14,
+          "note": "Automatic. 100 Spirit, all you have. Regenerates Rage all the time."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Thunder\nHeavy Greathammer\nItem Level: 59\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n125% increased Physical Damage\nAdds 20 to 36 Physical Damage\n+3 to Level of all Melee Skills",
-          "advice": "The best two-hand mace base you can wield, with physical damage and + to Level of all Melee Skills. Attack speed is not needed."
+          "item": "Rarity: RARE\nEmber Claw\nFury Talisman\nItem Level: 60\nSockets: S S\nRune: Iron Rune\nRune: Inspiration Rune\nImplicits: 1\n+8 to Maximum Rage\n115% increased Physical Damage\nAdds 20 to 34 Physical Damage\n14% increased Attack Speed",
+          "advice": "Fury Talisman: increased Physical Damage, added Physical Damage, attack speed. Its Physical Damage comes first: every skill turns it into fire. Socket Iron Rune and Inspiration Rune."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nElegant Plate\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+110 to maximum Life\n+47 to Spirit\n+28% to Fire Resistance",
-          "advice": "+ to Spirit (47-50 from item level 54) is the modifier to find: it pays for Time of Need next to two totems. Then Life and a resistance."
+          "item": "Rarity: RARE\nEmber Shroud\nAdherent's Raiment\nItem Level: 60\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+128 to maximum Life\n84% increased Energy Shield\n+30% to Fire Resistance",
+          "advice": "Adherent's Raiment: Life, increased Energy Shield, fire resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Glacial Rune and Storm Rune."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nBrood Crest\nSentinel Greathelm\nItem Level: 57\nSockets: S\nRune: Desert Rune\n+105 to maximum Life\n+28% to Lightning Resistance\n+27% to Cold Resistance",
-          "advice": "Strength helmet with Life and two resistances. A rune in the socket for whichever resistance is lowest."
+          "item": "Rarity: RARE\nDoom Crown\nJungle Tiara\nItem Level: 60\nSockets: S\nRune: Storm Rune\n+125 to maximum Life\n84% increased Energy Shield\n+32% to Cold Resistance",
+          "advice": "Jungle Tiara: Life, increased Energy Shield, cold resistance. Socket Storm Rune."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nHate Grip\nAncient Mitts\nItem Level: 57\nSockets: S\nRune: Storm Rune\n+100 to maximum Life\n+27% to Cold Resistance\n+2 to Level of all Melee Skills",
-          "advice": "Life, a resistance and + to Level of all Melee Skills (+1 from item level 5, +2 from 41)."
+          "item": "Rarity: RARE\nDoom Grip\nGold Gloves\nItem Level: 60\nSockets: S\nRune: Desert Rune\n+260 to Accuracy Rating\n+125 to maximum Life\n84% increased Energy Shield",
+          "advice": "Gold Gloves: Accuracy, Life, increased Energy Shield. Socket Desert Rune. Accuracy matters: these skills can miss."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nStorm Trail\nElegant Greaves\nItem Level: 57\nSockets: S\nRune: Glacial Rune\n25% increased Movement Speed\n+27% to Fire Resistance\n+95 to maximum Life",
-          "advice": "Movement speed first, then Life and a resistance."
+          "item": "Rarity: RARE\nDoom Tread\nDunerunner Sandals\nItem Level: 60\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n84% increased Energy Shield\n+32% to Cold Resistance",
+          "advice": "Dunerunner Sandals: movement speed, increased Energy Shield, cold resistance. Socket Storm Rune."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRune Cord\nSinew Belt\nItem Level: 57\nImplicits: 1\n+17 to Strength\n+110 to maximum Life\n+27% to Lightning Resistance\n+20 to Strength",
-          "advice": "Life and resistances. A Sinew Belt adds Strength."
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 60\nImplicits: 1\n+160 to Armour\n+125 to maximum Life\n+26 to Strength\n+32% to Lightning Resistance",
+          "advice": "Plate Belt: Life, Strength, lightning resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 56\nImplicits: 1\n+12 to Spirit\n+45 to Spirit\n45% increased Mana Regeneration Rate\n+10% to all Elemental Resistances",
-          "advice": "Solar Amulet with + to Spirit and Mana regeneration."
+          "item": "Rarity: RARE\nDoom Chain\nLapis Amulet\nItem Level: 58\nImplicits: 1\n+13 to Intelligence\n35% increased maximum Energy Shield\n+26 to Strength\n+2 to Level of all Projectile Skills",
+          "advice": "Lapis Amulet: increased maximum Energy Shield, Strength, + to Level of all Projectile Skills. The Projectile levels raise Rolling Magma."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nViper Loop\nPrismatic Ring\nItem Level: 56\nImplicits: 1\n+8% to all Elemental Resistances\n+75 to maximum Mana\n36% increased Mana Regeneration Rate\n+27% to Fire Resistance",
-          "advice": "Prismatic Ring with increased Mana Regeneration Rate, maximum Mana and a resistance. This ring feeds the totems."
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 60\nImplicits: 1\n+25% to Fire Resistance\n26% increased Fire Damage\nGain 24 Mana per enemy killed\n+32% to Cold Resistance",
+          "advice": "Ruby Ring: increased Fire Damage, Mana per enemy killed, cold resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nGale Coil\nPrismatic Ring\nItem Level: 56\nImplicits: 1\n+8% to all Elemental Resistances\n+70 to maximum Life\n+27% to Cold Resistance\n+27% to Lightning Resistance",
-          "advice": "Prismatic Ring with Life and two resistances."
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 60\nImplicits: 1\n+25% to Lightning Resistance\n26% increased Fire Damage\n+17% to Chaos Resistance\n+32% to Fire Resistance",
+          "advice": "Topaz Ring: increased Fire Damage, chaos resistance, fire resistance."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 58",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
           "advice": "Life flask. Upgrade the base each act."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 58",
-          "advice": "Mana flask. You will use it: every totem attack is paid from your Mana. Upgrade the base each act."
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
+          "advice": "Mana flask. Use it when a boss fight runs long. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
+          "advice": "Removes Freeze by itself."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": "Stone Charm: breaks Stun by itself."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
+          "advice": "Breaks Stun by itself."
         }
       ],
+      "config": {
+        "multiplierRage": 30
+      },
+      "goal": "Eternal Rage at level 58, and Energy Shield becomes your main defence.",
+      "passive_notes": "Spiral into Depression and Enhanced Barrier raise Energy Shield. Stormcharged adds penetration and attack speed.",
       "gear_priorities": [
-        "+ to Spirit on the body armour (47-50 from item level 54). With Gemcrust Skull that is 204 Spirit: two totems and Time of Need.",
-        "Resistances for the -40% penalty.",
-        "Mace: physical damage and +3 to Level of all Melee Skills.",
-        "Mana regeneration on one ring and the amulet: 46.3 per second listed.",
-        "Life: 1,819 listed."
+        "A Fury Talisman: its base is strong and it raises maximum Rage.",
+        "Energy Shield on the armour pieces.",
+        "Strength: Eternal Rage needs 103 at gem level 14.",
+        "Resistances at 75%."
       ],
       "notes": [
-        "Buttons: 1 in maps and on bosses. Hold the totem key until both totems stand.",
-        "Gemcrust Skull (+40 Spirit) pays for the second totem. Drop Rolling Slam.",
-        "Without Spirit on the body armour you have 157: run two totems (136) and leave Time of Need off until you find one.",
-        "Path of Building, by hand: 26 Mana per Earthquake, a warrior every 1.65 seconds per totem: 32 to 38 Mana per second against 46.3.",
-        "The hit pool (4,870) counts 13% of hits going to a totem, with 4,400 of one totem's Life as the buffer.",
-        "Act 5 bosses hit with lightning and fire: check both are capped before Nero and Lumerius."
+        "Buttons: 1 in maps, 1-2 on bosses.",
+        "Eternal Rage takes all 100 Spirit, so Herald of Ash and Time of Need go.",
+        "The page figure of 16,253 per second on a boss is an estimate for Flame Breath alone: 4 seconds in 10, with 30 Rage. Rend adds about 2,700.",
+        "Mana: steady Rolling Magma lasts about 4 seconds. One Flame Breath costs 138 and about 240 come back in 10 seconds. A standing pack takes 370 to 460 and gives back 528."
       ],
-      "config": {
-        "TotemsSummoned": 2,
-        "TotalTotemLife": 4400
+      "estimates": {
+        "boss_dps": {
+          "value": 16253,
+          "source": "Path of Building, this stage, level 82 pinnacle boss: Flame Breath 40,632 per second while it runs. It is counted for 4 seconds in 10: 4 seconds is the time its gem text gives before Rage is spent, then its 6 second cooldown, counted from the end of the channel. 40,632 x 0.4 = 16,253. Nothing else is counted. 30 Rage."
+        }
       }
     },
     {
       "id": "act6",
       "label": "Act 6 and first maps",
       "level": 65,
-      "goal": "Finish the campaign and the third ascension, and take the two-hand damage wheel.",
       "passives": [
-        "Harbinger of Disaster",
-        "Singular Purpose",
-        "#15580",
-        "#61977",
-        "#61471"
+        "#58651",
+        "#5777",
+        "#46300",
+        "#57832",
+        "#34290",
+        "#35324",
+        "#13537",
+        "#36994",
+        "#30546"
       ],
       "ascendancy": [
-        "Entwined Realities"
+        "Forced Outcome"
       ],
       "quest": [],
-      "passive_notes": "Harbinger of Disaster (10% increased Damage), four Two Handed Damage nodes and Singular Purpose: 80% increased damage with two-handed weapons, for 5% reduced attack speed. Three Damage nodes (15% each) follow. Entwined Realities lets you allocate passives near Ancestral Bond without a path; you use it at the start of maps.",
       "skills": [
         {
-          "gem": "Ancestral Warrior Totem",
+          "gem": "Rolling Magma",
           "level": 15,
-          "count": 2,
           "supports": [
-            {
-              "gem": "Earthquake",
-              "level": 15
-            },
-            "Escalating Totems",
-            "Short Fuse I",
-            "Heavy Swing"
+            "Elemental Armament II",
+            "Fire Attunement",
+            "Elemental Focus",
+            "Magnified Area II"
           ],
           "main": true,
-          "note": "Pressed: two totems per pack, re-placed every 10 seconds on bosses."
+          "note": "Held: your map button. You can walk while you throw. Each ball lands several times as it bounces forward."
         },
         {
-          "gem": "Time of Need",
+          "gem": "Flame Breath",
           "level": 15,
           "supports": [
-            "Clarity I",
-            "Vitality I"
+            "Elemental Armament II",
+            "Fire Attunement",
+            "Elemental Penetration",
+            "Elemental Focus"
           ],
-          "note": "Automatic, 60 Spirit with Clarity I and Vitality I."
+          "note": "Boss button. Press it whenever it is ready and keep the key down for at least 4 seconds. Keep the boss inside the burning area. 6 second cooldown."
+        },
+        {
+          "gem": "Eternal Rage",
+          "level": 14,
+          "note": "Automatic. 100 Spirit, all you have. Regenerates Rage all the time."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Thunder\nGiant Maul\nItem Level: 64\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n140% increased Physical Damage\nAdds 24 to 42 Physical Damage\n+3 to Level of all Melee Skills",
-          "advice": "The best two-hand mace base you can wield, with physical damage and + to Level of all Melee Skills. Attack speed is not needed."
+          "item": "Rarity: RARE\nEmber Claw\nFury Talisman\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Inspiration Rune\nImplicits: 1\n+8 to Maximum Rage\n120% increased Physical Damage\nAdds 22 to 37 Physical Damage\n17% increased Attack Speed",
+          "advice": "Fury Talisman: increased Physical Damage, added Physical Damage, attack speed. Its Physical Damage comes first: every skill turns it into fire. Socket Iron Rune and Inspiration Rune."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nElegant Plate\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+110 to maximum Life\n+47 to Spirit\n+28% to Fire Resistance",
-          "advice": "+ to Spirit (47-50 from item level 54) is the modifier to find: it pays for Time of Need next to two totems. Then Life and a resistance."
+          "item": "Rarity: RARE\nEmber Shroud\nAdherent's Raiment\nItem Level: 65\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+148 to maximum Life\n95% increased Energy Shield\n+33% to Fire Resistance",
+          "advice": "Adherent's Raiment: Life, increased Energy Shield, fire resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Glacial Rune and Storm Rune."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nBrood Crest\nSentinel Greathelm\nItem Level: 57\nSockets: S\nRune: Desert Rune\n+105 to maximum Life\n+28% to Lightning Resistance\n+27% to Cold Resistance",
-          "advice": "Strength helmet with Life and two resistances. A rune in the socket for whichever resistance is lowest."
+          "item": "Rarity: RARE\nDoom Crown\nSkycrown Tiara\nItem Level: 65\nQuality: 20\nSockets: S\nRune: Glacial Rune\n+145 to maximum Life\n95% increased Energy Shield\n+33% to Cold Resistance",
+          "advice": "Skycrown Tiara: Life, increased Energy Shield, cold resistance. Socket Glacial Rune."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nHate Grip\nAncient Mitts\nItem Level: 57\nSockets: S\nRune: Storm Rune\n+100 to maximum Life\n+27% to Cold Resistance\n+2 to Level of all Melee Skills",
-          "advice": "Life, a resistance and + to Level of all Melee Skills (+1 from item level 5, +2 from 41)."
+          "item": "Rarity: RARE\nDoom Grip\nGrim Gloves\nItem Level: 65\nQuality: 20\nSockets: S\nRune: Desert Rune\n+290 to Accuracy Rating\n+145 to maximum Life\n+33% to Lightning Resistance",
+          "advice": "Grim Gloves: Accuracy, Life, lightning resistance. Socket Desert Rune. Accuracy matters: these skills can miss."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nStorm Trail\nElegant Greaves\nItem Level: 57\nSockets: S\nRune: Glacial Rune\n25% increased Movement Speed\n+27% to Fire Resistance\n+95 to maximum Life",
-          "advice": "Movement speed first, then Life and a resistance."
+          "item": "Rarity: RARE\nDoom Tread\nBound Sandals\nItem Level: 65\nQuality: 20\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n95% increased Energy Shield\n+33% to Cold Resistance",
+          "advice": "Bound Sandals: movement speed, increased Energy Shield, cold resistance. Socket Storm Rune."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRune Cord\nSinew Belt\nItem Level: 57\nImplicits: 1\n+17 to Strength\n+110 to maximum Life\n+27% to Lightning Resistance\n+20 to Strength",
-          "advice": "Life and resistances. A Sinew Belt adds Strength."
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 63\nImplicits: 1\n+160 to Armour\n+142 to maximum Life\n+26 to Strength\n+33% to Lightning Resistance",
+          "advice": "Plate Belt: Life, Strength, lightning resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 56\nImplicits: 1\n+12 to Spirit\n+45 to Spirit\n45% increased Mana Regeneration Rate\n+10% to all Elemental Resistances",
-          "advice": "Solar Amulet with + to Spirit and Mana regeneration."
+          "item": "Rarity: RARE\nDoom Chain\nLapis Amulet\nItem Level: 65\nImplicits: 1\n+13 to Intelligence\n41% increased maximum Energy Shield\n+26 to Strength\n+2 to Level of all Projectile Skills",
+          "advice": "Lapis Amulet: increased maximum Energy Shield, Strength, + to Level of all Projectile Skills. The Projectile levels raise Rolling Magma."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nViper Loop\nPrismatic Ring\nItem Level: 56\nImplicits: 1\n+8% to all Elemental Resistances\n+75 to maximum Mana\n36% increased Mana Regeneration Rate\n+27% to Fire Resistance",
-          "advice": "Prismatic Ring with increased Mana Regeneration Rate, maximum Mana and a resistance. This ring feeds the totems."
+          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 65\nImplicits: 1\n+25% to Fire Resistance\n31% increased Fire Damage\nGain 24 Mana per enemy killed\n+33% to Cold Resistance",
+          "advice": "Ruby Ring: increased Fire Damage, Mana per enemy killed, cold resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nGale Coil\nPrismatic Ring\nItem Level: 56\nImplicits: 1\n+8% to all Elemental Resistances\n+70 to maximum Life\n+27% to Cold Resistance\n+27% to Lightning Resistance",
-          "advice": "Prismatic Ring with Life and two resistances."
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 65\nImplicits: 1\n+25% to Lightning Resistance\n31% increased Fire Damage\n+18% to Chaos Resistance\n+33% to Fire Resistance",
+          "advice": "Topaz Ring: increased Fire Damage, chaos resistance, fire resistance."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 63",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
           "advice": "Life flask. Upgrade the base each act."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 63",
-          "advice": "Mana flask. You will use it: every totem attack is paid from your Mana. Upgrade the base each act."
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
+          "advice": "Mana flask. Use it when a boss fight runs long. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+          "advice": "Removes Freeze by itself."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": "Stone Charm: breaks Stun by itself."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
+          "advice": "Breaks Stun by itself."
         }
       ],
+      "config": {
+        "multiplierRage": 30
+      },
+      "goal": "Forced Outcome, and the move into maps.",
+      "passive_notes": "Burnout gives +1 to Level of all Fire Skills. Electrified Claw gives 8% of damage as extra lightning in wyvern form. Natural Essence adds Energy Shield.",
       "gear_priorities": [
-        "A level 60+ two-hand mace: 135%+ increased Physical Damage and + to Level of all Melee Skills.",
-        "Resistances for the -50% penalty, then -60% in maps. The listed gear holds 76%.",
-        "Spirit: 204, of which 196 is used.",
-        "Mana regeneration: 48.2 per second listed.",
-        "Life: 1,882 listed."
+        "A talisman with two Physical Damage modifiers.",
+        "Resistances at 75%.",
+        "Energy Shield and Life.",
+        "Mana per enemy killed."
       ],
       "notes": [
-        "Buttons: 1 in maps and on bosses.",
-        "Third ascension (level 60+ Djinn Barya): Entwined Realities. Its Passive Point node grants a second point this page does not count.",
-        "Path of Building, by hand: 28 Mana per Earthquake, a warrior every 1.9 seconds per totem: 30 to 36 Mana per second against 48.2.",
-        "One Earthquake from a totem is 3,422 Impact and 20,575 Aftershock on average against Path of Building's pinnacle boss. Two totems with every Aftershock landing: about 25,600 per second.",
-        "Singular Purpose slows the totems' attacks a little. That also saves Mana.",
-        "Replace armour pieces as maps drop better bases; keep the resistances."
+        "Buttons: 1 in maps, 1-2 on bosses.",
+        "The page figure of 21,772 per second on a boss is an estimate for Flame Breath alone: 4 seconds in 10, with 30 Rage. With Rend it is about 25,700. With no Rage Flame Breath alone gives about 16,700.",
+        "A hit deals 11,225 to a normal monster of your level in Path of Building, and 8,635 with no Rage. That monster has 6,555 Life.",
+        "Hit pool 8,618, largest physical hit 4,823, chaos resistance 18%.",
+        "Mana: steady Rolling Magma lasts about 3 seconds. A standing pack takes 450 to 560 and gives back 528 plus about 60."
       ],
-      "config": {
-        "TotemsSummoned": 2,
-        "TotalTotemLife": 4900
+      "estimates": {
+        "boss_dps": {
+          "value": 21772,
+          "source": "Path of Building, this stage, level 82 pinnacle boss: Flame Breath 54,431 per second while it runs. It is counted for 4 seconds in 10: 4 seconds is the time its gem text gives before Rage is spent, then its 6 second cooldown, counted from the end of the channel. 54,431 x 0.4 = 21,772. Nothing else is counted. 30 Rage."
+        }
       }
     },
     {
       "id": "maps-early",
       "label": "Maps, tiers 1–10",
       "level": 78,
-      "goal": "Defence first: send 23% of hits to the totems, make the totems unkillable for 4 seconds, and take The Lesser Harm.",
       "passives": [
-        "Comradery",
-        "Dangerous Blossom",
-        "#6355",
-        "Rongokurai's Grace",
-        "#41010",
-        "Hinekora's Protection",
         {
-          "node": 23382,
+          "node": 59362,
           "attr": "Intelligence"
-        }
-      ],
-      "ascendancy": [
-        "The Lesser Harm"
-      ],
-      "quest": [],
-      "passive_notes": "Comradery is 30% increased damage. Dangerous Blossom (10% of damage as extra physical) and a Totem Damage node come through Entwined Realities. Then four Strength nodes and two Totem Damage nodes to Rongokurai's Grace, the 10% redirection node and Hinekora's Protection. The Lesser Harm makes enemy critical hit chance and hit damage unlucky.",
-      "skills": [
-        {
-          "gem": "Ancestral Warrior Totem",
-          "level": 18,
-          "count": 2,
-          "supports": [
-            {
-              "gem": "Earthquake",
-              "level": 18
-            },
-            "Escalating Totems",
-            "Short Fuse I",
-            "Heavy Swing"
-          ],
-          "main": true,
-          "note": "Pressed: two totems per pack, re-placed every 10 seconds on bosses. Earthquake is level 26 with the listed gear."
         },
         {
-          "gem": "Time of Need",
+          "node": 62677,
+          "attr": "Intelligence"
+        },
+        {
+          "node": 46554,
+          "attr": "Intelligence"
+        },
+        "#50816",
+        "#37974",
+        "#62230",
+        "#49455",
+        "#7424",
+        "#1823",
+        "#4725",
+        "#49593",
+        "#34493",
+        "#65328",
+        "#48565"
+      ],
+      "ascendancy": [
+        "#47190",
+        "#21284"
+      ],
+      "quest": [],
+      "skills": [
+        {
+          "gem": "Rolling Magma",
           "level": 18,
           "supports": [
-            "Clarity II",
-            "Vitality I"
+            "Elemental Armament II",
+            "Fire Attunement",
+            "Elemental Focus",
+            "Deliberation"
           ],
-          "note": "Automatic, 70 Spirit with Clarity II and Vitality I. Heals you and removes curses and elemental ailments every 8 seconds."
+          "main": true,
+          "note": "Held: your map button. You can walk while you throw. Each ball lands several times as it bounces forward."
+        },
+        {
+          "gem": "Flame Breath",
+          "level": 18,
+          "supports": [
+            "Elemental Armament II",
+            "Fire Attunement",
+            "Elemental Penetration",
+            "Elemental Focus"
+          ],
+          "note": "Boss button. Press it whenever it is ready and keep the key down for at least 4 seconds. Keep the boss inside the burning area. 6 second cooldown."
+        },
+        {
+          "gem": "Eternal Rage",
+          "level": 18,
+          "note": "Automatic. 100 Spirit, all you have. Regenerates Rage all the time."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Thunder\nMassive Greathammer\nItem Level: 78\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n145% increased Physical Damage\nAdds 30 to 52 Physical Damage\n+4 to Level of all Melee Skills\n18% increased Attack Speed",
-          "advice": "+4 to Level of all Melee Skills (from item level 55), 135%+ increased Physical Damage, added Physical Damage. Attack speed makes totems attack faster and spend more Mana."
+          "item": "Rarity: RARE\nEmber Claw\nFungal Talisman\nItem Level: 78\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Inspiration Rune\n140% increased Physical Damage\nAdds 30 to 52 Physical Damage\n18% increased Attack Speed",
+          "advice": "Fungal Talisman: increased Physical Damage, added Physical Damage, attack speed. Its Physical Damage comes first: every skill turns it into fire. Socket Iron Rune and Inspiration Rune."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nSoldier Cuirass\nItem Level: 75\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+150 to maximum Life\n+48 to Spirit\n+33% to Fire Resistance\n+25 to Strength",
-          "advice": "+ to Spirit and Life first, then a resistance and Strength."
+          "item": "Rarity: RARE\nEmber Shroud\nSacramental Robe\nItem Level: 78\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+185 to maximum Life\n+83 to maximum Energy Shield\n95% increased Energy Shield\n+36% to Fire Resistance",
+          "advice": "Sacramental Robe: Life, flat Energy Shield, increased Energy Shield, fire resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Glacial Rune and Storm Rune."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nBrood Crest\nWarmonger Greathelm\nItem Level: 74\nSockets: S\nRune: Desert Rune\n+140 to maximum Life\n+32% to Lightning Resistance\n+32% to Cold Resistance\n+25 to Strength",
-          "advice": "Strength helmet with Life and two resistances. A rune in the socket for whichever resistance is lowest."
+          "item": "Rarity: RARE\nDoom Crown\nKamasan Tiara\nItem Level: 78\nQuality: 20\nSockets: S\nRune: Glacial Rune\n+160 to maximum Life\n95% increased Energy Shield\n+36% to Cold Resistance\n+36% to Lightning Resistance",
+          "advice": "Kamasan Tiara: Life, increased Energy Shield, cold resistance, lightning resistance. Socket Glacial Rune."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nHate Grip\nKnightly Mitts\nItem Level: 74\nSockets: S\nRune: Storm Rune\n+125 to maximum Life\n+32% to Cold Resistance\n+2 to Level of all Melee Skills\n+22 to Strength",
-          "advice": "Life, a resistance and + to Level of all Melee Skills (+1 from item level 5, +2 from 41)."
+          "item": "Rarity: RARE\nDoom Grip\nVaal Gloves\nItem Level: 78\nQuality: 20\nSockets: S\nRune: Resolve Rune\n+370 to Accuracy Rating\n+142 to maximum Life\n95% increased Energy Shield\n+36% to Lightning Resistance",
+          "advice": "Vaal Gloves: Accuracy, Life, increased Energy Shield, lightning resistance. Socket Resolve Rune. Accuracy matters: these skills can miss."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nStorm Trail\nBulwark Greaves\nItem Level: 74\nSockets: S\nRune: Glacial Rune\n30% increased Movement Speed\n+32% to Fire Resistance\n+120 to maximum Life\n+30% to Lightning Resistance",
-          "advice": "30% movement speed, Life and two resistances."
+          "item": "Rarity: RARE\nDoom Tread\nSandsworn Sandals\nItem Level: 78\nQuality: 20\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n95% increased Energy Shield\n+36% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Sandsworn Sandals: movement speed, increased Energy Shield, cold resistance, chaos resistance. Socket Storm Rune."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRune Cord\nSinew Belt\nItem Level: 74\nImplicits: 1\n+17 to Strength\n+150 to maximum Life\n+32% to Lightning Resistance\n+25 to Strength\n+16% to Chaos Resistance",
-          "advice": "Life, a resistance, Strength and chaos resistance."
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 78\nImplicits: 1\n+160 to Armour\n+148 to maximum Life\n+31 to Strength\n+36% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Plate Belt: Life, Strength, fire resistance, chaos resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 74\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n45% increased Mana Regeneration Rate\n+12% to all Elemental Resistances\n+2 to Level of all Melee Skills",
-          "advice": "Solar Amulet: + to Spirit, Mana regeneration, +2 to Level of all Melee Skills (from item level 41)."
+          "item": "Rarity: RARE\nDoom Chain\nLapis Amulet\nItem Level: 78\nImplicits: 1\n+13 to Intelligence\n+130 to maximum Life\n46% increased maximum Energy Shield\n+29 to Strength\n+3 to Level of all Projectile Skills",
+          "advice": "Lapis Amulet: Life, increased maximum Energy Shield, Strength, + to Level of all Projectile Skills. The Projectile levels raise Rolling Magma."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nViper Loop\nPrismatic Ring\nItem Level: 74\nImplicits: 1\n+8% to all Elemental Resistances\n+95 to maximum Mana\n45% increased Mana Regeneration Rate\n+32% to Fire Resistance\n+80 to maximum Life",
-          "advice": "Prismatic Ring with increased Mana Regeneration Rate, maximum Mana and a resistance. This ring feeds the totems."
+          "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 78\nImplicits: 1\n+25% to Cold Resistance\n36% increased Fire Damage\n+110 to maximum Life\n+31 to Strength\n+21% to Chaos Resistance",
+          "advice": "Sapphire Ring: increased Fire Damage, Life, Strength, chaos resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nGale Coil\nPrismatic Ring\nItem Level: 74\nImplicits: 1\n+8% to all Elemental Resistances\n+85 to maximum Life\n+32% to Cold Resistance\n42% increased Mana Regeneration Rate\n+15% to Chaos Resistance",
-          "advice": "Prismatic Ring with Life, Mana regeneration, a resistance and chaos resistance."
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 78\nImplicits: 1\n+25% to Lightning Resistance\n36% increased Fire Damage\n+110 to maximum Life\nGain 24 Mana per enemy killed\n+36% to Fire Resistance",
+          "advice": "Topaz Ring: increased Fire Damage, Life, Mana per enemy killed, fire resistance."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 70",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
           "advice": "Life flask. Upgrade the base each act."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 70",
-          "advice": "Mana flask. You will use it: every totem attack is paid from your Mana. Upgrade the base each act."
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
+          "advice": "Mana flask. Use it when a boss fight runs long. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
+          "advice": "Removes Freeze by itself."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-          "advice": "Stone Charm: breaks Stun by itself."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
+          "advice": "Breaks Stun by itself."
         },
         {
           "slot": "Charm 3",
-          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
-          "advice": "Amethyst Charm: fires when you take a chaos hit."
+          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 70",
+          "advice": "Fires when you take a chaos hit."
         }
       ],
+      "config": {
+        "multiplierRage": 30
+      },
+      "goal": "Build the Energy Shield pool.",
+      "passive_notes": "Patient Barrier first: six points, 50% increased maximum Energy Shield. Then Illuminated Crown for the helmet. Bringer of Order and the passives before it add damage last. The Oracle points give one more passive and 8% regeneration.",
       "gear_priorities": [
-        "Mana regeneration (40-49% rolls) and maximum Mana on both rings. Two totems spend 58 to 70 Mana per second against 73.3.",
-        "+4 to Level of all Melee Skills on the mace (item level 55) and +2 on amulet and gloves.",
-        "Spirit on body armour and amulet: 208 listed, 206 used.",
-        "Life on every piece: 2,522 listed.",
-        "Resistances at 76% under the -60% penalty.",
-        "Chaos resistance: 41% listed with Hinekora's Protection."
+        "Energy Shield and Life on every armour piece.",
+        "Chaos resistance.",
+        "Resistances at 75%.",
+        "A better talisman."
       ],
       "notes": [
-        "Buttons: 1 in maps and on bosses.",
-        "Time of Need now takes Clarity II (50% increased Mana regeneration) and Vitality I: 70 Spirit.",
-        "Fourth ascension: The Lesser Harm. Path of Building does not model it.",
-        "The hit pool (7,804) counts 23% of hits going to a totem. Keep a totem between you and the pack.",
-        "Path of Building, by hand: one Earthquake from a totem is 6,912 Impact and 43,728 Aftershock on average against a pinnacle boss, for 44 Mana. Two totems with every Aftershock landing: about 66,900 per second.",
-        "If Mana dips on long fights, drink the Mana flask or swap Short Fuse I for Efficiency II."
+        "Buttons: 1 in maps, 1-2 on bosses.",
+        "Deliberation takes the place of Magnified Area II until the fifth socket: 20% more damage and a cheaper throw, for a smaller landing and slower walking while you throw.",
+        "A hit deals 30,132 to a normal monster in Path of Building with 30 Rage, and 23,177 with none. At this level that monster has 23,118 Life, and about 1 in 7 survives the first hit.",
+        "The page figure of 55,780 per second on a boss is an estimate for Flame Breath alone: 4 seconds in 10, with 30 Rage. With Rend it is about 66,200.",
+        "Hit pool 17,683, largest physical hit 8,449, chaos resistance 63%.",
+        "Mana: steady Rolling Magma lasts about 3 seconds. A standing pack costs 60 to 200 more than it gives back: use the Mana flask about every third one."
       ],
-      "config": {
-        "TotemsSummoned": 2,
-        "TotalTotemLife": 7800
+      "estimates": {
+        "boss_dps": {
+          "value": 55780,
+          "source": "Path of Building, this stage, level 82 pinnacle boss: Flame Breath 139,450 per second while it runs. It is counted for 4 seconds in 10: 4 seconds is the time its gem text gives before Rage is spent, then its 6 second cooldown, counted from the end of the channel. 139,450 x 0.4 = 55,780. Nothing else is counted. 30 Rage."
+        }
       }
     },
     {
       "id": "maps-late",
       "label": "Maps, tier 15",
       "level": 90,
-      "goal": "Add the last damage passives and a fifth socket, with all four resistances capped.",
       "passives": [
-        "Relinquish Your Life",
-        "Cower Before the First Ones",
-        "Mighty Trunk"
+        "#8631",
+        "#59256",
+        "#32660",
+        "#24483",
+        "#43282",
+        "#42452",
+        "#51743",
+        "#57617",
+        "#54297",
+        "#24993",
+        "#43721",
+        "#11160"
       ],
       "ascendancy": [],
       "quest": [],
-      "passive_notes": "Relinquish Your Life: 21% of damage as extra chaos, and each totem attack now costs you some Life. Cower Before the First Ones: 30% increased damage of every type. Mighty Trunk: 20% increased area for skills used by totems and +8% to totems' maximum resistances with its three small nodes.",
       "skills": [
         {
-          "gem": "Ancestral Warrior Totem",
+          "gem": "Rolling Magma",
           "level": 20,
-          "count": 2,
           "supports": [
-            {
-              "gem": "Earthquake",
-              "level": 20
-            },
-            "Escalating Totems",
-            "Short Fuse I",
-            "Heavy Swing",
-            "Unstable Ground"
+            "Elemental Armament II",
+            "Fire Attunement",
+            "Elemental Focus",
+            "Magnified Area II",
+            "Deliberation"
           ],
           "main": true,
-          "note": "Pressed: two totems per pack, re-placed every 10 seconds on bosses. Five sockets: Earthquake, Escalating Totems, Short Fuse I, Heavy Swing, Unstable Ground. Earthquake is level 28 with the listed gear."
+          "note": "Held: your map button. You can walk while you throw. Fifth socket with a Perfect Jeweller's Orb: Deliberation, 20% more damage."
         },
         {
-          "gem": "Time of Need",
+          "gem": "Flame Breath",
           "level": 20,
           "supports": [
-            "Clarity II",
-            "Vitality I"
+            "Elemental Armament II",
+            "Fire Attunement",
+            "Elemental Penetration",
+            "Elemental Focus",
+            "Deliberation"
           ],
-          "note": "Automatic, 70 Spirit with Clarity II and Vitality I. Heals 628 Life every 8.1 seconds and removes curses and elemental ailments."
+          "note": "Boss button. Press it whenever it is ready and keep the key down for at least 4 seconds. Keep the boss inside the burning area. 6 second cooldown."
+        },
+        {
+          "gem": "Eternal Rage",
+          "level": 19,
+          "note": "Automatic. 100 Spirit, all you have. Regenerates Rage all the time."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Thunder\nMassive Greathammer\nItem Level: 82\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n150% increased Physical Damage\nAdds 32 to 55 Physical Damage\n+4 to Level of all Melee Skills\n20% increased Attack Speed\n+25 to Strength",
-          "advice": "+4 to Level of all Melee Skills, 150% increased Physical Damage and added Physical Damage. Upgrade any of the three when a better mace drops."
+          "item": "Rarity: RARE\nEmber Claw\nFungal Talisman\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Inspiration Rune\n145% increased Physical Damage\nAdds 34 to 57 Physical Damage\n20% increased Attack Speed",
+          "advice": "Fungal Talisman: increased Physical Damage, added Physical Damage, attack speed. Its Physical Damage comes first: every skill turns it into fire. Socket Iron Rune and Inspiration Rune."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nSoldier Cuirass\nItem Level: 82\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+175 to maximum Life\n+52 to Spirit\n+36% to Fire Resistance\n+27 to Strength\n85% increased Armour",
-          "advice": "+ to Spirit (51-53 from item level 60), Life and increased Armour as prefixes; a resistance and Strength as suffixes."
+          "item": "Rarity: RARE\nEmber Shroud\nSacramental Robe\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Body Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+205 to maximum Life\n+85 to maximum Energy Shield\n104% increased Energy Shield\n+37% to Fire Resistance\n+37% to Cold Resistance",
+          "advice": "Sacramental Robe: Life, flat Energy Shield, increased Energy Shield, fire resistance, cold resistance. Any Intelligence robe works; take the highest Energy Shield base. Socket Glacial Rune and Body Rune."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nBrood Crest\nParagon Greathelm\nItem Level: 82\nSockets: S\nRune: Desert Rune\n+165 to maximum Life\n+36% to Lightning Resistance\n+35% to Cold Resistance\n+27 to Strength\n+170 to Armour",
-          "advice": "Life, two resistances and Strength. Flat Armour if a prefix is free."
+          "item": "Rarity: RARE\nDoom Crown\nAncestral Tiara\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Glacial Rune\n+165 to maximum Life\n96% increased Energy Shield\n+37% to Cold Resistance\n+37% to Lightning Resistance",
+          "advice": "Ancestral Tiara: Life, increased Energy Shield, cold resistance, lightning resistance. Socket Glacial Rune."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nHate Grip\nVaal Mitts\nItem Level: 82\nSockets: S\nRune: Storm Rune\n+135 to maximum Life\n+120 to Armour\n+35% to Cold Resistance\n+2 to Level of all Melee Skills\n+25 to Strength",
-          "advice": "Life, cold resistance, +2 to Level of all Melee Skills and Strength. Flat Armour if a prefix is free."
+          "item": "Rarity: RARE\nDoom Grip\nSirenscale Gloves\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Storm Rune\n+400 to Accuracy Rating\n+148 to maximum Life\n96% increased Energy Shield\n+37% to Lightning Resistance",
+          "advice": "Sirenscale Gloves: Accuracy, Life, increased Energy Shield, lightning resistance. Socket Storm Rune. Accuracy matters: these skills can miss."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nStorm Trail\nVaal Greaves\nItem Level: 82\nSockets: S\nRune: Glacial Rune\n30% increased Movement Speed\n+35% to Fire Resistance\n+135 to maximum Life\n+34% to Lightning Resistance\n+18% to Chaos Resistance",
-          "advice": "30% movement speed, Life, two resistances and chaos resistance."
+          "item": "Rarity: RARE\nDoom Tread\nSekhema Sandals\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+148 to maximum Life\n96% increased Energy Shield\n+21% to Chaos Resistance",
+          "advice": "Sekhema Sandals: movement speed, Life, increased Energy Shield, chaos resistance. Socket Storm Rune."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRune Cord\nSinew Belt\nItem Level: 82\nImplicits: 1\n+18 to Strength\n+165 to maximum Life\n+35% to Lightning Resistance\n+27 to Strength\n+19% to Chaos Resistance\n+110 to maximum Mana",
-          "advice": "Life and maximum Mana as prefixes; lightning, chaos resistance and Strength as suffixes."
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 78\nImplicits: 1\n+160 to Armour\n+148 to maximum Life\n+31 to Strength\n+36% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Plate Belt: Life, Strength, fire resistance, chaos resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+13 to Spirit\n+49 to Spirit\n52% increased Mana Regeneration Rate\n+13% to all Elemental Resistances\n+2 to Level of all Melee Skills\n+95 to maximum Life",
-          "advice": "Solar Amulet: + to Spirit, Life, Mana regeneration, +2 to Level of all Melee Skills."
+          "item": "Rarity: RARE\nDoom Chain\nLapis Amulet\nItem Level: 78\nImplicits: 1\n+13 to Intelligence\n+130 to maximum Life\n46% increased maximum Energy Shield\n+31 to Strength\n+3 to Level of all Projectile Skills",
+          "advice": "Lapis Amulet: Life, increased maximum Energy Shield, Strength, + to Level of all Projectile Skills. The Projectile levels raise Rolling Magma."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nViper Loop\nPrismatic Ring\nItem Level: 82\nImplicits: 1\n+9% to all Elemental Resistances\n+110 to maximum Mana\n52% increased Mana Regeneration Rate\n+34% to Fire Resistance\n+90 to maximum Life\n+17% to Chaos Resistance",
-          "advice": "Prismatic Ring: Mana regeneration (50-59% from item level 55), maximum Mana, Life, fire and chaos resistance."
+          "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+25% to Cold Resistance\n36% increased Fire Damage\n+110 to maximum Life\n+31 to Strength\nGain 24 Mana per enemy killed\n+21% to Chaos Resistance",
+          "advice": "Sapphire Ring: increased Fire Damage, Life, Strength, Mana per enemy killed, chaos resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nGale Coil\nPrismatic Ring\nItem Level: 82\nImplicits: 1\n+9% to all Elemental Resistances\n+95 to maximum Life\n+34% to Cold Resistance\n50% increased Mana Regeneration Rate\n+17% to Chaos Resistance\n+100 to maximum Mana",
-          "advice": "Prismatic Ring: Mana regeneration, maximum Mana, Life, cold and chaos resistance."
+          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+25% to Lightning Resistance\n36% increased Fire Damage\nAdds 16 to 29 Fire damage to Attacks\n+110 to maximum Life\nGain 24 Mana per enemy killed\n+36% to Fire Resistance",
+          "advice": "Topaz Ring: increased Fire Damage, added Fire Damage to attacks, Life, Mana per enemy killed, fire resistance."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
           "advice": "Life flask. Upgrade the base each act."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
-          "advice": "Mana flask. You will use it: every totem attack is paid from your Mana. Upgrade the base each act."
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
+          "advice": "Mana flask. Use it when a boss fight runs long. Upgrade the base each act."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "advice": "Removes Freeze by itself."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
-          "advice": "Stone Charm: breaks Stun by itself."
+          "advice": "Breaks Stun by itself."
         },
         {
           "slot": "Charm 3",
           "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 70",
-          "advice": "Amethyst Charm: fires when you take a chaos hit."
+          "advice": "Fires when you take a chaos hit."
         }
       ],
+      "config": {
+        "multiplierRage": 30
+      },
+      "goal": "Fifth socket and one hit per normal Tier 15 monster.",
+      "passive_notes": "Damage again: critical damage, the wyvern passives, and Relinquish Your Life, which gives 21% of damage as extra chaos. Direct Approach works only on bosses and other unique enemies.",
       "gear_priorities": [
-        "Mace: +4 to Level of all Melee Skills, 150% increased Physical Damage, added Physical Damage.",
-        "Life on every piece: 2,973 listed.",
-        "Mana regeneration (50-59% rolls from item level 55) and maximum Mana: 116.3 per second listed.",
-        "Spirit: 214, of which 206 is used.",
-        "Chaos resistance on rings, boots and belt: 75% with a totem standing.",
-        "Armour only where a prefix is free. 2,012 is listed and it does little."
+        "The talisman: increased and added Physical Damage, then attack speed.",
+        "Energy Shield and Life.",
+        "Mana per enemy killed on both rings.",
+        "Chaos resistance.",
+        "149 Strength and 121 Intelligence."
       ],
       "notes": [
-        "Buttons: 1 in maps and on bosses.",
-        "Perfect Jeweller's Orb on Ancestral Warrior Totem: add Unstable Ground. Enemies on Jagged Ground take 20% increased damage; Path of Building does not count it.",
-        "Path of Building, by hand: one Earthquake from a totem is 10,413 Impact and 66,594 Aftershock on average against a pinnacle boss. A warrior appears every 1.47 seconds per totem. Two totems: about 105,000 per second if every Aftershock lands, about 14,000 if none does.",
-        "Each Earthquake costs you 45 Mana and 12 Life: 61 to 74 Mana per second against 116.3, and 16 to 20 Life per second against 77.3.",
-        "The hit pool (10,733) counts 23% of hits going to a totem, with 9,000 of one totem's Life as the buffer.",
-        "Tier 15 rares can destroy totems. They still attack for 6 seconds after that; re-place them when they fall."
+        "Buttons: 1 in maps, 1-2 on bosses.",
+        "Magnified Area II returns with the fifth socket.",
+        "The talisman is an ordinary one: 145% increased Physical Damage, 34 to 57 added and 20% attack speed on a Fungal Talisman. It has no maximum Rage, so 30 is all you get.",
+        "A hit deals 43,707 to a normal monster in Path of Building with 30 Rage, and 33,622 with none. The lowest roll with 30 Rage is about 27,400, which still kills a normal monster. Two hits always kill a blue one, and about 81% need the second.",
+        "With four modifiers instead of five on the body armour and both rings (no flat Energy Shield, no Life on ring 1, no added Fire Damage on ring 2) Path of Building gives 41,560 a hit and a hit pool of 17,195, and the boss estimate is 105,836 per second with Flame Breath alone.",
+        "The page figure of 111,302 per second on a boss is an estimate for Flame Breath alone: 4 seconds in 10. With Rend it is about 130,600. With no Rage Flame Breath alone gives about 85,600.",
+        "Hit pool 19,522, largest physical hit 9,268, Energy Shield 6,605, chaos resistance 63%. On an earlier version of this tree, Armour gear gave a hit pool of 15,700 and a largest physical hit of 4,700, Armour with Energy Shield 16,500 and 7,000, and pure Energy Shield 17,200 and 8,800, all rounded from Path of Building.",
+        "Mana: packs break even with two rings that give Mana per kill. Steady Rolling Magma lasts about 2 seconds with nothing dying. One Flame Breath costs 221 and about 350 come back in 10 seconds."
       ],
-      "config": {
-        "TotemsSummoned": 2,
-        "TotalTotemLife": 9000
+      "estimates": {
+        "boss_dps": {
+          "value": 111302,
+          "source": "Path of Building, this stage, level 82 pinnacle boss: Flame Breath 278,256 per second while it runs. It is counted for 4 seconds in 10: 4 seconds is the time its gem text gives before Rage is spent, then its 6 second cooldown, counted from the end of the channel. 278,256 x 0.4 = 111,302. Nothing else is counted. 30 Rage."
+        }
       }
     }
   ]
