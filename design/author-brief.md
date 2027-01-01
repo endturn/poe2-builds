@@ -208,6 +208,9 @@ Items and tree:
   List one an ordinary self-found player can hope for (two good prefixes, middling rolls, one
   useful suffix), meet the targets with it, and show the lucky one only as an upgrade with its
   figures. Aim for about 10% margin on the boss targets.
+- **Mana of channelled skills.** For some skills (Flameblast, Snipe, Gathering Storm and others)
+  the gem text says that cast or attack speed also raises the cost. Path of Building ignores it, so
+  its cost per second is too low. Scale it yourself and say how long Mana lasts on a boss.
 - **Too lucky at level 90.** A self-found player has five chosen modifiers on two or three
   pieces, not on all of them. Put the rest in `endgame.upgrades` with the figure they add.
 - **Unspent passive points.** Every stage spends all its points, on nodes that stay in the
