@@ -92,7 +92,7 @@ old engine may be in the list too: you may keep it.
 - Lich: held Hexblast, detonating the curses of Blasphemy auras, with Withering Presence.
 - Acolyte of Chayula: Storm Wave with a quarterstaff, Falling Thunder up close, War Banner on bosses.
 - Martial Artist: Shattering Palm and Tempest Bell with a quarterstaff.
-- Infernalist: in work.
+- Infernalist: held Arc fed by mana (Archmage, Pyromantic Pact), Demon Form on bosses.
 - Oracle: in work.
 - Knight: Leap Slam with a maul on packs, Sunder on bosses, a Squire beside.
 - Invoker: Gathering Storm with a quarterstaff, released with Perfect Timing.
@@ -104,7 +104,7 @@ old engine may be in the list too: you may keep it.
 - Deadeye: in work.
 - Spirit Walker: Wild Protector and two tamed beasts.
 - Stormweaver: hand-cast Comet whose cold hits Shock, Elemental Storms.
-- Tactician: Ravenous Swarm, Wolf Pack and Skeletal Brutes.
+- Tactician: in work (swarms, wolves and Brutes until now).
 - Chronomancer: slowed Ball Lightning with Archmage.
 - Warbringer: Shield Wall shattered by Fortifying Cry, Shield Wave.
 - Ritualist: Thunderous Leap, bleeding from lightning.
