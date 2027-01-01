@@ -1,7 +1,6 @@
 {
   "slug": "stormweaver",
-  "name": "Three Storms",
-  "class": "Sorceress",
+  "name": "Comet Season",
   "ascendancy": "Stormweaver",
   "default_attribute": "Intelligence",
   "config": {},
@@ -12,13 +11,9 @@
       "level": 15,
       "passives": [
         "Raw Power",
+        "Potent Incantation",
         "Pure Energy",
-        "Dampening Shield",
-        "Mana Blessing",
-        "Open Mind",
-        39037,
-        11672,
-        48030
+        "Practiced Signs"
       ],
       "ascendancy": [],
       "quest": [
@@ -28,37 +23,38 @@
       ],
       "skills": [
         {
-          "gem": "Fireball",
+          "gem": "Ice Nova",
           "level": 5,
           "supports": [
-            "Fire Attunement",
+            "Cold Attunement",
             "Rapid Casting I"
           ],
           "main": true,
-          "note": "Held. Explodes for area damage. Each hit summons a spirit.",
-          "label": "Main button"
+          "label": "Main button",
+          "note": "The one button until level 41. It hits everything within about 3 metres of you."
         },
         {
-          "gem": "Spirits of Solerai",
+          "gem": "Frost Bomb",
+          "level": 5,
+          "supports": [],
+          "label": "Boss button",
+          "note": "Bosses only, every 6 seconds. It applies Exposure and leaves a Cold Infusion that makes the next Ice Nova about three times as strong."
+        },
+        {
+          "gem": "Arctic Armour",
           "level": 5,
           "supports": [
-            "Fire Attunement",
-            "Rapid Casting I"
+            "Cold Attunement"
           ],
-          "note": "Automatic, 30 Spirit, from level 10. A Fireball hit summons a spirit that casts by itself.",
-          "label": "Automatic"
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit, from level 10. It hits back when melee attacks hit you."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nCinder Song\nSiphoning Wand\nItem Level: 13\n+1 to Level of all Fire Spell Skills\n25% more Spell Damage\n12% increased Mana Regeneration Rate",
-          "advice": "+ to Level of all Fire Spell Skills first, then more Spell Damage, then Mana Regeneration."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: MAGIC\nWoven Focus\nItem Level: 12\n+20 to maximum Energy Shield\n10% increased Cast Speed",
-          "advice": "Focus with more Spell Damage and Energy Shield."
+          "item": "Rarity: RARE\nRime Call\nGelid Staff\nItem Level: 13\n+1 to Level of all Cold Spell Skills\n40% more Spell Damage\n16% increased Cast Speed",
+          "advice": "+ to Level of all Cold Spell Skills first, then more Spell Damage, then Cast Speed."
         },
         {
           "slot": "Body Armour",
@@ -73,32 +69,32 @@
         {
           "slot": "Gloves",
           "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 12\n+22 to maximum Life\n+9% to Fire Resistance",
-          "advice": "Life and a resistance."
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
           "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 13\n10% increased Movement Speed\n+12% to Lightning Resistance",
-          "advice": "Movement speed first, then resistances and Energy Shield."
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 12\nImplicits: 1\n+12 to Intelligence\n+20 to maximum Mana\n14% increased Mana Regeneration Rate",
-          "advice": "Mana and Mana Regeneration keep Fireball going."
+          "advice": "+ to Level of all Spell Skills, then Cast Speed or Energy Shield."
         },
         {
           "slot": "Ring 1",
           "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 12\nImplicits: 1\n+24% to Fire Resistance\n+20 to maximum Mana\n14% increased Mana Regeneration Rate",
-          "advice": "Ruby Ring for fire resistance. Mana and increased Fire Damage."
+          "advice": "Mana and Cast Speed, then increased Cold Damage or a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n13% increased Fire Damage\n+9% to Lightning Resistance",
-          "advice": "Lazuli Ring for mana. Swap to a Topaz Ring when lightning hurts."
+          "item": "Rarity: RARE\nStorm Band\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n13% increased Cold Damage\n10% increased Cast Speed\n+9% to Lightning Resistance",
+          "advice": "Mana, then Mana Regeneration, Cold Damage or a resistance."
         },
         {
           "slot": "Belt",
           "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\nImplicits: 2\nHas 1 Charm Slot\n32% increased Life Recovery from Flasks\n+24 to maximum Life",
-          "advice": "Life and resistances."
+          "advice": "Resistances and mana, then life (before Chaos Inoculation) or Stun Threshold (after it)."
         },
         {
           "slot": "Flask 1",
@@ -108,23 +104,25 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
-          "advice": "Mana flask. Use it when you hold the key for long."
+          "advice": "Mana flask. Use it in long boss fights."
         }
       ],
-      "goal": "Reach Fireball, then add the first fire spirits.",
-      "passive_notes": "Raw Power first, then Energy Shield (Pure Energy, Dampening Shield) and mana (Mana Blessing, Open Mind). Practiced Signs on the way gives cast speed.",
+      "config": {},
+      "goal": "Ice Nova as your one attack, Frost Bomb for bosses.",
+      "passive_notes": "Raw Power, then Potent Incantation for spell damage. Pure Energy and Practiced Signs lie on the way and give Energy Shield and cast speed.",
       "gear_priorities": [
-        "+1 to Level of all Fire Spell Skills or more Spell Damage on a wand.",
+        "+1 to Level of all Cold Spell Skills or more Spell Damage on a Gelid Staff.",
+        "Cast Speed.",
         "Mana and Mana Regeneration.",
-        "Movement speed.",
-        "Life and Energy Shield."
+        "Movement speed."
       ],
       "notes": [
-        "Buttons: 1. Until level 6 hold any spell you find, such as Flame Wall or the wand's own attack; then hold Fireball.",
-        "Mana: Fireball costs 24 per second held and you regenerate 24.",
-        "The first uncut Spirit gem becomes Spirits of Solerai at level 10. It uses all 30 Spirit.",
-        "Printed: 57 damage per second, for the projectile alone.",
-        "Why not Ember Fusillade (level 14)? It shows 125 per second in the same setup, in Path of Building, read with our own script. But its embers launch 1.3 seconds after your last cast, and the gem text says every new cast restarts that timer. Nothing in the text says they launch at the maximum. So a held key may never fire. You would hold for two seconds, let go for more than one, and repeat. Fireball fires while you hold."
+        "Buttons: 1 in packs (Ice Nova), 2 on bosses (add Frost Bomb).",
+        "Ice Nova hits everything within 3.2 metres. At level 15 a normal monster takes two casts. Standing in the middle of a pack you kill twelve in about 1.3 seconds, by our own simulation. If the pack starts 6 metres away and walks in, 2.0 to 2.9 seconds.",
+        "Printed: 82 damage per second, against a level 82 pinnacle boss. Against a boss of level 15 the same setup does 108, in Path of Building, read with our own script.",
+        "Frost Bomb adds about half: we estimate 164 per second on that boss. In 6 seconds you lose half a second to cast it, its Exposure raises each Ice Nova from 71 to 83, one Ice Nova is Infused for about 3.2 times the damage, and the bomb itself hits for about 110.",
+        "Mana: casting without pause costs 23 per second and you regenerate 17. A full pool lasts about a minute.",
+        "Spirit: 30 of 30 for Arctic Armour from level 10."
       ]
     },
     {
@@ -132,14 +130,16 @@
       "label": "Act 2",
       "level": 31,
       "passives": [
-        "Insightfulness",
-        "Elemental Force",
-        "Echoing Flames",
-        "Potent Incantation",
-        "Breath of Fire"
+        "Breath of Ice",
+        22314,
+        "Efficient Casting",
+        "Roil",
+        "Dampening Shield",
+        46034,
+        41029
       ],
       "ascendancy": [
-        "Tempest Caller"
+        "Constant Gale"
       ],
       "quest": [
         "Sisters of Garukhan",
@@ -150,90 +150,79 @@
       ],
       "skills": [
         {
-          "gem": "Fireball",
+          "gem": "Ice Nova",
           "level": 9,
           "supports": [
-            "Fire Attunement",
+            "Cold Attunement",
             "Rapid Casting I",
-            "Elemental Penetration"
+            "Considered Casting"
           ],
           "main": true,
-          "note": "Held. Explodes for area damage. Each hit summons a spirit.",
-          "label": "Main button"
+          "label": "Main button",
+          "note": "The one button until level 41. It hits everything within about 3 metres of you."
         },
         {
-          "granted": "Elemental Storm",
+          "gem": "Frost Bomb",
           "level": 9,
-          "supports": [
-            "Controlled Destruction",
-            "Fire Attunement"
-          ],
-          "mode": "Fire",
-          "note": "Automatic, on spell critical hits, at most every 3 seconds. Controlled Destruction costs nothing here: the storm cannot critically hit anyway.",
-          "label": "Automatic"
+          "supports": [],
+          "label": "Boss button",
+          "note": "Bosses only, every 6 seconds. It applies Exposure and leaves a Cold Infusion that makes the next Ice Nova about three times as strong."
         },
         {
-          "gem": "Spirits of Solerai",
+          "gem": "Arctic Armour",
           "level": 9,
           "supports": [
-            "Pinpoint Critical",
-            "Rapid Casting I",
-            "Fire Attunement"
+            "Cold Attunement"
           ],
-          "note": "Automatic, 30 Spirit. Spirits cast by themselves. Pinpoint Critical is there to trigger Elemental Storm more often.",
-          "label": "Automatic"
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit, from level 10. It hits back when melee attacks hit you."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nCinder Song\nVolatile Wand\nItem Level: 28\n+2 to Level of all Fire Spell Skills\n29% more Spell Damage\n24% increased Mana Regeneration Rate",
-          "advice": "+ to Level of all Fire Spell Skills first, then more Spell Damage, then Mana Regeneration."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nCrystal Focus\nItem Level: 28\n+31 to maximum Energy Shield\n16% more Spell Damage\n+17% to Fire Resistance",
-          "advice": "Focus with more Spell Damage and Energy Shield. A resistance too."
+          "item": "Rarity: RARE\nRime Call\nGelid Staff\nItem Level: 28\n+2 to Level of all Cold Spell Skills\n47% more Spell Damage\n21% increased Cast Speed",
+          "advice": "+ to Level of all Cold Spell Skills first, then more Spell Damage, then Cast Speed."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nKeth Raiment\nItem Level: 29\nSockets: S\nRune: Lesser Desert Rune\n+33 to maximum Energy Shield\n+48 to maximum Life\n+18% to Fire Resistance",
+          "item": "Rarity: RARE\nDusk Shroud\nKeth Raiment\nItem Level: 29\nSockets: S\nRune: Lesser Storm Rune\n+33 to maximum Energy Shield\n+48 to maximum Life\n+18% to Fire Resistance",
           "advice": "The robe with the most Energy Shield, plus a resistance."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nRune Crest\nChain Tiara\nItem Level: 28\n+31 to maximum Energy Shield\n+42 to maximum Life\n+18% to Cold Resistance",
-          "advice": "Energy Shield and a resistance. Life still counts."
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nJewelled Gloves\nItem Level: 28\n+26 to maximum Energy Shield\n+16% to Fire Resistance\n+17% to Lightning Resistance",
-          "advice": "Energy Shield and one or two resistances."
+          "item": "Rarity: RARE\nGrim Clutches\nJewelled Gloves\nItem Level: 28\n+26 to maximum Energy Shield\n+16% to Cold Resistance\n+17% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nSilk Slippers\nItem Level: 28\n15% increased Movement Speed\n+18% to Cold Resistance\n+16% to Lightning Resistance",
-          "advice": "Movement speed first, then resistances and Energy Shield."
+          "item": "Rarity: RARE\nGale Trail\nSilk Slippers\nItem Level: 28\n15% increased Movement Speed\n+18% to Cold Resistance\n+16% to Fire Resistance",
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nLunar Amulet\nItem Level: 28\nImplicits: 1\n+25 to maximum Energy Shield\n+1 to Level of all Spell Skills\n+44 to maximum Life\n24% increased Mana Regeneration Rate",
-          "advice": "+1 to Level of all Spell Skills, life and Mana Regeneration."
+          "item": "Rarity: RARE\nHex Locket\nLunar Amulet\nItem Level: 28\nImplicits: 1\n+25 to maximum Energy Shield\n+1 to Level of all Spell Skills\n14% increased Cast Speed\n24% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Spell Skills, then Cast Speed or Energy Shield."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n+18% to Cold Resistance\n+40 to maximum Mana\n16% increased Fire Damage",
-          "advice": "Ruby Ring for fire resistance. Mana and increased Fire Damage."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n16% increased Cold Damage\n+18% to Lightning Resistance\n13% increased Cast Speed",
+          "advice": "Mana and Cast Speed, then increased Cold Damage or a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+42 to maximum Life\n+40 to maximum Mana\n24% increased Mana Regeneration Rate",
-          "advice": "Topaz Ring for lightning resistance. Mana and Mana Regeneration."
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+18% to Fire Resistance\n+40 to maximum Mana\n24% increased Mana Regeneration Rate",
+          "advice": "Mana, then Mana Regeneration, Cold Damage or a resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nWide Belt\nItem Level: 28\nImplicits: 2\nHas 1 Charm Slot\n25% increased Flask Charges gained\n+46 to maximum Life\n+18% to Cold Resistance\n+18% to Lightning Resistance",
-          "advice": "Life and resistances."
+          "item": "Rarity: RARE\nTide Cord\nWide Belt\nItem Level: 28\nImplicits: 2\nHas 1 Charm Slot\n25% increased Flask Charges gained\n+46 to maximum Life\n+18% to Cold Resistance\n+18% to Fire Resistance",
+          "advice": "Resistances and mana, then life (before Chaos Inoculation) or Stun Threshold (after it)."
         },
         {
           "slot": "Flask 1",
@@ -243,29 +232,30 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
-          "advice": "Mana flask. Use it when you hold the key for long."
+          "advice": "Mana flask. Use it in long boss fights."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "advice": "Thawing Charm against freeze."
         }
       ],
-      "goal": "Take Tempest Caller and see the first automatic storms.",
-      "passive_notes": "Insightfulness for Energy Shield and mana. Elemental Force, Echoing Flames, Potent Incantation and Breath of Fire are your damage for the campaign.",
+      "config": {},
+      "goal": "Breath of Ice, more area and the first ascendancy points.",
+      "passive_notes": "Breath of Ice is the best cold notable early: 15% penetration, and 12% more on the two nodes before it. Then Efficient Casting for mana, Roil for area and Dampening Shield for Energy Shield. Roil costs 10% Spell Area Damage and is worth it: the circle matters more than the damage.",
       "gear_priorities": [
-        "+2 to Level of all Fire Spell Skills (from item level 24).",
-        "More Spell Damage on wand and focus.",
-        "75% resistances.",
+        "+2 to Level of all Cold Spell Skills (item level 18 on staves).",
+        "More Spell Damage and Cast Speed on the staff.",
+        "Resistances.",
         "Life."
       ],
       "notes": [
-        "Buttons: 1.",
-        "Do the Trial of the Sekhemas for the first two ascendancy points: Tempest Caller.",
-        "Fireball alone would trigger a storm once per 16 seconds, in Path of Building, read with our own script. With six spirits casting, we expect one about every 4 seconds; that is our arithmetic.",
-        "Mana: holding costs 58 per second against 42 regenerated. A full pool lasts about 25 seconds. Use the flask on bosses.",
-        "Printed: 718 damage per second.",
-        "Ember Fusillade in the same setup shows 1,596, in Path of Building, read with our own script, if every cast launched at once. Played as hold and let go we estimate about 1,000 and 40 mana per second. Take it for bosses if you like that rhythm."
+        "Buttons: 1 in packs, 2 on bosses.",
+        "Do the Trial of the Sekhemas for the first two ascendancy points: Constant Gale. You then always have Arcane Surge: cast speed and mana regeneration.",
+        "Printed: 544 damage per second. Against a boss of level 31: 591, in Path of Building, read with our own script. With Frost Bomb we estimate about 740: its Exposure adds nothing now, because Breath of Ice already covers that boss's resistance. The Infused Ice Nova and the bomb's own hit are the gain.",
+        "A normal monster of level 31 takes two Ice Novas. Standing in the middle of a pack you kill twelve in about 1.2 seconds, by our own simulation; if they walk in from 6 metres, 1.9 to 2.6 seconds.",
+        "Mana: 42 per second against 37 regenerated. A full pool lasts about a minute and a half.",
+        "Resistances: 75% fire, 70% cold and 70% lightning with the listed gear."
       ]
     },
     {
@@ -273,13 +263,16 @@
       "label": "Act 3",
       "level": 45,
       "passives": [
-        "Preservation",
-        "Melding",
-        "Patient Barrier",
-        "Chaos Inoculation"
+        "Brain Freeze",
+        "Turn the Clock Forward",
+        "Elemental Force",
+        24165,
+        3251,
+        10131,
+        46554
       ],
       "ascendancy": [
-        "Multiplying Squalls"
+        "Tempest Caller"
       ],
       "quest": [
         "Gemrot Skull",
@@ -291,16 +284,16 @@
       ],
       "skills": [
         {
-          "gem": "Firestorm",
+          "gem": "Comet",
           "level": 11,
           "supports": [
-            "Fire Attunement",
-            "Considered Casting",
-            "Elemental Penetration"
+            "Cold Attunement",
+            "Rapid Casting I",
+            "Magnified Area II"
           ],
           "main": true,
-          "note": "Your one key. Three at once after Multiplying Squalls. Lay them, then walk.",
-          "label": "Main button"
+          "label": "Main button",
+          "note": "The one button. Aim at the middle of the pack. It lands 0.55 seconds after the cast ends."
         },
         {
           "granted": "Elemental Storm",
@@ -308,49 +301,36 @@
           "supports": [
             "Controlled Destruction",
             "Elemental Penetration",
-            "Prolonged Duration II"
+            "Cold Attunement"
           ],
-          "mode": "Fire",
-          "note": "Automatic, on spell critical hits, at most every 3 seconds. Controlled Destruction costs nothing here: the storm cannot critically hit anyway.",
-          "label": "Automatic"
+          "mode": "Cold",
+          "label": "Automatic",
+          "note": "Automatic, on spell critical hits. Controlled Destruction costs nothing here: the storm cannot critically hit anyway. It spends mana each time."
         },
         {
-          "gem": "Spirits of Solerai",
+          "gem": "Blasphemy",
           "level": 11,
           "supports": [
-            "Pinpoint Critical",
-            "Rapid Casting I",
-            "Fire Attunement"
+            {
+              "gem": "Enfeeble",
+              "level": 11
+            },
+            "Clarity I"
           ],
-          "note": "Automatic, 30 Spirit. Spirits cast by themselves. Pinpoint Critical is there to trigger Elemental Storm more often.",
-          "label": "Automatic"
-        },
-        {
-          "gem": "Mana Remnants",
-          "level": 11,
-          "supports": [
-            "Clarity I",
-            "Abundant Remnants I"
-          ],
-          "note": "Automatic. Critical hits and kills on ignited enemies drop mana. Walk over it.",
-          "label": "Automatic"
+          "label": "Automatic",
+          "note": "Automatic, 60 Spirit. Enemies near you deal less damage."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nCinder Song\nSearing Wand\nItem Level: 45\nSockets: S\nRune: Desert Rune\n+2 to Level of all Fire Spell Skills\n34% more Spell Damage\n45% increased Mana Regeneration Rate",
-          "advice": "Searing Wand at level 45: it rolls no spell levels of other elements. Until then keep the Volatile Wand."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nPlumed Focus\nItem Level: 42\nSockets: S\nRune: Desert Rune\n46% increased Energy Shield\n18% more Spell Damage\n+38 to maximum Energy Shield",
-          "advice": "Focus with more Spell Damage and Energy Shield."
+          "item": "Rarity: RARE\nRime Call\nIcicle Staff\nItem Level: 45\nSockets: S S\nRune: Glacial Rune\nRune: Glacial Rune\n+3 to Level of all Cold Spell Skills\n54% more Spell Damage\n26% increased Cast Speed",
+          "advice": "+ to Level of all Cold Spell Skills first, then more Spell Damage, then Cast Speed."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nDusk Shroud\nAltar Robe\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+38 to maximum Energy Shield\n47% increased Energy Shield\n+22% to Fire Resistance",
-          "advice": "The robe with the most Energy Shield, plus a resistance. Runes for the resistances you lack."
+          "advice": "The robe with the most Energy Shield, plus a resistance."
         },
         {
           "slot": "Helmet",
@@ -360,68 +340,71 @@
         {
           "slot": "Gloves",
           "item": "Rarity: RARE\nGrim Clutches\nIntricate Gloves\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+36 to maximum Energy Shield\n46% increased Energy Shield\n+22% to Lightning Resistance",
-          "advice": "Energy Shield and one or two resistances."
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nFeathered Sandals\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+36 to maximum Energy Shield\n+21% to Lightning Resistance",
-          "advice": "Movement speed first, then resistances and Energy Shield."
+          "item": "Rarity: RARE\nGale Trail\nFeathered Sandals\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n20% increased Movement Speed\n+36 to maximum Energy Shield\n+21% to Lightning Resistance",
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 42\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n24% increased maximum Energy Shield\n45% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet for Spirit, with + to Level of all Spell Skills, increased Energy Shield and Mana Regeneration."
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 42\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n16% increased Cast Speed\n45% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Spell Skills, then Cast Speed or Energy Shield."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n+21% to Cold Resistance\n+58 to maximum Mana\n21% increased Fire Damage",
-          "advice": "Ruby Ring for fire resistance. Mana and increased Fire Damage."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n21% increased Cold Damage\n+58 to maximum Mana\n16% increased Cast Speed",
+          "advice": "Mana and Cast Speed, then increased Cold Damage or a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+21% to Fire Resistance\n+58 to maximum Mana\n45% increased Mana Regeneration Rate",
-          "advice": "Topaz Ring for lightning resistance. Mana and Mana Regeneration."
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+58 to maximum Mana\n45% increased Mana Regeneration Rate\n+21% to Fire Resistance",
+          "advice": "Mana, then Mana Regeneration, Cold Damage or a resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 42\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+110 to Stun Threshold\n+22% to Cold Resistance\n+60 to maximum Mana",
-          "advice": "Mana, a resistance and Stun Threshold. No life: Chaos Inoculation ignores it."
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 42\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+60 to maximum Mana\n+66 to maximum Life\n+22% to Cold Resistance",
+          "advice": "Resistances and mana, then life (before Chaos Inoculation) or Stun Threshold (after it)."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 42",
-          "advice": "Life flask. It does nothing once you have Chaos Inoculation; leave it in the slot."
+          "advice": "Life flask. Upgrade the base whenever you can."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 42",
-          "advice": "Mana flask. Use it when you hold the key for long."
+          "advice": "Mana flask. Use it in long boss fights."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "advice": "Thawing Charm against freeze."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": "Stone Charm: helps against Stun by itself."
+          "advice": "Stone Charm against stun."
         }
       ],
-      "goal": "Switch to Firestorm at level 41 and take Chaos Inoculation at the end of the act.",
-      "passive_notes": "Chaos Inoculation sets life to 1 and makes you immune to chaos damage and Bleeding. Take it when your Energy Shield is above about 1,500 (our own rule of thumb); it comes last in this act for that reason. Patient Barrier adds 50% Energy Shield but delays recharge.",
+      "config": {},
+      "goal": "Switch to Comet at level 41.",
+      "passive_notes": "Finish Elemental Force, then walk to the cold cluster: Brain Freeze and Turn the Clock Forward. The last nodes lead towards Endless Blizzard and Inner Faith.",
       "gear_priorities": [
-        "Energy Shield on every piece before Chaos Inoculation.",
-        "Searing Wand at level 45.",
+        "Icicle Staff at level 45 with +3 to Level of all Cold Spell Skills.",
+        "Cast Speed.",
         "75% resistances.",
-        "Mana Regeneration."
+        "Energy Shield and life."
       ],
       "notes": [
-        "Buttons: 1. Three Firestorms from the second trial (Multiplying Squalls), one before it.",
-        "Three storms last 8.7 seconds and cost 42 mana per second. Holding costs 84 against 90 regenerated.",
-        "Chaos Inoculation raises the effective hit pool only if the gear is ready: 5,171 with the listed pieces. Life modifiers and life flasks stop working.",
-        "Gemrot Skull pays for Mana Remnants with Clarity I. Spirit: 70 of 72.",
-        "Venom Draught of Clarity: 25% increased Mana Regeneration Rate."
+        "Buttons: 1. Keep Ice Nova and Frost Bomb until level 41, then take both out and put in Comet.",
+        "Comet needs level 41 and 74 Intelligence. The impact hits 3.8 metres around it. One Comet kills every normal monster of level 45 it touches.",
+        "Time from key press to impact: 1.75 seconds. A pack of twelve over 4 metres is dead after 2.3 seconds if it stands still, by our own simulation. If they walk at you at 3 to 5 metres per second and you aim ahead of them: 1.8 seconds. If you aim at where they stand: 2.9.",
+        "Take Tempest Caller. A critical Comet drops an Elemental Storm. Leave Controlled Destruction off Comet: it forbids critical hits and would switch the storms off.",
+        "Printed: 3,477 damage per second. Against a boss of level 45: 4,380, in Path of Building, read with our own script.",
+        "Mana: 91 per second for Comet and about 3 for Elemental Storm, against 95 regenerated. That is just even. Use the flask if you lose regeneration.",
+        "Blasphemy with Enfeeble and Clarity I uses 70 of 72 Spirit. Take Arctic Armour out."
       ]
     },
     {
@@ -429,13 +412,11 @@
       "label": "Act 4",
       "level": 53,
       "passives": [
-        "Inner Faith",
-        "Turn the Clock Forward",
-        14231,
-        43281,
-        47359,
-        "Invocated Efficiency",
-        46554
+        "Melding",
+        "Endless Blizzard",
+        "Glaciation",
+        8908,
+        13711
       ],
       "ascendancy": [],
       "quest": [
@@ -460,68 +441,54 @@
       ],
       "skills": [
         {
-          "gem": "Firestorm",
+          "gem": "Comet",
           "level": 13,
           "supports": [
-            "Fire Attunement",
-            "Considered Casting",
-            "Elemental Penetration",
-            "Prolonged Duration II"
+            "Cold Attunement",
+            "Rapid Casting II",
+            "Magnified Area II",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Your one key. Three at once after Multiplying Squalls. Lay them, then walk.",
-          "label": "Main button"
+          "label": "Main button",
+          "note": "The one button. Aim at the middle of the pack. It lands 0.55 seconds after the cast ends."
         },
         {
           "granted": "Elemental Storm",
           "level": 13,
           "supports": [
             "Controlled Destruction",
-            "Elemental Penetration",
-            "Prolonged Duration II"
+            "Elemental Focus",
+            "Cold Attunement"
           ],
-          "mode": "Fire",
-          "note": "Automatic, on spell critical hits, at most every 3 seconds. Controlled Destruction costs nothing here: the storm cannot critically hit anyway.",
-          "label": "Automatic"
+          "mode": "Cold",
+          "label": "Automatic",
+          "note": "Automatic, on spell critical hits. Controlled Destruction costs nothing here: the storm cannot critically hit anyway. It spends mana each time."
         },
         {
-          "gem": "Spirits of Solerai",
+          "gem": "Blasphemy",
           "level": 13,
           "supports": [
-            "Pinpoint Critical",
-            "Rapid Casting II",
-            "Fire Attunement",
-            "Magnified Area II"
+            {
+              "gem": "Enfeeble",
+              "level": 13
+            },
+            "Clarity I"
           ],
-          "note": "Automatic, 30 Spirit. Spirits cast by themselves. Pinpoint Critical is there to trigger Elemental Storm more often.",
-          "label": "Automatic"
-        },
-        {
-          "gem": "Mana Remnants",
-          "level": 13,
-          "supports": [
-            "Clarity I",
-            "Abundant Remnants I"
-          ],
-          "note": "Automatic. Critical hits and kills on ignited enemies drop mana. Walk over it.",
-          "label": "Automatic"
+          "label": "Automatic",
+          "note": "Automatic, 60 Spirit. Enemies near you deal less damage."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nCinder Song\nSearing Wand\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+3 to Level of all Fire Spell Skills\n39% more Spell Damage\n45% increased Mana Regeneration Rate",
-          "advice": "Same base for the rest of the game. Look for +3 to Level of all Fire Spell Skills, more Spell Damage and Mana Regeneration."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nWhorl Focus\nItem Level: 51\nSockets: S\nRune: Desert Rune\n58% increased Energy Shield\n18% more Spell Damage\n+44 to maximum Energy Shield",
-          "advice": "Focus with more Spell Damage and Energy Shield."
+          "item": "Rarity: RARE\nRime Call\nIcicle Staff\nItem Level: 50\nSockets: S S\nRune: Glacial Rune\nRune: Glacial Rune\n+3 to Level of all Cold Spell Skills\n62% more Spell Damage\n31% increased Cast Speed",
+          "advice": "+ to Level of all Cold Spell Skills first, then more Spell Damage, then Cast Speed."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nDusk Shroud\nMystic Raiment\nItem Level: 50\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+44 to maximum Energy Shield\n58% increased Energy Shield\n+27% to Fire Resistance",
-          "advice": "The robe with the most Energy Shield, plus a resistance. Runes for the resistances you lack."
+          "advice": "The robe with the most Energy Shield, plus a resistance."
         },
         {
           "slot": "Helmet",
@@ -530,68 +497,71 @@
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nPauascale Gloves\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+43 to maximum Energy Shield\n58% increased Energy Shield\n+27% to Lightning Resistance",
-          "advice": "Energy Shield and one or two resistances."
+          "item": "Rarity: RARE\nGrim Clutches\nPauascale Gloves\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+43 to maximum Energy Shield\n58% increased Energy Shield\n+27% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nGale Trail\nFlax Sandals\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+43 to maximum Energy Shield\n+26% to Lightning Resistance",
-          "advice": "Movement speed first, then resistances and Energy Shield."
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 50\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n30% increased maximum Energy Shield\n45% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet for Spirit, with + to Level of all Spell Skills, increased Energy Shield and Mana Regeneration."
+          "advice": "+ to Level of all Spell Skills, then Cast Speed or Energy Shield."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+27% to Cold Resistance\n+82 to maximum Mana\n26% increased Fire Damage",
-          "advice": "Ruby Ring for fire resistance. Mana and increased Fire Damage."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+82 to maximum Mana\n16% increased Cast Speed\n+27% to Cold Resistance",
+          "advice": "Mana and Cast Speed, then increased Cold Damage or a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+26% to Fire Resistance\n+82 to maximum Mana\n45% increased Mana Regeneration Rate",
-          "advice": "Topaz Ring for lightning resistance. Mana and Mana Regeneration."
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+82 to maximum Mana\n45% increased Mana Regeneration Rate\n+26% to Fire Resistance",
+          "advice": "Mana, then Mana Regeneration, Cold Damage or a resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 50\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+142 to Stun Threshold\n+27% to Cold Resistance\n+84 to maximum Mana",
-          "advice": "Mana, a resistance and Stun Threshold. No life: Chaos Inoculation ignores it."
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 50\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+84 to maximum Mana\n+85 to maximum Life\n+27% to Cold Resistance",
+          "advice": "Resistances and mana, then life (before Chaos Inoculation) or Stun Threshold (after it)."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
-          "advice": "Life flask. It does nothing once you have Chaos Inoculation; leave it in the slot."
+          "advice": "Life flask. Upgrade the base whenever you can."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
-          "advice": "Mana flask. Use it when you hold the key for long."
+          "advice": "Mana flask. Use it in long boss fights."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "advice": "Thawing Charm against freeze."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": "Stone Charm: helps against Stun by itself."
+          "advice": "Stone Charm against stun."
         }
       ],
-      "goal": "Fourth support on Firestorm and longer storms.",
-      "passive_notes": "Inner Faith for Energy Shield, Turn the Clock Forward for spell damage, then Invocated Efficiency: 40% increased Spell Damage for triggered storms.",
+      "config": {},
+      "goal": "Endless Blizzard, and a fourth support on Comet.",
+      "passive_notes": "Endless Blizzard adds a level to all cold skills. Glaciation beside it penetrates 18% Cold Resistance. Melding is 40% increased Energy Shield, and the two nodes on the way to Inner Faith add 24%.",
       "gear_priorities": [
-        "+3 to Level of all Fire Spell Skills (item level 48).",
+        "More Spell Damage and Cast Speed on the staff.",
         "Energy Shield.",
         "75% resistances.",
         "Mana."
       ],
       "notes": [
         "Buttons: 1.",
-        "Three storms last 11.8 seconds and cost 46 mana per second against 112 regenerated. Holding costs 126 and empties a full pool in about 56 seconds: lay three and stop.",
-        "Printed: 7,412 damage per second, 8,272 effective hit pool.",
-        "Goddess of Justice offers two flask rewards: take Mana Recovery. Kaom's Lesson adds Energy Shield."
+        "Rapid Casting II and Efficiency II open at level 45. Use Efficiency II from the moment you have four sockets.",
+        "Time from key press to impact: 1.8 seconds. A pack of twelve over 4 metres is dead after 2.3 seconds if it stands still, by our own simulation. If they walk at you at 3 to 5 metres per second and you aim ahead of them: 1.8 seconds. If you aim at where they stand: 3.0.",
+        "Printed: 7,244 damage per second, 5,216 effective hit pool.",
+        "Mana: 72 per second for Comet and about 3 for Elemental Storm, against 106 regenerated.",
+        "Spirit: 70 of 72. Goddess of Justice offers two flask rewards: take Mana Recovery. Kaom's Lesson adds Energy Shield."
       ]
     },
     {
@@ -599,12 +569,11 @@
       "label": "Act 5",
       "level": 60,
       "passives": [
-        {
-          "node": 62677,
-          "attr": "Strength"
-        },
-        "Burnout",
-        23450
+        "Mental Alacrity",
+        "Patient Barrier",
+        "Insightfulness",
+        "Inner Faith",
+        "Chaos Inoculation"
       ],
       "ascendancy": [],
       "quest": [
@@ -613,80 +582,65 @@
       ],
       "skills": [
         {
-          "gem": "Firestorm",
+          "gem": "Comet",
           "level": 14,
           "supports": [
-            "Fire Attunement",
-            "Considered Casting",
-            "Elemental Penetration",
-            "Prolonged Duration II"
+            "Cold Attunement",
+            "Rapid Casting II",
+            "Magnified Area II",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Your one key. Three at once after Multiplying Squalls. Lay them, then walk.",
-          "label": "Main button"
+          "label": "Main button",
+          "note": "The one button. Aim at the middle of the pack. It lands 0.55 seconds after the cast ends."
         },
         {
           "granted": "Elemental Storm",
           "level": 14,
           "supports": [
             "Controlled Destruction",
-            "Elemental Penetration",
-            "Prolonged Duration II"
+            "Elemental Focus",
+            "Cold Attunement"
           ],
-          "mode": "Fire",
-          "note": "Automatic, on spell critical hits, at most every 3 seconds. Controlled Destruction costs nothing here: the storm cannot critically hit anyway.",
-          "label": "Automatic"
+          "mode": "Cold",
+          "label": "Automatic",
+          "note": "Automatic, on spell critical hits. Controlled Destruction costs nothing here: the storm cannot critically hit anyway. It spends mana each time."
         },
         {
-          "gem": "Spirits of Solerai",
+          "gem": "Blasphemy",
           "level": 14,
           "supports": [
-            "Pinpoint Critical",
-            "Rapid Casting II",
-            "Fire Attunement",
+            {
+              "gem": "Enfeeble",
+              "level": 14
+            },
             "Magnified Area II"
           ],
-          "note": "Automatic, 30 Spirit. Spirits cast by themselves. Pinpoint Critical is there to trigger Elemental Storm more often.",
-          "label": "Automatic"
-        },
-        {
-          "gem": "Siphon Elements",
-          "level": 14,
-          "supports": [
-            "Clarity II",
-            "Abundant Remnants II",
-            "Harmonic Remnants II"
-          ],
-          "note": "Automatic, 30 Spirit. Igniting a new enemy has a 5% chance to drop a Fire Infusion for the next Firestorm. Worth it in packs, almost nothing on a lone boss. Clarity II sits here for its 50% increased mana regeneration.",
-          "label": "Automatic"
+          "label": "Automatic",
+          "note": "Automatic, 60 Spirit. Enemies near you deal less damage."
         },
         {
           "gem": "Arctic Armour",
           "level": 14,
           "supports": [
+            "Clarity II",
             "Controlled Destruction",
-            "Freeze",
             "Cold Attunement"
           ],
-          "note": "Automatic, 30 Spirit, for defence. A melee attacker that hits you is chilled at four times the usual strength and moves toward Freeze: a normal monster freezes after about 3 hits at level 65 and 9 at level 90 (in Path of Building, read with our own script). It does nothing against ranged hits and does not raise the largest hit you survive. Freeze and Cold Attunement serve that.",
-          "label": "Automatic"
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit plus 20 for Clarity II, which is there for mana."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nCinder Song\nSearing Wand\nItem Level: 58\nSockets: S\nRune: Greater Desert Rune\n+3 to Level of all Fire Spell Skills\n39% more Spell Damage\n54% increased Mana Regeneration Rate",
-          "advice": "Same base for the rest of the game. Look for +3 to Level of all Fire Spell Skills, more Spell Damage and Mana Regeneration."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nAttuned Focus\nItem Level: 58\nSockets: S\nRune: Desert Rune\n70% increased Energy Shield\n20% more Spell Damage\n+54 to maximum Energy Shield",
-          "advice": "Focus with more Spell Damage and Energy Shield."
+          "item": "Rarity: RARE\nRime Call\nIcicle Staff\nItem Level: 58\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Glacial Rune\n+4 to Level of all Cold Spell Skills\n62% more Spell Damage\n31% increased Cast Speed",
+          "advice": "+ to Level of all Cold Spell Skills first, then more Spell Damage, then Cast Speed."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nDusk Shroud\nScholar's Raiment\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+54 to maximum Energy Shield\n72% increased Energy Shield\n+28% to Fire Resistance",
-          "advice": "The robe with the most Energy Shield, plus a resistance. Runes for the resistances you lack."
+          "advice": "The robe with the most Energy Shield, plus a resistance."
         },
         {
           "slot": "Helmet",
@@ -695,69 +649,71 @@
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nEmbroidered Gloves\nItem Level: 58\nSockets: S\nRune: Glacial Rune\n+50 to maximum Energy Shield\n70% increased Energy Shield\n+28% to Lightning Resistance",
-          "advice": "Energy Shield and one or two resistances."
+          "item": "Rarity: RARE\nGrim Clutches\nEmbroidered Gloves\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+50 to maximum Energy Shield\n70% increased Energy Shield\n+28% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nGale Trail\nStudded Sandals\nItem Level: 58\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+50 to maximum Energy Shield\n+28% to Lightning Resistance",
-          "advice": "Movement speed first, then resistances and Energy Shield."
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n35% increased maximum Energy Shield\n54% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet for Spirit, with + to Level of all Spell Skills, increased Energy Shield and Mana Regeneration."
+          "advice": "+ to Level of all Spell Skills, then Cast Speed or Energy Shield."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+28% to Cold Resistance\n+95 to maximum Mana\n26% increased Fire Damage",
-          "advice": "Ruby Ring for fire resistance. Mana and increased Fire Damage."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+95 to maximum Mana\n17% increased Cast Speed\n+28% to Cold Resistance",
+          "advice": "Mana and Cast Speed, then increased Cold Damage or a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+28% to Fire Resistance\n+95 to maximum Mana\n54% increased Mana Regeneration Rate",
-          "advice": "Topaz Ring for lightning resistance. Mana and Mana Regeneration."
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+95 to maximum Mana\n54% increased Mana Regeneration Rate\n+28% to Fire Resistance",
+          "advice": "Mana, then Mana Regeneration, Cold Damage or a resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 58\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+185 to Stun Threshold\n+28% to Cold Resistance\n+95 to maximum Mana",
-          "advice": "Mana, a resistance and Stun Threshold. No life: Chaos Inoculation ignores it."
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 58\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+95 to maximum Mana\n+185 to Stun Threshold\n+28% to Cold Resistance",
+          "advice": "Resistances and mana, then life (before Chaos Inoculation) or Stun Threshold (after it)."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 58",
-          "advice": "Life flask. It does nothing once you have Chaos Inoculation; leave it in the slot."
+          "advice": "Life flask. It does nothing once you have Chaos Inoculation."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 58",
-          "advice": "Mana flask. Use it when you hold the key for long."
+          "advice": "Mana flask. Use it in long boss fights."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "advice": "Thawing Charm against freeze."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": "Stone Charm: helps against Stun by itself."
+          "advice": "Stone Charm against stun."
         }
       ],
-      "goal": "Burnout, infusions from Siphon Elements, and Arctic Armour.",
-      "passive_notes": "Fire damage on the way to Burnout, which adds a level to all fire skills.",
+      "config": {},
+      "goal": "Energy Shield, then Chaos Inoculation.",
+      "passive_notes": "Mental Alacrity is cast speed and mana. Patient Barrier, Insightfulness and Inner Faith are Energy Shield. Take Chaos Inoculation last, when the gear below is on: it sets life to 1.",
       "gear_priorities": [
-        "Energy Shield.",
-        "More Spell Damage.",
+        "Energy Shield on every armour piece before Chaos Inoculation.",
+        "+4 to Level of all Cold Spell Skills (item level 55).",
         "75% resistances.",
         "Stun Threshold on the belt."
       ],
       "notes": [
         "Buttons: 1.",
-        "Gemcrust Skull gives 40 Spirit. Take out Mana Remnants and put in Siphon Elements with Clarity II (50) and Arctic Armour (30). Spirit: 110 of 112.",
-        "Three storms cost 56 mana per second against 141. Holding costs 153, so a pool lasts over a minute.",
-        "A Fire Infusion doubles one Firestorm's damage and its bolts. Walk over the Remnants when they are on your way. The printed figure counts none.",
-        "Printed: 11,928 damage per second, 10,006 effective hit pool."
+        "Chaos Inoculation makes you immune to chaos damage and Bleeding. Life modifiers and life flasks stop working.",
+        "Gemcrust Skull gives 40 Spirit. Add Arctic Armour with Clarity II. Spirit: 110 of 112.",
+        "Time from key press to impact: 1.7 seconds. A pack of twelve over 4 metres is dead after 2.2 seconds if it stands still, by our own simulation. If they walk at you at 3 to 5 metres per second and you aim ahead of them: 1.7 seconds. If you aim at where they stand: 2.8.",
+        "Printed: 10,422 damage per second, 8,904 effective hit pool.",
+        "Mana: 94 per second for Comet and about 4 for Elemental Storm, against 155 regenerated."
       ]
     },
     {
@@ -765,163 +721,158 @@
       "label": "Act 6 and first maps",
       "level": 65,
       "passives": [
-        "Volcanic Skin",
-        "Cremation",
-        "Enhanced Barrier"
+        "Harsh Winter",
+        55507,
+        "Turn the Clock Back"
       ],
       "ascendancy": [
-        "Strike Twice"
+        "Force of Will"
       ],
       "quest": [],
       "skills": [
         {
-          "gem": "Firestorm",
+          "gem": "Comet",
           "level": 15,
           "supports": [
-            "Fire Attunement",
-            "Considered Casting",
-            "Prolonged Duration II",
-            "Fire Mastery"
+            "Elemental Focus",
+            "Rapid Casting II",
+            "Magnified Area II",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Your one key. Three at once after Multiplying Squalls. Lay them, then walk.",
-          "label": "Main button"
+          "label": "Main button",
+          "note": "The one button in maps, and the main one on bosses. Aim at the middle of the pack. It lands 0.55 seconds after the cast ends."
+        },
+        {
+          "gem": "Living Bomb",
+          "level": 15,
+          "supports": [
+            "Concentrated Area",
+            "Elemental Penetration",
+            "Controlled Destruction"
+          ],
+          "label": "Boss button",
+          "note": "Bosses only. Plant it, throw Comets until it explodes, then plant the next one. A seed that has not exploded is gone after 15 seconds. Each explosion gives a Fire Infusion, and the next Comet uses it to hit about 48% harder."
         },
         {
           "granted": "Elemental Storm",
           "level": 15,
           "supports": [
             "Controlled Destruction",
-            "Prolonged Duration II",
-            "Fire Attunement",
+            "Elemental Focus",
+            "Cold Attunement",
             "Cooldown Recovery II"
           ],
-          "mode": "Fire",
-          "note": "Automatic, on spell critical hits, at most every 3 seconds. Controlled Destruction costs nothing here: the storm cannot critically hit anyway.",
-          "label": "Automatic"
+          "mode": "Cold",
+          "label": "Automatic",
+          "note": "Automatic, on spell critical hits. Controlled Destruction costs nothing here: the storm cannot critically hit anyway. It spends mana each time."
         },
         {
-          "gem": "Spirits of Solerai",
+          "gem": "Elemental Conflux",
           "level": 15,
-          "supports": [
-            "Pinpoint Critical",
-            "Rapid Casting II",
-            "Fire Attunement",
-            "Magnified Area II"
-          ],
-          "note": "Automatic, 30 Spirit. Spirits cast by themselves. Pinpoint Critical is there to trigger Elemental Storm more often.",
-          "label": "Automatic"
-        },
-        {
-          "gem": "Siphon Elements",
-          "level": 15,
-          "supports": [
-            "Clarity II",
-            "Abundant Remnants II",
-            "Harmonic Remnants II"
-          ],
-          "note": "Automatic, 30 Spirit. Igniting a new enemy has a 5% chance to drop a Fire Infusion for the next Firestorm. Worth it in packs, almost nothing on a lone boss. Clarity II sits here for its 50% increased mana regeneration.",
-          "label": "Automatic"
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 60 Spirit. Every 8 seconds it picks an element at random and that element deals 53 to 59% more damage. About a third of the time it picks cold."
         },
         {
           "gem": "Arctic Armour",
           "level": 15,
           "supports": [
+            "Clarity II",
             "Controlled Destruction",
-            "Freeze",
             "Cold Attunement"
           ],
-          "note": "Automatic, 30 Spirit, for defence. A melee attacker that hits you is chilled at four times the usual strength and moves toward Freeze: a normal monster freezes after about 3 hits at level 65 and 9 at level 90 (in Path of Building, read with our own script). It does nothing against ranged hits and does not raise the largest hit you survive. Freeze and Cold Attunement serve that.",
-          "label": "Automatic"
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit plus 20 for Clarity II, which is there for mana."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nCinder Song\nSearing Wand\nItem Level: 63\nSockets: S\nRune: Greater Desert Rune\n+3 to Level of all Fire Spell Skills\n44% more Spell Damage\n54% increased Mana Regeneration Rate",
-          "advice": "Same base for the rest of the game. Look for +3 to Level of all Fire Spell Skills, more Spell Damage and Mana Regeneration."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nOracular Focus\nItem Level: 63\nSockets: S\nRune: Desert Rune\n82% increased Energy Shield\n20% more Spell Damage\n+64 to maximum Energy Shield",
-          "advice": "Focus with more Spell Damage and Energy Shield."
+          "item": "Rarity: RARE\nRime Call\nIcicle Staff\nItem Level: 65\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Glacial Rune\n+4 to Level of all Cold Spell Skills\n70% more Spell Damage\n31% increased Cast Speed",
+          "advice": "+ to Level of all Cold Spell Skills first, then more Spell Damage, then Cast Speed."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nVile Robe\nItem Level: 63\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+64 to maximum Energy Shield\n84% increased Energy Shield\n+32% to Fire Resistance",
-          "advice": "The robe with the most Energy Shield, plus a resistance. Runes for the resistances you lack."
+          "item": "Rarity: RARE\nDusk Shroud\nVile Robe\nItem Level: 65\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+64 to maximum Energy Shield\n84% increased Energy Shield\n+32% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, plus a resistance."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nMagus Tiara\nItem Level: 63\nSockets: S\nRune: Iron Rune\n+62 to maximum Energy Shield\n82% increased Energy Shield\n+32% to Cold Resistance",
+          "item": "Rarity: RARE\nRune Crest\nMagus Tiara\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+62 to maximum Energy Shield\n82% increased Energy Shield\n+34% to Cold Resistance",
           "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nAdorned Gloves\nItem Level: 63\nSockets: S\nRune: Glacial Rune\n+54 to maximum Energy Shield\n82% increased Energy Shield\n+32% to Lightning Resistance",
-          "advice": "Energy Shield and one or two resistances."
+          "item": "Rarity: RARE\nGrim Clutches\nAdorned Gloves\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+54 to maximum Energy Shield\n82% increased Energy Shield\n+32% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nGale Trail\nElaborate Sandals\nItem Level: 63\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+54 to maximum Energy Shield\n+32% to Lightning Resistance",
-          "advice": "Movement speed first, then resistances and Energy Shield."
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 63\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n35% increased maximum Energy Shield\n54% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet for Spirit, with + to Level of all Spell Skills, increased Energy Shield and Mana Regeneration."
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 63\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n19% increased Cast Speed\n37% increased maximum Energy Shield",
+          "advice": "+ to Level of all Spell Skills, then Cast Speed or Energy Shield."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+32% to Cold Resistance\n+110 to maximum Mana\n26% increased Fire Damage",
-          "advice": "Ruby Ring for fire resistance. Mana and increased Fire Damage."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+110 to maximum Mana\n19% increased Cast Speed\n+35% to Cold Resistance",
+          "advice": "Mana and Cast Speed, then increased Cold Damage or a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+32% to Fire Resistance\n+110 to maximum Mana\n54% increased Mana Regeneration Rate",
-          "advice": "Topaz Ring for lightning resistance. Mana and Mana Regeneration."
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+110 to maximum Mana\n28% increased Cold Damage\n+32% to Fire Resistance",
+          "advice": "Mana, then Mana Regeneration, Cold Damage or a resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 63\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.25 charges per Second\n+230 to Stun Threshold\n+32% to Cold Resistance\n+110 to maximum Mana",
-          "advice": "Mana, a resistance and Stun Threshold. No life: Chaos Inoculation ignores it."
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 63\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.25 charges per Second\n+110 to maximum Mana\n+61 to maximum Energy Shield\n+34% to Cold Resistance",
+          "advice": "Resistances, maximum Energy Shield and mana. Every Energy Shield passive multiplies the flat Energy Shield."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 63",
-          "advice": "Life flask. It does nothing once you have Chaos Inoculation; leave it in the slot."
+          "advice": "Life flask. It does nothing once you have Chaos Inoculation."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 63",
-          "advice": "Mana flask. Use it when you hold the key for long."
+          "advice": "Mana flask. Use it in long boss fights."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "advice": "Thawing Charm against freeze."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": "Stone Charm: helps against Stun by itself."
+          "advice": "Stone Charm against stun."
         }
       ],
-      "goal": "Cap resistances and enter maps.",
-      "passive_notes": "Volcanic Skin and Cremation: extra fire damage and penetration. Enhanced Barrier and the two nodes before it: 55% increased Energy Shield. Strike Twice does nothing yet; it is the road to Shaper of Storms.",
+      "config": {},
+      "goal": "Elemental Conflux, Elemental Focus and Living Bomb for bosses, capped resistances, then maps.",
+      "passive_notes": "Harsh Winter for cast speed with cold skills, then Turn the Clock Back for spell damage. Force of Will comes with 12% Mana Regeneration on the way; its own effect, more Arcane Surge when mana is low, is not in the printed figures.",
       "gear_priorities": [
         "75% resistances at the full penalty.",
-        "Energy Shield: 6,113 listed. Vile Robe has the most of any robe at level 65.",
-        "Spell levels.",
+        "Energy Shield, also as a flat modifier on the belt.",
+        "An Icicle Staff with +4 to Level of all Cold Spell Skills and more Spell Damage.",
         "Mana."
       ],
       "notes": [
-        "Buttons: 1.",
-        "Fire Mastery replaces Elemental Penetration on Firestorm: your passives now cover a pinnacle boss's fire resistance.",
-        "Three storms cost 57 mana per second against 154. Holding is even.",
-        "Defence: 14,404 effective hit pool, chaos immunity, largest physical hit 6,114.",
-        "If you do not mind paying to refund two ascendancy points later, take Storm's Recollection with this trial and change to Strike Twice at the fourth. It doubles your Infusions until then. We do not know the refund price, so the plan here does without.",
-        "One Elemental Storm deals about 7,200 per second (1,804 per hit in Path of Building, read with our own script, times four hits per second)."
+        "Buttons: 1 in maps, 2 on bosses.",
+        "Two changes on Comet's side. Elemental Conflux takes the place of Blasphemy with Enfeeble. Elemental Focus takes the place of Cold Attunement on Comet: 25% more damage, but Comet no longer Chills or Freezes.",
+        "New boss button: Living Bomb. It explodes once the boss has taken damage equal to 200% of its Ailment Threshold. For a boss of level 65 Path of Building's table makes that 19,298, about one Comet; for a pinnacle boss 142,606, about six. Plant the next one only after the last has exploded. The seed is gone after 15 seconds without exploding; then plant a new one. If bombs run out on a boss, leave the bomb out: on a boss that is hard to affect it costs 1 to 2% damage instead of adding some.",
+        "Printed: 22,372 damage per second against a pinnacle boss, Comet alone. That is the average over Conflux's three elements: 29,386 while it picks cold and 18,959 otherwise, in Path of Building, read with our own script. With Living Bomb our simulation gives about 6% more.",
+        "The listed staff is a good one, not a lucky one. With a plainer staff (+3 levels, 62% more Spell Damage) the boss figure is 18,561 and the hit on a normal monster 19,702 instead of 23,747, in Path of Building, read with our own script. One with 74% more Spell Damage and 35% Cast Speed: 23,283 and 24,305.",
+        "Optional: before you enter a boss arena, swap Magnified Area II for Concentrated Area in the same gem, and swap back afterwards. That is a gem change outside combat, not a button. The boss figure becomes 29,083, or 24,129 with the plainer staff, in Path of Building, read with our own script. The circle shrinks to 2.4 metres, so leave it out against a boss that runs.",
+        "Time from key press to impact: 1.55 seconds. A pack of twelve over 4 metres is dead after 2.0 seconds if it stands still, by our own simulation. If they walk at you at 3 to 5 metres per second and you aim ahead of them: 1.6 seconds. If you aim at where they stand: 2.5.",
+        "Mana: 120 per second for Comet and about 7 for Elemental Storm, against 121 regenerated. A full pool lasts more than two minutes of casting. Living Bomb costs 55 each: against a boss that needs one per Comet the pool lasts about 50 seconds, so skip bombs when mana runs low.",
+        "Defence: 11,010 effective hit pool, 4,672 Energy Shield, chaos immunity, largest physical hit 4,673. Kill from a distance and read slams.",
+        "Spirit: 110 of 112."
       ]
     },
     {
@@ -929,173 +880,156 @@
       "label": "Maps, tiers 1–10",
       "level": 78,
       "passives": [
-        "Sudden Escalation",
-        "Turn the Clock Back",
-        "Lingering Horror",
-        "Ingenuity",
-        33631
+        "Flow State",
+        "Enhanced Barrier",
+        "Asceticism"
       ],
       "ascendancy": [
-        "Shaper of Storms"
+        "Storm's Recollection"
       ],
       "quest": [],
       "skills": [
         {
-          "gem": "Firestorm",
+          "gem": "Comet",
           "level": 18,
           "supports": [
-            "Fire Attunement",
-            "Considered Casting",
-            "Prolonged Duration II",
-            "Fire Mastery"
+            "Elemental Focus",
+            "Rapid Casting II",
+            "Magnified Area II",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Your one key. Three at once after Multiplying Squalls. Lay them, then walk.",
-          "label": "Main button"
+          "label": "Main button",
+          "note": "The one button in maps, and the main one on bosses. Aim at the middle of the pack. It lands 0.55 seconds after the cast ends."
+        },
+        {
+          "gem": "Living Bomb",
+          "level": 18,
+          "supports": [
+            "Concentrated Area",
+            "Elemental Penetration",
+            "Controlled Destruction"
+          ],
+          "label": "Boss button",
+          "note": "Bosses only. Plant it, throw Comets until it explodes, then plant the next one. A seed that has not exploded is gone after 15 seconds. Each explosion gives a Fire Infusion, and the next Comet uses it to hit about 48% harder."
         },
         {
           "granted": "Elemental Storm",
           "level": 18,
           "supports": [
             "Controlled Destruction",
-            "Prolonged Duration II",
-            "Fire Attunement",
+            "Elemental Focus",
+            "Cold Attunement",
             "Cooldown Recovery II"
           ],
-          "mode": "Fire",
-          "note": "Automatic, on spell critical hits, at most every 3 seconds. Controlled Destruction costs nothing here: the storm cannot critically hit anyway.",
-          "label": "Automatic"
+          "mode": "Cold",
+          "label": "Automatic",
+          "note": "Automatic, on spell critical hits. Controlled Destruction costs nothing here: the storm cannot critically hit anyway. It spends mana each time."
         },
         {
-          "gem": "Spirits of Solerai",
+          "gem": "Elemental Conflux",
           "level": 18,
-          "supports": [
-            "Pinpoint Critical",
-            "Rapid Casting II",
-            "Fire Attunement",
-            "Magnified Area II"
-          ],
-          "note": "Automatic, 30 Spirit. Spirits cast by themselves. Pinpoint Critical is there to trigger Elemental Storm more often.",
-          "label": "Automatic"
-        },
-        {
-          "gem": "Siphon Elements",
-          "level": 18,
-          "supports": [
-            "Clarity II",
-            "Abundant Remnants II",
-            "Harmonic Remnants II"
-          ],
-          "note": "Automatic, 30 Spirit. Igniting a new enemy has a 5% chance to drop a Fire Infusion for the next Firestorm. Worth it in packs, almost nothing on a lone boss. Clarity II sits here for its 50% increased mana regeneration.",
-          "label": "Automatic"
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 60 Spirit. Every 8 seconds it picks an element at random and that element deals 53 to 59% more damage. About a third of the time it picks cold."
         },
         {
           "gem": "Arctic Armour",
           "level": 18,
           "supports": [
+            "Clarity II",
             "Controlled Destruction",
-            "Freeze",
             "Cold Attunement"
           ],
-          "note": "Automatic, 30 Spirit, for defence. A melee attacker that hits you is chilled at four times the usual strength and moves toward Freeze: a normal monster freezes after about 3 hits at level 65 and 9 at level 90 (in Path of Building, read with our own script). It does nothing against ranged hits and does not raise the largest hit you survive. Freeze and Cold Attunement serve that.",
-          "label": "Automatic"
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit plus 20 for Clarity II, which is there for mana."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nCinder Song\nSearing Wand\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n+4 to Level of all Fire Spell Skills\n48% more Spell Damage\n56% increased Critical Hit Chance for Spells\n54% increased Mana Regeneration Rate",
-          "advice": "+ to Level of all Fire Spell Skills first, then more Spell Damage, then Mana Regeneration."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nSacred Focus\nItem Level: 76\nSockets: S\nRune: Greater Iron Rune\n90% increased Energy Shield\n20% more Spell Damage\n+80 to maximum Energy Shield\n56% increased Critical Hit Chance for Spells",
-          "advice": "Focus with more Spell Damage and Energy Shield."
+          "item": "Rarity: RARE\nRime Call\nIcicle Staff\nItem Level: 76\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Glacial Rune\n+4 to Level of all Cold Spell Skills\n72% more Spell Damage\n35% increased Cast Speed\n70% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Cold Spell Skills first, then more Spell Damage, then Cast Speed."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 76\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+78 to maximum Energy Shield\n92% increased Energy Shield\n+34% to Fire Resistance\n21% increased Energy Shield Recharge Rate",
-          "advice": "The robe with the most Energy Shield, plus a resistance. Runes for the resistances you lack."
+          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 76\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Storm Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+78 to maximum Energy Shield\n92% increased Energy Shield\n+34% to Fire Resistance\n+34% to Cold Resistance",
+          "advice": "The robe with the most Energy Shield, plus a resistance."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nKamasan Tiara\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n+66 to maximum Energy Shield\n88% increased Energy Shield\n+34% to Cold Resistance\n+26 to Intelligence",
+          "item": "Rarity: RARE\nRune Crest\nKamasan Tiara\nItem Level: 76\nSockets: S\nRune: Greater Iron Rune\n+66 to maximum Energy Shield\n88% increased Energy Shield\n+34% to Cold Resistance\n+34% to Lightning Resistance",
           "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nVaal Gloves\nItem Level: 76\nSockets: S\nRune: Greater Iron Rune\n+55 to maximum Energy Shield\n84% increased Energy Shield\n+26 to Intelligence\n+34% to Lightning Resistance",
-          "advice": "Energy Shield and one or two resistances."
+          "item": "Rarity: RARE\nGrim Clutches\nVaal Gloves\nItem Level: 76\nSockets: S\nRune: Greater Iron Rune\n+55 to maximum Energy Shield\n84% increased Energy Shield\n+34% to Fire Resistance\n+34% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nSandsworn Sandals\nItem Level: 76\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+56 to maximum Energy Shield\n84% increased Energy Shield\n+34% to Lightning Resistance",
-          "advice": "Movement speed first, then resistances and Energy Shield."
+          "item": "Rarity: RARE\nGale Trail\nSandsworn Sandals\nItem Level: 76\nSockets: S\nRune: Greater Iron Rune\n30% increased Movement Speed\n+56 to maximum Energy Shield\n84% increased Energy Shield\n+34% to Lightning Resistance",
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+13 to Spirit\n+2 to Level of all Spell Skills\n40% increased maximum Energy Shield\n38% increased Spell Damage\n54% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet for Spirit, with + to Level of all Spell Skills, increased Energy Shield and Mana Regeneration."
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+13 to Spirit\n+2 to Level of all Spell Skills\n40% increased maximum Energy Shield\n20% increased Cast Speed\n54% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Spell Skills, then Cast Speed or Energy Shield."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 76\nImplicits: 1\n+26% to Fire Resistance\n+34% to Cold Resistance\n30% increased Fire Damage\n+130 to maximum Mana\n54% increased Mana Regeneration Rate",
-          "advice": "Ruby Ring for fire resistance. Mana and increased Fire Damage."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 76\nImplicits: 1\n+26% to Fire Resistance\n28% increased Cold Damage\n+130 to maximum Mana\n18% increased Cast Speed\n54% increased Mana Regeneration Rate",
+          "advice": "Mana and Cast Speed, then increased Cold Damage or a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+26% to Lightning Resistance\n+34% to Fire Resistance\n30% increased Fire Damage\n+130 to maximum Mana\n54% increased Mana Regeneration Rate",
-          "advice": "Topaz Ring for lightning resistance. Mana and Mana Regeneration."
+          "item": "Rarity: RARE\nStorm Band\nSapphire Ring\nItem Level: 76\nImplicits: 1\n+26% to Cold Resistance\n28% increased Cold Damage\n+130 to maximum Mana\n18% increased Cast Speed\n54% increased Mana Regeneration Rate",
+          "advice": "Mana, then Mana Regeneration, Cold Damage or a resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 76\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.28 charges per Second\n+230 to Stun Threshold\n+34% to Cold Resistance\n+115 to maximum Mana\n31% increased Flask Charges gained",
-          "advice": "Mana, a resistance and Stun Threshold. No life: Chaos Inoculation ignores it."
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 76\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.28 charges per Second\n+66 to maximum Energy Shield\n+115 to maximum Mana\n+34% to Fire Resistance\n+34% to Cold Resistance",
+          "advice": "Resistances, maximum Energy Shield and mana. Every Energy Shield passive multiplies the flat Energy Shield."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 70",
-          "advice": "Life flask. It does nothing once you have Chaos Inoculation; leave it in the slot."
+          "advice": "Life flask. It does nothing once you have Chaos Inoculation."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 70",
-          "advice": "Mana flask. Use it when you hold the key for long."
+          "advice": "Mana flask. Use it in long boss fights."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "advice": "Thawing Charm against freeze."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-          "advice": "Stone Charm: helps against Stun by itself."
-        },
-        {
-          "slot": "Charm 3",
-          "item": "Rarity: MAGIC\nTopaz Charm\nItem Level: 60",
-          "advice": "Topaz Charm: protects against a large lightning hit by itself."
-        },
-        {
-          "slot": "Jewel 33631",
-          "item": "Rarity: RARE\nAsh Mote\nRuby\nItem Level: 76\n10% increased Elemental Damage\n10% increased Fire Damage\n7% increased Skill Effect Duration",
-          "advice": "Ruby with elemental or fire damage as prefixes and Skill Effect Duration as a suffix."
+          "advice": "Stone Charm against stun."
         }
       ],
-      "goal": "Shaper of Storms, critical hit chance on wand and focus, first jewel.",
-      "passive_notes": "Sudden Escalation rewards recent critical hits. Turn the Clock Back is spell damage. Lingering Horror is taken for its duration; its chaos damage does nothing. Then Ingenuity and a jewel socket.",
+      "config": {},
+      "goal": "A large step in Energy Shield.",
+      "passive_notes": "Flow State is cast speed and mana. Enhanced Barrier is Energy Shield. Asceticism bases your Stun Threshold on Energy Shield, so a hit interrupts Comet less often, and the belt can carry Energy Shield instead. The last two ascendancy points go to Storm's Recollection: a Fire Infusion should come back once, 3 seconds after you collect it. No printed figure changes with it.",
       "gear_priorities": [
-        "Critical Hit Chance for Spells on wand and focus.",
         "Energy Shield.",
-        "+4 to Level of all Fire Spell Skills (item level 75).",
+        "The staff: keep an Icicle Staff. A better base adds nothing here.",
+        "Cast Speed.",
         "Mana Regeneration."
       ],
       "notes": [
-        "Buttons: 1.",
-        "Fire hits now shock and chill, and two shocks can stand together.",
-        "Three storms last 14.8 seconds. Holding costs 227 mana per second against 222.",
-        "Defence: 18,355 effective hit pool, largest physical hit 7,791.",
+        "Buttons: 1 in maps, 2 on bosses (add Living Bomb).",
+        "Printed: 41,327 damage per second, Comet alone, the average over Conflux's three elements. 54,872 while it picks cold and 34,729 otherwise, in Path of Building, read with our own script. With Living Bomb our simulation gives about 10% more, or 3% if the boss's Ailment Threshold is three times Path of Building's. The seed is gone after 15 seconds without exploding; then plant a new one. If bombs run out on a boss, leave the bomb out: on a boss that is hard to affect, about five times that threshold, it costs 1 to 2%.",
+        "The average hit on a normal monster of level 78 is 38,957 against 23,118 life. The weaker phases of Conflux leave about one in forty alive.",
+        "With a plainer staff (+3 levels, 72% more Spell Damage) the boss figure is 35,983 and the hit 33,919, in Path of Building, read with our own script. About one in five normal monsters then survives the first Comet.",
+        "Optional: before you enter a boss arena, swap Magnified Area II for Concentrated Area in the same gem, and swap back afterwards. That is a gem change outside combat, not a button. The boss figure becomes 53,725, or 46,777 with the plainer staff, in Path of Building, read with our own script. The circle shrinks to 2.4 metres, so leave it out against a boss that runs.",
+        "Time from key press to impact: 1.45 seconds. A pack of twelve over 4 metres is dead after 2.0 seconds if it stands still, by our own simulation. If they walk at you at 3 to 5 metres per second and you aim ahead of them: 1.7 seconds. If you aim at where they stand: 2.4 to 2.5.",
+        "Defence: 16,306 effective hit pool, 6,920 Energy Shield, largest physical hit 6,921.",
+        "Mana: 180 per second for Comet and about 9 for Elemental Storm, against 274 regenerated. Living Bomb adds about 20.",
         "Spirit: 110 of 113. The rest is too little for anything."
       ]
     },
@@ -1104,317 +1038,318 @@
       "label": "Maps, tier 15",
       "level": 90,
       "passives": [
-        "Chronomancy",
-        "Asceticism",
-        "Rapid Recharge"
+        38338,
+        "Arcane Intensity",
+        "Mindful Awareness",
+        32763,
+        15408
       ],
       "ascendancy": [],
       "quest": [],
       "skills": [
         {
-          "gem": "Firestorm",
+          "gem": "Comet",
           "level": 20,
           "supports": [
-            "Fire Attunement",
-            "Considered Casting",
-            "Prolonged Duration II",
-            "Fire Mastery",
-            "Efficiency II"
+            "Elemental Focus",
+            "Rapid Casting II",
+            "Magnified Area II",
+            "Efficiency II",
+            "Cold Attunement"
           ],
           "main": true,
-          "note": "Your one key. Three at once after Multiplying Squalls. Lay them, then walk.",
-          "label": "Main button"
+          "label": "Main button",
+          "note": "The one button in maps, and the main one on bosses. Aim at the middle of the pack. It lands 0.55 seconds after the cast ends."
+        },
+        {
+          "gem": "Living Bomb",
+          "level": 20,
+          "supports": [
+            "Concentrated Area",
+            "Elemental Penetration",
+            "Controlled Destruction"
+          ],
+          "label": "Boss button",
+          "note": "Bosses only. Plant it, throw Comets until it explodes, then plant the next one. A seed that has not exploded is gone after 15 seconds. Each explosion gives a Fire Infusion, and the next Comet uses it to hit about 48% harder."
         },
         {
           "granted": "Elemental Storm",
           "level": 20,
           "supports": [
             "Controlled Destruction",
-            "Prolonged Duration II",
-            "Fire Attunement",
+            "Elemental Focus",
+            "Cold Attunement",
             "Cooldown Recovery II",
-            "Fire Mastery"
+            "Concentrated Area"
           ],
-          "mode": "Fire",
-          "note": "Automatic, on spell critical hits, at most every 3 seconds. Controlled Destruction costs nothing here: the storm cannot critically hit anyway.",
-          "label": "Automatic"
+          "mode": "Cold",
+          "label": "Automatic",
+          "note": "Automatic, on spell critical hits. Controlled Destruction costs nothing here: the storm cannot critically hit anyway. It spends mana each time."
         },
         {
-          "gem": "Spirits of Solerai",
+          "gem": "Elemental Conflux",
           "level": 20,
-          "supports": [
-            "Pinpoint Critical",
-            "Rapid Casting II",
-            "Fire Attunement",
-            "Magnified Area II",
-            "Fire Mastery"
-          ],
-          "note": "Automatic, 30 Spirit. Spirits cast by themselves. Pinpoint Critical is there to trigger Elemental Storm more often.",
-          "label": "Automatic"
-        },
-        {
-          "gem": "Siphon Elements",
-          "level": 20,
-          "supports": [
-            "Clarity II",
-            "Abundant Remnants II",
-            "Harmonic Remnants II"
-          ],
-          "note": "Automatic, 30 Spirit. Igniting a new enemy has a 5% chance to drop a Fire Infusion for the next Firestorm. Worth it in packs, almost nothing on a lone boss. Clarity II sits here for its 50% increased mana regeneration.",
-          "label": "Automatic"
+          "supports": [],
+          "label": "Automatic",
+          "note": "Automatic, 60 Spirit. Every 8 seconds it picks an element at random and that element deals 53 to 59% more damage. About a third of the time it picks cold."
         },
         {
           "gem": "Arctic Armour",
           "level": 20,
           "supports": [
+            "Clarity II",
             "Controlled Destruction",
-            "Freeze",
             "Cold Attunement"
           ],
-          "note": "Automatic, 30 Spirit, for defence. A melee attacker that hits you is chilled at four times the usual strength and moves toward Freeze: a normal monster freezes after about 3 hits at level 65 and 9 at level 90 (in Path of Building, read with our own script). It does nothing against ranged hits and does not raise the largest hit you survive. Freeze and Cold Attunement serve that.",
-          "label": "Automatic"
+          "label": "Automatic",
+          "note": "Automatic, 30 Spirit plus 20 for Clarity II, which is there for mana."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nCinder Song\nSearing Wand\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+4 to Level of all Fire Spell Skills\n48% more Spell Damage\nGain 26% of Damage as Extra Fire Damage\n62% increased Critical Hit Chance for Spells\n54% increased Mana Regeneration Rate",
-          "advice": "One of two pieces with five useful modifiers. Extra Fire Damage joins the prefixes; Critical Hit Chance for Spells makes storms more frequent."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nTasalian Focus\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\n+70 to maximum Energy Shield\n86% increased Energy Shield\n21% more Spell Damage\n56% increased Critical Hit Chance for Spells",
-          "advice": "More Spell Damage, both Energy Shield modifiers and critical chance."
+          "item": "Rarity: RARE\nRime Call\nIcicle Staff\nItem Level: 82\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Glacial Rune\n+4 to Level of all Cold Spell Skills\n72% more Spell Damage\n35% increased Cast Speed\n80% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Cold Spell Skills first, then more Spell Damage, then Cast Speed."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 82\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n23% increased Energy Shield Recharge Rate\n+88 to maximum Energy Shield\n102% increased Energy Shield\n+38% to Fire Resistance\n21% increased Energy Shield Recharge Rate",
-          "advice": "The robe with the most Energy Shield, plus a resistance. Runes for the resistances you lack."
+          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 82\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+88 to maximum Energy Shield\n98% increased Energy Shield\n+38% to Fire Resistance\n+38% to Cold Resistance",
+          "advice": "The robe with the most Energy Shield, plus a resistance."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nAncestral Tiara\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\n+68 to maximum Energy Shield\n88% increased Energy Shield\n+38% to Cold Resistance\n+30 to Intelligence",
+          "item": "Rarity: RARE\nRune Crest\nAncestral Tiara\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\n+68 to maximum Energy Shield\n88% increased Energy Shield\n+38% to Cold Resistance\n+39% to Lightning Resistance",
           "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nSirenscale Gloves\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\n+56 to maximum Energy Shield\n86% increased Energy Shield\n+30 to Intelligence\n+38% to Lightning Resistance",
-          "advice": "Energy Shield and one or two resistances."
+          "item": "Rarity: RARE\nGrim Clutches\nSirenscale Gloves\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\n+56 to maximum Energy Shield\n86% increased Energy Shield\n+38% to Fire Resistance\n+39% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nSekhema Sandals\nItem Level: 82\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+57 to maximum Energy Shield\n86% increased Energy Shield\n+38% to Lightning Resistance",
-          "advice": "Movement speed first, then resistances and Energy Shield."
+          "item": "Rarity: RARE\nGale Trail\nSekhema Sandals\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\n30% increased Movement Speed\n+57 to maximum Energy Shield\n86% increased Energy Shield\n+39% to Lightning Resistance",
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+14 to Spirit\n+3 to Level of all Spell Skills\n44% increased maximum Energy Shield\n40% increased Spell Damage\n55% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet for Spirit, with + to Level of all Spell Skills, increased Energy Shield and Mana Regeneration."
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+14 to Spirit\n45% increased Spell Damage\n42% increased maximum Energy Shield\n+3 to Level of all Spell Skills\n22% increased Cast Speed\n55% increased Mana Regeneration Rate",
+          "advice": "The luckiest piece listed: a top +3 and top Spell Damage on one amulet. Wear a +2 one with Cast Speed until you find it. The notes give the figures."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\n+38% to Cold Resistance\n34% increased Fire Damage\n+150 to maximum Mana\n55% increased Mana Regeneration Rate",
-          "advice": "Ruby Ring for fire resistance. Mana and increased Fire Damage."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\n32% increased Cold Damage\n+150 to maximum Mana\n18% increased Cast Speed\n55% increased Mana Regeneration Rate",
+          "advice": "Mana and Cast Speed, then increased Cold Damage or a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+27% to Lightning Resistance\n+38% to Fire Resistance\n34% increased Fire Damage\n+150 to maximum Mana\n55% increased Mana Regeneration Rate",
-          "advice": "Topaz Ring for lightning resistance. Mana and Mana Regeneration."
+          "item": "Rarity: RARE\nStorm Band\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+27% to Cold Resistance\n32% increased Cold Damage\n+150 to maximum Mana\n18% increased Cast Speed\n55% increased Mana Regeneration Rate",
+          "advice": "Mana, then Mana Regeneration, Cold Damage or a resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+230 to Stun Threshold\n+38% to Cold Resistance\n+118 to maximum Mana\n31% increased Flask Charges gained",
-          "advice": "Mana, a resistance and Stun Threshold. No life: Chaos Inoculation ignores it."
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+66 to maximum Energy Shield\n+118 to maximum Mana\n+38% to Fire Resistance\n+38% to Cold Resistance",
+          "advice": "Resistances, maximum Energy Shield and mana. Every Energy Shield passive multiplies the flat Energy Shield."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
-          "advice": "Life flask. It does nothing once you have Chaos Inoculation; leave it in the slot."
+          "advice": "Life flask. It does nothing once you have Chaos Inoculation."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
-          "advice": "Mana flask. Use it when you hold the key for long."
+          "advice": "Mana flask. Use it in long boss fights."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "advice": "Thawing Charm against freeze."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
-          "advice": "Stone Charm: helps against Stun by itself."
+          "advice": "Stone Charm against stun."
         },
         {
           "slot": "Charm 3",
           "item": "Rarity: MAGIC\nTopaz Charm\nItem Level: 70",
-          "advice": "Topaz Charm: protects against a large lightning hit by itself."
+          "advice": "Topaz Charm against lightning."
         },
         {
-          "slot": "Jewel 33631",
-          "item": "Rarity: RARE\nAsh Mote\nRuby\nItem Level: 82\n10% increased Elemental Damage\n10% increased Fire Damage\n7% increased Skill Effect Duration",
-          "advice": "Ruby with elemental or fire damage as prefixes and Skill Effect Duration as a suffix."
+          "slot": "Jewel 32763",
+          "item": "Rarity: RARE\nFrost Mote\nSapphire\nItem Level: 82\n10% increased Cold Damage\nDamage Penetrates 7% Cold Resistance\n3% increased Cast Speed",
+          "advice": "Cold Penetration and increased Cold Damage, then Cast Speed. The penetration covers the last 5% of a pinnacle boss's resistance."
         }
       ],
-      "goal": "Fifth supports, longer storms, a faster recharge and a high Stun Threshold.",
-      "passive_notes": "Chronomancy for duration. Asceticism bases your Stun Threshold on Energy Shield: 7,107 instead of 3,755, in Path of Building, read with our own script. Rapid Recharge and the node before it start the recharge after 4.1 seconds instead of 5.",
+      "config": {},
+      "goal": "A fifth support, and damage again.",
+      "passive_notes": "Arcane Intensity is the last large damage notable. Mindful Awareness is Energy Shield. The jewel socket is one point away.",
       "gear_priorities": [
-        "The listed gear has five useful modifiers on the wand only, and four elsewhere.",
-        "Gain Damage as Extra Fire Damage on the wand.",
-        "+3 to Level of all Spell Skills (item level 75).",
-        "Energy Shield."
+        "More Spell Damage and spell levels on an Icicle Staff. Only the amulet has five modifiers in the listed gear.",
+        "+3 to Level of all Spell Skills on the amulet.",
+        "Energy Shield.",
+        "Cast Speed, then Mana Regeneration."
       ],
       "notes": [
-        "Buttons: 1.",
-        "Efficiency II makes holding affordable: 179 mana per second against 249. Swap it for Concentrated Area on bosses.",
-        "Printed: 87,958 damage per second for one Firestorm with every bolt hitting. One standing Elemental Storm adds about 33,000 (8,236 per hit in Path of Building, read with our own script, times four hits per second).",
-        "Defence: 19,762 effective hit pool, largest physical hit 8,388, chaos immunity.",
+        "Buttons: 1 in maps, 2 on bosses (add Living Bomb).",
+        "Keep Elemental Focus on Comet and put Cold Attunement in the fifth socket.",
+        "One Comet hits a normal Tier 15 monster for 86,342 on average over Conflux's phases. In the weaker phases it is about 72,000 and the lowest roll about 49,800, against 24,852 life for a normal monster and 49,704 for a blue one (twice the life, our assumption). Both die to one Comet.",
+        "Printed: 102,172 damage per second from Comet alone, standing still, with the average of Conflux's three elements. No Shock, flask, curse or bomb is counted. It is 136,229 while Conflux picks cold and 85,143 otherwise, in Path of Building, read with our own script.",
+        "Living Bomb on top, our estimate. Five Comets and one bomb take 5 / 1.183 + 0.238 = 4.46 seconds and deal 4 x 86,342 + 128,029 (the Comet with the Fire Infusion) + 17,094 (the bomb) = 490,491: about 110,000 per second. The boss decides how often it explodes. In our simulation the whole loop gives about 119,000 at Path of Building's Ailment Threshold, 109,000 at three times that and 103,000 at ten times. The seed is gone after 15 seconds without exploding; then plant a new one. If bombs run out on a boss, leave the bomb out: it then costs about 1%.",
+        "Storm's Recollection may give each Fire Infusion twice. Then the three figures are about 139,000, 119,000 and 107,000, by the same simulation. Nobody has confirmed it.",
+        "Three staffs, in Path of Building, read with our own script. Plain (+3 levels, 72% more Spell Damage, 35% Cast Speed): hit 75,066, boss 88,828. Listed (+4, otherwise the same): 86,342 and 102,172. Lucky (+5, 82%, 52% of damage as extra cold, 40% Cast Speed): 138,685 and 167,000.",
+        "The amulet is the luckiest piece listed. With an ordinary one (+2 levels and no Spell Damage) the hit is 69,378 and the boss figure 82,098; with 30% Spell Damage 73,170 and 86,584; with +3 levels and no Spell Damage 79,801 and 94,431, in Path of Building, read with our own script.",
+        "Optional: before you enter a boss arena, swap Magnified Area II for Concentrated Area in the same gem, and swap back afterwards. That is a gem change outside combat, not a button. The boss figure becomes 132,823, 115,476 with the plain staff, or 106,728 with the ordinary amulet and the listed staff, in Path of Building, read with our own script. The circle shrinks to 2.4 metres, so leave it out against a boss that runs.",
+        "Time from key press to impact: 1.4 seconds. A pack of twelve over 4 metres is dead after 1.75 seconds if it stands still, by our own simulation. If they walk at you at 3 to 5 metres per second and you aim ahead of them: 1.4 seconds. If you aim at where they stand: 2.2. A blue pack takes the same.",
+        "A moving boss: if a quarter of the Comets miss or are never cast, our simulation gives about 75,000 per second without the bomb and 82,000 to 88,000 with it.",
+        "Elemental Storms are extra. Each hits for 8,506, in Path of Building, read with our own script, four times a second for 5.8 seconds, about once every 8 seconds: about 24,000 per second on a boss that stands in it.",
+        "Mana: 251 per second for Comet and about 12 for Elemental Storm, against 322 regenerated. Living Bomb costs 100 each: about 50 per second if the boss needs two Comets per bomb. The pool does not run dry.",
+        "Defence: 19,612 effective hit pool, 8,323 Energy Shield, largest physical hit 8,324, chaos immunity.",
+        "The Shock version, an alternative: put Cold Mastery in place of Elemental Focus; take Strike Twice and Shaper of Storms for Force of Will and Storm's Recollection; take Alternating Current and Echoing Thunder, with the nodes before them, for Arcane Intensity and Turn the Clock Back; and put 15% Energy Shield for the Cold Damage on the jewel. It gives 111,090 with one Shock up and 86,306 without, in Path of Building, read with our own script, and nobody has confirmed how easily a pinnacle boss is Shocked.",
         "Spirit: 110 of 114. The rest is too little for anything."
       ]
     }
   ],
-  "tagline": "Hold Firestorm until three storms burn, then walk. Critical hits drop Elemental Storms on top, and fire spirits keep casting after you let go.",
+  "class": "Sorceress",
   "buttons": {
     "maps": "1",
-    "bosses": "1",
-    "maps_detail": "One held key at every level: Fireball in Acts 1 and 2, Firestorm from level 41. Cast at a pack and keep walking. Elemental Storms and the Spirits of Solerai are automatic.",
-    "bosses_detail": "The same key. Lay three Firestorms on the boss, let go, dodge, and renew them when they end (about every 9 seconds in Act 3 and every 18 at level 90). You also aim, dodge and use a mana flask."
+    "bosses": "2",
+    "maps_detail": "One key at every level: Ice Nova until level 41, then Comet. Elemental Storms, Arctic Armour, the Enfeeble aura (Acts 3 to 5) and Elemental Conflux (from Act 6) are automatic.",
+    "bosses_detail": "In Acts 1 and 2 add Frost Bomb every 6 seconds: about half more damage in Act 1 and a quarter more in Act 2, by our estimate. From level 41 to 64 Comet is alone. From level 65 add Living Bomb: about 8% more damage at level 90 with one bomb per five Comets, by our estimate, and more if the boss lets it explode sooner. You also aim, dodge and use a mana flask."
   },
-  "summary": [
-    "Three Storms is a fire caster with one key. A Firestorm rains bolts on an area for several seconds after you cast it. Normally only one can exist. The Stormweaver's Multiplying Squalls adds two to that limit, so three burn at once while you walk away.",
-    "Two things work without you. Tempest Caller triggers an Elemental Storm when a spell critically hits. Spirits of Solerai adds a fire spirit for each fire spell you cast, and each spirit casts its own small spell for 12 seconds or more. All those small hits are what make critical hits, and so storms, regular.",
-    "Path of Building shows 87,958 damage per second against a pinnacle boss at level 90. That is one Firestorm with every bolt hitting. A lone boss is hit by perhaps one bolt in three (our estimate), so three storms come to about that figure. Elemental Storms and spirits are extra. Defence is 8,387 Energy Shield, immunity to chaos damage from Act 3 and an effective hit pool of 19,762. Choose it if you like to lay an area and move. Do not choose it if you want zero buttons."
-  ],
   "how_it_works": [
     {
-      "title": "Three storms from one key",
-      "text": "Firestorm lasts 6 seconds and drops a bolt every 0.2 seconds in a 3 metre circle. Duration passives and Prolonged Duration II stretch it to 11.8 seconds by Act 4 and 18 at level 90. Three storms therefore need three casts every 9 to 18 seconds. A fourth cast only replaces the oldest storm."
+      "title": "Cast speed is the real stat",
+      "text": "The damage is well above what a map monster needs, so many points go into speed and area. At level 90 you cast 1.18 Comets per second. Each takes 0.55 seconds more to fall. The first one lands 1.4 seconds after you press the key."
     },
     {
-      "title": "Why critical hits are reliable enough",
-      "text": "Elemental Storm has a 3 second cooldown and needs a spell critical hit. The tree has almost no critical chance left, but this build makes many small hits. One Firestorm alone triggers a storm about every 6 seconds in Act 3 and every 3.3 seconds at level 90 in Path of Building, with 7% and 15% critical chance."
+      "title": "A circle as wide as the pack",
+      "text": "Comet hits 2.8 metres around the impact. Magnified Area II, Roil and the three nodes before it make that 3.8. In our own simulation twelve monsters that stand still over a 4 metre radius are dead after 1.75 seconds at level 90, 2.0 at 78 and 2.0 at 65. If they walk at you, aim ahead of them: one Comet is then usually enough. Aim at where they stand and you need a second."
     },
     {
-      "title": "Spirits of Solerai feed the trigger",
-      "text": "Each Fireball that hits, or each Firestorm you cast, summons a spirit (up to 7 at gem level 9 and 9 at level 20). A spirit casts Spiritfire about 1.3 times per second. Pinpoint Critical raises its critical chance to 11% in the campaign and 24% at level 90 (in Path of Building, read with our own script). Spiritfire's own damage is small: 5,414 per second for one spirit at level 90 in Path of Building, read with our own script. Its job is to trigger storms."
+      "title": "A bomb that arms the next Comet",
+      "text": "Living Bomb plants a seed in the boss. Enough damage makes it explode, and you collect a Fire Infusion from any distance. The next Comet consumes it and adds as much base fire damage as it has cold: 48% more on a pinnacle boss, in Path of Building, read with our own script. A bomb takes 0.24 seconds to cast at level 90 and you can move while you cast it."
     },
     {
-      "title": "Elemental Storm copies the element of the hit",
-      "text": "Our hits are fire, so we always get the fire version, which has the highest damage of the three. It cannot critically hit, so Controlled Destruction is 30% more damage for free. It also Hinders enemies inside. At level 90 one storm hits for 8,236 (in Path of Building, read with our own script), four times per second, so about 33,000 on a boss that stands in it (our multiplication). Path of Building's own total for the storms is 150,769, read with the same script. It stacks every storm it expects on a boss that never moves; do not plan for that."
+      "title": "Penetration instead of curses",
+      "text": "Breath of Ice, Glaciation and the small nodes before Breath of Ice penetrate 45% Cold Resistance, and the jewel at level 90 adds 7%. That covers a pinnacle boss's 50%, so an Exposure or a curse adds nothing to a cold Comet. Frost Bomb would lose as much casting time at level 90 as its own hit gives back."
     },
     {
-      "title": "Fire that shocks and chills",
-      "text": "Shaper of Storms lets fire hits shock and chill. Strike Twice lets two of your shocks stand at once, each 25% weaker: 15% more damage taken per shock. A bolt has an 8% chance to shock a pinnacle boss for 8 seconds at level 90 and 4.5% at 78, in Path of Building, read with our own script. With three storms and one bolt in three hitting, two shocks stand about 95% of the time at 90 and about 70% at 78 (our estimate). That is roughly 29% and 23% more damage on a boss. The printed damage includes none; one shock raises it to 101,152, in Path of Building, read with our own script."
+      "title": "Free storms",
+      "text": "Comet has a 13% critical hit chance at base. A critical hit triggers an Elemental Storm, which hits four times a second for 5 to 6 seconds. Our storms are cold, because the storm copies the element of the hit. In maps one falls about every 8 seconds on a boss."
     },
     {
-      "title": "Mana",
-      "text": "Keeping three storms up costs 42 mana per second in Act 3, against 90 regenerated, and 43 against 249 at level 90. Holding the key without pause costs more than you regenerate in Acts 2, 4 and 5, and about breaks even in Acts 1 and 6. A full pool covers 25 seconds of holding in Act 2 and 56 in Act 4 (our arithmetic from the compiled costs). Mana Remnants refill it on kills and critical hits in Acts 3 and 4. From Act 5 regeneration is enough and we drop them."
+      "title": "Conflux in place of an aura",
+      "text": "Elemental Conflux picks an element every 8 seconds and makes it deal 59% more damage at level 20. Comet is cold, so it helps one time in three: 20% on average, which is how the printed figures count it. It takes the Spirit of the Enfeeble aura. At level 90 Enfeeble would give a hit pool of 21,317 instead of 19,612 and a boss figure of 85,143 instead of 102,172, in Path of Building, read with our own script."
     },
     {
-      "title": "Infusions are for packs, not bosses",
-      "text": "Siphon Elements has a 5% chance to drop a Fire Remnant when you ignite an enemy that is not burning. With Abundant Remnants II that is about 7 for every 100 monsters. At 100 monsters a minute (our assumption) that is 7 Fire Infusions for about 12 Firestorms. An infused storm has double damage and double bolts over a circle 1.5 metres wider: up to four times the damage on a pack, about 1.8 times on one enemy (hand arithmetic from the gem text). A lone boss burns all the time, so expect almost none there."
-    },
-    {
-      "title": "Why not zero buttons",
-      "text": "We looked for a way to start the chain without a cast. Meta gems such as Cast on Elemental Ailment only gain Energy from your own hits, and triggered spells give none. Fed by your own Firestorm, Cast on Elemental Ailment cast Frost Bomb once per 8 seconds for 100 Spirit, in Path of Building, read with our own script. With nothing cast it gets no Energy. Spirits of Solerai also needs a fire spell first. So one cast per pack is the floor."
-    },
-    {
-      "title": "Why these last four ascendancy points",
-      "text": "We compared three choices. Constant Gale gives 15% cast speed and 20% more mana regeneration: 307 instead of 249 per second at level 90, in Path of Building, read with our own script. With a limit of three storms it adds no damage, and mana already covers them. Storm's Recollection doubles the Remnants, so nearly every Firestorm in a dense map would be infused: about 45% more damage on packs by our estimate, nothing on a lone boss. Refracted Infusion adds ice or lightning bolts to an infused storm, 52% or 66% on top of the plain fire bolts at level 90, in Path of Building, read with our own script; also nothing on a boss. Strike Twice with Shaper of Storms gives about 29% on a boss at 90. Packs already die, so we took the boss damage."
+      "title": "Concentrated Area for a boss arena",
+      "text": "If you do not mind changing a support gem before the arena, put Concentrated Area in place of Magnified Area II: 30% more damage in a circle of 2.4 metres. At level 65 that is 29,083 in place of 22,372, at level 90 132,823 in place of 102,172, in Path of Building, read with our own script. The printed figures leave it out."
     }
   ],
   "strengths": [
-    "One key from level 1 to Tier 15, on bosses too.",
-    "Damage continues for up to 18 seconds after you let go, so you can dodge without losing it.",
-    "Immune to chaos damage and Bleeding from Act 3.",
-    "Effective hit pool of 14,404 at level 65, 18,355 at 78 and 19,762 at 90.",
-    "Every item is an ordinary rare; no unique is needed.",
-    "Three storms cost less mana than you regenerate at every stage from Act 3."
+    "One key in maps from level 1 to Tier 15. Bosses take two in Acts 1 and 2 and from level 65, and the second is optional.",
+    "One Comet kills every normal and blue Tier 15 monster it touches, even on its lowest roll.",
+    "The boss figure needs no Shock, flask, curse or cooldown.",
+    "Immune to chaos damage and Bleeding from Act 5.",
+    "From level 78 you regenerate more mana than you spend, without a flask.",
+    "No unique is needed. Every item is a rare or simpler, and only the level 90 amulet is a lucky one."
   ],
   "weaknesses": [
-    "Storms stay where you put them. A boss that keeps moving leaves them.",
-    "Your life is 1. Energy Shield is all you have, it starts to recharge 5 seconds after the last hit (4.1 at level 90), and life flasks do nothing.",
-    "No Armour, Evasion or block. The largest physical hit you survive is 6,114 at level 65, 7,791 at 78 and 8,388 at 90.",
-    "We tried more against physical hits. Runeforged armour trades Energy Shield for Runic Ward: with it on helmet, gloves, boots and focus the largest hit at level 90 falls to 7,115, in Path of Building, read with our own script. An Enfeeble aura raises it to 9,117 for 60 Spirit, in Path of Building, read with our own script; we left that to the Lich guide. Arctic Armour does not change the figure. Barkskin and Ghost Dance need Armour or Evasion, which this build lacks.",
-    "Acts 1 and 2 are an ordinary Fireball caster with 562 and 2,029 effective hit pool, and 0% chaos resistance until Chaos Inoculation at about level 45.",
-    "Strike Twice does nothing for fire until Shaper of Storms, so the third pair of ascendancy points is a wait of about ten levels.",
-    "The automatic storms and the spirits rest on gem text that we have not tested together."
+    "You stand still for 0.85 seconds per cast, and longer before maps.",
+    "The Comet lands over half a second after the cast. Fast monsters can leave the circle. Aim in front of them.",
+    "The staff and the amulet carry the build. Three cases miss our boss targets, in Path of Building, read with our own script. With a plain staff (+3 levels) you get 88,828 at level 90, under 100,000, and 18,561 at level 65, under 20,000. With an ordinary amulet (+2 levels, no Spell Damage) you get 82,098 at level 90, under 100,000.",
+    "Thin defence before maps: 2,284 effective hit pool at level 45 and 11,010 at 65. It is 16,306 at 78 and 19,612 at 90.",
+    "No Armour or block, and almost no Evasion. Energy Shield is the only layer, and the largest physical hit you survive is 4,673 at level 65, 6,921 at 78 and 8,324 at 90.",
+    "Layers we tried at level 90: the Enfeeble aura raises the largest physical hit to 9,048, in Path of Building, read with our own script, and costs the Spirit of Elemental Conflux. Arctic Armour does not change it; it stays for its mana support. Ghost Dance needs 86 Dexterity and we have 12. Heavy Armour bases need Strength, and we have 7.",
+    "Ice Nova in Acts 1 and 2 means standing close to enemies, with little life.",
+    "Elemental Conflux is random. For 8 seconds or more at a time the boss figure can be a sixth below the printed one.",
+    "From level 65 Comet no longer Chills, Freezes or Shocks, because of Elemental Focus. Your hits do not slow what survives them, and bosses are never Frozen."
   ],
-  "originality": "The Stormweavers we have data on play Spark with Frost Bomb and Orb of Storms (216 self-found characters), and the one published Stormweaver in Maxroll's league starter list is Ice Nova with Snap. We found no published build around three Firestorms. Spirits of Solerai is on 54 of the 10,422 self-found characters in our ladder data. We have no ladder figure for Firestorm itself, so this may exist unlisted. Holding one area spell is not new; the limit of three and the spirits as critical hit source are the original part.",
-  "evidence": "Read from game data: the limit on Firestorm, the text of all Stormweaver passives, and the gem texts. From Path of Building: all printed damage, mana and defence. Not proven on the ladder: this combination. Firestorm received 20% more damage in 1.0.0, and so did Elemental Storm.",
+  "originality": "Comet on a Stormweaver is not new. Two 1.0 guides exist, by RankedBoost and by LepreStore. Both trigger Comet with Cast on Elemental Ailment and both use Strike Twice and Shaper of Storms, which we list only as an alternative. LepreStore calls Comet too slow to cast by hand in maps. Mobalytics also lists a Spark Comet Stormweaver, which we could not open. What we found in none of them is Comet cast by hand as the only button in maps, with the tree spent on cast speed and area to make that work. Most Stormweavers we have data on play Spark with Frost Bomb and Orb of Storms (216 self-found characters), and the one in Maxroll's league starter list is Ice Nova with Snap; our Act 1 and 2 setup is close to that. We have no ladder figure for hand-cast Comet.",
+  "evidence": "Read from game data: Comet's cast time, fall time, radius and damage, the text of all Stormweaver passives, Living Bomb and Elemental Conflux. From Path of Building: all printed damage, mana and defence. Pack times and the boss figures with Living Bomb come from our own simulations. Not proven on the ladder: this combination.",
   "verify_in_game": [
     {
-      "claim": "Multiplying Squalls raises Firestorm's limit from 1 to 3. The passive says +2 to Limit for Elemental Skills and the gem lists Limit 1 Firestorms.",
+      "claim": "Comet lands 0.55 seconds after the cast ends.",
       "status": "inferred",
-      "if_false": "Damage on a boss falls to about a third of three storms. Take Constant Gale instead of Multiplying Squalls and use Ember Fusillade: 31,010 against 37,651 for one full Firestorm on the same level 90 test gear, in Path of Building, read with our own script."
+      "if_false": "The figure is from the gem data. If it is longer, every pack time here grows by the difference; damage per second does not change."
     },
     {
-      "claim": "Spiritfire critical hits trigger Elemental Storm. The gem says the spirits cast your Spiritfire Spell, and Path of Building treats it as your own skill.",
+      "claim": "Roil and Magnified Area II widen Comet's impact to 3.8 metres.",
       "status": "inferred",
-      "if_false": "Storms then come only from Firestorm: one every 6 seconds in Act 3 and one every 3.3 seconds at level 90. Replace Pinpoint Critical with Elemental Focus on the spirits."
+      "if_false": "Path of Building applies both. If the circle looks smaller, aim twice per pack: about one cast more."
     },
     {
-      "claim": "Several Elemental Storms can stand on the same enemy and all of them hit. No limit is listed.",
+      "claim": "A critical Comet triggers a cold Elemental Storm.",
+      "status": "inferred",
+      "if_false": "Nothing printed counts it. You lose the extra damage given in the notes."
+    },
+    {
+      "claim": "Frost Bomb's Cold Infusion is collected from any distance and makes the next Ice Nova about 3.2 times as strong in Acts 1 and 2.",
+      "status": "inferred",
+      "if_false": "Walk over the Remnant. If that fails too, leave Frost Bomb out: you lose the gain given in the notes."
+    },
+    {
+      "claim": "Elemental Conflux picks each of the three elements equally often. The gem says randomly.",
+      "status": "inferred",
+      "if_false": "Without any help from it the level 90 boss figure is 85,143 and the level 65 one 18,959, in Path of Building, read with our own script. Blasphemy with Enfeeble is the other use for the Spirit."
+    },
+    {
+      "claim": "You can aim ahead: the spot is fixed when the cast starts or ends. The data does not say which.",
       "status": "unverified",
-      "if_false": "Count one storm: about 33,000 per second at level 90 (the hit in Path of Building, read with our own script, times four). Replace Prolonged Duration II on Elemental Storm with Concentrated Area."
+      "if_false": "If it is fixed at the start, a boss that runs leaves the circle more often. Cast while it attacks."
     },
     {
-      "claim": "Three Firestorms on one boss all deal damage. The gem says it can hit each enemy only once every 0.15 seconds, and we do not know if storms share that.",
+      "claim": "Each triggered Elemental Storm spends its own mana, 61 at level 65 and 94 at level 90.",
+      "status": "inferred",
+      "if_false": "Then you have a little more mana than the notes say."
+    },
+    {
+      "claim": "A Living Bomb on a boss explodes after damage equal to 200% of its Ailment Threshold, and the next Comet you start uses the Fire Infusion. The gem texts say so.",
+      "status": "inferred",
+      "if_false": "Leave the bomb out. The printed 102,172 does not count it."
+    },
+    {
+      "claim": "A pinnacle boss has the Ailment Threshold Path of Building uses, 71,303, the same as an ordinary monster of its level.",
       "status": "unverified",
-      "if_false": "If they share it, the cap is 6.7 hits per second, still above the five per second behind the printed figure."
+      "if_false": "Bombs explode less often, or run out after 15 seconds. By simulation the bomb then costs 1 to 2%: at level 65 from about three times that threshold, at 78 from about five. At level 90 it still adds about 2% at ten times and costs about 1% at fifteen. Leave it out if bombs run out."
     },
     {
-      "claim": "About one bolt in three hits a lone boss.",
+      "claim": "Storm's Recollection brings back the Fire Infusion of a Living Bomb. It says Remnants you create reappear once, 3 seconds after being collected.",
       "status": "unverified",
-      "if_false": "It is a hand estimate from a 1 metre impact in a 3 metre circle. If too few bolts land, use Concentrated Area in place of Efficiency II at level 90: 30% more damage in a smaller circle."
-    },
-    {
-      "claim": "Triggered Elemental Storms also summon Spirits of Solerai, because they are fire spells.",
-      "status": "unverified",
-      "if_false": "Nothing in this guide counts on it. If it works, spirits and storms keep each other going while enemies are in reach."
-    },
-    {
-      "claim": "Fire hits shock and chill with Shaper of Storms. The passive says so and Path of Building models the shock chance.",
-      "status": "confirmed",
-      "if_false": "Take Constant Gale and Storm's Recollection with these four points."
+      "if_false": "You lose nothing that is printed. Take any other notable with those two points."
     }
   ],
   "guild_handoffs": [
     {
-      "item": "Searing Wand with + to Level of all Fire Spell Skills and more Spell Damage",
-      "why": "The wand is the largest single upgrade at every stage and the base stays the same from level 45. Optional."
+      "item": "Icicle Staff with +4 or more to Level of all Cold Spell Skills",
+      "why": "The staff is the largest single upgrade at every stage. Optional."
     },
     {
       "item": "Solar Amulet with +2 or more to Level of all Spell Skills",
-      "why": "It raises Firestorm and the spirits together. Optional."
+      "why": "Two or three more Comet levels. Optional."
     }
   ],
   "crafting": [
     {
       "slot": "Weapon 1",
       "steps": [
-        "Bases that can roll fire spell levels: Attuned Wand (level 1), Siphoning Wand (11), Volatile Wand (16) and Searing Wand (45). Withered, Bone, Galvanic, Offering, Frigid and Primordial Wands cannot.",
-        "Volatile and Searing Wands roll no spell levels of other elements, so your odds are better on them.",
-        "Look for + to Level of all Fire Spell Skills: +2 from item level 24, +3 from 48, +4 from 75. Then more Spell Damage: 32-36% from 33, 42-46% from 60.",
-        "Use an Orb of Transmutation and an Orb of Augmentation on white wands, and a Regal Orb when one of the two shows.",
-        "Suffixes: Mana Regeneration Rate, and Critical Hit Chance for Spells in maps.",
-        "Socket a Desert Rune for extra fire damage: 14%, or 16% with a Greater one."
-      ]
-    },
-    {
-      "slot": "Weapon 2",
-      "steps": [
-        "A focus with increased Energy Shield and more Spell Damage (18-19% from item level 40, 20-21% from 55).",
-        "Flat and increased Energy Shield fill the rest. In maps add Critical Hit Chance for Spells: it makes storms come more often."
+        "Use a Gelid Staff (level 1) and from level 45 an Icicle Staff. Both roll no modifiers of other elements, so your odds are better. Permafrost Staff (75) has more kinds of modifiers and gives the same damage.",
+        "Ashen, Voltaic, Druidic, Pyrophyte, Rending, Reaping and Paralysing Staves cannot roll cold spell levels.",
+        "Look for + to Level of all Cold Spell Skills: +2 from item level 18, +3 from 36, +4 from 55, +5 from 78. Then more Spell Damage: 51-57% from 33, 67-76% from 60, 77-87% from 70.",
+        "Use an Orb of Transmutation and an Orb of Augmentation on white staves, and a Regal Orb when one of the two shows.",
+        "A third good prefix (damage gained as extra cold) is luck. The listed staffs do without it.",
+        "Suffixes: Cast Speed first, then Mana Regeneration Rate.",
+        "Socket Glacial Runes: 14% of damage as extra cold, or 16% with a Greater one."
       ]
     },
     {
       "slot": "Amulet",
       "steps": [
-        "Solar Amulet (level 30) for its Spirit. You need it: 110 of 112 is reserved from Act 5.",
-        "+ to Level of all Spell Skills is a suffix: +1 from item level 10, +2 from 41, +3 from 75.",
-        "Then increased maximum Energy Shield and Mana Regeneration Rate."
+        "Solar Amulet for its Spirit. You need it: 110 of 112 is reserved from Act 5.",
+        "+ to Level of all Spell Skills: +1 from item level 10, +2 from 41, +3 from 75. An ordinary +2 one is fine until you find a +3.",
+        "Then Cast Speed, increased maximum Energy Shield or Spell Damage."
       ]
     },
     {
@@ -1422,36 +1357,39 @@
       "steps": [
         "Take the robe with the most Energy Shield you can wear.",
         "Flat and increased Energy Shield first, then a resistance.",
-        "Use both rune sockets for the resistances you lack."
+        "Use the rune sockets for the resistances you lack. Once they are capped, use Iron Runes."
       ]
     },
     {
-      "slot": "Helmet, gloves, boots, rings, belt",
+      "slot": "Rings and belt",
       "steps": [
-        "Rings and belt carry most of your resistances. Helmet, gloves and boots carry one each and Energy Shield in the other slots.",
-        "From Act 3 resistances sit only just above the cap. If you replace a piece, check them and put a resistance rune where you are short; the Iron Runes are the first to go.",
-        "You never need chaos resistance after Act 3, so every suffix can be fire, cold or lightning.",
-        "Before you take Chaos Inoculation, replace life on the helmet, amulet and belt with Energy Shield, Mana or Stun Threshold.",
-        "A Greater resistance essence guarantees one resistance on a magic item; follow with a Regal Orb."
+        "Rings: mana and Cast Speed, then increased Cold Damage and Mana Regeneration Rate.",
+        "Belt: flat maximum Energy Shield from Act 6. It also rolls on amulets.",
+        "Until maps the rings and the belt carry resistances too. Check them before you swap a piece.",
+        "You never need chaos resistance after Act 5."
       ]
     },
     {
       "slot": "Gems",
       "steps": [
-        "Jeweller's Orbs go to Firestorm first, then Spirits of Solerai. Elemental Storm gains sockets as you level.",
-        "Elemental Penetration leaves Firestorm once Cremation is taken: Path of Building shows no gain from it against a pinnacle boss after that."
+        "Jeweller's Orbs go to Comet first.",
+        "Never put Controlled Destruction on Comet: it forbids critical hits, and the Elemental Storms stop."
       ]
     }
   ],
   "endgame": {
-    "atlas": "Favour dense maps and content where enemies come to you, such as Breach. Three storms cover a wide area, and more monsters mean more Infusions. Avoid monster fire resistance, reduced Energy Shield recovery and less area. Chaos damage modifiers are free for you.",
+    "atlas": "Favour dense maps and content where enemies come to you, such as Breach. Avoid monster cold resistance, reduced Energy Shield recovery and less area. Chaos damage modifiers are free for you.",
     "upgrades": [
-      "Concentrated Area in place of Efficiency II on Firestorm for boss fights: 30% more damage, in Path of Building, read with our own script, in a smaller circle, and at nearly twice the mana cost.",
-      "Gem quality on Spirits of Solerai: up to 3 more spirits.",
-      "A fifth modifier on any piece except the wand. The listed ones have four.",
-      "Wand rolls of 52-57% more Spell Damage and 28-30% extra Fire Damage from item level 80.",
-      "Passive points after 90: a second jewel socket, for more elemental damage and duration."
+      "A lucky staff: +5 levels, 82% more Spell Damage, 52% of damage as extra cold and 40% Cast Speed give a hit of 138,685 and a boss figure of 167,000, in Path of Building, read with our own script. With it you can give Elemental Conflux's Spirit back to Blasphemy with Enfeeble.",
+      "Fire and cold resistance are 24% above the cap at level 90. Trade the spare for Energy Shield Recharge Rate.",
+      "Passive points after 90: Rapid Recharge, then more Energy Shield."
     ],
-    "pinnacle": "Lay three storms as the boss settles, step out, and renew them when they fade. Every slam you see coming must be dodged: Energy Shield is the only layer and 8,388 is the largest physical hit you survive. Stay near the storms so the boss does too. The 87,958 on this page is one storm with every bolt hitting and no shock."
-  }
+    "pinnacle": "Cast from the edge of your screen: Comet does not need you close, and if you target it beside yourself you jump back. Cast while the boss recovers from an attack, walk while it winds up. Every slam you see coming must be dodged: Energy Shield is the only layer and 8,324 is the largest physical hit you survive. Plant Living Bomb while you walk, and throw Comets until it explodes."
+  },
+  "summary": [
+    "Comet Season is a cold caster with one key. Comet is a slow, heavy spell: 2.4 seconds to cast at base, then a mass of ice falls on the spot you chose. This build casts it in 0.85 seconds and makes the impact 3.8 metres wide in every direction. At level 90 one Comet kills every normal Tier 15 monster it touches and, by our estimate of its life, just kills every blue one.",
+    "The Stormweaver does two sure things for it. Constant Gale keeps Arcane Surge on all the time. Tempest Caller drops an Elemental Storm when a Comet critically hits. One more is unproven: Storm's Recollection should bring back each Fire Infusion once. Apart from the ascendancy, Elemental Conflux, a Spirit gem, adds 20% on average.",
+    "Path of Building shows 102,172 damage per second against a pinnacle boss at level 90, from Comet alone, with no Shock and a staff you can hope to find yourself. Living Bomb as a second boss button takes it to about 110,000, by our estimate. Defence is 8,323 Energy Shield, immunity to chaos damage from Act 5 and an effective hit pool of 19,612. Choose it if you like big single hits and aiming. Do not choose it if you want to attack while you walk: you stand still for every cast."
+  ],
+  "tagline": "One key, one Comet, one dead pack. A bomb on the boss turns the next Comet into ice and fire, and critical hits leave a storm behind."
 }

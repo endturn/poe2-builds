@@ -1,7 +1,7 @@
 {
- "name": "Three Storms (endgame)",
+ "name": "Comet Season (endgame)",
  "author": "Low-button builds",
- "description": "Hold Firestorm until three storms burn, then walk. Critical hits drop Elemental Storms on top, and fire spirits keep casting after you let go.",
+ "description": "One key, one Comet, one dead pack. A bomb on the boss turns the next Comet into ice and fire, and critical hits leave a storm behind.",
  "ascendancy": "Sorceress1",
  "passives": [
   {
@@ -11,7 +11,7 @@
   {
    "id": "intelligence11",
    "weapon_set": 0,
-   "additional_text": "Allocate Strength"
+   "additional_text": "Allocate Intelligence"
   },
   {
    "id": "intelligence12",
@@ -28,104 +28,14 @@
    "weapon_set": 0
   },
   {
-   "id": "cast_speed10",
-   "weapon_set": 0
-  },
-  {
-   "id": "cast_speed36_",
-   "weapon_set": 0
-  },
-  {
-   "id": "cast_speed15_",
-   "weapon_set": 0
-  },
-  {
-   "id": "witch_sorceress_notable2",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield10_",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield37",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield11",
-   "weapon_set": 0
-  },
-  {
-   "id": "mana18",
-   "weapon_set": 0
-  },
-  {
-   "id": "mana_regeneration21",
-   "weapon_set": 0
-  },
-  {
-   "id": "mana_regeneration22_",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence17",
+   "id": "intelligence14",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence84",
+   "id": "intelligence15",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "energy_shield12",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield7",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield13",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield34_",
-   "weapon_set": 0
-  },
-  {
-   "id": "elemental14",
-   "weapon_set": 0
-  },
-  {
-   "id": "cold2",
-   "weapon_set": 0
-  },
-  {
-   "id": "cold34",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence85",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence79",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "elemental22",
-   "weapon_set": 0
-  },
-  {
-   "id": "elemental41_",
-   "weapon_set": 0
-  },
-  {
-   "id": "fire34",
-   "weapon_set": 0
   },
   {
    "id": "intelligence16",
@@ -149,29 +59,108 @@
    "weapon_set": 0
   },
   {
+   "id": "intelligence17",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence18",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence19",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "witch_sorceress_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed15_",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed36_",
+   "weapon_set": 0
+  },
+  {
    "id": "intelligence88",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "fire_penetration6",
+   "id": "cold_penetration5",
    "weapon_set": 0
   },
   {
-   "id": "fire_penetration8",
+   "id": "cold_penetration9",
    "weapon_set": 0
   },
   {
-   "id": "fire_penetration23_",
+   "id": "cold_penetration25",
    "weapon_set": 0
   },
   {
-   "id": "AscendancySorceress1Small3",
+   "id": "elemental14",
    "weapon_set": 0
   },
   {
-   "id": "AscendancySorceress1Notable3",
+   "id": "intelligence84",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "mana_regeneration46",
    "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration45",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration50_",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence86",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "area_spells8_",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_spells9",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_spells11",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_spells24",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield10_",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield37",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence85",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence79",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
   },
   {
    "id": "attributes69",
@@ -182,6 +171,14 @@
    "id": "attributes68",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancySorceress1Small1",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancySorceress1Notable1",
+   "weapon_set": 0
   },
   {
    "id": "intelligence62",
@@ -204,7 +201,53 @@
    "additional_text": "Allocate Intelligence"
   },
   {
+   "id": "intelligence69",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "cold65",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold63",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold64__",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold69_",
+   "weapon_set": 0
+  },
+  {
    "id": "attributes1",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "projectile_spells1",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectile_spells3",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectile_spells9",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold2",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold34",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes56",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
@@ -214,15 +257,20 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "duration12",
+   "id": "intelligence59",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "AscendancySorceress1Small3",
    "weapon_set": 0
   },
   {
-   "id": "duration10",
+   "id": "AscendancySorceress1Notable3",
    "weapon_set": 0
   },
   {
-   "id": "duration6",
+   "id": "energy_shield12",
    "weapon_set": 0
   },
   {
@@ -231,6 +279,56 @@
   },
   {
    "id": "energy_shield35",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence58",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence45",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "cold7",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold13",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold12",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold38",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold_penetration26",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield20",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield18",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed13",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed18",
+   "weapon_set": 0
+  },
+  {
+   "id": "cast_speed38",
    "weapon_set": 0
   },
   {
@@ -246,33 +344,15 @@
    "weapon_set": 0
   },
   {
-   "id": "intelligence69",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "passive_keystone_chaos_inoculation",
+   "id": "energy_shield7",
    "weapon_set": 0
   },
   {
-   "id": "AscendancySorceress1Small4",
+   "id": "energy_shield13",
    "weapon_set": 0
   },
   {
-   "id": "AscendancySorceress1Notable4",
-   "weapon_set": 0
-  },
-  {
-   "id": "attributes56",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "evasion_and_energy_shield20",
-   "weapon_set": 0
-  },
-  {
-   "id": "evasion_and_energy_shield18",
+   "id": "energy_shield34_",
    "weapon_set": 0
   },
   {
@@ -280,104 +360,81 @@
    "weapon_set": 0
   },
   {
-   "id": "projectile_spells1",
+   "id": "passive_keystone_chaos_inoculation",
    "weapon_set": 0
   },
   {
-   "id": "projectile_spells3",
-   "weapon_set": 0
-  },
-  {
-   "id": "projectile_spells9",
-   "weapon_set": 0
-  },
-  {
-   "id": "triggers1",
-   "weapon_set": 0
-  },
-  {
-   "id": "triggers4",
-   "weapon_set": 0
-  },
-  {
-   "id": "triggers2",
-   "weapon_set": 0
-  },
-  {
-   "id": "triggers17",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence59",
+   "id": "intelligence68",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence58",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
+   "id": "cold11",
+   "weapon_set": 0
   },
   {
-   "id": "intelligence45",
+   "id": "cold3",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold32",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold1",
+   "weapon_set": 0
+  },
+  {
+   "id": "cold35",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental22",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectile_spells2",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectile_spells8",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancySorceress1Small2",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancySorceress1Notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence78",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence77",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence10",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attack_speed47",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed37",
+   "weapon_set": 0
   },
   {
    "id": "intelligence54",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "fire13",
-   "weapon_set": 0
-  },
-  {
-   "id": "fire18",
-   "weapon_set": 0
-  },
-  {
-   "id": "ignite1",
-   "weapon_set": 0
-  },
-  {
-   "id": "ignite13",
-   "weapon_set": 0
-  },
-  {
-   "id": "ignite14",
-   "weapon_set": 0
-  },
-  {
-   "id": "ignite17",
-   "weapon_set": 0
-  },
-  {
-   "id": "fire8",
-   "weapon_set": 0
-  },
-  {
-   "id": "fire11_",
-   "weapon_set": 0
-  },
-  {
-   "id": "fire12",
-   "weapon_set": 0
-  },
-  {
-   "id": "fire37",
-   "weapon_set": 0
-  },
-  {
-   "id": "fire_penetration10",
-   "weapon_set": 0
-  },
-  {
-   "id": "fire_penetration11_",
-   "weapon_set": 0
-  },
-  {
-   "id": "fire_penetration24",
-   "weapon_set": 0
   },
   {
    "id": "intelligence53_",
@@ -397,108 +454,6 @@
    "weapon_set": 0
   },
   {
-   "id": "AscendancySorceress1Small5",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancySorceress1Notable5",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence6",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "attributes21",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "spell_criticals13",
-   "weapon_set": 0
-  },
-  {
-   "id": "spell_criticals8",
-   "weapon_set": 0
-  },
-  {
-   "id": "spell_criticals11_",
-   "weapon_set": 0
-  },
-  {
-   "id": "projectile_spells2",
-   "weapon_set": 0
-  },
-  {
-   "id": "projectile_spells8",
-   "weapon_set": 0
-  },
-  {
-   "id": "chaos1",
-   "weapon_set": 0
-  },
-  {
-   "id": "chaos2",
-   "weapon_set": 0
-  },
-  {
-   "id": "chaos12",
-   "weapon_set": 0
-  },
-  {
-   "id": "chaos37",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence101_",
-   "weapon_set": 0
-  },
-  {
-   "id": "jewel_slot1978",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancySorceress1Small6",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancySorceress1Notable6",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence35_",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
-  },
-  {
-   "id": "intelligence83",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence37",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence38",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "slowed_enemies6",
-   "weapon_set": 0
-  },
-  {
-   "id": "slowed_enemies8",
-   "weapon_set": 0
-  },
-  {
-   "id": "slowed_enemies10",
-   "weapon_set": 0
-  },
-  {
    "id": "stun_threshold_from_energy_shield5",
    "weapon_set": 0
   },
@@ -511,52 +466,95 @@
    "weapon_set": 0
   },
   {
-   "id": "energy_shield_recovery29",
+   "id": "AscendancySorceress1Small9",
    "weapon_set": 0
   },
   {
-   "id": "energy_shield_recovery14",
+   "id": "AscendancySorceress1Notable9",
+   "weapon_set": 0
+  },
+  {
+   "id": "elemental44",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence63__",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes61",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "mana34",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana30",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana37",
+   "weapon_set": 0
+  },
+  {
+   "id": "attack_speed46",
+   "weapon_set": 0
+  },
+  {
+   "id": "shadow_monk_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield26",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield35_",
+   "weapon_set": 0
+  },
+  {
+   "id": "jewel_slot1976",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield27",
    "weapon_set": 0
   }
  ],
  "skills": [
   {
-   "id": "Metadata/Items/Gems/SkillGemFirestorm",
-   "additional_text": "Level 20. Your one key. Three at once after Multiplying Squalls. Lay them, then walk.",
+   "id": "Metadata/Items/Gems/SkillGemComet",
+   "additional_text": "Level 20. The one button in maps, and the main one on bosses. Aim at the middle of the pack. It lands 0.55 seconds after the cast ends.",
    "support_skills": [
-    "Metadata/Items/Gems/SupportGemFireInfusion",
-    "Metadata/Items/Gem/SupportGemConsideredCasting",
-    "Metadata/Items/Gems/SupportGemPersistenceTwo",
-    "Metadata/Items/Gems/SupportGemFireMastery",
-    "Metadata/Items/Gems/SupportGemInspirationTwo"
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gems/SkillGemSpiritsOfSolerai",
-   "additional_text": "Level 20. Automatic, 30 Spirit. Spirits cast by themselves. Pinpoint Critical is there to trigger Elemental Storm more often.",
-   "support_skills": [
-    "Metadata/Items/Gems/SupportGemPinpointCritical",
+    "Metadata/Items/Gems/SupportGemElementalFocus",
     "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
-    "Metadata/Items/Gems/SupportGemFireInfusion",
     "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
-    "Metadata/Items/Gems/SupportGemFireMastery"
+    "Metadata/Items/Gems/SupportGemInspirationTwo",
+    "Metadata/Items/Gems/SupportGemColdInfusion"
    ]
   },
   {
-   "id": "Metadata/Items/Gem/SkillGemSiphonElements",
-   "additional_text": "Level 20. Automatic, 30 Spirit. Igniting a new enemy has a 5% chance to drop a Fire Infusion for the next Firestorm. Worth it in packs, almost nothing on a lone boss. Clarity II sits here for its 50% increased mana regeneration.",
+   "id": "Metadata/Items/Gem/SkillGemLivingBombPlayer",
+   "additional_text": "Level 20. Bosses only. Plant it, throw Comets until it explodes, then plant the next one. A seed that has not exploded is gone after 15 seconds. Each explosion gives a Fire Infusion, and the next Comet uses it to hit about 48% harder.",
    "support_skills": [
-    "Metadata/Items/Gems/SupportGemClarityTwo",
-    "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo",
-    "Metadata/Items/Gem/SupportGemDissipateTwo"
+    "Metadata/Items/Gems/SupportGemConcentratedEffect",
+    "Metadata/Items/Gems/SupportGemElementalPenetration",
+    "Metadata/Items/Gems/SupportGemControlledDestruction"
    ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemElementalConflux",
+   "additional_text": "Level 20. Automatic, 60 Spirit. Every 8 seconds it picks an element at random and that element deals 53 to 59% more damage. About a third of the time it picks cold."
   },
   {
    "id": "Metadata/Items/Gems/SkillGemArcticArmour",
-   "additional_text": "Level 20. Automatic, 30 Spirit, for defence. A melee attacker that hits you is chilled at four times the usual strength and moves toward Freeze: a normal monster freezes after about 3 hits at level 65 and 9 at level 90 (in Path of Building, read with our own script). It does nothing against ranged hits and does not raise the largest hit you survive. Freeze and Cold Attunement serve that.",
+   "additional_text": "Level 20. Automatic, 30 Spirit plus 20 for Clarity II, which is there for mana.",
    "support_skills": [
+    "Metadata/Items/Gems/SupportGemClarityTwo",
     "Metadata/Items/Gems/SupportGemControlledDestruction",
-    "Metadata/Items/Gems/SupportGemGlaciation",
     "Metadata/Items/Gems/SupportGemColdInfusion"
    ]
   }
@@ -564,66 +562,62 @@
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Searing Wand}}\n<grey>{+4 to Level of all Fire Spell Skills}\n<grey>{48% more Spell Damage}\n<grey>{Gain 26% of Damage as Extra Fire Damage}\n<grey>{62% increased Critical Hit Chance for Spells}\n<grey>{54% increased Mana Regeneration Rate}\n\nOne of two pieces with five useful modifiers. Extra Fire Damage joins the prefixes; Critical Hit Chance for Spells makes storms more frequent."
-  },
-  {
-   "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Tasalian Focus}}\n<grey>{+70 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{21% more Spell Damage}\n<grey>{56% increased Critical Hit Chance for Spells}\n\nMore Spell Damage, both Energy Shield modifiers and critical chance."
+   "additional_text": "<yellow>{<b>{Icicle Staff}}\n<grey>{+4 to Level of all Cold Spell Skills}\n<grey>{72% more Spell Damage}\n<grey>{35% increased Cast Speed}\n<grey>{80% increased Mana Regeneration Rate}\n\n+ to Level of all Cold Spell Skills first, then more Spell Damage, then Cast Speed."
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{23% increased Energy Shield Recharge Rate}\n<grey>{+88 to maximum Energy Shield}\n<grey>{102% increased Energy Shield}\n<grey>{+38% to Fire Resistance}\n<grey>{21% increased Energy Shield Recharge Rate}\n\nThe robe with the most Energy Shield, plus a resistance. Runes for the resistances you lack."
+   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{22% increased Energy Shield Recharge Rate}\n<grey>{+88 to maximum Energy Shield}\n<grey>{98% increased Energy Shield}\n<grey>{+38% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n\nThe robe with the most Energy Shield, plus a resistance."
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+68 to maximum Energy Shield}\n<grey>{88% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+30 to Intelligence}\n\nEnergy Shield and a resistance."
+   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+68 to maximum Energy Shield}\n<grey>{88% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+39% to Lightning Resistance}\n\nEnergy Shield and a resistance."
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+56 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{+30 to Intelligence}\n<grey>{+38% to Lightning Resistance}\n\nEnergy Shield and one or two resistances."
+   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+56 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{+38% to Fire Resistance}\n<grey>{+39% to Lightning Resistance}\n\nEnergy Shield and a resistance."
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+57 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{+38% to Lightning Resistance}\n\nMovement speed first, then resistances and Energy Shield."
+   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+57 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{+39% to Lightning Resistance}\n\nMovement speed first, then Energy Shield and a resistance."
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+14 to Spirit}\n<grey>{+3 to Level of all Spell Skills}\n<grey>{44% increased maximum Energy Shield}\n<grey>{40% increased Spell Damage}\n<grey>{55% increased Mana Regeneration Rate}\n\nSolar Amulet for Spirit, with + to Level of all Spell Skills, increased Energy Shield and Mana Regeneration."
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+14 to Spirit}\n<grey>{45% increased Spell Damage}\n<grey>{42% increased maximum Energy Shield}\n<grey>{+3 to Level of all Spell Skills}\n<grey>{22% increased Cast Speed}\n<grey>{55% increased Mana Regeneration Rate}\n\nThe luckiest piece listed: a top +3 and top Spell Damage on one amulet. Wear a +2 one with Cast Speed until you find it. The notes give the figures."
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n<grey>{34% increased Fire Damage}\n<grey>{+150 to maximum Mana}\n<grey>{55% increased Mana Regeneration Rate}\n\nRuby Ring for fire resistance. Mana and increased Fire Damage."
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{32% increased Cold Damage}\n<grey>{+150 to maximum Mana}\n<grey>{18% increased Cast Speed}\n<grey>{55% increased Mana Regeneration Rate}\n\nMana and Cast Speed, then increased Cold Damage or a resistance."
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+27% to Lightning Resistance}\n<grey>{+38% to Fire Resistance}\n<grey>{34% increased Fire Damage}\n<grey>{+150 to maximum Mana}\n<grey>{55% increased Mana Regeneration Rate}\n\nTopaz Ring for lightning resistance. Mana and Mana Regeneration."
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+27% to Cold Resistance}\n<grey>{32% increased Cold Damage}\n<grey>{+150 to maximum Mana}\n<grey>{18% increased Cast Speed}\n<grey>{55% increased Mana Regeneration Rate}\n\nMana, then Mana Regeneration, Cold Damage or a resistance."
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+230 to Stun Threshold}\n<grey>{+38% to Cold Resistance}\n<grey>{+118 to maximum Mana}\n<grey>{31% increased Flask Charges gained}\n\nMana, a resistance and Stun Threshold. No life: Chaos Inoculation ignores it."
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+66 to maximum Energy Shield}\n<grey>{+118 to maximum Mana}\n<grey>{+38% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n\nResistances, maximum Energy Shield and mana. Every Energy Shield passive multiplies the flat Energy Shield."
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nLife flask. It does nothing once you have Chaos Inoculation; leave it in the slot."
+   "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nLife flask. It does nothing once you have Chaos Inoculation."
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Ultimate Mana Flask}}\n\nMana flask. Use it when you hold the key for long.",
+   "additional_text": "<blue>{<b>{Ultimate Mana Flask}}\n\nMana flask. Use it in long boss fights.",
    "slot_x": 1
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Thawing Charm}}\n\nThawing Charm: removes Freeze by itself.",
+   "additional_text": "<blue>{<b>{Thawing Charm}}\n\nThawing Charm against freeze.",
    "slot_x": 2
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Stone Charm}}\n\nStone Charm: helps against Stun by itself.",
+   "additional_text": "<blue>{<b>{Stone Charm}}\n\nStone Charm against stun.",
    "slot_x": 3
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Topaz Charm}}\n\nTopaz Charm: protects against a large lightning hit by itself.",
+   "additional_text": "<blue>{<b>{Topaz Charm}}\n\nTopaz Charm against lightning.",
    "slot_x": 4
   }
  ]

@@ -11,7 +11,7 @@ Working notes for whoever picks this up next. Every ascendancy now has a publish
 
 ## Damage-first rework
 
-The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter, Smith of Kitava, Amazon, Blood Mage, Titan, Disciple of Varashta, Master at Arms and Gemling Legionnaire are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
+The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter, Smith of Kitava, Amazon, Blood Mage, Titan, Disciple of Varashta, Master at Arms, Gemling Legionnaire and Stormweaver are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
 
 ## Builds
 
@@ -31,7 +31,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 | deadeye (Frostmark Archer) | Published. One held key |
 | spirit-walker (Beast Pack) | Published. Nothing pressed from level 22. Nobody has confirmed it clears tier 15 |
 | smith-of-kitava (Anvil Song) | Published. Reworked for damage on 2027-01-01. Targets hold on Mace Strike alone; the pack speed rests on Earthshatter setting off Combust at range and on charges surviving the walk, both untested |
-| stormweaver (Three Storms) | Published. One held key |
+| stormweaver (Comet Season) | Published. Reworked for damage on 2027-01-01. Boss figures are Comet alone with no Shock; they need the listed +4 staff, and at level 90 a good amulet |
 | titan (Hungry Bear) | Published. Reworked for damage on 2027-01-01. Targets hold without Rageforged; the Rage income rests on inferred readings, with a fallback in the guide |
 | blood-mage (Blood for Bones) | Published. Reworked for damage on 2027-01-01. The boss figure is an estimate that counts only its own skeletons; it falls under target if they need two seconds to reach the boss each round, and to about 36,000 if Sacrifice does not feed Detonate Dead (game text, untested) |
 | amazon (Lucky Javelin) | Published. Reworked for damage on 2027-01-01. Lightning Spear clears packs in the campaign. The level 90 boss target needs the lucky spear listed, or War Banner with an ordinary one |
