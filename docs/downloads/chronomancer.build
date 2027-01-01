@@ -1,7 +1,7 @@
 {
- "name": "Slow Thunder",
+ "name": "Sundial",
  "author": "Low-button builds",
- "description": "Hold Ball Lightning and walk. Slow orbs drift through the pack, some cast themselves again, and part of every hit you take arrives four seconds late.",
+ "description": "Hold, let go, and the pack is gone. Flameblast charges in about a second, and a Solar Orb decides where it goes off.",
  "ascendancy": "Sorceress2",
  "passives": [
   {
@@ -64,107 +64,28 @@
    ]
   },
   {
-   "id": "cast_speed15_",
+   "id": "intelligence14",
    "weapon_set": 0,
    "level_interval": [
     8,
-    100
-   ]
-  },
-  {
-   "id": "witch_sorceress_notable2",
-   "weapon_set": 0,
-   "level_interval": [
-    8,
-    100
-   ]
-  },
-  {
-   "id": "energy_shield10_",
-   "weapon_set": 0,
-   "level_interval": [
-    9,
-    100
-   ]
-  },
-  {
-   "id": "energy_shield37",
-   "weapon_set": 0,
-   "level_interval": [
-    10,
-    100
-   ]
-  },
-  {
-   "id": "mana_regeneration21",
-   "weapon_set": 0,
-   "level_interval": [
-    11,
-    100
-   ]
-  },
-  {
-   "id": "mana_regeneration22_",
-   "weapon_set": 0,
-   "level_interval": [
-    12,
-    100
-   ]
-  },
-  {
-   "id": "energy_shield11",
-   "weapon_set": 0,
-   "level_interval": [
-    13,
-    100
-   ]
-  },
-  {
-   "id": "mana18",
-   "weapon_set": 0,
-   "level_interval": [
-    13,
-    100
-   ]
-  },
-  {
-   "id": "elemental14",
-   "weapon_set": 0,
-   "level_interval": [
-    13,
-    100
-   ]
-  },
-  {
-   "id": "cold2",
-   "weapon_set": 0,
-   "level_interval": [
-    14,
-    100
-   ]
-  },
-  {
-   "id": "cold34",
-   "weapon_set": 0,
-   "level_interval": [
-    15,
-    100
-   ]
-  },
-  {
-   "id": "intelligence17",
-   "weapon_set": 0,
-   "level_interval": [
-    16,
     100
    ],
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence16",
+   "id": "intelligence15",
    "weapon_set": 0,
    "level_interval": [
-    17,
+    8,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence35_",
+   "weapon_set": 0,
+   "level_interval": [
+    9,
     100
    ],
    "additional_text": "Allocate Intelligence"
@@ -173,13 +94,94 @@
    "id": "intelligence88",
    "weapon_set": 0,
    "level_interval": [
-    18,
+    10,
     100
    ],
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "lightning_penetration8",
+   "id": "fire_penetration6",
+   "weapon_set": 0,
+   "level_interval": [
+    11,
+    100
+   ]
+  },
+  {
+   "id": "fire_penetration8",
+   "weapon_set": 0,
+   "level_interval": [
+    12,
+    100
+   ]
+  },
+  {
+   "id": "fire_penetration23_",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "elemental15",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "sorcerer_start2",
+   "weapon_set": 0,
+   "level_interval": [
+    13,
+    100
+   ]
+  },
+  {
+   "id": "cold34",
+   "weapon_set": 0,
+   "level_interval": [
+    14,
+    100
+   ]
+  },
+  {
+   "id": "cast_speed15_",
+   "weapon_set": 0,
+   "level_interval": [
+    15,
+    100
+   ]
+  },
+  {
+   "id": "intelligence16",
+   "weapon_set": 0,
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "spells1",
+   "weapon_set": 0,
+   "level_interval": [
+    17,
+    100
+   ]
+  },
+  {
+   "id": "spells3",
+   "weapon_set": 0,
+   "level_interval": [
+    18,
+    100
+   ]
+  },
+  {
+   "id": "spells12",
    "weapon_set": 0,
    "level_interval": [
     19,
@@ -187,7 +189,7 @@
    ]
   },
   {
-   "id": "lightning_penetration10",
+   "id": "spells33",
    "weapon_set": 0,
    "level_interval": [
     20,
@@ -195,15 +197,16 @@
    ]
   },
   {
-   "id": "lightning_penetration25",
+   "id": "intelligence83",
    "weapon_set": 0,
    "level_interval": [
     21,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence84",
+   "id": "intelligence37",
    "weapon_set": 0,
    "level_interval": [
     22,
@@ -212,7 +215,7 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence85",
+   "id": "intelligence38",
    "weapon_set": 0,
    "level_interval": [
     22,
@@ -221,7 +224,7 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence79",
+   "id": "intelligence2",
    "weapon_set": 0,
    "level_interval": [
     22,
@@ -230,15 +233,16 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "elemental22",
+   "id": "intelligence49",
    "weapon_set": 0,
    "level_interval": [
     23,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "elemental44",
+   "id": "elemental12",
    "weapon_set": 0,
    "level_interval": [
     24,
@@ -246,7 +250,7 @@
    ]
   },
   {
-   "id": "elemental43",
+   "id": "elemental11_",
    "weapon_set": 0,
    "level_interval": [
     25,
@@ -254,7 +258,7 @@
    ]
   },
   {
-   "id": "elemental42",
+   "id": "elemental39",
    "weapon_set": 0,
    "level_interval": [
     26,
@@ -262,7 +266,7 @@
    ]
   },
   {
-   "id": "lightning40",
+   "id": "elemental7",
    "weapon_set": 0,
    "level_interval": [
     27,
@@ -270,7 +274,7 @@
    ]
   },
   {
-   "id": "energy_shield12",
+   "id": "elemental10",
    "weapon_set": 0,
    "level_interval": [
     28,
@@ -278,7 +282,7 @@
    ]
   },
   {
-   "id": "energy_shield7",
+   "id": "elemental6",
    "weapon_set": 0,
    "level_interval": [
     29,
@@ -286,7 +290,7 @@
    ]
   },
   {
-   "id": "energy_shield13",
+   "id": "elemental33",
    "weapon_set": 0,
    "level_interval": [
     29,
@@ -294,7 +298,7 @@
    ]
   },
   {
-   "id": "energy_shield34_",
+   "id": "cast_speed24",
    "weapon_set": 0,
    "level_interval": [
     29,
@@ -302,7 +306,7 @@
    ]
   },
   {
-   "id": "energy_shield16",
+   "id": "cast_speed29",
    "weapon_set": 0,
    "level_interval": [
     30,
@@ -310,7 +314,7 @@
    ]
   },
   {
-   "id": "energy_shield35",
+   "id": "cast_speed40",
    "weapon_set": 0,
    "level_interval": [
     31,
@@ -334,25 +338,23 @@
    ]
   },
   {
-   "id": "attributes68",
+   "id": "witch_sorceress_notable2",
    "weapon_set": 0,
    "level_interval": [
     32,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "intelligence62",
+   "id": "energy_shield42__",
    "weapon_set": 0,
    "level_interval": [
     33,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "lightning_penetration1",
+   "id": "energy_shield43",
    "weapon_set": 0,
    "level_interval": [
     34,
@@ -360,7 +362,7 @@
    ]
   },
   {
-   "id": "lightning_penetration2",
+   "id": "energy_shield38",
    "weapon_set": 0,
    "level_interval": [
     35,
@@ -368,7 +370,25 @@
    ]
   },
   {
-   "id": "lightning_penetration3",
+   "id": "intelligence71",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence41__",
+   "weapon_set": 0,
+   "level_interval": [
+    36,
+    100
+   ],
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "fire78_",
    "weapon_set": 0,
    "level_interval": [
     36,
@@ -376,23 +396,7 @@
    ]
   },
   {
-   "id": "lightning_penetration22_",
-   "weapon_set": 0,
-   "level_interval": [
-    36,
-    100
-   ]
-  },
-  {
-   "id": "mana_regeneration46",
-   "weapon_set": 0,
-   "level_interval": [
-    36,
-    100
-   ]
-  },
-  {
-   "id": "mana_regeneration45",
+   "id": "fire77",
    "weapon_set": 0,
    "level_interval": [
     37,
@@ -400,7 +404,7 @@
    ]
   },
   {
-   "id": "mana_regeneration50_",
+   "id": "fire74",
    "weapon_set": 0,
    "level_interval": [
     38,
@@ -408,43 +412,39 @@
    ]
   },
   {
-   "id": "attributes23",
+   "id": "fire85",
    "weapon_set": 0,
    "level_interval": [
     39,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "attributes24",
+   "id": "cast_speed2",
    "weapon_set": 0,
    "level_interval": [
     40,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "attributes86",
+   "id": "cast_speed3",
    "weapon_set": 0,
    "level_interval": [
     41,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "attributes1",
+   "id": "cast_speed33",
    "weapon_set": 0,
    "level_interval": [
     42,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "projectile_spells1",
+   "id": "energy_shield41",
    "weapon_set": 0,
    "level_interval": [
     43,
@@ -452,7 +452,7 @@
    ]
   },
   {
-   "id": "projectile_spells2",
+   "id": "energy_shield29",
    "weapon_set": 0,
    "level_interval": [
     43,
@@ -460,7 +460,7 @@
    ]
   },
   {
-   "id": "projectile_spells8",
+   "id": "energy_shield39",
    "weapon_set": 0,
    "level_interval": [
     43,
@@ -468,20 +468,22 @@
    ]
   },
   {
-   "id": "lightning67_",
+   "id": "attributes83",
    "weapon_set": 0,
    "level_interval": [
     44,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "lightning66",
+   "id": "intelligence51",
    "weapon_set": 0,
    "level_interval": [
     45,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
    "id": "AscendancySorceress2Small1",
@@ -500,15 +502,16 @@
    ]
   },
   {
-   "id": "lightning65__",
+   "id": "intelligence52",
    "weapon_set": 0,
    "level_interval": [
     46,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "lightning70",
+   "id": "energy_shield9",
    "weapon_set": 0,
    "level_interval": [
     47,
@@ -516,7 +519,23 @@
    ]
   },
   {
-   "id": "intelligence35_",
+   "id": "energy_shield22",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield36",
+   "weapon_set": 0,
+   "level_interval": [
+    48,
+    100
+   ]
+  },
+  {
+   "id": "intelligence53_",
    "weapon_set": 0,
    "level_interval": [
     48,
@@ -525,25 +544,7 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence83",
-   "weapon_set": 0,
-   "level_interval": [
-    48,
-    100
-   ],
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence37",
-   "weapon_set": 0,
-   "level_interval": [
-    48,
-    100
-   ],
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence38",
+   "id": "intelligence54",
    "weapon_set": 0,
    "level_interval": [
     49,
@@ -552,16 +553,15 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence2",
+   "id": "fire13",
    "weapon_set": 0,
    "level_interval": [
     50,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "energy_shield42__",
+   "id": "fire18",
    "weapon_set": 0,
    "level_interval": [
     51,
@@ -569,7 +569,7 @@
    ]
   },
   {
-   "id": "energy_shield43",
+   "id": "fire_penetration10",
    "weapon_set": 0,
    "level_interval": [
     52,
@@ -577,7 +577,7 @@
    ]
   },
   {
-   "id": "energy_shield38",
+   "id": "fire_penetration11_",
    "weapon_set": 0,
    "level_interval": [
     52,
@@ -585,7 +585,7 @@
    ]
   },
   {
-   "id": "spell_criticals10",
+   "id": "fire_penetration24",
    "weapon_set": 0,
    "level_interval": [
     52,
@@ -593,7 +593,7 @@
    ]
   },
   {
-   "id": "spell_criticals9",
+   "id": "energy_shield27",
    "weapon_set": 0,
    "level_interval": [
     53,
@@ -601,7 +601,7 @@
    ]
   },
   {
-   "id": "spell_criticals14",
+   "id": "energy_shield10_",
    "weapon_set": 0,
    "level_interval": [
     54,
@@ -609,7 +609,7 @@
    ]
   },
   {
-   "id": "lightning28",
+   "id": "energy_shield37",
    "weapon_set": 0,
    "level_interval": [
     55,
@@ -617,7 +617,7 @@
    ]
   },
   {
-   "id": "lightning44",
+   "id": "fire8",
    "weapon_set": 0,
    "level_interval": [
     56,
@@ -625,7 +625,7 @@
    ]
   },
   {
-   "id": "lightning48",
+   "id": "fire11_",
    "weapon_set": 0,
    "level_interval": [
     56,
@@ -633,7 +633,7 @@
    ]
   },
   {
-   "id": "lightning45",
+   "id": "fire12",
    "weapon_set": 0,
    "level_interval": [
     56,
@@ -641,25 +641,23 @@
    ]
   },
   {
-   "id": "intelligence6",
+   "id": "fire37",
    "weapon_set": 0,
    "level_interval": [
     57,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "attributes21",
+   "id": "ignite1",
    "weapon_set": 0,
    "level_interval": [
     58,
     100
-   ],
-   "additional_text": "Allocate Intelligence"
+   ]
   },
   {
-   "id": "spell_criticals13",
+   "id": "ignite13",
    "weapon_set": 0,
    "level_interval": [
     59,
@@ -667,7 +665,7 @@
    ]
   },
   {
-   "id": "spell_criticals8",
+   "id": "ignite14",
    "weapon_set": 0,
    "level_interval": [
     59,
@@ -675,7 +673,7 @@
    ]
   },
   {
-   "id": "spell_criticals11_",
+   "id": "ignite17",
    "weapon_set": 0,
    "level_interval": [
     59,
@@ -683,7 +681,7 @@
    ]
   },
   {
-   "id": "attributes56",
+   "id": "intelligence27",
    "weapon_set": 0,
    "level_interval": [
     60,
@@ -692,7 +690,7 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "evasion_and_energy_shield20",
+   "id": "cast_speed28__",
    "weapon_set": 0,
    "level_interval": [
     61,
@@ -700,7 +698,7 @@
    ]
   },
   {
-   "id": "evasion_and_energy_shield18",
+   "id": "cast_speed27",
    "weapon_set": 0,
    "level_interval": [
     62,
@@ -708,7 +706,7 @@
    ]
   },
   {
-   "id": "evasion_and_energy_shield12_",
+   "id": "cast_speed26",
    "weapon_set": 0,
    "level_interval": [
     62,
@@ -716,7 +714,7 @@
    ]
   },
   {
-   "id": "spells1",
+   "id": "cast_speed25",
    "weapon_set": 0,
    "level_interval": [
     62,
@@ -724,7 +722,7 @@
    ]
   },
   {
-   "id": "spells3",
+   "id": "cast_speed34",
    "weapon_set": 0,
    "level_interval": [
     63,
@@ -732,7 +730,7 @@
    ]
   },
   {
-   "id": "spells12",
+   "id": "cast_speed1",
    "weapon_set": 0,
    "level_interval": [
     64,
@@ -740,7 +738,7 @@
    ]
   },
   {
-   "id": "spells33",
+   "id": "cast_speed5",
    "weapon_set": 0,
    "level_interval": [
     64,
@@ -748,16 +746,24 @@
    ]
   },
   {
-   "id": "intelligence60",
+   "id": "cast_speed6",
    "weapon_set": 0,
    "level_interval": [
     64,
+    100
+   ]
+  },
+  {
+   "id": "attributes53",
+   "weapon_set": 0,
+   "level_interval": [
+    65,
     100
    ],
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "cast_speed13",
+   "id": "AscendancySorceress2Small3",
    "weapon_set": 0,
    "level_interval": [
     65,
@@ -765,7 +771,7 @@
    ]
   },
   {
-   "id": "AscendancySorceress2Small4",
+   "id": "AscendancySorceress2Notable3",
    "weapon_set": 0,
    "level_interval": [
     65,
@@ -773,40 +779,33 @@
    ]
   },
   {
-   "id": "AscendancySorceress2Notable5",
-   "weapon_set": 0,
-   "level_interval": [
-    65,
-    100
-   ]
-  },
-  {
-   "id": "cast_speed18",
+   "id": "intelligence86",
    "weapon_set": 0,
    "level_interval": [
     66,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "cast_speed38",
+   "id": "intelligence84",
    "weapon_set": 0,
    "level_interval": [
     67,
-    100
-   ]
-  },
-  {
-   "id": "intelligence49",
-   "weapon_set": 0,
-   "level_interval": [
-    68,
     100
    ],
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "elemental12",
+   "id": "energy_shield12",
+   "weapon_set": 0,
+   "level_interval": [
+    68,
+    100
+   ]
+  },
+  {
+   "id": "energy_shield16",
    "weapon_set": 0,
    "level_interval": [
     69,
@@ -814,7 +813,7 @@
    ]
   },
   {
-   "id": "elemental11_",
+   "id": "energy_shield35",
    "weapon_set": 0,
    "level_interval": [
     70,
@@ -822,7 +821,7 @@
    ]
   },
   {
-   "id": "elemental39",
+   "id": "energy_shield7",
    "weapon_set": 0,
    "level_interval": [
     71,
@@ -830,7 +829,7 @@
    ]
   },
   {
-   "id": "exploiting_elemental_ailments3",
+   "id": "energy_shield13",
    "weapon_set": 0,
    "level_interval": [
     72,
@@ -838,7 +837,7 @@
    ]
   },
   {
-   "id": "exploiting_elemental_ailments4",
+   "id": "energy_shield34_",
    "weapon_set": 0,
    "level_interval": [
     73,
@@ -846,7 +845,7 @@
    ]
   },
   {
-   "id": "exploiting_elemental_ailments5",
+   "id": "area_spells8_",
    "weapon_set": 0,
    "level_interval": [
     74,
@@ -854,7 +853,7 @@
    ]
   },
   {
-   "id": "exploiting_elemental_ailments16",
+   "id": "area_spells9",
    "weapon_set": 0,
    "level_interval": [
     75,
@@ -862,7 +861,7 @@
    ]
   },
   {
-   "id": "intelligence103",
+   "id": "area_spells11",
    "weapon_set": 0,
    "level_interval": [
     76,
@@ -870,7 +869,7 @@
    ]
   },
   {
-   "id": "energy_shield44",
+   "id": "area_spells24",
    "weapon_set": 0,
    "level_interval": [
     77,
@@ -878,7 +877,7 @@
    ]
   },
   {
-   "id": "energy_shield33_",
+   "id": "energy_shield21",
    "weapon_set": 0,
    "level_interval": [
     78,
@@ -902,7 +901,7 @@
    ]
   },
   {
-   "id": "energy_shield41",
+   "id": "energy_shield24",
    "weapon_set": 0,
    "level_interval": [
     79,
@@ -910,7 +909,7 @@
    ]
   },
   {
-   "id": "energy_shield29",
+   "id": "energy_shield23",
    "weapon_set": 0,
    "level_interval": [
     80,
@@ -918,15 +917,16 @@
    ]
   },
   {
-   "id": "energy_shield39",
+   "id": "intelligence45",
    "weapon_set": 0,
    "level_interval": [
     81,
     100
-   ]
+   ],
+   "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes14",
+   "id": "intelligence58",
    "weapon_set": 0,
    "level_interval": [
     82,
@@ -935,7 +935,7 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes13",
+   "id": "intelligence59",
    "weapon_set": 0,
    "level_interval": [
     83,
@@ -944,7 +944,7 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "mana_regeneration31_",
+   "id": "intelligence102",
    "weapon_set": 0,
    "level_interval": [
     84,
@@ -952,7 +952,7 @@
    ]
   },
   {
-   "id": "mana_regeneration29",
+   "id": "energy_shield46_",
    "weapon_set": 0,
    "level_interval": [
     85,
@@ -960,7 +960,7 @@
    ]
   },
   {
-   "id": "mana_regeneration30",
+   "id": "energy_shield33_",
    "weapon_set": 0,
    "level_interval": [
     86,
@@ -968,7 +968,7 @@
    ]
   },
   {
-   "id": "mana_regeneration28_",
+   "id": "energy_shield44",
    "weapon_set": 0,
    "level_interval": [
     87,
@@ -976,7 +976,7 @@
    ]
   },
   {
-   "id": "criticals5_",
+   "id": "cast_speed11",
    "weapon_set": 0,
    "level_interval": [
     88,
@@ -984,7 +984,7 @@
    ]
   },
   {
-   "id": "criticals4",
+   "id": "cast_speed14",
    "weapon_set": 0,
    "level_interval": [
     89,
@@ -992,7 +992,7 @@
    ]
   },
   {
-   "id": "criticals27",
+   "id": "cast_speed16",
    "weapon_set": 0,
    "level_interval": [
     90,
@@ -1002,93 +1002,85 @@
  ],
  "skills": [
   {
-   "id": "Metadata/Items/Gems/SkillGemArc",
+   "id": "Metadata/Items/Gem/SkillGemLivingBombPlayer",
    "level_interval": [
     1,
-    31
+    45
    ],
-   "additional_text": "Level 9. Held. It finds its own targets and chains between them. Considered Casting trades some cast speed for 35% more damage.",
+   "additional_text": "Level 11. Plant it in the middle of a pack, then kill the carrier with Firebolt. On bosses plant a new one whenever it has exploded.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
      "level_interval": [
       1,
-      31
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemInspiration",
-     "level_interval": [
-      1,
-      31
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
-     "level_interval": [
-      16,
-      31
-     ]
-    }
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gem/SkillGemManaRemnants",
-   "level_interval": [
-    1,
-    53
-   ],
-   "additional_text": "Level 13. Automatic, 30 Spirit. Shocked enemies that die, or that you critically hit, drop mana orbs. Walk over them.",
-   "support_skills": [
-    {
-     "id": "Metadata/Items/Gems/SupportGemAdditionalRemnant",
-     "level_interval": [
-      16,
       45
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo",
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
      "level_interval": [
-      46,
-      53
+      1,
+      31
      ]
     },
     {
-     "id": "Metadata/Items/Gem/SupportGemDissipateTwo",
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
      "level_interval": [
-      46,
-      53
+      32,
+      45
+     ]
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemElementalFocus",
+     "level_interval": [
+      32,
+      45
      ]
     }
    ]
   },
   {
-   "id": "Metadata/Items/Gems/SkillGemBallLightning",
+   "id": "Metadata/Items/Gems/SkillGemArcticArmour",
+   "level_interval": [
+    1,
+    31
+   ],
+   "additional_text": "Level 9. Automatic, 30 Spirit. It is a small help against what hits you up close."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemBlasphemy",
    "level_interval": [
     32,
+    60
+   ],
+   "additional_text": "Level 14. Automatic, 60 Spirit. Enemies near you deal less damage."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemFlameblast",
+   "level_interval": [
+    46,
     100
    ],
-   "additional_text": "Level 20. Held, and your only key. Cast it so the slow ball passes through the target. You can walk while casting.",
+   "additional_text": "Level 20. Hold, then let go. In packs hold about 1 second up to level 65 and about 0.7 in maps, longer if unsure: a full ten stages costs only 0.1 to 0.2 seconds more and needs no timing. On bosses hold all ten stages. You can walk slowly while you hold.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gems/SupportGemDecelerationTwo",
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
      "level_interval": [
-      32,
+      46,
       100
      ]
     },
     {
-     "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion",
      "level_interval": [
-      32,
+      46,
       100
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+     "id": "Metadata/Items/Gems/SupportGemElementalFocus",
      "level_interval": [
-      32,
+      46,
       100
      ]
     },
@@ -1100,7 +1092,7 @@
      ]
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
      "level_interval": [
       79,
       100
@@ -1111,110 +1103,40 @@
   {
    "id": "Metadata/Items/Gems/SkillGemArcticArmour",
    "level_interval": [
-    32,
-    53
-   ],
-   "additional_text": "Level 13. Automatic, 30 Spirit. Melee attackers that hit you are chilled hard and build toward Freeze. It does nothing against ranged hits and does not change the largest hit you survive.",
-   "support_skills": [
-    {
-     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
-     "level_interval": [
-      32,
-      53
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemGlaciation",
-     "level_interval": [
-      32,
-      53
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemColdInfusion",
-     "level_interval": [
-      32,
-      53
-     ]
-    }
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gem/SkillGemArchmage",
-   "level_interval": [
     54,
     100
    ],
-   "additional_text": "Level 20. Automatic, 100 Spirit. Extra lightning damage from your maximum Mana, paid for with a higher mana cost per cast."
-  },
-  {
-   "id": "Metadata/Items/Gem/SkillGemManaRemnants",
-   "level_interval": [
-    66,
-    100
-   ],
-   "additional_text": "Level 20. Automatic, 30 Spirit. Shocked enemies that die, or that you critically hit, drop mana orbs. Walk over them.",
+   "additional_text": "Level 20. Automatic, 30 Spirit plus the cost of Clarity, which is there for mana regeneration.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo",
+     "id": "Metadata/Items/Gems/SupportGemClarity",
      "level_interval": [
-      66,
-      100
+      54,
+      60
      ]
     },
     {
-     "id": "Metadata/Items/Gem/SupportGemDissipateTwo",
+     "id": "Metadata/Items/Gems/SupportGemClarityTwo",
      "level_interval": [
-      66,
+      61,
       100
      ]
     }
    ]
   },
   {
-   "id": "Metadata/Items/Gems/SkillGemArcticArmour",
+   "id": "Metadata/Items/Gem/SkillGemElementalConflux",
    "level_interval": [
-    66,
+    61,
     100
    ],
-   "additional_text": "Level 20. Automatic, 30 Spirit. Melee attackers that hit you are chilled hard and build toward Freeze. It does nothing against ranged hits and does not change the largest hit you survive.",
-   "support_skills": [
-    {
-     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
-     "level_interval": [
-      66,
-      100
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemGlaciation",
-     "level_interval": [
-      66,
-      100
-     ]
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemColdInfusion",
-     "level_interval": [
-      66,
-      100
-     ]
-    }
-   ]
+   "additional_text": "Level 20. Automatic, 60 Spirit. Every 8 seconds it strengthens one element at random; one time in three that is fire."
   }
  ],
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Siphoning Wand}}\n<grey>{+1 to Level of all Lightning Spell Skills}\n<grey>{25% more Spell Damage}\n<grey>{14% increased Mana Regeneration Rate}\n\nAny wand with + to Level of all Lightning Spell Skills. Check the vendor each time you level.",
-   "level_interval": [
-    1,
-    15
-   ]
-  },
-  {
-   "inventory_id": "Offhand1",
-   "additional_text": "<blue>{<b>{Woven Focus}}\n<grey>{+20 to maximum Energy Shield}\n<grey>{10% increased Cast Speed}\n\nA focus for Energy Shield.",
+   "additional_text": "<yellow>{<b>{Ashen Staff}}\n<grey>{Grants Skill: Level 5 Firebolt}\n<grey>{+1 to Level of all Fire Spell Skills}\n<grey>{40% more Spell Damage}\n<grey>{16% increased Cast Speed}\n\nAn Ashen Staff: it grants Firebolt, which costs no mana. Look for + to Level of all Fire Spell Skills or more Spell Damage.",
    "level_interval": [
     1,
     15
@@ -1222,7 +1144,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Hexer's Robe}}\n<grey>{+21 to maximum Energy Shield}\n<grey>{+25 to maximum Life}\n<grey>{+12% to Cold Resistance}\n\nA robe with Energy Shield and Life.",
+   "additional_text": "<yellow>{<b>{Hexer's Robe}}\n<grey>{+21 to maximum Energy Shield}\n<grey>{+25 to maximum Life}\n<grey>{+12% to Cold Resistance}\n\nEnergy Shield and life.",
    "level_interval": [
     1,
     15
@@ -1230,7 +1152,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<blue>{<b>{Wicker Tiara}}\n<grey>{+19 to maximum Energy Shield}\n<grey>{+9% to Fire Resistance}\n\nEnergy Shield and a resistance.",
+   "additional_text": "<blue>{<b>{Wicker Tiara}}\n<grey>{+19 to maximum Energy Shield}\n<grey>{+9% to Cold Resistance}\n\nEnergy Shield.",
    "level_interval": [
     1,
     15
@@ -1238,7 +1160,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<blue>{<b>{Sombre Gloves}}\n<grey>{+22 to maximum Life}\n<grey>{+9% to Fire Resistance}\n\nLife or a resistance.",
+   "additional_text": "<blue>{<b>{Sombre Gloves}}\n<grey>{+22 to maximum Life}\n<grey>{+9% to Lightning Resistance}\n\nLife and a resistance.",
    "level_interval": [
     1,
     15
@@ -1246,7 +1168,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<blue>{<b>{Wrapped Sandals}}\n<grey>{10% increased Movement Speed}\n<grey>{+12% to Lightning Resistance}\n\nMovement speed, always.",
+   "additional_text": "<blue>{<b>{Wrapped Sandals}}\n<grey>{10% increased Movement Speed}\n<grey>{+12% to Lightning Resistance}\n\nMovement speed.",
    "level_interval": [
     1,
     15
@@ -1254,7 +1176,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<blue>{<b>{Lapis Amulet}}\n<grey>{+12 to Intelligence}\n<grey>{+20 to maximum Mana}\n<grey>{14% increased Mana Regeneration Rate}\n\nMana and Mana Regeneration.",
+   "additional_text": "<blue>{<b>{Lapis Amulet}}\n<grey>{+12 to Intelligence}\n<grey>{+20 to maximum Mana}\n<grey>{14% increased Mana Regeneration Rate}\n\nLapis Amulet for Intelligence, with mana.",
    "level_interval": [
     1,
     15
@@ -1262,7 +1184,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<blue>{<b>{Ruby Ring}}\n<grey>{+24% to Fire Resistance}\n<grey>{+20 to maximum Mana}\n<grey>{14% increased Mana Regeneration Rate}\n\nRuby Ring for fire resistance, with mana.",
+   "additional_text": "<blue>{<b>{Ruby Ring}}\n<grey>{+24% to Fire Resistance}\n<grey>{13% increased Fire Damage}\n<grey>{10% increased Cast Speed}\n\nRuby Ring with Fire Damage and Cast Speed.",
    "level_interval": [
     1,
     15
@@ -1270,7 +1192,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<blue>{<b>{Lazuli Ring}}\n<grey>{+25 to maximum Mana}\n<grey>{13% increased Lightning Damage}\n<grey>{+9% to Lightning Resistance}\n\nLazuli Ring for mana.",
+   "additional_text": "<blue>{<b>{Lazuli Ring}}\n<grey>{+25 to maximum Mana}\n<grey>{13% increased Fire Damage}\n<grey>{10% increased Cast Speed}\n\nLazuli Ring with Fire Damage and Cast Speed.",
    "level_interval": [
     1,
     15
@@ -1286,7 +1208,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Greater Life Flask}}\n\nInstant help for your life. It does not refill Energy Shield.",
+   "additional_text": "<blue>{<b>{Greater Life Flask}}\n\nLife flask. It does not refill Energy Shield.",
    "level_interval": [
     1,
     15
@@ -1294,7 +1216,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Greater Mana Flask}}\n\nFor the fast part of the Hourglass, or after a long fight.",
+   "additional_text": "<blue>{<b>{Greater Mana Flask}}\n\nMana flask, for long fights.",
    "slot_x": 1,
    "level_interval": [
     1,
@@ -1303,15 +1225,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Galvanic Wand}}\n<grey>{+2 to Level of all Lightning Spell Skills}\n<grey>{29% more Spell Damage}\n<grey>{24% increased Mana Regeneration Rate}\n\nGalvanic Wand. Its only spell levels are lightning, so your odds are better. Look for +2 and more Spell Damage.",
-   "level_interval": [
-    16,
-    31
-   ]
-  },
-  {
-   "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Crystal Focus}}\n<grey>{+31 to maximum Energy Shield}\n<grey>{16% more Spell Damage}\n<grey>{+17% to Fire Resistance}\n\nA focus with more Spell Damage and Energy Shield.",
+   "additional_text": "<yellow>{<b>{Ashen Staff}}\n<grey>{Grants Skill: Level 8 Firebolt}\n<grey>{+2 to Level of all Fire Spell Skills}\n<grey>{47% more Spell Damage}\n<grey>{21% increased Cast Speed}\n\nStill an Ashen Staff. +2 levels needs item level 18.",
    "level_interval": [
     16,
     31
@@ -1319,7 +1233,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Keth Raiment}}\n<grey>{+33 to maximum Energy Shield}\n<grey>{+48 to maximum Life}\n<grey>{+18% to Fire Resistance}\n\nA robe with Energy Shield and Life, and a resistance rune.",
+   "additional_text": "<yellow>{<b>{Keth Raiment}}\n<grey>{+33 to maximum Energy Shield}\n<grey>{+48 to maximum Life}\n<grey>{+18% to Fire Resistance}\n\nThe robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack.",
    "level_interval": [
     16,
     31
@@ -1327,7 +1241,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Chain Tiara}}\n<grey>{+31 to maximum Energy Shield}\n<grey>{+42 to maximum Life}\n<grey>{+18% to Cold Resistance}\n\nEnergy Shield, Life and cold resistance.",
+   "additional_text": "<yellow>{<b>{Chain Tiara}}\n<grey>{+31 to maximum Energy Shield}\n<grey>{+42 to maximum Life}\n<grey>{+18% to Cold Resistance}\n\nEnergy Shield and a resistance.",
    "level_interval": [
     16,
     31
@@ -1335,7 +1249,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Jewelled Gloves}}\n<grey>{+26 to maximum Energy Shield}\n<grey>{+16% to Fire Resistance}\n<grey>{+17% to Lightning Resistance}\n\nTwo resistances and Energy Shield.",
+   "additional_text": "<yellow>{<b>{Jewelled Gloves}}\n<grey>{+26 to maximum Energy Shield}\n<grey>{+16% to Cold Resistance}\n<grey>{+17% to Lightning Resistance}\n\nEnergy Shield and a resistance.",
    "level_interval": [
     16,
     31
@@ -1343,7 +1257,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Silk Slippers}}\n<grey>{15% increased Movement Speed}\n<grey>{+18% to Cold Resistance}\n<grey>{+16% to Lightning Resistance}\n\nMovement speed, then resistances.",
+   "additional_text": "<yellow>{<b>{Silk Slippers}}\n<grey>{15% increased Movement Speed}\n<grey>{+18% to Cold Resistance}\n<grey>{+16% to Lightning Resistance}\n\nMovement speed first, then Energy Shield and a resistance.",
    "level_interval": [
     16,
     31
@@ -1351,7 +1265,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Lunar Amulet}}\n<grey>{+25 to maximum Energy Shield}\n<grey>{+1 to Level of all Spell Skills}\n<grey>{+44 to maximum Life}\n<grey>{24% increased Mana Regeneration Rate}\n\n+1 to Level of all Spell Skills.",
+   "additional_text": "<yellow>{<b>{Lunar Amulet}}\n<grey>{+25 to maximum Energy Shield}\n<grey>{+1 to Level of all Spell Skills}\n<grey>{14% increased Cast Speed}\n<grey>{24% increased Mana Regeneration Rate}\n\nAny amulet with +1 to Level of all Spell Skills.",
    "level_interval": [
     16,
     31
@@ -1359,7 +1273,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+18% to Cold Resistance}\n<grey>{+40 to maximum Mana}\n<grey>{16% increased Lightning Damage}\n\nRuby Ring with cold resistance and mana.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{16% increased Fire Damage}\n<grey>{+18% to Lightning Resistance}\n<grey>{24% increased Mana Regeneration Rate}\n\nRuby Ring. Mana, Cast Speed and the resistance you lack.",
    "level_interval": [
     16,
     31
@@ -1367,7 +1281,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+42 to maximum Life}\n<grey>{+40 to maximum Mana}\n<grey>{24% increased Mana Regeneration Rate}\n\nTopaz Ring with mana and life.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+18% to Fire Resistance}\n<grey>{+40 to maximum Mana}\n<grey>{24% increased Mana Regeneration Rate}\n\nMana and the resistance you lack, then Mana Regeneration.",
    "level_interval": [
     16,
     31
@@ -1375,7 +1289,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Wide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{25% increased Flask Charges gained}\n<grey>{+46 to maximum Life}\n<grey>{+18% to Cold Resistance}\n<grey>{+18% to Lightning Resistance}\n\nLife and two resistances.",
+   "additional_text": "<yellow>{<b>{Wide Belt}}\n<grey>{Has 1 Charm Slot}\n<grey>{25% increased Flask Charges gained}\n<grey>{+46 to maximum Life}\n<grey>{+18% to Cold Resistance}\n<grey>{+18% to Fire Resistance}\n\nLife and resistances.",
    "level_interval": [
     16,
     31
@@ -1383,7 +1297,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Colossal Life Flask}}\n\nInstant help for your life. It does not refill Energy Shield.",
+   "additional_text": "<blue>{<b>{Colossal Life Flask}}\n\nLife flask. It does not refill Energy Shield.",
    "level_interval": [
     16,
     31
@@ -1391,7 +1305,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Colossal Mana Flask}}\n\nFor the fast part of the Hourglass, or after a long fight.",
+   "additional_text": "<blue>{<b>{Colossal Mana Flask}}\n\nMana flask, for long fights.",
    "slot_x": 1,
    "level_interval": [
     16,
@@ -1400,7 +1314,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Thawing Charm}}\n\nThawing Charm against Freeze.",
+   "additional_text": "<blue>{<b>{Thawing Charm}}\n\nThawing Charm against Freeze: a Freeze costs you the charge.",
    "slot_x": 2,
    "level_interval": [
     16,
@@ -1409,15 +1323,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Galvanic Wand}}\n<grey>{+2 to Level of all Lightning Spell Skills}\n<grey>{34% more Spell Damage}\n<grey>{44% increased Mana Regeneration Rate}\n\nSpell levels, more Spell Damage, then Mana Regeneration. The Storm Rune adds extra lightning damage.",
-   "level_interval": [
-    32,
-    45
-   ]
-  },
-  {
-   "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Plumed Focus}}\n<grey>{+38 to maximum Energy Shield}\n<grey>{49% increased Energy Shield}\n<grey>{18% more Spell Damage}\n\nA focus with more Spell Damage and both Energy Shield modifiers.",
+   "additional_text": "<yellow>{<b>{Ashen Staff}}\n<grey>{Grants Skill: Level 11 Firebolt}\n<grey>{+3 to Level of all Fire Spell Skills}\n<grey>{54% more Spell Damage}\n<grey>{26% increased Cast Speed}\n\nStill an Ashen Staff, for the free Firebolt. If no good one drops, keep the Act 2 staff: the change to a Pyrophyte Staff comes at level 52.",
    "level_interval": [
     32,
     45
@@ -1425,7 +1331,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Altar Robe}}\n<grey>{+38 to maximum Energy Shield}\n<grey>{49% increased Energy Shield}\n<grey>{+23% to Fire Resistance}\n\nThe robe with the most Energy Shield you can wear, plus a resistance. Use both rune sockets for resistances you lack.",
+   "additional_text": "<yellow>{<b>{Altar Robe}}\n<grey>{+38 to maximum Energy Shield}\n<grey>{47% increased Energy Shield}\n<grey>{+22% to Fire Resistance}\n\nThe robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack.",
    "level_interval": [
     32,
     45
@@ -1433,7 +1339,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Gold Circlet}}\n<grey>{+38 to maximum Energy Shield}\n<grey>{49% increased Energy Shield}\n<grey>{+23% to Cold Resistance}\n\nBoth Energy Shield modifiers and cold resistance.",
+   "additional_text": "<yellow>{<b>{Gold Circlet}}\n<grey>{+37 to maximum Energy Shield}\n<grey>{46% increased Energy Shield}\n<grey>{+22% to Cold Resistance}\n\nEnergy Shield and a resistance.",
    "level_interval": [
     32,
     45
@@ -1441,7 +1347,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Intricate Gloves}}\n<grey>{+38 to maximum Energy Shield}\n<grey>{49% increased Energy Shield}\n<grey>{+23% to Lightning Resistance}\n\nEnergy Shield and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Intricate Gloves}}\n<grey>{+36 to maximum Energy Shield}\n<grey>{46% increased Energy Shield}\n<grey>{+22% to Lightning Resistance}\n\nEnergy Shield and a resistance.",
    "level_interval": [
     32,
     45
@@ -1449,7 +1355,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Feathered Sandals}}\n<grey>{20% increased Movement Speed}\n<grey>{+38 to maximum Energy Shield}\n<grey>{+23% to Lightning Resistance}\n\nMovement speed, Energy Shield and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Feathered Sandals}}\n<grey>{20% increased Movement Speed}\n<grey>{+36 to maximum Energy Shield}\n<grey>{+21% to Lightning Resistance}\n\nMovement speed first, then Energy Shield and a resistance.",
    "level_interval": [
     32,
     45
@@ -1457,7 +1363,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{23% increased maximum Energy Shield}\n<grey>{44% increased Mana Regeneration Rate}\n\nSolar Amulet for Spirit, with spell levels, increased Energy Shield and Mana Regeneration.",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{16% increased Cast Speed}\n<grey>{24% increased maximum Energy Shield}\n\nSolar Amulet with +2 spell levels, Cast Speed and increased Energy Shield.",
    "level_interval": [
     32,
     45
@@ -1465,7 +1371,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+23% to Cold Resistance}\n<grey>{+72 to maximum Mana}\n<grey>{+9% to Chaos Resistance}\n\nRuby Ring with mana, cold and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{21% increased Fire Damage}\n<grey>{+58 to maximum Mana}\n<grey>{45% increased Mana Regeneration Rate}\n\nRuby Ring. Mana, Cast Speed and the resistance you lack.",
    "level_interval": [
     32,
     45
@@ -1473,7 +1379,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+23% to Fire Resistance}\n<grey>{+72 to maximum Mana}\n<grey>{+9% to Chaos Resistance}\n\nTopaz Ring with mana, fire and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+58 to maximum Mana}\n<grey>{45% increased Mana Regeneration Rate}\n<grey>{+21% to Fire Resistance}\n\nMana and the resistance you lack, then Mana Regeneration.",
    "level_interval": [
     32,
     45
@@ -1481,7 +1387,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+90 to maximum Life}\n<grey>{+23% to Cold Resistance}\n<grey>{+72 to maximum Mana}\n\nLife, mana and cold resistance. From Act 5 take chaos resistance instead of life.",
+   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+60 to maximum Mana}\n<grey>{+66 to maximum Life}\n<grey>{+22% to Cold Resistance}\n\nLife, mana and a resistance.",
    "level_interval": [
     32,
     45
@@ -1489,7 +1395,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Gargantuan Life Flask}}\n\nInstant help for your life. It does not refill Energy Shield.",
+   "additional_text": "<blue>{<b>{Gargantuan Life Flask}}\n\nLife flask. It does not refill Energy Shield.",
    "level_interval": [
     32,
     45
@@ -1497,7 +1403,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Gargantuan Mana Flask}}\n\nFor the fast part of the Hourglass, or after a long fight.",
+   "additional_text": "<blue>{<b>{Gargantuan Mana Flask}}\n\nMana flask, for long fights.",
    "slot_x": 1,
    "level_interval": [
     32,
@@ -1506,7 +1412,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Stone Charm}}\n\nStone Charm against Stun.",
+   "additional_text": "<blue>{<b>{Stone Charm}}\n\nStone Charm against Stun, for the same reason.",
    "slot_x": 3,
    "level_interval": [
     32,
@@ -1515,15 +1421,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Galvanic Wand}}\n<grey>{+3 to Level of all Lightning Spell Skills}\n<grey>{39% more Spell Damage}\n<grey>{44% increased Mana Regeneration Rate}\n\nSpell levels, more Spell Damage, then Mana Regeneration. The Storm Rune adds extra lightning damage.",
-   "level_interval": [
-    46,
-    53
-   ]
-  },
-  {
-   "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Whorl Focus}}\n<grey>{+44 to maximum Energy Shield}\n<grey>{61% increased Energy Shield}\n<grey>{18% more Spell Damage}\n\nA focus with more Spell Damage and both Energy Shield modifiers.",
+   "additional_text": "<yellow>{<b>{Pyrophyte Staff}}\n<grey>{Grants Skill: Level 13 Solar Orb}\n<grey>{+3 to Level of all Fire Spell Skills}\n<grey>{62% more Spell Damage}\n<grey>{31% increased Cast Speed}\n\nPyrophyte Staff (level 16 or higher): it grants Solar Orb. The same three modifiers as before.",
    "level_interval": [
     46,
     53
@@ -1531,7 +1429,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Mystic Raiment}}\n<grey>{+44 to maximum Energy Shield}\n<grey>{61% increased Energy Shield}\n<grey>{+28% to Fire Resistance}\n\nThe robe with the most Energy Shield you can wear, plus a resistance. Use both rune sockets for resistances you lack.",
+   "additional_text": "<yellow>{<b>{Mystic Raiment}}\n<grey>{+44 to maximum Energy Shield}\n<grey>{58% increased Energy Shield}\n<grey>{+27% to Fire Resistance}\n\nThe robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack.",
    "level_interval": [
     46,
     53
@@ -1539,7 +1437,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Jade Tiara}}\n<grey>{+44 to maximum Energy Shield}\n<grey>{61% increased Energy Shield}\n<grey>{+28% to Cold Resistance}\n\nBoth Energy Shield modifiers and cold resistance.",
+   "additional_text": "<yellow>{<b>{Jade Tiara}}\n<grey>{+44 to maximum Energy Shield}\n<grey>{58% increased Energy Shield}\n<grey>{+27% to Cold Resistance}\n\nEnergy Shield and a resistance.",
    "level_interval": [
     46,
     53
@@ -1547,7 +1445,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Pauascale Gloves}}\n<grey>{+44 to maximum Energy Shield}\n<grey>{61% increased Energy Shield}\n<grey>{+28% to Lightning Resistance}\n\nEnergy Shield and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Pauascale Gloves}}\n<grey>{+43 to maximum Energy Shield}\n<grey>{58% increased Energy Shield}\n<grey>{+27% to Lightning Resistance}\n\nEnergy Shield and a resistance.",
    "level_interval": [
     46,
     53
@@ -1555,7 +1453,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Flax Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+44 to maximum Energy Shield}\n<grey>{+28% to Lightning Resistance}\n\nMovement speed, Energy Shield and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Flax Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+43 to maximum Energy Shield}\n<grey>{+26% to Lightning Resistance}\n\nMovement speed first, then Energy Shield and a resistance.",
    "level_interval": [
     46,
     53
@@ -1563,7 +1461,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{29% increased maximum Energy Shield}\n<grey>{44% increased Mana Regeneration Rate}\n\nSolar Amulet for Spirit, with spell levels, increased Energy Shield and Mana Regeneration.",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{30% increased maximum Energy Shield}\n<grey>{+47 to maximum Energy Shield}\n\nSpell levels, then both Energy Shield modifiers.",
    "level_interval": [
     46,
     53
@@ -1571,7 +1469,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+28% to Cold Resistance}\n<grey>{+85 to maximum Mana}\n<grey>{+13% to Chaos Resistance}\n\nRuby Ring with mana, cold and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+92 to maximum Life}\n<grey>{16% increased Cast Speed}\n<grey>{+27% to Cold Resistance}\n\nLife, Cast Speed and the resistance you lack.",
    "level_interval": [
     46,
     53
@@ -1579,7 +1477,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+28% to Fire Resistance}\n<grey>{+85 to maximum Mana}\n<grey>{+13% to Chaos Resistance}\n\nTopaz Ring with mana, fire and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+82 to maximum Mana}\n<grey>{45% increased Mana Regeneration Rate}\n<grey>{+26% to Fire Resistance}\n\nMana and the resistance you lack, then Mana Regeneration.",
    "level_interval": [
     46,
     53
@@ -1587,7 +1485,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+110 to maximum Life}\n<grey>{+28% to Cold Resistance}\n<grey>{+85 to maximum Mana}\n\nLife, mana and cold resistance. From Act 5 take chaos resistance instead of life.",
+   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+85 to maximum Life}\n<grey>{+144 to Stun Threshold}\n<grey>{+27% to Cold Resistance}\n\nStun Threshold, life and a resistance. A Stun breaks your charge.",
    "level_interval": [
     46,
     53
@@ -1595,7 +1493,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Transcendent Life Flask}}\n\nInstant help for your life. It does not refill Energy Shield.",
+   "additional_text": "<blue>{<b>{Transcendent Life Flask}}\n\nLife flask. It does not refill Energy Shield.",
    "level_interval": [
     46,
     60
@@ -1603,7 +1501,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Transcendent Mana Flask}}\n\nFor the fast part of the Hourglass, or after a long fight.",
+   "additional_text": "<blue>{<b>{Transcendent Mana Flask}}\n\nMana flask, for long fights.",
    "slot_x": 1,
    "level_interval": [
     46,
@@ -1612,15 +1510,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Galvanic Wand}}\n<grey>{+3 to Level of all Lightning Spell Skills}\n<grey>{39% more Spell Damage}\n<grey>{54% increased Mana Regeneration Rate}\n\nSpell levels, more Spell Damage, then Mana Regeneration. The Storm Rune adds extra lightning damage.",
-   "level_interval": [
-    54,
-    60
-   ]
-  },
-  {
-   "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Attuned Focus}}\n<grey>{+54 to maximum Energy Shield}\n<grey>{73% increased Energy Shield}\n<grey>{20% more Spell Damage}\n\nA focus with more Spell Damage and both Energy Shield modifiers.",
+   "additional_text": "<yellow>{<b>{Pyrophyte Staff}}\n<grey>{Grants Skill: Level 14 Solar Orb}\n<grey>{+3 to Level of all Fire Spell Skills}\n<grey>{62% more Spell Damage}\n<grey>{31% increased Cast Speed}\n\n+ to Level of all Fire Spell Skills first, then more Spell Damage, then Cast Speed.",
    "level_interval": [
     54,
     60
@@ -1628,7 +1518,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Scholar's Raiment}}\n<grey>{+54 to maximum Energy Shield}\n<grey>{73% increased Energy Shield}\n<grey>{+28% to Fire Resistance}\n\nThe robe with the most Energy Shield you can wear, plus a resistance. Use both rune sockets for resistances you lack.",
+   "additional_text": "<yellow>{<b>{Scholar's Raiment}}\n<grey>{+54 to maximum Energy Shield}\n<grey>{72% increased Energy Shield}\n<grey>{+28% to Fire Resistance}\n\nThe robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack.",
    "level_interval": [
     54,
     60
@@ -1636,7 +1526,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Noble Circlet}}\n<grey>{+54 to maximum Energy Shield}\n<grey>{73% increased Energy Shield}\n<grey>{+28% to Cold Resistance}\n\nBoth Energy Shield modifiers and cold resistance.",
+   "additional_text": "<yellow>{<b>{Noble Circlet}}\n<grey>{+52 to maximum Energy Shield}\n<grey>{70% increased Energy Shield}\n<grey>{+28% to Cold Resistance}\n\nEnergy Shield and a resistance.",
    "level_interval": [
     54,
     60
@@ -1644,7 +1534,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Embroidered Gloves}}\n<grey>{+54 to maximum Energy Shield}\n<grey>{73% increased Energy Shield}\n<grey>{+28% to Lightning Resistance}\n\nEnergy Shield and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Embroidered Gloves}}\n<grey>{+50 to maximum Energy Shield}\n<grey>{70% increased Energy Shield}\n<grey>{+28% to Lightning Resistance}\n\nEnergy Shield and a resistance.",
    "level_interval": [
     54,
     60
@@ -1652,7 +1542,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Studded Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+54 to maximum Energy Shield}\n<grey>{+28% to Lightning Resistance}\n\nMovement speed, Energy Shield and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Studded Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+50 to maximum Energy Shield}\n<grey>{+28% to Lightning Resistance}\n\nMovement speed first, then Energy Shield and a resistance.",
    "level_interval": [
     54,
     60
@@ -1660,15 +1550,15 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{35% increased maximum Energy Shield}\n<grey>{54% increased Mana Regeneration Rate}\n\nSolar Amulet for Spirit, with spell levels, increased Energy Shield and Mana Regeneration.",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{35% increased maximum Energy Shield}\n<grey>{+56 to maximum Energy Shield}\n\nSpell levels, then both Energy Shield modifiers.",
    "level_interval": [
     54,
-    65
+    60
    ]
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+28% to Cold Resistance}\n<grey>{+97 to maximum Mana}\n<grey>{+17% to Chaos Resistance}\n\nRuby Ring with mana, cold and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+110 to maximum Life}\n<grey>{17% increased Cast Speed}\n<grey>{+28% to Cold Resistance}\n\nLife, Cast Speed and the resistance you lack.",
    "level_interval": [
     54,
     60
@@ -1676,7 +1566,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+28% to Fire Resistance}\n<grey>{+97 to maximum Mana}\n<grey>{+17% to Chaos Resistance}\n\nTopaz Ring with mana, fire and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+95 to maximum Mana}\n<grey>{54% increased Mana Regeneration Rate}\n<grey>{+28% to Fire Resistance}\n\nMana and the resistance you lack, then Mana Regeneration.",
    "level_interval": [
     54,
     60
@@ -1684,7 +1574,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+17% to Chaos Resistance}\n<grey>{+28% to Cold Resistance}\n<grey>{+97 to maximum Mana}\n\nLife, mana and cold resistance. From Act 5 take chaos resistance instead of life.",
+   "additional_text": "<yellow>{<b>{Ornate Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{12% reduced Charm Charges used}\n<grey>{+110 to maximum Life}\n<grey>{+185 to Stun Threshold}\n<grey>{+28% to Cold Resistance}\n\nLife, Stun Threshold and a resistance. A Stun breaks your charge.",
    "level_interval": [
     54,
     60
@@ -1692,15 +1582,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Galvanic Wand}}\n<grey>{+3 to Level of all Lightning Spell Skills}\n<grey>{44% more Spell Damage}\n<grey>{54% increased Mana Regeneration Rate}\n\nSpell levels, more Spell Damage, then Mana Regeneration. The Storm Rune adds extra lightning damage.",
-   "level_interval": [
-    61,
-    65
-   ]
-  },
-  {
-   "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Oracular Focus}}\n<grey>{+67 to maximum Energy Shield}\n<grey>{85% increased Energy Shield}\n<grey>{20% more Spell Damage}\n\nA focus with more Spell Damage and both Energy Shield modifiers.",
+   "additional_text": "<yellow>{<b>{Pyrophyte Staff}}\n<grey>{Grants Skill: Level 15 Solar Orb}\n<grey>{+3 to Level of all Fire Spell Skills}\n<grey>{70% more Spell Damage}\n<grey>{31% increased Cast Speed}\n\n+ to Level of all Fire Spell Skills first, then more Spell Damage, then Cast Speed.",
    "level_interval": [
     61,
     65
@@ -1708,7 +1590,7 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+67 to maximum Energy Shield}\n<grey>{85% increased Energy Shield}\n<grey>{+33% to Fire Resistance}\n\nThe robe with the most Energy Shield you can wear, plus a resistance. Use both rune sockets for resistances you lack.",
+   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+64 to maximum Energy Shield}\n<grey>{84% increased Energy Shield}\n<grey>{+32% to Fire Resistance}\n\nThe robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack.",
    "level_interval": [
     61,
     65
@@ -1716,7 +1598,7 @@
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Magus Tiara}}\n<grey>{+67 to maximum Energy Shield}\n<grey>{85% increased Energy Shield}\n<grey>{+33% to Cold Resistance}\n\nBoth Energy Shield modifiers and cold resistance.",
+   "additional_text": "<yellow>{<b>{Magus Tiara}}\n<grey>{+62 to maximum Energy Shield}\n<grey>{82% increased Energy Shield}\n<grey>{+34% to Cold Resistance}\n\nEnergy Shield and a resistance.",
    "level_interval": [
     61,
     65
@@ -1724,7 +1606,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Adorned Gloves}}\n<grey>{+67 to maximum Energy Shield}\n<grey>{85% increased Energy Shield}\n<grey>{+33% to Lightning Resistance}\n\nEnergy Shield and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Adorned Gloves}}\n<grey>{+54 to maximum Energy Shield}\n<grey>{82% increased Energy Shield}\n<grey>{+32% to Lightning Resistance}\n\nEnergy Shield and a resistance.",
    "level_interval": [
     61,
     65
@@ -1732,7 +1614,15 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Elaborate Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+67 to maximum Energy Shield}\n<grey>{+33% to Lightning Resistance}\n\nMovement speed, Energy Shield and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Elaborate Sandals}}\n<grey>{25% increased Movement Speed}\n<grey>{+54 to maximum Energy Shield}\n<grey>{+32% to Lightning Resistance}\n\nMovement speed first, then Energy Shield and a resistance.",
+   "level_interval": [
+    61,
+    65
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+12 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{+56 to maximum Energy Shield}\n<grey>{37% increased maximum Energy Shield}\n\nSpell levels, then both Energy Shield modifiers.",
    "level_interval": [
     61,
     65
@@ -1740,7 +1630,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+33% to Cold Resistance}\n<grey>{+115 to maximum Mana}\n<grey>{+17% to Chaos Resistance}\n\nRuby Ring with mana, cold and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+25% to Fire Resistance}\n<grey>{+125 to maximum Life}\n<grey>{19% increased Cast Speed}\n<grey>{+35% to Cold Resistance}\n\nLife, Cast Speed and the resistance you lack.",
    "level_interval": [
     61,
     65
@@ -1748,7 +1638,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+33% to Fire Resistance}\n<grey>{+115 to maximum Mana}\n<grey>{+17% to Chaos Resistance}\n\nTopaz Ring with mana, fire and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+25% to Lightning Resistance}\n<grey>{+110 to maximum Mana}\n<grey>{54% increased Mana Regeneration Rate}\n<grey>{+32% to Fire Resistance}\n\nMana and the resistance you lack, then Mana Regeneration.",
    "level_interval": [
     61,
     65
@@ -1756,7 +1646,7 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{Flasks gain 0.25 charges per Second}\n<grey>{+17% to Chaos Resistance}\n<grey>{+33% to Cold Resistance}\n<grey>{+115 to maximum Mana}\n\nLife, mana and cold resistance. From Act 5 take chaos resistance instead of life.",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{Flasks gain 0.25 charges per Second}\n<grey>{+110 to maximum Mana}\n<grey>{+61 to maximum Energy Shield}\n<grey>{+34% to Cold Resistance}\n\nMana, Energy Shield and resistances.",
    "level_interval": [
     61,
     65
@@ -1764,7 +1654,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nInstant help for your life. It does not refill Energy Shield.",
+   "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nLife flask. It does not refill Energy Shield.",
    "level_interval": [
     61,
     100
@@ -1772,7 +1662,7 @@
   },
   {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Ultimate Mana Flask}}\n\nFor the fast part of the Hourglass, or after a long fight.",
+   "additional_text": "<blue>{<b>{Ultimate Mana Flask}}\n\nMana flask, for long fights.",
    "slot_x": 1,
    "level_interval": [
     61,
@@ -1781,15 +1671,7 @@
   },
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Galvanic Wand}}\n<grey>{+4 to Level of all Lightning Spell Skills}\n<grey>{49% more Spell Damage}\n<grey>{66% increased Critical Hit Chance for Spells}\n<grey>{54% increased Mana Regeneration Rate}\n\nThe biggest upgrade in maps. Add Critical Hit Chance for Spells: it feeds shocks, Arcane Surge and Mana Remnants.",
-   "level_interval": [
-    66,
-    78
-   ]
-  },
-  {
-   "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Sacred Focus}}\n<grey>{+85 to maximum Energy Shield}\n<grey>{96% increased Energy Shield}\n<grey>{20% more Spell Damage}\n<grey>{66% increased Critical Hit Chance for Spells}\n\nAs before, plus Critical Hit Chance for Spells.",
+   "additional_text": "<yellow>{<b>{Pyrophyte Staff}}\n<grey>{Grants Skill: Level 18 Solar Orb}\n<grey>{+4 to Level of all Fire Spell Skills}\n<grey>{72% more Spell Damage}\n<grey>{35% increased Cast Speed}\n<grey>{70% increased Mana Regeneration Rate}\n\n+ to Level of all Fire Spell Skills first, then more Spell Damage, then Cast Speed.",
    "level_interval": [
     66,
     78
@@ -1797,15 +1679,15 @@
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{22% increased Energy Shield Recharge Rate}\n<grey>{+85 to maximum Energy Shield}\n<grey>{96% increased Energy Shield}\n<grey>{+38% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nEnergy Shield first, then fire and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{22% increased Energy Shield Recharge Rate}\n<grey>{+78 to maximum Energy Shield}\n<grey>{92% increased Energy Shield}\n<grey>{+34% to Fire Resistance}\n<grey>{+34% to Cold Resistance}\n\nThe robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack.",
    "level_interval": [
     66,
-    100
+    78
    ]
   },
   {
    "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Kamasan Tiara}}\n<grey>{+85 to maximum Energy Shield}\n<grey>{96% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+157 to maximum Mana}\n\nEnergy Shield, cold resistance and Mana. Illuminated Crown makes the helmet your best Energy Shield slot at level 90.",
+   "additional_text": "<yellow>{<b>{Kamasan Tiara}}\n<grey>{+66 to maximum Energy Shield}\n<grey>{88% increased Energy Shield}\n<grey>{+34% to Cold Resistance}\n<grey>{+34% to Lightning Resistance}\n\nEnergy Shield and a resistance.",
    "level_interval": [
     66,
     78
@@ -1813,7 +1695,7 @@
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Vaal Gloves}}\n<grey>{+85 to maximum Energy Shield}\n<grey>{96% increased Energy Shield}\n<grey>{+38% to Lightning Resistance}\n<grey>{+157 to maximum Mana}\n\nEnergy Shield, lightning resistance and Mana.",
+   "additional_text": "<yellow>{<b>{Vaal Gloves}}\n<grey>{+55 to maximum Energy Shield}\n<grey>{84% increased Energy Shield}\n<grey>{+34% to Fire Resistance}\n<grey>{+34% to Lightning Resistance}\n\nEnergy Shield and a resistance.",
    "level_interval": [
     66,
     78
@@ -1821,7 +1703,7 @@
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Sandsworn Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+85 to maximum Energy Shield}\n<grey>{+38% to Lightning Resistance}\n<grey>{96% increased Energy Shield}\n\nMovement speed, both Energy Shield modifiers and lightning resistance.",
+   "additional_text": "<yellow>{<b>{Sandsworn Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+56 to maximum Energy Shield}\n<grey>{84% increased Energy Shield}\n<grey>{+34% to Lightning Resistance}\n\nMovement speed first, then Energy Shield and a resistance.",
    "level_interval": [
     66,
     78
@@ -1829,7 +1711,7 @@
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+13 to Spirit}\n<grey>{+3 to Level of all Spell Skills}\n<grey>{41% increased maximum Energy Shield}\n<grey>{+48 to Spirit}\n<grey>{54% increased Mana Regeneration Rate}\n\nSolar Amulet with + to Spirit. Without that modifier you cannot run Arctic Armour and Mana Remnants beside Archmage.",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+13 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{40% increased maximum Energy Shield}\n<grey>{20% increased Cast Speed}\n<grey>{+18% to Chaos Resistance}\n\nSolar Amulet for Spirit. Spell levels first, then Cast Speed and increased Energy Shield.",
    "level_interval": [
     66,
     78
@@ -1837,7 +1719,7 @@
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+26% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n<grey>{+157 to maximum Mana}\n<grey>{+21% to Chaos Resistance}\n<grey>{54% increased Mana Regeneration Rate}\n\nRuby Ring with mana, cold and chaos resistance, and Mana Regeneration.",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+26% to Fire Resistance}\n<grey>{28% increased Fire Damage}\n<grey>{+130 to maximum Mana}\n<grey>{18% increased Cast Speed}\n<grey>{+18% to Chaos Resistance}\n\nFire Damage, mana, Cast Speed and chaos resistance.",
    "level_interval": [
     66,
     78
@@ -1845,7 +1727,7 @@
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+26% to Lightning Resistance}\n<grey>{+38% to Fire Resistance}\n<grey>{+157 to maximum Mana}\n<grey>{54% increased Mana Regeneration Rate}\n<grey>{+21% to Chaos Resistance}\n\nTopaz Ring with mana, fire resistance and Mana Regeneration. Add chaos resistance in early maps and Lightning Damage late.",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+26% to Cold Resistance}\n<grey>{28% increased Fire Damage}\n<grey>{+130 to maximum Mana}\n<grey>{+18% to Chaos Resistance}\n<grey>{54% increased Mana Regeneration Rate}\n\nSapphire Ring with Fire Damage, mana, chaos resistance and Mana Regeneration.",
    "level_interval": [
     66,
     78
@@ -1853,88 +1735,88 @@
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{Flasks gain 0.28 charges per Second}\n<grey>{+130 to maximum Life}\n<grey>{+38% to Cold Resistance}\n<grey>{+115 to maximum Mana}\n<grey>{+21% to Chaos Resistance}\n\nLife, mana, cold and chaos resistance.",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 2 Charm Slot}\n<grey>{Flasks gain 0.28 charges per Second}\n<grey>{+66 to maximum Energy Shield}\n<grey>{+115 to maximum Mana}\n<grey>{+34% to Fire Resistance}\n<grey>{+34% to Cold Resistance}\n\nMana, Energy Shield and resistances.",
    "level_interval": [
     66,
     78
    ]
   },
   {
+   "inventory_id": "Weapon1",
+   "additional_text": "<yellow>{<b>{Pyrophyte Staff}}\n<grey>{Grants Skill: Level 20 Solar Orb}\n<grey>{+4 to Level of all Fire Spell Skills}\n<grey>{72% more Spell Damage}\n<grey>{35% increased Cast Speed}\n<grey>{80% increased Mana Regeneration Rate}\n\n+4 levels, more Spell Damage, Cast Speed and Mana Regeneration. With +3 levels you still reach the boss target.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "additional_text": "<yellow>{<b>{Sacramental Robe}}\n<grey>{22% increased Energy Shield Recharge Rate}\n<grey>{+88 to maximum Energy Shield}\n<grey>{98% increased Energy Shield}\n<grey>{+38% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n\nThe robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+68 to maximum Energy Shield}\n<grey>{88% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+39% to Lightning Resistance}\n\nEnergy Shield and a resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Gloves1",
+   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+56 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{+38% to Fire Resistance}\n<grey>{+39% to Lightning Resistance}\n\nEnergy Shield and a resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Boots1",
+   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+57 to maximum Energy Shield}\n<grey>{86% increased Energy Shield}\n<grey>{+39% to Lightning Resistance}\n\nMovement speed first, then Energy Shield and a resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Amulet1",
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+14 to Spirit}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{38% increased Spell Damage}\n<grey>{42% increased maximum Energy Shield}\n<grey>{20% increased Cast Speed}\n<grey>{+21% to Chaos Resistance}\n\nThe only piece listed with five modifiers. The fifth, Spell Damage, is a bonus: without it the boss figure is 128,978 at level 90, in Path of Building, read with our own script.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring1",
+   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{32% increased Fire Damage}\n<grey>{+150 to maximum Mana}\n<grey>{18% increased Cast Speed}\n<grey>{+21% to Chaos Resistance}\n\nFire Damage, mana, Cast Speed and chaos resistance.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Ring2",
+   "additional_text": "<yellow>{<b>{Sapphire Ring}}\n<grey>{+27% to Cold Resistance}\n<grey>{32% increased Fire Damage}\n<grey>{+150 to maximum Mana}\n<grey>{+21% to Chaos Resistance}\n<grey>{55% increased Mana Regeneration Rate}\n\nSapphire Ring with Fire Damage, mana, chaos resistance and Mana Regeneration.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
+   "inventory_id": "Belt1",
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+66 to maximum Energy Shield}\n<grey>{+118 to maximum Mana}\n<grey>{+38% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n\nMana, Energy Shield and resistances.",
+   "level_interval": [
+    79,
+    100
+   ]
+  },
+  {
    "inventory_id": "Flask1",
-   "additional_text": "<blue>{<b>{Amethyst Charm}}\n\nAmethyst Charm against chaos damage.",
+   "additional_text": "<blue>{<b>{Topaz Charm}}\n\nTopaz Charm against lightning.",
    "slot_x": 4,
-   "level_interval": [
-    66,
-    100
-   ]
-  },
-  {
-   "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Galvanic Wand}}\n<grey>{+4 to Level of all Lightning Spell Skills}\n<grey>{49% more Spell Damage}\n<grey>{Gain 26% of Damage as Extra Lightning Damage}\n<grey>{66% increased Critical Hit Chance for Spells}\n<grey>{54% increased Mana Regeneration Rate}\n\nThe biggest upgrade in maps. Add Critical Hit Chance for Spells: it feeds shocks, Arcane Surge and Mana Remnants.",
-   "level_interval": [
-    79,
-    100
-   ]
-  },
-  {
-   "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Tasalian Focus}}\n<grey>{+85 to maximum Energy Shield}\n<grey>{96% increased Energy Shield}\n<grey>{20% more Spell Damage}\n<grey>{66% increased Critical Hit Chance for Spells}\n\nAs before, plus Critical Hit Chance for Spells.",
-   "level_interval": [
-    79,
-    100
-   ]
-  },
-  {
-   "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+85 to maximum Energy Shield}\n<grey>{96% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+157 to maximum Mana}\n\nEnergy Shield, cold resistance and Mana. Illuminated Crown makes the helmet your best Energy Shield slot at level 90.",
-   "level_interval": [
-    79,
-    100
-   ]
-  },
-  {
-   "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+85 to maximum Energy Shield}\n<grey>{96% increased Energy Shield}\n<grey>{+38% to Lightning Resistance}\n<grey>{+157 to maximum Mana}\n\nEnergy Shield, lightning resistance and Mana.",
-   "level_interval": [
-    79,
-    100
-   ]
-  },
-  {
-   "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+85 to maximum Energy Shield}\n<grey>{+38% to Lightning Resistance}\n<grey>{96% increased Energy Shield}\n\nMovement speed, both Energy Shield modifiers and lightning resistance.",
-   "level_interval": [
-    79,
-    100
-   ]
-  },
-  {
-   "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+14 to Spirit}\n<grey>{+3 to Level of all Spell Skills}\n<grey>{41% increased maximum Energy Shield}\n<grey>{+48 to Spirit}\n<grey>{+21% to Chaos Resistance}\n<grey>{54% increased Mana Regeneration Rate}\n\nSolar Amulet with + to Spirit. Without that modifier you cannot run Arctic Armour and Mana Remnants beside Archmage.",
-   "level_interval": [
-    79,
-    100
-   ]
-  },
-  {
-   "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+27% to Fire Resistance}\n<grey>{+38% to Cold Resistance}\n<grey>{+157 to maximum Mana}\n<grey>{+21% to Chaos Resistance}\n<grey>{54% increased Mana Regeneration Rate}\n\nRuby Ring with mana, cold and chaos resistance, and Mana Regeneration.",
-   "level_interval": [
-    79,
-    100
-   ]
-  },
-  {
-   "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+27% to Lightning Resistance}\n<grey>{+38% to Fire Resistance}\n<grey>{+157 to maximum Mana}\n<grey>{54% increased Mana Regeneration Rate}\n<grey>{37% increased Lightning Damage}\n\nTopaz Ring with mana, fire resistance and Mana Regeneration. Add chaos resistance in early maps and Lightning Damage late.",
-   "level_interval": [
-    79,
-    100
-   ]
-  },
-  {
-   "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+130 to maximum Life}\n<grey>{+38% to Cold Resistance}\n<grey>{+115 to maximum Mana}\n<grey>{+21% to Chaos Resistance}\n\nLife, mana, cold and chaos resistance.",
    "level_interval": [
     79,
     100

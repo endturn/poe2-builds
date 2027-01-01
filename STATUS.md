@@ -11,7 +11,7 @@ Working notes for whoever picks this up next. Every ascendancy now has a publish
 
 ## Damage-first rework
 
-The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter, Smith of Kitava, Amazon, Blood Mage, Titan, Disciple of Varashta, Master at Arms, Gemling Legionnaire, Stormweaver, Ritualist, Martial Artist, Infernalist and Oracle are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
+The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter, Smith of Kitava, Amazon, Blood Mage, Titan, Disciple of Varashta, Master at Arms, Gemling Legionnaire, Stormweaver, Ritualist, Martial Artist, Infernalist, Oracle and Chronomancer are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
 
 ## Builds
 
@@ -36,7 +36,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 | blood-mage (Blood for Bones) | Published. Reworked for damage on 2027-01-01. The boss figure is an estimate that counts only its own skeletons; it falls under target if they need two seconds to reach the boss each round, and to about 36,000 if Sacrifice does not feed Detonate Dead (game text, untested) |
 | amazon (Lucky Javelin) | Published. Reworked for damage on 2027-01-01. Lightning Spear clears packs in the campaign. The level 90 boss target needs the lucky spear listed, or War Banner with an ordinary one |
 | tactician (Rank and File) | Published. Nothing pressed from level 26. The swarms reach only 4 metres, so the character stands in the crowd. Nobody has confirmed it clears tier 15 |
-| chronomancer (Slow Thunder) | Published. One held key. The page figure counts one orb; whether several orbs strike the same boss is untested |
+| chronomancer (Sundial) | Published. Reworked for damage on 2027-01-01. Boss figures are estimates for Flameblast alone; ten stages counted as 8.5 times the first |
 | warbringer (Wall Breaker) | Published. Reworked for damage on 2026-12-31. The level 90 boss figure rests on Fortifying Cry supplying the Shield Wave (inferred) or on the doubled wall (inferred); with neither it is about 61,000 per second |
 | ritualist (Stormblood Leaper) | Published. Reworked for damage on 2027-01-01. Kill times are worked estimates on average rolls; about 26% of normal and 43% of blue monsters take longer than the limits. Boss figures assume leaps with almost no pause |
 | assassin (Shade Chorus) | Published. One held key. The page figure is the character's own strikes; the total with seven Shades is a hand estimate and rests on a dagger modifier Path of Building does not count |

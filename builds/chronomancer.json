@@ -1,223 +1,33 @@
 {
   "slug": "chronomancer",
-  "name": "Slow Thunder",
-  "class": "Sorceress",
+  "name": "Sundial",
   "ascendancy": "Chronomancer",
   "default_attribute": "Intelligence",
-  "tagline": "Hold Ball Lightning and walk. Slow orbs drift through the pack, some cast themselves again, and part of every hit you take arrives four seconds late.",
-  "buttons": {
-    "maps": "1",
-    "bosses": "1",
-    "maps_detail": "One held key at every level: Spark until level 14, Arc until 41, Ball Lightning after that. You can walk while casting. Everything else is automatic.",
-    "bosses_detail": "The same key. Keep the boss inside the path of the orbs. You also aim, dodge and use flasks. The Chronomancer's time skills are not used."
-  },
-  "summary": [
-    "Slow Thunder is a lightning caster with one key. Ball Lightning fires a slow orb that strikes every enemy near it five times per second. The slower the orb and the wider its reach, the more often it hits, so this build slows it down on purpose.",
-    "The Chronomancer adds four things that need no key. Quicksand Hourglass swings you between fast casting and a large area. Now and Again repeats one cast in five for free. Phased Form takes 30% off every hit and gives it back four seconds later. Apex of the Moment slows everything near you.",
-    "The page shows 56,937 damage per second against a pinnacle boss at level 90. That is one orb striking five times per second on a shocked enemy, with a recent critical hit. It counts neither the Hourglass nor the repeats, nor several orbs at once. Effective hit pool is 35,199 counting Phased Form's 30%, and 24,556 without it (in Path of Building, read with our own script). Choose it if you want to hold one key and stroll. Do not choose it if you want zero buttons."
-  ],
-  "how_it_works": [
-    {
-      "title": "Why slow is good",
-      "text": "An orb strikes everything within 1.8 metres every 0.2 seconds. It normally flies at 4 metres per second. Heavy Projectiles II and Turn the Clock Back bring that to 2.4, so a full pass strikes about 8 times before Magnified Area II and 9 to 10 after it (our estimate from speed and reach). At level 90 you cast 1.4 to 1.6 orbs per second, so several overlap."
-    },
-    {
-      "title": "What the damage figure means",
-      "text": "Path of Building counts one orb. If overlapping orbs all strike the same boss, we estimate 21,900 per second at level 65, 97,196 at 78 and 225,116 at 90: hit damage times strikes per orb times casts, with the Hourglass averaged in and one repeat in five. Use the page figure as the safe one. From Act 3 it assumes a critical hit in the last 4 seconds: one orb strikes 5 times per second at 9% critical chance, so 20 strikes give an 85% chance of one. In maps it also assumes a shocked boss. A shock lasts 8 seconds, so 40 strikes. At 12% per strike at level 78 and 21% at 90 (chance on an unshocked boss, in Path of Building, read with our own script) the boss is shocked over 99% of the time. At levels 60 and 65 it would be only about 62% and 74%, so those stages leave the shock out. With neither, level 90 shows 31,631 (in Path of Building, read with our own script)."
-    },
-    {
-      "title": "Quicksand Hourglass",
-      "text": "Over 10 seconds your skill speed runs from 60% increased down to 1% and back, and your area does the opposite. We average it as 30% of each. On our level 90 estimate that is 36% more damage. It works from the second act on and you do nothing for it."
-    },
-    {
-      "title": "Now and Again",
-      "text": "Repeatable Spells have a 20% chance to repeat an additional time. Ball Lightning and Arc are both Repeatable, so that is about 19% more damage after the small slowdown a repeat brings (our estimate). The other half of the passive, echoes, is for Cascadable Spells and does nothing here."
-    },
-    {
-      "title": "Phased Form",
-      "text": "You take 30% less damage. Four seconds later you take the missing 30% as a second, smaller hit. So the hit that would kill you becomes two that do not, if you recover in between. Path of Building counts only the good half. The late damage also stops your Energy Shield from recharging for a moment. That is why every stage from Act 3 also gives the figure without it."
-    },
-    {
-      "title": "Apex of the Moment",
-      "text": "Enemies within 4 metres are slowed by 20%. Slows are weaker on stronger monsters, so expect about 10% on a boss. It adds no damage. It is here because the other choices for the last two points are buttons."
-    },
-    {
-      "title": "Life and Energy Shield, not Chaos Inoculation",
-      "text": "You keep a small life pool under the Energy Shield. Chaos damage removes Energy Shield twice as fast, so get chaos resistance in maps. On the same level 90 test character Chaos Inoculation survived a physical hit of 8,013 and this mix 9,707 (in Path of Building, read with our own script)."
-    },
-    {
-      "title": "Mana",
-      "text": "Holding the key costs less than you regenerate at every stage, even with nothing to hit. Archmage from level 58 uses the spare mana: at level 90 the page figure would be about a quarter lower without it (40,206 against 53,689 on a near-final test character, in Path of Building, read with our own script)."
-    },
-    {
-      "title": "Why not zero buttons",
-      "text": "We tested everything that acts alone. At level 90 one Ravenous Swarm deals 165 per second. Arctic Armour deals 1,339 to a melee attacker that hits you. Barrier Invocation can cast Comet for 7,104, but needs about 600 lost Energy Shield each time. Cast on Elemental Ailment gets no energy unless you hit something yourself. All figures are from Path of Building, read with our own script. No Chronomancer passive improves any of them, and triggered spells cannot repeat."
-    },
-    {
-      "title": "The time skills we left out",
-      "text": "Time Snap, Time Freeze, Temporal Rift and Inevitable Agony are all pressed. Time Freeze stops enemies for 3 seconds about once a minute (gem text). Time Snap resets cooldowns, and Ball Lightning has none. The small cooldown passives do nothing here for the same reason."
-    }
-  ],
-  "strengths": [
-    "One key from level 1 to Tier 15, on bosses too.",
-    "You walk while you cast.",
-    "Mana regeneration is above the cost at every stage.",
-    "Effective hit pool of 18,451 at level 65, 31,028 at 78 and 35,199 at 90 with Phased Form; 12,838, 21,698 and 24,556 without it (in Path of Building, read with our own script).",
-    "Chaos resistance of 51% at level 65 and 75% in maps, from ordinary rares.",
-    "Every item is an ordinary rare or magic item; no unique is needed."
-  ],
-  "weaknesses": [
-    "The orb is slow. A boss that leaves its path takes fewer strikes, and distant monsters wait for it.",
-    "Only Energy Shield, a little life and Phased Form protect you. There is no Armour, Evasion or block.",
-    "Phased Form delays damage, it does not remove it. Many hits in a row all come back four seconds later.",
-    "The largest physical hit you survive is 9,396 at level 65, 14,537 at 78 and 16,497 at 90. Without counting Phased Form it is 6,577, 10,176 and 11,548 (in Path of Building, read with our own script).",
-    "We tried more against physical hits. Mind Over Matter raises the level 90 figure to 18,601 but halves mana regeneration to 190 per second, below what the key costs. Arctic Armour does not change it. Both in Path of Building, read with our own script.",
-    "Acts 1 and 2 are an ordinary Arc caster with 547 and 2,314 effective hit pool and no chaos resistance.",
-    "How many overlapping orbs hit the same boss is not tested."
-  ],
-  "originality": "Chronomancer is 4.0% of the hardcore ladder in our research (eighth place) and is not in the first ten on the other three. We found no published Ball Lightning build in our notes and have no ladder figure for the spell, so it may exist unlisted. Archmage on a mana caster is a standard package. Slowing the orb on purpose and stacking the Chronomancer's free repeats and area on it is the original part.",
-  "evidence": "Read from game data: the texts of Ball Lightning, Archmage, the supports and every Chronomancer passive. From Path of Building: all printed damage, mana and defence. It does not calculate the Hourglass, the repeats or the late half of Phased Form. Not proven on the ladder: this combination.",
-  "verify_in_game": [
-    {
-      "claim": "Several orbs from separate casts all strike the same enemy, each on its own 0.2 second timer.",
-      "status": "unverified",
-      "if_false": "Count the page figure, 56,937 at level 90, and no more. Then use Deliberation in place of Magnified Area II: 20% more hit damage, but you walk more slowly while casting."
-    },
-    {
-      "claim": "A slower orb strikes a passing enemy more often. This follows from the gem's fixed 0.2 second interval.",
-      "status": "inferred",
-      "if_false": "Replace Heavy Projectiles II with Deliberation: 20% more hit damage instead of 15%."
-    },
-    {
-      "claim": "Now and Again repeats Ball Lightning and Arc. Both gems carry the Repeatable tag.",
-      "status": "inferred",
-      "if_false": "You lose about 19% of our estimate; the page figure does not change. Take Apex of the Moment with the third trial instead."
-    },
-    {
-      "claim": "A repeat costs no extra mana.",
-      "status": "unverified",
-      "if_false": "Mana use rises by about a fifth from Act 6 on. Regeneration still covers the average, narrowly at level 65; use the mana flask in the fast part of the Hourglass."
-    },
-    {
-      "claim": "Quicksand Hourglass changes the speed and area of Ball Lightning through the whole cycle.",
-      "status": "inferred",
-      "if_false": "You lose about a quarter of our level 90 estimate; the page figure does not change. Take Now and Again first."
-    },
-    {
-      "claim": "The late damage from Phased Form can be absorbed by Energy Shield that you recovered or still have.",
-      "status": "unverified",
-      "if_false": "Use the figures without Phased Form: 12,838 effective hit pool at level 65 and 24,556 at 90. They are enough for the maps listed."
-    },
-    {
-      "claim": "A pinnacle boss stays shocked in maps while you hold the key. Path of Building gives each strike a 12% chance on an unshocked boss at level 78 and 21% at 90, read with our own script.",
-      "status": "inferred",
-      "if_false": "The page figure falls to 31,631 at level 90 with no shock and no recent critical hit. Replace Lightning Attunement with Lightning Mastery."
-    },
-    {
-      "claim": "Mana Remnants drop from a boss you shock and critically hit, at most every 2 seconds.",
-      "status": "inferred",
-      "if_false": "Nothing here depends on it. Regeneration alone covers the cost."
-    }
-  ],
-  "guild_handoffs": [
-    {
-      "item": "Galvanic Wand with + to Level of all Lightning Spell Skills and more Spell Damage",
-      "why": "The largest single upgrade at every stage, and the base lasts from level 25 to the end. Optional."
-    },
-    {
-      "item": "Solar Amulet with + to Spirit and + to Level of all Spell Skills",
-      "why": "It lets all three automatic buffs run at once in maps. Optional."
-    }
-  ],
-  "crafting": [
-    {
-      "slot": "Weapon 1",
-      "steps": [
-        "Use a Siphoning Wand from level 11 and a Galvanic Wand from level 25.",
-        "+ to Level of all Lightning Spell Skills: +2 from item level 24, +3 from 48, +4 from 75.",
-        "Then more Spell Damage and, in late maps, damage gained as extra Lightning.",
-        "Use an Orb of Transmutation and an Orb of Augmentation on white wands, and a Regal Orb when a good one shows.",
-        "Avoid stacking cast speed: it costs more mana than it is worth here. Take Critical Hit Chance for Spells or Mana Regeneration.",
-        "Socket a Storm Rune, later a Greater one."
-      ]
-    },
-    {
-      "slot": "Weapon 2",
-      "steps": [
-        "A focus with both Energy Shield modifiers and more Spell Damage.",
-        "In maps add Critical Hit Chance for Spells."
-      ]
-    },
-    {
-      "slot": "Amulet",
-      "steps": [
-        "Solar Amulet from level 30 for its Spirit.",
-        "+ to Level of all Spell Skills: +1 from item level 10, +2 from 41, +3 from 75.",
-        "In maps you need + to Spirit, up to 50 from item level 54. All three buffs together reserve 160."
-      ]
-    },
-    {
-      "slot": "Armour",
-      "steps": [
-        "Pick bases with the most Energy Shield you can wear.",
-        "Flat and increased Energy Shield first, then one resistance.",
-        "Use rune sockets for the resistance you lack."
-      ]
-    },
-    {
-      "slot": "Rings and belt",
-      "steps": [
-        "Mana on all three: Archmage turns it into damage.",
-        "Resistances fill the rest. Chaos damage removes Energy Shield twice as fast, so put chaos resistance on both rings from Act 3 and on the belt from Act 5.",
-        "A resistance essence guarantees one resistance on a magic item; follow with a Regal Orb."
-      ]
-    },
-    {
-      "slot": "Gems",
-      "steps": [
-        "Jeweller's Orbs go to the main spell first.",
-        "Buy or cut Ball Lightning as soon as you are level 41. Keep Arc until its supports are ready."
-      ]
-    }
-  ],
-  "endgame": {
-    "atlas": "Favour content where enemies walk to you, such as Breach. A wall of slow orbs in front of you does the work. Avoid monster lightning resistance, less area, reduced mana or Energy Shield recovery and faster monsters.",
-    "upgrades": [
-      "37% increased Lightning Damage on Ruby Ring as a fifth modifier: 60,191 page damage, in Path of Building, read with our own script.",
-      "32% increased Critical Spell Damage Bonus on the focus as a fifth modifier: 59,601, in Path of Building, read with our own script.",
-      "A fifth modifier on helmet, gloves and belt. The listed ones have four.",
-      "Gem quality on Ball Lightning: up to 0.4 metres more reach.",
-      "Passive points after 90: Pure Power, for 10% more Maximum Lightning Damage."
-    ],
-    "pinnacle": "Stand close enough that every orb passes through the boss, keep walking and hold the key. When you take a big hit, remember that 30% of it is still coming four seconds later: do not take another one then. 16,497 is the largest physical hit the page counts, and 11,548 without Phased Form (in Path of Building, read with our own script). The 56,937 on this page is one orb on a shocked boss."
-  },
   "config": {},
   "stages": [
     {
       "id": "act1",
       "label": "Act 1",
       "level": 15,
-      "goal": "Learn the one-key rhythm: hold a spell, keep walking.",
-      "passive_notes": "Raw Power and Elemental Force for damage, Pure Energy and Dampening Shield for Energy Shield, Open Mind and Mana Blessing for mana. All of them stay in the final tree.",
-      "gear_priorities": [
-        "+1 to Level of all Lightning Spell Skills on the wand.",
-        "Movement speed.",
-        "Life and Energy Shield.",
-        "Mana and Mana Regeneration Rate."
-      ],
-      "notes": [
-        "Buttons: 1. Hold Spark from level 1, then Arc from level 14.",
-        "Mana: Arc costs 14 per second and you regenerate 24, on a boss or with nothing to hit.",
-        "Defence is thin: effective hit pool 547. Step out of every slam and keep monsters at range.",
-        "Mana Remnants arrives at level 10. Dead monsters that were shocked sometimes leave a mana orb; walk over it."
-      ],
       "passives": [
-        "Raw Power",
-        "Pure Energy",
-        "Dampening Shield",
-        "Open Mind",
-        "Mana Blessing",
-        "Elemental Force"
+        4739,
+        22419,
+        18407,
+        47555,
+        51184,
+        29502,
+        36302,
+        39886,
+        56935,
+        34058,
+        4456,
+        42127,
+        41573,
+        24655,
+        60230,
+        10192,
+        3823,
+        47307
       ],
       "ascendancy": [],
       "quest": [
@@ -227,69 +37,74 @@
       ],
       "skills": [
         {
-          "gem": "Arc",
+          "granted": "Firebolt",
           "level": 5,
           "supports": [
-            "Lightning Attunement",
-            "Efficiency I"
+            "Controlled Destruction",
+            "Fire Attunement"
           ],
-          "note": "Held, from level 14. Before that hold Spark with the same two supports. Arc finds its own targets and chains between them.",
+          "note": "Held. It comes with the Ashen Staff and costs no mana.",
           "main": true,
           "label": "Main button"
         },
         {
-          "gem": "Mana Remnants",
+          "gem": "Living Bomb",
+          "level": 5,
+          "supports": [
+            "Controlled Destruction",
+            "Magnified Area I"
+          ],
+          "note": "Plant it in the middle of a pack, then kill the carrier with Firebolt. On bosses plant a new one whenever it has exploded.",
+          "label": "Second button"
+        },
+        {
+          "gem": "Arctic Armour",
           "level": 5,
           "supports": [],
-          "note": "Automatic, 30 Spirit. Shocked enemies that die, or that you critically hit, drop mana orbs. Walk over them.",
+          "note": "Automatic, 30 Spirit. It is a small help against what hits you up close.",
           "label": "Automatic"
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nStorm Song\nSiphoning Wand\nItem Level: 13\n+1 to Level of all Lightning Spell Skills\n25% more Spell Damage\n14% increased Mana Regeneration Rate",
-          "advice": "Any wand with + to Level of all Lightning Spell Skills. Check the vendor each time you level."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: MAGIC\nWoven Focus\nItem Level: 12\n+20 to maximum Energy Shield\n10% increased Cast Speed",
-          "advice": "A focus for Energy Shield."
+          "item": "Rarity: RARE\nLong Burn\nAshen Staff\nItem Level: 13\nImplicits: 1\nGrants Skill: Level 5 Firebolt\n+1 to Level of all Fire Spell Skills\n40% more Spell Damage\n16% increased Cast Speed",
+          "advice": "An Ashen Staff: it grants Firebolt, which costs no mana. Look for + to Level of all Fire Spell Skills or more Spell Damage."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nDusk Shroud\nHexer's Robe\nItem Level: 14\n+21 to maximum Energy Shield\n+25 to maximum Life\n+12% to Cold Resistance",
-          "advice": "A robe with Energy Shield and Life."
+          "advice": "Energy Shield and life."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: MAGIC\nWicker Tiara\nItem Level: 12\n+19 to maximum Energy Shield\n+9% to Fire Resistance",
-          "advice": "Energy Shield and a resistance."
+          "item": "Rarity: MAGIC\nWicker Tiara\nItem Level: 12\n+19 to maximum Energy Shield\n+9% to Cold Resistance",
+          "advice": "Energy Shield."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 12\n+22 to maximum Life\n+9% to Fire Resistance",
-          "advice": "Life or a resistance."
+          "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 12\n+22 to maximum Life\n+9% to Lightning Resistance",
+          "advice": "Life and a resistance."
         },
         {
           "slot": "Boots",
           "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 13\n10% increased Movement Speed\n+12% to Lightning Resistance",
-          "advice": "Movement speed, always."
+          "advice": "Movement speed."
         },
         {
           "slot": "Amulet",
           "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 12\nImplicits: 1\n+12 to Intelligence\n+20 to maximum Mana\n14% increased Mana Regeneration Rate",
-          "advice": "Mana and Mana Regeneration."
+          "advice": "Lapis Amulet for Intelligence, with mana."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 12\nImplicits: 1\n+24% to Fire Resistance\n+20 to maximum Mana\n14% increased Mana Regeneration Rate",
-          "advice": "Ruby Ring for fire resistance, with mana."
+          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 12\nImplicits: 1\n+24% to Fire Resistance\n13% increased Fire Damage\n10% increased Cast Speed",
+          "advice": "Ruby Ring with Fire Damage and Cast Speed."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n13% increased Lightning Damage\n+9% to Lightning Resistance",
-          "advice": "Lazuli Ring for mana."
+          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n13% increased Fire Damage\n10% increased Cast Speed",
+          "advice": "Lazuli Ring with Fire Damage and Cast Speed."
         },
         {
           "slot": "Belt",
@@ -299,39 +114,58 @@
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
-          "advice": "Instant help for your life. It does not refill Energy Shield."
+          "advice": "Life flask. It does not refill Energy Shield."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
-          "advice": "For the fast part of the Hourglass, or after a long fight."
+          "advice": "Mana flask, for long fights."
         }
       ],
-      "config": {}
+      "config": {},
+      "goal": "Firebolt from the staff, Living Bomb for packs.",
+      "passive_notes": "Raw Power, Practiced Signs, Breath of Fire and Elemental Force: spell damage, cast speed, Fire Penetration. All damage, by short paths.",
+      "gear_priorities": [
+        "Ashen Staff with + to Level of all Fire Spell Skills or more Spell Damage.",
+        "Cast Speed.",
+        "Movement speed.",
+        "Mana."
+      ],
+      "notes": [
+        "Buttons: 2, in packs and on bosses.",
+        "Living Bomb opens at level 6. Plant it in the middle monster, then hold Firebolt on that one. When it dies the bomb explodes over 2.9 metres. Before level 6, hold Firebolt.",
+        "At level 15 one Firebolt hits a normal monster for 205 against 134 life, and the bomb for 238 (in Path of Building, read with our own script). Both kill in one hit.",
+        "Twelve monsters spread over 4 metres take about 3.2 seconds from key press, by our own simulation, and 6.0 with Firebolt alone.",
+        "Firebolt costs no mana. The bomb costs 22 and you regenerate 12.7 per second.",
+        "Arctic Armour opens at level 10 and takes your 30 Spirit. It is a small help against what hits you up close.",
+        "Printed: 264 damage per second, Firebolt alone, on the page's level 82 boss. The bomb comes on top each time it explodes."
+      ]
     },
     {
       "id": "act2",
       "label": "Act 2",
       "level": 31,
-      "goal": "Take the first trial and Quicksand Hourglass, and cap resistances.",
-      "passive_notes": "Breath of Lightning gives 15% Lightning Penetration. Echoing Thunder pays when you have shocked something, which the printed damage does not count at this stage. Insightfulness and Melding are Energy Shield and mana.",
-      "gear_priorities": [
-        "Spell levels and more Spell Damage on the wand (Galvanic Wand from level 25).",
-        "Fire, cold and lightning resistance.",
-        "Life and Energy Shield.",
-        "Movement speed."
-      ],
-      "notes": [
-        "Buttons: 1. Hold Arc.",
-        "First ascendancy: Quicksand Hourglass. It runs by itself. Every 10 seconds you swing from fast casting to a large area and back.",
-        "Mana: 25 per second against 38 regenerated; about 32 when the Hourglass is averaged in (in Path of Building, read with our own script). A mana flask covers the fast part.",
-        "Defence: effective hit pool 2,314, chaos resistance 0%."
-      ],
       "passives": [
-        "Breath of Lightning",
-        "Echoing Thunder",
-        "Insightfulness",
-        "Melding"
+        57710,
+        53975,
+        33254,
+        55104,
+        19125,
+        59376,
+        46358,
+        30979,
+        44733,
+        1433,
+        43893,
+        55101,
+        58016,
+        49537,
+        5088,
+        16596,
+        38535,
+        1543,
+        14096,
+        44293
       ],
       "ascendancy": [
         "Quicksand Hourglass"
@@ -345,121 +179,138 @@
       ],
       "skills": [
         {
-          "gem": "Arc",
-          "level": 9,
+          "granted": "Firebolt",
+          "level": 8,
           "supports": [
-            "Lightning Attunement",
-            "Considered Casting",
-            "Efficiency I"
+            "Controlled Destruction",
+            "Fire Attunement"
           ],
-          "note": "Held. It finds its own targets and chains between them. Considered Casting trades some cast speed for 35% more damage.",
+          "note": "Held. It comes with the Ashen Staff and costs no mana.",
           "main": true,
           "label": "Main button"
         },
         {
-          "gem": "Mana Remnants",
+          "gem": "Living Bomb",
           "level": 9,
           "supports": [
-            "Abundant Remnants I"
+            "Controlled Destruction",
+            "Magnified Area I"
           ],
-          "note": "Automatic, 30 Spirit. Shocked enemies that die, or that you critically hit, drop mana orbs. Walk over them.",
+          "note": "Plant it in the middle of a pack, then kill the carrier with Firebolt. On bosses plant a new one whenever it has exploded.",
+          "label": "Second button"
+        },
+        {
+          "gem": "Arctic Armour",
+          "level": 9,
+          "supports": [],
+          "note": "Automatic, 30 Spirit. It is a small help against what hits you up close.",
           "label": "Automatic"
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nStorm Song\nGalvanic Wand\nItem Level: 28\nSockets: S\nRune: Lesser Storm Rune\n+2 to Level of all Lightning Spell Skills\n29% more Spell Damage\n24% increased Mana Regeneration Rate",
-          "advice": "Galvanic Wand. Its only spell levels are lightning, so your odds are better. Look for +2 and more Spell Damage."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nCrystal Focus\nItem Level: 28\n+31 to maximum Energy Shield\n16% more Spell Damage\n+17% to Fire Resistance",
-          "advice": "A focus with more Spell Damage and Energy Shield."
+          "item": "Rarity: RARE\nLong Burn\nAshen Staff\nItem Level: 28\nImplicits: 1\nGrants Skill: Level 8 Firebolt\n+2 to Level of all Fire Spell Skills\n47% more Spell Damage\n21% increased Cast Speed",
+          "advice": "Still an Ashen Staff. +2 levels needs item level 18."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nKeth Raiment\nItem Level: 29\nSockets: S\nRune: Lesser Desert Rune\n+33 to maximum Energy Shield\n+48 to maximum Life\n+18% to Fire Resistance",
-          "advice": "A robe with Energy Shield and Life, and a resistance rune."
+          "item": "Rarity: RARE\nDusk Shroud\nKeth Raiment\nItem Level: 29\nSockets: S\nRune: Lesser Storm Rune\n+33 to maximum Energy Shield\n+48 to maximum Life\n+18% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nRune Crest\nChain Tiara\nItem Level: 28\n+31 to maximum Energy Shield\n+42 to maximum Life\n+18% to Cold Resistance",
-          "advice": "Energy Shield, Life and cold resistance."
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nJewelled Gloves\nItem Level: 28\n+26 to maximum Energy Shield\n+16% to Fire Resistance\n+17% to Lightning Resistance",
-          "advice": "Two resistances and Energy Shield."
+          "item": "Rarity: RARE\nGrim Clutches\nJewelled Gloves\nItem Level: 28\n+26 to maximum Energy Shield\n+16% to Cold Resistance\n+17% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
           "item": "Rarity: RARE\nGale Trail\nSilk Slippers\nItem Level: 28\n15% increased Movement Speed\n+18% to Cold Resistance\n+16% to Lightning Resistance",
-          "advice": "Movement speed, then resistances."
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nLunar Amulet\nItem Level: 28\nImplicits: 1\n+25 to maximum Energy Shield\n+1 to Level of all Spell Skills\n+44 to maximum Life\n24% increased Mana Regeneration Rate",
-          "advice": "+1 to Level of all Spell Skills."
+          "item": "Rarity: RARE\nHex Locket\nLunar Amulet\nItem Level: 28\nImplicits: 1\n+25 to maximum Energy Shield\n+1 to Level of all Spell Skills\n14% increased Cast Speed\n24% increased Mana Regeneration Rate",
+          "advice": "Any amulet with +1 to Level of all Spell Skills."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n+18% to Cold Resistance\n+40 to maximum Mana\n16% increased Lightning Damage",
-          "advice": "Ruby Ring with cold resistance and mana."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\n16% increased Fire Damage\n+18% to Lightning Resistance\n24% increased Mana Regeneration Rate",
+          "advice": "Ruby Ring. Mana, Cast Speed and the resistance you lack."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+42 to maximum Life\n+40 to maximum Mana\n24% increased Mana Regeneration Rate",
-          "advice": "Topaz Ring with mana and life."
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+25% to Lightning Resistance\n+18% to Fire Resistance\n+40 to maximum Mana\n24% increased Mana Regeneration Rate",
+          "advice": "Mana and the resistance you lack, then Mana Regeneration."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nWide Belt\nItem Level: 28\nImplicits: 2\nHas 1 Charm Slot\n25% increased Flask Charges gained\n+46 to maximum Life\n+18% to Cold Resistance\n+18% to Lightning Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nTide Cord\nWide Belt\nItem Level: 28\nImplicits: 2\nHas 1 Charm Slot\n25% increased Flask Charges gained\n+46 to maximum Life\n+18% to Cold Resistance\n+18% to Fire Resistance",
+          "advice": "Life and resistances."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
-          "advice": "Instant help for your life. It does not refill Energy Shield."
+          "advice": "Life flask. It does not refill Energy Shield."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
-          "advice": "For the fast part of the Hourglass, or after a long fight."
+          "advice": "Mana flask, for long fights."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 30",
-          "advice": "Thawing Charm against Freeze."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
+          "advice": "Thawing Charm against Freeze: a Freeze costs you the charge."
         }
       ],
-      "config": {}
+      "config": {},
+      "goal": "More spell damage and the first ascendancy points.",
+      "passive_notes": "Potent Incantation, All Natural and Stormcharged, then Hastening Barrier for cast speed.",
+      "gear_priorities": [
+        "+2 to Level of all Fire Spell Skills (item level 18 on staves).",
+        "More Spell Damage and Cast Speed.",
+        "Resistances.",
+        "Life."
+      ],
+      "notes": [
+        "Buttons: 2, in packs and on bosses.",
+        "First ascendancy: Quicksand Hourglass. It works by itself. No figure here counts it.",
+        "One Firebolt hits a normal monster of level 31 for 807 against 637 life, the bomb for 1,082 (in Path of Building, read with our own script).",
+        "Twelve monsters over 4 metres: about 2.9 seconds from key press, by our own simulation.",
+        "Arctic Armour keeps the 30 Spirit.",
+        "The bomb costs 46 mana and you regenerate 26 per second: one bomb every two seconds.",
+        "Printed: 1,384 damage per second on the page's boss, with Firebolt's Ignite and without the bomb."
+      ]
     },
     {
       "id": "act3",
       "label": "Act 3",
       "level": 45,
-      "goal": "Switch to Ball Lightning at level 41 and take Phased Form.",
-      "passive_notes": "Overload is 15% more Lightning Penetration, and three smaller nodes on the way add to it. Efficient Casting pays for the new spell. Turn the Clock Back makes the ball slower, so it hits more often.",
-      "gear_priorities": [
-        "Ball Lightning level 11 and Heavy Projectiles II.",
-        "+2 spell levels on wand and amulet.",
-        "Energy Shield on armour.",
-        "The first chaos resistance."
-      ],
-      "notes": [
-        "Buttons: 1. Hold Arc until level 41, then hold Ball Lightning.",
-        "Aim so that the ball drifts through the pack or the boss. You can walk while you cast.",
-        "Mana: 48 per second against 75; about 60 with the Hourglass averaged in (in Path of Building, read with our own script).",
-        "Second ascendancy: Phased Form. Read its section above before you trust the hit pool.",
-        "Defence: effective hit pool 6,356, or 4,374 without counting Phased Form (in Path of Building, read with our own script). Chaos resistance 18%. 12 Spirit is left over; nothing useful costs that little."
-      ],
       "passives": [
-        "Overload",
-        "Efficient Casting",
-        "Turn the Clock Back",
-        33292,
-        57928
+        2254,
+        29432,
+        4061,
+        27491,
+        59093,
+        23382,
+        9884,
+        38696,
+        54868,
+        14265,
+        17505,
+        52106,
+        10295,
+        36994,
+        7424,
+        1823,
+        44495,
+        50104
       ],
       "ascendancy": [
         "Phased Form"
@@ -474,137 +325,144 @@
       ],
       "skills": [
         {
-          "gem": "Ball Lightning",
+          "granted": "Firebolt",
           "level": 11,
           "supports": [
-            "Heavy Projectiles II",
-            "Considered Casting",
-            "Lightning Attunement"
+            "Controlled Destruction",
+            "Fire Attunement",
+            "Elemental Focus"
           ],
-          "note": "Held, from level 41; hold Arc until then. Cast it so the slow ball passes through the target. You can walk while casting.",
+          "note": "Held. It comes with the Ashen Staff and costs no mana.",
           "main": true,
           "label": "Main button"
         },
         {
-          "gem": "Mana Remnants",
-          "level": 11,
-          "supports": [
-            "Abundant Remnants I"
-          ],
-          "note": "Automatic, 30 Spirit. Shocked enemies that die, or that you critically hit, drop mana orbs. Walk over them.",
-          "label": "Automatic"
-        },
-        {
-          "gem": "Arctic Armour",
+          "gem": "Living Bomb",
           "level": 11,
           "supports": [
             "Controlled Destruction",
-            "Freeze",
-            "Cold Attunement"
+            "Magnified Area II",
+            "Elemental Focus"
           ],
-          "note": "Automatic, 30 Spirit. Melee attackers that hit you are chilled hard and build toward Freeze. It does nothing against ranged hits and does not change the largest hit you survive.",
+          "note": "Plant it in the middle of a pack, then kill the carrier with Firebolt. On bosses plant a new one whenever it has exploded.",
+          "label": "Second button"
+        },
+        {
+          "gem": "Blasphemy",
+          "level": 11,
+          "supports": [
+            {
+              "gem": "Enfeeble",
+              "level": 11
+            }
+          ],
+          "note": "Automatic, 60 Spirit. Enemies near you deal less damage.",
           "label": "Automatic"
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nStorm Song\nGalvanic Wand\nItem Level: 42\nSockets: S\nRune: Storm Rune\n+2 to Level of all Lightning Spell Skills\n34% more Spell Damage\n44% increased Mana Regeneration Rate",
-          "advice": "Spell levels, more Spell Damage, then Mana Regeneration. The Storm Rune adds extra lightning damage."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nPlumed Focus\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n18% more Spell Damage",
-          "advice": "A focus with more Spell Damage and both Energy Shield modifiers."
+          "item": "Rarity: RARE\nLong Burn\nAshen Staff\nItem Level: 45\nSockets: S S\nRune: Desert Rune\nRune: Desert Rune\nImplicits: 1\nGrants Skill: Level 11 Firebolt\n+3 to Level of all Fire Spell Skills\n54% more Spell Damage\n26% increased Cast Speed",
+          "advice": "Still an Ashen Staff, for the free Firebolt. If no good one drops, keep the Act 2 staff: the change to a Pyrophyte Staff comes at level 52."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nAltar Robe\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n+23% to Fire Resistance",
-          "advice": "The robe with the most Energy Shield you can wear, plus a resistance. Use both rune sockets for resistances you lack."
+          "item": "Rarity: RARE\nDusk Shroud\nAltar Robe\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+38 to maximum Energy Shield\n47% increased Energy Shield\n+22% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nGold Circlet\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n+23% to Cold Resistance",
-          "advice": "Both Energy Shield modifiers and cold resistance."
+          "item": "Rarity: RARE\nRune Crest\nGold Circlet\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+37 to maximum Energy Shield\n46% increased Energy Shield\n+22% to Cold Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nIntricate Gloves\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n+23% to Lightning Resistance",
-          "advice": "Energy Shield and lightning resistance."
+          "item": "Rarity: RARE\nGrim Clutches\nIntricate Gloves\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+36 to maximum Energy Shield\n46% increased Energy Shield\n+22% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nFeathered Sandals\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+38 to maximum Energy Shield\n+23% to Lightning Resistance",
-          "advice": "Movement speed, Energy Shield and lightning resistance."
+          "item": "Rarity: RARE\nGale Trail\nFeathered Sandals\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n20% increased Movement Speed\n+36 to maximum Energy Shield\n+21% to Lightning Resistance",
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 42\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n23% increased maximum Energy Shield\n44% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet for Spirit, with spell levels, increased Energy Shield and Mana Regeneration."
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 42\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n16% increased Cast Speed\n24% increased maximum Energy Shield",
+          "advice": "Solar Amulet with +2 spell levels, Cast Speed and increased Energy Shield."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n+23% to Cold Resistance\n+72 to maximum Mana\n+9% to Chaos Resistance",
-          "advice": "Ruby Ring with mana, cold and chaos resistance."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\n21% increased Fire Damage\n+58 to maximum Mana\n45% increased Mana Regeneration Rate",
+          "advice": "Ruby Ring. Mana, Cast Speed and the resistance you lack."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+23% to Fire Resistance\n+72 to maximum Mana\n+9% to Chaos Resistance",
-          "advice": "Topaz Ring with mana, fire and chaos resistance."
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+58 to maximum Mana\n45% increased Mana Regeneration Rate\n+21% to Fire Resistance",
+          "advice": "Mana and the resistance you lack, then Mana Regeneration."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 42\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+90 to maximum Life\n+23% to Cold Resistance\n+72 to maximum Mana",
-          "advice": "Life, mana and cold resistance. From Act 5 take chaos resistance instead of life."
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 42\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+60 to maximum Mana\n+66 to maximum Life\n+22% to Cold Resistance",
+          "advice": "Life, mana and a resistance."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 42",
-          "advice": "Instant help for your life. It does not refill Energy Shield."
+          "advice": "Life flask. It does not refill Energy Shield."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 42",
-          "advice": "For the fast part of the Hourglass, or after a long fight."
+          "advice": "Mana flask, for long fights."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 42",
-          "advice": "Thawing Charm against Freeze."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm against Freeze: a Freeze costs you the charge."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 42",
-          "advice": "Stone Charm against Stun."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm against Stun, for the same reason."
         }
       ],
-      "config": {
-        "conditionCritRecently": true
-      }
+      "config": {},
+      "goal": "The first Energy Shield, and Phased Form.",
+      "passive_notes": "Pure Energy, Heavy Buffer and Illuminated Crown bring Energy Shield. Pyromancer and Overzealous bring fire damage and cast speed. Do not take Chaos Inoculation with Heavy Buffer: 5% of damage passes your Energy Shield, and one life would not survive it.",
+      "gear_priorities": [
+        "+3 levels on the staff (item level 36).",
+        "Cast Speed.",
+        "75% resistances.",
+        "Energy Shield and mana."
+      ],
+      "notes": [
+        "Buttons: 2, in packs and on bosses.",
+        "Second ascendancy: Phased Form. 30% of each hit is held back and arrives 4 seconds later. You need it before Flameblast, which makes you stand nearly still.",
+        "Printed: 6,104 damage per second, Firebolt alone, on the page's boss.",
+        "Defence: effective hit pool 5,442, 3,593 without Phased Form, in Path of Building, read with our own script.",
+        "One Firebolt hits a normal monster of level 45 for 3,122 against 1,841 life. Twelve over 4 metres: about 2.4 seconds from key press, by our own simulation.",
+        "Blasphemy with Enfeeble takes 60 Spirit and makes enemies near you hit less hard. 12 Spirit is left over.",
+        "Collect a good Pyrophyte Staff and an uncut skill gem of level 13 or higher for level 52."
+      ]
     },
     {
       "id": "act4",
       "label": "Act 4",
       "level": 53,
-      "goal": "Fill the fourth socket and make mana a non-issue.",
-      "passive_notes": "Brain Storm is lightning damage and 15% mana cost efficiency. Heavy Buffer is 40% increased Energy Shield. It lets 5% of damage through to life, which is fine because you have life.",
-      "gear_priorities": [
-        "Energy Shield on every armour piece.",
-        "Spell levels.",
-        "Resistances.",
-        "Mana."
-      ],
-      "notes": [
-        "Buttons: 1.",
-        "Efficiency II in the fourth socket cuts the cost of a ball by 40%.",
-        "Mana: 36 per second against 94; about 45 with the Hourglass averaged in (in Path of Building, read with our own script).",
-        "Defence: effective hit pool 10,386, largest physical hit 5,674. Without counting Phased Form it is 6,943 and 3,972 (in Path of Building, read with our own script). Chaos resistance 26%. 12 Spirit is left over."
-      ],
       "passives": [
-        "Brain Storm",
-        "Heavy Buffer",
-        22290,
-        32404
+        47168,
+        6006,
+        38105,
+        44299,
+        54521,
+        45885,
+        23091,
+        63021,
+        39228,
+        62603,
+        19715,
+        15408
       ],
       "ascendancy": [],
       "quest": [
@@ -629,140 +487,154 @@
       ],
       "skills": [
         {
-          "gem": "Ball Lightning",
+          "gem": "Flameblast",
           "level": 13,
           "supports": [
-            "Heavy Projectiles II",
-            "Considered Casting",
-            "Lightning Attunement",
+            "Controlled Destruction",
+            "Fire Attunement",
+            "Elemental Focus",
             "Efficiency II"
           ],
-          "note": "Held, and your only key. Cast it so the slow ball passes through the target. You can walk while casting.",
+          "note": "Hold, then let go. In packs hold about 1 second up to level 65 and about 0.7 in maps, longer if unsure: a full ten stages costs only 0.1 to 0.2 seconds more and needs no timing. On bosses hold all ten stages. You can walk slowly while you hold.",
           "main": true,
           "label": "Main button"
         },
         {
-          "gem": "Mana Remnants",
-          "level": 13,
-          "supports": [
-            "Abundant Remnants II",
-            "Harmonic Remnants II"
-          ],
-          "note": "Automatic, 30 Spirit. Shocked enemies that die, or that you critically hit, drop mana orbs. Walk over them.",
-          "label": "Automatic"
-        },
-        {
-          "gem": "Arctic Armour",
+          "granted": "Solar Orb",
           "level": 13,
           "supports": [
             "Controlled Destruction",
-            "Freeze",
-            "Cold Attunement"
+            "Fire Attunement",
+            "Elemental Focus"
           ],
-          "note": "Automatic, 30 Spirit. Melee attackers that hit you are chilled hard and build toward Freeze. It does nothing against ranged hits and does not change the largest hit you survive.",
+          "note": "Comes with the Pyrophyte Staff, costs no mana, lasts 10 seconds. Throw it into the pack, then target it with Flameblast. On bosses it is optional.",
+          "label": "Second button"
+        },
+        {
+          "gem": "Blasphemy",
+          "level": 13,
+          "supports": [
+            {
+              "gem": "Enfeeble",
+              "level": 13
+            }
+          ],
+          "note": "Automatic, 60 Spirit. Enemies near you deal less damage.",
           "label": "Automatic"
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nStorm Song\nGalvanic Wand\nItem Level: 50\nSockets: S\nRune: Greater Storm Rune\n+3 to Level of all Lightning Spell Skills\n39% more Spell Damage\n44% increased Mana Regeneration Rate",
-          "advice": "Spell levels, more Spell Damage, then Mana Regeneration. The Storm Rune adds extra lightning damage."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nWhorl Focus\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n18% more Spell Damage",
-          "advice": "A focus with more Spell Damage and both Energy Shield modifiers."
+          "item": "Rarity: RARE\nLong Burn\nPyrophyte Staff\nItem Level: 50\nSockets: S S\nRune: Desert Rune\nRune: Desert Rune\nImplicits: 1\nGrants Skill: Level 13 Solar Orb\n+3 to Level of all Fire Spell Skills\n62% more Spell Damage\n31% increased Cast Speed",
+          "advice": "Pyrophyte Staff (level 16 or higher): it grants Solar Orb. The same three modifiers as before."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nMystic Raiment\nItem Level: 50\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n+28% to Fire Resistance",
-          "advice": "The robe with the most Energy Shield you can wear, plus a resistance. Use both rune sockets for resistances you lack."
+          "item": "Rarity: RARE\nDusk Shroud\nMystic Raiment\nItem Level: 50\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+44 to maximum Energy Shield\n58% increased Energy Shield\n+27% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nJade Tiara\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n+28% to Cold Resistance",
-          "advice": "Both Energy Shield modifiers and cold resistance."
+          "item": "Rarity: RARE\nRune Crest\nJade Tiara\nItem Level: 50\nSockets: S\nRune: Iron Rune\n+44 to maximum Energy Shield\n58% increased Energy Shield\n+27% to Cold Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nPauascale Gloves\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n+28% to Lightning Resistance",
-          "advice": "Energy Shield and lightning resistance."
+          "item": "Rarity: RARE\nGrim Clutches\nPauascale Gloves\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+43 to maximum Energy Shield\n58% increased Energy Shield\n+27% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nFlax Sandals\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+44 to maximum Energy Shield\n+28% to Lightning Resistance",
-          "advice": "Movement speed, Energy Shield and lightning resistance."
+          "item": "Rarity: RARE\nGale Trail\nFlax Sandals\nItem Level: 50\nSockets: S\nRune: Iron Rune\n25% increased Movement Speed\n+43 to maximum Energy Shield\n+26% to Lightning Resistance",
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 50\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n29% increased maximum Energy Shield\n44% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet for Spirit, with spell levels, increased Energy Shield and Mana Regeneration."
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 50\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n30% increased maximum Energy Shield\n+47 to maximum Energy Shield",
+          "advice": "Spell levels, then both Energy Shield modifiers."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+28% to Cold Resistance\n+85 to maximum Mana\n+13% to Chaos Resistance",
-          "advice": "Ruby Ring with mana, cold and chaos resistance."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+92 to maximum Life\n16% increased Cast Speed\n+27% to Cold Resistance",
+          "advice": "Life, Cast Speed and the resistance you lack."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+28% to Fire Resistance\n+85 to maximum Mana\n+13% to Chaos Resistance",
-          "advice": "Topaz Ring with mana, fire and chaos resistance."
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+82 to maximum Mana\n45% increased Mana Regeneration Rate\n+26% to Fire Resistance",
+          "advice": "Mana and the resistance you lack, then Mana Regeneration."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 50\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+110 to maximum Life\n+28% to Cold Resistance\n+85 to maximum Mana",
-          "advice": "Life, mana and cold resistance. From Act 5 take chaos resistance instead of life."
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 50\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+85 to maximum Life\n+144 to Stun Threshold\n+27% to Cold Resistance",
+          "advice": "Stun Threshold, life and a resistance. A Stun breaks your charge."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
-          "advice": "Instant help for your life. It does not refill Energy Shield."
+          "advice": "Life flask. It does not refill Energy Shield."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
-          "advice": "For the fast part of the Hourglass, or after a long fight."
+          "advice": "Mana flask, for long fights."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
-          "advice": "Thawing Charm against Freeze."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm against Freeze: a Freeze costs you the charge."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
-          "advice": "Stone Charm against Stun."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm against Stun, for the same reason."
         }
       ],
       "config": {
-        "conditionCritRecently": true
+        "customMods": "Flameblast starts with 9 additional stages"
+      },
+      "goal": "Flameblast, and enough defence to hold it.",
+      "passive_notes": "Enhanced Barrier brings Energy Shield before you need to stand still. Then Cremation with the nodes before it: 30% Fire Penetration and 6% extra fire damage.",
+      "gear_priorities": [
+        "Pyrophyte Staff with +3 levels, more Spell Damage and Cast Speed.",
+        "Four support sockets on Flameblast, one for Efficiency II.",
+        "Energy Shield and life.",
+        "Stun Threshold on the belt.",
+        "75% resistances."
+      ],
+      "notes": [
+        "Buttons: 2, in packs and on bosses.",
+        "At level 52 take out Firebolt and Living Bomb. Put on the Pyrophyte Staff and socket Flameblast.",
+        "Packs: throw Solar Orb into the middle, hold Flameblast about 1 second, longer if unsure, let go. A full ten stages costs only 0.1 to 0.2 seconds more and needs no timing. Twelve monsters over 4 metres are dead 2.2 seconds after the first key press, by our own simulation, or 1.6 if the damage lands as you let go. The shortest hold, 0.49 seconds, is four stages: 15,470 damage but only 2.5 metres.",
+        "Charge before they reach you. Among them a Stun may cost you the charge.",
+        "The page shows our estimate of 17,493 damage per second on a standing boss: one full blast of 32,874 every 1.88 seconds. A boss that costs you one blast in four: 13,120.",
+        "Mana: about 44 per second spent on a boss against 42 regenerated, by our own sum with the cast speed rule. You run dry after about seven minutes.",
+        "Defence: effective hit pool 9,828, largest physical hit 5,823. Without Phased Form 6,483 and 4,076, in Path of Building, read with our own script.",
+        "12 Spirit is left over. Act 5 uses it."
+      ],
+      "estimates": {
+        "boss_dps": {
+          "value": 17493,
+          "source": "One full Flameblast: 32,874 average hit on the page's boss, from Path of Building with ten stages set (its own custom line 'starts with 9 additional stages'; gem text: 75% more damage per stage, 10 maximum stages). Channel: 10 stages / 8.48 per second = 1.179 s. Added by us: 0.6 s end animation (gem data, channel_skill_end_animation_duration_override_ms 600) and 0.1 s to press again. Sum: 32,874 / (1.179 + 0.7) = 17,493. Standing boss. Not counted: Hourglass, Inevitable Agony, Solar Orb, Ignite, Shock, flasks.  If each stage is worth less than read (7.75 times instead of 8.5): 15,950."
+        }
       }
     },
     {
       "id": "act5",
       "label": "Act 5",
       "level": 60,
-      "goal": "Take Archmage at level 58.",
-      "passive_notes": "Critical Overload and Sudden Escalation pay after a critical hit in the last few seconds, and many small hits keep that going. Alternating Current is stronger shocks, and mana regeneration after you have shocked something.",
-      "gear_priorities": [
-        "Mana: Archmage turns it into damage.",
-        "Spell levels.",
-        "Energy Shield.",
-        "Chaos resistance."
-      ],
-      "notes": [
-        "Buttons: 1.",
-        "Until level 58 keep Mana Remnants and Arctic Armour. Then replace both with Archmage: 5,798 page damage against 4,724 without it (in Path of Building, read with our own script).",
-        "Mana: 71 per second against 118; about 88 with the Hourglass averaged in (in Path of Building, read with our own script).",
-        "The printed damage counts no shock. A pinnacle boss would be shocked about 62% of the time (our estimate); while it is, the page figure would be 8,081 (in Path of Building, read with our own script).",
-        "Defence: effective hit pool 13,371, largest physical hit 6,827. Without counting Phased Form it is 9,398 and 4,779 (in Path of Building, read with our own script). Chaos resistance 51%: the belt gives up its life for it. 12 Spirit is left over; it is needed for the bigger set in maps."
-      ],
       "passives": [
-        "Critical Overload",
-        "Alternating Current",
-        "Sudden Escalation",
-        24165
+        14666,
+        9642,
+        39515,
+        23450,
+        558,
+        11366,
+        46300,
+        57832,
+        34290,
+        35324,
+        19240
       ],
       "ascendancy": [],
       "quest": [
@@ -771,253 +643,328 @@
       ],
       "skills": [
         {
-          "gem": "Ball Lightning",
+          "gem": "Flameblast",
           "level": 14,
           "supports": [
-            "Heavy Projectiles II",
-            "Considered Casting",
-            "Lightning Attunement",
+            "Controlled Destruction",
+            "Fire Attunement",
+            "Elemental Focus",
             "Efficiency II"
           ],
-          "note": "Held, and your only key. Cast it so the slow ball passes through the target. You can walk while casting.",
+          "note": "Hold, then let go. In packs hold about 1 second up to level 65 and about 0.7 in maps, longer if unsure: a full ten stages costs only 0.1 to 0.2 seconds more and needs no timing. On bosses hold all ten stages. You can walk slowly while you hold.",
           "main": true,
           "label": "Main button"
         },
         {
-          "gem": "Archmage",
+          "granted": "Solar Orb",
           "level": 14,
-          "supports": [],
-          "note": "Automatic, 100 Spirit. Extra lightning damage from your maximum Mana, paid for with a higher mana cost per cast. It needs level 58. Until then use Mana Remnants and Arctic Armour as in Act 4.",
+          "supports": [
+            "Controlled Destruction",
+            "Fire Attunement",
+            "Elemental Focus"
+          ],
+          "note": "Comes with the Pyrophyte Staff, costs no mana, lasts 10 seconds. Throw it into the pack, then target it with Flameblast. On bosses it is optional.",
+          "label": "Second button"
+        },
+        {
+          "gem": "Blasphemy",
+          "level": 14,
+          "supports": [
+            {
+              "gem": "Enfeeble",
+              "level": 14
+            }
+          ],
+          "note": "Automatic, 60 Spirit. Enemies near you deal less damage.",
+          "label": "Automatic"
+        },
+        {
+          "gem": "Arctic Armour",
+          "level": 14,
+          "supports": [
+            "Clarity I"
+          ],
+          "note": "Automatic, 30 Spirit plus the cost of Clarity, which is there for mana regeneration.",
           "label": "Automatic"
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nStorm Song\nGalvanic Wand\nItem Level: 58\nSockets: S\nRune: Greater Storm Rune\n+3 to Level of all Lightning Spell Skills\n39% more Spell Damage\n54% increased Mana Regeneration Rate",
-          "advice": "Spell levels, more Spell Damage, then Mana Regeneration. The Storm Rune adds extra lightning damage."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nAttuned Focus\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n20% more Spell Damage",
-          "advice": "A focus with more Spell Damage and both Energy Shield modifiers."
+          "item": "Rarity: RARE\nLong Burn\nPyrophyte Staff\nItem Level: 58\nSockets: S S\nRune: Greater Desert Rune\nRune: Greater Desert Rune\nImplicits: 1\nGrants Skill: Level 14 Solar Orb\n+3 to Level of all Fire Spell Skills\n62% more Spell Damage\n31% increased Cast Speed",
+          "advice": "+ to Level of all Fire Spell Skills first, then more Spell Damage, then Cast Speed."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nScholar's Raiment\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n+28% to Fire Resistance",
-          "advice": "The robe with the most Energy Shield you can wear, plus a resistance. Use both rune sockets for resistances you lack."
+          "item": "Rarity: RARE\nDusk Shroud\nScholar's Raiment\nItem Level: 58\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+54 to maximum Energy Shield\n72% increased Energy Shield\n+28% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nNoble Circlet\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n+28% to Cold Resistance",
-          "advice": "Both Energy Shield modifiers and cold resistance."
+          "item": "Rarity: RARE\nRune Crest\nNoble Circlet\nItem Level: 58\nSockets: S\nRune: Iron Rune\n+52 to maximum Energy Shield\n70% increased Energy Shield\n+28% to Cold Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nEmbroidered Gloves\nItem Level: 58\nSockets: S\nRune: Glacial Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n+28% to Lightning Resistance",
-          "advice": "Energy Shield and lightning resistance."
+          "item": "Rarity: RARE\nGrim Clutches\nEmbroidered Gloves\nItem Level: 58\nSockets: S\nRune: Iron Rune\n+50 to maximum Energy Shield\n70% increased Energy Shield\n+28% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nStudded Sandals\nItem Level: 58\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+54 to maximum Energy Shield\n+28% to Lightning Resistance",
-          "advice": "Movement speed, Energy Shield and lightning resistance."
+          "item": "Rarity: RARE\nGale Trail\nStudded Sandals\nItem Level: 58\nSockets: S\nRune: Iron Rune\n25% increased Movement Speed\n+50 to maximum Energy Shield\n+28% to Lightning Resistance",
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n35% increased maximum Energy Shield\n54% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet for Spirit, with spell levels, increased Energy Shield and Mana Regeneration."
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n35% increased maximum Energy Shield\n+56 to maximum Energy Shield",
+          "advice": "Spell levels, then both Energy Shield modifiers."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+28% to Cold Resistance\n+97 to maximum Mana\n+17% to Chaos Resistance",
-          "advice": "Ruby Ring with mana, cold and chaos resistance."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\n+110 to maximum Life\n17% increased Cast Speed\n+28% to Cold Resistance",
+          "advice": "Life, Cast Speed and the resistance you lack."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+28% to Fire Resistance\n+97 to maximum Mana\n+17% to Chaos Resistance",
-          "advice": "Topaz Ring with mana, fire and chaos resistance."
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+95 to maximum Mana\n54% increased Mana Regeneration Rate\n+28% to Fire Resistance",
+          "advice": "Mana and the resistance you lack, then Mana Regeneration."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 58\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+17% to Chaos Resistance\n+28% to Cold Resistance\n+97 to maximum Mana",
-          "advice": "Life, mana and cold resistance. From Act 5 take chaos resistance instead of life."
+          "item": "Rarity: RARE\nTide Cord\nOrnate Belt\nItem Level: 58\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+110 to maximum Life\n+185 to Stun Threshold\n+28% to Cold Resistance",
+          "advice": "Life, Stun Threshold and a resistance. A Stun breaks your charge."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 58",
-          "advice": "Instant help for your life. It does not refill Energy Shield."
+          "advice": "Life flask. It does not refill Energy Shield."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 58",
-          "advice": "For the fast part of the Hourglass, or after a long fight."
+          "advice": "Mana flask, for long fights."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 58",
-          "advice": "Thawing Charm against Freeze."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm against Freeze: a Freeze costs you the charge."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 58",
-          "advice": "Stone Charm against Stun."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm against Stun, for the same reason."
         }
       ],
       "config": {
-        "conditionCritRecently": true
+        "customMods": "Flameblast starts with 9 additional stages"
+      },
+      "goal": "More damage per blast.",
+      "passive_notes": "Dampening Shield is Energy Shield, and raises your Stun Threshold so that fewer hits break a charge. Volcanic Skin adds 10% extra fire damage. Burnout is a level to all fire skills. Burnout's Ignite line does nothing here.",
+      "gear_priorities": [
+        "Energy Shield.",
+        "Cast Speed.",
+        "Mana.",
+        "75% resistances."
+      ],
+      "notes": [
+        "Buttons: 2, in packs and on bosses.",
+        "The Gemcrust Skull gives 40 Spirit. Add Arctic Armour with Clarity I for mana regeneration. 12 Spirit is left over.",
+        "Keep the Enfeeble aura until level 65. Elemental Conflux in its place would give 33,068 on the boss and a hit pool of 11,493, in Path of Building, read with our own script.",
+        "The page shows our estimate of 28,024 damage per second on a standing boss. With one blast in four lost 21,018, by our own sum.",
+        "Twelve monsters over 4 metres: 2.2 seconds from key press with a hold of about 1 second, longer if unsure, by our own simulation. A full ten stages costs only 0.1 to 0.2 seconds more and needs no timing. The shortest hold is four stages: 24,710 damage, 2.5 metres.",
+        "Mana: about 52 per second spent on a boss against 57 regenerated, by our own sum with the cast speed rule.",
+        "Defence: effective hit pool 12,594, largest physical hit 7,624. Without Phased Form 8,888 and 5,337, in Path of Building, read with our own script."
+      ],
+      "estimates": {
+        "boss_dps": {
+          "value": 28024,
+          "source": "One full Flameblast: 52,508 average hit on the page's boss, from Path of Building with ten stages set (its own custom line 'starts with 9 additional stages'; gem text: 75% more damage per stage, 10 maximum stages). Channel: 10 stages / 8.52 per second = 1.174 s. Added by us: 0.6 s end animation (gem data, channel_skill_end_animation_duration_override_ms 600) and 0.1 s to press again. Sum: 52,508 / (1.174 + 0.7) = 28,024. Standing boss. Not counted: Hourglass, Inevitable Agony, Solar Orb, Ignite, Shock, flasks.  If each stage is worth less than read (7.75 times instead of 8.5): 25,551."
+        }
       }
     },
     {
       "id": "act6",
       "label": "Act 6 and first maps",
       "level": 65,
-      "goal": "Take Now and Again and enter maps.",
-      "passive_notes": "Inner Faith is Energy Shield. Potent Incantation is 25% increased Spell Damage; its second line only works on Low Mana, so ignore it. The last point starts toward Mental Alacrity.",
-      "gear_priorities": [
-        "75% fire, cold and lightning resistance at the full penalty.",
-        "Energy Shield: 5,705 listed.",
-        "Chaos resistance on both rings and the belt: 51% listed.",
-        "Spell levels."
-      ],
-      "notes": [
-        "Buttons: 1.",
-        "Third ascendancy: Now and Again. One ball in five casts itself again.",
-        "Mana: 83 per second against 129; about 101 with the Hourglass averaged in, and 96 with nothing to hit (in Path of Building, read with our own script).",
-        "The printed damage counts no shock. A pinnacle boss would be shocked about 74% of the time (our estimate); while it is, the page figure would be 10,836 (in Path of Building, read with our own script).",
-        "Defence: effective hit pool 18,451, largest physical hit 9,396, chaos resistance 51%. Without counting Phased Form it is 12,838 and 6,577 (in Path of Building, read with our own script).",
-        "12 Spirit is left over until your amulet carries a Spirit modifier."
-      ],
       "passives": [
-        "Inner Faith",
-        "Potent Incantation",
-        10131,
-        22152
+        4847,
+        6294,
+        52429,
+        58930,
+        14934,
+        28774,
+        26821,
+        54612,
+        15782
       ],
       "ascendancy": [
-        "Now and Again"
+        "Inevitability"
       ],
       "quest": [],
       "skills": [
         {
-          "gem": "Ball Lightning",
+          "gem": "Flameblast",
           "level": 15,
           "supports": [
-            "Heavy Projectiles II",
-            "Considered Casting",
-            "Lightning Attunement",
+            "Controlled Destruction",
+            "Fire Attunement",
+            "Elemental Focus",
             "Efficiency II"
           ],
-          "note": "Held, and your only key. Cast it so the slow ball passes through the target. You can walk while casting.",
+          "note": "Hold, then let go. In packs hold about 1 second up to level 65 and about 0.7 in maps, longer if unsure: a full ten stages costs only 0.1 to 0.2 seconds more and needs no timing. On bosses hold all ten stages. You can walk slowly while you hold.",
           "main": true,
           "label": "Main button"
         },
         {
-          "gem": "Archmage",
+          "granted": "Solar Orb",
+          "level": 15,
+          "supports": [
+            "Controlled Destruction",
+            "Fire Attunement",
+            "Elemental Focus"
+          ],
+          "note": "Comes with the Pyrophyte Staff, costs no mana, lasts 10 seconds. Throw it into the pack, then target it with Flameblast. On bosses it is optional.",
+          "label": "Second button"
+        },
+        {
+          "gem": "Elemental Conflux",
           "level": 15,
           "supports": [],
-          "note": "Automatic, 100 Spirit. Extra lightning damage from your maximum Mana, paid for with a higher mana cost per cast.",
+          "note": "Automatic, 60 Spirit. Every 8 seconds it strengthens one element at random; one time in three that is fire.",
           "label": "Automatic"
+        },
+        {
+          "gem": "Arctic Armour",
+          "level": 15,
+          "supports": [
+            "Clarity II"
+          ],
+          "note": "Automatic, 30 Spirit plus the cost of Clarity, which is there for mana regeneration.",
+          "label": "Automatic"
+        },
+        {
+          "granted": "Inevitable Agony",
+          "level": 15,
+          "supports": [],
+          "note": "Bosses only, every 12 seconds. Granted by Inevitability. It stores 25% of your hit damage and deals it at the end. Not in the printed figures.",
+          "enabled": false,
+          "label": "Boss button"
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nStorm Song\nGalvanic Wand\nItem Level: 63\nSockets: S\nRune: Greater Storm Rune\n+3 to Level of all Lightning Spell Skills\n44% more Spell Damage\n54% increased Mana Regeneration Rate",
-          "advice": "Spell levels, more Spell Damage, then Mana Regeneration. The Storm Rune adds extra lightning damage."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nOracular Focus\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n20% more Spell Damage",
-          "advice": "A focus with more Spell Damage and both Energy Shield modifiers."
+          "item": "Rarity: RARE\nLong Burn\nPyrophyte Staff\nItem Level: 65\nSockets: S S\nRune: Greater Desert Rune\nRune: Greater Desert Rune\nImplicits: 1\nGrants Skill: Level 15 Solar Orb\n+3 to Level of all Fire Spell Skills\n70% more Spell Damage\n31% increased Cast Speed",
+          "advice": "+ to Level of all Fire Spell Skills first, then more Spell Damage, then Cast Speed."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nVile Robe\nItem Level: 63\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Fire Resistance",
-          "advice": "The robe with the most Energy Shield you can wear, plus a resistance. Use both rune sockets for resistances you lack."
+          "item": "Rarity: RARE\nDusk Shroud\nVile Robe\nItem Level: 65\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+64 to maximum Energy Shield\n84% increased Energy Shield\n+32% to Fire Resistance",
+          "advice": "The robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nMagus Tiara\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Cold Resistance",
-          "advice": "Both Energy Shield modifiers and cold resistance."
+          "item": "Rarity: RARE\nRune Crest\nMagus Tiara\nItem Level: 63\nSockets: S\nRune: Desert Rune\n+62 to maximum Energy Shield\n82% increased Energy Shield\n+34% to Cold Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nAdorned Gloves\nItem Level: 63\nSockets: S\nRune: Glacial Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Lightning Resistance",
-          "advice": "Energy Shield and lightning resistance."
+          "item": "Rarity: RARE\nGrim Clutches\nAdorned Gloves\nItem Level: 63\nSockets: S\nRune: Iron Rune\n+54 to maximum Energy Shield\n82% increased Energy Shield\n+32% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nElaborate Sandals\nItem Level: 63\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+67 to maximum Energy Shield\n+33% to Lightning Resistance",
-          "advice": "Movement speed, Energy Shield and lightning resistance."
+          "item": "Rarity: RARE\nGale Trail\nElaborate Sandals\nItem Level: 63\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+54 to maximum Energy Shield\n+32% to Lightning Resistance",
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 63\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n35% increased maximum Energy Shield\n54% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet for Spirit, with spell levels, increased Energy Shield and Mana Regeneration."
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 63\nImplicits: 1\n+12 to Spirit\n+2 to Level of all Spell Skills\n+56 to maximum Energy Shield\n37% increased maximum Energy Shield",
+          "advice": "Spell levels, then both Energy Shield modifiers."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+33% to Cold Resistance\n+115 to maximum Mana\n+17% to Chaos Resistance",
-          "advice": "Ruby Ring with mana, cold and chaos resistance."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+125 to maximum Life\n19% increased Cast Speed\n+35% to Cold Resistance",
+          "advice": "Life, Cast Speed and the resistance you lack."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+33% to Fire Resistance\n+115 to maximum Mana\n+17% to Chaos Resistance",
-          "advice": "Topaz Ring with mana, fire and chaos resistance."
+          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+110 to maximum Mana\n54% increased Mana Regeneration Rate\n+32% to Fire Resistance",
+          "advice": "Mana and the resistance you lack, then Mana Regeneration."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 63\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.25 charges per Second\n+17% to Chaos Resistance\n+33% to Cold Resistance\n+115 to maximum Mana",
-          "advice": "Life, mana and cold resistance. From Act 5 take chaos resistance instead of life."
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 63\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.25 charges per Second\n+110 to maximum Mana\n+61 to maximum Energy Shield\n+34% to Cold Resistance",
+          "advice": "Mana, Energy Shield and resistances."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 63",
-          "advice": "Instant help for your life. It does not refill Energy Shield."
+          "advice": "Life flask. It does not refill Energy Shield."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 63",
-          "advice": "For the fast part of the Hourglass, or after a long fight."
+          "advice": "Mana flask, for long fights."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-          "advice": "Thawing Charm against Freeze."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm against Freeze: a Freeze costs you the charge."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-          "advice": "Stone Charm against Stun."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm against Stun, for the same reason."
         }
       ],
       "config": {
-        "conditionCritRecently": true
+        "customMods": "Flameblast starts with 9 additional stages"
+      },
+      "goal": "Ready for maps.",
+      "passive_notes": "Spiral into Mania is cast speed and chaos resistance. The last points are cast speed.",
+      "gear_priorities": [
+        "75% fire, cold and lightning resistance at the full penalty.",
+        "Energy Shield.",
+        "Cast Speed on rings and amulet.",
+        "Chaos resistance."
+      ],
+      "notes": [
+        "Buttons: 2 in packs, 3 on bosses.",
+        "Third ascendancy: Inevitability, which grants Inevitable Agony. Cast it on a boss, hit for 12 seconds, cast it again.",
+        "Take out Blasphemy and put in Elemental Conflux.",
+        "The page shows our estimate of 43,527 damage per second on a standing boss, over twice our target of 20,000. With Inevitable Agony about 52,665; with one blast in four lost 32,645, by our own sums. While Conflux favours another element it is 36,887, in Path of Building, read with our own script.",
+        "With a plain staff (+2 levels, 58% more Spell Damage, 26% Cast Speed) it is 34,783, and with a +1 amulet 37,884, in Path of Building, read with our own script.",
+        "Twelve monsters over 4 metres: 2.0 seconds from key press with the orb and a hold of about 1 second, longer if unsure, 1.7 if they run at you, by our own simulation. A full ten stages costs only 0.1 to 0.2 seconds more and needs no timing. The shortest hold is four stages: 35,154 damage, 2.6 metres.",
+        "Mana: about 64 per second spent on a boss against 77 regenerated, by our own sum with the cast speed rule. Inevitable Agony costs 173 a cast and brings it to about 76: just even.",
+        "Defence: effective hit pool 14,520, largest physical hit 8,300. Without Phased Form 10,112 and 5,810, in Path of Building, read with our own script. Chaos resistance 13%.",
+        "2 Spirit is left over."
+      ],
+      "estimates": {
+        "boss_dps": {
+          "value": 43527,
+          "source": "One full Flameblast: 74,703 average hit on the page's boss, from Path of Building with ten stages set (its own custom line 'starts with 9 additional stages'; gem text: 75% more damage per stage, 10 maximum stages). Channel: 10 stages / 9.84 per second = 1.016 s. Added by us: 0.6 s end animation (gem data, channel_skill_end_animation_duration_override_ms 600) and 0.1 s to press again. Sum: 74,703 / (1.016 + 0.7) = 43,527. Standing boss. Not counted: Hourglass, Inevitable Agony, Solar Orb, Ignite, Shock, flasks. Elemental Conflux is its average over the three elements. If each stage is worth less than read (7.75 times instead of 8.5): 39,686."
+        }
       }
     },
     {
       "id": "maps-early",
-      "label": "Maps, tiers 1–10",
+      "label": "Maps to tier 10",
       "level": 78,
-      "goal": "Fill out the automatic layers and work up to Tier 10.",
-      "passive_notes": "Mental Alacrity is cast speed and mana regeneration. All Natural and Exploit the Elements are damage. Patient Barrier is 50% increased Energy Shield for a slower start of the recharge.",
-      "gear_priorities": [
-        "+ to Spirit on the amulet, so that Mana Remnants and Arctic Armour fit beside Archmage.",
-        "Critical Hit Chance for Spells on wand and focus.",
-        "Chaos resistance on four pieces.",
-        "Mana."
-      ],
-      "notes": [
-        "Buttons: 1.",
-        "Fourth ascendancy: Apex of the Moment. Everything within 4 metres of you is slowed.",
-        "Mana: 135 per second against 278; about 163 with the Hourglass averaged in. With nothing to hit it is 155 against 264 (in Path of Building, read with our own script).",
-        "Defence: effective hit pool 31,028, largest physical hit 14,537, chaos resistance 75%. Without counting Phased Form it is 21,698 and 10,176 (in Path of Building, read with our own script)."
-      ],
       "passives": [
-        "Mental Alacrity",
-        "All Natural",
-        "Exploit the Elements",
-        "Patient Barrier"
+        40783,
+        11672,
+        48030,
+        62436,
+        3215,
+        41372,
+        6715,
+        116,
+        17711,
+        46989,
+        33180,
+        60269,
+        34006
       ],
       "ascendancy": [
         "Apex of the Moment"
@@ -1025,281 +972,523 @@
       "quest": [],
       "skills": [
         {
-          "gem": "Ball Lightning",
+          "gem": "Flameblast",
           "level": 18,
           "supports": [
-            "Heavy Projectiles II",
-            "Considered Casting",
-            "Lightning Attunement",
+            "Controlled Destruction",
+            "Fire Attunement",
+            "Elemental Focus",
             "Efficiency II"
           ],
-          "note": "Held, and your only key. Cast it so the slow ball passes through the target. You can walk while casting.",
+          "note": "Hold, then let go. In packs hold about 1 second up to level 65 and about 0.7 in maps, longer if unsure: a full ten stages costs only 0.1 to 0.2 seconds more and needs no timing. On bosses hold all ten stages. You can walk slowly while you hold.",
           "main": true,
           "label": "Main button"
         },
         {
-          "gem": "Archmage",
-          "level": 18,
-          "supports": [],
-          "note": "Automatic, 100 Spirit. Extra lightning damage from your maximum Mana, paid for with a higher mana cost per cast.",
-          "label": "Automatic"
-        },
-        {
-          "gem": "Mana Remnants",
+          "granted": "Solar Orb",
           "level": 18,
           "supports": [
-            "Abundant Remnants II",
-            "Harmonic Remnants II"
+            "Controlled Destruction",
+            "Fire Attunement",
+            "Elemental Focus"
           ],
-          "note": "Automatic, 30 Spirit. Shocked enemies that die, or that you critically hit, drop mana orbs. Walk over them.",
+          "note": "Comes with the Pyrophyte Staff, costs no mana, lasts 10 seconds. Throw it into the pack, then target it with Flameblast. On bosses it is optional.",
+          "label": "Second button"
+        },
+        {
+          "gem": "Elemental Conflux",
+          "level": 18,
+          "supports": [],
+          "note": "Automatic, 60 Spirit. Every 8 seconds it strengthens one element at random; one time in three that is fire.",
           "label": "Automatic"
         },
         {
           "gem": "Arctic Armour",
           "level": 18,
           "supports": [
-            "Controlled Destruction",
-            "Freeze",
-            "Cold Attunement"
+            "Clarity II"
           ],
-          "note": "Automatic, 30 Spirit. Melee attackers that hit you are chilled hard and build toward Freeze. It does nothing against ranged hits and does not change the largest hit you survive.",
+          "note": "Automatic, 30 Spirit plus the cost of Clarity, which is there for mana regeneration.",
           "label": "Automatic"
+        },
+        {
+          "granted": "Inevitable Agony",
+          "level": 18,
+          "supports": [],
+          "note": "Bosses only, every 12 seconds. Granted by Inevitability. It stores 25% of your hit damage and deals it at the end. Not in the printed figures.",
+          "enabled": false,
+          "label": "Boss button"
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nStorm Song\nGalvanic Wand\nItem Level: 76\nSockets: S\nRune: Greater Storm Rune\n+4 to Level of all Lightning Spell Skills\n49% more Spell Damage\n66% increased Critical Hit Chance for Spells\n54% increased Mana Regeneration Rate",
-          "advice": "The biggest upgrade in maps. Add Critical Hit Chance for Spells: it feeds shocks, Arcane Surge and Mana Remnants."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nSacred Focus\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n+85 to maximum Energy Shield\n96% increased Energy Shield\n20% more Spell Damage\n66% increased Critical Hit Chance for Spells",
-          "advice": "As before, plus Critical Hit Chance for Spells."
+          "item": "Rarity: RARE\nLong Burn\nPyrophyte Staff\nItem Level: 76\nSockets: S S\nRune: Greater Desert Rune\nRune: Greater Desert Rune\nImplicits: 1\nGrants Skill: Level 18 Solar Orb\n+4 to Level of all Fire Spell Skills\n72% more Spell Damage\n35% increased Cast Speed\n70% increased Mana Regeneration Rate",
+          "advice": "+ to Level of all Fire Spell Skills first, then more Spell Damage, then Cast Speed."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 76\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+85 to maximum Energy Shield\n96% increased Energy Shield\n+38% to Fire Resistance\n+21% to Chaos Resistance",
-          "advice": "Energy Shield first, then fire and chaos resistance."
+          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 76\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Storm Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+78 to maximum Energy Shield\n92% increased Energy Shield\n+34% to Fire Resistance\n+34% to Cold Resistance",
+          "advice": "The robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nKamasan Tiara\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n+85 to maximum Energy Shield\n96% increased Energy Shield\n+38% to Cold Resistance\n+157 to maximum Mana",
-          "advice": "Energy Shield, cold resistance and Mana. Illuminated Crown makes the helmet your best Energy Shield slot at level 90."
+          "item": "Rarity: RARE\nRune Crest\nKamasan Tiara\nItem Level: 76\nSockets: S\nRune: Greater Iron Rune\n+66 to maximum Energy Shield\n88% increased Energy Shield\n+34% to Cold Resistance\n+34% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nVaal Gloves\nItem Level: 76\nSockets: S\nRune: Greater Glacial Rune\n+85 to maximum Energy Shield\n96% increased Energy Shield\n+38% to Lightning Resistance\n+157 to maximum Mana",
-          "advice": "Energy Shield, lightning resistance and Mana."
+          "item": "Rarity: RARE\nGrim Clutches\nVaal Gloves\nItem Level: 76\nSockets: S\nRune: Greater Iron Rune\n+55 to maximum Energy Shield\n84% increased Energy Shield\n+34% to Fire Resistance\n+34% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nSandsworn Sandals\nItem Level: 76\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+85 to maximum Energy Shield\n+38% to Lightning Resistance\n96% increased Energy Shield",
-          "advice": "Movement speed, both Energy Shield modifiers and lightning resistance."
+          "item": "Rarity: RARE\nGale Trail\nSandsworn Sandals\nItem Level: 76\nSockets: S\nRune: Greater Iron Rune\n30% increased Movement Speed\n+56 to maximum Energy Shield\n84% increased Energy Shield\n+34% to Lightning Resistance",
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+13 to Spirit\n+3 to Level of all Spell Skills\n41% increased maximum Energy Shield\n+48 to Spirit\n54% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet with + to Spirit. Without that modifier you cannot run Arctic Armour and Mana Remnants beside Archmage."
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+13 to Spirit\n+2 to Level of all Spell Skills\n40% increased maximum Energy Shield\n20% increased Cast Speed\n+18% to Chaos Resistance",
+          "advice": "Solar Amulet for Spirit. Spell levels first, then Cast Speed and increased Energy Shield."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 76\nImplicits: 1\n+26% to Fire Resistance\n+38% to Cold Resistance\n+157 to maximum Mana\n+21% to Chaos Resistance\n54% increased Mana Regeneration Rate",
-          "advice": "Ruby Ring with mana, cold and chaos resistance, and Mana Regeneration."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 76\nImplicits: 1\n+26% to Fire Resistance\n28% increased Fire Damage\n+130 to maximum Mana\n18% increased Cast Speed\n+18% to Chaos Resistance",
+          "advice": "Fire Damage, mana, Cast Speed and chaos resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+26% to Lightning Resistance\n+38% to Fire Resistance\n+157 to maximum Mana\n54% increased Mana Regeneration Rate\n+21% to Chaos Resistance",
-          "advice": "Topaz Ring with mana, fire resistance and Mana Regeneration. Add chaos resistance in early maps and Lightning Damage late."
+          "item": "Rarity: RARE\nStorm Band\nSapphire Ring\nItem Level: 76\nImplicits: 1\n+26% to Cold Resistance\n28% increased Fire Damage\n+130 to maximum Mana\n+18% to Chaos Resistance\n54% increased Mana Regeneration Rate",
+          "advice": "Sapphire Ring with Fire Damage, mana, chaos resistance and Mana Regeneration."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 76\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.28 charges per Second\n+130 to maximum Life\n+38% to Cold Resistance\n+115 to maximum Mana\n+21% to Chaos Resistance",
-          "advice": "Life, mana, cold and chaos resistance."
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 76\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.28 charges per Second\n+66 to maximum Energy Shield\n+115 to maximum Mana\n+34% to Fire Resistance\n+34% to Cold Resistance",
+          "advice": "Mana, Energy Shield and resistances."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 70",
-          "advice": "Instant help for your life. It does not refill Energy Shield."
+          "advice": "Life flask. It does not refill Energy Shield."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 70",
-          "advice": "For the fast part of the Hourglass, or after a long fight."
+          "advice": "Mana flask, for long fights."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-          "advice": "Thawing Charm against Freeze."
+          "advice": "Thawing Charm against Freeze: a Freeze costs you the charge."
         },
         {
           "slot": "Charm 2",
           "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-          "advice": "Stone Charm against Stun."
-        },
-        {
-          "slot": "Charm 3",
-          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
-          "advice": "Amethyst Charm against chaos damage."
+          "advice": "Stone Charm against Stun, for the same reason."
         }
       ],
       "config": {
-        "conditionEnemyShocked": true,
-        "conditionShockedEnemyRecently": true,
-        "conditionCritRecently": true
+        "customMods": "Flameblast starts with 9 additional stages"
+      },
+      "goal": "Energy Shield, chaos resistance and a wider blast.",
+      "passive_notes": "Melding and Insightfulness are Energy Shield. Roil is 25% more spell area for 10% less area damage, a good trade here.",
+      "gear_priorities": [
+        "Energy Shield on all four armour pieces.",
+        "Chaos resistance on rings and amulet.",
+        "+4 levels on the staff (item level 55).",
+        "Cast Speed."
+      ],
+      "notes": [
+        "Buttons: 2 in maps, 3 on bosses.",
+        "Last ascendancy: Apex of the Moment. Enemies near you are slowed by 20%.",
+        "One full blast hits a normal monster of level 78 for 146,430 against 23,118 life. The shortest hold, 0.49 seconds, is five stages: 81,829 damage and 3.8 metres.",
+        "The page shows our estimate of 89,869 damage per second on a standing boss. With Inevitable Agony about 108,964; with one blast in four lost 67,402, by our own sums. With a +3 staff 78,176, in Path of Building, read with our own script.",
+        "Twelve monsters over 4 metres: 1.8 seconds from key press with the orb and a hold of about 0.7 seconds, longer if unsure, 1.6 if they run at you, by our own simulation. A full ten stages costs only 0.1 to 0.2 seconds more and needs no timing.",
+        "Mana: about 97 per second spent on a boss against 128 regenerated, by our own sum with the cast speed rule. With Inevitable Agony (204 a cast) about 110.",
+        "3 Spirit is left over.",
+        "Defence: effective hit pool 25,758, largest physical hit 12,454, chaos resistance 67%. Without Phased Form 18,084 and 8,718, in Path of Building, read with our own script.",
+        "Layers we tried: the Enfeeble aura in place of Elemental Conflux gives 28,195 and 13,686, in Path of Building, read with our own script, and costs a sixth of the damage. Chaos Inoculation does not work with Heavy Buffer."
+      ],
+      "estimates": {
+        "boss_dps": {
+          "value": 89869,
+          "source": "One full Flameblast: 146,430 average hit on the page's boss, from Path of Building with ten stages set (its own custom line 'starts with 9 additional stages'; gem text: 75% more damage per stage, 10 maximum stages). Channel: 10 stages / 10.76 per second = 0.929 s. Added by us: 0.6 s end animation (gem data, channel_skill_end_animation_duration_override_ms 600) and 0.1 s to press again. Sum: 146,430 / (0.929 + 0.7) = 89,869. Standing boss. Not counted: Hourglass, Inevitable Agony, Solar Orb, Ignite, Shock, flasks. Elemental Conflux is its average over the three elements. If each stage is worth less than read (7.75 times instead of 8.5): 81,940."
+        }
       }
     },
     {
       "id": "maps-late",
       "label": "Maps, tier 15",
       "level": 90,
-      "goal": "Farm Tier 15 with one key.",
-      "passive_notes": "Illuminated Crown raises the Energy Shield of your helmet by 70%. The nodes before Touch the Arcane give Arcane Surge on critical hits, and the notable makes it 40% stronger. Direct Approach only works on unique enemies, so it is for bosses.",
-      "gear_priorities": [
-        "+4 lightning spell levels and more Spell Damage on the wand.",
-        "+3 spell levels on the amulet.",
-        "Mana on helmet, gloves, rings and belt.",
-        "Chaos resistance on body, amulet, one ring and belt."
-      ],
-      "notes": [
-        "Buttons: 1.",
-        "Magnified Area II takes the fifth socket: more reach and more hits per ball. The page figure does not show that gain.",
-        "Mana: 228 per second against 379; about 271 with the Hourglass averaged in. With nothing to hit, and no Arcane Surge, it is 230 against 282 (in Path of Building, read with our own script).",
-        "Defence: effective hit pool 35,199, largest physical hit 16,497, chaos resistance 75%. Without counting Phased Form it is 24,556 and 11,548 (in Path of Building, read with our own script)."
-      ],
       "passives": [
-        "Illuminated Crown",
-        "Touch the Arcane",
-        "Direct Approach"
+        13537,
+        49455,
+        59362,
+        62677,
+        46554,
+        50816,
+        37974,
+        62230,
+        19355,
+        56703,
+        28839,
+        56762
       ],
       "ascendancy": [],
       "quest": [],
       "skills": [
         {
-          "gem": "Ball Lightning",
+          "gem": "Flameblast",
           "level": 20,
           "supports": [
-            "Heavy Projectiles II",
-            "Considered Casting",
-            "Lightning Attunement",
+            "Controlled Destruction",
+            "Fire Attunement",
+            "Elemental Focus",
             "Efficiency II",
-            "Magnified Area II"
+            "Rapid Casting II"
           ],
-          "note": "Held, and your only key. Cast it so the slow ball passes through the target. You can walk while casting.",
+          "note": "Hold, then let go. In packs hold about 1 second up to level 65 and about 0.7 in maps, longer if unsure: a full ten stages costs only 0.1 to 0.2 seconds more and needs no timing. On bosses hold all ten stages. You can walk slowly while you hold.",
           "main": true,
           "label": "Main button"
         },
         {
-          "gem": "Archmage",
-          "level": 20,
-          "supports": [],
-          "note": "Automatic, 100 Spirit. Extra lightning damage from your maximum Mana, paid for with a higher mana cost per cast.",
-          "label": "Automatic"
-        },
-        {
-          "gem": "Mana Remnants",
+          "granted": "Solar Orb",
           "level": 20,
           "supports": [
-            "Abundant Remnants II",
-            "Harmonic Remnants II"
+            "Controlled Destruction",
+            "Fire Attunement",
+            "Elemental Focus"
           ],
-          "note": "Automatic, 30 Spirit. Shocked enemies that die, or that you critically hit, drop mana orbs. Walk over them.",
+          "note": "Comes with the Pyrophyte Staff, costs no mana, lasts 10 seconds. Throw it into the pack, then target it with Flameblast. On bosses it is optional.",
+          "label": "Second button"
+        },
+        {
+          "gem": "Elemental Conflux",
+          "level": 20,
+          "supports": [],
+          "note": "Automatic, 60 Spirit. Every 8 seconds it strengthens one element at random; one time in three that is fire.",
           "label": "Automatic"
         },
         {
           "gem": "Arctic Armour",
           "level": 20,
           "supports": [
-            "Controlled Destruction",
-            "Freeze",
-            "Cold Attunement"
+            "Clarity II"
           ],
-          "note": "Automatic, 30 Spirit. Melee attackers that hit you are chilled hard and build toward Freeze. It does nothing against ranged hits and does not change the largest hit you survive.",
+          "note": "Automatic, 30 Spirit plus the cost of Clarity, which is there for mana regeneration.",
           "label": "Automatic"
+        },
+        {
+          "granted": "Inevitable Agony",
+          "level": 20,
+          "supports": [],
+          "note": "Bosses only, every 12 seconds. Granted by Inevitability. It stores 25% of your hit damage and deals it at the end. Not in the printed figures.",
+          "enabled": false,
+          "label": "Boss button"
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nStorm Song\nGalvanic Wand\nItem Level: 82\nSockets: S\nRune: Greater Storm Rune\n+4 to Level of all Lightning Spell Skills\n49% more Spell Damage\nGain 26% of Damage as Extra Lightning Damage\n66% increased Critical Hit Chance for Spells\n54% increased Mana Regeneration Rate",
-          "advice": "The biggest upgrade in maps. Add Critical Hit Chance for Spells: it feeds shocks, Arcane Surge and Mana Remnants."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nPale Whisper\nTasalian Focus\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\n+85 to maximum Energy Shield\n96% increased Energy Shield\n20% more Spell Damage\n66% increased Critical Hit Chance for Spells",
-          "advice": "As before, plus Critical Hit Chance for Spells."
+          "item": "Rarity: RARE\nLong Burn\nPyrophyte Staff\nItem Level: 82\nSockets: S S\nRune: Greater Desert Rune\nRune: Greater Desert Rune\nImplicits: 1\nGrants Skill: Level 20 Solar Orb\n+4 to Level of all Fire Spell Skills\n72% more Spell Damage\n35% increased Cast Speed\n80% increased Mana Regeneration Rate",
+          "advice": "+4 levels, more Spell Damage, Cast Speed and Mana Regeneration. With +3 levels you still reach the boss target."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 82\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+85 to maximum Energy Shield\n96% increased Energy Shield\n+38% to Fire Resistance\n+21% to Chaos Resistance",
-          "advice": "Energy Shield first, then fire and chaos resistance."
+          "item": "Rarity: RARE\nDusk Shroud\nSacramental Robe\nItem Level: 82\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 1\n22% increased Energy Shield Recharge Rate\n+88 to maximum Energy Shield\n98% increased Energy Shield\n+38% to Fire Resistance\n+38% to Cold Resistance",
+          "advice": "The robe with the most Energy Shield, plus a resistance. Use the rune sockets for what you lack."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nRune Crest\nAncestral Tiara\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+85 to maximum Energy Shield\n96% increased Energy Shield\n+38% to Cold Resistance\n+157 to maximum Mana",
-          "advice": "Energy Shield, cold resistance and Mana. Illuminated Crown makes the helmet your best Energy Shield slot at level 90."
+          "item": "Rarity: RARE\nRune Crest\nAncestral Tiara\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\n+68 to maximum Energy Shield\n88% increased Energy Shield\n+38% to Cold Resistance\n+39% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nGrim Clutches\nSirenscale Gloves\nItem Level: 82\nSockets: S\nRune: Greater Glacial Rune\n+85 to maximum Energy Shield\n96% increased Energy Shield\n+38% to Lightning Resistance\n+157 to maximum Mana",
-          "advice": "Energy Shield, lightning resistance and Mana."
+          "item": "Rarity: RARE\nGrim Clutches\nSirenscale Gloves\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\n+56 to maximum Energy Shield\n86% increased Energy Shield\n+38% to Fire Resistance\n+39% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nGale Trail\nSekhema Sandals\nItem Level: 82\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+85 to maximum Energy Shield\n+38% to Lightning Resistance\n96% increased Energy Shield",
-          "advice": "Movement speed, both Energy Shield modifiers and lightning resistance."
+          "item": "Rarity: RARE\nGale Trail\nSekhema Sandals\nItem Level: 82\nSockets: S\nRune: Greater Iron Rune\n30% increased Movement Speed\n+57 to maximum Energy Shield\n86% increased Energy Shield\n+39% to Lightning Resistance",
+          "advice": "Movement speed first, then Energy Shield and a resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+14 to Spirit\n+3 to Level of all Spell Skills\n41% increased maximum Energy Shield\n+48 to Spirit\n+21% to Chaos Resistance\n54% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet with + to Spirit. Without that modifier you cannot run Arctic Armour and Mana Remnants beside Archmage."
+          "item": "Rarity: RARE\nHex Locket\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+14 to Spirit\n+2 to Level of all Spell Skills\n38% increased Spell Damage\n42% increased maximum Energy Shield\n20% increased Cast Speed\n+21% to Chaos Resistance",
+          "advice": "The only piece listed with five modifiers. The fifth, Spell Damage, is a bonus: without it the boss figure is 128,978 at level 90, in Path of Building, read with our own script."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\n+38% to Cold Resistance\n+157 to maximum Mana\n+21% to Chaos Resistance\n54% increased Mana Regeneration Rate",
-          "advice": "Ruby Ring with mana, cold and chaos resistance, and Mana Regeneration."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\n32% increased Fire Damage\n+150 to maximum Mana\n18% increased Cast Speed\n+21% to Chaos Resistance",
+          "advice": "Fire Damage, mana, Cast Speed and chaos resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+27% to Lightning Resistance\n+38% to Fire Resistance\n+157 to maximum Mana\n54% increased Mana Regeneration Rate\n37% increased Lightning Damage",
-          "advice": "Topaz Ring with mana, fire resistance and Mana Regeneration. Add chaos resistance in early maps and Lightning Damage late."
+          "item": "Rarity: RARE\nStorm Band\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+27% to Cold Resistance\n32% increased Fire Damage\n+150 to maximum Mana\n+21% to Chaos Resistance\n55% increased Mana Regeneration Rate",
+          "advice": "Sapphire Ring with Fire Damage, mana, chaos resistance and Mana Regeneration."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+130 to maximum Life\n+38% to Cold Resistance\n+115 to maximum Mana\n+21% to Chaos Resistance",
-          "advice": "Life, mana, cold and chaos resistance."
+          "item": "Rarity: RARE\nTide Cord\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+66 to maximum Energy Shield\n+118 to maximum Mana\n+38% to Fire Resistance\n+38% to Cold Resistance",
+          "advice": "Mana, Energy Shield and resistances."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
-          "advice": "Instant help for your life. It does not refill Energy Shield."
+          "advice": "Life flask. It does not refill Energy Shield."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
-          "advice": "For the fast part of the Hourglass, or after a long fight."
+          "advice": "Mana flask, for long fights."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-          "advice": "Thawing Charm against Freeze."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
+          "advice": "Thawing Charm against Freeze: a Freeze costs you the charge."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-          "advice": "Stone Charm against Stun."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
+          "advice": "Stone Charm against Stun, for the same reason."
         },
         {
           "slot": "Charm 3",
-          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
-          "advice": "Amethyst Charm against chaos damage."
+          "item": "Rarity: MAGIC\nTopaz Charm\nItem Level: 70",
+          "advice": "Topaz Charm against lightning."
         }
       ],
       "config": {
-        "conditionEnemyShocked": true,
-        "conditionShockedEnemyRecently": true,
-        "conditionCritRecently": true
+        "customMods": "Flameblast starts with 9 additional stages"
+      },
+      "goal": "The fifth support and the last cast speed.",
+      "passive_notes": "Patient Barrier is 50% increased Energy Shield. The remaining points are cast speed.",
+      "gear_priorities": [
+        "+4 levels and more Spell Damage on the staff.",
+        "Cast Speed.",
+        "Energy Shield.",
+        "+3 to Level of all Spell Skills on the amulet."
+      ],
+      "notes": [
+        "Buttons: 2 in maps, 3 on bosses.",
+        "One full blast hits a normal Tier 15 monster for 213,205 against 24,852 life, and a blue one has 49,704 by our assumption of twice the life. The shortest hold, 0.49 seconds, is five stages: 119,144 damage, which kills both, over 3.8 metres.",
+        "Twelve monsters over 4 metres: 1.8 seconds from the orb key with a hold of about 0.7 seconds, longer if unsure, or 1.2 if the damage lands as you let go. A full ten stages costs only 0.1 to 0.2 seconds more and needs no timing. If they run at you, Flameblast alone takes 1.5 seconds. With a bare tap most standing packs need a second blast: 2.4 seconds on average. All by our own simulation. A blue pack takes the same.",
+        "The page shows our estimate of 138,541 damage per second on a boss that stands still: 213,205 / (0.84 + 0.7) seconds. Path of Building prints more, because it leaves out the end animation. Nothing else is counted: no Inevitable Agony, orb, Hourglass or flask.",
+        "With Inevitable Agony about 168,100, with Solar Orb instead about 146,688 (each pulse hits for 18,552 every 1.4 seconds), by our own sums. A boss that costs you one blast in four: 103,906.",
+        "Staffs: with +3 levels 120,590; with +3, 62% more Spell Damage, 31% Cast Speed and no Mana Regeneration 112,743, and the mana still holds without Inevitable Agony; with it about 85 seconds; the lucky one under Endgame 182,099. Amulets: with no Spell Damage 128,978, with +1 levels 120,590. All in Path of Building, read with our own script.",
+        "Mana: about 125 per second spent on a boss against 151 regenerated, by our own sum with the cast speed rule: 193 for each full blast. With Inevitable Agony (227 a cast) about 139. Solar Orb costs nothing. It does not run out.",
+        "Defence: effective hit pool 34,395, Energy Shield 10,149, largest physical hit 16,137, chaos resistance 75%. Without Phased Form 23,994 and 11,296, in Path of Building, read with our own script. The Enfeeble aura in place of Elemental Conflux gives 37,754 and 17,733, in Path of Building, read with our own script, and costs a sixth of the damage.",
+        "That is more defence than you need for Tier 15. More damage would not kill packs faster, so the points went into Energy Shield.",
+        "4 Spirit is left over, too little for anything."
+      ],
+      "estimates": {
+        "boss_dps": {
+          "value": 138541,
+          "source": "One full Flameblast: 213,205 average hit on the page's boss, from Path of Building with ten stages set (its own custom line 'starts with 9 additional stages'; gem text: 75% more damage per stage, 10 maximum stages). Channel: 10 stages / 11.92 per second = 0.839 s. Added by us: 0.6 s end animation (gem data, channel_skill_end_animation_duration_override_ms 600) and 0.1 s to press again. Sum: 213,205 / (0.839 + 0.7) = 138,541. Standing boss. Not counted: Hourglass, Inevitable Agony, Solar Orb, Ignite, Shock, flasks. Elemental Conflux is its average over the three elements. If each stage is worth less than read (7.75 times instead of 8.5): 126,317."
+        }
       }
     }
-  ]
+  ],
+  "class": "Sorceress",
+  "tagline": "Hold, let go, and the pack is gone. Flameblast charges in about a second, and a Solar Orb decides where it goes off.",
+  "summary": [
+    "Sundial is a fire caster built around Flameblast. You hold the key while ten stages build up, then let go. Each stage is 75% more damage and a wider circle. The build charges all ten in 0.84 seconds at level 90, and the full blast reaches 7.5 metres.",
+    "The staff brings the second half: Solar Orb. Drop it into a pack and Flameblast goes off around the orb instead of around you. The orb costs no mana. On bosses a third key, the Chronomancer's Inevitable Agony, collects a quarter of your hits and deals it again 12 seconds later.",
+    "At level 90 a full Flameblast hits a normal Tier 15 monster for 213,205 against 24,852 life. Our estimate for a pinnacle boss that stands still is 138,541 damage per second with Flameblast alone. The effective hit pool is 34,395, counting Phased Form. Flameblast needs level 52. Until then you play Firebolt and Living Bomb. Choose it if you like one big release. Do not choose it if you want to strike the moment you press a key."
+  ],
+  "buttons": {
+    "maps": "2",
+    "bosses": "3",
+    "maps_detail": "Solar Orb into the pack, then hold and release Flameblast. If you already stand in the pack, or it is running at you, Flameblast alone is enough. Before level 52: Living Bomb, then held Firebolt. Everything else is automatic.",
+    "bosses_detail": "Hold and release Flameblast. Inevitable Agony every 12 seconds (from level 65) adds about 21% at level 90 by our estimate: 168,100 instead of 138,541. Solar Orb every 10 seconds adds about 6% (146,688) and lets you stand away from the boss. Both are optional: the boss figure on the page counts neither. Until level 65 there are two keys. You also aim, dodge and use flasks."
+  },
+  "how_it_works": [
+    {
+      "title": "Ten stages in about a second",
+      "text": "Flameblast gains a stage every 0.25 seconds at base. Cast speed shortens that: 1.18 seconds for all ten at level 53, 1.02 at 65 and 0.84 at 90. The gem gives 75% more damage per stage, so ten stages deal 8.5 times the first number on the gem. Since patch 1.0 it has no cooldown."
+    },
+    {
+      "title": "Release early in packs",
+      "text": "You cannot let go at once: the gem data sets a shortest channel of 0.49 seconds. At level 90 that tap is five stages, 119,144 damage and 3.8 metres. It kills every normal and blue Tier 15 monster inside, but it is a little too small for a pack spread over 4 metres. Hold about 1 second up to level 65 and about 0.7 seconds in maps. If unsure, hold longer: a full ten stages costs only 0.1 to 0.2 seconds more and needs no timing, and your mana allows it. Tap only for small groups. Always hold all ten stages for bosses and tough rares."
+    },
+    {
+      "title": "The orb decides where",
+      "text": "Solar Orb comes with the Pyrophyte Staff. Its text says Flameblast can target it to be centred on the orb. In our own simulation twelve monsters standing over a 4 metre radius are dead 1.8 seconds after you press the orb key at levels 90 and 78, 2.0 at 65 and 2.2 at 60 and 53. That counts the whole 0.6 second end animation before the damage. If the damage comes at the moment you let go, it is 0.6 seconds less."
+    },
+    {
+      "title": "The Hourglass",
+      "text": "Quicksand Hourglass runs by itself. It swings between up to 60% increased Skill Speed and up to 60% increased Area of Effect over 20 seconds. Path of Building does not calculate it, so no figure here counts it. With the average of both, the level 90 boss figure would be 145,812, and 152,472 in the fastest second, in Path of Building, read with our own script."
+    },
+    {
+      "title": "Mana and Efficiency II",
+      "text": "Cast speed also raises what Flameblast costs: the gem text says so. Path of Building shows too low a cost, so do not trust its number. At level 90 a full blast costs 193 mana with Efficiency II, by our own sum: 125 per second on a boss against 151 regenerated. With Magnified Area II in its place you would spend 270 and run dry in nine seconds. Keep Efficiency II in."
+    },
+    {
+      "title": "Inevitable Agony",
+      "text": "Cast it on the boss. For 12 seconds it stores 25% of the damage your hits deal. Then the boss loses that much life at once. It works on every hit, needs no luck, and takes about 0.25 seconds to cast. A new cast right after the old one ends keeps it going. If the boss leaves or turns immune before the 12 seconds are over, the stored damage may be lost."
+    },
+    {
+      "title": "Fire Resistance is covered",
+      "text": "Breath of Fire, Cremation, Stormcharged and the nodes before them penetrate 65% Fire Resistance from Act 4 on. A pinnacle boss has 50%, so a curse or Exposure would add nothing to Flameblast there. That is why the Spirit goes into Elemental Conflux."
+    },
+    {
+      "title": "Elemental Conflux",
+      "text": "Every 8 seconds it picks an element at random. When it is fire you deal far more. On average it adds 20% at level 90: the boss figure is 115,451 while another element is up and 184,722 while it is fire, in Path of Building, read with our own script."
+    },
+    {
+      "title": "No critical hits, no Ignite",
+      "text": "Controlled Destruction and Elemental Focus are 30% and 25% more damage. They forbid critical hits and Ignite. You lose little: Flameblast has an 8% critical hit chance at base. If you want a large Ignite, put Considered Casting in place of Elemental Focus: the hits alone then give 136,422, in Path of Building, read with our own script, with the Ignite on top."
+    }
+  ],
+  "strengths": [
+    "A normal or blue Tier 15 monster dies to one blast. The full one is more than eight times a normal monster's life.",
+    "The boss figure keeps a wide margin with ordinary gear: 120,590 with a +3 staff and 120,590 with a +1 amulet at level 90, in Path of Building, read with our own script. The target was 100,000.",
+    "No Shock, curse, flask, critical hit or cooldown is behind the boss figure.",
+    "The full blast reaches 7.5 metres, so a boss that walks rarely leaves it.",
+    "Effective hit pool of 9,828 at level 53, 12,594 at 60, 14,520 at 65, 25,758 at 78 and 34,395 at 90.",
+    "Mana lasts: on a boss you regenerate more than you spend at every stage from level 60, with every key in use. At level 53 you lose about 1.5 per second and run dry after about seven minutes.",
+    "No unique is needed."
+  ],
+  "weaknesses": [
+    "Nothing happens until you let go. You are slowed by up to 70% while you hold, and a Stun or a Freeze may cost you the whole charge.",
+    "After each blast an end animation of 0.6 seconds follows. Dodging cuts your time on the boss.",
+    "Levels 1 to 51 are a different build: Firebolt and Living Bomb.",
+    "Levels 52 to 64 are the fragile part. The charge is at its longest, 1.2 seconds for all ten stages, and in Act 4 your Stun Threshold is at its lowest. Charge before the monsters arrive, not among them.",
+    "Thin defence early: an effective hit pool of 472 at level 15, 1,404 at 31 and 5,442 at 45.",
+    "No Armour, Evasion or block. Energy Shield is the only layer besides Phased Form. The largest physical hit you survive is 8,300 at level 65, 12,454 at 78 and 16,137 at 90.",
+    "Those figures count Phased Form's 30% in full, but that damage still arrives 4 seconds later. Without it they are 5,810, 8,718 and 11,296, and the effective hit pool 10,112, 18,084 and 23,994. At level 53 and 60 the pool without it is 6,483 and 8,888, in Path of Building, read with our own script.",
+    "Chaos resistance is 0% until Act 5 and 13% in Act 6.",
+    "Elemental Conflux is random. While it favours another element the boss figure is a sixth lower.",
+    "No printed figure counts the Hourglass, so the page does not show what makes the ascendancy worth taking."
+  ],
+  "originality": "Flameblast is not new. Our research counts 141 self-found characters using it, and 54% of them wear Radiance, a unique staff. We found no Chronomancer among the published Flameblast builds in our notes, but we did not search every site. The staff-granted Solar Orb as the centre of the blast is in the gem's own text, so others will use it. What is ours is the mix: no unique, all ten stages in about a second through cast speed, and Inevitable Agony on top of few, very large hits.",
+  "evidence": "Read from game data: the texts and numbers of Flameblast, Solar Orb, Living Bomb, Firebolt, the supports and every Chronomancer passive. From Path of Building: every hit, cast speed, mana and defence figure, with ten stages set by hand. The boss figures are our own sums from those. Pack times come from our own simulation. Not proven on the ladder: this combination.",
+  "verify_in_game": [
+    {
+      "claim": "Ten stages deal 8.5 times the first stage's damage.",
+      "status": "inferred",
+      "if_false": "Path of Building counts it so. If the first stage is already in the gem's number, it is 7.75 times: 126,317 on the boss at level 90, 81,940 at level 78 and 39,686 at level 65, by our own sum. The figures at 65 and 90 are still above the targets."
+    },
+    {
+      "claim": "After you let go there is a 0.6 second end animation, and cast speed does not shorten it.",
+      "status": "inferred",
+      "if_false": "The figure is in the gem data. If it can be shortened or cancelled, you do more damage than the page says: up to 227,073 on the boss at level 90 without it, by our own sum."
+    },
+    {
+      "claim": "The damage may come as late as the end of that animation.",
+      "status": "unverified",
+      "if_false": "Our pack times assume the worst case. If it lands at once, take 0.6 seconds off."
+    },
+    {
+      "claim": "Flameblast goes off around a Solar Orb you target, from a distance.",
+      "status": "inferred",
+      "if_false": "The gem text says it can. If the reach is short, walk into the pack while you charge, or let it come to you: 1.5 seconds from key press if it runs at you at 3 to 5 metres per second."
+    },
+    {
+      "claim": "You can keep holding at ten stages and choose when to let go.",
+      "status": "unverified",
+      "if_false": "If it fires by itself at ten stages, start the charge later. No figure here depends on holding longer."
+    },
+    {
+      "claim": "Inevitable Agony works on a pinnacle boss and stores the full 25%.",
+      "status": "inferred",
+      "if_false": "The text has no exception for bosses. If it fails, leave it out. The page's figure does not count it."
+    },
+    {
+      "claim": "A Stun or a dodge in the middle of a charge wastes it.",
+      "status": "unverified",
+      "if_false": "No text says whether the charge is lost or goes off early. If it goes off early, you only lose the missing stages. Assume the worst and start with fewer stages when something is next to you."
+    },
+    {
+      "claim": "The late damage from Phased Form does not restart the wait before your Energy Shield recharges.",
+      "status": "unverified",
+      "if_false": "Then the recharge starts up to 4 seconds later after each hit. Step back for longer before the next pack, and use your life flask for the late part if Energy Shield is gone."
+    },
+    {
+      "claim": "Cast speed raises Flameblast's mana cost in full.",
+      "status": "inferred",
+      "if_false": "The gem text says modifiers to cast speed also affect its cost. If it is less, you have mana to spare and can try Magnified Area II in place of Efficiency II."
+    },
+    {
+      "claim": "Quicksand Hourglass speeds up the charge.",
+      "status": "inferred",
+      "if_false": "It grants Skill Speed, and Flameblast scales with cast speed. If it does nothing, you lose nothing that is printed."
+    },
+    {
+      "claim": "Elemental Conflux picks each of the three elements equally often.",
+      "status": "inferred",
+      "if_false": "The gem says randomly. With no help from it at all the boss figure is 115,451 at level 90 and 36,887 at level 65, in Path of Building, read with our own script."
+    },
+    {
+      "claim": "Living Bomb explodes when Firebolt kills its carrier.",
+      "status": "confirmed",
+      "if_false": "It is in the gem text. If it disappoints, hold Firebolt alone; packs take about twice as long."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "Pyrophyte Staff with +4 or more to Level of all Fire Spell Skills",
+      "why": "The largest single upgrade, and the base carries Solar Orb. Optional."
+    },
+    {
+      "item": "Solar Amulet with + to Level of all Spell Skills",
+      "why": "It is the base for the Spirit, and each level counts for Flameblast. Optional."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Weapon 1",
+      "steps": [
+        "Use an Ashen Staff for Firebolt until level 52, then a Pyrophyte Staff (from level 16) for Solar Orb. Keep a white Pyrophyte Staff ready before you change.",
+        "Look for + to Level of all Fire Spell Skills: +2 from item level 18, +3 from 36, +4 from 55, +5 from 78.",
+        "Then more Spell Damage: 51-57% from item level 33, 67-76% from 60, 77-87% from 70.",
+        "Suffixes: Cast Speed first, then Mana Regeneration Rate.",
+        "Use an Orb of Transmutation and an Orb of Augmentation on white staves, and a Regal Orb when one of the two shows.",
+        "Socket Desert Runes, later Greater ones."
+      ]
+    },
+    {
+      "slot": "Amulet",
+      "steps": [
+        "Solar Amulet for its Spirit. You need it: 110 is reserved from Act 6.",
+        "+ to Level of all Spell Skills: +1 from item level 10, +2 from 41, +3 from 75.",
+        "Then Cast Speed, increased maximum Energy Shield or Spell Damage."
+      ]
+    },
+    {
+      "slot": "Armour",
+      "steps": [
+        "Take the base with the most Energy Shield you can wear.",
+        "Flat and increased Energy Shield first, then a resistance.",
+        "Use rune sockets for the resistance you lack. Once they are capped, use Iron Runes."
+      ]
+    },
+    {
+      "slot": "Rings and belt",
+      "steps": [
+        "Rings: resistances and mana, then Cast Speed and increased Fire Damage. In Acts 4 to 6 take life instead of mana on Ring 1.",
+        "Belt: life and Stun Threshold with a resistance in Acts 4 and 5; from Act 6 flat maximum Energy Shield, mana and resistances.",
+        "In maps put chaos resistance on both rings and the amulet. It reaches 75% at level 90."
+      ]
+    },
+    {
+      "slot": "Gems",
+      "steps": [
+        "Jeweller's Orbs go to Flameblast first. You want four sockets when you change to it: Efficiency II is one of the four and must not wait.",
+        "Cut Flameblast from an uncut gem of level 13 or higher. It needs level 52 and 92 Intelligence."
+      ]
+    }
+  ],
+  "endgame": {
+    "atlas": "Favour dense content where enemies run at you, such as Breach: one blast covers a circle up to 15 metres across. Avoid less area, reduced Energy Shield recovery and monsters that are resistant to fire.",
+    "upgrades": [
+      "A lucky staff: +5 levels, 93% more Spell Damage and 45% Cast Speed. The full hit becomes 275,277 and the boss figure 182,099, in Path of Building, read with our own script.",
+      "+3 to Level of all Spell Skills on the amulet: 245,324 and 159,413, in Path of Building, read with our own script.",
+      "Concentrated Area in place of Rapid Casting II before a boss arena: 173,367 on the boss, in Path of Building, read with our own script, but the circle shrinks to 5.3 metres. That is a gem change outside combat, not a button.",
+      "Considered Casting in place of Rapid Casting II: 163,628 on the boss, in Path of Building, read with our own script. All ten stages then take 1.06 seconds. Mana holds with either.",
+      "Passive points after 90: a jewel socket, then more Cast Speed."
+    ],
+    "pinnacle": "Cast Inevitable Agony first. Charge while the boss recovers, let go, and walk while it winds up. A smaller blast is better than a lost one: if you always let go after five stages, the figure is still about 100,000, by our own sum. If one blast in four is lost to dodging it is about 104,000. Every slam you see coming must be dodged: 16,137 is the largest physical hit you survive, and 30% of it comes 4 seconds later. Do not take a second one then."
+  }
 }
