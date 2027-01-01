@@ -11,7 +11,7 @@ Working notes for whoever picks this up next. Every ascendancy now has a publish
 
 ## Damage-first rework
 
-The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Five builds are reworked on branch `damage-first-rework`; the other 21 wait for the guild leader's answer. Check a build with `tools/check_targets.py <slug>`.
+The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Acolyte of Chayula, Knight and Warbringer are reworked and published. The reworked Lich (Curse Breaker) is finished but held back on local branch `lich-curse-breaker` until someone tests it at level 41. The other 21 have not been reworked. Check a build with `tools/check_targets.py <slug>`.
 
 ## Builds
 
@@ -19,13 +19,13 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 
 | Build | State |
 |---|---|
-| infiltrator (Gas and Spark) | Reworked for damage on 2026-12-31, reviewed, not pushed |
-| lich (Curse Breaker) | Reworked for damage on 2026-12-31, reviewed, not pushed. Rests on Hexblast detonating Blasphemy curses, untested in 1.0; the guide says to test it at level 41 |
+| infiltrator (Gas and Spark) | Published. Reworked for damage on 2026-12-31 |
+| lich (Curse Walker) | Published (the old guide). Its rework, Curse Breaker, is held back: it rests on Hexblast detonating Blasphemy curses, untested in 1.0 |
 | martial-artist (Bell Ringer) | Published |
-| acolyte-of-chayula (Purple Fissure) | Reworked for damage on 2026-12-31, reviewed, not pushed |
+| acolyte-of-chayula (Purple Fissure) | Published. Reworked for damage on 2026-12-31 |
 | infernalist (Ember Pack) | Published. The review found it is a variant of the ladder's standard Infernalist, not an original chassis; the guide says so |
 | oracle (Totem Grove Oracle) | Published. One button from level 52; a two-button mace character before that |
-| knight (Hammer and Squire) | Reworked for damage on 2026-12-31, reviewed, not pushed. Leap Slam timing is unpublished; the level 90 boss figure needs about a fifth of the Aftershocks to land |
+| knight (Hammer and Squire) | Published. Reworked for damage on 2026-12-31. Leap Slam timing is unpublished; the level 90 boss figure needs about a fifth of the Aftershocks to land |
 | witchhunter (Chain-Reaction Inquisitor) | Published. One held key |
 | invoker (Bonefire Comet) | Published. The trigger loop rests on one untested reading of the game data (a skeleton that burns itself to death counts as a kill); the guide says to test it at level 26 |
 | deadeye (Frostmark Archer) | Published. One held key |
@@ -37,7 +37,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 | amazon (Weak Point Javelin) | Published. One held key; an optional mark on bosses. Elemental Surge was tested and left out |
 | tactician (Rank and File) | Published. Nothing pressed from level 26. The swarms reach only 4 metres, so the character stands in the crowd. Nobody has confirmed it clears tier 15 |
 | chronomancer (Slow Thunder) | Published. One held key. The page figure counts one orb; whether several orbs strike the same boss is untested |
-| warbringer (Wall Breaker) | Reworked for damage on 2026-12-31, reviewed, not pushed. The level 90 boss figure rests on Fortifying Cry supplying the Shield Wave (inferred) or on the doubled wall (inferred); with neither it is about 61,000 per second |
+| warbringer (Wall Breaker) | Published. Reworked for damage on 2026-12-31. The level 90 boss figure rests on Fortifying Cry supplying the Shield Wave (inferred) or on the doubled wall (inferred); with neither it is about 61,000 per second |
 | ritualist (Stormblood Leaper) | Published. One held key. Nearly all damage is bleeding that counts lightning through one passive; if that fails in game the fallback is well under half |
 | assassin (Shade Chorus) | Published. One held key. The page figure is the character's own strikes; the total with seven Shades is a hand estimate and rests on a dagger modifier Path of Building does not count |
 | gemling-legionnaire (Tar Wyvern) | Published. One held key. The page figure (89,266) assumes a volley pace nobody has timed; the worst case is about 28,000, and the guide gives a level 31 test and a crossbow fallback (47,096) |

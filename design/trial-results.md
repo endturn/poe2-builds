@@ -1,5 +1,7 @@
 # Trial results: Infiltrator, Lich, Acolyte of Chayula
 
+The reworked Lich is not published yet: the site keeps the old Lich guide until someone confirms at level 41 that Hexblast detonates Blasphemy curses. The Lich figures below are for the unpublished rework.
+
 2026-12-31. Old and new specs were compiled with the same compiler. Nothing has been play-tested.
 
 | | Infiltrator old | new | Lich old | new | Acolyte old | new |
