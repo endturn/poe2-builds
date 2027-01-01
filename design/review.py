@@ -40,7 +40,40 @@ def texts(v):
             yield from texts(x)
 
 
+def support_categories(data):
+    """Each support gem's categories, from Path of Building's data. A skill takes one per category."""
+    found = {}
+    for path in sorted(data.glob("sup_*.lua")):
+        for block in re.split(r'\nskills\["', path.read_text(encoding="utf-8"))[1:]:
+            name = re.search(r'\n\tname = "([^"]+)"', block)
+            family = re.search(r"\n\tgemFamily = \{(.*?)\}", block)
+            if name and family:
+                found.setdefault(name[1], set()).update(re.findall(r'"([^"]+)"', family[1]))
+    return found
+
+
+def gem_rules(stage, categories):
+    """Two game rules the compiler does not check (Path of Building drops a support silently)."""
+    gems = []
+    for skill in stage.get("skills") or []:
+        if skill.get("calc_only"):
+            continue
+        supports = [x for x in skill.get("supports") or [] if isinstance(x, str)]
+        for i, one in enumerate(supports):
+            for other in supports[i + 1:]:
+                shared = categories.get(one, set()) & categories.get(other, set())
+                if shared or one == other:
+                    yield f"{skill.get('gem') or skill.get('granted')}: {one} and {other} cannot share a skill ({', '.join(sorted(shared)) or 'same gem'})"
+        if skill.get("gem"):
+            gems.append(skill["gem"])
+    for gem in sorted({g for g in gems if gems.count(g) > 1}):
+        yield f"{gem} is socketed twice; the game allows one copy of a skill gem (patch 0.3.0)"
+
+
+CATEGORIES = support_categories(root / ".cache/pob/repo/src/Data/Skills")
 problems = []
+if not CATEGORIES:
+    problems.append("no support gem data under .cache/pob: gem rules not checked")
 print(f"== {slug}: {spec.get('name')} ({spec.get('class')} / {spec.get('ascendancy')})")
 print("tagline:", spec.get("tagline"))
 print("buttons:", json.dumps(spec.get("buttons"), ensure_ascii=False))
@@ -99,6 +132,7 @@ for st in spec["stages"]:
         if p["ascendancy_used"] != p["ascendancy_available"]:
             problems.append(f"{sid}: ascendancy points {p['ascendancy_used']}/{p['ascendancy_available']}")
     print(line)
+    problems += [f"{sid}: {text}" for text in gem_rules(st, CATEGORIES)]
     for sk in st.get("skills", []):
         name = sk.get("gem") or ("granted:" + sk.get("granted", "?"))
         sups = [(x if isinstance(x, str) else x.get("gem")) for x in sk.get("supports", [])]

@@ -138,6 +138,12 @@ Skills and damage:
 
 - **Supports that do nothing.** A support must apply to the skill it sits in. Check the
   compiled result (`out/<slug>/<slug>.json`) per skill, and read the support's text.
+- **Gems the game does not allow.** Since patch 0.3.0 the same skill gem cannot be socketed
+  twice, so one skill cannot have a map version and a boss version. Two supports of the same
+  category (Expand and Magnified Area II, for example) cannot share a skill: Path of Building
+  drops one and reports nothing. `design/review.py` checks both.
+- **Hidden delays.** Some skills hit later than their use time. Look for fields such as
+  `explosion_delay_ms` in the gem data, and count them in kill and pack times.
 - **Empty sockets and unused Spirit.** By late maps every main skill has its sockets filled,
   and Spirit left over is spent or explained. If a skill reserves Spirit that Path of Building
   does not count (a sceptre's Skeletal Warriors beyond its two free ones), put `"spirit": N`
