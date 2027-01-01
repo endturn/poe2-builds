@@ -125,3 +125,20 @@ Reworked after this table was made, so their rows above show the old builds. Rev
 | Buttons, maps / bosses | 0 / 0-2 | 1-2 / 1-2 | 1 / 1-2 | 2 / 2-3 |
 
 Below target: the Knight's boss damage at 90 is 84,376 if no Aftershock lands. The Warbringer's is about 65,000 on a moving boss and about 61,000 if neither the Shield Wave nor the doubled wall works as inferred.
+
+## Third batch: Invoker, Witchhunter and Smith of Kitava
+
+| | Invoker old | new | Witchhunter old | new | Smith old | new |
+|---|---|---|---|---|---|---|
+| Build | Bonefire Comet | Perfect Storm | Chain-Reaction Inquisitor | Fire Hose | Living Forge | Anvil Song |
+| Normal at 90 | 1.23 s | one dash | 0.47 s | 0.17 s | 0.24 s | one hit |
+| Blue at 90 | 2.47 s | one or two dashes | 0.95 s | 0.40 s | 0.72 s | two hits at most |
+| Boss 65 | 3,154 | 22,874 (estimate) | 10,386 | 46,532 | 7,196 | 40,147 (estimate) |
+| Boss 90 | 19,300 | 109,152 (estimate) | 59,438 | 276,054 | 51,651 | 164,109 (estimate) |
+| Spread pack of 12 at 90 | - | 1.9-2.2 s | - | 1.8-2.0 s | - | 1.9 s |
+| Hit pool 90 | 19,129 | 21,614 | 24,981 | 23,989 | 22,769 | 26,925 |
+| Buttons, maps / bosses | 0-1 / 0-1 | 1 / 2 | 1 / 1-2 | 1-2 / 1-2 | 1 / 1 | 2 / 2 |
+
+- **Invoker:** one release in four is counted as mistimed. Without War Banner 83,902, without Elemental Conflux 94,603, with a dash cycle 0.2 s longer 89,584, never on time 41,419.
+- **Witchhunter:** without the Fresh Clip bonus 22,825 at 65 and 111,469 at 90. With Rapid Shot alone the pack takes 2.3 s.
+- **Smith of Kitava:** Mace Strike alone does 26,074 at 65 and 106,147 at 90. If Earthshatter does not set off Combust at range, the pack takes 3.3 s.

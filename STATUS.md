@@ -11,7 +11,7 @@ Working notes for whoever picks this up next. Every ascendancy now has a publish
 
 ## Damage-first rework
 
-The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight and Warbringer are reworked and published. The other 21 have not been reworked. Check a build with `tools/check_targets.py <slug>`.
+The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter and Smith of Kitava are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
 
 ## Builds
 
@@ -26,7 +26,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 | infernalist (Ember Pack) | Published. The review found it is a variant of the ladder's standard Infernalist, not an original chassis; the guide says so |
 | oracle (Totem Grove Oracle) | Published. One button from level 52; a two-button mace character before that |
 | knight (Hammer and Squire) | Published. Reworked for damage on 2026-12-31. Leap Slam timing is unpublished; the level 90 boss figure needs about a fifth of the Aftershocks to land |
-| witchhunter (Chain-Reaction Inquisitor) | Published. One held key |
+| witchhunter (Fire Hose) | Published. Reworked for damage on 2027-01-01. Targets hold without the Fresh Clip bonus; the swap time of the Explosive Shot opener is untested |
 | invoker (Perfect Storm) | Published. Reworked for damage on 2027-01-01. The boss figure is an estimate with one release in four mistimed; it needs War Banner and a dash cycle of about 1.26 seconds, both untested |
 | deadeye (Frostmark Archer) | Published. One held key |
 | spirit-walker (Beast Pack) | Published. Nothing pressed from level 22. Nobody has confirmed it clears tier 15 |

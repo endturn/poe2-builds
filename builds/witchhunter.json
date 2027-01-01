@@ -1,174 +1,9 @@
 {
   "slug": "witchhunter",
-  "name": "Chain-Reaction Inquisitor",
+  "name": "Fire Hose",
   "class": "Mercenary",
   "ascendancy": "Witchhunter",
   "default_attribute": "Dexterity",
-  "tagline": "Hold one key: a crossbow sprays lightning bolts, and enemies you kill have a chance to explode for their whole life and take the pack with them.",
-  "buttons": {
-    "maps": "1",
-    "bosses": "1-2",
-    "maps_detail": "Hold Galvanic Rounds. Herald of Thunder, the explosions, Wind Dancer, Time of Need and Sorcery Ward run on their own. It is one held key at every stage; before level 14 the key is Armour Piercing Rounds. Not zero, because nothing this class owns can land the first kill in a pack with no key pressed.",
-    "bosses_detail": "One is required: the same held key. The second is optional, from Act 5: fire one clip of Stormblast Bolts at the boss, then go back to Galvanic Rounds, whose beams set the bolts off."
-  },
-  "summary": [
-    "Chain-Reaction Inquisitor is a crossbow build with one held key. Galvanic Rounds fires a clip of charged bolts very fast, and each hit sends a lightning beam through two more enemies. Zealous Inquisition then gives every enemy you kill a 10% chance to explode for 100% of its maximum life, or 20% if it is undead or a demon. An explosion that kills something is a new kill with its own chance to explode.",
-    "The explosions grow with monster life, so they clear tier 15 packs as well as tier 1 packs whatever your crossbow is. They do nothing to a boss that stands alone. There your bolts do all the work, so most of the damage passives on this tree raise plain Galvanic Rounds damage.",
-    "Choose this if you want a ranged character that walks, holds one key and sees packs fall in bursts. Know the limits: it is never zero buttons, you move slowly while firing, and the crossbow is a real gear requirement. Defence is a barrier in front of 2,618 life, and the barrier takes several seconds to come back once it is gone."
-  ],
-  "how_it_works": [
-    {
-      "title": "One held key",
-      "text": "Galvanic Rounds loads a clip, then fires it bolt by bolt. When the clip is empty the crossbow reloads and firing goes on while you hold. Path of Building gives 12 bolts and a 0.68 second reload in Act 1, and 22 bolts and a 0.32 second reload at level 90. Mana is spent once per clip, not per bolt."
-    },
-    {
-      "title": "What explodes",
-      "text": "Zealous Inquisition: 10% chance for enemies you kill to explode, dealing 100% of their maximum life as physical damage, doubled against undead and demons. No other passive, support or common modifier found in the 1.0 data raises that chance. The way to get more explosions is more kills that count as yours."
-    },
-    {
-      "title": "How the chain spreads",
-      "text": "Bolts, beams, Herald of Thunder and the explosions are all your damage, so their kills should all roll the chance. By simple arithmetic, a pack of 20 gives at least one explosion about 88% of the time, and about 99% if it is undead. A pack of 10 gives about 65% and 89%. Dense packs chain; three scattered monsters usually do not."
-    },
-    {
-      "title": "Herald of Thunder feeds one way",
-      "text": "Killing a Shocked enemy with a non-Herald attack hit charges your next 2 to 3 attack hits with lightning bolts that strike around the target. Herald kills can explode. The reverse is not true: an explosion is not an attack hit, so explosion kills do not charge the Herald. Only bolts and beams do."
-    },
-    {
-      "title": "Culling Strike finishes the pack",
-      "text": "This comes last, with the fourth pair of ascendancy points. Pitiless Killer gives Culling Strike: a hit kills a normal enemy at 35% life or less, magic at 20%, rare at 10% and unique at 5%. Bounty Hunter and the nodes before it raise those thresholds by 40%, so normal enemies die at 49%. Each cull is a kill by your attack, so it can explode and it can charge the Herald."
-    },
-    {
-      "title": "Rapid Clip rewards never stopping",
-      "text": "Rapid Clip gives 2% more damage per bolt reloaded in the last 4 seconds. Holding the key keeps it high. This is why the tree skips Reusable Ammunition: bolts you do not spend are bolts you do not reload, and in Path of Building, once its condition is active, that passive lowers this build's damage slightly."
-    },
-    {
-      "title": "Sorcery Ward is a second life bar",
-      "text": "Obsessive Rituals halves your Armour and Evasion and gives a barrier worth 30% of what is left, up to 5,000. It takes elemental hits first. Ceremonial Ablution makes it take physical and chaos hits too. That is 1,900 at level 65, 2,271 at level 78 and 3,314 at level 90. It returns in full 8 to 6.1 seconds after it stops taking damage or is emptied. It does not stop damage over time."
-    },
-    {
-      "title": "Bosses",
-      "text": "No explosions unless the boss brings helpers. Giantslayer (30% increased damage against rare and unique enemies), penetration from Flash Storm and Forces of Nature, and Attrition (1% more hit damage per 2 seconds the boss has been in your Presence, up to 43% to 59%) all work on the same held key. Attrition needs you within 4 metres."
-    }
-  ],
-  "strengths": [
-    "One held key from level 1 to tier 15 maps, and the same key on bosses.",
-    "Explosions deal the monster's own maximum life, so clearing keeps up with map tier without a new weapon.",
-    "Ranged. Beams jump to enemies you did not aim at.",
-    "Mana is not a problem: one payment per clip, and regeneration covers it at every stage.",
-    "With the barrier up, Path of Building's effective hit pool is 15,995 at level 78 and 24,981 at level 90.",
-    "No unique item needed."
-  ],
-  "weaknesses": [
-    "Not zero buttons. You hold a key in every fight.",
-    "You move slowly while firing. The game data starts Galvanic Rounds at 70% less movement speed and lets it recover while you keep firing. Release the key to dodge.",
-    "The explosion chance is only 10% on most monsters. Small or scattered packs die to bolts alone.",
-    "Lone bosses get nothing from the ascendancy's explosions.",
-    "With the barrier empty, a separate Path of Building run puts the effective hit pool near 5,700 at level 65, 7,800 at level 78 and 10,400 at level 90. Act 6 and the first maps are the weakest point.",
-    "Damage over time ignores the barrier.",
-    "The crossbow decides your boss damage. A crossbow two acts old will feel slow.",
-    "Culling Strike arrives late, around level 75. Until then a normal enemy has to lose all its life, not just the first 51%."
-  ],
-  "originality": "Partly original. Galvanic Rounds and Witchhunter have been played together before: several guides from patches 0.3 to 0.5 use lightning crossbow skills on this class, usually with other buttons beside them. What is new here is building around Zealous Inquisition with one held key after 1.0 rebuilt Galvanic Rounds. The self-found Witchhunters the research could see (80 characters with Obsessive Rituals) mostly run Fragmentation Rounds (69%) and Permafrost Bolts (68%), a freeze-then-shatter pair on two buttons. This build shares their Sorcery Ward and nothing else. It is not Oil Grenade Witchhunter, which Maxroll moved to its dead tier.",
-  "evidence": "There is no ladder evidence for this exact build. The research has no Witchhunter share for the self-found ladder; the class is not among the ascendancies it lists. What is supported: Obsessive Rituals is on 80 self-found characters, Wind Dancer is on 19% and Time of Need on 12% of all self-found characters, and one held attack with passive layers is a shape that reaches level 97 to 100. Everything else rests on gem and passive text from poe2db and on Path of Building.",
-  "verify_in_game": [
-    {
-      "claim": "Zealous Inquisition: 10% chance, 20% against undead and demons, 100% of maximum life as physical damage.",
-      "status": "confirmed",
-      "if_false": "This is the passive's 1.0 text. If a later patch changes it, the build still plays the same; bolts and beams do more of the clearing."
-    },
-    {
-      "claim": "Enemies killed by an explosion count as killed by you, so explosions can chain.",
-      "status": "inferred",
-      "if_false": "Nothing to respec. Explosions become single bursts and Galvanic Rounds, its beams and Herald of Thunder do the rest. Swap Heavy Projectiles II for Thrill of the Kill II for more clear."
-    },
-    {
-      "claim": "Holding the key carries on through the reload. Player reports from earlier patches describe the crossbow sometimes stalling after the last bolt while the key is held.",
-      "status": "unverified",
-      "if_false": "If it stalls, let go for a moment when the clip empties and hold again. It is still one key. Putting Nimble Reload in place of Heavy Projectiles II also shortens the gap."
-    },
-    {
-      "claim": "Beam kills count as non-Herald attack hits for Herald of Thunder.",
-      "status": "inferred",
-      "if_false": "The bolts themselves still charge it. If the Herald rarely fires, put the 30 Spirit and Deadly Herald's 20 into Vitality I on Time of Need and Precision II on Wind Dancer."
-    },
-    {
-      "claim": "Your hits shock ordinary monsters often enough to keep Herald of Thunder going. Galvanic Rounds has 400% more chance to Shock, but the chance depends on hit size.",
-      "status": "inferred",
-      "if_false": "In the campaign replace Rapid Attacks I or Elemental Armament II with the Shock support on Galvanic Rounds."
-    },
-    {
-      "claim": "Sorcery Ward's barrier returns every 8 to 6.1 seconds and covers enough of a tier 15 fight to be worth half your Armour and Evasion.",
-      "status": "inferred",
-      "if_false": "Refund Obsessive Rituals and Ceremonial Ablution and take Witchbane and No Mercy. You get your Armour and Evasion back and up to 40% more damage. Path of Building puts the effective hit pool near 16,000 at level 90 that way."
-    },
-    {
-      "claim": "The movement penalty while firing eases as you keep firing. The game data gives 70% less movement speed and an acceleration of 160% per second.",
-      "status": "unverified",
-      "if_false": "Play it as stop and shoot: hold to clear a pack, release to walk to the next. Catlike Agility, Afterimage and Blur's path reduce the penalty a little either way."
-    },
-    {
-      "claim": "The radius of a Zealous Inquisition explosion. The game text gives none; Path of Building uses 2.2 metres with this tree.",
-      "status": "unverified",
-      "if_false": "If the bursts look smaller, stand where packs bunch up in doorways before you start firing."
-    },
-    {
-      "claim": "Galvanic Rounds beams reach Stormblast Bolts lying around a boss. The gem text says a lightning beam that chains to a bolt makes it explode.",
-      "status": "inferred",
-      "if_false": "Drop Stormblast Bolts. It is optional and no number on this page includes it."
-    }
-  ],
-  "guild_handoffs": [
-    {
-      "item": "Gravebind",
-      "why": "Rope Cuffs (level 5): enemies in your Presence killed by anyone count as killed by you. Add Ravenous Swarm in place of Attrition (the 38 Intelligence here allows only a low gem level) and the swarm's kills within 4 metres should roll the explosion with no key pressed. This is the only route to zero buttons found, and it is untested. It costs your rare gloves (about 135 life and a resistance), and those kills still do not charge Herald of Thunder, which needs your own attack. Keep Galvanic Rounds for rares and bosses."
-    },
-    {
-      "item": "Rare crossbow with +5 to Level of all Projectile Skills",
-      "why": "Not a unique. Any item level 81 or higher crossbow a guildmate cannot use, if its physical damage is also good. Optional; the guide lists +4."
-    }
-  ],
-  "crafting": [
-    {
-      "slot": "Weapon",
-      "steps": [
-        "Buy or pick up the crossbow base named in each stage. Varnished, Painted and Engraved Crossbows have the fastest reload (0.6 seconds).",
-        "Look for increased Physical Damage first. Galvanic Rounds converts part of it to lightning, and it raises every hit.",
-        "On a magic crossbow with good physical damage: Regal Orb, then Exalted Orbs for Adds Lightning Damage and + to Level of all Projectile Skills.",
-        "+ to Level of all Projectile Skills appears from item level 18 as +2, 36 as +3 and 55 as +4.",
-        "Put Forgemarks on useless modifiers such as Mana per kill before the first reforge at Varric's bench. An item with a fractured modifier cannot be marked again."
-      ]
-    },
-    {
-      "slot": "Helmet, body armour, gloves, boots",
-      "steps": [
-        "Use Armour and Evasion bases on all four. Both count for Sorcery Ward.",
-        "Prefixes: life and increased Armour and Evasion. Suffixes: the resistance you are missing.",
-        "A Greater resistance essence guarantees 31% to 35% of the resistance you choose.",
-        "Armourer's Scraps on these pieces raise the barrier as well as the defences.",
-        "Pick a helmet that shows more Armour than Evasion: Tolerant Equipment then makes you immune to Bleeding."
-      ]
-    },
-    {
-      "slot": "Rings, amulet and belt",
-      "steps": [
-        "Sapphire, Topaz and Ruby Rings bring one large resistance in the campaign. Prismatic Rings take over in Act 5.",
-        "Solar Amulet with + to Spirit from Act 4. The Spirit budget needs it.",
-        "Use the belt for the resistance the rest of your gear misses, then Chaos Resistance."
-      ]
-    }
-  ],
-  "endgame": {
-    "atlas": "Favour anything that adds monsters: more pack size, more magic packs, extra monster spawns, and areas with undead or demons, where the explosion chance is 20%. Avoid map modifiers that take away your Armour and Evasion, add strong damage over time, or make monsters resist lightning.",
-    "upgrades": [
-      "A crossbow that has all five: the listed four plus Adds Physical Damage (30 to 50 here). In Path of Building that one modifier takes the page figure from 59,438 to 80,272. After that, 155% or more increased Physical Damage (item level 75) and +5 to Level of all Projectile Skills (item level 81).",
-      "+2 or +3 to Level of all Projectile Skills on the amulet, as a fifth modifier. +2 adds about 14% damage in Path of Building.",
-      "Higher Armour and Evasion on the body armour, helmet and boots. Every 100 points on the character sheet (after the halving) adds 30 to the barrier; the cap is 5,000.",
-      "Chaos resistance from 56% to 75%.",
-      "Levels past 90: Cull the Hordes (40% increased Culling Strike threshold against rare and unique enemies), then Doomsayer for the Herald.",
-      "Quality on Galvanic Rounds: up to 4 more bolts per clip."
-    ],
-    "pinnacle": "Expect a slow, steady fight for the quest versions of the Arbiters: hold the key inside 4 metres when it is safe, and let go to walk out of telegraphed attacks. Path of Building shows 59,438 damage per second at level 90, Culling Strike included, only while you are firing and hitting. Stormblast Bolts is worth the second button here. The repeatable versions are not promised."
-  },
   "config": {},
   "stages": [
     {
@@ -177,11 +12,14 @@
       "level": 15,
       "passives": [
         "Remorseless",
-        "Specialised Shots",
         "Ricochet",
-        "Feel no Pain",
-        "Battle-hardened",
-        "#14926"
+        "#43578",
+        "#59915",
+        "#48588",
+        "#2455",
+        "Specialised Shots",
+        "#52442",
+        "#28370"
       ],
       "ascendancy": [],
       "quest": [
@@ -191,105 +29,109 @@
       ],
       "skills": [
         {
-          "gem": "Galvanic Rounds",
+          "gem": "Rapid Shot",
           "level": 5,
           "supports": [
-            "Lightning Attunement",
-            "Rapid Attacks I"
+            "Fire Attunement",
+            "Chain I"
           ],
           "main": true,
-          "note": "Held, from level 14. Your only button. 2 Mana per 12-bolt clip against 4.2 Mana regenerated per second. Rapid Attacks I fires faster, Lightning Attunement adds 25% of damage as lightning."
-        },
-        {
-          "gem": "Herald of Thunder",
-          "level": 4,
-          "supports": [
-            "Lightning Attunement"
-          ],
-          "note": "Automatic, from level 10. Uses all 30 Spirit. A Shocked enemy killed by an attack charges your next hits with lightning bolts. Lightning Attunement costs it no Spirit."
+          "note": "Held. Usable from level 14. 100 bolts per clip, 1 Mana per bolt. Chain I: every bolt jumps to one more enemy for 30% less damage.",
+          "label": "Main button"
         },
         {
           "gem": "Armour Piercing Rounds",
           "level": 4,
           "supports": [
-            "Rapid Attacks I",
-            "Lightning Attunement"
+            "Fire Attunement",
+            "Rapid Attacks I"
           ],
           "enabled": false,
-          "note": "Held, levels 1 to 13 only. A rapid clip like Galvanic Rounds, so the habit is the same. Replace it when Galvanic Rounds unlocks at level 14. Not in the numbers."
+          "note": "Your held key up to level 13. Put it away when Rapid Shot unlocks.",
+          "label": "Before level 14"
+        },
+        {
+          "gem": "War Banner",
+          "level": 4,
+          "supports": [],
+          "enabled": false,
+          "note": "Optional press on bosses. Place it when its Glory is full. Takes your 30 Spirit.",
+          "label": "Optional, bosses"
         }
       ],
-      "goal": "Reach level 14 with any crossbow, then hold Galvanic Rounds for the rest of the game.",
-      "passive_notes": "Projectile Damage and 20% crossbow damage first, then Feel no Pain and Battle-hardened for Armour and Evasion. All of it stays in the final tree.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nStorm Barb\nSturdy Crossbow\nItem Level: 14\n56% increased Physical Damage\nAdds 2 to 20 Lightning Damage\n9% increased Attack Speed",
-          "advice": "Any crossbow with increased Physical Damage. Sturdy Crossbow from level 10. Check the weapon vendor after every level-up."
+          "item": "Rarity: RARE\nStorm Barb\nSturdy Crossbow\nItem Level: 15\n57% increased Physical Damage\nAdds 6 to 11 Physical Damage\nAdds 7 to 12 Fire Damage",
+          "advice": "Sturdy Crossbow (level 10). Physical Damage first: Rapid Shot turns 60% of it into Fire Damage."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: MAGIC\nRogue Armour\nItem Level: 13\n+24 to maximum Life\n+8% to Lightning Resistance",
-          "advice": "Armour and Evasion body armour with life."
+          "advice": "Life and any resistance."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: MAGIC\nGuarded Helm\nItem Level: 12\n+48 to Accuracy Rating\n+8% to Lightning Resistance",
-          "advice": "Accuracy matters early: Path of Building gives a 72% chance to hit a boss at this level. Resistance second."
+          "advice": "Accuracy Rating and a resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nRingmail Gauntlets\nItem Level: 10\n+26 to Accuracy Rating\n6% increased Attack Speed",
-          "advice": "Accuracy or attack speed. Craft white gloves with a Transmutation and an Augmentation."
+          "item": "Rarity: MAGIC\nRingmail Gauntlets\nItem Level: 10\nAdds 2 to 5 Physical Damage to Attacks\n6% increased Attack Speed",
+          "advice": "Adds Physical Damage to Attacks and Attack Speed."
         },
         {
           "slot": "Boots",
           "item": "Rarity: MAGIC\nMail Sabatons\nItem Level: 10\n10% increased Movement Speed\n+8% to Fire Resistance",
-          "advice": "10% movement speed. Take the first pair you find."
+          "advice": "10% movement speed."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 13\nImplicits: 1\n+24% to Cold Resistance\n+16 to maximum Life",
-          "advice": "Sapphire Ring for the cold resistance implicit. Count Geonor hits with cold."
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 13\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 2 to 5 Physical Damage to Attacks\nGain 4 Mana per enemy killed",
+          "advice": "Iron Ring: added Physical Damage twice, and Mana per enemy killed (item level 12)."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+15 to maximum Life\n+8% to Fire Resistance",
-          "advice": "Iron Ring for the added physical damage. Fast bolts make small added damage count."
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 10\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 2 to 5 Physical Damage to Attacks\n+8% to Cold Resistance",
+          "advice": "A second Iron Ring."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: MAGIC\nJade Amulet\nItem Level: 10\nImplicits: 1\n+12 to Dexterity\n+17 to maximum Life",
-          "advice": "Jade Amulet for Dexterity."
+          "item": "Rarity: MAGIC\nJade Amulet\nItem Level: 12\nImplicits: 1\n+12 to Dexterity\n+25 to maximum Life\n+8% to Fire Resistance",
+          "advice": "Life and a resistance. Jade for Dexterity. Leave + to Level of all Projectile Skills for Act 2: here it doubles the mana per bolt, from 1 to 2, for about 9% more damage."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 10\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+22 to maximum Life",
-          "advice": "Life. Any belt works."
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\nImplicits: 2\nHas 1 Charm Slot\n35% increased Life Recovery from Flasks\n+25 to maximum Life\n+8% to Fire Resistance",
+          "advice": "Life and a resistance."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nGreater Life Flask",
-          "advice": "The newest Life Flask your level allows."
+          "advice": "Newest Life Flask."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nGreater Mana Flask",
-          "advice": "One Mana Flask. You will rarely need it: a clip costs 2 Mana."
+          "advice": "Newest Mana Flask. Keep it for bosses."
         }
       ],
+      "config": {},
+      "opening_config": {},
+      "goal": "Reach level 14, take Rapid Shot, and spend almost every point on damage.",
+      "passive_notes": "Remorseless, Ricochet and Specialised Shots with the projectile nodes between them.",
       "gear_priorities": [
-        "Increased Physical Damage on the crossbow.",
-        "10% movement speed on boots.",
-        "Accuracy on the helmet or gloves.",
-        "Life."
+        "Physical Damage on the crossbow.",
+        "Added Physical Damage on rings and gloves.",
+        "Movement speed."
       ],
       "notes": [
-        "Levels 1 to 13: hold Armour Piercing Rounds. One button from the first zone.",
-        "Level 10: Herald of Thunder, after the King in the Mists gives 30 Spirit.",
-        "Level 14: Galvanic Rounds needs gem level 5. Move the two supports across.",
-        "Fire in bursts against bosses: walk out of slams, then hold again.",
-        "There are no explosions yet. They start with your first ascendancy points."
+        "Buttons: 1 for packs; on bosses 1, or 2 with War Banner.",
+        "A bolt averages 66 on a normal level 15 monster with 134 life, at 8.65 per second: three hits. A spread pack of 12 takes about 4.3 seconds from the key press (our simulation, bolt flight included).",
+        "The page figure, 163 per second, is against a level 82 boss with 63% hit chance. Against a level 15 boss our Path of Building draft gives 457 with 100% hit chance; with the banner, the page boss takes 302.",
+        "Mana: each bolt costs 1, so firing takes about 9 per second and 4.2 comes back by regeneration. On a boss the pool lasts about 23 seconds without a flask (our sum from Path of Building's cost and speed). A full flask gives seven drinks of 90. Mana per enemy killed on a ring (from level 12) pays for the packs. At gem level 6 the cost doubles to 2, which is why this stage has no + projectile levels.",
+        "Defence: 332 life and no layer. Keep your distance. Largest physical hit survived: 346.",
+        "Before level 14, play Armour Piercing Rounds as the held key. It is listed but switched off."
       ]
     },
     {
@@ -297,13 +139,15 @@
       "label": "Act 2",
       "level": 31,
       "passives": [
-        "Hard to Kill",
-        "Flash Storm",
-        "Forces of Nature",
-        "Lightning Rod"
+        "Curved Weapon",
+        "Overwhelm",
+        "#65176",
+        "#14045",
+        "Short Shot",
+        "#62510"
       ],
       "ascendancy": [
-        "Zealous Inquisition"
+        "Pitiless Killer"
       ],
       "quest": [
         "Sisters of Garukhan",
@@ -314,48 +158,46 @@
       ],
       "skills": [
         {
-          "gem": "Galvanic Rounds",
+          "gem": "Rapid Shot",
           "level": 9,
           "supports": [
-            "Lightning Attunement",
             "Fresh Clip",
-            "Elemental Armament II"
+            "Fire Attunement",
+            "Chain II"
           ],
           "main": true,
-          "note": "Held. 3 Mana per clip against 6.7 regenerated per second. Fresh Clip gives 1% more damage per bolt reloaded in the last 8 seconds. Elemental Armament II is 25% more elemental attack damage."
+          "note": "Held. Fresh Clip: 1% more damage for each bolt this skill reloaded in the last 8 seconds. Chain II: every bolt jumps to two more enemies for half damage.",
+          "label": "Main button"
         },
         {
-          "gem": "Herald of Thunder",
+          "gem": "War Banner",
           "level": 8,
-          "supports": [
-            "Lightning Attunement",
-            "Elemental Armament I"
-          ],
-          "note": "Automatic. Its kills can explode once you have Zealous Inquisition."
+          "supports": [],
+          "enabled": false,
+          "note": "Optional press on bosses when its Glory is full: 25% more Attack damage, 25% increased Attack Speed for 10 seconds. Reserves 30 Spirit.",
+          "label": "Optional, bosses"
         }
       ],
-      "goal": "Take Zealous Inquisition at level 22. Packs start to blow each other up.",
-      "passive_notes": "Hard to Kill for life regeneration, then Flash Storm and Forces of Nature: lightning and elemental penetration, the two best damage notables here. Lightning Rod makes lightning damage lucky 30% of the time.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nStorm Barb\nAlloy Crossbow\nItem Level: 30\nImplicits: 1\n12% reduced Movement Speed Penalty from using Skills while moving\n74% increased Physical Damage\nAdds 2 to 34 Lightning Damage\n12% increased Attack Speed",
-          "advice": "Alloy Crossbow (level 26) with increased Physical Damage. Attack speed also speeds up the reload."
+          "item": "Rarity: RARE\nStorm Barb\nAlloy Crossbow\nItem Level: 30\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Iron Rune\nImplicits: 1\n12% reduced Movement Speed Penalty from using Skills while moving\n75% increased Physical Damage\nAdds 9 to 17 Physical Damage\n+2 to Level of all Projectile Skills",
+          "advice": "Alloy Crossbow (level 26) shoots fast and slows you less while firing. Two Lesser Iron Runes. + to Level of all Projectile Skills appears from item level 18."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nCloaked Mail\nItem Level: 29\n+48 to maximum Life\n+19% to Fire Resistance\n+19% to Cold Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nDusk Shell\nCloaked Mail\nItem Level: 29\n+48 to maximum Life\n+18% to Fire Resistance\n+18% to Cold Resistance",
+          "advice": "Life, fire and cold resistance."
         },
         {
           "slot": "Helmet",
           "item": "Rarity: RARE\nGrim Visor\nCowled Helm\nItem Level: 28\n+46 to maximum Life\n+18% to Fire Resistance\n+18% to Lightning Resistance",
-          "advice": "Life, fire and lightning resistance."
+          "advice": "Life and two resistances."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nLayered Gauntlets\nItem Level: 27\n+34 to maximum Life\n+17% to Fire Resistance\n+17% to Lightning Resistance",
-          "advice": "Life and two resistances. Attack speed can wait."
+          "item": "Rarity: RARE\nRune Grip\nLayered Gauntlets\nItem Level: 27\nAdds 3 to 6 Physical Damage to Attacks\n9% increased Attack Speed\n+17% to Lightning Resistance",
+          "advice": "Added Physical Damage, Attack Speed, a resistance."
         },
         {
           "slot": "Boots",
@@ -364,51 +206,59 @@
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: MAGIC\nTopaz Ring\nItem Level: 24\nImplicits: 1\n+24% to Lightning Resistance\n+32 to maximum Life\n+15% to Cold Resistance",
-          "advice": "Topaz Ring for the lightning resistance implicit."
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 28\nImplicits: 1\n+24% to Lightning Resistance\nAdds 3 to 6 Physical Damage to Attacks\n+100 to Accuracy Rating\n+17% to Cold Resistance",
+          "advice": "Topaz Ring: added Physical Damage, accuracy, cold resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nRuby Ring\nItem Level: 25\nImplicits: 1\n+25% to Fire Resistance\n+30 to maximum Life\n+17% to Lightning Resistance",
-          "advice": "Ruby Ring for the fire resistance implicit."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 28\nImplicits: 1\n+25% to Fire Resistance\nAdds 3 to 6 Physical Damage to Attacks\nGain 8 Mana per enemy killed\n+17% to Lightning Resistance",
+          "advice": "Ruby Ring: added Physical Damage, Mana per enemy killed, lightning resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: MAGIC\nBloodstone Amulet\nItem Level: 27\nImplicits: 1\n+35 to maximum Life\n+100 to Accuracy Rating\n+7% to all Elemental Resistances",
-          "advice": "Accuracy and + to all Elemental Resistances on a Bloodstone Amulet, which brings life."
+          "item": "Rarity: MAGIC\nBloodstone Amulet\nItem Level: 27\nImplicits: 1\n+35 to maximum Life\n+100 to Accuracy Rating\n+1 to Level of all Projectile Skills",
+          "advice": "Accuracy and +1 to Level of all Projectile Skills."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 27\nImplicits: 2\nHas 2 Charm Slots\n35% increased Life Recovery from Flasks\n+45 to maximum Life\n+17% to Cold Resistance",
-          "advice": "Life and cold resistance."
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 27\nImplicits: 2\nHas 2 Charm Slots\n35% increased Life Recovery from Flasks\n+45 to maximum Life\n+17% to Fire Resistance",
+          "advice": "Life and fire resistance."
         },
         {
           "slot": "Charm 1",
           "item": "Rarity: NORMAL\nThawing Charm",
-          "advice": "Thawing Charm: removes Freeze on its own."
+          "advice": "Thawing Charm against Freeze."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nColossal Life Flask",
-          "advice": "Upgrade when your level allows."
+          "advice": "Newest Life Flask."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nColossal Mana Flask",
-          "advice": "Upgrade when your level allows."
+          "advice": "Newest Mana Flask. Keep it for bosses."
         }
       ],
+      "config": {},
+      "opening_config": {
+        "multiplierBoltsReloadedPer8Seconds": 0
+      },
+      "goal": "Culling Strike, Fresh Clip and chaining bolts.",
+      "passive_notes": "Curved Weapon for accuracy, Overwhelm for two-handed damage (a crossbow counts), Short Shot for projectile damage.",
       "gear_priorities": [
-        "All three elemental resistances: the listed gear reaches 75%.",
-        "Physical damage on the crossbow.",
-        "Life on every piece.",
-        "15% movement speed."
+        "Physical Damage and + projectile levels on the crossbow.",
+        "Added Physical Damage on rings and gloves.",
+        "Accuracy.",
+        "Fire and cold resistance."
       ],
       "notes": [
-        "Balbala's Barya opens the Trial of the Sekhemas at level 22. Take Zealous Inquisition.",
-        "Fire into the thick of a pack, not the edge. Explosions need neighbours.",
-        "Clan Relics: take the Kabala Clan Relic. Both choices give the charm slot.",
-        "Support tier 2 drops from item level 16: Fresh Clip and Elemental Armament II."
+        "Buttons: 1 for packs; on bosses 1, or 2 with War Banner.",
+        "A bolt averages 254 on a normal level 31 monster with 637 life, at 10.07 per second. Culling Strike kills it at 35% life. A spread pack of 12 takes about 4 seconds from the key press (our simulation, bolt flight included).",
+        "The page figure, 1,954 per second, is against a level 82 boss with 88% hit chance. Against a level 31 boss our draft gives 4,026 with 100% hit chance.",
+        "Mana: each bolt costs 3, so firing takes about 30 per second and 6.7 comes back by regeneration. On a boss the pool lasts about 7 seconds without a flask (our sum from Path of Building's cost and speed). With a full flask it is about 55 seconds. With 8 Mana per kill, packs pay for themselves. Short of mana on a boss? Leave the Rapid Shot gem itself at level 7, which is 10 in all with the + levels from gear, and a bolt costs 2: our review draft gives 1,737 on the page boss and 12 seconds.",
+        "Largest physical hit survived: 715.",
+        "Take the Kabala Clan Relic for the extra charm slot."
       ]
     },
     {
@@ -416,11 +266,15 @@
       "label": "Act 3",
       "level": 45,
       "passives": [
-        "Giantslayer",
-        "Overwhelm",
+        "Exposed to the Inferno",
+        "#8697",
+        "Forces of Nature",
+        "#51336",
+        "#56818",
+        "Prolonged Assault",
+        "Battle-hardened",
         "Backup Plan",
-        "#38814",
-        "#39298"
+        "#24922"
       ],
       "ascendancy": [
         "Obsessive Rituals"
@@ -430,49 +284,50 @@
         "The Flame Core",
         {
           "node": "Venom Draught",
-          "choice": "Venom Draught of the Veil"
+          "choice": "Venom Draught of Clarity"
         }
       ],
       "skills": [
         {
-          "gem": "Galvanic Rounds",
+          "gem": "Rapid Shot",
           "level": 11,
           "supports": [
-            "Lightning Attunement",
             "Fresh Clip",
-            "Elemental Armament II"
+            "Fire Attunement",
+            "Chain II"
           ],
           "main": true,
-          "note": "Held. The same three supports. Rapid Clip replaces Fresh Clip when it drops, from item level 45."
+          "note": "Held. Same three supports.",
+          "label": "Main button"
         },
         {
-          "gem": "Herald of Thunder",
+          "gem": "War Banner",
           "level": 11,
-          "supports": [
-            "Lightning Attunement",
-            "Elemental Armament I"
-          ],
-          "note": "Automatic. Only bolt and beam kills charge it, so keep firing into the pack."
+          "supports": [],
+          "enabled": false,
+          "note": "Optional press on bosses when its Glory is full: 25% more Attack damage, 25% increased Attack Speed for 10 seconds. Reserves 30 Spirit.",
+          "label": "Optional, bosses"
         },
         {
           "gem": "Wind Dancer",
-          "level": 11,
+          "level": 10,
           "supports": [],
-          "note": "Automatic. Up to 3 stages of 10% more Evasion. Being hit spends them on Gale Force, which knocks enemies back. Path of Building's Evasion figure leaves the stages out."
+          "note": "Automatic. Up to 30% more Evasion until you are hit, then a knockback. Path of Building's Evasion leaves it out.",
+          "label": "Automatic"
         },
         {
           "granted": "Sorcery Ward",
           "level": 11,
-          "note": "Automatic, from Obsessive Rituals. A barrier of about 321 that takes elemental hits. Physical and chaos hits still reach your life."
+          "supports": [],
+          "note": "Automatic, from Obsessive Rituals. A barrier of 30% of Armour plus Evasion. It takes elemental hits only.",
+          "label": "Automatic"
         }
       ],
-      "goal": "Take the Sorcery Ward barrier at level 38 and boss damage from Giantslayer.",
-      "passive_notes": "Giantslayer for rare and unique enemies, Overwhelm for two-handed weapons, then Backup Plan, the first of the big Armour and Evasion notables.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Bite\nBombard Crossbow\nItem Level: 44\nImplicits: 1\nGrenade Skills Fire an additional Projectile\n96% increased Physical Damage\nAdds 3 to 58 Lightning Damage\n15% increased Attack Speed",
-          "advice": "Bombard Crossbow (level 33). The grenade implicit does nothing for you; you want the base damage. Gamble for one in Act 3 if no vendor has it."
+          "item": "Rarity: RARE\nGale Bite\nConstruct Crossbow\nItem Level: 44\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Iron Rune\nImplicits: 1\n20% increased Cooldown Recovery Rate\n98% increased Physical Damage\nAdds 13 to 23 Physical Damage\n+3 to Level of all Projectile Skills",
+          "advice": "Construct Crossbow (level 38). Its Cooldown Recovery implicit does nothing here; you want the base damage."
         },
         {
           "slot": "Body Armour",
@@ -481,13 +336,13 @@
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nGrim Visor\nShielded Helm\nItem Level: 40\n+68 to maximum Life\n+105 to Accuracy Rating\n+22% to Lightning Resistance",
-          "advice": "Life, accuracy, lightning resistance."
+          "item": "Rarity: RARE\nGrim Visor\nShielded Helm\nItem Level: 40\n+68 to maximum Life\n+22% to Fire Resistance\n+22% to Lightning Resistance",
+          "advice": "Life and two resistances."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nDoubled Gauntlets\nItem Level: 40\n+64 to maximum Life\n9% increased Attack Speed\n+19% to Lightning Resistance",
-          "advice": "Life, attack speed, lightning resistance."
+          "item": "Rarity: RARE\nRune Grip\nDoubled Gauntlets\nItem Level: 40\nAdds 5 to 9 Physical Damage to Attacks\n12% increased Attack Speed\n+22% to Lightning Resistance",
+          "advice": "Added Physical Damage, Attack Speed, a resistance."
         },
         {
           "slot": "Boots",
@@ -496,23 +351,23 @@
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 38\nImplicits: 1\n+24% to Lightning Resistance\n+45 to maximum Life\n+18% to Cold Resistance\n+7% to all Elemental Resistances",
-          "advice": "Topaz Ring with cold resistance and + to all Elemental Resistances."
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 40\nImplicits: 1\n+24% to Lightning Resistance\nAdds 5 to 9 Physical Damage to Attacks\n+140 to Accuracy Rating\n+22% to Cold Resistance",
+          "advice": "Topaz Ring: added Physical Damage, accuracy, cold resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 38\nImplicits: 1\n+25% to Fire Resistance\n+48 to maximum Life\n+95 to Accuracy Rating\n+6% to all Elemental Resistances",
-          "advice": "Ruby Ring with accuracy and life."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 40\nImplicits: 1\n+25% to Fire Resistance\nAdds 5 to 9 Physical Damage to Attacks\nGain 12 Mana per enemy killed\n+22% to Lightning Resistance",
+          "advice": "Ruby Ring: added Physical Damage, Mana per enemy killed, lightning resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nBloodstone Amulet\nItem Level: 40\nImplicits: 1\n+35 to maximum Life\n+100 to Accuracy Rating\n+9 to all Attributes\n+7% to all Elemental Resistances",
-          "advice": "Accuracy, attributes and all resistances on a Bloodstone Amulet."
+          "item": "Rarity: RARE\nDread Heart\nBloodstone Amulet\nItem Level: 42\nImplicits: 1\n+35 to maximum Life\n+140 to Accuracy Rating\n+2 to Level of all Projectile Skills\n+11 to all Attributes",
+          "advice": "+2 to Level of all Projectile Skills appears from item level 41. Attributes cover gem needs."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 40\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+66 to maximum Life\n+22% to Fire Resistance\n+18% to Cold Resistance",
-          "advice": "Plate Belt for the Armour. Life and two resistances."
+          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 40\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+66 to maximum Life\n+22% to Fire Resistance\n+20% to Cold Resistance",
+          "advice": "Plate Belt for the Armour: life and two resistances."
         },
         {
           "slot": "Charm 1",
@@ -532,20 +387,29 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nGargantuan Mana Flask",
-          "advice": "Newest Mana Flask."
+          "advice": "Newest Mana Flask. Keep it for bosses."
         }
       ],
+      "config": {},
+      "opening_config": {
+        "multiplierBoltsReloadedPer8Seconds": 0
+      },
+      "goal": "Penetration for your fire bolts, and the first layer of the barrier.",
+      "passive_notes": "Exposed to the Inferno and Forces of Nature for penetration, Prolonged Assault for attack damage. Battle-hardened and Backup Plan raise Armour and Evasion.",
       "gear_priorities": [
-        "Physical damage on the crossbow, attack speed second.",
-        "Resistances stay at 75%.",
-        "Life.",
-        "Accuracy on the helmet, a ring and the amulet."
+        "Crossbow.",
+        "Elemental resistances at 75%.",
+        "Accuracy on a ring and the amulet.",
+        "Mana per enemy killed on one ring."
       ],
       "notes": [
-        "Take Obsessive Rituals in the Trial of Chaos. It halves Armour and Evasion and gives a barrier against elemental hits. In Path of Building the effective hit pool is 3,028 with it and 2,490 with Pitiless Killer; the largest physical hit you survive is about 4% lower.",
-        "The new 30 Spirit goes to Wind Dancer.",
-        "Venom Draught: take Venom Draught of the Veil for 30% Elemental Ailment Threshold. Mana needs no help.",
-        "Mektul in the Molten Vault is a damage check. Come back after Act 3 if it takes too long."
+        "Buttons: 1 for packs; on bosses 1, or 2 with War Banner.",
+        "A bolt averages 582 on a normal level 45 monster with 1,841 life, at 9.50 per second. A spread pack of 12 takes about 4.2 seconds from the key press (our simulation, bolt flight included): as slow as Act 1. A new crossbow fixes it.",
+        "The page figure, 8,159 per second, is against a level 82 boss with 96% hit chance. Against a level 45 boss our draft gives 10,813 with 100%.",
+        "Mana: each bolt costs 4, so firing takes about 38 per second and 12.3 comes back by regeneration. On a boss the pool lasts about 10 seconds without a flask (our sum from Path of Building's cost and speed). With a full flask it is about 60 seconds. Packs pay for themselves with 12 Mana per kill. Choose the Venom Draught of Clarity. Each bolt costs 1 less if you leave the gem itself at level 9, which is 14 in all with the + levels from gear: our review draft gives 7,367 on the page boss and 15 seconds.",
+        "Obsessive Rituals halves Armour and Evasion. Our draft without it has an effective hit pool of 2,130 against 2,598 here. Largest physical hit survived: 1,042.",
+        "The 60 Spirit goes to War Banner and Wind Dancer.",
+        "Explosive Shot is usable from level 22. We add it in Act 4, when the mana pool can carry it: here one press costs 59 of 246 Mana and saves under a second."
       ]
     },
     {
@@ -553,9 +417,8 @@
       "label": "Act 4",
       "level": 53,
       "passives": [
-        "Strong Chin",
-        "Insulated Treads",
-        "Afterimage"
+        "Bond of the Wolf",
+        "#24880"
       ],
       "ascendancy": [],
       "quest": [
@@ -580,92 +443,98 @@
       ],
       "skills": [
         {
-          "gem": "Galvanic Rounds",
+          "gem": "Rapid Shot",
           "level": 13,
           "supports": [
-            "Lightning Attunement",
-            "Rapid Clip",
-            "Elemental Armament II",
-            "Rapid Attacks II"
+            "Fresh Clip",
+            "Fire Attunement",
+            "Chain II",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Held. Fourth socket. Rapid Clip gives 2% more damage per bolt reloaded in the last 4 seconds. Rapid Attacks II is 20% attack speed, which also speeds up the reload."
+          "note": "Held. Fourth socket: Efficiency II cuts the mana cost by 40%.",
+          "label": "Main button"
         },
         {
-          "gem": "Herald of Thunder",
-          "level": 12,
+          "gem": "Explosive Shot",
+          "level": 13,
           "supports": [
-            "Deadly Herald",
-            "Lightning Attunement",
-            "Elemental Armament I"
+            "Fire Attunement",
+            "Rapid Attacks II",
+            "Magnified Area II",
+            "Elemental Armament II"
           ],
-          "note": "Automatic. Deadly Herald costs 20 more Spirit for 30% more Herald damage."
+          "note": "One press to open a pack, then hold Rapid Shot. The bolt explodes in a circle of 3.4 metres. Aim at the middle of the pack, not at the nearest monster: it explodes on the first one it meets. Skip it on bosses and when mana is low.",
+          "label": "Pack opener"
+        },
+        {
+          "gem": "War Banner",
+          "level": 12,
+          "supports": [],
+          "enabled": false,
+          "note": "Optional press on bosses when its Glory is full: 25% more Attack damage, 25% increased Attack Speed for 10 seconds. Reserves 30 Spirit.",
+          "label": "Optional, bosses"
         },
         {
           "gem": "Wind Dancer",
           "level": 12,
           "supports": [],
-          "note": "Automatic. Evasion and a knockback when something reaches you."
-        },
-        {
-          "gem": "Time of Need",
-          "level": 10,
-          "supports": [],
-          "note": "Automatic. Heals and clears Curses and Elemental Ailments every 8 to 9 seconds."
+          "note": "Automatic. Up to 30% more Evasion until you are hit, then a knockback. Path of Building's Evasion leaves it out.",
+          "label": "Automatic"
         },
         {
           "granted": "Sorcery Ward",
-          "level": 12,
-          "note": "Automatic. About 870, against elemental hits only."
+          "level": 13,
+          "supports": [],
+          "note": "Automatic, from Obsessive Rituals. A barrier of 30% of Armour plus Evasion. It takes elemental hits only.",
+          "label": "Automatic"
         }
       ],
-      "goal": "Fourth support socket, Time of Need and a real layer of Armour and Evasion.",
-      "passive_notes": "Strong Chin and Insulated Treads give stun and ailment threshold with 25% Armour and Evasion each. Afterimage gives 60% Evasion while you are hitting things, which is always.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Bite\nPainted Crossbow\nItem Level: 52\n118% increased Physical Damage\nAdds 3 to 76 Lightning Damage\n15% increased Attack Speed",
-          "advice": "Painted Crossbow (level 51): the fastest reload at this level. Physical damage, lightning damage, attack speed."
+          "item": "Rarity: RARE\nGale Bite\nPainted Crossbow\nItem Level: 52\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\n+3 to Level of all Projectile Skills",
+          "advice": "Painted Crossbow (level 51): increased and added Physical Damage, + projectile levels, two Iron Runes."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: RARE\nDusk Shell\nAncestral Mail\nItem Level: 51\n+105 to maximum Life\n60% increased Armour and Evasion\n+27% to Fire Resistance",
-          "advice": "Start taking increased Armour and Evasion here beside life."
+          "advice": "Life, increased Armour and Evasion, fire resistance. Both defences feed the barrier."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nGrim Visor\nSoldier Helm\nItem Level: 51\n+102 to maximum Life\n+180 to Accuracy Rating\n+27% to Lightning Resistance",
-          "advice": "Life, accuracy, lightning resistance."
+          "item": "Rarity: RARE\nGrim Visor\nSoldier Helm\nItem Level: 51\nSockets: S\nRune: Glacial Rune\n+102 to maximum Life\n+27% to Fire Resistance\n+27% to Lightning Resistance",
+          "advice": "Life and two resistances, with a Glacial Rune for cold."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nCaptain Gauntlets\nItem Level: 51\n+84 to maximum Life\n12% increased Attack Speed\n+24% to Lightning Resistance",
-          "advice": "Life, attack speed, lightning resistance."
+          "item": "Rarity: RARE\nRune Grip\nCaptain Gauntlets\nItem Level: 51\nAdds 6 to 11 Physical Damage to Attacks\n12% increased Attack Speed\n+27% to Cold Resistance",
+          "advice": "Added Physical Damage, Attack Speed, a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nAsh Trail\nGoldwork Sabatons\nItem Level: 51\n25% increased Movement Speed\n+85 to maximum Life\n+27% to Cold Resistance",
-          "advice": "25% movement speed from item level 46. Life and cold resistance."
+          "item": "Rarity: RARE\nAsh Trail\nGoldwork Sabatons\nItem Level: 51\n25% increased Movement Speed\n+102 to maximum Life\n+27% to Cold Resistance",
+          "advice": "25% movement speed (item level 46), life, cold resistance."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+70 to maximum Life\n+24% to Cold Resistance\n+10% to all Elemental Resistances",
-          "advice": "Topaz Ring: life, cold and all resistances."
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\nAdds 6 to 11 Physical Damage to Attacks\n+190 to Accuracy Rating\n+27% to Cold Resistance",
+          "advice": "Topaz Ring: added Physical Damage, accuracy, cold resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+72 to maximum Life\n+140 to Accuracy Rating\n+9% to all Elemental Resistances",
-          "advice": "Ruby Ring: life, accuracy, all resistances."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\nAdds 6 to 11 Physical Damage to Attacks\nGain 18 Mana per enemy killed\n+27% to Lightning Resistance",
+          "advice": "Ruby Ring: added Physical Damage, Mana per enemy killed, lightning resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 50\nImplicits: 1\n+12 to Spirit\n+44 to Spirit\n+12 to all Attributes\n+10% to all Elemental Resistances",
-          "advice": "Solar Amulet with + to Spirit. This pays for Time of Need and Deadly Herald."
+          "item": "Rarity: RARE\nDread Heart\nBloodstone Amulet\nItem Level: 52\nImplicits: 1\n+35 to maximum Life\n+190 to Accuracy Rating\n+2 to Level of all Projectile Skills\n+15 to all Attributes",
+          "advice": "Accuracy, +2 projectile levels, attributes."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 50\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+90 to maximum Life\n+27% to Fire Resistance\n+23% to Cold Resistance",
-          "advice": "Plate Belt: life, fire and cold resistance."
+          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 50\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+105 to maximum Life\n+27% to Fire Resistance\n+27% to Lightning Resistance",
+          "advice": "Life, fire and lightning resistance."
         },
         {
           "slot": "Charm 1",
@@ -685,18 +554,29 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nTranscendent Mana Flask",
-          "advice": "Newest Mana Flask."
+          "advice": "Newest Mana Flask. Keep it for bosses."
         }
       ],
+      "config": {},
+      "opening_config": {
+        "multiplierBoltsReloadedPer8Seconds": 0
+      },
+      "goal": "Attack speed, a fourth support that pays for it, and Explosive Shot to open packs.",
+      "passive_notes": "Bond of the Wolf and the way to Mass Hysteria. Both are here for attack speed; you need no companion.",
       "gear_priorities": [
-        "Solar Amulet with Spirit.",
-        "Painted Crossbow with physical damage and attack speed.",
-        "Life and increased Armour and Evasion on the body armour.",
-        "Resistances at 75%."
+        "Crossbow.",
+        "Life.",
+        "Resistances.",
+        "Armour and Evasion on the body armour."
       ],
       "notes": [
-        "Karui Lesson: take Kaom's Lesson for 30% increased Armour and Evasion.",
-        "The three Tattoos: take the resistance choice."
+        "Buttons: 2 for packs (press Explosive Shot once, then hold Rapid Shot); on bosses 1, or 2 with War Banner.",
+        "A bolt averages 909 on a normal level 53 monster with 3,102 life, at 11.79 per second. A spread pack of 12 takes about 3.0 to 3.2 seconds from the key press if Explosive Shot opens it, and about 4.0 with Rapid Shot alone (our simulation, bolt flight included). The first figure is the range with and without 0.35 seconds to swap bolts.",
+        "Efficiency II joins as the fourth support. It adds no damage, but without it the stream empties your mana.",
+        "The page figure is 19,091 per second. With War Banner our draft gives 31,346.",
+        "Mana: each bolt costs 3, so firing takes about 35 per second and 15 comes back by regeneration. On a boss the pool lasts about 15 seconds without a flask (our sum from Path of Building's cost and speed). With a full flask it is about 110 seconds. Explosive Shot costs 84 more per pack. Packs still about pay for themselves with 18 Mana per kill.",
+        "Largest physical hit survived: 1,329. Dodge slams; the barrier does not take them yet.",
+        "The 60 Spirit goes to War Banner and Wind Dancer."
       ]
     },
     {
@@ -704,13 +584,12 @@
       "label": "Act 5",
       "level": 60,
       "passives": [
-        "Saqawal's Hide",
+        "Mass Hysteria",
+        "#47796",
+        "Blazing Arms",
+        "Feel no Pain",
         "Saqawal's Talon",
-        "Defiance",
-        "#18882",
-        "#30047",
-        "#21280",
-        "#56325"
+        "Saqawal's Hide"
       ],
       "ascendancy": [],
       "quest": [
@@ -719,112 +598,107 @@
       ],
       "skills": [
         {
-          "gem": "Galvanic Rounds",
+          "gem": "Rapid Shot",
           "level": 14,
           "supports": [
-            "Lightning Attunement",
-            "Rapid Clip",
-            "Elemental Armament II",
-            "Rapid Attacks II"
+            "Fresh Clip",
+            "Fire Attunement",
+            "Chain III",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Held. The +4 projectile levels on the crossbow raise it now. 7 Mana per clip against 13.8 regenerated per second."
+          "note": "Held. Chain III replaces Chain II: chained bolts deal 40% less damage instead of 50% less.",
+          "label": "Main button"
         },
         {
-          "gem": "Herald of Thunder",
+          "gem": "Explosive Shot",
           "level": 14,
           "supports": [
-            "Deadly Herald",
-            "Lightning Attunement",
-            "Elemental Armament I"
+            "Fire Attunement",
+            "Rapid Attacks II",
+            "Magnified Area II",
+            "Elemental Armament II"
           ],
-          "note": "Automatic. Elemental Armament I and Lightning Attunement add damage and reserve nothing."
+          "note": "One press to open a pack, then hold Rapid Shot. The bolt explodes in a circle of 3.6 metres. Aim at the middle of the pack, not at the nearest monster: it explodes on the first one it meets. Skip it on bosses and when mana is low.",
+          "label": "Pack opener"
+        },
+        {
+          "gem": "War Banner",
+          "level": 14,
+          "supports": [],
+          "enabled": false,
+          "note": "Optional press on bosses when its Glory is full: 25% more Attack damage, 25% increased Attack Speed for 10 seconds. Reserves 30 Spirit.",
+          "label": "Optional, bosses"
         },
         {
           "gem": "Wind Dancer",
           "level": 14,
           "supports": [
-            "Cannibalism I"
+            "Clarity I"
           ],
-          "note": "Automatic. Cannibalism I (15 more Spirit) recovers 2% of maximum life on every kill."
+          "note": "Automatic. Up to 30% more Evasion until you are hit, then a knockback. Path of Building's Evasion leaves it out. Clarity I on it: 30% increased Mana Regeneration Rate for 10 Spirit.",
+          "label": "Automatic"
         },
         {
           "gem": "Time of Need",
-          "level": 12,
+          "level": 11,
           "supports": [],
-          "note": "Automatic. The heal and cleanse matter most against ailments the barrier does not stop."
-        },
-        {
-          "gem": "Attrition",
-          "level": 14,
-          "supports": [],
-          "note": "Automatic. More hit damage to rare and unique enemies the longer they stay in your Presence (4 metres). Path of Building does not count it."
+          "note": "Automatic. Heals you and removes Curses and Elemental Ailments every 8 to 9 seconds.",
+          "label": "Automatic"
         },
         {
           "granted": "Sorcery Ward",
           "level": 14,
-          "note": "Automatic. About 1,502, against elemental hits only until the third trial."
-        },
-        {
-          "gem": "Stormblast Bolts",
-          "level": 14,
-          "supports": [
-            "Lightning Attunement",
-            "Elemental Armament II",
-            "Elemental Focus",
-            "Concentrated Area"
-          ],
-          "enabled": false,
-          "note": "Optional, pressed on bosses. Fire the 5-bolt clip, then hold Galvanic Rounds: its beams set the bolts off. Not in the numbers. Ignore it if you want one button."
+          "supports": [],
+          "note": "Automatic, from Obsessive Rituals. A barrier of 30% of Armour plus Evasion. It takes elemental hits only.",
+          "label": "Automatic"
         }
       ],
-      "goal": "Spend the last 40 quest Spirit and raise defence for maps.",
-      "passive_notes": "Saqawal's Hide, Saqawal's Talon and Defiance: three notables of Armour and Evasion close together, with small resistances.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Bite\nPainted Crossbow\nItem Level: 58\n124% increased Physical Damage\nAdds 4 to 98 Lightning Damage\n+4 to Level of all Projectile Skills",
-          "advice": "Painted Crossbow with +4 to Level of all Projectile Skills, which appears from item level 55. A +3 with better physical damage is as good."
+          "item": "Rarity: RARE\nGale Bite\nPainted Crossbow\nItem Level: 58\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n124% increased Physical Damage\nAdds 22 to 37 Physical Damage\n+4 to Level of all Projectile Skills",
+          "advice": "Same base. +4 to Level of all Projectile Skills appears from item level 55."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nTrailblazer Armour\nItem Level: 59\n+128 to maximum Life\n72% increased Armour and Evasion\n+28% to Fire Resistance",
-          "advice": "Life, increased Armour and Evasion, fire resistance."
+          "item": "Rarity: RARE\nDusk Shell\nTrailblazer Armour\nItem Level: 59\nSockets: S\nRune: Iron Rune\n+128 to maximum Life\n72% increased Armour and Evasion\n+28% to Fire Resistance",
+          "advice": "As before, with an Iron Rune."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nGrim Visor\nCassis Helm\nItem Level: 59\n+125 to maximum Life\n72% increased Armour and Evasion\n+28% to Lightning Resistance",
-          "advice": "Life, increased Armour and Evasion, lightning resistance."
+          "item": "Rarity: RARE\nGrim Visor\nCassis Helm\nItem Level: 59\nSockets: S\nRune: Glacial Rune\n+125 to maximum Life\n+28% to Fire Resistance\n+28% to Lightning Resistance",
+          "advice": "Life and two resistances, Glacial Rune."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nZealot Gauntlets\nItem Level: 59\n+105 to maximum Life\n12% increased Attack Speed\n+28% to Lightning Resistance",
-          "advice": "Life, attack speed, lightning resistance."
+          "item": "Rarity: RARE\nRune Grip\nZealot Gauntlets\nItem Level: 59\nSockets: S\nRune: Glacial Rune\nAdds 8 to 14 Physical Damage to Attacks\n12% increased Attack Speed\n+28% to Lightning Resistance",
+          "advice": "Added Physical Damage, Attack Speed, a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nAsh Trail\nBastion Sabatons\nItem Level: 59\n25% increased Movement Speed\n+105 to maximum Life\n+28% to Cold Resistance",
-          "advice": "25% movement speed, life, cold resistance."
+          "item": "Rarity: RARE\nAsh Trail\nBastion Sabatons\nItem Level: 59\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+125 to maximum Life\n+28% to Cold Resistance",
+          "advice": "25% movement speed, life, cold resistance, Storm Rune."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 58\nImplicits: 1\n+9% to all Elemental Resistances\n+95 to maximum Life\n+28% to Cold Resistance\n+13% to all Elemental Resistances",
-          "advice": "Prismatic Ring: life, cold and all resistances."
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\nAdds 8 to 14 Physical Damage to Attacks\n+125 to maximum Life\n+28% to Cold Resistance",
+          "advice": "Hit chance is settled now: life replaces accuracy."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nEmber Coil\nPrismatic Ring\nItem Level: 58\nImplicits: 1\n+8% to all Elemental Resistances\n+240 to Accuracy Rating\n+28% to Fire Resistance\n+12% to all Elemental Resistances",
-          "advice": "Prismatic Ring: accuracy, fire and all resistances."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\nAdds 8 to 14 Physical Damage to Attacks\nGain 24 Mana per enemy killed\n+28% to Cold Resistance",
+          "advice": "Ruby Ring: added Physical Damage, Mana per enemy killed, cold resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+48 to Spirit\n+17 to all Attributes\n+13% to all Elemental Resistances",
-          "advice": "Solar Amulet: Spirit, all attributes, all resistances. The attributes cover gem requirements."
+          "item": "Rarity: RARE\nDread Heart\nBloodstone Amulet\nItem Level: 58\nImplicits: 1\n+35 to maximum Life\n+280 to Accuracy Rating\n+2 to Level of all Projectile Skills\n+17 to all Attributes",
+          "advice": "Accuracy, +2 projectile levels, attributes."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 58\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+125 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance",
-          "advice": "Life, fire and cold resistance."
+          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 58\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+128 to maximum Life\n+28% to Fire Resistance\n+28% to Lightning Resistance",
+          "advice": "Life, fire and lightning resistance."
         },
         {
           "slot": "Charm 1",
@@ -844,19 +718,27 @@
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nTranscendent Mana Flask",
-          "advice": "Newest Mana Flask."
+          "advice": "Newest Mana Flask. Keep it for bosses."
         }
       ],
+      "config": {},
+      "opening_config": {
+        "multiplierBoltsReloadedPer8Seconds": 0
+      },
+      "goal": "Finish the attack speed, then take the first block of defence.",
+      "passive_notes": "Mass Hysteria and Blazing Arms for damage. Feel no Pain, Saqawal's Talon and Saqawal's Hide for Armour, Evasion and a little resistance.",
       "gear_priorities": [
-        "+4 to Level of all Projectile Skills on the crossbow.",
-        "Increased Armour and Evasion on the helmet and body armour.",
-        "Life.",
-        "Spirit on the amulet."
+        "+4 projectile levels on the crossbow.",
+        "Life on every piece that can have it.",
+        "Resistances at 75%."
       ],
       "notes": [
-        "The Gemcrust Skull gives 40 Spirit. Use it for Attrition and Cannibalism I.",
-        "Nero, Magnus and Lumerius hit with fire and lightning: keep both at 75%.",
-        "Stormblast Bolts is there if a boss takes too long. You can finish the campaign without it."
+        "Buttons: 2 for packs (press Explosive Shot once, then hold Rapid Shot); on bosses 1, or 2 with War Banner.",
+        "A bolt averages 1,319 on a normal level 60 monster with 4,834 life, at 12.54 per second. A spread pack of 12 takes about 2.7 to 2.9 seconds from the key press if Explosive Shot opens it, and about 3.7 with Rapid Shot alone (our simulation, bolt flight included). The first figure is the range with and without 0.35 seconds to swap bolts.",
+        "The page figure is 31,621 per second. With War Banner our draft gives 51,156.",
+        "Mana: each bolt costs 3, so firing takes about 38 per second and 20.7 comes back by regeneration. On a boss the pool lasts about 20 seconds without a flask (our sum from Path of Building's cost and speed). With a full flask it lasts over two minutes. Explosive Shot costs 99 more per pack, and packs pay for themselves.",
+        "Largest physical hit survived: 1,777.",
+        "All 100 Spirit is used: Wind Dancer with Clarity I 40, Time of Need 30, War Banner 30."
       ]
     },
     {
@@ -864,12 +746,8 @@
       "label": "Act 6 and first maps",
       "level": 65,
       "passives": [
-        "Catlike Agility",
-        "Tolerant Equipment",
-        "Blur",
-        "#51048",
-        "#17702",
-        "#20467"
+        "Careful Aim",
+        "Heavy Ammunition"
       ],
       "ascendancy": [
         "Ceremonial Ablution"
@@ -877,112 +755,107 @@
       "quest": [],
       "skills": [
         {
-          "gem": "Galvanic Rounds",
+          "gem": "Rapid Shot",
           "level": 15,
           "supports": [
-            "Lightning Attunement",
-            "Rapid Clip",
-            "Elemental Armament II",
-            "Rapid Attacks II"
+            "Fresh Clip",
+            "Fire Attunement",
+            "Chain III",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Held. Path of Building shows 10,386 damage per second against a pinnacle boss: bolts only, no beams, Herald or explosions."
+          "note": "Held. Same supports.",
+          "label": "Main button"
         },
         {
-          "gem": "Herald of Thunder",
+          "gem": "Explosive Shot",
           "level": 15,
           "supports": [
-            "Deadly Herald",
-            "Lightning Attunement",
-            "Elemental Armament I"
+            "Fire Attunement",
+            "Rapid Attacks II",
+            "Magnified Area II",
+            "Elemental Armament II"
           ],
-          "note": "Automatic. Explosion kills do not charge it; bolt and beam kills do."
+          "note": "One press to open a pack, then hold Rapid Shot. The bolt explodes in a circle of 3.6 metres. Aim at the middle of the pack, not at the nearest monster: it explodes on the first one it meets. Skip it on bosses and when mana is low.",
+          "label": "Pack opener"
+        },
+        {
+          "gem": "War Banner",
+          "level": 15,
+          "supports": [],
+          "enabled": false,
+          "note": "Optional press on bosses when its Glory is full: 25% more Attack damage, 25% increased Attack Speed for 10 seconds. Reserves 30 Spirit.",
+          "label": "Optional, bosses"
         },
         {
           "gem": "Wind Dancer",
           "level": 15,
           "supports": [
-            "Cannibalism I"
+            "Clarity I"
           ],
-          "note": "Automatic. The stages raise Evasion; whether Sorcery Ward counts them is not known, so no number here does."
+          "note": "Automatic. Up to 30% more Evasion until you are hit, then a knockback. Path of Building's Evasion leaves it out. Clarity I on it: 30% increased Mana Regeneration Rate for 10 Spirit.",
+          "label": "Automatic"
         },
         {
           "gem": "Time of Need",
-          "level": 12,
+          "level": 11,
           "supports": [],
-          "note": "Automatic. No support: they all reserve Spirit and Attrition needs it."
-        },
-        {
-          "gem": "Attrition",
-          "level": 15,
-          "supports": [],
-          "note": "Automatic. 1% more damage per 2 seconds, so it matters on bosses, not packs."
+          "note": "Automatic. Heals you and removes Curses and Elemental Ailments every 8 to 9 seconds.",
+          "label": "Automatic"
         },
         {
           "granted": "Sorcery Ward",
           "level": 15,
-          "note": "Automatic. About 1,900. With Ceremonial Ablution it takes physical and chaos hits as well."
-        },
-        {
-          "gem": "Stormblast Bolts",
-          "level": 15,
-          "supports": [
-            "Lightning Attunement",
-            "Elemental Armament II",
-            "Elemental Focus",
-            "Concentrated Area"
-          ],
-          "enabled": false,
-          "note": "Optional, pressed on bosses. Bolts lie on the ground for 10 seconds, so one clip about every 10 seconds is enough."
+          "supports": [],
+          "note": "Automatic, from Obsessive Rituals. A barrier of 30% of Armour plus Evasion. With Ceremonial Ablution it takes every kind of hit.",
+          "label": "Automatic"
         }
       ],
-      "goal": "Take Ceremonial Ablution and step into the first maps with a barrier that stops every kind of hit.",
-      "passive_notes": "Catlike Agility and Blur add Evasion and ease the movement penalty while firing. Tolerant Equipment makes you immune to Bleeding while your helmet has more Armour than Evasion.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Bite\nPainted Crossbow\nItem Level: 64\n140% increased Physical Damage\nAdds 5 to 130 Lightning Damage\n+4 to Level of all Projectile Skills",
-          "advice": "Painted Crossbow with 135% or more increased Physical Damage. This is the piece to spend currency on."
+          "item": "Rarity: RARE\nGale Bite\nBleak Crossbow\nItem Level: 64\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nLoads an additional bolt\n142% increased Physical Damage\nAdds 26 to 45 Physical Damage\n+4 to Level of all Projectile Skills",
+          "advice": "Bleak Crossbow (level 62). If you find none, a Painted Crossbow with good physical damage is fine."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nGolden Mail\nItem Level: 64\n+145 to maximum Life\n82% increased Armour and Evasion\n+28% to Fire Resistance",
-          "advice": "Life, increased Armour and Evasion, fire resistance. Armour and Evasion feed the barrier."
+          "item": "Rarity: RARE\nDusk Shell\nGolden Mail\nItem Level: 64\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n+145 to maximum Life\n85% increased Armour and Evasion\n+33% to Fire Resistance",
+          "advice": "As before, with two Iron Runes."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nGrim Visor\nWarded Helm\nItem Level: 65\n+145 to maximum Life\n84% increased Armour and Evasion\n+33% to Lightning Resistance",
-          "advice": "More Armour than Evasion on the item, for Tolerant Equipment's Bleeding immunity."
+          "item": "Rarity: RARE\nGrim Visor\nWarded Helm\nItem Level: 65\nSockets: S\nRune: Glacial Rune\n+145 to maximum Life\n+33% to Fire Resistance\n+33% to Lightning Resistance",
+          "advice": "Life and two resistances, Glacial Rune."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nSteelmail Gauntlets\nItem Level: 65\n+125 to maximum Life\n+32% to Lightning Resistance\n+28% to Cold Resistance",
-          "advice": "Life, lightning and cold resistance."
+          "item": "Rarity: RARE\nRune Grip\nSteelmail Gauntlets\nItem Level: 65\nSockets: S\nRune: Storm Rune\nAdds 9 to 17 Physical Damage to Attacks\n15% increased Attack Speed\n+33% to Lightning Resistance",
+          "advice": "Attack Speed of 14% or more appears from item level 60. Storm Rune for lightning."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nAsh Trail\nVeteran Sabatons\nItem Level: 65\n25% increased Movement Speed\n+115 to maximum Life\n+28% to Cold Resistance",
-          "advice": "Movement speed, life and cold resistance."
+          "item": "Rarity: RARE\nAsh Trail\nVeteran Sabatons\nItem Level: 65\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+145 to maximum Life\n+33% to Cold Resistance",
+          "advice": "25% movement speed, life, cold resistance, Storm Rune."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 64\nImplicits: 1\n+9% to all Elemental Resistances\n+108 to maximum Life\n+28% to Cold Resistance\n+11% to all Elemental Resistances",
-          "advice": "Prismatic Ring: life, cold and all resistances."
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 64\nImplicits: 1\n+26% to Lightning Resistance\nAdds 9 to 17 Physical Damage to Attacks\n+112 to maximum Mana\n+33% to Cold Resistance",
+          "advice": "Topaz Ring: added Physical Damage, maximum Mana, cold resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nEmber Coil\nPrismatic Ring\nItem Level: 64\nImplicits: 1\n+9% to all Elemental Resistances\n+105 to maximum Life\n+28% to Fire Resistance\n+11% to all Elemental Resistances",
-          "advice": "Prismatic Ring: life, fire and all resistances. Life replaces accuracy here; you still hit 96% of the time."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 64\nImplicits: 1\n+26% to Fire Resistance\nAdds 9 to 17 Physical Damage to Attacks\nGain 24 Mana per enemy killed\n+33% to Cold Resistance",
+          "advice": "Ruby Ring: added Physical Damage, Mana per enemy killed, cold resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 64\nImplicits: 1\n+12 to Spirit\n+45 to Spirit\n+15 to all Attributes\n+12% to all Elemental Resistances",
-          "advice": "Solar Amulet with +43 or more to Spirit, all attributes, all resistances."
+          "item": "Rarity: RARE\nDread Heart\nBloodstone Amulet\nItem Level: 64\nImplicits: 1\n+35 to maximum Life\n+145 to maximum Life\n+2 to Level of all Projectile Skills\n+17 to all Attributes",
+          "advice": "Life, +2 projectile levels, attributes."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 64\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+135 to maximum Life\n+28% to Fire Resistance\n+15% to Chaos Resistance",
-          "advice": "Life, fire resistance and the first Chaos Resistance."
+          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 64\nImplicits: 2\n+160 to Armour\nHas 2 Charm Slots\n+145 to maximum Life\n+33% to Fire Resistance\n+19% to Chaos Resistance",
+          "advice": "Life, fire and chaos resistance."
         },
         {
           "slot": "Charm 1",
@@ -997,25 +870,35 @@
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nUltimate Life Flask",
-          "advice": "Ultimate Life Flask."
+          "advice": "Newest Life Flask."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nUltimate Mana Flask",
-          "advice": "Ultimate Mana Flask."
+          "advice": "Newest Mana Flask. Keep it for bosses."
         }
       ],
+      "config": {},
+      "opening_config": {
+        "multiplierBoltsReloadedPer8Seconds": 0
+      },
+      "goal": "Ceremonial Ablution: the barrier now takes every hit. Start maps.",
+      "passive_notes": "Careful Aim and Heavy Ammunition: 90% increased Projectile Damage together with the small nodes on the way.",
       "gear_priorities": [
-        "A strong crossbow for tier 1 maps.",
-        "Resistances at 75% after the full 60% penalty.",
-        "Life on boots and both rings, then Armour and Evasion: 30% of it becomes the barrier.",
-        "First Chaos Resistance."
+        "Crossbow.",
+        "Life.",
+        "Armour and Evasion bases for the barrier.",
+        "Resistances at 75%."
       ],
       "notes": [
-        "Ceremonial Ablution comes before Pitiless Killer because of physical hits. Compared at level 65 with the same gear: this order has an effective hit pool of 11,659 and survives a physical hit of 4,115. Pitiless Killer with Obsessive Rituals gives 10,648 and 2,189; Pitiless Killer with Witchbane gives 7,626 and 2,399. The price is no Culling Strike until the fourth trial.",
-        "No points are refunded in this order.",
-        "Set 3 needs a level 60 Djinn Barya with three floors.",
-        "Run low tiers until your crossbow kills a rare in a few seconds."
+        "Buttons: 2 for packs (press Explosive Shot once, then hold Rapid Shot); on bosses 1, or 2 with War Banner.",
+        "A bolt averages 2,111 on a normal level 65 monster with 6,555 life, at 11.63 per second: four hits, or fewer with Culling Strike at 35% life. A spread pack of 12 takes about 2.6 to 2.9 seconds from the key press if Explosive Shot opens it, and about 3.7 with Rapid Shot alone (our simulation, bolt flight included). The first figure is the range with and without 0.35 seconds to swap bolts.",
+        "The page figure is 46,532 per second, with the Fresh Clip bonus of steady firing and Culling Strike. Without that bonus our draft gives 22,825. With War Banner it gives 74,703.",
+        "The bonus builds up as you reload, so the first seconds of a fight are nearer the lower figure.",
+        "A boss you can only shoot two thirds of the time takes about 25,800 per second (our estimate: a third less firing, and a third less reload bonus).",
+        "Mana: each bolt costs 3, so firing takes about 35 per second and 29.3 comes back by regeneration. On a boss the pool lasts about 85 seconds without a flask (our sum from Path of Building's cost and speed). Explosive Shot costs 107 per press. Packs pay for themselves.",
+        "Defence: 1,787 life, 2,105 Armour, 1,477 Evasion, 19% chaos resistance, 7,232 effective hit pool. Cold Resistance is 73%, 2 under the cap, because the rune on the gloves went to lightning to free the belt for chaos. Largest physical hit survived: 3,058, of which the barrier is about 1,070 (30% of Armour plus Evasion). This is the thinnest stage for its content.",
+        "All 100 Spirit is used: Wind Dancer with Clarity I 40, Time of Need 30, War Banner 30."
       ]
     },
     {
@@ -1024,123 +907,119 @@
       "level": 78,
       "passives": [
         "Bounty Hunter",
-        "Careful Aim",
-        "Heavy Ammunition",
-        "#27493",
-        "#19342"
+        "Defiance",
+        "#38779",
+        "#28693",
+        "#49280",
+        "#49231"
       ],
       "ascendancy": [
-        "Pitiless Killer"
+        "Judge, Jury, and Executioner"
       ],
       "quest": [],
       "skills": [
         {
-          "gem": "Galvanic Rounds",
+          "gem": "Rapid Shot",
           "level": 18,
           "supports": [
-            "Lightning Attunement",
-            "Rapid Clip",
-            "Elemental Armament II",
-            "Rapid Attacks II"
+            "Fresh Clip",
+            "Fire Attunement",
+            "Chain III",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Held. 21 bolts per clip with the Engraved Crossbow and a 0.48 second reload."
+          "note": "Held. Same supports.",
+          "label": "Main button"
         },
         {
-          "gem": "Herald of Thunder",
+          "gem": "Explosive Shot",
           "level": 18,
           "supports": [
-            "Deadly Herald",
-            "Lightning Attunement",
-            "Elemental Armament I"
+            "Fire Attunement",
+            "Rapid Attacks II",
+            "Magnified Area II",
+            "Elemental Armament II"
           ],
-          "note": "Automatic. Culling Strike now gives it more kills to work from. Path of Building does not add its bolts to the damage figure."
+          "note": "One press to open a pack, then hold Rapid Shot. The bolt explodes in a circle of 3.7 metres. Aim at the middle of the pack, not at the nearest monster: it explodes on the first one it meets. Optional in maps: skip it on small packs, on bosses and when mana is low.",
+          "label": "Optional pack opener"
+        },
+        {
+          "gem": "War Banner",
+          "level": 18,
+          "supports": [],
+          "enabled": false,
+          "note": "Optional press on bosses when its Glory is full: 25% more Attack damage, 25% increased Attack Speed for 10 seconds. Reserves 30 Spirit.",
+          "label": "Optional, bosses"
         },
         {
           "gem": "Wind Dancer",
-          "level": 18,
+          "level": 16,
           "supports": [
-            "Cannibalism I"
+            "Clarity I"
           ],
-          "note": "Automatic. Cannibalism I and Bounty Hunter together recover 3% of maximum life per kill."
+          "note": "Automatic. Up to 30% more Evasion until you are hit, then a knockback. Path of Building's Evasion leaves it out. Clarity I on it: 30% increased Mana Regeneration Rate for 10 Spirit.",
+          "label": "Automatic"
         },
         {
           "gem": "Time of Need",
           "level": 12,
           "supports": [],
-          "note": "Automatic. Kept at gem level 12: higher levels ask for more Strength and Intelligence than the gear has."
-        },
-        {
-          "gem": "Attrition",
-          "level": 18,
-          "supports": [],
-          "note": "Automatic. It also grants Culling Strike after a long fight, which you already have."
+          "note": "Automatic. Heals you and removes Curses and Elemental Ailments every 8 to 9 seconds.",
+          "label": "Automatic"
         },
         {
           "granted": "Sorcery Ward",
           "level": 18,
-          "note": "Automatic. About 2,271, against physical, chaos and elemental hits."
-        },
-        {
-          "gem": "Stormblast Bolts",
-          "level": 18,
-          "supports": [
-            "Lightning Attunement",
-            "Elemental Armament II",
-            "Elemental Focus",
-            "Concentrated Area"
-          ],
-          "enabled": false,
-          "note": "Optional, pressed on bosses. Elemental Focus stops it shocking; Galvanic Rounds does that. 74 Mana per clip."
+          "supports": [],
+          "note": "Automatic, from Obsessive Rituals. A barrier of 30% of Armour plus Evasion. With Ceremonial Ablution it takes every kind of hit.",
+          "label": "Automatic"
         }
       ],
-      "goal": "Finish the ascendancy with Pitiless Killer and push to tier 10.",
-      "passive_notes": "Bounty Hunter: 1% life and Mana on kill and more Culling Strike threshold. Then Careful Aim and Heavy Ammunition for projectile damage.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Bite\nEngraved Crossbow\nItem Level: 75\nImplicits: 1\nLoads an additional bolt\n142% increased Physical Damage\nAdds 6 to 170 Lightning Damage\n+4 to Level of all Projectile Skills\n15% increased Attack Speed",
-          "advice": "Engraved Crossbow (level 70): loads an additional bolt and reloads in 0.6 seconds. Physical damage and +4 projectile levels first."
+          "item": "Rarity: RARE\nGale Bite\nIntricate Crossbow\nItem Level: 75\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\n12% reduced Movement Speed Penalty from using Skills while moving\n147% increased Physical Damage\nAdds 33 to 57 Physical Damage\nAdds 78 to 120 Fire Damage\n+4 to Level of all Projectile Skills",
+          "advice": "Intricate Crossbow (level 73): 1.65 attacks per second and a smaller movement penalty. Added Fire Damage is the fourth modifier. 20% quality."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nShrouded Mail\nItem Level: 74\nImplicits: 1\n+22% to Fire Resistance\n+165 to maximum Life\n82% increased Armour and Evasion\n+34% to Cold Resistance\n+17% to Chaos Resistance",
-          "advice": "Life, increased Armour and Evasion, cold and chaos resistance."
+          "item": "Rarity: RARE\nDusk Shell\nShrouded Mail\nItem Level: 74\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\n+22% to Fire Resistance\n+185 to maximum Life\n95% increased Armour and Evasion\n+37% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Shrouded Mail comes with Fire, Cold or Lightning Resistance built in: take the Fire version, or Fire Resistance falls to 56%. Life, Armour and Evasion, fire and chaos resistance. 20% quality."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nGrim Visor\nCryptic Helm\nItem Level: 74\n+150 to maximum Life\n82% increased Armour and Evasion\n+34% to Fire Resistance\n+17% to Chaos Resistance",
-          "advice": "Life, increased Armour and Evasion, fire and chaos resistance. Keep Armour above Evasion."
+          "item": "Rarity: RARE\nGrim Visor\nCryptic Helm\nItem Level: 74\nQuality: 20\nSockets: S\nRune: Iron Rune\n+150 to maximum Life\n85% increased Armour and Evasion\n+37% to Cold Resistance\n+37% to Lightning Resistance",
+          "advice": "Life, Armour and Evasion, two resistances."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nCommander Gauntlets\nItem Level: 74\n+125 to maximum Life\n75% increased Armour and Evasion\n10% increased Attack Speed\n+33% to Lightning Resistance",
-          "advice": "Life, increased Armour and Evasion, attack speed, lightning resistance."
+          "item": "Rarity: RARE\nRune Grip\nCommander Gauntlets\nItem Level: 74\nQuality: 20\nSockets: S\nRune: Iron Rune\nAdds 12 to 22 Physical Damage to Attacks\n+148 to maximum Life\n15% increased Attack Speed\n+37% to Lightning Resistance",
+          "advice": "Life joins as the fourth modifier."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nAsh Trail\nNoble Sabatons\nItem Level: 74\n30% increased Movement Speed\n+130 to maximum Life\n+34% to Cold Resistance\n+33% to Lightning Resistance",
-          "advice": "30% movement speed from item level 65, life, two resistances."
+          "item": "Rarity: RARE\nAsh Trail\nNoble Sabatons\nItem Level: 74\nQuality: 20\nSockets: S\nRune: Glacial Rune\n30% increased Movement Speed\n+148 to maximum Life\n+37% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "30% movement speed (item level 65), life, cold and chaos resistance."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 74\nImplicits: 1\n+9% to all Elemental Resistances\n+108 to maximum Life\n+220 to Accuracy Rating\n+29% to Fire Resistance\n+12% to all Elemental Resistances",
-          "advice": "Life, accuracy, fire and all resistances."
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 74\nImplicits: 1\n+27% to Lightning Resistance\nAdds 12 to 22 Physical Damage to Attacks\n+155 to maximum Mana\n+37% to Cold Resistance\n54% increased Mana Regeneration Rate",
+          "advice": "Added Physical Damage, maximum Mana, cold resistance, increased Mana Regeneration Rate."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nEmber Coil\nPrismatic Ring\nItem Level: 74\nImplicits: 1\n+9% to all Elemental Resistances\n+105 to maximum Life\n26% increased Lightning Damage\n+29% to Cold Resistance\n+12% to all Elemental Resistances",
-          "advice": "Life, increased Lightning Damage, cold and all resistances."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 74\nImplicits: 1\n+27% to Fire Resistance\nAdds 12 to 22 Physical Damage to Attacks\n+130 to maximum Life\nGain 24 Mana per enemy killed\n+21% to Chaos Resistance",
+          "advice": "Added Physical Damage, life, Mana per enemy killed, chaos resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 74\nImplicits: 1\n+12 to Spirit\n+45 to Spirit\n+125 to maximum Life\n+16 to all Attributes\n+13% to all Elemental Resistances",
-          "advice": "Solar Amulet: Spirit, life, attributes, all resistances."
+          "item": "Rarity: RARE\nDread Heart\nBloodstone Amulet\nItem Level: 74\nImplicits: 1\n+38 to maximum Life\n+150 to maximum Life\n+2 to Level of all Projectile Skills\n+20 to all Attributes\n+37% to Fire Resistance",
+          "advice": "Adds fire resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 74\nImplicits: 2\n+165 to Armour\nHas 3 Charm Slots\n+135 to maximum Life\n+210 to Armour\n+17% to Chaos Resistance\n+26 to Strength",
-          "advice": "Three charm slots. Life, Armour, chaos resistance, Strength."
+          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 74\nImplicits: 2\n+165 to Armour\nHas 3 Charm Slots\n+168 to maximum Life\n+240 to Armour\n+37% to Lightning Resistance\n+29 to Strength",
+          "advice": "Life, Armour, lightning resistance, Strength for the gems."
         },
         {
           "slot": "Charm 1",
@@ -1154,32 +1033,41 @@
         },
         {
           "slot": "Charm 3",
-          "item": "Rarity: NORMAL\nGrounding Charm",
-          "advice": "Grounding Charm against Shock. You do not need one for Bleeding: Tolerant Equipment covers it."
+          "item": "Rarity: NORMAL\nStaunching Charm",
+          "advice": "Staunching Charm against Bleeding."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nUltimate Life Flask",
-          "advice": "Ultimate Life Flask with quality."
+          "advice": "Newest Life Flask."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nUltimate Mana Flask",
-          "advice": "Ultimate Mana Flask. Bounty Hunter returns 1% Mana per kill, so this is for bosses."
+          "advice": "Newest Mana Flask. Keep it for bosses."
         }
       ],
+      "config": {},
+      "opening_config": {
+        "multiplierBoltsReloadedPer8Seconds": 0
+      },
+      "goal": "Decimating Strike and Bounty Hunter for faster packs, then defence.",
+      "passive_notes": "Bounty Hunter and the nodes before it raise your Culling Strike threshold. Defiance and its neighbours are defence.",
       "gear_priorities": [
-        "The fourth trial before better gear: Culling Strike speeds up every pack.",
-        "Engraved Crossbow with physical damage and +4 projectile levels.",
-        "Chaos resistance to 50%.",
-        "Life and increased Armour and Evasion."
+        "Chaos resistance on three pieces.",
+        "Armour and Evasion with quality.",
+        "Life.",
+        "Mana and Mana Regeneration on a ring.",
+        "Adds Fire Damage on the crossbow."
       ],
       "notes": [
-        "Defence: 2,311 life, 2,271 barrier, 4,093 Armour, 3,478 Evasion, 51% chaos resistance. No block and no Energy Shield.",
-        "Path of Building: 31,451 damage per second, of which Culling Strike is about 7%, and an effective hit pool of 15,995 with the barrier full.",
-        "Take Pitiless Killer in the fourth trial. Its first node adds 35% increased damage against low life enemies.",
-        "When the barrier drops, stop pushing for 7 seconds. Kills keep healing you.",
-        "Undead and demon maps have double the explosion chance."
+        "Buttons: 1 for packs, or 2 if you open with Explosive Shot; on bosses 1, or 2 with War Banner.",
+        "A bolt averages 4,526 on a normal level 78 monster with 23,118 life, at 12.88 per second. Culling Strike now kills normal monsters at about 49% life, and every hit on one that still has 65% of its life removes another 5% to 30% (Decimating Strike). A spread pack of 12 takes about 2.2 to 2.5 seconds from the key press if Explosive Shot opens it, and about 2.8 with Rapid Shot alone (our simulation, bolt flight included). The first figure is the range with and without 0.35 seconds to swap bolts.",
+        "The page figure is 124,588 per second. Without the Fresh Clip bonus our draft gives 59,008, with War Banner 198,913.",
+        "Mana: each bolt costs 5, so firing takes about 64 per second and 48.4 comes back by regeneration. On a boss the pool lasts about 36 seconds without a flask (our sum from Path of Building's cost and speed). Explosive Shot costs 134 per press. Packs pay for themselves.",
+        "Defence: 2,393 life, 4,302 Armour, 2,819 Evasion (24% to evade), 63% chaos resistance, 15,488 effective hit pool. Largest physical hit survived: 4,925, of which the barrier is about 2,140 (30% of Armour plus Evasion).",
+        "Layers we tried here: without the two barrier passives the hit pool is 10,615 and the largest physical hit 3,027 (our draft). The notable Careful Consideration looked better on paper, but its bonus turns into a penalty after you are hit, so we left it out.",
+        "All 100 Spirit is used: Wind Dancer with Clarity I 40, Time of Need 30, War Banner 30."
       ]
     },
     {
@@ -1187,123 +1075,117 @@
       "label": "Maps, tier 15",
       "level": 90,
       "passives": [
-        "Short Shot",
-        "Unexpected Finesse",
-        "Rapid Reload",
-        "Adrenaline Rush",
-        "Emboldened Avatar"
+        "#23788",
+        "Tolerant Equipment",
+        "#50124"
       ],
       "ascendancy": [],
       "quest": [],
       "skills": [
         {
-          "gem": "Galvanic Rounds",
+          "gem": "Rapid Shot",
           "level": 20,
           "supports": [
-            "Lightning Attunement",
-            "Rapid Clip",
-            "Elemental Armament II",
+            "Fresh Clip",
+            "Fire Attunement",
             "Rapid Attacks II",
-            "Heavy Projectiles II"
+            "Chain III",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Held. Fifth socket: Heavy Projectiles II, 15% more damage for slower bolts. If you want more clear and less boss damage, use Thrill of the Kill II there. 22 bolts per clip, 0.32 second reload."
+          "note": "Held. Fifth socket: Rapid Attacks II. Optional for packs: Multishot II in place of Efficiency II, see the stage notes.",
+          "label": "Main button"
         },
         {
-          "gem": "Herald of Thunder",
+          "gem": "Explosive Shot",
           "level": 20,
           "supports": [
-            "Deadly Herald",
-            "Lightning Attunement",
-            "Elemental Armament I"
+            "Fire Attunement",
+            "Rapid Attacks II",
+            "Magnified Area II",
+            "Elemental Armament II",
+            "Efficiency II"
           ],
-          "note": "Automatic. Gem level 20 needs 157 Dexterity; the tree and gear give exactly 157, so replace any attribute modifier you give up."
+          "note": "One press to open a pack, then hold Rapid Shot. The bolt explodes in a circle of 3.8 metres. Aim at the middle of the pack, not at the nearest monster: it explodes on the first one it meets. Optional in maps: skip it on small packs, on bosses and when mana is low.",
+          "label": "Optional pack opener"
+        },
+        {
+          "gem": "War Banner",
+          "level": 20,
+          "supports": [],
+          "enabled": false,
+          "note": "Optional press on bosses when its Glory is full: 25% more Attack damage, 25% increased Attack Speed for 10 seconds. Reserves 30 Spirit.",
+          "label": "Optional, bosses"
         },
         {
           "gem": "Wind Dancer",
-          "level": 20,
+          "level": 18,
           "supports": [
-            "Cannibalism I"
+            "Clarity I"
           ],
-          "note": "Automatic. Host for Cannibalism I. Gale Force is your own attack, so its kills can explode, but it needs you to be hit first."
+          "note": "Automatic. Up to 30% more Evasion until you are hit, then a knockback. Path of Building's Evasion leaves it out. Clarity I on it: 30% increased Mana Regeneration Rate for 10 Spirit.",
+          "label": "Automatic"
         },
         {
           "gem": "Time of Need",
-          "level": 16,
+          "level": 12,
           "supports": [],
-          "note": "Automatic. Gem level 16. No support, because the last 2 Spirit buys none."
-        },
-        {
-          "gem": "Attrition",
-          "level": 20,
-          "supports": [],
-          "note": "Automatic. Up to 59% more hit damage at gem level 20, reached after about two minutes with one boss. Swap for Ravenous Swarm if you try Gravebind."
+          "note": "Automatic. Heals you and removes Curses and Elemental Ailments every 8 to 9 seconds.",
+          "label": "Automatic"
         },
         {
           "granted": "Sorcery Ward",
           "level": 20,
-          "note": "Automatic. About 3,314, back in full 6.1 seconds after it stops taking damage or is emptied."
-        },
-        {
-          "gem": "Stormblast Bolts",
-          "level": 20,
-          "supports": [
-            "Lightning Attunement",
-            "Elemental Armament II",
-            "Elemental Focus",
-            "Concentrated Area"
-          ],
-          "enabled": false,
-          "note": "Optional, pressed on bosses. 86 Mana per clip of 6. Each shot drops 3 bolts, and each explosion is 347% of attack damage at gem level 20."
+          "supports": [],
+          "note": "Automatic, from Obsessive Rituals. A barrier of 30% of Armour plus Evasion. With Ceremonial Ablution it takes every kind of hit.",
+          "label": "Automatic"
         }
       ],
-      "goal": "Tier 15 maps on five supports with the full tree.",
-      "passive_notes": "Short Shot and Unexpected Finesse for damage. Rapid Reload cuts the gap between clips. Adrenaline Rush is movement and attack speed after kills. Emboldened Avatar adds chance to Shock.",
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGale Bite\nEngraved Crossbow\nItem Level: 82\nImplicits: 1\nLoads an additional bolt\n150% increased Physical Damage\nAdds 8 to 225 Lightning Damage\n+4 to Level of all Projectile Skills\n15% increased Attack Speed",
-          "advice": "Engraved Crossbow: increased Physical Damage, Adds Lightning Damage, +4 projectile levels, attack speed. The same four modifiers as at level 78, with higher physical and lightning rolls."
+          "item": "Rarity: RARE\nGale Bite\nIntricate Crossbow\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 1\n12% reduced Movement Speed Penalty from using Skills while moving\n158% increased Physical Damage\nAdds 40 to 68 Physical Damage\nAdds 102 to 158 Fire Damage\n+4 to Level of all Projectile Skills\n15% increased Attack Speed",
+          "advice": "The same base with attack speed as a fifth modifier. This and the body armour are the only pieces with five."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nDusk Shell\nDeath Mail\nItem Level: 81\n+185 to maximum Life\n94% increased Armour and Evasion\n+138 to Armour\n+130 to Evasion Rating\n+21% to Chaos Resistance",
-          "advice": "Life, both Armour and Evasion modifiers, chaos resistance. The largest single part of the barrier."
+          "item": "Rarity: RARE\nDusk Shell\nDeath Mail\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\n+205 to maximum Life\n100% increased Armour and Evasion\n+38% to Fire Resistance\n+22% to Chaos Resistance\n+40% of Armour also applies to Elemental Damage",
+          "advice": "Adds the modifier that lets part of your Armour also apply to Elemental Damage (item level 66)."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nGrim Visor\nGladiatorial Helm\nItem Level: 81\n+150 to maximum Life\n86% increased Armour and Evasion\n+33% to Lightning Resistance\n+18% to Chaos Resistance\n+26 to Strength",
-          "advice": "Life, increased Armour and Evasion, lightning and chaos resistance, Strength."
+          "item": "Rarity: RARE\nGrim Visor\nGladiatorial Helm\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Greater Iron Rune\n+155 to maximum Life\n92% increased Armour and Evasion\n+38% to Cold Resistance\n+38% to Lightning Resistance",
+          "advice": "The same four modifiers, one Greater Iron Rune."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nRune Grip\nBlacksteel Gauntlets\nItem Level: 81\n+135 to maximum Life\n84% increased Armour and Evasion\n10% increased Attack Speed\n+33% to Cold Resistance",
-          "advice": "Life, increased Armour and Evasion, attack speed, cold resistance. Gravebind would go here."
+          "item": "Rarity: RARE\nRune Grip\nBlacksteel Gauntlets\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Greater Iron Rune\nAdds 14 to 25 Physical Damage to Attacks\n+148 to maximum Life\n15% increased Attack Speed\n+38% to Fire Resistance",
+          "advice": "Added Physical Damage, life, Attack Speed, fire resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nAsh Trail\nBlacksteel Sabatons\nItem Level: 81\n30% increased Movement Speed\n+145 to maximum Life\n86% increased Armour and Evasion\n+34% to Lightning Resistance",
-          "advice": "30% movement speed, life, increased Armour and Evasion, lightning resistance."
+          "item": "Rarity: RARE\nAsh Trail\nBlacksteel Sabatons\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+148 to maximum Life\n+38% to Cold Resistance\n+22% to Chaos Resistance",
+          "advice": "The same four modifiers, Greater Storm Rune."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nStorm Loop\nPrismatic Ring\nItem Level: 80\nImplicits: 1\n+9% to all Elemental Resistances\n+112 to maximum Life\n+220 to Accuracy Rating\n+33% to Fire Resistance\n+13% to all Elemental Resistances\n+9 to all Attributes",
-          "advice": "Life, accuracy, fire and all resistances, attributes for the gem requirements."
+          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+27% to Lightning Resistance\nAdds 14 to 25 Physical Damage to Attacks\n+170 to maximum Mana\n+39% to Cold Resistance\n64% increased Mana Regeneration Rate",
+          "advice": "The same four modifiers. Together with Ring 2 this nearly pays for constant fire."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nEmber Coil\nPrismatic Ring\nItem Level: 80\nImplicits: 1\n+9% to all Elemental Resistances\n+112 to maximum Life\n27% increased Lightning Damage\n+33% to Cold Resistance\n+13% to all Elemental Resistances",
-          "advice": "Life, increased Lightning Damage, cold and all resistances."
+          "item": "Rarity: RARE\nEmber Coil\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\nAdds 14 to 25 Physical Damage to Attacks\n+130 to maximum Life\n64% increased Mana Regeneration Rate\n+22% to Chaos Resistance",
+          "advice": "Added Physical Damage, life, increased Mana Regeneration Rate, chaos resistance."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDread Heart\nSolar Amulet\nItem Level: 80\nImplicits: 1\n+12 to Spirit\n+45 to Spirit\n+135 to maximum Life\n+17 to all Attributes\n+13% to all Elemental Resistances",
-          "advice": "Solar Amulet: Spirit, life, attributes, all resistances. The implicit is listed at +12 Spirit (it rolls 10 to 15). Implicit and modifier together must reach 55."
+          "item": "Rarity: RARE\nDread Heart\nBloodstone Amulet\nItem Level: 82\nImplicits: 1\n+38 to maximum Life\n+150 to maximum Life\n+2 to Level of all Projectile Skills\n+20 to all Attributes\n+38% to Fire Resistance",
+          "advice": "Life, +2 projectile levels, attributes, fire resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 80\nImplicits: 2\n+170 to Armour\nHas 3 Charm Slots\n+145 to maximum Life\n+240 to Armour\n+33% to Fire Resistance\n+17% to Chaos Resistance\n+26 to Strength",
-          "advice": "Life, Armour, fire and chaos resistance, Strength."
+          "item": "Rarity: RARE\nRift Cord\nPlate Belt\nItem Level: 82\nImplicits: 2\n+170 to Armour\nHas 3 Charm Slots\n+170 to maximum Life\n+290 to Armour\n+38% to Lightning Resistance\n+32 to Strength",
+          "advice": "Life, Armour, lightning resistance, Strength. Keep at least 20 Strength on it."
         },
         {
           "slot": "Charm 1",
@@ -1318,32 +1200,236 @@
         {
           "slot": "Charm 3",
           "item": "Rarity: NORMAL\nGrounding Charm",
-          "advice": "Grounding Charm against Shock."
+          "advice": "Grounding Charm against Shock. Tolerant Equipment now covers Bleeding."
         },
         {
           "slot": "Flask 1",
           "item": "Rarity: NORMAL\nUltimate Life Flask",
-          "advice": "Ultimate Life Flask with quality."
+          "advice": "Newest Life Flask."
         },
         {
           "slot": "Flask 2",
           "item": "Rarity: NORMAL\nUltimate Mana Flask",
-          "advice": "Ultimate Mana Flask with quality."
+          "advice": "Newest Mana Flask. Keep it for bosses."
+        },
+        {
+          "slot": "Jewel 23788",
+          "item": "Rarity: RARE\nRapture Spark\nEmerald\nItem Level: 82\n11% increased Damage with Crossbows\n10% increased Projectile Damage\n3% increased Attack Speed",
+          "advice": "An Emerald: increased Damage with Crossbows, increased Projectile Damage, Attack Speed."
         }
       ],
+      "config": {},
+      "opening_config": {
+        "multiplierBoltsReloadedPer8Seconds": 0
+      },
+      "goal": "Tier 15 maps with five supports and the last defence nodes.",
+      "passive_notes": "One jewel socket, then Strong Chin and Tolerant Equipment for Armour and Evasion and immunity to Bleeding.",
       "gear_priorities": [
-        "Physical damage and +4 projectile levels on an Engraved Crossbow.",
-        "Life and Armour and Evasion on all four armour pieces.",
-        "75% elemental and 50% or more chaos resistance.",
-        "157 Dexterity for the level 20 gems."
+        "Five good modifiers on the crossbow.",
+        "Armour and Evasion on body armour and helmet.",
+        "Resistances at 75%.",
+        "Mana Regeneration on both rings.",
+        "137 Dexterity and 86 Strength for the gems."
       ],
       "notes": [
-        "What 59,438 means: Galvanic Rounds bolts against a pinnacle boss, while the key is held and every bolt hits. It includes reloads, Rapid Clip and Giantslayer. Plain bolt damage is 55,277; the rest is Culling Strike, which kills a boss at 7% life and so saves you the last 7% of the fight. It leaves out Shock, beams, Herald of Thunder, Attrition, Stormblast Bolts and every explosion.",
-        "Defence: 2,618 life, 3,314 barrier, 5,762 Armour, 5,283 Evasion (37% to evade), 56% chaos resistance. Largest physical hit survived with the barrier full: 6,461. The barrier is about half of that.",
-        "Path of Building's Armour assumes you have not been hit recently (Backup Plan). After a hit, that bonus moves to Evasion.",
-        "2 Spirit is left over. The amulet has to bring at least 55 Spirit, implicit included.",
-        "Hold the key into the middle of a pack, then keep walking. Let go to dodge."
+        "Buttons: 1 for packs, or 2 if you open with Explosive Shot; on bosses 1, or 2 with War Banner.",
+        "Clearing with Rapid Shot alone, on the first clip and with no reload bonus: a bolt averages 6,352 at 17.29 per second, reloads included. A normal monster (24,852 life) takes four bolts, about 0.17 seconds from the first hit to the last. A blue one (we assume 49,704 life) takes eight, about 0.4 seconds. Culling Strike and Decimating Strike are not in that; they make it faster.",
+        "Pack time from the key press, for 12 normal monsters spread over a 4 metre circle 6 metres away: about 1.8 to 2.0 seconds if Explosive Shot opens, 2.3 with Rapid Shot alone. 12 blue ones take 2.8 to 3.2, or 3.8 with Rapid Shot alone. This is our simulation, with bolt flight, both strikes, 0.2 seconds to change target and 0 to 0.35 seconds to swap bolts.",
+        "Optional for packs: Multishot II in place of Efficiency II adds two bolts to every shot. Our simulation gives 1.6 to 1.9 seconds for the same pack with Rapid Shot alone, depending on whether the bolts spread or follow each other (unverified). It is not the default: one normal monster then takes 0.36 seconds and a blue one 0.72 by Path of Building's figures, boss damage falls to 144,827, or 66,068 without the reload bonus, and each bolt costs 7 Mana, so a boss empties the pool in about 27 seconds.",
+        "Boss damage: 276,054 per second against a boss that stands still, with the Fresh Clip bonus of steady firing and Culling Strike. With no reload bonus at all our draft gives 111,469. With War Banner up it gives 429,049.",
+        "The bonus builds up: none on the first clip, about 2.1 times the damage on average over the first 30 seconds, and 2.5 in a long fight (our estimate).",
+        "A boss you can only shoot two thirds of the time takes about 147,000 per second (our estimate: a third less firing, and a third less reload bonus).",
+        "Mana: each bolt costs 5, so firing takes about 86 per second and 73 comes back by regeneration. On a boss the pool lasts about 48 seconds without a flask (our sum from Path of Building's cost and speed). The gem cost of 7 less 40% is 4.2, so it may last longer. Explosive Shot costs 93 per press. With War Banner up you fire faster, and it is about 25 seconds.",
+        "Defence: 2,579 life, 5,890 Armour, 3,937 Evasion (30% to evade), no block or Energy Shield, 75% to all Elemental Resistances, 66% to Chaos, 23,989 effective hit pool. Largest physical hit survived: 6,064, of which the barrier is about 2,950 (30% of Armour plus Evasion).",
+        "Layers we tried here: without the two barrier passives the hit pool is 16,977 and the largest physical hit 3,417 (our draft). Spending the last points on attack speed near Sand in the Eyes instead of Tolerant Equipment gave 342,381 damage and a hit pool of 19,845 in our draft, so we took Armour and Evasion.",
+        "All 100 Spirit is used: Wind Dancer with Clarity I 40, Time of Need 30, War Banner 30."
       ]
     }
-  ]
+  ],
+  "tagline": "Open a pack with one Explosive Shot, then hold one key and a crossbow pours out about 17 burning bolts a second. Each bolt jumps to two more enemies, and wounded monsters die early to Culling Strike and Decimating Strike.",
+  "buttons": {
+    "maps": "1-2",
+    "bosses": "1-2",
+    "maps_detail": "Hold Rapid Shot and sweep it across the pack. Second button: one Explosive Shot before you hold. Aim at the middle of the pack, not at the nearest monster: it explodes on the first one it meets. It is worth pressing from Act 4 (level 53), where it saves about a second on a spread pack. In maps, from level 78, it is optional: at level 90 it cuts a spread pack from about 2.3 seconds to 1.8 to 2.0 (our simulation) and does little for small packs. Before level 14 the key is Armour Piercing Rounds. Everything else works on its own.",
+    "bosses_detail": "Hold the same key. Optional second button: War Banner. It lasts 10 seconds, and about ten bolts on a boss refill its Glory. At level 90 it raises 276,054 damage per second to 429,049 in our Path of Building draft, which is 55% more; at level 65 it raises 46,532 to 74,703. The banner is not in the page figures."
+  },
+  "summary": [
+    "Fire Hose is a crossbow build with one held key and one opener. Rapid Shot fires a clip of 100 heated bolts at very high speed. Each hit is modest, but they arrive so fast that a normal Tier 15 monster dies in about 0.17 seconds and a blue one in about 0.4.",
+    "Two supports do the heavy work. Chain III makes every bolt jump to two more enemies, so you clear a pack by sweeping over it. From Act 4 one Explosive Shot opens the pack. Fresh Clip gives 1% more damage for each bolt reloaded in the last 8 seconds, and a clip of 100 makes that very large in a long fight.",
+    "The Witchhunter nodes finish wounded monsters early: Culling Strike kills normal enemies at about 49% life in maps, and hits on a normal enemy above 65% life remove 5% to 30% of it. The other four points give a barrier that takes hits before your life does.",
+    "The price is movement. You walk slowly while you fire, so you fire in bursts and walk between packs."
+  ],
+  "how_it_works": [
+    {
+      "title": "One stream of bolts",
+      "text": "Rapid Shot loads 100 bolts and fires them at 550% of your crossbow's attack speed. 60% of the physical damage becomes Fire. At level 90 Path of Building gives 17.29 bolts per second with reloads included. Every bolt costs mana."
+    },
+    {
+      "title": "Bolts that jump",
+      "text": "Chain III makes each bolt jump to two more enemies, for 40% less damage. A chaining projectile looks for a new enemy within 6 metres and never hits the same one twice. On a lone boss the chain does nothing."
+    },
+    {
+      "title": "Fresh Clip",
+      "text": "1% more damage for every bolt this skill reloaded in the last 8 seconds. It builds up: about 2.1 times the damage on average over the first 30 seconds of a fight (our estimate). The first clip of a fight has no bonus, and our clearing figures assume none. On a boss you reload about every 6 seconds, which multiplies your damage by about 2.5 at level 90 (276,054 with it, 111,469 without in our draft)."
+    },
+    {
+      "title": "The opener",
+      "text": "Explosive Shot fires one bolt that explodes in a circle of 3.8 metres at level 90. Path of Building gives 28,700 for the bolt and 32,307 for the explosion on a normal Tier 15 monster, which has 24,852 life. Aim at the middle of the pack, not at the nearest monster: it explodes on the first one it meets. Crossbow skills reload in the background while you use another one (1.0.0 notes), so it is ready again for the next pack. It deals far less than Rapid Shot on a lone boss."
+    },
+    {
+      "title": "Early kills",
+      "text": "Pitiless Killer gives Culling Strike: a hit kills a normal monster at 35% life, a blue one at 20%, a rare at 10% and a boss at 5%. Bounty Hunter and the nodes before it raise those to about 49%, 28%, 14% and 7%. Judge, Jury, and Executioner gives Decimating Strike: every hit on a normal enemy that still has 65% of its life removes another 5% to 30% (80% for blue, 90% for rare, 95% for unique ones). In our simulation the two cut a pack from 3.6 to 2.3 seconds with Rapid Shot alone."
+    },
+    {
+      "title": "The barrier",
+      "text": "Obsessive Rituals halves your Armour and Evasion and gives Sorcery Ward, a barrier worth 30% of what is left. At first it takes elemental hits only. Ceremonial Ablution adds physical and chaos hits. It returns 8 to 6.1 seconds after it was last hit, and does nothing against damage over time."
+    },
+    {
+      "title": "Paying for the stream",
+      "text": "Since 1.0 crossbow skills pay mana on every shot. At level 90 that is 5 per bolt and about 86 per second. Efficiency II takes 40% off the cost, and Clarity I, the Venom Draught of Clarity and two rings raise regeneration to 73 per second. In the campaign, Mana per enemy killed on a ring pays for the packs. The cost rises with the gem level, so cheaper bolts are one reason not to rush + levels in Act 1."
+    },
+    {
+      "title": "Firing and walking",
+      "text": "Rapid Shot starts at 70% less movement speed. The game data says you speed up while you keep firing, but not how far. The Intricate Crossbow takes 12% off that penalty, so count on a little under 40% of your normal speed at the start. Stop, sweep, let go, walk."
+    },
+    {
+      "title": "Bosses",
+      "text": "Hold the key and stay at a distance. Place War Banner when its Glory is full and stand in it. Rapid hits fill the Glory quickly, though bosses give half. If you must run, the reload bonus fades after 8 seconds and comes back with the next reload."
+    }
+  ],
+  "strengths": [
+    "One held key does the damage for the whole game from level 14. The second map button is one press per pack.",
+    "A spread pack of 12 normal Tier 15 monsters dies in about 1.8 to 2.0 seconds from the key press (our simulation).",
+    "276,054 boss damage per second at level 90 and 46,532 at level 65, with no unique item.",
+    "The level 90 kill times count no reload bonus and no ascendancy effect, so they hold on the first bolt of a map.",
+    "Ranged from start to finish.",
+    "Effective hit pool of 23,989 at level 90, with 75% to all Elemental Resistances and 66% to Chaos."
+  ],
+  "weaknesses": [
+    "You are slow while firing: a little under 40% of normal speed at the start.",
+    "Thin in the campaign: 332 life in Act 1, and the largest physical hit survived is 1,777 at level 60 and 3,058 at level 65.",
+    "The barrier is about half of your protection against big hits. While it is down, so is that half. It does not stop damage over time.",
+    "Packs are slow in the campaign: about 4.0 to 4.3 seconds for a spread pack in Acts 1 to 3, and 2.6 to 3.2 in Acts 4 to 6 with the opener (our simulation). Bolts need time to fly and you change target often.",
+    "The boss figure needs steady firing. With breaks a third of the time it is about 147,000 per second at level 90, 25,800 at level 65 (our estimate). The reload bonus is missing at the start of every fight.",
+    "Mana is a real cost: every bolt is paid for. In the campaign you use the flask on bosses, and two support and gear choices exist only for this.",
+    "Armour stops small hits better than big ones, so heavily armoured monsters take less from the physical part of each bolt. Resistance to Fire hurts more.",
+    "Most of your damage is the crossbow. Replace it every act."
+  ],
+  "originality": "A held stream from a fast crossbow is an old idea in this game, and Rapid Shot is an obvious skill for it, so treat this as a variant. What we put together is Rapid Shot with chaining bolts and Fresh Clip, opened by Explosive Shot, on a Witchhunter with both early-kill nodes and the barrier. Our ladder notes have no share for Rapid Shot. The self-found Witchhunters in them (80 characters with Obsessive Rituals) mostly use Fragmentation Rounds (69%) and Permafrost Bolts (68%), which plays as a two-button freeze and shatter.",
+  "evidence": "There is no ladder evidence for this exact build. Our notes show Obsessive Rituals on 80 self-found characters, Wind Dancer on 19% and Time of Need on 12% of all self-found characters. Damage, hit chance, mana and defence are Path of Building figures. Pack times, the moving-boss figures, the build-up of Fresh Clip and the upkeep of War Banner are our own estimates.",
+  "verify_in_game": [
+    {
+      "claim": "Every bolt costs mana. The 1.0.0 patch notes say crossbow ammo skills now pay their costs on skill use, previously on reload. The 1.0.1 notes cut those costs. Path of Building still charges once per clip.",
+      "status": "confirmed",
+      "if_false": "Good news: mana stops mattering. Put Elemental Armament II back in place of Efficiency II (331,871 damage per second at level 90 in our draft) and life leech or life on the rings."
+    },
+    {
+      "claim": "Fresh Clip: 1% more damage per bolt reloaded in the last 8 seconds, with no limit in its text. Path of Building counts about 138 bolts at level 90.",
+      "status": "inferred",
+      "if_false": "If there is a hidden limit, boss damage falls towards 111,469 per second at level 90 and 22,825 at level 65 (our drafts with no bonus). Put Elemental Armament II in its place: 134,914 at level 90 and 27,685 at level 65 in our drafts."
+    },
+    {
+      "claim": "Rapid Shot bolts chain with Chain III. The gem has no line against it, unlike Galvanic Rounds.",
+      "status": "inferred",
+      "if_false": "Put Pierce III in its place and line up the pack. With no extra targets at all a spread pack takes about 4.4 seconds at level 90 with Rapid Shot alone, 2.6 with the opener (our simulation)."
+    },
+    {
+      "claim": "Pack times with the opener: about 1.8 to 2.0 seconds at level 90, 2.2 to 2.5 at 78 and 2.6 to 2.9 at 65 for 12 normal monsters spread over a 4 metre circle, 6 metres away, standing still.",
+      "status": "unverified",
+      "if_false": "Fire from where the pack overlaps, such as a doorway. Monsters that run at you bunch up, which helps the chains."
+    },
+    {
+      "claim": "You can press Explosive Shot and go straight into Rapid Shot. Loading the other bolts may take a moment; we allow 0 to 0.35 seconds.",
+      "status": "unverified",
+      "if_false": "If the swap is slower, hold Rapid Shot only: about 2.3 seconds at level 90, 2.8 at 78 and 3.7 at 65 (our simulation). No damage target depends on the opener."
+    },
+    {
+      "claim": "Rapid Shot keeps its clip and its Fresh Clip bonus while you fire Explosive Shot. Each ammo skill has its own clip, and the 1.0.0 notes say they reload in the background while you use another.",
+      "status": "inferred",
+      "if_false": "Skip the opener and hold Rapid Shot only. No damage target depends on the opener."
+    },
+    {
+      "claim": "Multishot II, an option at level 90, clears a spread pack in about 1.6 to 1.9 seconds (our simulation). A flag in the game data suggests that the extra bolts follow each other instead of spreading side by side.",
+      "status": "unverified",
+      "if_false": "Leave it out. It is only an option at level 90, and the default setup does not use it."
+    },
+    {
+      "claim": "Holding the key carries on through the reload. Player reports from earlier patches describe the crossbow stalling after the last bolt.",
+      "status": "unverified",
+      "if_false": "Let go for a moment when the clip is empty and hold again. With 100 bolts per clip this happens about every 6 seconds."
+    },
+    {
+      "claim": "Movement while firing: 70% less, easing as you keep firing. The data gives an acceleration of 160% per second.",
+      "status": "unverified",
+      "if_false": "Plan on the slow speed: fire, let go, walk. No damage figure here depends on it."
+    },
+    {
+      "claim": "War Banner's Glory refills within its 10 seconds on a boss. Each attack hit gives Glory equal to the monster's power, 20 for a boss and halved to 10, and it needs 100: about ten bolts.",
+      "status": "inferred",
+      "if_false": "Place it less often. No page figure includes it."
+    },
+    {
+      "claim": "Decimating Strike: every hit on an enemy above a life limit (65% for normal monsters) removes 5% to 30% of its life. Its text names no exception for bosses; we count nothing there.",
+      "status": "confirmed",
+      "if_false": "Packs take about 3.0 seconds instead of 2.3 at level 90 with Rapid Shot alone (our simulation)."
+    },
+    {
+      "claim": "The barrier returns fast enough between hits to be worth half of your Armour and Evasion.",
+      "status": "inferred",
+      "if_false": "Take Witchbane and No Mercy instead. Our draft without the barrier has an effective hit pool of 16,977 at level 90, and No Mercy adds up to 40% more damage."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "Rare crossbow with high Physical Damage and + to Level of all Projectile Skills",
+      "why": "It is most of your damage at every stage. Optional."
+    },
+    {
+      "item": "Amulet with +3 to Level of all Projectile Skills",
+      "why": "Raises Rapid Shot directly. Optional."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Weapon 1",
+      "steps": [
+        "Pick up a white or magic crossbow when a better base unlocks: Sturdy (10), Alloy (26), Construct (38), Painted (51), Bleak (62), Intricate (73).",
+        "Orb of Transmutation, Orb of Augmentation, Regal Orb. Keep it if it shows increased or added Physical Damage.",
+        "Then Exalted Orbs for + to Level of all Projectile Skills (item level 18 for +2, 36 for +3, 55 for +4), Attack Speed and Adds Fire Damage.",
+        "Put Forgemarks on bad modifiers before the first reforge at Varric's bench.",
+        "Two Iron Runes: each is increased Physical Damage on a weapon."
+      ]
+    },
+    {
+      "slot": "Helmet, body armour, gloves, boots",
+      "steps": [
+        "Use Armour and Evasion bases: both count for the barrier.",
+        "Prefixes: life, then increased Armour and Evasion. Gloves want added Physical Damage and Attack Speed first.",
+        "Suffixes: the resistance you are missing.",
+        "Quality and Iron Runes raise the barrier too."
+      ]
+    },
+    {
+      "slot": "Rings, amulet and belt",
+      "steps": [
+        "Topaz and Ruby Rings bring one large resistance each.",
+        "Put Adds Physical Damage to Attacks on both rings.",
+        "One ring wants Mana per enemy killed in the campaign. In maps take increased Mana Regeneration Rate on both.",
+        "Skip life and mana leech: only one leech works at a time, and your single hits are small.",
+        "Spirit comes from the campaign rewards, so the amulet is free for projectile levels."
+      ]
+    }
+  ],
+  "endgame": {
+    "atlas": "Favour more monsters and bigger packs; the chains need targets. Avoid map modifiers with monsters that resist Fire, reduced Armour and Evasion, or strong damage over time.",
+    "upgrades": [
+      "+5 to Level of all Projectile Skills on the crossbow (item level 81): 294,572 on the page boss in our draft, 7% more.",
+      "Better rolls of both Physical Damage modifiers on the crossbow (175% and 50 to 84): 310,009 in our draft, 12% more.",
+      "If your crossbow has no Adds Fire Damage yet, expect 212,376 (our draft).",
+      "A fourth modifier on the Emerald, such as faster reload.",
+      "+3 to Level of all Projectile Skills on the amulet.",
+      "Passives after level 90: the attack speed cluster at Sand in the Eyes, then the Crossbow Damage nodes beside it."
+    ],
+    "pinnacle": "276,054 damage per second assumes that the boss stands still and you never stop firing. Expect about 147,000 if you lose a third of the time (our estimate). Keep War Banner for openings where you can stand still. Bring a full mana flask. Save your dodge: the barrier takes one big hit, not two. The repeatable versions are not promised."
+  }
 }
