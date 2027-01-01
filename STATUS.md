@@ -30,7 +30,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 | invoker (Bonefire Comet) | Published. The trigger loop rests on one untested reading of the game data (a skeleton that burns itself to death counts as a kill); the guide says to test it at level 26 |
 | deadeye (Frostmark Archer) | Published. One held key |
 | spirit-walker (Beast Pack) | Published. Nothing pressed from level 22. Nobody has confirmed it clears tier 15 |
-| smith-of-kitava (Living Forge) | Published. One held key. Fire Spell on Hit was tested and left out |
+| smith-of-kitava (Anvil Song) | Published. Reworked for damage on 2027-01-01. Targets hold on Mace Strike alone; the pack speed rests on Earthshatter setting off Combust at range and on charges surviving the walk, both untested |
 | stormweaver (Three Storms) | Published. One held key |
 | titan (Hungry Bear) | Published. One held key. A cut-down variant of the published Ancestral Bear; deals less than a mace Titan and says so |
 | blood-mage (Blood for Bones) | Published. One held key. A pre-1.0 published idea rebuilt for 1.0; the page figure assumes a skeleton to explode on every cast, and the guide gives the lower long-fight estimate |

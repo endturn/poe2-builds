@@ -1,184 +1,21 @@
 {
   "slug": "smith-of-kitava",
-  "name": "Living Forge",
+  "name": "Anvil Song",
   "class": "Warrior",
   "ascendancy": "Smith of Kitava",
   "default_attribute": "Strength",
-  "tagline": "An immortal copy of your own two-hand sword fights beside you while you hold one key to spin. Your armour is a plain white plate that your ascendancy turns into a wall.",
-  "buttons": {
-    "maps": "1",
-    "bosses": "1",
-    "maps_detail": "Hold Cyclone and steer (Charged Slash before level 22). The Manifest Weapon fights on its own. It is not zero because Rage and Mana leech need your own hits, and because the weapon alone is too slow: it clears normal and magic packs at a stroll, but not Tier 15 rares.",
-    "bosses_detail": "The same held key. Let go to dodge. Attrition raises your hit damage the longer the fight lasts and adds Culling Strike after about half a minute. Nothing else to press."
-  },
-  "summary": [
-    "Living Forge is a two-hand sword Smith with a helper that cannot die. Manifest Weapon makes a copy of the sword in your hand, stronger for every point of Strength you have, and it attacks by itself. You hold Cyclone, which hits everything around you while you move.",
-    "Defence is the main reason to play it. From Act 3 you wear a plain white body armour and the ascendancy builds it up for you: fire resistance, Life, regeneration, Strength, and Armour that works against physical, elemental and chaos hits. Path of Building shows a hit pool of 9,935 at level 65, 19,197 at 78 and 22,769 at 90.",
-    "Choose this for one key everywhere, ordinary gear and a character that forgives mistakes. Know what does the work: at level 90 Path of Building gives Cyclone 51,651 damage per second against a pinnacle boss and the Manifest Weapon about 12,900. The damage line on this page is Cyclone alone. It assumes 30 Rage and a spin that has moved 2 metres. It does not assume an Ignited enemy."
-  ],
-  "how_it_works": [
-    {
-      "title": "The living weapon",
-      "text": "Living Weapon grants Manifest Weapon: an immortal Companion with a copy of your main-hand weapon. It reserves no Spirit in the gem data and gets 1% increased damage per point of your Strength and 1% increased attack speed per 3 Dexterity. Minion Splash makes its strikes hit neighbours too. Every sword upgrade counts twice: once for you, once for the copy. Warlord Leader, Mass Hysteria and Support Straps all make it stronger."
-    },
-    {
-      "title": "One held key: Cyclone",
-      "text": "Cyclone hits around you at 330% of your attack speed and carries you forward. It beat every other sword skill we tried in Path of Building on the level 90 gear: 51,651 per second, against 23,650 for Engage, 20,580 for Bloodied Blade and 18,150 for Earthrend. Those three were tested without Momentum; Cyclone without Momentum is still ahead at 36,060. Momentum gives 40% more damage once a single spin has moved you 2 metres, so hold the key and keep moving."
-    },
-    {
-      "title": "Mana from the sword",
-      "text": "Cyclone costs 62 Mana per second at level 90. The sword's Mana leech pays for it: Path of Building shows 95 leeched per second on a pinnacle boss, plus 18.6 regenerated. Leech stops when you hit nothing, so spin into enemies and walk between packs."
-    },
-    {
-      "title": "A white body armour",
-      "text": "Smith's Masterwork only allows a Normal body armour and gives 200 Armour for each connected choice. The build takes six: Tantalum Alloy (+75% fire resistance), Kitavan Engraving (15% increased Life), Dedication to Kitava (Armour also applies to chaos damage), Molten Symbol (25% of physical damage from hits taken as fire), Leather Bindings (3% of Life regenerated per second) and Support Straps (20% increased Strength). Path of Building models all of them."
-    },
-    {
-      "title": "Armour against every hit",
-      "text": "Armour normally does little against elemental hits. Prism Guard, Heatproof, Shockproof and Chillproof, with Rakiata's Lesson from Act 4, make a large part of it apply to fire, cold and lightning. Dedication to Kitava does the same for chaos."
-    },
-    {
-      "title": "Rage and Berserk",
-      "text": "Rage II gives 5 Rage per hit, up to 30. From early maps Berserk makes Rage 53-59% stronger and costs 0.1% of your Life per second for each Rage while you fight. Leather Bindings pays for that: Path of Building still shows 53 Life regenerated per second at level 90 with full Rage."
-    },
-    {
-      "title": "Why there are no free fire spells",
-      "text": "The Smith can also take Fire Spell on Hit, which casts socketed fire spells from your melee hits. We tested it with Flame Wall and Detonate Dead and left it out. By a hand estimate it needs about 40 normal Tier 15 kills per trigger. On a boss Detonate Dead has no corpse to burn, and Flame Wall deals about 5 damage per second. The same two points buy two body armour choices, and Berserk takes the Spirit its aura would need."
-    }
-  ],
-  "strengths": [
-    "One held key in maps and on bosses, from level 1 to the end. Nothing to aim or time.",
-    "Very sturdy for self-found gear. Path of Building's hit pool is 9,935 at level 65, 19,197 at 78 and 22,769 at 90, with chaos resistance at 54%, 72% and 75%.",
-    "No unique item needed. From Act 3 the body armour is a white one from the floor.",
-    "The Manifest Weapon cannot die and keeps fighting while you dodge.",
-    "One good sword upgrades both damage sources at once.",
-    "Life regeneration of 53 per second at level 90 with full Rage, and Time of Need heals and cleanses about every 8 seconds."
-  ],
-  "weaknesses": [
-    "Everything hangs on the sword. If you fall behind on weapons, you and the copy both stall.",
-    "You fight in melee range. Large physical hits are the weak spot. The biggest one you survive in Path of Building is 3,843 at level 65, 5,170 at 78 and 5,775 at 90.",
-    "Damage at the start of maps is modest: 7,190 for Cyclone at level 65 against a pinnacle boss.",
-    "Cyclone's figure assumes 30 Rage and a spin that has moved 2 metres. With neither, Path of Building gives 23,650 at level 90.",
-    "Mana runs dry on long single fights in Act 2. Keep the Mana flask.",
-    "Zero buttons is possible only as a slow stroll through weak packs."
-  ],
-  "originality": "Cyclone is common, and Cyclone Master at Arms is a published build: the held key is not new. The white body armour is shared with the usual hardcore Smith, who plays Shield Wall and Infernal Cry and takes Heatproofing; this build uses a two-hand sword and neither of those skills. What is its own is the Manifest Weapon as a second damage source: it is on 9 self-found ladder characters, and the tree and ascendancy are chosen to feed it.",
-  "evidence": "Smith of Kitava is 5.8% of the hardcore self-found ladder (poe.ninja, 18 days into the league), and characters with Heatproofing reach level 97-98. That supports the defence. One held attack or channel with passive layers reaches level 97-100 self-found, Cyclone included. Manifest Weapon has almost no evidence: 9 self-found characters. The combination on this page is untested. All damage and defence figures come from Path of Building unless the text says otherwise.",
-  "verify_in_game": [
-    {
-      "claim": "The Manifest Weapon follows you and attacks by itself quickly enough to matter. The gem says it is an immortal Companion that fights by your side; Path of Building gives it about 1.5 attacks per second at level 90 and leaves out the extra sword attack.",
-      "status": "inferred",
-      "if_false": "The build still works: Cyclone is about four fifths of the damage. Move the Living Weapon points to two more body armour choices, Flowing Metal and Internal Layer, and drop Warlord Leader."
-    },
-    {
-      "claim": "Cyclone counts as moving 2 metres during one use, so Momentum's 40% more damage applies, also on a boss that blocks your way.",
-      "status": "inferred",
-      "if_false": "Swap Momentum for Rapid Attacks II. Without Momentum's bonus Path of Building gives Cyclone 36,060 at level 90. If you are stuck against a boss, spin across it and not into it."
-    },
-    {
-      "claim": "Cyclone's hits keep Rage near its maximum of 30. Rage II gives 5 Rage per hit and Path of Building shows 4 hits per second at level 90.",
-      "status": "inferred",
-      "if_false": "Drop Berserk, and move the Commanding Rage points to Tempered Defences for more Armour. Without Rage Path of Building gives Cyclone 34,210 at level 90."
-    },
-    {
-      "claim": "Berserk's Life loss stays below your regeneration. Path of Building shows 47 Life per second left at level 78 and 53 at level 90 with full Rage.",
-      "status": "inferred",
-      "if_false": "Turn Berserk off and use Vitality II in place of Vitality I. Cyclone loses about an eighth of its damage."
-    },
-    {
-      "claim": "Quality and runes on a white body armour keep it Normal, so Smith's Masterwork still works.",
-      "status": "inferred",
-      "if_false": "Use a white body armour with neither. Put the two resistances from the runes on a ring or the belt."
-    },
-    {
-      "claim": "Smith's Masterwork itself costs no ascendancy point. The passive tree data marks it as free, and the compiler counts it that way.",
-      "status": "inferred",
-      "if_false": "You have one choice fewer. Delay Kitavan Engraving at the second ascension, and leave out Support Straps at the fourth."
-    },
-    {
-      "claim": "The Manifest Weapon fills your only Companion slot. The gem has the Companion tag; the limit is not on its page.",
-      "status": "inferred",
-      "if_false": "You could add a tamed beast if you have the Spirit. The build does not plan for one."
-    }
-  ],
-  "guild_handoffs": [
-    {
-      "item": "Any spare rare two-hand sword with high physical damage",
-      "why": "It upgrades you and the Manifest Weapon together, so it is the best thing a guildmate can hand over at any level. Look for increased Physical Damage and added Physical Damage first, then Mana leech. A Greatsword (level 73) is the best base for the last stages."
-    }
-  ],
-  "crafting": [
-    {
-      "slot": "Weapon 1",
-      "steps": [
-        "Always a two-hand sword: Cyclone needs one (or two swords), and the passives want a two-handed weapon. Replace it every 8 to 10 levels in the campaign and check vendors after each level-up.",
-        "Bases by level: Vampiric Longsword 9, Rippled Longsword 16, Arced Blade 27, Flourished Longsword 33, Arming Longsword 45, Claymore 51, Montante 56, Greatsword 73.",
-        "Prefixes, best for you and the copy: increased Physical Damage (65-84% from item level 16, 85-109% from 33, 110-134% from 46, 135-154% from 60) and added Physical Damage.",
-        "Suffix for you: leeches Physical Damage as Mana (5-5.9% from item level 21, 6-6.9% from 38, 7-7.9% from 54, 8-8.9% from 65). It pays for Cyclone.",
-        "In late maps add + to Level of all Melee Skills (+4 from 55), which helps Cyclone but not the copy. Attack speed is the upgrade after that and helps both.",
-        "On a white sword of the best base: Orb of Transmutation, Orb of Augmentation, Regal Orb. Put Forgemarks on what you do not want before the first reforge at Varric's bench, then Exalted Orbs. Two sockets with Artificer's Orbs, Iron Runes in both."
-      ]
-    },
-    {
-      "slot": "Body Armour",
-      "steps": [
-        "Until the second ascension: a Strength rare with Life and two resistances.",
-        "From the second ascension: a white Strength body armour with the most Armour you can wear, such as a Vaal Cuirass (level 37). From level 54 a white Colosseum Plate. Its implicit is \"Cannot be Light Stunned\", which matters for a channelled skill. Pick white ones up; do not use any orb that changes rarity.",
-        "Armourer's Scraps to 20% quality, two sockets with Artificer's Orbs, and a cold and a lightning rune.",
-        "If you take Unwavering Stance on the tree instead, wear the base with the most Armour, such as an Abyssal Cuirass (level 73)."
-      ]
-    },
-    {
-      "slot": "Rings and amulet",
-      "steps": [
-        "Ruby and Topaz Rings through the campaign. From maps swap the Ruby Ring for a Sapphire Ring, because Tantalum Alloy covers fire.",
-        "Amber Amulet with + to Spirit (30-33 from item level 16, 38-42 from 33, 43-46 from 46, 47-50 from 54). It pays for the third and fourth buff.",
-        "Time of Need wants some Intelligence: 24 in Act 3, 48 at level 90. One amulet or ring suffix covers it. Dexterity for Cyclone sits on gloves and rings."
-      ]
-    },
-    {
-      "slot": "Helmet, gloves, boots, belt",
-      "steps": [
-        "Strength bases with Life, then cold and lightning resistance. From maps add chaos resistance (16-19% from item level 56, 20-23% from 68).",
-        "Increased Armour is a good second prefix late (80-91% from item level 60): the tree makes Armour work against every damage type.",
-        "Gloves: attack speed (14-16% from item level 60) and Dexterity. Boots: movement speed. Belt: Heavy Belt for Stun Threshold."
-      ]
-    },
-    {
-      "slot": "Gems",
-      "steps": [
-        "Greater Jeweller's Orb: Cyclone in Act 4. Perfect Jeweller's Orb: Cyclone in late maps, for Pure Brutality.",
-        "The Manifest Weapon gets its sockets with level: 3 at 36, 4 at 64, 5 at 90. No orbs needed.",
-        "Gemcutter's Prisms: Cyclone first (up to 20% more area). The Manifest Weapon gains up to 20% attack speed from quality if yours can be raised."
-      ]
-    }
-  ],
-  "endgame": {
-    "atlas": "Dense monster content suits you: Breach and Ritual keep enemies inside the spin, which feeds Rage and leech. Avoid map modifiers that reduce Mana recovery or limit leech: Cyclone lives on Mana leech. Be careful with extra physical damage and critical hits, because big physical hits are the weak spot.",
-    "upgrades": [
-      "20-22% attack speed on the Greatsword as a fifth modifier. With 21% Path of Building gives Cyclone 62,500 and the Manifest Weapon 15,660.",
-      "155% or more increased Physical Damage with high added Physical Damage. It lifts both damage sources.",
-      "+5 to Level of all Melee Skills on the sword, +3 on the amulet (item level 75).",
-      "Chaos resistance on the boots and Strength on the rings as fifth modifiers.",
-      "20% quality on Cyclone.",
-      "Levels 91 to 100: Tempered Defences (25% increased Armour and 15% more of it against elemental damage), then Molten Being.",
-      "Unwavering Stance is 1 point away. With it you can change the white Colosseum Plate for a white base with more Armour, such as an Abyssal Cuirass (level 73)."
-    ],
-    "pinnacle": "Hold Cyclone and spin across the boss so Momentum stays on; let go to dodge, and the Manifest Weapon keeps hitting. Path of Building's 51,651 per second at level 90 does not include the weapon's 12,900 or Attrition's build-up over a long fight. The largest single elemental hit you survive in Path of Building is about 13,800, but dodge heavy physical slams: 5,775 is the limit. Nobody has tested this build on a pinnacle boss."
-  },
   "config": {},
   "stages": [
     {
       "id": "act1",
       "label": "Act 1",
       "level": 15,
-      "goal": "Reach the first ascension with one held strike and a growing two-hand sword.",
+      "goal": "Learn two keys without the anvil: Rolling Slam on packs, Mace Strike on bosses.",
       "passives": [
-        "Brutal",
         "Smash",
+        "Reverberating Impact",
         "Singular Purpose",
-        "Sturdy Metal",
-        "#27726"
+        "#54811"
       ],
       "ascendancy": [],
       "quest": [
@@ -186,244 +23,265 @@
         "Head of the Winter Wolf",
         "Candlemass' Essence"
       ],
-      "passive_notes": "Straight into two-handed and melee damage. Brutal, Smash and Singular Purpose all stay in the final tree. Sturdy Metal gives 80% increased Armour from the body armour. The last point walks to Relentless.",
+      "passive_notes": "Smash, then area damage, then two-hand damage. All of it is damage.",
       "skills": [
         {
-          "gem": "Charged Slash",
+          "gem": "Rolling Slam",
           "level": 5,
           "supports": [
-            "Lightning Attunement",
+            "Rapid Attacks I",
             "Efficiency I"
           ],
           "main": true,
-          "note": "Held: your one button. A quick slash in front of you. Efficiency I makes it 30% cheaper."
+          "mode": "Second Slam",
+          "label": "Pack button",
+          "note": "Held on packs. Two slams in one press; the second does most of the damage."
+        },
+        {
+          "granted": "Mace Strike",
+          "level": 5,
+          "supports": [
+            "Rapid Attacks I",
+            "Fire Attunement"
+          ],
+          "label": "Boss button",
+          "note": "Held on bosses and single enemies. Costs no mana."
         },
         {
           "gem": "Herald of Ash",
           "level": 4,
-          "note": "Automatic, from level 10. 30 Spirit from Gembloom Skull. Enemies you kill with 20% overkill explode and Ignite others."
+          "label": "Automatic",
+          "note": "Automatic. A kill with enough overkill Ignites enemies nearby. Not in the printed damage."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: MAGIC\nVampiric Longsword\nItem Level: 12\nImplicits: 1\nLeeches 10% of Physical Damage as Life\n55% increased Physical Damage\n9% increased Attack Speed",
-          "advice": "The most important slot. Any two-hand sword with increased Physical Damage. The Vampiric Longsword (level 9) also leeches Life."
+          "item": "Rarity: RARE\nAnvil Song\nForge Maul\nItem Level: 15\nImplicits: 1\nCrushes Enemies on Hit\n55% increased Physical Damage\nAdds 6 to 11 Physical Damage\n9% increased Attack Speed",
+          "advice": "Forge Maul (level 11). Physical damage first."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nEmber Shell\nIron Cuirass\nItem Level: 13\n+25 to maximum Life\n+12% to Fire Resistance",
-          "advice": "Strength body armour with Life and any resistance."
+          "item": "Rarity: MAGIC\nIron Cuirass\nItem Level: 13\n+25 to maximum Life\n+12% to Lightning Resistance",
+          "advice": "Life and a resistance."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: MAGIC\nSoldier Greathelm\nItem Level: 12\n+22 to maximum Life",
-          "advice": "Any helmet with Life."
+          "item": "Rarity: MAGIC\nSoldier Greathelm\nItem Level: 14\n+24 to maximum Life\n+12% to Fire Resistance",
+          "advice": "Life and two resistances. In maps increased Armour as well."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nRiveted Mitts\nItem Level: 12\n+20 to maximum Life\n+10 to Dexterity",
-          "advice": "Life and some Dexterity: swords and Charged Slash need a little."
+          "item": "Rarity: MAGIC\nRiveted Mitts\nItem Level: 14\nAdds 4 to 7 Fire damage to Attacks\n+1 to Level of all Melee Skills",
+          "advice": "+ to Level of all Melee Skills, Attack Speed and added fire damage."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: MAGIC\nIron Greaves\nItem Level: 12\n10% increased Movement Speed\n+9% to Lightning Resistance",
-          "advice": "Movement speed first, then a resistance."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\n+24 to maximum Life",
-          "advice": "Any belt with Life."
+          "item": "Rarity: MAGIC\nIron Greaves\nItem Level: 14\n10% increased Movement Speed\n+12% to Lightning Resistance",
+          "advice": "Movement speed first, then life and a resistance. You walk between packs and around bosses."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: MAGIC\nAzure Amulet\nItem Level: 12\nImplicits: 1\n24% increased Mana Regeneration Rate\n+10 to Dexterity",
-          "advice": "Azure Amulet for its Mana regeneration, with Dexterity if you find it."
+          "item": "Rarity: MAGIC\nAmber Amulet\nItem Level: 14\nImplicits: 1\n+12 to Strength\n+24 to maximum Life\n+1 to Level of all Melee Skills",
+          "advice": "Amber Amulet for Strength, with life and + to Level of all Melee Skills. Use the open slot for Intelligence or resistances."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\nGain 4 Mana per enemy killed",
-          "advice": "Lazuli Ring for Mana, with Mana gained per kill."
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 14\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 4 to 7 Fire damage to Attacks\n+12% to Cold Resistance",
+          "advice": "Added Fire damage to Attacks, life, then what you miss."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n15% increased Mana Regeneration Rate",
-          "advice": "Lazuli Ring for Mana, with Mana regeneration."
+          "item": "Rarity: MAGIC\nIron Ring\nItem Level: 14\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 4 to 7 Fire damage to Attacks\n+12% to Fire Resistance",
+          "advice": "Added Fire damage to Attacks, life, then a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 14\n+25 to maximum Life\n+12% to Cold Resistance",
+          "advice": "Life and the resistances you miss."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
-          "advice": "Life flask. Upgrade the base when you can."
+          "item": "Rarity: MAGIC\nMedium Life Flask\nItem Level: 10",
+          "advice": "Highest life flask you can use."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
-          "advice": "Mana flask. Upgrade the base each act."
+          "item": "Rarity: MAGIC\nMedium Mana Flask\nItem Level: 10",
+          "advice": "Highest mana flask you can use. Rolling Slam in Act 1 needs it; later press it if many packs in a row empty you."
         }
       ],
       "gear_priorities": [
-        "A two-hand sword with increased Physical Damage. Check the vendor at every level-up.",
-        "An Azure Amulet and two Lazuli Rings: they let you hold Charged Slash without a break.",
-        "Life on the armour pieces.",
+        "Physical Damage on the maul.",
+        "Added Fire damage on rings and gloves.",
         "Movement speed on boots."
       ],
       "notes": [
-        "Buttons: 1. Hold Charged Slash.",
-        "Cut Charged Slash from your first Uncut Skill Gem and equip the first two-hand sword you find. Corroded Longsword and Bastard Sword are the first bases.",
-        "With the listed jewellery Charged Slash costs 8.9 Mana per second and you regenerate 8.6, so a full pool of 154 lasts for minutes. Without it you have about 20 seconds: drink the Mana flask.",
-        "Path of Building's damage here is measured against a pinnacle boss, which makes it look tiny. Against a normal monster of your level it gives 85 per second; that monster has 134 Life."
+        "Buttons: 2. Rolling Slam for packs, Mace Strike for a single enemy.",
+        "The printed damage is Rolling Slam's second slam against a level 82 boss with 38% hit chance, so it reads very low. On a normal level 15 monster (134 life) it averages 534 and its lowest roll is 387 (Path of Building).",
+        "Against a boss of level 15 Mace Strike does about 510 per second and Rolling Slam's second slam about 300 (our draft), so hold Mace Strike on bosses.",
+        "Mana: Rolling Slam uses about 13 per second from a pool of 104 and you regenerate 4, so it lasts about 12 seconds. Mace Strike is free."
       ],
-      "config": {}
+      "config": {},
+      "opening_config": {}
     },
     {
       "id": "act2",
       "label": "Act 2",
       "level": 31,
-      "goal": "Cyclone at level 22, then the first ascension for the Manifest Weapon.",
+      "goal": "Take Against the Anvil and Earthshatter at 22.",
       "passives": [
-        "Relentless",
-        "Burning Strikes",
         "Crushing Verdict",
         "Nimble Strength",
-        "Beef",
-        "#27439",
-        "#8600"
+        "Burn Away",
+        "Aftershocks",
+        "#36629",
+        "#51921"
       ],
       "ascendancy": [
-        "Living Weapon"
+        "Against the Anvil"
       ],
       "quest": [
         "Sisters of Garukhan",
         {
           "node": "Clan Relics",
-          "choice": "Kabala Clan Relic"
+          "choice": "Sun Clan Relic"
         }
       ],
-      "passive_notes": "Relentless and Beef add Strength, which also strengthens the Manifest Weapon. Nimble Strength gives accuracy equal to your Strength. Crushing Verdict is 50% increased attack damage for 5% less attack speed. The last two points walk to Warlord Leader.",
+      "passive_notes": "Crushing Verdict, accuracy, fire damage and more area.",
       "skills": [
         {
-          "gem": "Cyclone",
+          "gem": "Earthshatter",
           "level": 9,
           "supports": [
-            "Rage I",
-            "Momentum",
+            "Rapid Attacks I",
             "Efficiency I"
           ],
-          "main": true,
-          "note": "Held: your one button from level 22. Keep Charged Slash until then. Keep moving so Momentum applies."
+          "label": "Pack button",
+          "note": "Use on packs, up to three times per ring. The fissure carries the explosion into the pack. From level 22."
         },
         {
-          "granted": "Manifest Weapon",
+          "granted": "Mace Strike",
           "level": 9,
           "supports": [
-            "Minion Splash I",
-            "Brutality II"
+            "Rapid Attacks I",
+            "Fire Attunement"
           ],
-          "note": "Automatic. The copy of your sword attacks on its own and cannot die. You get it with Living Weapon at the first ascension. Minion Splash I lets its strikes hit neighbours."
+          "main": true,
+          "label": "Boss button",
+          "note": "Held on bosses, three swings after each ring. Costs no mana."
+        },
+        {
+          "granted": "Temper Weapon",
+          "level": 9,
+          "supports": [
+            "Fire Attunement",
+            "Elemental Armament II"
+          ],
+          "label": "Charge button",
+          "note": "Hold when you are out of charges, until the anvil rings once, about 1.1 seconds: 3 charged attacks. Four rings, 12 attacks, only when nothing is near. 1 second cooldown. From level 22."
         },
         {
           "gem": "Herald of Ash",
-          "level": 9,
-          "note": "Automatic. 30 Spirit."
-        },
-        {
-          "gem": "Time of Need",
           "level": 8,
-          "note": "Automatic, from level 26. 30 Spirit. Heals and removes curses and elemental ailments about every 9 seconds."
+          "label": "Automatic",
+          "note": "Automatic. A kill with enough overkill Ignites enemies nearby. Not in the printed damage."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Bane\nArced Blade\nItem Level: 30\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Iron Rune\n72% increased Physical Damage\nAdds 9 to 17 Physical Damage\nLeeches 5.4% of Physical Damage as Mana",
-          "advice": "Arced Blade (level 27), or a Rippled Longsword before it. Increased and added Physical Damage, and Mana leech (from item level 21)."
+          "item": "Rarity: RARE\nAnvil Song\nTemple Maul\nItem Level: 30\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n74% increased Physical Damage\nAdds 9 to 17 Physical Damage\nAdds 13 to 21 Fire Damage",
+          "advice": "Temple Maul (level 28). Added fire damage is as good as added Physical."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nEmber Shell\nSteel Plate\nItem Level: 28\nSockets: S S\nRune: Lesser Glacial Rune\nRune: Lesser Storm Rune\n+46 to maximum Life\n+18% to Fire Resistance\n+18% to Lightning Resistance",
-          "advice": "Life and two resistances. Two sockets with Artificer's Orbs; Lesser runes for what you lack."
+          "item": "Rarity: RARE\nEmber Shell\nSteel Plate\nItem Level: 30\nSockets: S\nRune: Glacial Rune\n+50 to maximum Life\n+18% to Lightning Resistance\n+17% to Fire Resistance",
+          "advice": "Life and resistances. The last body armour that may have modifiers."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDoom Crown\nSpired Greathelm\nItem Level: 28\nSockets: S\nRune: Lesser Desert Rune\n+45 to maximum Life\n+18% to Cold Resistance\n+17% to Lightning Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nDoom Crown\nSpired Greathelm\nItem Level: 30\n+48 to maximum Life\n+18% to Fire Resistance\n+17% to Cold Resistance",
+          "advice": "Life and two resistances. In maps increased Armour as well."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nDoom Grip\nBolstered Mitts\nItem Level: 28\nSockets: S\nRune: Lesser Glacial Rune\n+42 to maximum Life\n+18% to Fire Resistance\n+14 to Dexterity",
-          "advice": "Life, a resistance and Dexterity for Cyclone."
+          "item": "Rarity: RARE\nDoom Grip\nBolstered Mitts\nItem Level: 29\nAdds 7 to 11 Fire damage to Attacks\n+1 to Level of all Melee Skills\n9% increased Attack Speed",
+          "advice": "+ to Level of all Melee Skills, Attack Speed and added fire damage."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nDoom Tread\nTrimmed Greaves\nItem Level: 28\nSockets: S\nRune: Lesser Storm Rune\n15% increased Movement Speed\n+18% to Fire Resistance\n+18% to Cold Resistance",
-          "advice": "15% movement speed and resistances."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 27\nImplicits: 1\n+150 to Armour\n+45 to maximum Life\n+17% to Cold Resistance\n+18% to Lightning Resistance",
-          "advice": "Plate Belt for Armour, with Life and resistances."
+          "item": "Rarity: RARE\nDoom Tread\nTrimmed Greaves\nItem Level: 30\n15% increased Movement Speed\n+42 to maximum Life\n+18% to Lightning Resistance",
+          "advice": "Movement speed first, then life and a resistance. You walk between packs and around bosses."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 27\nImplicits: 1\n+13 to Strength\n+32 to Spirit\n+14 to Strength\n+14 to Intelligence",
-          "advice": "+ to Spirit (30-33 from item level 16) lets Act 3 run a third buff. Strength and Intelligence are useful."
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 30\nImplicits: 1\n+12 to Strength\n+48 to maximum Life\n+1 to Level of all Melee Skills\n+7% to all Elemental Resistances",
+          "advice": "Amber Amulet for Strength, with life and + to Level of all Melee Skills. Use the open slot for Intelligence or resistances."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 26\nImplicits: 1\n+25% to Fire Resistance\nAdds 3 to 6 Physical Damage to Attacks\n+17% to Cold Resistance\n+14 to Dexterity",
-          "advice": "Ruby Ring with added Physical Damage, a resistance and Dexterity."
+          "item": "Rarity: RARE\nDoom Loop\nTopaz Ring\nItem Level: 30\nImplicits: 1\n+25% to Lightning Resistance\nAdds 7 to 11 Fire damage to Attacks\n+42 to maximum Life\n+17% to Fire Resistance",
+          "advice": "Added Fire damage to Attacks, life, then what you miss."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 26\nImplicits: 1\n+25% to Lightning Resistance\n+42 to maximum Life\n+16% to Cold Resistance\n+16% to Fire Resistance",
-          "advice": "Topaz Ring with Life and resistances."
+          "item": "Rarity: RARE\nDoom Band\nSapphire Ring\nItem Level: 30\nImplicits: 1\n+25% to Cold Resistance\nAdds 7 to 11 Fire damage to Attacks\n+42 to maximum Life\n+17% to Fire Resistance",
+          "advice": "Added Fire damage to Attacks, life, then a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 30\nImplicits: 1\n+150 to Armour\n+50 to maximum Life\n+17% to Cold Resistance\n+18% to Fire Resistance",
+          "advice": "Life and the resistances you miss."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
-          "advice": "Life flask. Upgrade the base when you can."
+          "item": "Rarity: MAGIC\nGiant Life Flask\nItem Level: 10",
+          "advice": "Highest life flask you can use."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
-          "advice": "Mana flask. Drink it on long single fights."
+          "item": "Rarity: MAGIC\nGiant Mana Flask\nItem Level: 10",
+          "advice": "Highest mana flask you can use. Rolling Slam in Act 1 needs it; later press it if many packs in a row empty you."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 10",
+          "advice": "Stone Charm: used when you become Stunned."
         }
       ],
       "gear_priorities": [
-        "A new sword around level 27, with Mana leech if you can.",
-        "All elemental resistances to 75%.",
-        "+ to Spirit on the amulet: 60 of 62 used.",
-        "32 Dexterity for Cyclone at gem level 9.",
-        "From here on, keep any white Strength body armour with a high Armour value."
+        "Temple Maul with Physical Damage.",
+        "Added Fire damage on every ring and the gloves.",
+        "Resistances near 75%."
       ],
       "notes": [
-        "Buttons: 1. Hold Charged Slash until level 22, then Cyclone.",
-        "First ascension: Living Weapon. The Manifest Weapon appears by itself and changes whenever you change swords.",
-        "Cyclone costs 16 Mana per second against 7.8 regenerated. On normal monsters leech adds about 18, but on a boss almost nothing: a full pool lasts about 25 seconds, so keep the Mana flask for bosses.",
-        "The Manifest Weapon kills a normal monster of your level in a little over a second on its own (Path of Building: 556 damage per second against 637 Life).",
-        "Clan Relics: take the Kabala Clan Relic for the charm slot."
+        "Buttons: 2 in maps (Temper Weapon, Earthshatter), 2 on bosses (Temper Weapon, Mace Strike). Until level 22 keep playing as in Act 1.",
+        "One Combust averages 2,429 on a normal level 31 monster (637 life; Path of Building). Earthshatter's own hit is 618, about one monster's life.",
+        "Pack time for 12 spread monsters that stand still: about 4.0 seconds on average and 4.3 when you ring first. If they walk at you about 2.0 with the ring first. A tighter pack of 8 takes about 2.4 on average and 2.8 with the ring first (our simulation). The average needs charges to survive the walk between packs, which is unverified. With Mace Strike instead of Earthshatter a standing spread pack takes 5.2 and 5.6.",
+        "The page's boss damage is our estimate for Mace Strike and Combust together, one ring for every three swings: 1,556 per second against Path of Building's level 82 boss. Against a boss of your own level the same sum gives about 3,320 (our draft). Mace Strike alone does 971.",
+        "Mana: Earthshatter costs 17, about 53 per spread pack. Back to back the pool of 168 lasts about 7 to 10 packs (our simulation). Bosses cost none.",
+        "Effective hit pool 1,808. Lightning resistance is 68%; one more roll fixes it."
       ],
-      "config": {
-        "multiplierRage": 20,
-        "momentumDamage": true
+      "config": {},
+      "opening_config": {},
+      "estimates": {
+        "boss_dps": {
+          "value": 1556,
+          "source": "One ring of the anvil, then 3 charged swings of Mace Strike, repeated. All inputs are Path of Building's for this stage against the default level 82 pinnacle boss: Combust (second part of Temper Weapon) 1,603 per hit, Mace Strike 706 per swing with misses already counted, 66% hit chance, 1.3680 swings per second, 1.1250 seconds per ring. 0.083 seconds is the end of the channel from the gem data. One Combust per swing that hits. 3 x (1,603 x 0.66 + 706) / (3 / 1.3680 + 1.1250 + 0.083) = 1,556. The boss stands within reach. Attrition is not counted."
+        }
       }
     },
     {
       "id": "act3",
       "label": "Act 3",
       "level": 45,
-      "goal": "Second ascension: put on a white body armour.",
+      "goal": "Put on a white body armour and widen the explosion.",
       "passives": [
-        "Warlord Leader",
+        "Blazing Arms",
+        "#48006",
         "Blood Rush",
-        "Blade Catcher",
-        "Heavy Armour",
-        "#9163"
+        "#14997"
       ],
       "ascendancy": [
         "Smith's Masterwork",
@@ -438,883 +296,1182 @@
           "choice": "Venom Draught of Stone"
         }
       ],
-      "passive_notes": "Warlord Leader gives Allies in your Presence 40% increased damage: that is the Manifest Weapon. Heavy Armour turns the Strength requirements of helmet, gloves and boots into Armour. The last point walks to Made to Last.",
+      "passive_notes": "Blazing Arms and Devastation for damage and area, Blood Rush for speed at the anvil too.",
       "skills": [
         {
-          "gem": "Cyclone",
+          "gem": "Earthshatter",
           "level": 11,
           "supports": [
-            "Rage I",
-            "Momentum",
-            "Efficiency I"
+            "Rapid Attacks I",
+            "Efficiency I",
+            "Mana Leech"
           ],
-          "main": true,
-          "note": "Held: your one button."
+          "label": "Pack button",
+          "note": "Use on packs, up to three times per ring. The fissure carries the explosion into the pack. Mana Leech is a reserve; no figure counts it."
         },
         {
-          "granted": "Manifest Weapon",
+          "granted": "Mace Strike",
           "level": 11,
           "supports": [
-            "Minion Splash I",
-            "Brutality II",
-            "Rapid Attacks I"
+            "Rapid Attacks I",
+            "Concentrated Area",
+            "Fire Attunement"
           ],
-          "note": "Automatic. The copy of your sword attacks on its own and cannot die. Third socket at level 36: Rapid Attacks I."
+          "main": true,
+          "label": "Boss button",
+          "note": "Held on bosses, three swings after each ring. Costs no mana."
+        },
+        {
+          "granted": "Temper Weapon",
+          "level": 11,
+          "supports": [
+            "Fire Attunement",
+            "Elemental Armament II",
+            "Magnified Area II"
+          ],
+          "label": "Charge button",
+          "note": "Hold when you are out of charges, until the anvil rings once, about 1.1 seconds: 3 charged attacks. Four rings, 12 attacks, only when nothing is near. 1 second cooldown. Its supports are for Combust."
         },
         {
           "gem": "Herald of Ash",
           "level": 11,
-          "note": "Automatic. 30 Spirit."
-        },
-        {
-          "gem": "Attrition",
-          "level": 11,
-          "note": "Automatic. 30 Spirit. More hit damage to rares and uniques the longer they are near you."
+          "label": "Automatic",
+          "note": "Automatic. A kill with enough overkill Ignites enemies nearby. Not in the printed damage."
         },
         {
           "gem": "Time of Need",
           "level": 11,
-          "note": "Automatic. 30 Spirit."
+          "label": "Automatic",
+          "note": "Automatic. Heals you and removes Curses and Elemental Ailments every 8 to 9 seconds."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Bane\nArming Longsword\nItem Level: 45\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n96% increased Physical Damage\nAdds 13 to 23 Physical Damage\nLeeches 6.4% of Physical Damage as Mana",
-          "advice": "Arming Longsword (level 45); a Flourished Longsword (33) before it. Physical damage and Mana leech. Iron Runes in both sockets."
+          "item": "Rarity: RARE\nAnvil Song\nLeaden Greathammer\nItem Level: 44\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n97% increased Physical Damage\nAdds 13 to 23 Physical Damage\n+3 to Level of all Melee Skills",
+          "advice": "Leaden Greathammer (level 33) with + to Level of all Melee Skills."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: NORMAL\nVaal Cuirass\nItem Level: 42\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune",
-          "advice": "A white Vaal Cuirass (level 37), only once you have Smith's Masterwork. Keep your rare one until then. 20% quality and a cold and a lightning rune. Do not make it magic or rare."
+          "item": "Rarity: NORMAL\nVaal Cuirass\nItem Level: 44\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune",
+          "advice": "Must be white from here on, for Smith's Masterwork. Socket two resistance runes."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDoom Crown\nWarrior Greathelm\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+82 to maximum Life\n+23% to Cold Resistance\n+23% to Lightning Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nDoom Crown\nWarrior Greathelm\nItem Level: 43\nSockets: S\nRune: Glacial Rune\n+84 to maximum Life\n+23% to Lightning Resistance\n+22% to Cold Resistance",
+          "advice": "Life and two resistances. In maps increased Armour as well."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nDoom Grip\nMoulded Mitts\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+72 to maximum Life\n+22% to Lightning Resistance\n+18 to Dexterity",
-          "advice": "Life, a resistance, Dexterity."
+          "item": "Rarity: RARE\nDoom Grip\nMoulded Mitts\nItem Level: 42\nSockets: S\nRune: Storm Rune\n12% increased Attack Speed\n+2 to Level of all Melee Skills\nAdds 10 to 15 Fire damage to Attacks",
+          "advice": "+ to Level of all Melee Skills, Attack Speed and added fire damage."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nDoom Tread\nStone Greaves\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+23% to Fire Resistance\n+22% to Cold Resistance",
-          "advice": "20% movement speed (from item level 33) and resistances."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 42\nImplicits: 1\n+160 to Armour\n+82 to maximum Life\n+22% to Cold Resistance\n+23% to Lightning Resistance",
-          "advice": "Life and resistances on a Plate Belt."
+          "item": "Rarity: RARE\nDoom Tread\nStone Greaves\nItem Level: 42\nSockets: S\nRune: Storm Rune\n20% increased Movement Speed\n+82 to maximum Life\n+23% to Cold Resistance",
+          "advice": "Movement speed first, then life and a resistance. You walk between packs and around bosses."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 42\nImplicits: 1\n+13 to Strength\n+40 to Spirit\n+18 to Strength\n+18 to Intelligence",
-          "advice": "+ to Spirit (38-42 from item level 33) for the third buff, with Strength."
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 42\nImplicits: 1\n+13 to Strength\n+82 to maximum Life\n+2 to Level of all Melee Skills\n+18 to Intelligence",
+          "advice": "Amber Amulet for Strength, with life and + to Level of all Melee Skills. Use the open slot for Intelligence or resistances."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 42\nImplicits: 1\n+25% to Fire Resistance\nAdds 5 to 9 Physical Damage to Attacks\n+10% to Chaos Resistance\n+18 to Dexterity",
-          "advice": "Ruby Ring with added Physical Damage and Dexterity. Chaos resistance (8-11% from item level 30) if you see it."
+          "item": "Rarity: RARE\nDoom Loop\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\nAdds 10 to 15 Fire damage to Attacks\n+70 to maximum Life\n21% increased Fire Damage",
+          "advice": "Added Fire damage to Attacks, life, then what you miss."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 42\nImplicits: 1\n+25% to Lightning Resistance\n+70 to maximum Life\n+22% to Cold Resistance\n+18 to Intelligence",
-          "advice": "Topaz Ring with Life and cold resistance."
+          "item": "Rarity: RARE\nDoom Band\nSapphire Ring\nItem Level: 42\nImplicits: 1\n+25% to Cold Resistance\nAdds 10 to 15 Fire damage to Attacks\n+70 to maximum Life\n+22% to Fire Resistance",
+          "advice": "Added Fire damage to Attacks, life, then a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 42\nImplicits: 1\n+160 to Armour\n+84 to maximum Life\n+22% to Lightning Resistance\n+10% to Chaos Resistance",
+          "advice": "Life and the resistances you miss."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 40",
-          "advice": "Life flask. Upgrade the base when you can."
+          "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 10",
+          "advice": "Highest life flask you can use."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 40",
-          "advice": "Mana flask. Drink it on long single fights."
+          "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 10",
+          "advice": "Highest mana flask you can use. Rolling Slam in Act 1 needs it; later press it if many packs in a row empty you."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 10",
+          "advice": "Stone Charm: used when you become Stunned."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
-          "advice": "Stone Charm: breaks Stun by itself."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 10",
+          "advice": "Thawing Charm: used when you become Frozen."
         }
       ],
       "gear_priorities": [
-        "A new sword at level 33 and again at 45.",
-        "A white Vaal Cuirass.",
-        "41 Dexterity for Cyclone.",
-        "+ to Spirit on the amulet: 90 of 100 used.",
-        "Life. Tantalum Alloy leaves fire resistance far above the cap, so new pieces need none."
+        "Leaden Greathammer with + to Level of all Melee Skills.",
+        "Life.",
+        "Resistances at 75%."
       ],
       "notes": [
-        "Buttons: 1. Hold Cyclone.",
-        "Second ascension: Smith's Masterwork (it costs no point in the tree data), Tantalum Alloy and Kitavan Engraving. Allocate them and change the body armour at the same moment.",
-        "Smith's Masterwork needs a Normal body armour. A magic or rare one no longer works.",
-        "Cyclone costs 17 Mana per second against 11.8 regenerated and 1.6 leeched on a pinnacle boss. A full pool lasts over a minute.",
-        "Venom Draught: take the Stone version for 25% increased Stun Threshold."
+        "Buttons: 2 in maps (Temper Weapon, Earthshatter), 2 on bosses (Temper Weapon, Mace Strike).",
+        "Have the white body armour ready before you take Smith's Masterwork.",
+        "One Combust averages 6,286 on a normal level 45 monster (1,841 life; Path of Building). Earthshatter's own hit is 1,354.",
+        "Pack time for 12 spread monsters that stand still: about 2.7 seconds on average and 3.0 when you ring first. If they walk at you about 1.9 with the ring first. A tighter pack of 8 takes about 1.7 on average and 2.2 with the ring first (our simulation). The average needs charges to survive the walk between packs, which is unverified. With Mace Strike instead of Earthshatter a standing spread pack takes 4.1 and 4.2.",
+        "The page's boss damage is our estimate for Mace Strike and Combust together, one ring for every three swings: 5,645 per second against Path of Building's level 82 boss. Against a boss of your own level the same sum gives about 9,670 (our draft). Mace Strike alone does 4,200.",
+        "Mana: Earthshatter costs 29, about 65 per spread pack. Back to back the pool of 260 lasts about 13 packs (our simulation), not counting Mana Leech.",
+        "Effective hit pool 3,159."
       ],
-      "config": {
-        "multiplierRage": 30,
-        "momentumDamage": true
+      "config": {},
+      "opening_config": {},
+      "estimates": {
+        "boss_dps": {
+          "value": 5645,
+          "source": "One ring of the anvil, then 3 charged swings of Mace Strike, repeated. All inputs are Path of Building's for this stage against the default level 82 pinnacle boss: Combust (second part of Temper Weapon) 4,149 per hit, Mace Strike 2,913 per swing with misses already counted, 75% hit chance, 1.4190 swings per second, 1.0045 seconds per ring. 0.083 seconds is the end of the channel from the gem data. One Combust per swing that hits. 3 x (4,149 x 0.75 + 2,913) / (3 / 1.4190 + 1.0045 + 0.083) = 5,645. The boss stands within reach. Attrition is not counted."
+        }
       }
     },
     {
       "id": "act4",
       "label": "Act 4",
       "level": 53,
-      "goal": "A fourth socket on Cyclone, and Armour that starts to work against the elements.",
+      "goal": "Finish the two-hand notables and attack faster.",
       "passives": [
-        "Made to Last",
-        "Prism Guard",
-        "In Your Face"
+        "Overwhelm",
+        "Colossal Weapon",
+        "Curved Weapon",
+        "#57405"
       ],
       "ascendancy": [],
       "quest": [
         "Eye of Hinekora",
         {
           "node": "Tattoo of Ngamahu",
-          "choice": "Strength Tattoo of Ngamahu"
+          "choice": "Fire Tattoo of Ngamahu"
         },
         {
           "node": "Tattoo of Tawhoa",
-          "choice": "Dexterity Tattoo of Tawhoa"
+          "choice": "Lightning Tattoo of Tawhoa"
         },
         {
           "node": "Tattoo of Tasalio",
-          "choice": "Intelligence Tattoo of Tasalio"
+          "choice": "Cold Tattoo of Tasalio"
         },
+        "Goddess of Justice",
         {
           "node": "Karui Lesson",
-          "choice": "Rakiata's Lesson"
+          "choice": "Kaom's Lesson"
         }
       ],
-      "passive_notes": "Made to Last is 30% increased Armour. Prism Guard makes 30% of Armour apply to elemental damage. In Your Face is 40% increased melee damage within 2 metres, which is where Cyclone hits.",
+      "passive_notes": "Overwhelm, Colossal Weapon and Curved Weapon sit together.",
       "skills": [
         {
-          "gem": "Cyclone",
+          "gem": "Earthshatter",
           "level": 13,
           "supports": [
-            "Rage II",
-            "Momentum",
+            "Rapid Attacks II",
             "Efficiency II",
-            "Heavy Swing"
+            "Mana Leech"
           ],
-          "main": true,
-          "note": "Held. Fourth socket with a Greater Jeweller's Orb. Efficiency II (from item level 45) cuts the cost by 40%."
+          "label": "Pack button",
+          "note": "Use on packs, up to three times per ring. The fissure carries the explosion into the pack. Mana Leech is a reserve; no figure counts it."
         },
         {
-          "granted": "Manifest Weapon",
+          "granted": "Mace Strike",
           "level": 13,
           "supports": [
-            "Minion Splash I",
-            "Brutality II",
-            "Heavy Swing"
+            "Rapid Attacks II",
+            "Concentrated Area",
+            "Chaos Attunement"
           ],
-          "note": "Automatic. The copy of your sword attacks on its own and cannot die. Heavy Swing: harder, slower hits."
+          "main": true,
+          "label": "Boss button",
+          "note": "Held on bosses, three swings after each ring. Costs no mana."
+        },
+        {
+          "granted": "Temper Weapon",
+          "level": 13,
+          "supports": [
+            "Fire Attunement",
+            "Elemental Armament II",
+            "Magnified Area II"
+          ],
+          "label": "Charge button",
+          "note": "Hold when you are out of charges, until the anvil rings once, about 1.1 seconds: 3 charged attacks. Four rings, 12 attacks, only when nothing is near. 1 second cooldown. Its supports are for Combust."
         },
         {
           "gem": "Herald of Ash",
           "level": 13,
-          "note": "Automatic. 30 Spirit."
-        },
-        {
-          "gem": "Attrition",
-          "level": 13,
-          "note": "Automatic. 30 Spirit."
+          "label": "Automatic",
+          "note": "Automatic. A kill with enough overkill Ignites enemies nearby. Not in the printed damage."
         },
         {
           "gem": "Time of Need",
           "level": 13,
-          "note": "Automatic. 30 Spirit."
+          "label": "Automatic",
+          "note": "Automatic. Heals you and removes Curses and Elemental Ailments every 8 to 9 seconds."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Bane\nClaymore\nItem Level: 52\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nCulling Strike against Unique Enemies\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\nLeeches 6.6% of Physical Damage as Mana",
-          "advice": "Claymore (level 51). Its implicit, Culling Strike against Unique Enemies, finishes bosses early; Path of Building does not model it."
+          "item": "Rarity: RARE\nAnvil Song\nTotemic Greatclub\nItem Level: 52\nQuality: 10\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nWarcries Empower an additional Attack\n120% increased Physical Damage\nAdds 16 to 28 Physical Damage\n+3 to Level of all Melee Skills",
+          "advice": "Totemic Greatclub (level 50) with the same three modifiers."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: NORMAL\nChieftain Cuirass\nItem Level: 52\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune",
-          "advice": "A white Chieftain Cuirass (level 50) with quality and two runes."
+          "item": "Rarity: NORMAL\nChieftain Cuirass\nItem Level: 52\nQuality: 10\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune",
+          "advice": "White. Newer base, quality and two runes."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDoom Crown\nCommander Greathelm\nItem Level: 50\nSockets: S\nRune: Desert Rune\n+105 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nDoom Crown\nCommander Greathelm\nItem Level: 52\nQuality: 10\nSockets: S\nRune: Glacial Rune\n+104 to maximum Life\n+27% to Lightning Resistance\n+27% to Cold Resistance",
+          "advice": "Life and two resistances. In maps increased Armour as well."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nDoom Grip\nPlated Mitts\nItem Level: 50\nSockets: S\nRune: Glacial Rune\n+85 to maximum Life\n+13% to Chaos Resistance\n+22 to Dexterity",
-          "advice": "Life, Dexterity and chaos resistance (12-15% from item level 44)."
+          "item": "Rarity: RARE\nDoom Grip\nDetailed Mitts\nItem Level: 50\nQuality: 10\nSockets: S\nRune: Storm Rune\n12% increased Attack Speed\n+2 to Level of all Melee Skills\nAdds 12 to 19 Fire damage to Attacks",
+          "advice": "+ to Level of all Melee Skills, Attack Speed and added fire damage."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nDoom Tread\nPlated Greaves\nItem Level: 50\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+28% to Fire Resistance\n+28% to Cold Resistance",
-          "advice": "25% movement speed (from item level 46) and resistances."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 50\nImplicits: 1\n+160 to Armour\n+105 to maximum Life\n+28% to Cold Resistance\n+28% to Lightning Resistance",
-          "advice": "Life and resistances."
+          "item": "Rarity: RARE\nDoom Tread\nReefsteel Greaves\nItem Level: 50\nQuality: 10\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+104 to maximum Life\n+27% to Cold Resistance",
+          "advice": "Movement speed first, then life and a resistance. You walk between packs and around bosses."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 50\nImplicits: 1\n+13 to Strength\n+44 to Spirit\n+22 to Strength\n+22 to Intelligence",
-          "advice": "+ to Spirit and Strength."
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 50\nImplicits: 1\n+13 to Strength\n+104 to maximum Life\n+2 to Level of all Melee Skills\n+22 to Intelligence",
+          "advice": "Amber Amulet for Strength, with life and + to Level of all Melee Skills. Use the open slot for Intelligence or resistances."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\nAdds 6 to 11 Physical Damage to Attacks\n+13% to Chaos Resistance\n+22 to Dexterity",
-          "advice": "Ruby Ring with added Physical Damage, Dexterity and chaos resistance."
+          "item": "Rarity: RARE\nDoom Loop\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\nAdds 12 to 19 Fire damage to Attacks\n+104 to maximum Life\n26% increased Fire Damage",
+          "advice": "Added Fire damage to Attacks, life, then what you miss."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 50\nImplicits: 1\n+25% to Lightning Resistance\n+90 to maximum Life\n+20% to Cold Resistance\n+22 to Intelligence",
-          "advice": "Topaz Ring with Life and cold resistance."
+          "item": "Rarity: RARE\nDoom Band\nSapphire Ring\nItem Level: 50\nImplicits: 1\n+25% to Cold Resistance\nAdds 12 to 19 Fire damage to Attacks\n+104 to maximum Life\n+27% to Fire Resistance",
+          "advice": "Added Fire damage to Attacks, life, then a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nHeavy Belt\nItem Level: 50\nImplicits: 1\n25% increased Stun Threshold\n+106 to maximum Life\n+26% to Lightning Resistance\n+13% to Chaos Resistance",
+          "advice": "Life and the resistances you miss."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
-          "advice": "Life flask. Upgrade the base when you can."
+          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 10",
+          "advice": "Highest life flask you can use."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
-          "advice": "Mana flask. Drink it on long single fights."
+          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 10",
+          "advice": "Highest mana flask you can use. Rolling Slam in Act 1 needs it; later press it if many packs in a row empty you."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 10",
+          "advice": "Stone Charm: used when you become Stunned."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
-          "advice": "Stone Charm: breaks Stun by itself."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 10",
+          "advice": "Thawing Charm: used when you become Frozen."
         }
       ],
       "gear_priorities": [
-        "A Claymore with 110% or more increased Physical Damage.",
-        "Life on every piece: 1,809 listed.",
-        "51 Dexterity.",
-        "First chaos resistance: 26% listed.",
-        "Strength bases with high requirements in helmet, gloves and boots: Heavy Armour turns them into Armour."
+        "Totemic Greatclub.",
+        "Attack Speed on the gloves.",
+        "Life."
       ],
       "notes": [
-        "Buttons: 1. Hold Cyclone.",
-        "Rage II, Efficiency II and Heavy Swing drop from level 45.",
-        "Mana now holds on a boss: 18 per second spent, 14.9 regenerated and 5 leeched.",
-        "Quest choices: the three tattoos as Strength, Dexterity and Intelligence, because resistances are capped. Karui Lesson: Rakiata's Lesson, 15% of Armour also applies to elemental damage.",
-        "14 Spirit is free."
+        "Buttons: 2 in maps (Temper Weapon, Earthshatter), 2 on bosses (Temper Weapon, Mace Strike).",
+        "One Combust averages 12,624 on a normal level 53 monster (3,102 life; Path of Building). Earthshatter's own hit is 2,674.",
+        "Pack time for 12 spread monsters that stand still: about 2.5 seconds on average and 2.9 when you ring first. If they walk at you about 1.8 with the ring first. A tighter pack of 8 takes about 1.6 on average and 2.2 with the ring first (our simulation). The average needs charges to survive the walk between packs, which is unverified. With Mace Strike instead of Earthshatter a standing spread pack takes 3.9 and 4.1.",
+        "The page's boss damage is our estimate for Mace Strike and Combust together, one ring for every three swings: 13,813 per second against Path of Building's level 82 boss. Mace Strike alone does 10,672.",
+        "Mana: Earthshatter costs 29, about 61 per spread pack. Back to back the pool of 315 lasts about 31 packs (our simulation), not counting Mana Leech.",
+        "Effective hit pool 3,993: stay out of range of big slams."
       ],
-      "config": {
-        "multiplierRage": 30,
-        "momentumDamage": true
+      "config": {},
+      "opening_config": {},
+      "estimates": {
+        "boss_dps": {
+          "value": 13813,
+          "source": "One ring of the anvil, then 3 charged swings of Mace Strike, repeated. All inputs are Path of Building's for this stage against the default level 82 pinnacle boss: Combust (second part of Temper Weapon) 8,332 per hit, Mace Strike 7,213 per swing with misses already counted, 86% hit chance, 1.4740 swings per second, 1.0045 seconds per ring. 0.083 seconds is the end of the channel from the gem data. One Combust per swing that hits. 3 x (8,332 x 0.86 + 7,213) / (3 / 1.4740 + 1.0045 + 0.083) = 13,813. The boss stands within reach. Attrition is not counted."
+        }
       }
     },
     {
       "id": "act5",
       "label": "Act 5",
       "level": 60,
-      "goal": "More regeneration from Gemcrust Skull and the last campaign sword.",
+      "goal": "Grow the explosion.",
       "passives": [
-        "Heatproof",
-        "Mass Hysteria"
+        "Behemoth",
+        "Impact Area",
+        "Impact Force",
+        "#6898"
       ],
       "ascendancy": [],
       "quest": [
         "Gemcrust Skull",
         "Mysterious Vial"
       ],
-      "passive_notes": "Heatproof makes another 30% of Armour apply to fire damage. Mass Hysteria gives you and the Manifest Weapon 6% increased attack speed each.",
+      "passive_notes": "Behemoth, Impact Area and Impact Force: area, damage and a little life.",
       "skills": [
         {
-          "gem": "Cyclone",
+          "gem": "Earthshatter",
           "level": 14,
           "supports": [
-            "Rage II",
-            "Momentum",
+            "Rapid Attacks II",
             "Efficiency II",
-            "Heavy Swing"
+            "Mana Leech"
           ],
-          "main": true,
-          "note": "Held: your one button."
+          "label": "Pack button",
+          "note": "Use on packs, up to three times per ring. The fissure carries the explosion into the pack. Mana Leech is a reserve; no figure counts it."
         },
         {
-          "granted": "Manifest Weapon",
+          "granted": "Mace Strike",
           "level": 14,
           "supports": [
-            "Minion Splash II",
-            "Pure Brutality",
-            "Heavy Swing"
+            "Rapid Attacks II",
+            "Concentrated Area",
+            "Chaos Attunement"
           ],
-          "note": "Automatic. The copy of your sword attacks on its own and cannot die. Minion Splash II and Pure Brutality drop from level 55."
+          "main": true,
+          "label": "Boss button",
+          "note": "Held on bosses, three swings after each ring. Costs no mana."
+        },
+        {
+          "granted": "Temper Weapon",
+          "level": 14,
+          "supports": [
+            "Fire Attunement",
+            "Elemental Armament II",
+            "Magnified Area II"
+          ],
+          "label": "Charge button",
+          "note": "Hold when you are out of charges, until the anvil rings once, about 1.1 seconds: 3 charged attacks. Four rings, 12 attacks, only when nothing is near. 1 second cooldown. Its supports are for Combust."
         },
         {
           "gem": "Herald of Ash",
           "level": 14,
-          "note": "Automatic. 30 Spirit."
+          "label": "Automatic",
+          "note": "Automatic. A kill with enough overkill Ignites enemies nearby. Not in the printed damage."
         },
         {
           "gem": "Attrition",
-          "level": 14,
-          "note": "Automatic. 30 Spirit."
+          "level": 4,
+          "label": "Automatic",
+          "note": "Automatic. More Hit damage to rares and bosses the longer they are near you, then Culling Strike. Stays at level 4: higher levels need Dexterity. Not in the printed damage."
         },
         {
           "gem": "Time of Need",
           "level": 14,
-          "supports": [
-            "Vitality II"
-          ],
-          "note": "Automatic. 70 Spirit with Vitality II, which regenerates 2% of Life per second."
+          "label": "Automatic",
+          "note": "Automatic. Heals you and removes Curses and Elemental Ailments every 8 to 9 seconds."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Bane\nMontante\nItem Level: 60\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\n18% increased Area of Effect for Attacks\n140% increased Physical Damage\nAdds 24 to 42 Physical Damage\nLeeches 7.4% of Physical Damage as Mana",
-          "advice": "Montante (level 56). Its implicit gives 15-20% increased area for attacks."
+          "item": "Rarity: RARE\nAnvil Song\nHeavy Greathammer\nItem Level: 60\nQuality: 10\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n122% increased Physical Damage\nAdds 43 to 64 Fire Damage\n+4 to Level of all Melee Skills",
+          "advice": "Heavy Greathammer (level 59). Added fire damage takes the place of added Physical."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: NORMAL\nColosseum Plate\nItem Level: 58\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nCannot be Light Stunned",
-          "advice": "A white Colosseum Plate (level 54): Cannot be Light Stunned. This base stays to the end."
+          "item": "Rarity: NORMAL\nColosseum Plate\nItem Level: 59\nQuality: 10\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nCannot be Light Stunned",
+          "advice": "White Colosseum Plate (level 59): you cannot be Light Stunned."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDoom Crown\nSentinel Greathelm\nItem Level: 58\nSockets: S\nRune: Desert Rune\n+125 to maximum Life\n+29% to Cold Resistance\n+29% to Lightning Resistance",
-          "advice": "Life and two resistances."
+          "item": "Rarity: RARE\nDoom Crown\nGoliath Greathelm\nItem Level: 59\nQuality: 10\nSockets: S\nRune: Glacial Rune\n+126 to maximum Life\n+29% to Lightning Resistance\n+29% to Cold Resistance",
+          "advice": "Life and two resistances. In maps increased Armour as well."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nDoom Grip\nTitan Mitts\nItem Level: 58\nSockets: S\nRune: Storm Rune\n+110 to maximum Life\n+17% to Chaos Resistance\n+26 to Dexterity",
-          "advice": "Life, Dexterity and chaos resistance (16-19% from item level 56)."
+          "item": "Rarity: RARE\nDoom Grip\nTitan Mitts\nItem Level: 60\nQuality: 10\nSockets: S\nRune: Storm Rune\n15% increased Attack Speed\n+2 to Level of all Melee Skills\nAdds 14 to 24 Fire damage to Attacks",
+          "advice": "+ to Level of all Melee Skills, Attack Speed and added fire damage."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nDoom Tread\nMonument Greaves\nItem Level: 58\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+29% to Fire Resistance\n+29% to Cold Resistance",
-          "advice": "Movement speed and two resistances."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nDoom Cord\nPlate Belt\nItem Level: 58\nImplicits: 1\n+160 to Armour\n+125 to maximum Life\n+29% to Cold Resistance\n+29% to Lightning Resistance",
-          "advice": "Life and resistances."
+          "item": "Rarity: RARE\nDoom Tread\nMonument Greaves\nItem Level: 59\nQuality: 10\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+124 to maximum Life\n+29% to Cold Resistance",
+          "advice": "Movement speed first, then life and a resistance. You walk between packs and around bosses."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 58\nImplicits: 1\n+13 to Strength\n+48 to Spirit\n+26 to Strength\n+22 to Intelligence",
-          "advice": "+ to Spirit and Strength. Three buffs need 130."
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 58\nImplicits: 1\n+14 to Strength\n+124 to maximum Life\n+2 to Level of all Melee Skills\n+13% to all Elemental Resistances",
+          "advice": "Amber Amulet for Strength, with life and + to Level of all Melee Skills. Use the open slot for Intelligence or resistances."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+25% to Fire Resistance\nAdds 8 to 14 Physical Damage to Attacks\n+17% to Chaos Resistance\n+26 to Dexterity",
-          "advice": "Ruby Ring with added Physical Damage, Dexterity and chaos resistance."
+          "item": "Rarity: RARE\nDoom Loop\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+26% to Lightning Resistance\nAdds 14 to 24 Fire damage to Attacks\n+124 to maximum Life\n+29% to Fire Resistance",
+          "advice": "Added Fire damage to Attacks, life, then what you miss."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 58\nImplicits: 1\n+25% to Lightning Resistance\n+105 to maximum Life\n+20% to Cold Resistance\n+26 to Intelligence",
-          "advice": "Topaz Ring with Life and cold resistance."
+          "item": "Rarity: RARE\nDoom Band\nSapphire Ring\nItem Level: 58\nImplicits: 1\n+26% to Cold Resistance\nAdds 14 to 24 Fire damage to Attacks\n+124 to maximum Life\n+17% to Chaos Resistance",
+          "advice": "Added Fire damage to Attacks, life, then a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nHeavy Belt\nItem Level: 58\nImplicits: 1\n25% increased Stun Threshold\n+128 to maximum Life\n+29% to Lightning Resistance\n+17% to Chaos Resistance",
+          "advice": "Life and the resistances you miss."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
-          "advice": "Life flask. Upgrade the base when you can."
+          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 10",
+          "advice": "Highest life flask you can use."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
-          "advice": "Mana flask. Drink it on long single fights."
+          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 10",
+          "advice": "Highest mana flask you can use. Rolling Slam in Act 1 needs it; later press it if many packs in a row empty you."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 50",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 10",
+          "advice": "Stone Charm: used when you become Stunned."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 50",
-          "advice": "Stone Charm: breaks Stun by itself."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 10",
+          "advice": "Thawing Charm: used when you become Frozen."
         }
       ],
       "gear_priorities": [
-        "A Montante with 135% or more increased Physical Damage (from item level 60).",
-        "A white Colosseum Plate with two sockets.",
-        "Life: 2,132 listed.",
-        "Chaos resistance: 34% listed."
+        "Heavy Greathammer with added Fire Damage.",
+        "White Colosseum Plate at level 59.",
+        "Resistances at 75%."
       ],
       "notes": [
-        "Buttons: 1. Hold Cyclone.",
-        "Gemcrust Skull gives 40 Spirit: put Vitality II on Time of Need. 130 of 148 used.",
-        "Path of Building: the Manifest Weapon alone does 3,257 per second to a normal monster of your level, which has 4,834 Life."
+        "Buttons: 2 in maps (Temper Weapon, Earthshatter), 2 on bosses (Temper Weapon, Mace Strike).",
+        "One Combust averages 16,874 on a normal level 60 monster (4,834 life; Path of Building). Earthshatter's own hit is 3,660.",
+        "Pack time for 12 spread monsters that stand still: about 2.3 seconds on average and 2.7 when you ring first. If they walk at you about 1.8 with the ring first. A tighter pack of 8 takes about 1.4 on average and 2.0 with the ring first (our simulation). The average needs charges to survive the walk between packs, which is unverified. With Mace Strike instead of Earthshatter a standing spread pack takes 3.7 and 3.9.",
+        "The page's boss damage is our estimate for Mace Strike and Combust together, one ring for every three swings: 19,143 per second against Path of Building's level 82 boss. Mace Strike alone does 15,135.",
+        "Mana: Earthshatter costs 33, about 62 per spread pack. Back to back the pool of 351 lasts about 36 packs (our simulation), not counting Mana Leech.",
+        "Attrition is new and automatic. The 10 Spirit left over is too little for another gem.",
+        "Effective hit pool 5,084."
       ],
-      "config": {
-        "multiplierRage": 30,
-        "momentumDamage": true
+      "config": {},
+      "opening_config": {},
+      "estimates": {
+        "boss_dps": {
+          "value": 19143,
+          "source": "One ring of the anvil, then 3 charged swings of Mace Strike, repeated. All inputs are Path of Building's for this stage against the default level 82 pinnacle boss: Combust (second part of Temper Weapon) 11,137 per hit, Mace Strike 9,841 per swing with misses already counted, 88% hit chance, 1.5070 swings per second, 1.0045 seconds per ring. 0.083 seconds is the end of the channel from the gem data. One Combust per swing that hits. 3 x (11,137 x 0.88 + 9,841) / (3 / 1.5070 + 1.0045 + 0.083) = 19,143. The boss stands within reach. Attrition is not counted."
+        }
       }
     },
     {
       "id": "act6",
       "label": "Act 6 and first maps",
       "level": 65,
-      "goal": "Third ascension: Armour against chaos, and into maps with a hit pool near 10,000.",
+      "goal": "Add Rage, the first Armour, and start maps.",
       "passives": [
-        "Battle Fever",
-        "#27082",
-        "#3446"
+        "Radial Force",
+        "Backup Plan",
+        "Heatproof"
       ],
       "ascendancy": [
-        "Dedication to Kitava",
-        "Molten Symbol"
+        "Molten Symbol",
+        "Dedication to Kitava"
       ],
       "quest": [],
-      "passive_notes": "Battle Fever is 25% increased physical damage and 4% skill speed. The last two points walk to Shockproof.",
+      "passive_notes": "Radial Force for area, then Backup Plan and Heatproof: Armour that also works against fire.",
       "skills": [
         {
-          "gem": "Cyclone",
+          "gem": "Earthshatter",
           "level": 15,
           "supports": [
-            "Rage II",
-            "Momentum",
+            "Rapid Attacks II",
             "Efficiency II",
-            "Heavy Swing"
+            "Mana Leech",
+            "Rage II"
           ],
-          "main": true,
-          "note": "Held: your one button."
+          "label": "Pack button",
+          "note": "Use on packs, up to three times per ring. The fissure carries the explosion into the pack. Mana Leech is a reserve; no figure counts it. Rage II keeps Rage up between packs and bosses."
         },
         {
-          "granted": "Manifest Weapon",
+          "granted": "Mace Strike",
           "level": 15,
           "supports": [
-            "Minion Splash II",
-            "Pure Brutality",
-            "Heavy Swing",
-            "Heft"
+            "Rapid Attacks II",
+            "Concentrated Area",
+            "Chaos Attunement",
+            "Rage II"
           ],
-          "note": "Automatic. The copy of your sword attacks on its own and cannot die. Fourth socket at level 64: Heft."
+          "main": true,
+          "label": "Boss button",
+          "note": "Held on bosses, three swings after each ring. Costs no mana. Rage II builds 30 Rage in about six hits."
+        },
+        {
+          "granted": "Temper Weapon",
+          "level": 15,
+          "supports": [
+            "Fire Attunement",
+            "Elemental Armament II",
+            "Magnified Area II",
+            "Elemental Penetration"
+          ],
+          "label": "Charge button",
+          "note": "Hold when you are out of charges, until the anvil rings once, about 1.1 seconds: 3 charged attacks. Four rings, 12 attacks, only when nothing is near. 1 second cooldown. Its supports are for Combust. Elemental Penetration is for bosses."
         },
         {
           "gem": "Herald of Ash",
           "level": 15,
-          "note": "Automatic. 30 Spirit."
+          "label": "Automatic",
+          "note": "Automatic. A kill with enough overkill Ignites enemies nearby. Not in the printed damage."
         },
         {
           "gem": "Attrition",
-          "level": 15,
-          "note": "Automatic. 30 Spirit."
+          "level": 4,
+          "label": "Automatic",
+          "note": "Automatic. More Hit damage to rares and bosses the longer they are near you, then Culling Strike. Stays at level 4: higher levels need Dexterity. Not in the printed damage."
         },
         {
           "gem": "Time of Need",
           "level": 15,
-          "supports": [
-            "Vitality II"
-          ],
-          "note": "Automatic. 70 Spirit with Vitality II."
+          "label": "Automatic",
+          "note": "Automatic. Heals you and removes Curses and Elemental Ailments every 8 to 9 seconds."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Bane\nMontante\nItem Level: 65\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\n18% increased Area of Effect for Attacks\n142% increased Physical Damage\nAdds 26 to 45 Physical Damage\nLeeches 8.2% of Physical Damage as Mana",
-          "advice": "Keep or improve the Montante. 8% or more Mana leech from item level 65."
+          "item": "Rarity: RARE\nAnvil Song\nHeavy Greathammer\nItem Level: 65\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n143% increased Physical Damage\nAdds 57 to 86 Fire Damage\n+4 to Level of all Melee Skills",
+          "advice": "The same base with better rolls."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: NORMAL\nColosseum Plate\nItem Level: 60\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nCannot be Light Stunned",
-          "advice": "The same white Colosseum Plate, 20% quality, cold and lightning runes."
+          "item": "Rarity: NORMAL\nColosseum Plate\nItem Level: 65\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nCannot be Light Stunned",
+          "advice": "The same white Colosseum Plate at 20% quality."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDoom Crown\nGuardian Greathelm\nItem Level: 63\nSockets: S\nRune: Glacial Rune\n+145 to maximum Life\n+33% to Cold Resistance\n+33% to Lightning Resistance",
-          "advice": "Life, cold and lightning resistance."
+          "item": "Rarity: RARE\nDoom Crown\nGuardian Greathelm\nItem Level: 65\nQuality: 20\nSockets: S\nRune: Glacial Rune\n+146 to maximum Life\n+33% to Lightning Resistance\n+33% to Cold Resistance",
+          "advice": "Life and two resistances. In maps increased Armour as well."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nDoom Grip\nDestroyer Mitts\nItem Level: 63\nSockets: S\nRune: Storm Rune\n+145 to maximum Life\n+32% to Cold Resistance\n+26 to Dexterity",
-          "advice": "Life, cold resistance, Dexterity."
+          "item": "Rarity: RARE\nDoom Grip\nDestroyer Mitts\nItem Level: 65\nQuality: 20\nSockets: S\nRune: Storm Rune\n15% increased Attack Speed\n+2 to Level of all Melee Skills\nAdds 21 to 34 Fire damage to Attacks",
+          "advice": "+ to Level of all Melee Skills, Attack Speed and added fire damage."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nDoom Tread\nTotemic Greaves\nItem Level: 63\nSockets: S\nRune: Storm Rune\n25% increased Movement Speed\n+33% to Fire Resistance\n+32% to Cold Resistance",
-          "advice": "Movement speed, fire and cold resistance."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nDoom Cord\nHeavy Belt\nItem Level: 63\nImplicits: 1\n25% increased Stun Threshold\n+142 to maximum Life\n+18% to Chaos Resistance\n+32% to Lightning Resistance",
-          "advice": "Heavy Belt: Life, lightning and chaos resistance."
+          "item": "Rarity: RARE\nDoom Tread\nTotemic Greaves\nItem Level: 65\nQuality: 20\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+144 to maximum Life\n+33% to Cold Resistance",
+          "advice": "Movement speed first, then life and a resistance. You walk between packs and around bosses."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 63\nImplicits: 1\n+13 to Strength\n+48 to Spirit\n+120 to maximum Life\n+18% to Chaos Resistance",
-          "advice": "+ to Spirit, Life and chaos resistance."
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 64\nImplicits: 1\n+14 to Strength\n+144 to maximum Life\n+2 to Level of all Melee Skills\n+14% to all Elemental Resistances",
+          "advice": "Amber Amulet for Strength, with life and + to Level of all Melee Skills. Use the open slot for Intelligence or resistances."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nDoom Loop\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\nAdds 9 to 17 Physical Damage to Attacks\n+18% to Chaos Resistance\n+26 to Dexterity",
-          "advice": "Ruby Ring with added Physical Damage, Dexterity and chaos resistance."
+          "item": "Rarity: RARE\nDoom Loop\nTopaz Ring\nItem Level: 64\nImplicits: 1\n+27% to Lightning Resistance\nAdds 16 to 29 Fire damage to Attacks\n+128 to maximum Life\n+33% to Fire Resistance",
+          "advice": "Added Fire damage to Attacks, life, then what you miss."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 63\nImplicits: 1\n+25% to Lightning Resistance\n+122 to maximum Life\n+20% to Cold Resistance\n+26 to Intelligence",
-          "advice": "Topaz Ring with Life and cold resistance."
+          "item": "Rarity: RARE\nDoom Band\nSapphire Ring\nItem Level: 64\nImplicits: 1\n+27% to Cold Resistance\nAdds 16 to 29 Fire damage to Attacks\n+128 to maximum Life\n+18% to Chaos Resistance",
+          "advice": "Added Fire damage to Attacks, life, then a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nHeavy Belt\nItem Level: 64\nImplicits: 1\n25% increased Stun Threshold\n+150 to maximum Life\n+33% to Lightning Resistance\n+18% to Chaos Resistance",
+          "advice": "Life and the resistances you miss."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 60",
-          "advice": "Life flask. Upgrade the base when you can."
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 10",
+          "advice": "Highest life flask you can use."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 60",
-          "advice": "Mana flask. Drink it on long single fights."
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 10",
+          "advice": "Highest mana flask you can use. Rolling Slam in Act 1 needs it; later press it if many packs in a row empty you."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 10",
+          "advice": "Stone Charm: used when you become Stunned."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-          "advice": "Stone Charm: breaks Stun by itself."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 10",
+          "advice": "Thawing Charm: used when you become Frozen."
         }
       ],
       "gear_priorities": [
-        "Resistances at 75% with the -60% map penalty. Tantalum Alloy gives 75% fire by itself, so look for cold and lightning.",
-        "Chaos resistance on belt, amulet and one ring: 54% listed.",
-        "Life on every piece: 2,453 listed.",
-        "62 Dexterity."
+        "Better rolls on the maul.",
+        "Life.",
+        "Resistances at 75%, then chaos."
       ],
       "notes": [
-        "Buttons: 1 in maps and on bosses.",
-        "Third ascension: Dedication to Kitava and Molten Symbol.",
-        "The hit pool is 9,935 and the largest physical hit you survive is 3,843 in Path of Building.",
-        "18 Spirit is free. Berserk could run from level 58, but without Leather Bindings its Life loss is higher than your regeneration: wait for the next ascension.",
-        "The first maps are the best place to try nothing pressed: the Manifest Weapon needs a bit under 2 seconds per normal monster (Path of Building: 3,929 per second against 6,555 Life)."
+        "Buttons: 2 in maps (Temper Weapon, Earthshatter), 2 on bosses (Temper Weapon, Mace Strike).",
+        "One Combust averages 21,923 on a normal level 65 monster (6,555 life; Path of Building). Earthshatter's own hit is 4,652.",
+        "Pack time for 12 spread monsters that stand still: about 2.2 seconds on average and 2.6 when you ring first. If they walk at you about 1.8 with the ring first. A tighter pack of 8 takes about 1.3 on average and 2.0 with the ring first (our simulation). The average needs charges to survive the walk between packs, which is unverified. With Mace Strike instead of Earthshatter a standing spread pack takes 3.6 and 3.8.",
+        "The page's boss damage is our estimate for Mace Strike and Combust together, one ring for every three swings: 40,147 per second against Path of Building's level 82 boss. Mace Strike alone does 26,074. The figures count 30 Rage, which you have after about six hits. If a third of your swing time is lost it is about 29,300 with the anvil (our simulation).",
+        "Mana: Earthshatter costs 36, about 65 per spread pack. Back to back the pool of 382 lasts about 43 packs (our simulation), not counting Mana Leech.",
+        "Defence: 2,453 life, 5,152 Armour, no block, 36% chaos resistance, 7,636 effective hit pool. Largest physical hit survived: 3,598. You have no regeneration yet, so use the life flask early."
       ],
       "config": {
-        "multiplierRage": 30,
-        "momentumDamage": true
+        "multiplierRage": 30
+      },
+      "opening_config": {
+        "multiplierRage": 0
+      },
+      "estimates": {
+        "boss_dps": {
+          "value": 40147,
+          "source": "One ring of the anvil, then 3 charged swings of Mace Strike, repeated. All inputs are Path of Building's for this stage against the default level 82 pinnacle boss with 30 Rage: Combust (second part of Temper Weapon) 27,360 per hit, Mace Strike 16,843 per swing with misses already counted, 89% hit chance, 1.5070 swings per second, 1.0045 seconds per ring. 0.083 seconds is the end of the channel from the gem data. One Combust per swing that hits. 3 x (27,360 x 0.89 + 16,843) / (3 / 1.5070 + 1.0045 + 0.083) = 40,147. The boss stands within reach. Rage II gives 5 Rage per hit, at most one gain per 0.5 seconds, and Rage drops only from 4 seconds after the last gain; a ring takes 1.1. Attrition is not counted."
+        }
       }
     },
     {
       "id": "maps-early",
       "label": "Maps, tiers 1–10",
       "level": 78,
-      "goal": "Fourth ascension, a Greatsword, and Berserk.",
+      "goal": "Make the Armour work against everything.",
       "passives": [
-        "Shockproof",
-        "Chillproof",
-        "#38707",
-        "#3723",
-        "#16413"
+        "Heavy Armour",
+        "Made to Last",
+        "Devoted Protector",
+        "Prism Guard"
       ],
       "ascendancy": [
-        "Leather Bindings",
-        "Support Straps"
+        "Support Straps",
+        "Leather Bindings"
       ],
       "quest": [],
-      "passive_notes": "Shockproof and Chillproof each make another 30% of Armour apply to lightning and cold damage. The last three points walk to Commanding Rage.",
+      "passive_notes": "Heavy Armour, Made to Last, Devoted Protector and Prism Guard. The damage is already there.",
       "skills": [
         {
-          "gem": "Cyclone",
+          "gem": "Earthshatter",
           "level": 18,
           "supports": [
-            "Rage II",
-            "Momentum",
+            "Rapid Attacks II",
             "Efficiency II",
-            "Heavy Swing"
+            "Mana Leech",
+            "Rage II"
           ],
-          "main": true,
-          "note": "Held: your one button."
+          "label": "Pack button",
+          "note": "Use on packs, up to three times per ring. The fissure carries the explosion into the pack. Mana Leech is a reserve; no figure counts it. Rage II keeps Rage up between packs and bosses."
         },
         {
-          "granted": "Manifest Weapon",
+          "granted": "Mace Strike",
           "level": 18,
           "supports": [
-            "Minion Splash II",
-            "Pure Brutality",
-            "Heavy Swing",
-            "Heft"
+            "Rapid Attacks II",
+            "Concentrated Area",
+            "Chaos Attunement",
+            "Rage II"
           ],
-          "note": "Automatic. The copy of your sword attacks on its own and cannot die. "
+          "main": true,
+          "label": "Boss button",
+          "note": "Held on bosses, three swings after each ring. Costs no mana. Rage II builds 30 Rage in about six hits."
+        },
+        {
+          "granted": "Temper Weapon",
+          "level": 18,
+          "supports": [
+            "Fire Attunement",
+            "Elemental Armament II",
+            "Magnified Area II",
+            "Elemental Penetration"
+          ],
+          "label": "Charge button",
+          "note": "Hold when you are out of charges, until the anvil rings once, about 1.1 seconds: 3 charged attacks. Four rings, 12 attacks, only when nothing is near. 1 second cooldown. Its supports are for Combust. Elemental Penetration is for bosses."
         },
         {
           "gem": "Herald of Ash",
           "level": 18,
-          "note": "Automatic. 30 Spirit."
+          "label": "Automatic",
+          "note": "Automatic. A kill with enough overkill Ignites enemies nearby. Not in the printed damage."
         },
         {
           "gem": "Attrition",
-          "level": 18,
-          "note": "Automatic. 30 Spirit."
-        },
-        {
-          "gem": "Berserk",
-          "level": 18,
-          "note": "Automatic. 30 Spirit. Stronger Rage for a steady Life loss while you fight. Turn it on only after Leather Bindings."
+          "level": 4,
+          "label": "Automatic",
+          "note": "Automatic. More Hit damage to rares and bosses the longer they are near you, then Culling Strike. Stays at level 4: higher levels need Dexterity. Not in the printed damage."
         },
         {
           "gem": "Time of Need",
-          "level": 17,
-          "supports": [
-            "Vitality I"
-          ],
-          "note": "Automatic. 50 Spirit with Vitality I."
+          "level": 18,
+          "label": "Automatic",
+          "note": "Automatic. Heals you and removes Curses and Elemental Ailments every 8 to 9 seconds."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Bane\nGreatsword\nItem Level: 77\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\n25% increased Melee Strike Range with this weapon\n145% increased Physical Damage\nAdds 30 to 55 Physical Damage\nLeeches 8.4% of Physical Damage as Mana",
-          "advice": "Greatsword (level 73): the hardest-hitting base and 25% more strike range. Increased and added Physical Damage, and Mana leech."
+          "item": "Rarity: RARE\nAnvil Song\nMassive Greathammer\nItem Level: 78\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n145% increased Physical Damage\nAdds 76 to 118 Fire Damage\n+4 to Level of all Melee Skills\n24% increased Attack Speed",
+          "advice": "Massive Greathammer (level 77) with Attack Speed."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: NORMAL\nColosseum Plate\nItem Level: 70\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nCannot be Light Stunned",
-          "advice": "The same white Colosseum Plate. Keep it."
+          "item": "Rarity: NORMAL\nColosseum Plate\nItem Level: 76\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nCannot be Light Stunned",
+          "advice": "The same white Colosseum Plate."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 76\nSockets: S\nRune: Glacial Rune\n+150 to maximum Life\n80% increased Armour\n+33% to Cold Resistance\n+33% to Lightning Resistance",
-          "advice": "Life, increased Armour, cold and lightning resistance."
+          "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 76\nQuality: 20\nSockets: S\nRune: Glacial Rune\n+162 to maximum Life\n88% increased Armour\n+37% to Lightning Resistance\n+37% to Cold Resistance",
+          "advice": "Life and two resistances. In maps increased Armour as well."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 76\nSockets: S\nRune: Storm Rune\n+145 to maximum Life\n+33% to Lightning Resistance\n+26 to Dexterity",
-          "advice": "Life, lightning resistance, Dexterity."
+          "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 76\nQuality: 20\nSockets: S\nRune: Desert Rune\n15% increased Attack Speed\n+142 to maximum Life\n+2 to Level of all Melee Skills\n88% increased Armour",
+          "advice": "+ to Level of all Melee Skills, Attack Speed and added fire damage."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 76\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+120 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance",
-          "advice": "30% movement speed, Life, fire and cold resistance."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nDoom Cord\nHeavy Belt\nItem Level: 76\nImplicits: 1\n25% increased Stun Threshold\n+145 to maximum Life\n+33% to Cold Resistance\n+18% to Chaos Resistance",
-          "advice": "Heavy Belt: Life, cold and chaos resistance."
+          "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 76\nQuality: 20\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+148 to maximum Life\n+37% to Cold Resistance\n88% increased Armour",
+          "advice": "Movement speed first, then life and a resistance. You walk between packs and around bosses."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 76\nImplicits: 1\n+13 to Strength\n+48 to Spirit\n+125 to maximum Life\n+18 to all Attributes\n+18% to Chaos Resistance",
-          "advice": "Spirit, Life, all Attributes and chaos resistance."
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 76\nImplicits: 1\n+14 to Strength\n7% increased maximum Life\n+142 to maximum Life\n+2 to Level of all Melee Skills\n+29 to Intelligence",
+          "advice": "Amber Amulet for Strength, with life and + to Level of all Melee Skills. Use the open slot for Intelligence or resistances."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 76\nImplicits: 1\n+25% to Cold Resistance\n+110 to maximum Life\n+18% to Chaos Resistance\n+28% to Fire Resistance",
-          "advice": "Sapphire Ring: Life, fire and chaos resistance."
+          "item": "Rarity: RARE\nDoom Loop\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+27% to Lightning Resistance\nAdds 22 to 34 Fire damage to Attacks\n+128 to maximum Life\n+21% to Chaos Resistance\n+29 to Strength",
+          "advice": "Added Fire damage to Attacks, life, then what you miss."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+25% to Lightning Resistance\n+110 to maximum Life\n+18% to Chaos Resistance\n+27 to Dexterity",
-          "advice": "Topaz Ring: Life, chaos resistance and Dexterity."
+          "item": "Rarity: RARE\nDoom Band\nSapphire Ring\nItem Level: 76\nImplicits: 1\n+27% to Cold Resistance\nAdds 22 to 34 Fire damage to Attacks\n+128 to maximum Life\n+21% to Chaos Resistance\n+37% to Fire Resistance",
+          "advice": "Added Fire damage to Attacks, life, then a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nHeavy Belt\nItem Level: 76\nImplicits: 1\n25% increased Stun Threshold\n+165 to maximum Life\n+290 to Armour\n+37% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "Life and the resistances you miss."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 75",
-          "advice": "Life flask. Upgrade the base when you can."
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 10",
+          "advice": "Highest life flask you can use."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 75",
-          "advice": "Mana flask. Drink it on long single fights."
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 10",
+          "advice": "Highest mana flask you can use. Rolling Slam in Act 1 needs it; later press it if many packs in a row empty you."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 10",
+          "advice": "Stone Charm: used when you become Stunned."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 60",
-          "advice": "Stone Charm: breaks Stun by itself."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 10",
+          "advice": "Thawing Charm: used when you become Frozen."
         },
         {
           "slot": "Charm 3",
-          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 60",
-          "advice": "Amethyst Charm: fires when you take a chaos hit."
+          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 10",
+          "advice": "Amethyst Charm against Chaos hits."
         }
       ],
       "gear_priorities": [
-        "A Greatsword with 135% or more increased Physical Damage.",
-        "Chaos resistance on belt, amulet and rings: 72% listed.",
-        "Life: 3,114 listed.",
-        "75 Dexterity.",
-        "Increased Armour on the helmet: 12,120 Armour listed."
+        "Attack Speed on the maul.",
+        "Increased Armour and life on helmet, gloves and boots.",
+        "Chaos resistance."
       ],
       "notes": [
-        "Buttons: 1 in maps and on bosses.",
-        "Fourth ascension: Leather Bindings and Support Straps. Then swap Vitality II for Vitality I and turn on Berserk.",
-        "The Greatsword is slower but hits much harder. Path of Building gives Cyclone 18,215 per second on a pinnacle boss.",
-        "Cyclone costs 28 Mana per second; you leech 37 and regenerate 17.7 on a boss.",
-        "The hit pool is 19,197, and the largest physical hit you survive is 5,170."
+        "Buttons: 2 in maps (Temper Weapon, Earthshatter), 2 on bosses (Temper Weapon, Mace Strike).",
+        "One Combust averages 32,174 on a normal level 78 monster (23,118 life; Path of Building) and its lowest normal roll is 25,530. Earthshatter's own hit is 6,391.",
+        "Pack time for 12 spread monsters that stand still: about 1.9 seconds on average and 2.4 when you ring first. If they walk at you about 1.7 with the ring first. A tighter pack of 8 takes about 1.2 on average and 1.9 with the ring first (our simulation). The average needs charges to survive the walk between packs, which is unverified. With Mace Strike instead of Earthshatter a standing spread pack takes 3.3 and 3.5. A spread pack of blue monsters takes about 3.7 with Earthshatter, 4.2 when you ring first.",
+        "The page's boss damage is our estimate for Mace Strike and Combust together, one ring for every three swings: 70,361 per second against Path of Building's level 82 boss. Mace Strike alone does 48,529. The figures count 30 Rage, which you have after about six hits. If a third of your swing time is lost it is about 52,100 with the anvil (our simulation).",
+        "Mana: Earthshatter costs 45, about 81 per spread pack. Back to back the pool of 508 lasts about 47 packs (our simulation), not counting Mana Leech.",
+        "Defence: 3,264 life, 14,399 Armour, 63% chaos resistance, 98 life regenerated per second, 18,967 effective hit pool. Largest physical hit survived: 5,530.",
+        "The 10 Spirit left over is too little for another gem."
       ],
       "config": {
-        "multiplierRage": 30,
-        "momentumDamage": true
+        "multiplierRage": 30
+      },
+      "opening_config": {
+        "multiplierRage": 0
+      },
+      "estimates": {
+        "boss_dps": {
+          "value": 70361,
+          "source": "One ring of the anvil, then 3 charged swings of Mace Strike, repeated. All inputs are Path of Building's for this stage against the default level 82 pinnacle boss with 30 Rage: Combust (second part of Temper Weapon) 40,152 per hit, Mace Strike 25,526 per swing with misses already counted, 94% hit chance, 1.8632 swings per second, 1.0045 seconds per ring. 0.083 seconds is the end of the channel from the gem data. One Combust per swing that hits. 3 x (40,152 x 0.94 + 25,526) / (3 / 1.8632 + 1.0045 + 0.083) = 70,361. The boss stands within reach. Rage II gives 5 Rage per hit, at most one gain per 0.5 seconds, and Rage drops only from 4 seconds after the last gain; a ring takes 1.1. Attrition is not counted."
+        }
       }
     },
     {
       "id": "maps-late",
       "label": "Maps, tier 15",
       "level": 90,
-      "goal": "Fifth sockets, +4 Melee levels and all four resistances at 75%.",
+      "goal": "One explosion kills normal and blue Tier 15 monsters around it.",
       "passives": [
-        "Commanding Rage",
-        "Brute Strength",
-        "Among the Hordes",
-        "Primal Growth"
+        "Polished Iron",
+        "Chillproof",
+        "Relentless",
+        "#6923"
       ],
       "ascendancy": [],
       "quest": [],
-      "passive_notes": "Commanding Rage gives the Manifest Weapon 1% increased damage per Rage and attack speed. Brute Strength is 1% increased damage per 15 Strength. Among the Hordes adds damage and movement speed, and Primal Growth makes Cyclone wider.",
+      "passive_notes": "Polished Iron, Chillproof and Relentless for Armour, and one two-hand damage passive.",
       "skills": [
         {
-          "gem": "Cyclone",
+          "gem": "Earthshatter",
           "level": 20,
           "supports": [
-            "Rage II",
-            "Momentum",
+            "Rapid Attacks II",
             "Efficiency II",
-            "Heavy Swing",
-            "Pure Brutality"
+            "Mana Leech",
+            "Rage II",
+            "Fire Attunement"
           ],
-          "main": true,
-          "note": "Held: your one button. Fifth socket with a Perfect Jeweller's Orb: Pure Brutality."
+          "label": "Pack button",
+          "note": "Use on packs, up to three times per ring. The fissure carries the explosion into the pack. Mana Leech is a reserve; no figure counts it. Rage II keeps Rage up between packs and bosses."
         },
         {
-          "granted": "Manifest Weapon",
+          "granted": "Mace Strike",
           "level": 20,
           "supports": [
-            "Minion Splash II",
-            "Pure Brutality",
-            "Heavy Swing",
-            "Heft",
-            "Rapid Attacks II"
+            "Rapid Attacks II",
+            "Concentrated Area",
+            "Chaos Attunement",
+            "Brutality II",
+            "Rage II"
           ],
-          "note": "Automatic. The copy of your sword attacks on its own and cannot die. Fifth socket at level 90: Rapid Attacks II."
+          "main": true,
+          "label": "Boss button",
+          "note": "Held on bosses, three swings after each ring. Costs no mana. Rage II builds 30 Rage in about six hits."
+        },
+        {
+          "granted": "Temper Weapon",
+          "level": 20,
+          "supports": [
+            "Fire Attunement",
+            "Elemental Armament II",
+            "Magnified Area II",
+            "Elemental Penetration",
+            "Elemental Focus"
+          ],
+          "label": "Charge button",
+          "note": "Hold when you are out of charges, until the anvil rings once, about 1.1 seconds: 3 charged attacks. Four rings, 12 attacks, only when nothing is near. 1 second cooldown. Its supports are for Combust. Elemental Penetration is for bosses."
         },
         {
           "gem": "Herald of Ash",
           "level": 20,
-          "note": "Automatic. 30 Spirit."
+          "label": "Automatic",
+          "note": "Automatic. A kill with enough overkill Ignites enemies nearby. Not in the printed damage."
         },
         {
           "gem": "Attrition",
-          "level": 20,
-          "note": "Automatic. 30 Spirit."
-        },
-        {
-          "gem": "Berserk",
-          "level": 20,
-          "note": "Automatic. 30 Spirit. Stronger Rage for a steady Life loss while you fight."
+          "level": 4,
+          "label": "Automatic",
+          "note": "Automatic. More Hit damage to rares and bosses the longer they are near you, then Culling Strike. Stays at level 4: higher levels need Dexterity. Not in the printed damage."
         },
         {
           "gem": "Time of Need",
           "level": 20,
-          "supports": [
-            "Vitality I"
-          ],
-          "note": "Automatic. 50 Spirit with Vitality I."
+          "label": "Automatic",
+          "note": "Automatic. Heals you and removes Curses and Elemental Ailments every 8 to 9 seconds."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nGrim Bane\nGreatsword\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\n25% increased Melee Strike Range with this weapon\n150% increased Physical Damage\nAdds 38 to 66 Physical Damage\n+4 to Level of all Melee Skills\nLeeches 8.4% of Physical Damage as Mana",
-          "advice": "Greatsword with increased and added Physical Damage, + to Level of all Melee Skills and Mana leech. Attack speed is the upgrade after that."
+          "item": "Rarity: RARE\nAnvil Song\nMassive Greathammer\nItem Level: 82\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\n160% increased Physical Damage\nAdds 42 to 70 Physical Damage\nAdds 105 to 160 Fire Damage\n+4 to Level of all Melee Skills\n24% increased Attack Speed",
+          "advice": "Massive Greathammer with five good modifiers. This is the piece to spend currency on."
         },
         {
           "slot": "Body Armour",
           "item": "Rarity: NORMAL\nColosseum Plate\nItem Level: 80\nQuality: 20\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\nImplicits: 1\nCannot be Light Stunned",
-          "advice": "White Colosseum Plate, 20% quality, cold and lightning runes."
+          "advice": "The same white Colosseum Plate."
         },
         {
           "slot": "Helmet",
-          "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 82\nSockets: S\nRune: Glacial Rune\n+162 to maximum Life\n88% increased Armour\n+36% to Cold Resistance\n+35% to Lightning Resistance\n+18% to Chaos Resistance",
-          "advice": "Life, increased Armour, cold, lightning and chaos resistance."
+          "item": "Rarity: RARE\nDoom Crown\nParagon Greathelm\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Glacial Rune\n+162 to maximum Life\n90% increased Armour\n+38% to Lightning Resistance\n+38% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Life and two resistances. In maps increased Armour as well."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 82\nSockets: S\nRune: Storm Rune\n+135 to maximum Life\n88% increased Armour\n14% increased Attack Speed\n+35% to Lightning Resistance\n+28 to Dexterity",
-          "advice": "Life, increased Armour, attack speed, lightning resistance, Dexterity."
+          "item": "Rarity: RARE\nDoom Grip\nVaal Mitts\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Desert Rune\nAdds 27 to 41 Fire damage to Attacks\n+142 to maximum Life\n+2 to Level of all Melee Skills\n15% increased Attack Speed",
+          "advice": "+ to Level of all Melee Skills, Attack Speed and added fire damage."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 82\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+148 to maximum Life\n+33% to Fire Resistance\n+36% to Cold Resistance",
-          "advice": "30% movement speed, Life, fire and cold resistance."
-        },
-        {
-          "slot": "Belt",
-          "item": "Rarity: RARE\nDoom Cord\nHeavy Belt\nItem Level: 82\nImplicits: 1\n25% increased Stun Threshold\n+150 to maximum Life\n+28 to Strength\n+21% to Chaos Resistance",
-          "advice": "Heavy Belt: Life, Strength, chaos resistance."
+          "item": "Rarity: RARE\nDoom Tread\nVaal Greaves\nItem Level: 82\nQuality: 20\nSockets: S\nRune: Storm Rune\n30% increased Movement Speed\n+148 to maximum Life\n90% increased Armour\n+38% to Cold Resistance",
+          "advice": "Movement speed first, then life and a resistance. You walk between packs and around bosses."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 82\nImplicits: 1\n+13 to Strength\n+48 to Spirit\n+135 to maximum Life\n+2 to Level of all Melee Skills\n+28 to Intelligence",
-          "advice": "Spirit, Life, + to Level of all Melee Skills, Intelligence."
+          "item": "Rarity: RARE\nDoom Chain\nAmber Amulet\nItem Level: 82\nImplicits: 1\n+14 to Strength\n7% increased maximum Life\n+142 to maximum Life\n+3 to Level of all Melee Skills\n+32 to Intelligence",
+          "advice": "Amber Amulet for Strength, with life and + to Level of all Melee Skills. Use the open slot for Intelligence or resistances."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nDoom Loop\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+25% to Cold Resistance\n+118 to maximum Life\n+28% to Fire Resistance\n+21% to Chaos Resistance\n+28 to Dexterity",
-          "advice": "Sapphire Ring: Life, fire and chaos resistance, Dexterity."
+          "item": "Rarity: RARE\nDoom Loop\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+28% to Lightning Resistance\nAdds 27 to 41 Fire damage to Attacks\n+128 to maximum Life\n+21% to Chaos Resistance\n+31 to Strength",
+          "advice": "Added Fire damage to Attacks, life, then what you miss."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nDoom Band\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+25% to Lightning Resistance\n+118 to maximum Life\nAdds 12 to 20 Physical Damage to Attacks\n+21% to Chaos Resistance\n+28 to Dexterity",
-          "advice": "Topaz Ring: Life, added Physical Damage, chaos resistance, Dexterity."
+          "item": "Rarity: RARE\nDoom Band\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+28% to Cold Resistance\nAdds 27 to 41 Fire damage to Attacks\n+128 to maximum Life\n+21% to Chaos Resistance\n+38% to Fire Resistance",
+          "advice": "Added Fire damage to Attacks, life, then a resistance."
+        },
+        {
+          "slot": "Belt",
+          "item": "Rarity: RARE\nDoom Cord\nHeavy Belt\nItem Level: 82\nImplicits: 1\n25% increased Stun Threshold\n+168 to maximum Life\n+290 to Armour\n+38% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "Life and the resistances you miss."
         },
         {
           "slot": "Flask 1",
-          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
-          "advice": "Life flask. Upgrade the base when you can."
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 10",
+          "advice": "Highest life flask you can use."
         },
         {
           "slot": "Flask 2",
-          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
-          "advice": "Mana flask. Drink it on long single fights."
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 10",
+          "advice": "Highest mana flask you can use. Rolling Slam in Act 1 needs it; later press it if many packs in a row empty you."
         },
         {
           "slot": "Charm 1",
-          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
-          "advice": "Thawing Charm: removes Freeze by itself."
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 10",
+          "advice": "Stone Charm: used when you become Stunned."
         },
         {
           "slot": "Charm 2",
-          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 70",
-          "advice": "Stone Charm: breaks Stun by itself."
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 10",
+          "advice": "Thawing Charm: used when you become Frozen."
         },
         {
           "slot": "Charm 3",
-          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 70",
-          "advice": "Amethyst Charm: fires when you take a chaos hit."
+          "item": "Rarity: MAGIC\nAmethyst Charm\nItem Level: 10",
+          "advice": "Amethyst Charm against Chaos hits."
         }
       ],
       "gear_priorities": [
-        "The sword, physical damage first.",
-        "Chaos resistance on helmet, belt and rings: 75% listed.",
-        "Life: 3,528 listed.",
-        "Increased Armour on helmet and gloves: 12,791 Armour listed.",
-        "86 Dexterity and 48 Intelligence."
+        "Five good modifiers on the maul.",
+        "+3 to Level of all Melee Skills on the amulet.",
+        "Life.",
+        "Chaos resistance at 75%."
       ],
       "notes": [
-        "Buttons: 1 in maps and on bosses.",
-        "Path of Building against a pinnacle boss: Cyclone 51,651 per second, Manifest Weapon about 12,900. Both assume 30 Rage, and Cyclone a moving spin.",
-        "With nothing pressed the Manifest Weapon does about 11,950 per second (no Rage). A normal Tier 15 monster has 24,852 Life, so that is about 2 seconds each before splash, and far too slow for rares.",
-        "Cyclone costs 62 Mana per second; you leech 95 and regenerate 18.6 on a boss.",
-        "The hit pool is 22,769, and the largest physical hit you survive is 5,775.",
-        "Spirit: 140 of 148. The 8 left buys nothing."
+        "Buttons: 2 in maps (Temper Weapon, Earthshatter), 2 on bosses (Temper Weapon, Mace Strike).",
+        "The page shows Mace Strike without a charge or Rage: 46,738 on average, lowest 36,267 (Path of Building). It kills a normal monster (24,852 life) in one hit and a blue one (assumed 49,704) in at most two, one monster at a time.",
+        "Packs are cleared by Combust, carried by Earthshatter: 75,223 on average, 58,274 at the lowest (Path of Building, not printed on the page), so one explosion kills normal and blue monsters. Earthshatter's own hit is 14,976 and does not kill. The pack times rest on untested readings: that the fissure spends a charge at range and that the blast centres on the monster it meets.",
+        "Pack time for 12 spread monsters that stand still: about 1.9 seconds on average and 2.4 when you ring first. If they walk at you about 1.7 with the ring first. A tighter pack of 8 takes about 1.2 on average and 1.9 with the ring first (our simulation). The average needs charges to survive the walk between packs, which is unverified. With Mace Strike instead of Earthshatter a standing spread pack takes 3.3 and 3.5. Blue packs take the same. An uncharged spread pack takes about 8.4 with Mace Strike.",
+        "The page's boss damage is our estimate for Mace Strike and Combust together, one ring for every three swings: 164,109 per second against Path of Building's level 82 boss. Mace Strike alone does 106,147. The figures count 30 Rage, which you have after about six hits. Without any Rage Mace Strike alone does about 80,700 (our draft). If a third of your swing time is lost it is about 121,700 with the anvil (our simulation). Attrition is not in it.",
+        "Mana: Earthshatter costs 55, about 98 per spread pack. Back to back the pool of 565 lasts about 27 packs (our simulation), not counting Mana Leech. Bosses cost none.",
+        "Defence: 3,523 life, 18,918 Armour, 75% to all resistances, 123 life regenerated per second, 26,925 effective hit pool. Largest physical hit survived: 6,237. No Evasion, Energy Shield or block worth counting.",
+        "The 10 Spirit left over is too little for another gem."
       ],
       "config": {
-        "multiplierRage": 30,
-        "momentumDamage": true
+        "multiplierRage": 30
+      },
+      "opening_config": {
+        "multiplierRage": 0
+      },
+      "estimates": {
+        "boss_dps": {
+          "value": 164109,
+          "source": "One ring of the anvil, then 3 charged swings of Mace Strike, repeated. All inputs are Path of Building's for this stage against the default level 82 pinnacle boss with 30 Rage: Combust (second part of Temper Weapon) 93,878 per hit, Mace Strike 56,505 per swing with misses already counted, 97% hit chance, 1.8632 swings per second, 1.0045 seconds per ring. 0.083 seconds is the end of the channel from the gem data. One Combust per swing that hits. 3 x (93,878 x 0.97 + 56,505) / (3 / 1.8632 + 1.0045 + 0.083) = 164,109. The boss stands within reach. Rage II gives 5 Rage per hit, at most one gain per 0.5 seconds, and Rage drops only from 4 seconds after the last gain; a ring takes 1.1. Attrition is not counted."
+        }
       }
     }
-  ]
+  ],
+  "tagline": "Ring the anvil once and your next three attacks each set off an explosion that reaches almost 5 metres at level 90. Earthshatter carries it into packs, Mace Strike onto bosses.",
+  "buttons": {
+    "maps": "2",
+    "bosses": "2",
+    "maps_detail": "Temper Weapon and Earthshatter. Ring only when you are out of charges: hold Temper Weapon until the anvil has rung once, about 1.1 seconds. That charges three uses of Earthshatter, and a ring usually lasts more than one pack, because most packs take two uses. Only when nothing is near, let the anvil ring four times for 12 charged attacks. Before level 22 the keys are Rolling Slam and Mace Strike. The whole build uses three keys from level 22: these two and Mace Strike.",
+    "bosses_detail": "Temper Weapon and Mace Strike: one ring, three swings, repeat. At level 90 Mace Strike alone does 106,147 damage per second on the page boss with 30 Rage (Path of Building), and with the anvil our estimate is 164,109. At level 65 it is 26,074 against 40,147. If you cannot stop to ring, just keep swinging."
+  },
+  "summary": [
+    "Anvil Song plays one rhythm: ring the anvil once, then attack three times. Temper Weapon charges three melee attacks per ring, and each of them sets off Combust when it hits, a fire explosion that cannot be evaded. In maps Earthshatter spends the charges, because its fissure reaches 5 metres further than a swing. On bosses Mace Strike does, the plain attack of every mace.",
+    "At level 90 Combust averages 75,223 on a normal Tier 15 monster with 24,852 life, in a radius of about 4.8 metres (Path of Building). Its lowest normal roll is 58,274, so one explosion also kills blue monsters, assumed at 49,704 life. A spread pack of 12 that stands still takes about 1.9 seconds on average and 2.4 when you have to ring first (our simulation). That pace rests on two untested readings: that Earthshatter's fissure sets off Combust, and that charges survive the walk between packs.",
+    "Mace Strike with 30 Rage does 106,147 boss damage per second at level 90 without any anvil. With one ring for every three swings our estimate is 164,109, and 40,147 at level 65. The effective hit pool goes from 7,636 at level 65 to 18,967 at 78 and 26,925 at 90."
+  ],
+  "how_it_works": [
+    {
+      "title": "Temper Weapon charges you",
+      "text": "Against the Anvil gives it at level 22. It needs no real anvil. Hold it: each ring Empowers your next 3 melee attacks, up to 12. One ring takes about 1 second; only Skill Speed makes it faster, not Attack Speed. It has a 1 second cooldown, which is over before you have made your three attacks. It costs no mana."
+    },
+    {
+      "title": "One ring, three attacks",
+      "text": "Ring only when you are out of charges. In maps a ring usually lasts more than one pack; on a boss it means one ring after every three swings. Whether charges survive the walk between packs is unverified: if they do not, every pack starts with a ring. Four rings take about 4.1 seconds: do that only when nothing is near, or while the boss is away. On a boss one ring at a time is worth about 2% less than four (our sum), and you stand still for 1.1 seconds instead of 4.1."
+    },
+    {
+      "title": "Combust does the clearing",
+      "text": "Every charged attack that hits triggers one Combust, however many enemies it hits. It deals weapon damage as fire in a 3 metre radius on the gem, about 4.8 metres with this build's area from level 65. Combust itself has no cooldown."
+    },
+    {
+      "title": "Earthshatter carries it into packs",
+      "text": "It arrives at level 22 with the anvil. It is a melee Slam that sends a fissure along the ground, so you need not walk up to each monster. Its own hit is small: 14,976 on a normal monster at level 90, which does not kill it. Without a charge it is the wrong key. Ignore the pillars it leaves."
+    },
+    {
+      "title": "Mace Strike is for bosses",
+      "text": "It costs no mana and takes supports and + to Level of all Melee Skills like any other skill. It attacks faster than Earthshatter and hits three times as hard. Uncharged it kills about one monster per swing, so a spread pack would take about 8.4 seconds at level 90 (our simulation)."
+    },
+    {
+      "title": "Rage on bosses",
+      "text": "From level 65 Rage II sits on Mace Strike and gives 5 Rage per hit, at most once every 0.5 seconds. Each Rage is 1% more Attack damage, for Combust too. You have 30 after about six hits. Rage only starts to drop 4 seconds after the last gain, and a ring takes 1.1, so the rhythm loses none. Four rings cost up to about 3 Rage, a 5 second pause about 8, and the next hits bring it back. In our 60 second simulation the average is 28. The clearing figures count no Rage."
+    },
+    {
+      "title": "The boss estimate",
+      "text": "One cycle is a ring and three swings. At level 90: 3 x (93,878 Combust x 97% hit chance + 56,505 Mace Strike) / (3 / 1.863 + 1.0045 + 0.083) = 164,109 per second. Starting a 60 second fight with no Rage and no charge, our simulation gives about 158,600."
+    },
+    {
+      "title": "Mana in maps",
+      "text": "Earthshatter is the only skill that costs mana from level 22: 55 per use at level 90, about 98 per pack, from a pool of 565 with 22.6 regenerated per second. One pack every 4.4 seconds costs nothing. Back to back with 1.5 seconds of walking it lasts about 27 packs (our simulation). Mana Leech on Earthshatter should return more; we do not count it."
+    },
+    {
+      "title": "White body armour",
+      "text": "Smith's Masterwork asks for a Normal body armour and then adds to it: fire resistance first, then life, Armour against chaos damage, part of Physical hits taken as fire, Strength, and life regeneration. Buy a white base at a vendor and add quality and runes."
+    },
+    {
+      "title": "What keeps you alive",
+      "text": "Before maps: life, resistances and killing first. In maps: Armour that also works against elemental and chaos damage, 3% life regeneration per second from Leather Bindings, and Time of Need, which heals you and removes ailments about every 8 seconds. Colosseum Plate stops Light Stuns."
+    }
+  ],
+  "strengths": [
+    "One explosion kills normal and blue Tier 15 monsters within about 4.8 metres (Path of Building damage).",
+    "A spread pack of 12 takes about 1.9 seconds on average at levels 78 and 90 and 2.2 at 65, or 2.4 and 2.6 when you ring first (our simulation, the fissure explodes at the first monster it meets and charges last between packs).",
+    "You stand still for about 1 second at a time, not 4.",
+    "106,147 boss damage per second at level 90 without the anvil, and an estimated 164,109 with it. No unique item.",
+    "Bosses cost no mana at all.",
+    "Cannot be Light Stunned from Act 5.",
+    "Effective hit pool of 26,925 at level 90 with all resistances, chaos included, at 75%."
+  ],
+  "weaknesses": [
+    "Without a charge there is no explosion: an uncharged spread pack takes about 8.4 seconds at level 90 with Mace Strike (our simulation).",
+    "The pace rests on Earthshatter setting off Combust at the first monster its fissure meets. Nobody has confirmed that. With Mace Strike instead, the spread pack takes about 3.3 seconds on average at levels 78 and 90 and 3.6 at 65, or 3.5 and 3.8 when you ring first (our simulation).",
+    "Boss damage needs you in reach. If a third of your swing time is lost it is about 121,700 at level 90 with the anvil and about 69,000 without it (our simulation).",
+    "The first six hits on a boss build Rage and do less.",
+    "Blue packs at level 78 take two explosions: about 3.7 seconds on average for 12 spread monsters, 4.2 when you ring first (our simulation).",
+    "Large physical hits: the largest one survived is 3,598 at level 65, 5,530 at 78 and 6,237 at 90. No block and no Evasion worth counting.",
+    "Thin until maps: effective hit pool 5,084 at level 60 and 7,636 at 65, without life leech or regeneration.",
+    "Low hit chance on bosses early: 66% at level 31 and 75% at 45, measured against Path of Building's level 82 boss. A missed swing sets off no Combust.",
+    "Act 1 and the levels up to 22 are played without the anvil."
+  ],
+  "originality": "We found no published build or ladder figure for Against the Anvil, so we cannot say how many people play it. The usual Smith of Kitava in our ladder notes plays Shield Wall and Infernal Cry with Heatproofing. The white body armour and its defences are shared with that build; the engine is not.",
+  "evidence": "Smith of Kitava is 3% of the self-found ladder and 5.8% of the hardcore self-found one in our notes (poe.ninja), which supports the defence. Nothing there proves this engine. Damage of each skill, hit chance and defence are Path of Building figures. The boss figure combines two of them by a sum we give, and the pack times are our simulation: 12 normal monsters over a 4 metre circle, you start 1 metre from its edge and walk 4.6 metres per second, hits land at 80% of the swing, the fissure needs 0.15 seconds more, which is a guess, and on average every attack costs a third of a ring. The times for ringing first count a whole ring at the start. That a swing sets off one Combust comes from a player test in patch 0.2; that the anvil costs no mana, from the 0.4.0 patch notes.",
+  "verify_in_game": [
+    {
+      "claim": "One Combust is triggered per attack, however many enemies it hits. A player tested it in patch 0.2 (forum thread 3744003); we found no later change.",
+      "status": "confirmed",
+      "if_false": "If more go off, clearing and damage are better than printed."
+    },
+    {
+      "claim": "Temper Weapon costs no mana. Patch 0.4.0 removed the cost and the game data marks it as free; its poe2db page still lists one.",
+      "status": "confirmed",
+      "if_false": "Nothing to change."
+    },
+    {
+      "claim": "Earthshatter uses a charge, and its fissure sets off Combust at range. It has the Melee tag, which is all the gem text asks for.",
+      "status": "inferred",
+      "if_false": "Use Mace Strike in maps too, one ring and three swings. A spread pack then takes about 3.3 seconds on average at levels 78 and 90 and 3.6 at 65, or 3.5 and 3.8 when you ring first (our simulation)."
+    },
+    {
+      "claim": "Combust explodes around the enemy you hit, with a 3 metre radius before bonuses. The gem gives the radius, not the centre.",
+      "status": "inferred",
+      "if_false": "If it is centred on you, use Mace Strike and step 2 to 3 metres into the pack before the first swing: about 2.8 to 3.2 seconds for a spread pack at level 90 (our simulation)."
+    },
+    {
+      "claim": "A miss uses up a charge and sets off nothing. The boss estimate counts it that way.",
+      "status": "inferred",
+      "if_false": "Add accuracy on the gloves or a ring if bosses dodge often."
+    },
+    {
+      "claim": "Supports on Temper Weapon apply to Combust. Path of Building does it, and the gem page recommends damage supports.",
+      "status": "inferred",
+      "if_false": "Without any of them Combust still averages 38,575 on a normal level 90 monster and never rolls below 29,884 (our draft), so it still kills. On bosses skip the anvil: Mace Strike alone is then better."
+    },
+    {
+      "claim": "Mace Strike, a default attack, takes five supports and gains levels from + to Level of all Melee Skills.",
+      "status": "inferred",
+      "if_false": "Without its supports, and so without Rage, the boss estimate at level 90 is 93,754 with the anvil (our draft). Keep the rhythm: that is still more than Sunder alone, about 70,300 (our draft)."
+    },
+    {
+      "claim": "+ to Level of all Melee Skills raises Temper Weapon too. The gem has the Melee tag and Path of Building counts it.",
+      "status": "inferred",
+      "if_false": "Compare the gem level in the skill window. If it does not rise, put Attack Speed and life first on gloves and amulet."
+    },
+    {
+      "claim": "The charges do not run out with time. No duration is given in the gem text.",
+      "status": "inferred",
+      "if_false": "Ring just before each pack or boss phase."
+    },
+    {
+      "claim": "Charges survive the walk from one pack to the next, getting hit and changing skill. The average pack times need this.",
+      "status": "unverified",
+      "if_false": "Ring at the start of every pack. A spread pack then takes about 2.4 seconds at levels 78 and 90 and 2.6 at 65 (our simulation)."
+    },
+    {
+      "claim": "Rage II's Rage also raises Combust. Rage gives more Attack damage, and Combust is an attack.",
+      "status": "inferred",
+      "if_false": "If not, the level 90 boss figure still has Mace Strike's 106,147 without the anvil."
+    },
+    {
+      "claim": "The average pack times: about 1.9 seconds at levels 78 and 90 and 2.2 at 65 for 12 monsters that stand still.",
+      "status": "unverified",
+      "if_false": "Aim the fissure at the middle of the pack, or let the monsters walk to you: about 1.6 seconds at level 90 and 1.7 at 65 (our simulation)."
+    },
+    {
+      "claim": "The anvil and its explosions work as described on the whole.",
+      "status": "unverified",
+      "if_false": "Change Earthshatter for Sunder with Rapid Attacks II, Fire Attunement and Efficiency II, from level 31. In our drafts it averages 89,797 on a normal level 90 monster, never rolls below 69,510, costs 114 mana and does about 70,300 per second on the page boss. At level 65 it averages 30,735 for 75 mana. Keep Mace Strike for bosses."
+    }
+  ],
+  "guild_handoffs": [
+    {
+      "item": "Two-hand maul with high Physical Damage and + to Level of all Melee Skills",
+      "why": "All your attacks use it, so it is most of your damage at every stage. Optional."
+    },
+    {
+      "item": "Amulet with +3 to Level of all Melee Skills",
+      "why": "Raises Temper Weapon, Mace Strike and Earthshatter together. Optional."
+    }
+  ],
+  "crafting": [
+    {
+      "slot": "Weapon 1",
+      "steps": [
+        "Take a white or magic maul when a better base unlocks: Forge Maul (11), Temple Maul (28), Leaden Greathammer (33), Totemic Greatclub (50), Heavy Greathammer (59), Massive Greathammer (77).",
+        "Orb of Transmutation, Orb of Augmentation, Regal Orb. Keep it if it shows increased Physical Damage or a large added damage line. Added fire damage counts as much as added Physical.",
+        "Prefixes: increased Physical Damage, added Fire Damage, added Physical Damage. Suffixes: + to Level of all Melee Skills, then Attack Speed.",
+        "Fill open slots with Exalted Orbs and socket two Iron Runes."
+      ]
+    },
+    {
+      "slot": "Body Armour",
+      "steps": [
+        "Keep it white: Smith's Masterwork only works with a Normal one. Never use a currency that makes it magic.",
+        "Buy or pick up the newest base: Vaal Cuirass, Chieftain Cuirass, then Colosseum Plate (59).",
+        "Add quality and two resistance runes."
+      ]
+    },
+    {
+      "slot": "Rings and gloves",
+      "steps": [
+        "Added Fire damage to Attacks feeds every attack.",
+        "Fill the rest with life and the resistance you miss.",
+        "On the gloves take + to Level of all Melee Skills and Attack Speed."
+      ]
+    }
+  ],
+  "endgame": {
+    "atlas": "Content that brings packs to you suits the anvil: keep charges ready, then let them come. Breach and Ritual fit. Avoid extra Physical damage and maps with fire-resistant monsters.",
+    "upgrades": [
+      "+5 to Level of all Melee Skills on the maul.",
+      "Attack Speed on the maul and gloves near the top roll.",
+      "Increased Physical Damage near 170% on a Massive Greathammer.",
+      "Chaos resistance on the boots, so that one ring is free for Attack damage and Strength.",
+      "Higher life rolls on every piece.",
+      "If you do not miss the regeneration, swap Leather Bindings for Flowing Metal: in our draft the hit pool rises by about 18% at level 90.",
+      "Passive points after 90: Feel no Pain for Armour, then Heavy Weaponry for 6% more damage."
+    ],
+    "pinnacle": "Open with one ring, then three swings, and repeat. Rage builds in the first six hits. When the boss goes away, let the anvil ring four times and come back with 12 charges: if it leaves for 5 seconds in every 20, our simulation still gives about 136,400 per second at level 90. Attrition adds 1% more Hit damage for every 2 seconds the boss has been near you and Culling Strike after 39 seconds at level 4; neither is counted. Dodge heavy Physical slams: 6,237 is the limit."
+  }
 }
