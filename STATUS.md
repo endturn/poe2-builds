@@ -11,7 +11,7 @@ Working notes for whoever picks this up next. Every ascendancy now has a publish
 
 ## Damage-first rework
 
-The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter, Smith of Kitava, Amazon, Blood Mage, Titan, Disciple of Varashta, Master at Arms, Gemling Legionnaire, Stormweaver, Ritualist and Martial Artist are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
+The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter, Smith of Kitava, Amazon, Blood Mage, Titan, Disciple of Varashta, Master at Arms, Gemling Legionnaire, Stormweaver, Ritualist, Martial Artist and Infernalist are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
 
 ## Builds
 
@@ -23,7 +23,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 | lich (Curse Breaker) | Published. Reworked for damage on 2026-12-31. A guild member confirmed that Hexblast detonates Blasphemy curses; how fast a used-up curse returns is unknown, and the boss figures depend on it |
 | martial-artist (Shatterbell) | Published. Reworked for damage on 2027-01-01. Boss figures are estimates with four buttons and a cautious War Banner count; whether ice chains between monsters is untested |
 | acolyte-of-chayula (Purple Fissure) | Published. Reworked for damage on 2026-12-31 |
-| infernalist (Ember Pack) | Published. The review found it is a variant of the ladder's standard Infernalist, not an original chassis; the guide says so |
+| infernalist (Kindled Arc) | Published. Reworked for damage on 2027-01-01. Boss figures are estimates with Orb of Storms, ordinary gear and no Shock; that the Orb's bolts take the mana bonuses is inferred |
 | oracle (Totem Grove Oracle) | Published. One button from level 52; a two-button mace character before that |
 | knight (Hammer and Squire) | Published. Reworked for damage on 2026-12-31. Leap Slam timing is unpublished; the level 90 boss figure needs about a fifth of the Aftershocks to land |
 | witchhunter (Fire Hose) | Published. Reworked for damage on 2027-01-01. Targets hold without the Fresh Clip bonus; the swap time of the Explosive Shot opener is untested |

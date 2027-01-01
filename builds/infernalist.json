@@ -1,208 +1,194 @@
 {
   "slug": "infernalist",
-  "name": "Ember Pack",
+  "name": "Kindled Arc",
   "class": "Witch",
   "ascendancy": "Infernalist",
   "default_attribute": "Intelligence",
-  "tagline": "Three Infernal Hounds set fire to everything near you, a Demon Magus casts your fire spells, and burning enemies explode when they die. You walk.",
+  "tagline": "Hold Arc. Your mana pool adds fire and lightning to every hit, and a Tier 15 pack falls in about two seconds.",
   "buttons": {
-    "maps": "0",
-    "bosses": "0-1",
-    "maps_detail": "Walk next to your pack. The hounds, the Demon Magus, Raging Spirits, Skeletal Arsonists, Ravenous Swarm and both auras act on their own. Levels 1-21 are 1 button: you cast Flame Wall yourself at every pack.",
-    "bosses_detail": "Nothing has to be pressed, but a boss then dies slowly: Fiery Death and Detonate Dead do nothing to a lone target. The one button that helps is Command on Summon Infernal Hound (from level 38): a hound leaps at the boss, explodes and revives. Before level 22 you keep recasting Flame Wall (1 button)."
+    "maps": "1",
+    "bosses": "2",
+    "maps_detail": "Hold Arc at each pack; it chains by itself and can be cast while moving. The aura and Archmage are automatic. The count is 1 from level 14.",
+    "bosses_detail": "Cast Orb of Storms near the boss, hold Arc beside it, and recast the Orb about every 4 to 5 seconds. It adds about 33% boss damage at level 65 and 31% at level 90, by our estimate."
   },
   "summary": [
-    "Ember Pack is a fire minion build with no skill to press in maps. Infernal Hounds ignite every enemy within 2.5 metres with no hit and no chance roll. The Fiery Death support makes burning enemies explode when anything kills them. A Demon Magus casts Detonate Dead, Ember Fusillade, Firestorm and Flame Wall for you, and those casts summon Raging Spirits.",
-    "The hound ignite scales with hound life, so the tree takes almost every minion life node a Witch can reach. Be clear about what it does: Path of Building cannot compute it, and by the gem text it is about 2,300 fire damage per second at the last stage. That softens packs and marks them for Fiery Death. The kills come from the Magus, the spirits, the Arsonists and the chain of explosions.",
-    "Choose this if you want to walk through maps and let a pack work. Do not choose it for fast boss kills: single-target damage is the weak point. What Path of Building can model adds up to about 50,000 damage per second against a pinnacle boss at the last stage and about 6,000 at level 65. The Magus, the burn and the explosions come on top and cannot be checked."
+    "Kindled Arc is a hand-cast lightning build. You hold one key. Arc jumps through the pack, 9 times at gem level 20, and every monster it touches takes a full hit.",
+    "The damage comes from mana. Pyromantic Pact adds 4% of your damage as fire per 100 mana you currently have, doubled while you are above 65%. Archmage adds lightning from maximum mana. So mana on gear is both fuel and damage.",
+    "At level 90 one hit averages about 59,500 on a normal Tier 15 monster with 24,852 life, by our reading of Path of Building, and a blue one takes two hits. The boss estimate with Orb of Storms is 117,500 damage per second at level 90 and 21,900 at level 65, with ordinary gear and no Shock. Defence at level 90 is 6,910 Energy Shield and a 19,511 effective hit pool."
   ],
   "how_it_works": [
     {
-      "title": "Hounds burn what they stand next to",
-      "text": "Loyal Hellhound gives one Infernal Hound and Loyal Pack adds two more. Each hound ignites enemies within 2.5 metres as though it dealt fire damage equal to 20% of its maximum life. Ignite deals 20% of that per second, and Searing Flame III adds 150% more. More hound life is more burn. Ignites do not stack, so three hounds give coverage, not triple damage."
+      "title": "Arc",
+      "text": "A bolt that chains to nearby enemies, up to 6 metres per jump. It needs no aim beyond the first target and can be cast while moving. One cast hits each enemy once."
     },
     {
-      "title": "Burning enemies explode",
-      "text": "Fiery Death on the hounds gives enemies they ignite a 60% chance to explode on death for 10% of their maximum life as fire, in 2 metres. The text asks only that the hound ignited the enemy; anything may land the kill. Wildfire spreads the ignite to enemies that stay within 1.5 metres for half a second. Fire Exposure puts Exposure on whatever the hounds ignite for 8 seconds: by default 30% lower elemental resistances, and half of that on unique enemies."
+      "title": "Pyromantic Pact",
+      "text": "Every cast costs extra mana and gains extra fire damage from your current mana. Above 65% mana both are doubled. With the listed gear you stay above that line by yourself in Act 4 and from level 65 on."
     },
     {
-      "title": "The Demon Magus casts your spells",
-      "text": "Vassal of K'Tash grants Demon Magus, a Companion that casts the fire spells you socket in it. You pay their mana cost at 50% less, and it deals 15% more damage per different socketed spell. Since 1.0.1 it follows you and casts while moving. Your mana is its fuel: one cast of each of the four spells costs you about 178 mana at the last stage (Path of Building's costs, halved), and you regenerate 202 per second. As a Companion it revives on the slow 15-second timer."
+      "title": "Archmage",
+      "text": "From level 58 all 100 Spirit goes here. In our level 90 drafts removing it costs about a quarter of the boss damage."
     },
     {
-      "title": "Fire spells summon Raging Spirits",
-      "text": "With Raging Spirits active (30 Spirit, 40 after Gigantic Following), fire spells cast by the Magus summon fire skulls: up to 2 per cast and 10 at once, each for 5 seconds. The gem names Meta Minions and the 1.0.0c patch notes confirm that Magus casts count. Detonate Dead also uses the corpses your pack leaves behind, so its damage follows monster life."
+      "title": "Elemental Focus",
+      "text": "25% more elemental damage, but Arc and the Orb can no longer Shock, Ignite or Chill. That is a good trade: how often a boss can be Shocked is not known, and this damage is always there. No figure here counts Shock."
     },
     {
-      "title": "Auras weaken what you walk into",
-      "text": "Blasphemy with Elemental Weakness lowers elemental resistances near you: 58% at gem level 19, less Blasphemy's 41%, so about 34%. Withering Presence adds a Withered stack every 1.4 to 1.6 seconds for 6 seconds. That holds about 4 stacks: 20% increased damage over time taken, which here means the burn and the swarm's poison. Ravenous Swarm attacks anything within 4 metres. None of them needs a button."
+      "title": "Orb of Storms",
+      "text": "The boss button. An Orb fires 6 bolts: one each time you cast a spell within 3.6 metres of it and one every 4 seconds. Its bolts reach 5.6 metres. It lands between you and the cursor, so stand close. Out of its range the level 90 boss figure is Arc alone, 89,700. A spent Orb also leaves a Lightning Infusion, which makes your next Arc deal 100% more damage. The printed boss estimates leave that out."
     },
     {
-      "title": "Spare Spirit becomes Skeletal Arsonists",
-      "text": "Infernal Hounds and the Demon Magus reserve no Spirit in Path of Building. What is left after the auras goes to Skeletal Arsonists, which throw fire bombs on their own. Run as many as your Spirit allows: two or three in the campaign, up to five in late maps."
+      "title": "Beidat's Gaze",
+      "text": "One mana per 6 life, for a third of your life reserved. Take it in the last trial. At level 90 it adds about 21% boss damage and costs about 5% effective hit pool."
     },
     {
-      "title": "The pack is your armour",
-      "text": "You wear Energy Shield and life gear with capped resistances from Act 2 on: 2,546 life and 4,978 Energy Shield at the last stage, with no armour, evasion or block. Altered Flesh takes 15% of physical and 20% of cold and lightning damage as fire, where your resistance is capped. The minions take the attention, but the burn reaches 2.5 metres and the swarm 4, so you cannot hide far behind them. Minions get +8% maximum resistances, life regeneration and recoup from the tree, and revive on their own."
+      "title": "Life and Energy Shield",
+      "text": "Energy Shield takes the hits, and nothing in this tree lets a hit go past it, so a long fight does not wear your life down. Bleeding and Poison do go past it. You have 961 life for them at level 90 and no life regeneration: that is what the charms and the life flask are for."
     }
   ],
   "strengths": [
-    "Zero buttons in maps from level 22. Nothing to aim, no cooldown to watch.",
-    "Hounds and Magus cost no Spirit, so 390 Spirit pays for Raging Spirits, Ravenous Swarm, two auras and five Arsonists.",
-    "The hound ignite needs no hit, no accuracy and no ignite chance.",
-    "Fiery Death and Detonate Dead deal a share of monster life, so pack clear keeps pace with map tier.",
-    "No unique item needed. Every key gem is cut from ordinary Uncut gems by level 45."
+    "One held key in maps.",
+    "One average hit kills a normal Tier 15 monster, two a blue one.",
+    "Meets the boss figures with ordinary gear and no Shock.",
+    "You can cast while walking.",
+    "With the listed gear mana does not run out from Act 3 on.",
+    "No unique item. The staff needs two good modifiers and some Cast Speed."
   ],
   "weaknesses": [
-    "Low single-target damage. Path of Building's per-minion figures add up to about 50,000 damage per second against a pinnacle boss at the last stage, and about 6,000 at level 65, with every minion attacking. Expect long boss fights.",
-    "Most of the engine cannot be checked. Path of Building does not model the hound ignite, the Fiery Death explosions, the hound's Command explosion or the Demon Magus. The damage line on this page is one hound's bite (1,789 per second at the last stage), not the build.",
-    "Thin defences: 2,546 life and 4,978 Energy Shield at level 90, no armour, evasion or block. The largest physical hit you survive in Path of Building is 8,436. Chaos resistance is 0% until level 65, and chaos damage removes Energy Shield twice as fast.",
-    "You must stand close: the ignite reaches 2.5 metres from each hound and the swarm 4 metres from you.",
-    "It rests on interactions nobody has tested: the ignite supports working on the hound's aura, and Fiery Death explosions leaving corpses for Detonate Dead.",
-    "The hound ignite does little before Loyal Pack and good minion life; early acts lean on the Magus and Raging Spirits.",
-    "The listed hound life needs +7 to Level of all Minion Skills from three items (sceptre +3, helmet +2, amulet +2). Those modifiers are rare, and each missing level costs roughly 7% hound life.",
-    "Levels 1-21 are a one-button Flame Wall character."
+    "Energy Shield is the only real layer: no armour, evasion or block. Chaos damage removes it twice as fast.",
+    "Bleeding and Poison hurt: they go past Energy Shield, and from early maps on a third of your life is reserved. No charm covers Bleeding before Act 5, and Poison is uncovered until the third charm slot in late maps.",
+    "The boss figure needs you near the Orb. At level 65 a boss that leaves it every 6 seconds takes about 19,600 damage per second if you place a new Orb at once, and about 19,000 if that takes you 2 seconds.",
+    "It is not proven that the Orb's bolts take your mana bonuses. If they do not, the boss figures are 93,700 at level 90 and 18,300 at 65. With the Lightning Infusion counted instead, they are about 105,300 at level 90 and 20,400 at 65, so the aims of 100,000 and 20,000 still hold, at 65 only just.",
+    "Low rolls leave some monsters alive: about 18% of normal Tier 15 monsters survive one hit at level 90, and about 37% at level 78. A pack usually needs two or three casts.",
+    "Thin before maps: 5,486 effective hit pool at level 60, 8,118 at 65.",
+    "Map modifiers that cut mana recovery hurt damage as well as casting."
   ],
-  "originality": "This is a variant of the ladder's standard Infernalist, not a new chassis. It shares Demon Magus (81% of self-found Infernalists), Ravenous Swarm (70%), Raging Spirits (50%), Infernal Hounds (48%) and the sceptre's two free Skeletal Warriors, and a published 1.0.1 guide already puts Detonate Dead in the Magus. What it drops is the army: no Storm Mages, Cleric, spectres, Pain Offering or Unearth, which is where that guide's one map button and four boss buttons come from. What it adds is the hound ignite as an engine: minion life stacked for the burn, with Fiery Death, Wildfire and Fire Exposure on the hounds. It also adds an Elemental Weakness aura, and Skeletal Arsonists (36 of 10,422 self-found ladder characters) as the Spirit sink.",
-  "evidence": "Infernalist is 5.4% of the self-found ladder and 6.6% of hardcore self-found. Demon Magus is on 81% of self-found Infernalists, Ravenous Swarm on 70%, Raging Spirits on 50% and Summon Infernal Hound on 48%, so the allies are proven. The ladder data does not show which supports players put on the hounds. Using them as the ignite source for Fiery Death rests on the gem text and on the game's own recommended supports for Summon Infernal Hound, which list Searing Flame, Fiery Death and Fire Exposure.",
+  "originality": "A published guide uses the same base: \"infernalist arc mage\" by onemanaleft on Mobalytics, with Pyromantic Pact, mana and Arc for clearing, and Comet on bosses. We know it only from a search summary. This build differs on bosses, where it keeps holding Arc beside an Orb of Storms, and in using Elemental Focus instead of Shock. Most self-found Infernalists are minion builds: Demon Magus is on 81% of them and Ravenous Swarm on 70%.",
+  "evidence": "Infernalist is 5.4% of the self-found ladder and 6.6% of hardcore self-found, mostly with minions, so the ladder does not prove this version. The case rests on game data and Path of Building. We compared main skills at level 90 on an earlier tree, before Elemental Focus and the present passives, with the same gear for each and no Shock counted: Arc gave 79,300 on the boss, Fireball 52,600, Lightning Conduit 30,400 per bolt. Ten Raging Spirits gave about 22,400 in a minion draft.",
   "verify_in_game": [
     {
-      "claim": "The hound ignite is strong enough to matter in tier 15 maps. By the gem text it is 10% of hound life per second with Searing Flame III: about 2,300 per second at 22,812 hound life. A normal level 79 monster has 24,852 life in Path of Building's monster table. The text does not say whether minion damage raises it.",
-      "status": "unverified",
-      "if_false": "Treat the hounds as tanks and ignite sources only. Swap Searing Flame III for Meat Shield II on the hounds (both are red, so Strength still fits). Fiery Death still works with a weak ignite."
-    },
-    {
-      "claim": "Searing Flame, Fiery Death, Wildfire and Fire Exposure apply to the hound's aura ignite, which is not a hit. The game recommends the first, second and fourth for this skill; Wildfire is not on its list.",
+      "claim": "Orb of Storms bolts take the Archmage and Pyromantic Pact bonuses. Path of Building computes it so; the gem texts speak of spells and do not name the Orb's bolts.",
       "status": "inferred",
-      "if_false": "Use Elemental Army, Meat Shield II and Fire Mastery on the hounds, and put Fiery Death in the Demon Magus in place of Firestorm so that Flame Wall's ignite causes the explosions."
+      "if_false": "The boss figures fall to 93,700 at level 90, 45,500 at 78 and 18,300 at 65. With the Lightning Infusion counted instead, they are about 105,300 at level 90 and 20,400 at 65, so the aims of 100,000 and 20,000 still hold, at 65 only just. Keep the Orb either way."
     },
     {
-      "claim": "Fiery Death explosions caused by hound ignites scale with minion damage.",
-      "status": "unverified",
-      "if_false": "Nothing to change. The explosions still deal 10% of monster life; pack clear is slower and Detonate Dead does more of the work."
-    },
-    {
-      "claim": "A Fiery Death explosion leaves the corpse for Detonate Dead. If it destroys the corpse, six in ten burning kills give Detonate Dead nothing to use.",
-      "status": "unverified",
-      "if_false": "Replace Detonate Dead in the Demon Magus with Fireball. The explosions still clear packs."
-    },
-    {
-      "claim": "Summon Infernal Hound and Demon Magus reserve no Spirit. Path of Building reserves none and poe2db shows no Reservation line for either gem, but no official text says so.",
-      "status": "inferred",
-      "if_false": "Drop Skeletal Arsonists first, then Withering Presence, until the reservation fits. Keep Raging Spirits and the Elemental Weakness aura."
-    },
-    {
-      "claim": "Supports with a Cost Multiplier (Elemental Armament II on Raging Spirits, Magnified Area II on Blasphemy) do not raise Spirit reservation; only a Reservation Multiplier does. Path of Building reserves the same Spirit with and without them.",
-      "status": "inferred",
-      "if_false": "Take Elemental Armament II out of Raging Spirits and Magnified Area II out of Blasphemy."
-    },
-    {
-      "claim": "Minions survive tier 15 maps with the tree's life, 83% elemental resistances, 50% chaos resistance, 3% life regeneration and 20% physical damage reduction.",
-      "status": "unverified",
-      "if_false": "On the hounds swap Fire Exposure for Meat Shield II (both red), and take Feeding Frenzy II off the Arsonists. A guildmate's Umbilicus Immortalis makes the Arsonists and sceptre Warriors unkillable and lets your Life Flask heal the hounds and the Magus."
-    },
-    {
-      "claim": "The Demon Magus casts Detonate Dead, Ember Fusillade, Firestorm and Flame Wall on its own, and your mana keeps up. One cast of each costs about 178 mana after its 50% less, and you regenerate 202 per second at the last stage.",
-      "status": "inferred",
-      "if_false": "Replace a spell it will not cast with Fireball or Living Bomb. If your mana runs dry, remove Firestorm first."
-    },
-    {
-      "claim": "Fire spells cast by the Demon Magus summon Raging Spirits. The gem says \"Fire Spells you or your Meta Minions use\" and the 1.0.0c patch notes name the Magus.",
+      "claim": "Each Arc cast within 3.6 metres makes the Orb fire one bolt, and it fires one more every 4 seconds, 6 in all.",
       "status": "confirmed",
-      "if_false": "Not expected. If no spirits appear, cast Flame Wall yourself as in Act 1."
+      "if_false": "Recast the Orb every 12 seconds instead."
     },
     {
-      "claim": "Flame Wall summons Raging Spirits when you cast it yourself in Act 1 (the gem counts fire area spells by radius, and a wall has a length).",
+      "claim": "Pyromantic Pact counts current mana after the cast is paid for, and its bonus and cost double above 65% mana.",
       "status": "inferred",
-      "if_false": "Cast Fireball instead from level 6, or Ember Fusillade from level 14. Projectile fire spells summon a spirit on hit."
+      "if_false": "If it counts mana before paying, damage is a little higher. Nothing to change."
     },
     {
-      "claim": "Command on Summon Infernal Hound is worth pressing on bosses. poe2db lists the explosion at 8,412 to 12,617 fire damage for a level 68 hound, before minion damage. Path of Building does not model it, and that hound is gone until it revives.",
-      "status": "unverified",
-      "if_false": "Do not press it. Bosses are then 0 buttons and no slower than the figures on this page."
+      "claim": "The fire damage from Pyromantic Pact and the lightning damage from Archmage apply to every jump of Arc, not only the first.",
+      "status": "inferred",
+      "if_false": "Take Elemental Weakness in Blasphemy in place of Enfeeble to win back clear speed."
     },
     {
-      "claim": "Hulking Minions costs nothing extra on a hound, because the hound reserves no Spirit. Not used in this guide.",
-      "status": "unverified",
-      "if_false": "Ignore it. Gigantic Following on the tree already makes every minion Gigantic."
+      "claim": "Arc can be cast while moving.",
+      "status": "confirmed",
+      "if_false": "Stop for each cast; the figures do not change on a boss that stands still."
+    },
+    {
+      "claim": "Arc jumps up to 6 metres between enemies, the base distance for projectiles in the game's Chain text. The pack times use it.",
+      "status": "confirmed",
+      "if_false": "With 4 metres the level 90 pack time is about 2.2 seconds instead of 1.9."
+    },
+    {
+      "claim": "Arcane Surge starts after spending 40% of your mana and stays up while you keep casting (Acts 1 and 3).",
+      "status": "inferred",
+      "if_false": "Use Zenith I in Act 1 and Efficiency I in Act 3."
+    },
+    {
+      "claim": "A Lightning Infusion makes the next Arc deal 100% more damage. That is gem text.",
+      "status": "confirmed",
+      "if_false": "The printed estimates do not change, because they leave it out. Only the 105,300 and 20,400 fallback figures count it."
+    },
+    {
+      "claim": "Orb of Storms leaves a Lightning Infusion when its bolts are used up, and you collect it automatically at any distance (patch 1.0.0). It is lost if you move very far away.",
+      "status": "confirmed",
+      "if_false": "The printed estimates do not change, because they leave it out. Pick it up by walking over it."
     }
   ],
   "guild_handoffs": [
     {
-      "item": "Enfolding Dawn",
-      "why": "Body armour with +100 Spirit, against 55 on the listed robe: room for one more Skeletal Arsonist. Optional. It removes the mana you get from Intelligence, which the Demon Magus spends, and it has less Energy Shield than a rare robe."
-    },
-    {
-      "item": "Umbilicus Immortalis",
-      "why": "Belt: Minions have 20-30% increased maximum Life (hounds included), your Life Flask also heals minions, and Undead Minions cannot be killed (Arsonists and sceptre Warriors), though they deal less damage while hurt. Optional."
+      "item": "Staff with maximum Mana and Mana Regeneration Rate as extra modifiers",
+      "why": "The listed staff plus 270 mana and 82% Mana Regeneration Rate. Our draft gives a 66,600 hit and 132,600 on bosses. Optional."
     }
   ],
   "crafting": [
     {
       "slot": "Weapon 1",
       "steps": [
-        "Use a sceptre whose implicit grants Skeletal Warrior: Lupine (12), Ochre (21), Devouring (33), Aromatic (54) or Hallowed (61). Avoid Devotional Sceptre: it needs 26 Strength.",
-        "Check every vendor after each level-up for a sceptre with + to Level of all Minion Skills. No essence guarantees it.",
-        "On a good base: Orb of Transmutation, Orb of Augmentation, Regal Orb. Keep it if you see increased Spirit or minion levels.",
-        "Put Forgemarks on the modifiers you do not want before the first reforge at Varric's bench. Then fill open slots with Exalted Orbs, hoping for Minions have increased maximum Life."
+        "Pick up Voltaic Staves, and Paralysing Staves from level 54. They roll only lightning spell modifiers, so + to Level of all Lightning Spell Skills is far more likely than on other staves.",
+        "Orb of Transmutation and Augmentation until you see more Spell Damage or lightning levels, then Regal Orb.",
+        "Exalt for the missing modifier and Cast Speed. Put two Iron Runes of the best grade you have in the sockets."
       ]
     },
     {
       "slot": "Body Armour",
       "steps": [
         "Take the highest Energy Shield robe you can wear: Vile Robe from level 65.",
-        "You want + to Spirit, + to maximum Life and increased Energy Shield as prefixes. Regal and Exalt a robe that starts with Spirit.",
-        "Fill suffixes with whichever resistance you are missing, using a Greater resistance essence if you have one."
+        "You want flat and increased Energy Shield, then Spirit from early maps on.",
+        "Fill the suffixes with resistances, using an essence if you have one."
       ]
     },
     {
       "slot": "Amulet",
       "steps": [
-        "Use a Solar Amulet (level 30) for its + to Spirit implicit.",
-        "Look for + to Spirit as a prefix and + to all Elemental Resistances or Mana Regeneration Rate as suffixes.",
-        "From level 41 an amulet can roll +2 to Level of all Minion Skills. Keep any that does."
+        "Lapis Amulet in the campaign, Lunar Amulet at level 65, Solar Amulet in maps for the Spirit.",
+        "+2 to Level of all Spell Skills rolls from item level 41, +3 from 75.",
+        "Mana or increased maximum Energy Shield as prefixes."
       ]
     },
     {
-      "slot": "Rings, belt, gloves, boots",
+      "slot": "Rings",
       "steps": [
-        "These carry your resistances. Ruby, Sapphire and Topaz Rings give 20-30% from the implicit alone.",
-        "Use Greater resistance essences on magic items for a guaranteed 31-35% roll, then Regal.",
-        "Add runes to armour sockets for the last few points instead of replacing a piece."
+        "Lazuli Ring, then Mnemonic Ring. At level 65 a Sapphire and a Ruby Ring free modifiers for chaos resistance.",
+        "Mana first, then Cast Speed, Mana Regeneration Rate and a resistance."
       ]
     }
   ],
   "endgame": {
-    "atlas": "Favour dense maps and Breach: more monsters mean more Fiery Death chains and more corpses for Detonate Dead. Avoid map modifiers that give monsters fire resistance or reduce the effect of curses, and be careful with extra chaos damage: your Energy Shield takes double from it. Skip modifiers that add many unique enemies.",
+    "atlas": "Favour dense maps and Breach: Arc is best when monsters stand close together. Avoid reduced mana recovery, lightning resistance and extra chaos damage on monsters, and Bleeding or Poison if your charms are not ready.",
     "upgrades": [
-      "Sceptre with +4 to Level of all Minion Skills (item level 78).",
-      "Amulet with +3 to Level of all Minion Skills (item level 75).",
-      "A second Perfect Jeweller's Orb, for the Skeletal Arsonists: add Muster (7% more damage per type of Reviving Undead Minion; you have two, the Arsonists and the sceptre's Warriors).",
-      "The jewel socket one point from the final tree, at level 91: a jewel with Minions have increased maximum Life.",
-      "Enfolding Dawn or more Spirit on gear for a sixth Skeletal Arsonist.",
-      "Chaos resistance from 60% toward 75%."
+      "Amulet with +3 to Level of all Spell Skills (item level 75): our draft gives a 67,400 hit and 129,800 on bosses over 40 seconds, about 118,000 over 2 minutes because mana then drops below 65%.",
+      "A lucky staff with 82% more Spell Damage and 39% Cast Speed: 63,300 and 125,400, and mana holds.",
+      "A staff with maximum Mana and Mana Regeneration Rate as extra modifiers: 66,600 and 132,600, and mana holds.",
+      "Body armour and helmet with higher Energy Shield rolls."
     ],
-    "pinnacle": "Expect slow fights on the quest Arbiters, which give unlimited revives. A lone boss leaves no corpses for Detonate Dead and nothing for Fiery Death. Damage falls to Raging Spirits, the swarm, the Arsonists, Ember Fusillade, Firestorm and the burn. That is about 50,000 per second in Path of Building's per-minion figures, plus what it cannot model. Stay within 4 metres of the boss so the swarm and Withering Presence reach it, press Command on the hounds, and walk out of telegraphed attacks: 7,500 life and Energy Shield with no armour will not take them. Repeatable pinnacle versions are a stretch for this build."
+    "pinnacle": "The quest Arbiters are within reach: 117,500 damage per second by our estimate while you stay within 3.6 metres of the Orb, 89,700 while you only hold Arc. Place the Orb first, keep casting as you walk out of telegraphed hits, then place a new one. The largest physical hit you survive is 9,696 with full Energy Shield."
   },
-  "config": {},
+  "config": {
+    "inDemonForm": false,
+    "conditionHighMana": true
+  },
   "stages": [
     {
       "id": "act1",
       "label": "Act 1",
       "level": 15,
-      "goal": "Get a sceptre and a small fire pack running. One button until level 22.",
       "passives": [
         "#4739",
-        {
-          "node": 22419,
-          "attr": "Strength"
-        },
-        "Raw Destruction",
-        "Pure Energy",
-        "#17973",
-        "#15358",
-        "#44255",
-        "#28573"
+        "#18845",
+        "#1755",
+        "#41965",
+        "#51184",
+        "#47555",
+        "#39886",
+        "#56935",
+        "#57710",
+        "#53975",
+        "#33254",
+        "#55104",
+        "#19125",
+        "#4456",
+        "#4776",
+        "#14363",
+        "#61338",
+        "#39037"
       ],
       "ascendancy": [],
       "quest": [
@@ -210,123 +196,146 @@
         "Head of the Winter Wolf",
         "Candlemass' Essence"
       ],
-      "passive_notes": "Minion damage and minion life first, with Pure Energy on the way for your own Energy Shield. One travel node is set to Strength so red supports fit later.",
       "skills": [
         {
-          "gem": "Flame Wall",
+          "gem": "Arc",
           "level": 5,
           "supports": [
-            "Magnified Area I",
-            "Prolonged Duration I"
+            "Controlled Destruction",
+            "Arcane Surge"
           ],
-          "note": "Pressed. Cast it where enemies stand, about once per pack. It ignites them and summons Raging Spirits. Your only button, and only until level 22."
-        },
-        {
-          "gem": "Skeletal Arsonist",
-          "level": 5,
-          "supports": [
-            "Last Gasp"
-          ],
-          "count": 2,
           "main": true,
-          "note": "Automatic. Two Arsonists (47 Spirit each at this level) throw fire bombs. Cut from an Uncut Skill Gem at level 6."
+          "label": "Main button",
+          "note": "Hold it. Opens at level 14. Before that, hold Spark, and use the Lightning Bolt your staff grants on single targets: it costs no mana."
         },
         {
-          "gem": "Raging Spirits",
+          "gem": "Orb of Storms",
           "level": 5,
-          "supports": [],
-          "note": "Automatic once Flame Wall is cast. 30 Spirit. Take it with the Uncut Spirit Gem from the King in the Mists."
+          "supports": [
+            "Controlled Destruction",
+            "Efficiency I"
+          ],
+          "enabled": true,
+          "label": "Boss button",
+          "note": "From level 14. Cast it near the boss, then hold Arc within 3.6 metres of it. Each Arc makes it fire one bolt; cast it again after 6 bolts, about every 5 seconds. Adds about 26% boss damage by our estimate."
         },
         {
-          "granted": "Skeletal Warrior",
+          "gem": "Arctic Armour",
           "level": 5,
           "supports": [],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
+          "label": "Automatic",
+          "note": "Automatic. Costs 30 Spirit. Melee attackers that hit you take a burst of cold damage and are Chilled. No figure counts it."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nEmber Call\nLupine Sceptre\nItem Level: 14\nImplicits: 1\nGrants Skill: Level 5 Skeletal Warrior Minion\n29% increased Spirit\nMinions have 23% increased maximum Life\n+10 to Intelligence",
-          "advice": "Buy or pick up the first sceptre you see. By level 12 look for a Lupine Sceptre with increased Spirit."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: MAGIC\nAntler Focus\nItem Level: 12\n+20 to maximum Energy Shield\n+12% to Fire Resistance",
-          "advice": "Any focus with Energy Shield and two resistances."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: MAGIC\nWicker Tiara\nItem Level: 12\n+24 to maximum Life\n+8% to Cold Resistance",
-          "advice": "Energy Shield tiara or circlet with life and resistances."
+          "item": "Rarity: RARE\nCinder Oath\nVoltaic Staff\nItem Level: 13\nSockets: S\nRune: Lesser Iron Rune\nImplicits: 1\nGrants Skill: Level 5 Lightning Bolt\n40% more Spell Damage\n+1 to Level of all Lightning Spell Skills\n16% increased Cast Speed",
+          "advice": "Voltaic Staff. Take more Spell Damage first, then + to Level of all Lightning Spell Skills, then Cast Speed. It also grants Lightning Bolt, which costs no mana. Two Lesser Iron Runes."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: MAGIC\nHexer's Robe\nItem Level: 13\n+25 to maximum Life\n+12% to Lightning Resistance",
-          "advice": "Energy Shield robe with life and a resistance. + to Spirit can roll from level 16."
+          "item": "Rarity: RARE\nSoot Shroud\nHexer's Robe\nItem Level: 14\n+21 to maximum Energy Shield\n+25 to maximum Life\n+12% to Cold Resistance",
+          "advice": "Energy Shield first, then a resistance. Vendors sell robes with Energy Shield in every act."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: MAGIC\nWicker Tiara\nItem Level: 12\n+19 to maximum Energy Shield\n+9% to Fire Resistance",
+          "advice": "Energy Shield and a resistance. Illuminated Crown later raises this piece by 70%, so make it your best."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 13\n+22 to maximum Life",
-          "advice": "Life and one resistance."
+          "item": "Rarity: MAGIC\nSombre Gloves\nItem Level: 12\n+22 to maximum Life\n+9% to Fire Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 13\n10% increased Movement Speed\n+9% to Lightning Resistance",
-          "advice": "Movement speed first: you walk everywhere. Then resistances."
+          "item": "Rarity: MAGIC\nWrapped Sandals\nItem Level: 13\n10% increased Movement Speed\n+12% to Lightning Resistance",
+          "advice": "Movement speed first, then resistances."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 12\nImplicits: 1\n+12 to Intelligence\n+22 to maximum Life",
-          "advice": "Lapis Amulet for Intelligence, which gems need."
+          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 12\nImplicits: 1\n+12 to Intelligence\n+20 to maximum Mana\n+1 to Level of all Spell Skills",
+          "advice": "Maximum mana and + to Level of all Spell Skills. Mana Regeneration Rate third."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: NORMAL\nRuby Ring\nItem Level: 10\nImplicits: 1\n+25% to Fire Resistance",
-          "advice": "A plain Ruby Ring from a vendor: +20-30% fire resistance."
+          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n+20 to maximum Mana\n10% increased Cast Speed",
+          "advice": "Lazuli Ring: maximum mana, then Cast Speed and Mana Regeneration Rate."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: NORMAL\nLazuli Ring\nItem Level: 5\nImplicits: 1\n+25 to maximum Mana",
-          "advice": "A plain Lazuli Ring: mana for Flame Wall."
+          "item": "Rarity: MAGIC\nLazuli Ring\nItem Level: 12\nImplicits: 1\n+25 to maximum Mana\n+20 to maximum Mana\n15% increased Mana Regeneration Rate",
+          "advice": "Lazuli Ring: maximum mana, then Cast Speed and Mana Regeneration Rate."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 10\n+25 to maximum Life",
-          "advice": "Life and resistances."
+          "item": "Rarity: MAGIC\nRawhide Belt\nItem Level: 12\nImplicits: 2\nHas 1 Charm Slot\n32% increased Life Recovery from Flasks\n+24 to maximum Life",
+          "advice": "Life and the resistances you still lack."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nGreater Life Flask\nItem Level: 12",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nGreater Mana Flask\nItem Level: 12",
+          "advice": "Mana flask. Upgrade the base each act."
         }
       ],
+      "config": {
+        "buffArcaneSurge": true
+      },
+      "goal": "Reach Arc at level 14 and kill packs with it.",
+      "passive_notes": "Spell damage by the shortest path, Potent Incantation, then Breath of Lightning. No defence nodes.",
       "gear_priorities": [
-        "Any sceptre, as soon as you see one: 100 Spirit.",
-        "Spirit: two Arsonists and Raging Spirits need 124. A plain sceptre and the Gembloom Skull give 130, so increased Spirit on the sceptre is spare room (159 listed).",
-        "Life on every piece.",
-        "Cold resistance before Count Geonor."
+        "Staff: more Spell Damage, lightning levels.",
+        "Maximum mana and Mana Regeneration Rate on rings.",
+        "Energy Shield and resistances on armour."
       ],
       "notes": [
-        "Buttons: 1 in maps and on bosses. Cast Flame Wall at each pack; on a boss, cast it again when the wall ends, about every 5 seconds.",
-        "Levels 1-5: cast Flame Wall and let the sceptre's Skeletal Warriors fight. Level 6: add Skeletal Arsonists.",
-        "The Gembloom Skull (+30 Spirit) comes from the King in the Mists. Use it at once, then turn on Raging Spirits.",
-        "The compiler shows 6.69 damage per second for one Arsonist against a pinnacle boss. That figure is not useful this early; Act 1 monsters die to the bombs and spirits together.",
-        "Resistances are not capped here (37% fire, 18% cold, 21% lightning) and do not need to be: Act 1 has no penalty."
+        "Buttons: 1 (Spark, then Arc). On bosses 2: Lightning Bolt before level 14, Orb of Storms after.",
+        "One Arc hit averages about 220 on a normal level 15 monster, which has 134 life. Rolls vary widely: about 28% of them survive the first hit.",
+        "Boss figure, an estimate over 40 seconds: 280 with Arc and Orb of Storms, 220 with Arc alone. Those are against the level 82 pinnacle boss; against a level 15 boss Arc and Orb give about 350.",
+        "Mana empties after about 40 seconds of nonstop casting with both skills. Drink the mana flask on bosses. Packs do not empty it.",
+        "Pack time: about 2.8 and 2.5 seconds for 12 monsters spread over a 4 metre radius, standing still and walking in, by our simulation."
       ],
-      "config": {}
+      "estimates": {
+        "boss_dps": {
+          "value": 280,
+          "source": "Path of Building readings of this stage against its pinnacle boss, summed over 40 seconds from full mana, no flask, no Shock counted. Arc is held and the Orb recast when its bolts are gone: 8 Orbs, 46 Arc casts, 46 bolts in 40.4 seconds. (46 x 171 + 46 x 72) / 40.4 = about 277. If the bolts do not take the mana bonuses they average 72 and the sum is 277. Arc alone: 52 x 171 / 40.6 = 220. The mean hits include the casts below 65% mana. Repeat it with out/infernalist/scratch/orb.py."
+        }
+      }
     },
     {
       "id": "act2",
       "label": "Act 2",
       "level": 31,
-      "goal": "Take Vassal of K'Tash at level 22. From then on the Demon Magus casts for you and you press nothing.",
       "passives": [
-        "Necrotised Flesh",
-        "Open Mind",
-        "Power of the Dead",
-        "Crystalline Flesh",
-        "Relentless Fallen",
-        "#57710",
-        "#8616"
+        "#11672",
+        "#47177",
+        "#8569",
+        "#46034",
+        "#41029",
+        "#25557",
+        "#29763",
+        "#39423",
+        "#53207",
+        "#47635",
+        "#65393",
+        "#2732",
+        "#16790",
+        "#22691",
+        "#61027",
+        "#4059",
+        "#10382",
+        "#48736",
+        "#3251",
+        "#45319"
       ],
       "ascendancy": [
-        "Vassal of K'Tash"
+        "Pyromantic Pact"
       ],
       "quest": [
         "Sisters of Garukhan",
@@ -335,138 +344,156 @@
           "choice": "Kabala Clan Relic"
         }
       ],
-      "passive_notes": "Necrotised Flesh and Crystalline Flesh keep minions alive. Open Mind feeds the Magus with mana. Power of the Dead and Relentless Fallen speed the pack up.",
       "skills": [
         {
-          "granted": "Demon Magus",
+          "gem": "Arc",
           "level": 9,
           "supports": [
-            {
-              "gem": "Ember Fusillade",
-              "level": 9
-            },
-            {
-              "gem": "Flame Wall",
-              "level": 9
-            }
-          ],
-          "note": "Automatic. Granted by Vassal of K'Tash after the Trial of the Sekhemas (level 22). Socket Ember Fusillade and Flame Wall in it. You pay half their mana cost."
-        },
-        {
-          "gem": "Raging Spirits",
-          "level": 9,
-          "supports": [
-            "Elemental Armament II"
+            "Controlled Destruction",
+            "Considered Casting",
+            "Efficiency I"
           ],
           "main": true,
-          "note": "Automatic. Now summoned by the Magus's fire spells. 30 Spirit."
+          "label": "Main button",
+          "note": "Hold it. From the first trial Pyromantic Pact adds fire damage for each 100 mana you have, and raises the cost."
         },
         {
-          "gem": "Skeletal Arsonist",
+          "gem": "Orb of Storms",
           "level": 9,
           "supports": [
-            "Last Gasp",
-            "Elemental Army"
+            "Controlled Destruction",
+            "Considered Casting",
+            "Efficiency I"
           ],
-          "count": 2,
-          "note": "Automatic. Two Arsonists, 44 Spirit each."
+          "enabled": true,
+          "label": "Boss button",
+          "note": "Cast it near the boss, then hold Arc within 3.6 metres of it. Each Arc makes it fire one bolt; cast it again after 6 bolts, about every 5 seconds. Adds about 20% boss damage by our estimate."
         },
         {
-          "gem": "Ravenous Swarm",
+          "gem": "Arctic Armour",
           "level": 9,
           "supports": [],
-          "note": "Automatic. 30 Spirit. Swarms attack and poison anything within 4 metres of you."
+          "label": "Automatic",
+          "note": "Automatic. Costs 30 Spirit. Melee attackers that hit you take a burst of cold damage and are Chilled. No figure counts it."
         },
         {
-          "granted": "Skeletal Warrior",
+          "granted": "Pyromantic Pact",
           "level": 9,
           "supports": [],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
+          "label": "Automatic",
+          "note": "Automatic. 4% of damage as extra fire per 100 current mana at every gem level, doubled above 65% mana, as is the extra cost. Its sockets stay empty: the supports that fit reserve Spirit."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nEmber Call\nOchre Sceptre\nItem Level: 28\nImplicits: 1\nGrants Skill: Level 9 Skeletal Warrior Minion\n35% increased Spirit\nMinions have 28% increased maximum Life\n24% increased Mana Regeneration Rate",
-          "advice": "Ochre Sceptre (level 21). Increased Spirit matters most."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nCinder Ward\nCrystal Focus\nItem Level: 28\n+28 to maximum Energy Shield\n+18% to Fire Resistance\n+15% to Cold Resistance",
-          "advice": "Any focus with Energy Shield and two resistances."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nAsh Veil\nChain Tiara\nItem Level: 28\n+45 to maximum Life\n+17% to Fire Resistance\n+16% to Lightning Resistance",
-          "advice": "Energy Shield tiara or circlet with life and resistances."
+          "item": "Rarity: RARE\nCinder Oath\nVoltaic Staff\nItem Level: 29\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nImplicits: 1\nGrants Skill: Level 9 Lightning Bolt\n47% more Spell Damage\n+2 to Level of all Lightning Spell Skills\n21% increased Cast Speed",
+          "advice": "Voltaic Staff with more Spell Damage and +2 to Level of all Lightning Spell Skills (from item level 18). Cast Speed third."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nSoot Shroud\nKeth Raiment\nItem Level: 30\n+48 to maximum Life\n+18% to Lightning Resistance\n+19% to Cold Resistance",
-          "advice": "Energy Shield robe with life and a resistance. + to Spirit can roll from level 16."
+          "item": "Rarity: RARE\nSoot Shroud\nKeth Raiment\nItem Level: 29\nSockets: S\nRune: Glacial Rune\n+33 to maximum Energy Shield\n+18% to Cold Resistance\n+18% to Fire Resistance",
+          "advice": "Energy Shield first, then a resistance. Vendors sell robes with Energy Shield in every act."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nAsh Veil\nChain Tiara\nItem Level: 28\nSockets: S\nRune: Desert Rune\n+31 to maximum Energy Shield\n+17% to Lightning Resistance\n+18% to Cold Resistance",
+          "advice": "Energy Shield and a resistance. Illuminated Crown later raises this piece by 70%, so make it your best."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nJewelled Gloves\nItem Level: 28\n+44 to maximum Life\n+16% to Lightning Resistance",
-          "advice": "Life and one resistance."
+          "item": "Rarity: RARE\nCoal Grip\nJewelled Gloves\nItem Level: 28\nSockets: S\nRune: Storm Rune\n+33 to maximum Energy Shield\n+18% to Fire Resistance\n+18% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: MAGIC\nSilk Slippers\nItem Level: 29\n15% increased Movement Speed\n+15% to Lightning Resistance",
-          "advice": "Movement speed first: you walk everywhere. Then resistances."
+          "item": "Rarity: RARE\nSmoke Trail\nSilk Slippers\nItem Level: 28\nSockets: S\nRune: Glacial Rune\n15% increased Movement Speed\n+18% to Fire Resistance\n+18% to Lightning Resistance",
+          "advice": "Movement speed first, then resistances."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: MAGIC\nLapis Amulet\nItem Level: 26\nImplicits: 1\n+12 to Intelligence\n+31 to Spirit\n22% increased Mana Regeneration Rate",
-          "advice": "+ to Spirit can roll on amulets from level 16. Check vendors."
+          "item": "Rarity: RARE\nKindled Heart\nLapis Amulet\nItem Level: 28\nImplicits: 1\n+12 to Intelligence\n+42 to maximum Mana\n+1 to Level of all Spell Skills\n24% increased Mana Regeneration Rate",
+          "advice": "Maximum mana and + to Level of all Spell Skills. Mana Regeneration Rate third."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nBrand Loop\nRuby Ring\nItem Level: 26\nImplicits: 1\n+25% to Fire Resistance\n+16% to Fire Resistance\n+14% to Lightning Resistance",
-          "advice": "Ruby Ring for the fire resistance implicit. Add life and whichever resistance is low."
+          "item": "Rarity: RARE\nBrand Loop\nLazuli Ring\nItem Level: 28\nImplicits: 1\n+25 to maximum Mana\n+42 to maximum Mana\n13% increased Cast Speed\n24% increased Mana Regeneration Rate",
+          "advice": "Lazuli Ring: maximum mana, then Cast Speed and Mana Regeneration Rate."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 26\nImplicits: 1\n+25% to Cold Resistance\n+40 to maximum Mana\n+16% to Cold Resistance",
-          "advice": "A resistance ring with mana or mana regeneration."
+          "item": "Rarity: RARE\nStorm Loop\nLazuli Ring\nItem Level: 28\nImplicits: 1\n+25 to maximum Mana\n+42 to maximum Mana\n13% increased Cast Speed\n+18% to Fire Resistance",
+          "advice": "Lazuli Ring: maximum mana, then Cast Speed and Mana Regeneration Rate."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: MAGIC\nWide Belt\nItem Level: 26\n+45 to maximum Life\n+16% to Fire Resistance",
-          "advice": "Life and resistances."
+          "item": "Rarity: RARE\nChar Cord\nWide Belt\nItem Level: 28\nImplicits: 2\nHas 1 Charm Slot\n25% increased Flask Charges gained\n+46 to maximum Life\n+18% to Cold Resistance\n+17% to Lightning Resistance",
+          "advice": "Life and the resistances you still lack."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nColossal Life Flask\nItem Level: 30",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nColossal Mana Flask\nItem Level: 30",
+          "advice": "Mana flask. It puts you back above 65% mana, which doubles Pyromantic Pact."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 20",
+          "advice": "Thawing Charm: removes Freeze by itself."
         }
       ],
+      "config": {},
+      "goal": "Take Pyromantic Pact in the first trial and let your mana add damage.",
+      "passive_notes": "Lightning penetration to Overload, then Efficient Casting for speed and Mana Blessing for mana.",
       "gear_priorities": [
-        "Resistances: Act 2 takes 10% off each. The listed gear reaches 75% in all three.",
-        "Increased Spirit on the sceptre and + to Spirit on the amulet: 148 Spirit is in use.",
-        "Mana regeneration, now that the Magus spends your mana.",
-        "Life."
+        "Maximum mana: it is damage now.",
+        "Staff with +2 lightning levels.",
+        "Fire, cold and lightning resistance at 75%."
       ],
       "notes": [
-        "Buttons: 1 until level 22 (Flame Wall), then 0 in maps and on bosses.",
-        "Levels 16-21: play as in Act 1 and cast Flame Wall yourself. Do the Trial of the Sekhemas as soon as it opens.",
-        "At level 22 move Flame Wall into Demon Magus and add Ember Fusillade. You stop casting.",
-        "If your mana sits empty, the Magus is spending it as fast as you regenerate (30 per second here). Look for more mana regeneration.",
-        "Blasphemy unlocks at level 26 but needs 60 Spirit. It joins in Act 3 with the Gemrot Skull.",
-        "The compiler's 33.08 damage per second is one Raging Spirit against a pinnacle boss. Up to 10 are out at once."
+        "Buttons: 1 in maps and areas, 2 on bosses (Orb of Storms).",
+        "One Arc hit averages about 1,200 on a normal level 31 monster, which has 637 life. Rolls vary widely: about 24% of them survive the first hit.",
+        "Boss figure, an estimate over 40 seconds: 1,260 with Arc and Orb of Storms, 1,060 with Arc alone. If the Orb's bolts do not take your mana bonuses it is 1,250 instead. Those are against the level 82 pinnacle boss; against a level 31 boss Arc and Orb give about 1,290.",
+        "Mana is at its tightest here: nonstop casting empties it in under 40 seconds. Drink the mana flask on bosses. On a 2 minute fight without one the boss figure falls to about 1,100.",
+        "Pack time: about 2.9 and 2.6 seconds for 12 monsters spread over a 4 metre radius, standing still and walking in, by our simulation."
       ],
-      "config": {}
+      "estimates": {
+        "boss_dps": {
+          "value": 1260,
+          "source": "Path of Building readings of this stage against its pinnacle boss, summed over 40 seconds from full mana, no flask, no Shock counted. Arc is held and the Orb recast when its bolts are gone: 8 Orbs, 37 Arc casts, 44 bolts in 40.9 seconds. (37 x 921 + 44 x 397) / 40.9 = about 1,261. If the bolts do not take the mana bonuses they average 384 and the sum is 1,248. Arc alone: 46 x 929 / 40.5 = 1,056. The mean hits include the casts below 65% mana. Repeat it with out/infernalist/scratch/orb.py."
+        }
+      }
     },
     {
       "id": "act3",
       "label": "Act 3",
       "level": 45,
-      "goal": "Add the first Infernal Hound at level 38 and turn on both auras.",
       "passives": [
-        "Vile Mending",
-        "Gigantic Following",
-        "Mana Blessing",
-        "#5314",
-        "#29009",
-        "#59362"
+        "#26135",
+        "#2335",
+        "#55041",
+        "#35564",
+        "#33292",
+        "#57928",
+        "#43303",
+        "#50498",
+        "#17973",
+        "#4748",
+        "#2254",
+        "#10131",
+        "#46554",
+        "#62677",
+        "#11736",
+        "#18651",
+        "#63863",
+        "#8821"
       ],
       "ascendancy": [
-        "Loyal Hellhound"
+        "Altered Flesh"
       ],
       "quest": [
         "Gemrot Skull",
@@ -476,174 +503,164 @@
           "choice": "Venom Draught of Clarity"
         }
       ],
-      "passive_notes": "Vile Mending and Gigantic Following are the hound engine: more life, life regeneration and 20% more life and damage for every minion. Gigantic Following makes Raging Spirits, Ravenous Swarm and Arsonists reserve more Spirit.",
       "skills": [
         {
-          "granted": "Summon Infernal Hound",
+          "gem": "Arc",
           "level": 11,
           "supports": [
-            "Fiery Death",
-            "Searing Flame II",
-            "Wildfire"
+            "Controlled Destruction",
+            "Elemental Focus",
+            "Arcane Surge"
           ],
           "main": true,
-          "note": "Automatic. Granted by Loyal Hellhound after the Trial of Chaos (level 38). One hound for now. Ignites enemies within 2.5 metres; burning enemies can explode on death."
+          "label": "Main button",
+          "note": "Hold it. Elemental Focus (level 33) replaces Considered Casting. Arcane Surge starts after you spend 40% of your mana and gives Cast Speed and mana regeneration."
         },
         {
-          "granted": "Demon Magus",
+          "gem": "Orb of Storms",
           "level": 11,
           "supports": [
-            {
-              "gem": "Detonate Dead",
-              "level": 11
-            },
-            {
-              "gem": "Ember Fusillade",
-              "level": 11
-            },
-            {
-              "gem": "Flame Wall",
-              "level": 11
-            }
+            "Controlled Destruction",
+            "Elemental Focus",
+            "Efficiency I"
           ],
-          "note": "Automatic. Three sockets from level 36: Detonate Dead, Ember Fusillade, Flame Wall. Each different spell is 15% more Magus damage."
+          "enabled": true,
+          "label": "Boss button",
+          "note": "Cast it near the boss, then hold Arc within 3.6 metres of it. Each Arc makes it fire one bolt; cast it again after 6 bolts, about every 4 seconds. Adds about 27% boss damage by our estimate."
         },
         {
-          "gem": "Raging Spirits",
+          "gem": "Arctic Armour",
           "level": 11,
           "supports": [
-            "Feeding Frenzy I",
-            "Elemental Armament II",
-            "Elemental Focus"
+            "Clarity II"
           ],
-          "note": "Automatic. Summoned by the Magus's fire spells. 40 Spirit after Gigantic Following. Third socket: Elemental Focus (25% more elemental damage)."
+          "label": "Automatic",
+          "note": "Automatic. Costs 30 Spirit. Melee attackers that hit you take a burst of cold damage and are Chilled. No figure counts it."
         },
         {
-          "gem": "Blasphemy",
-          "level": 11,
-          "supports": [
-            {
-              "gem": "Elemental Weakness",
-              "level": 11
-            },
-            "Magnified Area II"
-          ],
-          "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it."
-        },
-        {
-          "gem": "Ravenous Swarm",
+          "granted": "Pyromantic Pact",
           "level": 11,
           "supports": [],
-          "note": "Automatic. 40 Spirit after Gigantic Following. Swarms attack and poison anything within 4 metres of you."
-        },
-        {
-          "gem": "Withering Presence",
-          "level": 11,
-          "supports": [],
-          "note": "Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
-        },
-        {
-          "gem": "Skeletal Arsonist",
-          "level": 11,
-          "supports": [
-            "Last Gasp",
-            "Elemental Army",
-            "Elemental Focus"
-          ],
-          "count": 2,
-          "note": "Automatic. Two Arsonists, 56 Spirit each after Gigantic Following. Third socket: Elemental Focus. Their bombs stop igniting, which the hounds do anyway."
-        },
-        {
-          "granted": "Skeletal Warrior",
-          "level": 11,
-          "supports": [],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
+          "label": "Automatic",
+          "note": "Automatic. 4% of damage as extra fire per 100 current mana at every gem level, doubled above 65% mana, as is the extra cost. Its sockets stay empty: the supports that fit reserve Spirit."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nEmber Call\nDevouring Sceptre\nItem Level: 44\nImplicits: 1\nGrants Skill: Level 11 Skeletal Warrior Minion\n+1 to Level of all Minion Skills\n41% increased Spirit\nMinions have 33% increased maximum Life",
-          "advice": "Devouring Sceptre (level 33). Increased Spirit, minion life, and +1 to Level of all Minion Skills if you can find it."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nCinder Ward\nPlumed Focus\nItem Level: 42\n+38 to maximum Energy Shield\n+23% to Fire Resistance\n+22% to Lightning Resistance",
-          "advice": "Any focus with Energy Shield and two resistances."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nAsh Veil\nGold Circlet\nItem Level: 43\n+70 to maximum Life\n+22% to Lightning Resistance\n+12% to Cold Resistance",
-          "advice": "Energy Shield tiara or circlet with life and resistances."
+          "item": "Rarity: RARE\nCinder Oath\nVoltaic Staff\nItem Level: 44\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 11 Lightning Bolt\n54% more Spell Damage\n+3 to Level of all Lightning Spell Skills\n26% increased Cast Speed",
+          "advice": "+3 to Level of all Lightning Spell Skills rolls from item level 36. Two Greater Iron Runes."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nSoot Shroud\nAltar Robe\nItem Level: 44\n+40 to Spirit\n+72 to maximum Life\n+23% to Cold Resistance",
-          "advice": "+ to Spirit on a robe is worth more than Energy Shield at this stage."
+          "item": "Rarity: RARE\nSoot Shroud\nAltar Robe\nItem Level: 42\nSockets: S S\nRune: Glacial Rune\nRune: Storm Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n+23% to Fire Resistance",
+          "advice": "Energy Shield first, then a resistance. Vendors sell robes with Energy Shield in every act."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nAsh Veil\nGold Circlet\nItem Level: 42\nSockets: S\nRune: Desert Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n+23% to Cold Resistance",
+          "advice": "Energy Shield and a resistance. Illuminated Crown later raises this piece by 70%, so make it your best."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nIntricate Gloves\nItem Level: 40\n+66 to maximum Life\n+12% to Fire Resistance",
-          "advice": "Life and one resistance."
+          "item": "Rarity: RARE\nCoal Grip\nIntricate Gloves\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n+38 to maximum Energy Shield\n49% increased Energy Shield\n+23% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nSmoke Trail\nFeathered Sandals\nItem Level: 40\n20% increased Movement Speed\n+23% to Cold Resistance\n+21% to Lightning Resistance",
-          "advice": "Movement speed first: you walk everywhere. Then resistances."
+          "item": "Rarity: RARE\nSmoke Trail\nFeathered Sandals\nItem Level: 42\nSockets: S\nRune: Glacial Rune\n20% increased Movement Speed\n+23% to Fire Resistance\n+23% to Lightning Resistance",
+          "advice": "Movement speed first, then resistances."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nKindled Heart\nSolar Amulet\nItem Level: 42\nImplicits: 1\n+12 to Spirit\n+38 to Spirit\n+8% to all Elemental Resistances\n33% increased Mana Regeneration Rate",
-          "advice": "Solar Amulet (level 30) for the Spirit implicit."
+          "item": "Rarity: RARE\nKindled Heart\nLapis Amulet\nItem Level: 42\nImplicits: 1\n+12 to Intelligence\n+72 to maximum Mana\n+2 to Level of all Spell Skills\n44% increased Mana Regeneration Rate",
+          "advice": "Maximum mana and + to Level of all Spell Skills. Mana Regeneration Rate third."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nBrand Loop\nRuby Ring\nItem Level: 40\nImplicits: 1\n+25% to Fire Resistance\n+64 to maximum Life\n+15% to Lightning Resistance\n32% increased Mana Regeneration Rate",
-          "advice": "Ruby Ring for the fire resistance implicit. Add life and whichever resistance is low."
+          "item": "Rarity: RARE\nBrand Loop\nLazuli Ring\nItem Level: 42\nImplicits: 1\n+25 to maximum Mana\n+72 to maximum Mana\n15% increased Cast Speed\n44% increased Mana Regeneration Rate",
+          "advice": "Lazuli Ring: maximum mana, then Cast Speed and Mana Regeneration Rate."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 40\nImplicits: 1\n+25% to Cold Resistance\n+62 to maximum Mana\n30% increased Mana Regeneration Rate",
-          "advice": "A resistance ring with mana or mana regeneration."
+          "item": "Rarity: RARE\nStorm Loop\nLazuli Ring\nItem Level: 42\nImplicits: 1\n+25 to maximum Mana\n+72 to maximum Mana\n15% increased Cast Speed\n+23% to Cold Resistance",
+          "advice": "Lazuli Ring: maximum mana, then Cast Speed and Mana Regeneration Rate."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: MAGIC\nOrnate Belt\nItem Level: 40\n+70 to maximum Life\n+23% to Fire Resistance",
-          "advice": "Life and resistances."
+          "item": "Rarity: RARE\nChar Cord\nOrnate Belt\nItem Level: 42\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+90 to maximum Life\n+25% to Fire Resistance\n+25% to Lightning Resistance",
+          "advice": "Life and the resistances you still lack."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nGargantuan Life Flask\nItem Level: 42",
+          "advice": "Life flask. Upgrade the base each act."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nGargantuan Mana Flask\nItem Level: 42",
+          "advice": "Mana flask. It puts you back above 65% mana, which doubles Pyromantic Pact."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: breaks Stun by itself."
         }
       ],
+      "config": {
+        "buffArcaneSurge": true
+      },
+      "goal": "Put Elemental Focus on Arc and take the nodes that make it hit hard.",
+      "passive_notes": "Turn the Clock Forward and Back, then Brain Storm. Pure Energy gives the first Energy Shield, and the lightning damage cluster starts.",
       "gear_priorities": [
-        "Spirit: 282 of 291 is reserved. You need increased Spirit on the sceptre, and + to Spirit on amulet and body armour.",
-        "Resistances at 75% with the Act 3 penalty of 20%.",
-        "+1 to Level of all Minion Skills on the sceptre if a vendor shows one.",
-        "Mana regeneration (64 per second listed)."
+        "Staff with +3 lightning levels.",
+        "Amulet with +2 to Level of all Spell Skills (from item level 41).",
+        "Energy Shield on every armour piece."
       ],
       "notes": [
-        "Buttons: 0 in maps. Bosses: 0, or 1 if you press Command once the hound arrives at level 38.",
-        "Use the Gemrot Skull (+30 Spirit) and The Flame Core (+10% fire resistance) as soon as you get them. Pick Venom Draught of Clarity for mana regeneration.",
-        "If you are short of Spirit, leave out Withering Presence, then one Arsonist. Keep Raging Spirits and the curse aura.",
-        "Hound life is 3,689 here. The burn is weak with one hound; its job now is to mark enemies for Fiery Death.",
-        "Searing Flame II and Elemental Armament II are red supports. They need 10 Strength; you have 12."
+        "Buttons: 1 in maps and areas, 2 on bosses (Orb of Storms).",
+        "One Arc hit averages about 3,170 on a normal level 45 monster, which has 1,841 life. Rolls vary widely: about 27% of them survive the first hit.",
+        "Boss figure, an estimate over 40 seconds: 4,850 with Arc and Orb of Storms, 3,830 with Arc alone. If the Orb's bolts do not take your mana bonuses it is 4,760 instead. Those are against the level 82 pinnacle boss; against a level 45 boss Arc and Orb give about 4,990.",
+        "Mana does not run out in 2 minutes of casting, but it stays below 65%, so the doubled Pyromantic Pact bonus is mostly for packs.",
+        "Pack time: about 2.2 and 1.9 seconds for 12 monsters spread over a 4 metre radius, standing still and walking in, by our simulation.",
+        "Take Venom Draught of Clarity. 10 Spirit is left over."
       ],
-      "config": {}
+      "estimates": {
+        "boss_dps": {
+          "value": 4850,
+          "source": "Path of Building readings of this stage against its pinnacle boss, summed over 40 seconds from full mana, no flask, no Shock counted. Arc is held and the Orb recast when its bolts are gone: 10 Orbs, 55 Arc casts, 55 bolts in 40.1 seconds. (55 x 2,451 + 55 x 1,083) / 40.1 = about 4,853. If the bolts do not take the mana bonuses they average 1,015 and the sum is 4,759. Arc alone: 63 x 2,467 / 40.5 = 3,835. The mean hits include the casts below 65% mana. Repeat it with out/infernalist/scratch/orb.py."
+        }
+      }
     },
     {
       "id": "act4",
       "label": "Act 4",
       "level": 53,
-      "goal": "Finish the minion life nodes and keep resistances capped.",
       "passives": [
-        "Dead can Dance",
-        "Licking Wounds",
-        "Growing Swarm"
+        "#26905",
+        "#28975",
+        "#55668",
+        "#29240",
+        "#31977",
+        "#4828",
+        "#19044",
+        "#48030",
+        "#41372",
+        "#6715",
+        "#116",
+        "#50755"
       ],
       "ascendancy": [],
       "quest": [
         "Eye of Hinekora",
         {
           "node": "Tattoo of Ngamahu",
-          "choice": "Strength Tattoo of Ngamahu"
+          "choice": "Fire Tattoo of Ngamahu"
         },
         {
           "node": "Tattoo of Tawhoa",
@@ -658,877 +675,803 @@
           "choice": "Kaom's Lesson"
         }
       ],
-      "passive_notes": "Dead can Dance and Licking Wounds add 40% minion life. Licking Wounds also raises your mana regeneration for each minion near you. Growing Swarm widens the hound's ignite.",
       "skills": [
         {
-          "granted": "Summon Infernal Hound",
+          "gem": "Arc",
           "level": 13,
           "supports": [
-            "Fiery Death",
-            "Searing Flame III",
-            "Wildfire"
+            "Controlled Destruction",
+            "Elemental Focus",
+            "Deliberation",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Automatic. Swap Searing Flame II for Searing Flame III at level 45."
+          "label": "Main button",
+          "note": "Hold it. Efficiency II (level 45) makes the cost easy, so you stay above 65% mana and Pyromantic Pact stays doubled. Deliberation slows your walking while you cast."
         },
         {
-          "granted": "Demon Magus",
+          "gem": "Orb of Storms",
           "level": 13,
           "supports": [
-            {
-              "gem": "Detonate Dead",
-              "level": 13
-            },
-            {
-              "gem": "Ember Fusillade",
-              "level": 13
-            },
-            {
-              "gem": "Flame Wall",
-              "level": 13
-            }
-          ],
-          "note": "Automatic. Detonate Dead, Ember Fusillade, Flame Wall."
-        },
-        {
-          "gem": "Raging Spirits",
-          "level": 13,
-          "supports": [
-            "Feeding Frenzy II",
-            "Elemental Armament II",
+            "Considered Casting",
             "Elemental Focus",
-            "Rapid Attacks II"
+            "Deliberation",
+            "Efficiency II"
           ],
-          "note": "Automatic. Feeding Frenzy II from level 45. Fourth socket: Rapid Attacks II, a green support. It needs 5 Dexterity and you have 7."
+          "enabled": true,
+          "label": "Boss button",
+          "note": "Cast it near the boss, then hold Arc within 3.6 metres of it. Each Arc makes it fire one bolt; cast it again after 6 bolts, about every 4 seconds. Adds about 31% boss damage by our estimate."
         },
         {
-          "gem": "Blasphemy",
+          "gem": "Arctic Armour",
           "level": 13,
           "supports": [
-            {
-              "gem": "Elemental Weakness",
-              "level": 13
-            },
-            "Magnified Area II"
+            "Clarity II"
           ],
-          "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it."
+          "label": "Automatic",
+          "note": "Automatic. Costs 30 Spirit. Melee attackers that hit you take a burst of cold damage and are Chilled. No figure counts it."
         },
         {
-          "gem": "Ravenous Swarm",
+          "granted": "Pyromantic Pact",
           "level": 13,
           "supports": [],
-          "note": "Automatic. 40 Spirit. Swarms attack and poison anything within 4 metres of you."
-        },
-        {
-          "gem": "Withering Presence",
-          "level": 13,
-          "supports": [],
-          "note": "Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
-        },
-        {
-          "gem": "Skeletal Arsonist",
-          "level": 13,
-          "supports": [
-            "Last Gasp",
-            "Elemental Army",
-            "Elemental Focus"
-          ],
-          "count": 2,
-          "note": "Automatic. Two Arsonists with Last Gasp, Elemental Army and Elemental Focus."
-        },
-        {
-          "granted": "Skeletal Warrior",
-          "level": 13,
-          "supports": [],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
+          "label": "Automatic",
+          "note": "Automatic. 4% of damage as extra fire per 100 current mana at every gem level, doubled above 65% mana, as is the extra cost. Its sockets stay empty: the supports that fit reserve Spirit."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nEmber Call\nDevouring Sceptre\nItem Level: 44\nImplicits: 1\nGrants Skill: Level 13 Skeletal Warrior Minion\n+1 to Level of all Minion Skills\n41% increased Spirit\nMinions have 33% increased maximum Life",
-          "advice": "Keep the Devouring Sceptre unless you find one with +2 minion levels (item level 25 or higher)."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nCinder Ward\nWhorl Focus\nItem Level: 52\n+45 to maximum Energy Shield\n+27% to Fire Resistance\n+26% to Lightning Resistance",
-          "advice": "Any focus with Energy Shield and two resistances."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nAsh Veil\nJade Tiara\nItem Level: 52\n+102 to maximum Life\n+27% to Lightning Resistance\n+10% to Cold Resistance",
-          "advice": "Energy Shield tiara or circlet with life and resistances."
+          "item": "Rarity: RARE\nCinder Oath\nVoltaic Staff\nItem Level: 52\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 13 Lightning Bolt\n62% more Spell Damage\n+3 to Level of all Lightning Spell Skills\n31% increased Cast Speed",
+          "advice": "Same three modifiers. Keep the staff from Act 3 if nothing better drops: only the spell damage roll differs."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nSoot Shroud\nMystic Raiment\nItem Level: 52\n+44 to Spirit\n+105 to maximum Life\n+27% to Cold Resistance",
-          "advice": "Energy Shield robe with life and a resistance. + to Spirit can roll from level 16."
+          "item": "Rarity: RARE\nSoot Shroud\nMystic Raiment\nItem Level: 51\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n+28% to Fire Resistance",
+          "advice": "Energy Shield first, then a resistance. Vendors sell robes with Energy Shield in every act."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nAsh Veil\nJade Tiara\nItem Level: 51\nSockets: S\nRune: Greater Desert Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n+28% to Cold Resistance",
+          "advice": "Energy Shield and a resistance. Illuminated Crown later raises this piece by 70%, so make it your best."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nPauascale Gloves\nItem Level: 50\n+100 to maximum Life\n+12% to Fire Resistance",
-          "advice": "Life and one resistance."
+          "item": "Rarity: RARE\nCoal Grip\nPauascale Gloves\nItem Level: 51\nSockets: S\nRune: Greater Storm Rune\n+44 to maximum Energy Shield\n61% increased Energy Shield\n+28% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nSmoke Trail\nFlax Sandals\nItem Level: 50\n25% increased Movement Speed\n+26% to Cold Resistance\n+26% to Lightning Resistance",
-          "advice": "Movement speed first: you walk everywhere. Then resistances."
+          "item": "Rarity: RARE\nSmoke Trail\nFlax Sandals\nItem Level: 51\nSockets: S\nRune: Greater Storm Rune\n25% increased Movement Speed\n+28% to Fire Resistance\n+28% to Lightning Resistance",
+          "advice": "Movement speed first, then resistances."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nKindled Heart\nSolar Amulet\nItem Level: 42\nImplicits: 1\n+12 to Spirit\n+38 to Spirit\n+8% to all Elemental Resistances\n33% increased Mana Regeneration Rate",
-          "advice": "Spirit, resistances and mana regeneration."
+          "item": "Rarity: RARE\nKindled Heart\nLapis Amulet\nItem Level: 51\nImplicits: 1\n+12 to Intelligence\n+85 to maximum Mana\n+2 to Level of all Spell Skills\n45% increased Mana Regeneration Rate",
+          "advice": "Maximum mana and + to Level of all Spell Skills. Mana Regeneration Rate third."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nBrand Loop\nRuby Ring\nItem Level: 50\nImplicits: 1\n+25% to Fire Resistance\n+85 to maximum Life\n+10% to Lightning Resistance\n42% increased Mana Regeneration Rate",
-          "advice": "Ruby Ring for the fire resistance implicit. Add life and whichever resistance is low."
+          "item": "Rarity: RARE\nBrand Loop\nLazuli Ring\nItem Level: 51\nImplicits: 1\n+25 to maximum Mana\n+85 to maximum Mana\n17% increased Cast Speed\n45% increased Mana Regeneration Rate",
+          "advice": "Lazuli Ring: maximum mana, then Cast Speed and Mana Regeneration Rate."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 50\nImplicits: 1\n+25% to Cold Resistance\n+82 to maximum Mana\n41% increased Mana Regeneration Rate",
-          "advice": "A resistance ring with mana or mana regeneration."
+          "item": "Rarity: RARE\nStorm Loop\nLazuli Ring\nItem Level: 51\nImplicits: 1\n+25 to maximum Mana\n+85 to maximum Mana\n17% increased Cast Speed\n+28% to Cold Resistance",
+          "advice": "Lazuli Ring: maximum mana, then Cast Speed and Mana Regeneration Rate."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: MAGIC\nDouble Belt\nItem Level: 50\n+102 to maximum Life\n+27% to Fire Resistance",
-          "advice": "Life and resistances."
+          "item": "Rarity: RARE\nChar Cord\nOrnate Belt\nItem Level: 51\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+110 to maximum Life\n+28% to Cold Resistance\n+28% to Fire Resistance",
+          "advice": "Life and the resistances you still lack."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 50",
+          "advice": "Life flask. Your only repair after Bleeding or Poison: nothing else restores life in a fight."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 50",
+          "advice": "Mana flask. It puts you back above 65% mana, which doubles Pyromantic Pact."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: breaks Stun by itself."
         }
       ],
+      "config": {},
+      "goal": "More lightning damage and cheaper casts.",
+      "passive_notes": "The rest of the lightning damage cluster with Pure Power, then Arcane Intensity, which turns Intelligence into spell damage.",
       "gear_priorities": [
-        "Resistances at 75% with the Act 4 penalty of 30%.",
-        "Life on every armour piece.",
-        "Spirit: 276 of 295 reserved.",
-        "Mana regeneration."
+        "Staff: +3 lightning levels and Cast Speed.",
+        "Mana on amulet and rings.",
+        "Energy Shield with fire, cold and lightning resistance at 75%."
       ],
       "notes": [
-        "Buttons: 0 in maps, 0-1 on bosses (Command).",
-        "Take the Strength tattoo from Ngamahu (17 Strength covers a third red support later) and the cold and lightning resistance tattoos.",
-        "Pick Kaom's Lesson for 30% increased Energy Shield.",
-        "Hound life is 5,801."
+        "Buttons: 1 in maps and areas, 2 on bosses (Orb of Storms).",
+        "One Arc hit averages about 6,530 on a normal level 53 monster, which has 3,102 life. Rolls vary widely: about 21% of them survive the first hit.",
+        "Boss figure, an estimate over 40 seconds: 10,800 with Arc and Orb of Storms, 8,230 with Arc alone. If the Orb's bolts do not take your mana bonuses it is 10,100 instead.",
+        "Mana stays above 65% on any length of fight.",
+        "Pack time: about 2.1 and 1.9 seconds for 12 monsters spread over a 4 metre radius, standing still and walking in, by our simulation.",
+        "Take Kaom's Lesson for Energy Shield and the three resistance Tattoos. 10 Spirit is left over."
       ],
-      "config": {}
+      "estimates": {
+        "boss_dps": {
+          "value": 10800,
+          "source": "Path of Building readings of this stage against its pinnacle boss, summed over 40 seconds from full mana, no flask, no Shock counted. Arc is held and the Orb recast when its bolts are gone: 9 Orbs, 53 Arc casts, 53 bolts in 40.5 seconds. (53 x 5,471 + 53 x 2,783) / 40.5 = about 10,808. If the bolts do not take the mana bonuses they average 2,256 and the sum is 10,117. Arc alone: 61 x 5,484 / 40.7 = 8,226. The mean hits include the casts below 65% mana. Repeat it with out/infernalist/scratch/orb.py."
+        }
+      }
     },
     {
       "id": "act5",
       "label": "Act 5",
       "level": 60,
-      "goal": "Add a third Arsonist, start your own Energy Shield nodes, and gear for capped fire and lightning resistance.",
       "passives": [
-        "Dampening Shield",
-        "Illuminated Crown",
-        "#62887",
-        "Restless Dead"
+        "#19355",
+        "#62230",
+        "#13769",
+        "#59636",
+        "#8616",
+        "#43576",
+        "#7971",
+        "#1468",
+        "#14324",
+        "#34058",
+        "#36286"
       ],
       "ascendancy": [],
       "quest": [
         "Gemcrust Skull",
         "Mysterious Vial"
       ],
-      "passive_notes": "Dampening Shield and Illuminated Crown are your first personal defences. The second Living Death and Restless Dead give minions +22% elemental resistances and faster revives.",
       "skills": [
         {
-          "granted": "Summon Infernal Hound",
+          "gem": "Arc",
           "level": 14,
           "supports": [
-            "Fiery Death",
-            "Searing Flame III",
-            "Wildfire"
+            "Controlled Destruction",
+            "Elemental Focus",
+            "Deliberation",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Automatic. Still one hound."
+          "label": "Main button",
+          "note": "Hold it."
         },
         {
-          "granted": "Demon Magus",
+          "gem": "Orb of Storms",
           "level": 14,
           "supports": [
-            {
-              "gem": "Detonate Dead",
-              "level": 14
-            },
-            {
-              "gem": "Ember Fusillade",
-              "level": 14
-            },
-            {
-              "gem": "Flame Wall",
-              "level": 14
-            }
-          ],
-          "note": "Automatic. Detonate Dead, Ember Fusillade, Flame Wall."
-        },
-        {
-          "gem": "Raging Spirits",
-          "level": 14,
-          "supports": [
-            "Feeding Frenzy II",
-            "Elemental Armament II",
+            "Considered Casting",
             "Elemental Focus",
-            "Rapid Attacks II"
+            "Deliberation",
+            "Efficiency II"
           ],
-          "note": "Automatic. Feeding Frenzy II, Elemental Armament II, Elemental Focus, Rapid Attacks II."
+          "enabled": true,
+          "label": "Boss button",
+          "note": "Cast it near the boss, then hold Arc within 3.6 metres of it. Each Arc makes it fire one bolt; cast it again after 6 bolts, about every 4 seconds. Adds about 25% boss damage by our estimate."
         },
         {
-          "gem": "Blasphemy",
-          "level": 14,
-          "supports": [
-            {
-              "gem": "Elemental Weakness",
-              "level": 14
-            },
-            "Magnified Area II"
-          ],
-          "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it."
-        },
-        {
-          "gem": "Ravenous Swarm",
-          "level": 14,
-          "supports": [
-            "Minion Mastery"
-          ],
-          "note": "Automatic. 40 Spirit. Minion Mastery from level 55 gives the swarm one more level."
-        },
-        {
-          "gem": "Withering Presence",
+          "gem": "Archmage",
           "level": 14,
           "supports": [],
-          "note": "Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
+          "label": "Automatic",
+          "note": "Automatic. Costs 100 Spirit. Adds lightning damage to your spells from your maximum mana, and raises their cost."
         },
         {
-          "gem": "Skeletal Arsonist",
-          "level": 14,
-          "supports": [
-            "Last Gasp",
-            "Elemental Army",
-            "Elemental Focus"
-          ],
-          "count": 3,
-          "note": "Automatic. Three Arsonists with the Gemcrust Skull's Spirit."
-        },
-        {
-          "granted": "Skeletal Warrior",
+          "granted": "Pyromantic Pact",
           "level": 14,
           "supports": [],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
+          "label": "Automatic",
+          "note": "Automatic. 4% of damage as extra fire per 100 current mana at every gem level, doubled above 65% mana, as is the extra cost. Its sockets stay empty: the supports that fit reserve Spirit."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nEmber Call\nAromatic Sceptre\nItem Level: 58\nImplicits: 1\nGrants Skill: Level 14 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\n47% increased Spirit\nMinions have 38% increased maximum Life",
-          "advice": "Aromatic Sceptre (level 54). +2 to Level of all Minion Skills can roll from item level 25."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nCinder Ward\nRadiant Focus\nItem Level: 58\n+52 to maximum Energy Shield\n+29% to Fire Resistance\n+28% to Lightning Resistance",
-          "advice": "Any focus with Energy Shield and two resistances."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nAsh Veil\nTwilight Tiara\nItem Level: 59\n+125 to maximum Life\n+29% to Lightning Resistance\n+8% to Cold Resistance",
-          "advice": "Energy Shield tiara or circlet with life and resistances."
+          "item": "Rarity: RARE\nCinder Oath\nParalysing Staff\nItem Level: 60\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 14 Enervating Nova\n62% more Spell Damage\n+3 to Level of all Lightning Spell Skills\n31% increased Cast Speed",
+          "advice": "The same rolls as in Act 4, so keep that staff if you have it. Paralysing Staff (level 54) and Voltaic Staff roll only lightning spell modifiers."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nSoot Shroud\nScholar's Raiment\nItem Level: 59\n+48 to Spirit\n+125 to maximum Life\n+29% to Cold Resistance",
-          "advice": "Energy Shield robe with life and a resistance. + to Spirit can roll from level 16."
+          "item": "Rarity: RARE\nSoot Shroud\nScholar's Raiment\nItem Level: 58\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n+28% to Fire Resistance",
+          "advice": "Energy Shield first, then a resistance. Vendors sell robes with Energy Shield in every act."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nAsh Veil\nNoble Circlet\nItem Level: 58\nSockets: S\nRune: Greater Desert Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n+28% to Cold Resistance",
+          "advice": "Energy Shield and a resistance. Illuminated Crown later raises this piece by 70%, so make it your best."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: MAGIC\nGold Gloves\nItem Level: 59\n+122 to maximum Life\n+12% to Fire Resistance",
-          "advice": "Life and one resistance."
+          "item": "Rarity: RARE\nCoal Grip\nEmbroidered Gloves\nItem Level: 58\nSockets: S\nRune: Greater Storm Rune\n+54 to maximum Energy Shield\n73% increased Energy Shield\n+28% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nSmoke Trail\nDunerunner Sandals\nItem Level: 59\n25% increased Movement Speed\n+28% to Cold Resistance\n+27% to Lightning Resistance",
-          "advice": "Movement speed first: you walk everywhere. Then resistances."
+          "item": "Rarity: RARE\nSmoke Trail\nStudded Sandals\nItem Level: 58\nSockets: S\nRune: Greater Storm Rune\n25% increased Movement Speed\n+28% to Fire Resistance\n+28% to Cold Resistance",
+          "advice": "Movement speed first, then resistances."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nKindled Heart\nSolar Amulet\nItem Level: 58\nImplicits: 1\n+12 to Spirit\n+47 to Spirit\n+12% to all Elemental Resistances\n44% increased Mana Regeneration Rate",
-          "advice": "Spirit, resistances and mana regeneration."
+          "item": "Rarity: RARE\nKindled Heart\nLapis Amulet\nItem Level: 58\nImplicits: 1\n+12 to Intelligence\n+97 to maximum Mana\n+2 to Level of all Spell Skills\n54% increased Mana Regeneration Rate",
+          "advice": "Maximum mana and + to Level of all Spell Skills. Mana Regeneration Rate third."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nBrand Loop\nRuby Ring\nItem Level: 58\nImplicits: 1\n+26% to Fire Resistance\n+110 to maximum Life\n+8% to Lightning Resistance\n44% increased Mana Regeneration Rate",
-          "advice": "Ruby Ring for the fire resistance implicit. Add life and whichever resistance is low."
+          "item": "Rarity: RARE\nBrand Loop\nMnemonic Ring\nItem Level: 58\nImplicits: 1\n5% increased maximum Mana\n+97 to maximum Mana\n17% increased Cast Speed\n54% increased Mana Regeneration Rate",
+          "advice": "Mnemonic Ring for its increased maximum Mana. Mana, Cast Speed, Mana Regeneration Rate."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: MAGIC\nSapphire Ring\nItem Level: 58\nImplicits: 1\n+26% to Cold Resistance\n+95 to maximum Mana\n42% increased Mana Regeneration Rate",
-          "advice": "A resistance ring with mana or mana regeneration."
+          "item": "Rarity: RARE\nStorm Loop\nMnemonic Ring\nItem Level: 58\nImplicits: 1\n5% increased maximum Mana\n+97 to maximum Mana\n17% increased Cast Speed\n+28% to Cold Resistance",
+          "advice": "Mnemonic Ring for its increased maximum Mana. Mana, Cast Speed, Mana Regeneration Rate."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: MAGIC\nUtility Belt\nItem Level: 58\n+125 to maximum Life\n+29% to Fire Resistance",
-          "advice": "Life and resistances."
+          "item": "Rarity: RARE\nChar Cord\nOrnate Belt\nItem Level: 58\nImplicits: 2\nHas 2 Charm Slot\n12% reduced Charm Charges used\n+130 to maximum Life\n+28% to Lightning Resistance\n+28% to Fire Resistance",
+          "advice": "Life and the resistances you still lack."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nTranscendent Life Flask\nItem Level: 58",
+          "advice": "Life flask. Your only repair after Bleeding or Poison: nothing else restores life in a fight."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nTranscendent Mana Flask\nItem Level: 58",
+          "advice": "Mana flask. It puts you back above 65% mana, which doubles Pyromantic Pact."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: breaks Stun by itself. For a boss that makes you bleed, use a Staunching Charm here instead: 3 seconds of immunity to Bleeding per use. Nothing covers Poison yet."
         }
       ],
+      "config": {},
+      "goal": "Start Archmage and build Energy Shield.",
+      "passive_notes": "Insightfulness, Patient Barrier and Open Mind: Energy Shield, Intelligence and mana regeneration.",
       "gear_priorities": [
-        "Fire and lightning resistance at 75% for Nero, Magnus and Lumerius. The penalty is now 40%.",
-        "A new sceptre: Aromatic Sceptre (level 54) with +2 to Level of all Minion Skills if possible.",
-        "Life, then Energy Shield.",
-        "Spirit: 329 of 354 reserved."
+        "Mnemonic Rings with mana and Cast Speed.",
+        "Energy Shield.",
+        "Mana Regeneration Rate."
       ],
       "notes": [
-        "Buttons: 0 in maps, 0-1 on bosses (Command).",
-        "Use the Gemcrust Skull (+40 Spirit) from the Blighted Crypt, then summon the third Arsonist.",
-        "Hound life is 7,192.",
-        "Buy a level 60 or higher Djinn Barya now. You need it for the third ascendancy set."
+        "Buttons: 1 in maps and areas, 2 on bosses (Orb of Storms).",
+        "Gemcrust Skull brings you to 100 Spirit. Take Arctic Armour out and put Archmage in from level 58.",
+        "One Arc hit averages about 9,890 on a normal level 60 monster, which has 4,834 life. Rolls vary widely: about 22% of them survive the first hit.",
+        "Boss figure, an estimate over 40 seconds: 15,900 with Arc and Orb of Storms, 12,700 with Arc alone. If the Orb's bolts do not take your mana bonuses it is 13,900 instead.",
+        "Mana does not run out, but with the Orb it drops below 65% after about 13 seconds. The figure counts that.",
+        "Pack time: about 2.1 and 1.9 seconds for 12 monsters spread over a 4 metre radius, standing still and walking in, by our simulation."
       ],
-      "config": {}
+      "estimates": {
+        "boss_dps": {
+          "value": 15900,
+          "source": "Path of Building readings of this stage against its pinnacle boss, summed over 40 seconds from full mana, no flask, no Shock counted. Arc is held and the Orb recast when its bolts are gone: 9 Orbs, 53 Arc casts, 53 bolts in 40.5 seconds. (53 x 7,951 + 53 x 4,187) / 40.5 = about 15,893. If the bolts do not take the mana bonuses they average 2,655 and the sum is 13,887. Arc alone: 61 x 8,451 / 40.7 = 12,676. The mean hits include the casts below 65% mana. Repeat it with out/infernalist/scratch/orb.py."
+        }
+      }
     },
     {
       "id": "act6",
       "label": "Act 6 and first maps",
       "level": 65,
-      "goal": "Take Loyal Pack for three hounds, give the hounds and the Magus their fourth socket, and enter maps with 75% resistances.",
       "passives": [
-        "Regenerative Flesh",
-        "Loose Flesh",
-        "Gravedigger"
+        "#14033",
+        "#39567",
+        "#42127",
+        "#41573",
+        "#24655",
+        "#62436",
+        "#3215",
+        "#11873",
+        "#50150"
       ],
       "ascendancy": [
-        "Loyal Pack"
+        "#64379",
+        "#46016"
       ],
       "quest": [],
-      "passive_notes": "Regenerative Flesh, Loose Flesh and Gravedigger are recovery: recoup for you and your minions, and life back whenever a minion revives.",
       "skills": [
         {
-          "granted": "Summon Infernal Hound",
+          "gem": "Arc",
           "level": 15,
           "supports": [
-            "Fiery Death",
-            "Searing Flame III",
-            "Wildfire",
-            "Fire Exposure"
+            "Controlled Destruction",
+            "Elemental Focus",
+            "Deliberation",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Automatic. Three hounds with Loyal Pack. Fourth socket at level 64: add Fire Exposure."
+          "label": "Main button",
+          "note": "Hold it."
         },
         {
-          "granted": "Demon Magus",
+          "gem": "Orb of Storms",
           "level": 15,
           "supports": [
-            {
-              "gem": "Detonate Dead",
-              "level": 15
-            },
-            {
-              "gem": "Ember Fusillade",
-              "level": 15
-            },
-            {
-              "gem": "Firestorm",
-              "level": 15
-            },
-            {
-              "gem": "Flame Wall",
-              "level": 15
-            }
-          ],
-          "note": "Automatic. Fourth socket at level 64: add Firestorm. Four different spells is 60% more Magus damage."
-        },
-        {
-          "gem": "Raging Spirits",
-          "level": 15,
-          "supports": [
-            "Feeding Frenzy II",
-            "Elemental Armament II",
+            "Considered Casting",
             "Elemental Focus",
-            "Rapid Attacks II"
+            "Deliberation",
+            "Efficiency II"
           ],
-          "note": "Automatic. Feeding Frenzy II, Elemental Armament II, Elemental Focus, Rapid Attacks II."
+          "enabled": true,
+          "label": "Boss button",
+          "note": "Cast it near the boss, then hold Arc within 3.6 metres of it. Each Arc makes it fire one bolt; cast it again after 6 bolts, about every 5 seconds. Adds about 33% boss damage by our estimate."
         },
         {
-          "gem": "Blasphemy",
-          "level": 15,
-          "supports": [
-            {
-              "gem": "Elemental Weakness",
-              "level": 15
-            },
-            "Magnified Area II"
-          ],
-          "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it."
-        },
-        {
-          "gem": "Ravenous Swarm",
-          "level": 15,
-          "supports": [
-            "Minion Mastery"
-          ],
-          "note": "Automatic. 40 Spirit, with Minion Mastery."
-        },
-        {
-          "gem": "Withering Presence",
+          "gem": "Archmage",
           "level": 15,
           "supports": [],
-          "note": "Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
+          "label": "Automatic",
+          "note": "Automatic. Costs 100 Spirit. Adds lightning damage to your spells from your maximum mana, and raises their cost."
         },
         {
-          "gem": "Skeletal Arsonist",
-          "level": 15,
-          "supports": [
-            "Last Gasp",
-            "Elemental Army",
-            "Elemental Focus"
-          ],
-          "count": 3,
-          "note": "Automatic. Three Arsonists."
-        },
-        {
-          "granted": "Skeletal Warrior",
+          "granted": "Pyromantic Pact",
           "level": 15,
           "supports": [],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
+          "label": "Automatic",
+          "note": "Automatic. 4% of damage as extra fire per 100 current mana at every gem level, doubled above 65% mana, as is the extra cost. Its sockets stay empty: the supports that fit reserve Spirit."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nEmber Call\nHallowed Sceptre\nItem Level: 65\nImplicits: 1\nGrants Skill: Level 15 Skeletal Warrior Minion\n+2 to Level of all Minion Skills\n52% increased Spirit\nMinions have 42% increased maximum Life",
-          "advice": "Hallowed Sceptre (level 61), the last Skeletal Warrior base. Everything after this is a better roll on the same base."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nCinder Ward\nDruidic Focus\nItem Level: 65\n+66 to maximum Energy Shield\n+28% to Fire Resistance\n+30% to Lightning Resistance",
-          "advice": "Any focus with Energy Shield and two resistances."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nAsh Veil\nSkycrown Tiara\nItem Level: 65\n+145 to maximum Life\n+60 to maximum Energy Shield\n+28% to Cold Resistance",
-          "advice": "Energy Shield tiara or circlet with life and resistances."
+          "item": "Rarity: RARE\nCinder Oath\nParalysing Staff\nItem Level: 64\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 15 Enervating Nova\n62% more Spell Damage\n+3 to Level of all Lightning Spell Skills\n31% increased Cast Speed",
+          "advice": "An ordinary staff is enough: 62% more Spell Damage, +3 levels, 31% Cast Speed. Your Act 4 or 5 staff does it."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nSoot Shroud\nVile Robe\nItem Level: 65\n+52 to Spirit\n+150 to maximum Life\n+30% to Cold Resistance",
-          "advice": "Vile Robe (level 65) or any later pure Energy Shield robe. + to Spirit and life first, then increased Energy Shield."
+          "item": "Rarity: RARE\nSoot Shroud\nVile Robe\nItem Level: 65\nSockets: S S\nRune: Greater Storm Rune\nRune: Greater Storm Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Fire Resistance",
+          "advice": "Energy Shield first, then a resistance. Vendors sell robes with Energy Shield in every act."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nAsh Veil\nMagus Tiara\nItem Level: 63\nSockets: S\nRune: Greater Desert Rune\n+67 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Cold Resistance",
+          "advice": "Energy Shield and a resistance. Illuminated Crown later raises this piece by 70%, so make it your best."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nCoal Grip\nGrim Gloves\nItem Level: 65\n+142 to maximum Life\n+48 to maximum Energy Shield\n+30% to Fire Resistance",
-          "advice": "Life and one resistance."
+          "item": "Rarity: RARE\nCoal Grip\nAdorned Gloves\nItem Level: 63\nSockets: S\nRune: Greater Storm Rune\n+54 to maximum Energy Shield\n85% increased Energy Shield\n+33% to Lightning Resistance",
+          "advice": "Energy Shield and a resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nSmoke Trail\nBound Sandals\nItem Level: 65\n30% increased Movement Speed\n+28% to Cold Resistance\n+28% to Lightning Resistance",
-          "advice": "Movement speed first: you walk everywhere. Then resistances."
+          "item": "Rarity: RARE\nSmoke Trail\nElaborate Sandals\nItem Level: 63\nSockets: S\nRune: Greater Desert Rune\n25% increased Movement Speed\n+33% to Cold Resistance\n+17% to Chaos Resistance",
+          "advice": "Movement speed, cold and chaos resistance (item level 56)."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nKindled Heart\nSolar Amulet\nItem Level: 62\nImplicits: 1\n+13 to Spirit\n+48 to Spirit\n+13% to all Elemental Resistances\n52% increased Mana Regeneration Rate",
-          "advice": "Spirit, resistances and mana regeneration."
+          "item": "Rarity: RARE\nKindled Heart\nLunar Amulet\nItem Level: 63\nImplicits: 1\n+25 to maximum Energy Shield\n+114 to maximum Mana\n+2 to Level of all Spell Skills\n54% increased Mana Regeneration Rate",
+          "advice": "Lunar Amulet for its Energy Shield. Mana, +2 to Level of all Spell Skills, Mana Regeneration Rate. A Lapis Amulet does the same damage with about 200 less effective hit pool."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nBrand Loop\nRuby Ring\nItem Level: 64\nImplicits: 1\n+27% to Fire Resistance\n+125 to maximum Life\n+24% to Cold Resistance\n45% increased Mana Regeneration Rate",
-          "advice": "Ruby Ring for the fire resistance implicit. Add life and whichever resistance is low."
+          "item": "Rarity: RARE\nBrand Loop\nSapphire Ring\nItem Level: 63\nImplicits: 1\n+25% to Cold Resistance\n+114 to maximum Mana\n54% increased Mana Regeneration Rate\n+33% to Cold Resistance",
+          "advice": "Sapphire Ring: mana, Mana Regeneration Rate and cold resistance. The regeneration keeps you above 65% mana."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 64\nImplicits: 1\n+27% to Lightning Resistance\n+110 to maximum Mana\n48% increased Mana Regeneration Rate\n+17% to Chaos Resistance",
-          "advice": "Swap the Sapphire Ring for a Topaz Ring if lightning is your low resistance, as here."
+          "item": "Rarity: RARE\nStorm Loop\nRuby Ring\nItem Level: 63\nImplicits: 1\n+25% to Fire Resistance\n+114 to maximum Mana\n19% increased Cast Speed\n+17% to Chaos Resistance",
+          "advice": "Ruby Ring: mana, Cast Speed and chaos resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nChar Cord\nFine Belt\nItem Level: 64\n+150 to maximum Life\n+30% to Fire Resistance\n+28% to Lightning Resistance",
-          "advice": "Life and resistances."
+          "item": "Rarity: RARE\nChar Cord\nFine Belt\nItem Level: 63\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.25 charges per Second\n+114 to maximum Mana\n+33% to Fire Resistance\n+33% to Lightning Resistance",
+          "advice": "Fine Belt (your flasks refill on their own). Mana and two resistances."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 63",
+          "advice": "Life flask. Your only repair after Bleeding or Poison: nothing else restores life in a fight."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 63",
+          "advice": "Mana flask. It puts you back above 65% mana, which doubles Pyromantic Pact."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 40",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStone Charm\nItem Level: 40",
+          "advice": "Stone Charm: breaks Stun by itself. For a boss that makes you bleed, use a Staunching Charm here instead: 3 seconds of immunity to Bleeding per use. Nothing covers Poison yet."
         }
       ],
+      "config": {},
+      "goal": "Finish the core damage and enter maps with some chaos resistance.",
+      "passive_notes": "Ingenuity, Breath of Fire and two elemental damage nodes, then Melding for Energy Shield. Melding costs 10% of your mana. In the third trial take the 12% Spell Damage node and the 3% life node past Altered Flesh.",
       "gear_priorities": [
-        "All three resistances at 75% with the map penalty of 60%. The listed gear does it with three modifiers per item.",
-        "Hallowed Sceptre (level 61) with minion levels, Spirit and minion life.",
-        "Life and Energy Shield: 1,640 and 1,343 listed.",
-        "Spirit: 326 of 365 reserved."
+        "Fire, cold and lightning resistance at 75%.",
+        "Energy Shield on body armour, helmet and gloves.",
+        "Mana, then Mana Regeneration Rate.",
+        "Chaos resistance on boots and a ring."
       ],
       "notes": [
-        "Buttons: 0 in maps, 0-1 on bosses (Command).",
-        "Run the three-floor Trial of the Sekhemas with a level 60+ Djinn Barya for Loyal Pack. Do it before your first map.",
-        "With three hounds the pack starts to chain explosions. Hound life is 8,397.",
-        "Fire Exposure is a third red support: you need 15 Strength and have 17.",
-        "Chaos resistance is 17%. Avoid chaos-heavy maps for now.",
-        "A level 15 Elemental Weakness does not curse enemies above level 74. Level 18, at character level 78, has no limit: reach it before maps above tier 10.",
-        "Path of Building's per-minion figures against a pinnacle boss here, each read with that skill selected: 380 per Raging Spirit (up to 10), 197 per Arsonist (3), 300 per Ravenous Swarm (4) and 118 per hound bite (3). About 6,000 in all, before the Magus and the burn. Act 6 and first-map bosses are slow."
+        "Buttons: 1 in maps and areas, 2 on bosses (Orb of Storms).",
+        "One Arc hit averages about 13,000 on a normal level 65 monster, which has 6,555 life. Rolls vary widely: about 23% of them survive the first hit.",
+        "Boss figure, an estimate over 40 seconds: 21,900 with Arc and Orb of Storms, 16,500 with Arc alone. If the Orb's bolts do not take your mana bonuses it is 18,300 instead. A 2 minute fight gives the same. A boss that leaves the Orb every 6 seconds brings it to about 19,000 to 19,600.",
+        "With a 54% instead of 62% more Spell Damage staff the boss figure is still about 20,800.",
+        "Mana stays above 65% on any length of fight.",
+        "Pack time: about 2.2 and 2.0 seconds for 12 monsters spread over a 4 metre radius, standing still and walking in, by our simulation.",
+        "Beidat's Gaze waits for the fourth trial: here it would add only about 3% boss damage and cost about 8% effective hit pool.",
+        "Defence: 955 life, 3,300 Energy Shield, 8,118 effective hit pool, largest physical hit 4,770, chaos resistance 34%."
       ],
-      "config": {}
+      "estimates": {
+        "boss_dps": {
+          "value": 21900,
+          "source": "Path of Building readings of this stage against its pinnacle boss, summed over 40 seconds from full mana, no flask, no Shock counted. Arc is held and the Orb recast when its bolts are gone: 8 Orbs, 48 Arc casts, 48 bolts in 40.2 seconds. (48 x 12,056 + 48 x 6,309) / 40.2 = about 21,907. If the bolts do not take the mana bonuses they average 3,306 and the sum is 18,325. Arc alone: 55 x 12,103 / 40.3 = 16,504. The mean hits include the casts below 65% mana. Repeat it with out/infernalist/scratch/orb.py."
+        }
+      }
     },
     {
       "id": "maps-early",
       "label": "Maps, tiers 1–10",
       "level": 78,
-      "goal": "Take Altered Flesh, raise your Energy Shield and push minion skill levels on gear.",
       "passives": [
-        "Patient Barrier",
-        "Profane Commander",
-        "Melding",
-        "#15408",
-        "#28544",
-        "#31238",
-        "#48552"
+        "#14666",
+        "#9642",
+        "#46819",
+        "#14543",
+        "#49512",
+        "#15885",
+        "#11679",
+        "#7424",
+        "#1823",
+        "#24165",
+        "#8908",
+        "#13711",
+        "#30562"
       ],
       "ascendancy": [
-        "Altered Flesh"
+        "Beidat's Gaze"
       ],
       "quest": [],
-      "passive_notes": "Patient Barrier, Melding and the Energy Shield nodes beside them are for you: 150% increased maximum Energy Shield in this stage. Profane Commander adds 4% Spirit and one jewel socket opens. The last two points start the road to Lord of Horrors.",
       "skills": [
         {
-          "granted": "Summon Infernal Hound",
+          "gem": "Arc",
           "level": 18,
           "supports": [
-            "Fiery Death",
-            "Searing Flame III",
-            "Wildfire",
-            "Fire Exposure"
+            "Controlled Destruction",
+            "Elemental Focus",
+            "Deliberation",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Automatic. Three hounds with Fiery Death, Searing Flame III, Wildfire and Fire Exposure."
+          "label": "Main button",
+          "note": "Hold it."
         },
         {
-          "granted": "Demon Magus",
+          "gem": "Orb of Storms",
           "level": 18,
           "supports": [
-            {
-              "gem": "Detonate Dead",
-              "level": 18
-            },
-            {
-              "gem": "Ember Fusillade",
-              "level": 18
-            },
-            {
-              "gem": "Firestorm",
-              "level": 18
-            },
-            {
-              "gem": "Flame Wall",
-              "level": 18
-            }
-          ],
-          "note": "Automatic. Detonate Dead, Ember Fusillade, Firestorm, Flame Wall."
-        },
-        {
-          "gem": "Raging Spirits",
-          "level": 18,
-          "supports": [
-            "Feeding Frenzy II",
-            "Elemental Armament II",
+            "Considered Casting",
             "Elemental Focus",
-            "Rapid Attacks II"
+            "Deliberation",
+            "Efficiency II"
           ],
-          "note": "Automatic. Feeding Frenzy II, Elemental Armament II, Elemental Focus, Rapid Attacks II."
+          "enabled": true,
+          "label": "Boss button",
+          "note": "Cast it near the boss, then hold Arc within 3.6 metres of it. Each Arc makes it fire one bolt; cast it again after 6 bolts, about every 4 seconds. Adds about 32% boss damage by our estimate."
+        },
+        {
+          "gem": "Archmage",
+          "level": 18,
+          "supports": [
+            "Clarity I"
+          ],
+          "label": "Automatic",
+          "note": "Automatic. Costs 100 Spirit. Adds lightning damage to your spells from your maximum mana, and raises their cost."
         },
         {
           "gem": "Blasphemy",
           "level": 18,
           "supports": [
             {
-              "gem": "Elemental Weakness",
+              "gem": "Enfeeble",
               "level": 18
             },
-            "Magnified Area II"
+            "Ritualistic Curse"
           ],
-          "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it."
+          "label": "Automatic",
+          "note": "Automatic. Enemies near you deal less damage."
         },
         {
-          "gem": "Ravenous Swarm",
-          "level": 18,
-          "supports": [
-            "Minion Mastery"
-          ],
-          "note": "Automatic. 40 Spirit, with Minion Mastery."
-        },
-        {
-          "gem": "Withering Presence",
+          "granted": "Pyromantic Pact",
           "level": 18,
           "supports": [],
-          "note": "Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
-        },
-        {
-          "gem": "Skeletal Arsonist",
-          "level": 18,
-          "supports": [
-            "Last Gasp",
-            "Elemental Army",
-            "Elemental Focus",
-            "Feeding Frenzy II"
-          ],
-          "count": 4,
-          "note": "Automatic. Four Arsonists. Fourth socket: Feeding Frenzy II (35% more damage dealt, 30% more taken)."
-        },
-        {
-          "granted": "Skeletal Warrior",
-          "level": 18,
-          "supports": [],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
+          "label": "Automatic",
+          "note": "Automatic. 4% of damage as extra fire per 100 current mana at every gem level, doubled above 65% mana, as is the extra cost. Its sockets stay empty: the supports that fit reserve Spirit."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nEmber Call\nHallowed Sceptre\nItem Level: 76\nImplicits: 1\nGrants Skill: Level 18 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n53% increased Spirit\nMinions have 43% increased maximum Life\nAllies in your Presence have +12% to all Elemental Resistances",
-          "advice": "Hallowed Sceptre with +3 to Level of all Minion Skills. Allies in your Presence have + to all Elemental Resistances is the best suffix for the hounds."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nCinder Ward\nSacred Focus\nItem Level: 76\n+75 to maximum Energy Shield\n84% increased Energy Shield\n+30% to Fire Resistance\n+32% to Lightning Resistance",
-          "advice": "Any focus with Energy Shield and two resistances."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nAsh Veil\nKamasan Tiara\nItem Level: 76\n+1 to Level of all Minion Skills\n+150 to maximum Life\n+64 to maximum Energy Shield\n+30% to Cold Resistance",
-          "advice": "Helmets can roll + to Level of all Minion Skills. Keep one that has it with life and Energy Shield."
+          "item": "Rarity: RARE\nCinder Oath\nParalysing Staff\nItem Level: 76\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 18 Enervating Nova\n71% more Spell Damage\n+4 to Level of all Lightning Spell Skills\n35% increased Cast Speed",
+          "advice": "71% more Spell Damage, +4 levels, 35% Cast Speed. With +3 levels our draft gives a 26,500 hit and 50,400 on bosses."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nSoot Shroud\nVile Robe\nItem Level: 76\n+54 to Spirit\n+165 to maximum Life\n86% increased Energy Shield\n+32% to Cold Resistance",
-          "advice": "Energy Shield robe with life and a resistance. + to Spirit can roll from level 16."
+          "item": "Rarity: RARE\nSoot Shroud\nVile Robe\nItem Level: 78\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\n+85 to maximum Energy Shield\n95% increased Energy Shield\n+57 to Spirit\n+38% to Fire Resistance",
+          "advice": "Energy Shield, and Spirit: +57 (item level 78) pays for the Enfeeble aura and Clarity I. With less than 57 take Clarity I off Archmage first."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nAsh Veil\nKamasan Tiara\nItem Level: 76\nSockets: S\nRune: Greater Desert Rune\n+66 to maximum Energy Shield\n95% increased Energy Shield\n+38% to Cold Resistance\n+38% to Lightning Resistance",
+          "advice": "Energy Shield, cold and lightning resistance. Illuminated Crown, taken in this stage, raises the Energy Shield on this piece by 70%, so make it your best."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nCoal Grip\nVaal Gloves\nItem Level: 76\n+146 to maximum Life\n82% increased Energy Shield\n+32% to Fire Resistance\n+18% to Chaos Resistance",
-          "advice": "Life and one resistance."
+          "item": "Rarity: RARE\nCoal Grip\nVaal Gloves\nItem Level: 76\nSockets: S\nRune: Greater Storm Rune\n+54 to maximum Energy Shield\n95% increased Energy Shield\n+38% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Energy Shield, fire and chaos resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nSmoke Trail\nSandsworn Sandals\nItem Level: 76\n30% increased Movement Speed\n+140 to maximum Life\n+30% to Cold Resistance\n+30% to Lightning Resistance",
-          "advice": "Movement speed first: you walk everywhere. Then resistances."
+          "item": "Rarity: RARE\nSmoke Trail\nSandsworn Sandals\nItem Level: 76\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+54 to maximum Energy Shield\n+38% to Cold Resistance\n+38% to Lightning Resistance",
+          "advice": "Movement speed first, then resistances."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nKindled Heart\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+13 to Spirit\n+49 to Spirit\n+2 to Level of all Minion Skills\n+14% to all Elemental Resistances\n52% increased Mana Regeneration Rate",
-          "advice": "+2 to Level of all Minion Skills with Spirit is the target."
+          "item": "Rarity: RARE\nKindled Heart\nSolar Amulet\nItem Level: 76\nImplicits: 1\n+13 to Spirit\n+152 to maximum Mana\n42% increased maximum Energy Shield\n+2 to Level of all Spell Skills\n19% increased Cast Speed",
+          "advice": "Solar Amulet for its Spirit. Mana, increased maximum Energy Shield, +2 to Level of all Spell Skills, Cast Speed."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nBrand Loop\nRuby Ring\nItem Level: 76\nImplicits: 1\n+27% to Fire Resistance\n+130 to maximum Life\n+22% to Cold Resistance\n45% increased Mana Regeneration Rate\n+17% to Chaos Resistance",
-          "advice": "Ruby Ring for the fire resistance implicit. Add life and whichever resistance is low."
+          "item": "Rarity: RARE\nBrand Loop\nMnemonic Ring\nItem Level: 76\nImplicits: 1\n5% increased maximum Mana\n+152 to maximum Mana\n54% increased Mana Regeneration Rate\n+38% to Cold Resistance",
+          "advice": "Mnemonic Ring: mana, Mana Regeneration Rate and a resistance."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 76\nImplicits: 1\n+27% to Lightning Resistance\n+125 to maximum Mana\n48% increased Mana Regeneration Rate\n+17% to Chaos Resistance",
-          "advice": "A resistance ring with mana or mana regeneration."
+          "item": "Rarity: RARE\nStorm Loop\nMnemonic Ring\nItem Level: 76\nImplicits: 1\n5% increased maximum Mana\n+152 to maximum Mana\n19% increased Cast Speed\n54% increased Mana Regeneration Rate\n+21% to Chaos Resistance",
+          "advice": "Mnemonic Ring: mana, Cast Speed, Mana Regeneration Rate and chaos resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nChar Cord\nFine Belt\nItem Level: 76\n+165 to maximum Life\n+100 to maximum Mana\n+30% to Fire Resistance\n+28% to Lightning Resistance",
-          "advice": "Life and resistances."
+          "item": "Rarity: RARE\nChar Cord\nFine Belt\nItem Level: 76\nImplicits: 2\nHas 2 Charm Slot\nFlasks gain 0.28 charges per Second\n+114 to maximum Mana\n+165 to maximum Life\n+38% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Fine Belt: mana, life, fire and chaos resistance."
         },
         {
-          "slot": "Jewel 28544",
-          "item": "Rarity: MAGIC\nRuby\nItem Level: 70\nMinions have 10% increased maximum Life\nMinions have 10% additional Physical Damage Reduction",
-          "advice": "A Ruby with Minions have increased maximum Life. Physical damage reduction for minions is a good second line."
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 70",
+          "advice": "Life flask. Your only repair after Bleeding or Poison: nothing else restores life in a fight."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 70",
+          "advice": "Mana flask. It puts you back above 65% mana, which doubles Pyromantic Pact."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 60",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStaunching Charm\nItem Level: 60",
+          "advice": "Staunching Charm: stops Bleeding by itself, with 3 seconds of immunity per use. Bleeding goes past Energy Shield to your life. Poison does too, and nothing covers it until the third charm slot."
         }
       ],
+      "config": {},
+      "goal": "Survive: Energy Shield, chaos resistance and the Enfeeble aura.",
+      "passive_notes": "Dampening Shield, Illuminated Crown and Inner Faith, all for Energy Shield. Beidat's Gaze in the last trial turns life into mana.",
       "gear_priorities": [
-        "+ to Level of all Minion Skills: sceptre (+3 from item level 55), amulet (+2 from 41), helmet (+1).",
-        "Energy Shield: flat on helmet and focus, increased on body, gloves and focus.",
-        "Resistances stay at 75%; chaos resistance to about 50%.",
-        "Spirit: 374 of 384 reserved. Drop to three Arsonists if you fall short."
+        "Energy Shield and 57 Spirit on the body armour.",
+        "Chaos resistance, 63% here.",
+        "Mana and Mana Regeneration Rate on rings.",
+        "+ to Level of all Spell Skills on the amulet."
       ],
       "notes": [
-        "Buttons: 0 in maps, 0-1 on bosses (Command).",
-        "Altered Flesh needs the fourth ascendancy set: a four-floor Trial of the Sekhemas with a level 75+ Djinn Barya.",
-        "Hound life is 15,536. Each minion skill level on gear is worth roughly 7% hound life.",
-        "Keep walking. The pack follows you, and the Magus casts while moving.",
-        "Listed defences: 2,054 life, 3,446 Energy Shield, 52% chaos resistance. Largest physical hit you survive in Path of Building: 6,166.",
-        "Path of Building's per-minion figures against a pinnacle boss here, each read with that skill selected: 927 per Raging Spirit (up to 10), 646 per Arsonist (4), 976 per Ravenous Swarm (5) and 478 per hound bite (3). About 18,000 in all, before the Magus and the burn."
+        "Buttons: 1 in maps and areas, 2 on bosses (Orb of Storms).",
+        "One Arc hit averages about 30,000 on a normal level 78 monster, which has 23,118 life. Rolls vary widely: about 37% of them survive the first hit.",
+        "Boss figure, an estimate over 40 seconds: 57,200 with Arc and Orb of Storms, 43,300 with Arc alone. If the Orb's bolts do not take your mana bonuses it is 45,500 instead.",
+        "Mana stays above 65% on any length of fight.",
+        "Pack time: about 2.2 and 2.0 seconds for 12 monsters spread over a 4 metre radius, standing still and walking in, by our simulation.",
+        "Defence: 1,346 life (901 unreserved), 5,618 Energy Shield, 15,166 effective hit pool, largest physical hit 7,944, chaos resistance 63%."
       ],
-      "config": {}
+      "estimates": {
+        "boss_dps": {
+          "value": 57200,
+          "source": "Path of Building readings of this stage against its pinnacle boss, summed over 40 seconds from full mana, no flask, no Shock counted. Arc is held and the Orb recast when its bolts are gone: 10 Orbs, 55 Arc casts, 55 bolts in 40.4 seconds. (55 x 27,361 + 55 x 14,673) / 40.4 = about 57,206. If the bolts do not take the mana bonuses they average 6,104 and the sum is 45,545. Arc alone: 63 x 27,553 / 40.1 = 43,334. The mean hits include the casts below 65% mana. Repeat it with out/infernalist/scratch/orb.py."
+        }
+      }
     },
     {
       "id": "maps-late",
       "label": "Maps, tier 15",
       "level": 90,
-      "goal": "Tier 15 maps with five supports on the hounds and the Magus, and the most minion life you can get.",
       "passives": [
-        "#37594",
-        "#8983",
-        "#22331",
-        "#40200",
-        "#61842",
-        "Lord of Horrors",
-        "Left Hand of Darkness"
+        "#61419",
+        "#59362",
+        "#45885",
+        "#54521",
+        "#13537",
+        "#49455",
+        "#44299",
+        "#23091",
+        "#63021",
+        "#39228",
+        "#62603",
+        "#19715"
       ],
       "ascendancy": [],
       "quest": [],
-      "passive_notes": "The last 12 points are one cluster: 48% minion damage, 36% minion life, Lord of Horrors (12% Reservation Efficiency of Minion Skills) and Left Hand of Darkness (minions get 20% additional Physical Damage Reduction and +23% chaos resistance).",
       "skills": [
         {
-          "granted": "Summon Infernal Hound",
+          "gem": "Arc",
           "level": 20,
           "supports": [
-            "Fiery Death",
-            "Searing Flame III",
-            "Wildfire",
-            "Fire Exposure",
-            "Fire Mastery"
+            "Controlled Destruction",
+            "Considered Casting",
+            "Deliberation",
+            "Elemental Focus",
+            "Efficiency II"
           ],
           "main": true,
-          "note": "Automatic. Fifth socket at level 90: Fire Mastery for one more level. Command (8 mana) is your optional boss button."
+          "label": "Main button",
+          "note": "Hold it. Fifth socket: Considered Casting. Until then run the other four."
         },
         {
-          "granted": "Demon Magus",
+          "gem": "Orb of Storms",
           "level": 20,
           "supports": [
-            {
-              "gem": "Detonate Dead",
-              "level": 19
-            },
-            {
-              "gem": "Ember Fusillade",
-              "level": 19
-            },
-            {
-              "gem": "Firestorm",
-              "level": 19
-            },
-            {
-              "gem": "Flame Wall",
-              "level": 19
-            },
-            "Minion Mastery"
+            "Elemental Focus",
+            "Deliberation",
+            "Controlled Destruction",
+            "Considered Casting",
+            "Efficiency II"
           ],
-          "note": "Automatic. Fifth socket at level 90: Minion Mastery."
+          "enabled": true,
+          "label": "Boss button",
+          "note": "Cast it near the boss, then hold Arc within 3.6 metres of it. Each Arc makes it fire one bolt; cast it again after 6 bolts, about every 4 seconds. Adds about 31% boss damage by our estimate."
         },
         {
-          "gem": "Raging Spirits",
-          "level": 19,
+          "gem": "Archmage",
+          "level": 20,
           "supports": [
-            "Feeding Frenzy II",
-            "Elemental Armament II",
-            "Elemental Focus",
-            "Rapid Attacks II",
-            "Minion Mastery"
+            "Clarity I"
           ],
-          "note": "Automatic. Fifth socket, opened with a Perfect Jeweller's Orb: Minion Mastery. Path of Building shows 2,237 damage per second for each spirit against a pinnacle boss."
+          "label": "Automatic",
+          "note": "Automatic. Costs 100 Spirit. Adds lightning damage to your spells from your maximum mana, and raises their cost."
         },
         {
           "gem": "Blasphemy",
-          "level": 19,
+          "level": 20,
           "supports": [
             {
-              "gem": "Elemental Weakness",
-              "level": 19
+              "gem": "Enfeeble",
+              "level": 20
             },
+            "Ritualistic Curse",
             "Magnified Area II"
           ],
-          "label": "Curse aura",
-          "note": "Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it."
+          "label": "Automatic",
+          "note": "Automatic. Enemies near you deal less damage."
         },
         {
-          "gem": "Ravenous Swarm",
-          "level": 19,
-          "supports": [
-            "Minion Mastery"
-          ],
-          "note": "Automatic. 34 Spirit with Lord of Horrors, with Minion Mastery."
-        },
-        {
-          "gem": "Withering Presence",
-          "level": 19,
+          "granted": "Pyromantic Pact",
+          "level": 20,
           "supports": [],
-          "note": "Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
-        },
-        {
-          "gem": "Skeletal Arsonist",
-          "level": 19,
-          "supports": [
-            "Last Gasp",
-            "Feeding Frenzy II",
-            "Elemental Focus",
-            "Minion Mastery"
-          ],
-          "count": 5,
-          "note": "Automatic. Five Arsonists. Minion Mastery replaces Elemental Army: gear and tree already hold their resistances at 83%."
-        },
-        {
-          "granted": "Skeletal Warrior",
-          "level": 19,
-          "supports": [],
-          "note": "Automatic and free: the sceptre grants two Skeletal Warriors that reserve no Spirit. They are there to take hits."
+          "label": "Automatic",
+          "note": "Automatic. 4% of damage as extra fire per 100 current mana at every gem level, doubled above 65% mana, as is the extra cost. Its sockets stay empty: the supports that fit reserve Spirit."
         }
       ],
       "gear": [
         {
           "slot": "Weapon 1",
-          "item": "Rarity: RARE\nEmber Call\nHallowed Sceptre\nItem Level: 82\nImplicits: 1\nGrants Skill: Level 19 Skeletal Warrior Minion\n+3 to Level of all Minion Skills\n57% increased Spirit\nAllies in your Presence deal 80% increased Damage\nMinions have 46% increased maximum Life\nAllies in your Presence have +14% to all Elemental Resistances",
-          "advice": "The build's one chase item. Minion levels first, then increased Spirit, minion life, and Allies in your Presence deal increased Damage."
-        },
-        {
-          "slot": "Weapon 2",
-          "item": "Rarity: RARE\nCinder Ward\nTasalian Focus\nItem Level: 82\n+84 to maximum Energy Shield\n92% increased Energy Shield\n+130 to maximum Mana\n+32% to Fire Resistance\n+34% to Lightning Resistance",
-          "advice": "Any focus with Energy Shield and two resistances."
-        },
-        {
-          "slot": "Helmet",
-          "item": "Rarity: RARE\nAsh Veil\nAncestral Tiara\nItem Level: 82\n+2 to Level of all Minion Skills\n+162 to maximum Life\n+66 to maximum Energy Shield\n85% increased Energy Shield\n+32% to Cold Resistance",
-          "advice": "+2 to Level of all Minion Skills rolls on helmets from item level 41."
+          "item": "Rarity: RARE\nCinder Oath\nParalysing Staff\nItem Level: 82\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 20 Enervating Nova\n71% more Spell Damage\n+4 to Level of all Lightning Spell Skills\n35% increased Cast Speed",
+          "advice": "The same staff as in early maps. With +3 levels instead of +4 the hit is about 52,400 and the boss figure about 103,700, so a +3 staff is a good fallback."
         },
         {
           "slot": "Body Armour",
-          "item": "Rarity: RARE\nSoot Shroud\nVile Robe\nItem Level: 82\n+55 to Spirit\n+185 to maximum Life\n95% increased Energy Shield\n+34% to Cold Resistance\n+28 to Intelligence",
-          "advice": "Energy Shield robe with life and a resistance. + to Spirit can roll from level 16."
+          "item": "Rarity: RARE\nSoot Shroud\nVile Robe\nItem Level: 82\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Storm Rune\n+85 to maximum Energy Shield\n95% increased Energy Shield\n+57 to Spirit\n+38% to Fire Resistance\n+21% to Chaos Resistance",
+          "advice": "Two Energy Shield prefixes, Spirit, fire and chaos resistance. One of the three pieces with five modifiers."
+        },
+        {
+          "slot": "Helmet",
+          "item": "Rarity: RARE\nAsh Veil\nAncestral Tiara\nItem Level: 82\nSockets: S\nRune: Greater Desert Rune\n+66 to maximum Energy Shield\n95% increased Energy Shield\n+38% to Cold Resistance\n+21% to Chaos Resistance",
+          "advice": "Energy Shield, cold and chaos resistance."
         },
         {
           "slot": "Gloves",
-          "item": "Rarity: RARE\nCoal Grip\nSirenscale Gloves\nItem Level: 82\n+150 to maximum Life\n+52 to maximum Energy Shield\n88% increased Energy Shield\n+34% to Fire Resistance",
-          "advice": "Life and one resistance."
+          "item": "Rarity: RARE\nCoal Grip\nSirenscale Gloves\nItem Level: 82\nSockets: S\nRune: Greater Storm Rune\n+54 to maximum Energy Shield\n95% increased Energy Shield\n+38% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "Energy Shield, lightning and chaos resistance."
         },
         {
           "slot": "Boots",
-          "item": "Rarity: RARE\nSmoke Trail\nSekhema Sandals\nItem Level: 82\n30% increased Movement Speed\n+148 to maximum Life\n86% increased Energy Shield\n+32% to Cold Resistance\n+32% to Lightning Resistance",
-          "advice": "Movement speed first: you walk everywhere. Then resistances."
+          "item": "Rarity: RARE\nSmoke Trail\nSekhema Sandals\nItem Level: 82\nSockets: S\nRune: Greater Storm Rune\n30% increased Movement Speed\n+54 to maximum Energy Shield\n+38% to Cold Resistance\n+38% to Fire Resistance",
+          "advice": "Movement speed, Energy Shield and two resistances."
         },
         {
           "slot": "Amulet",
-          "item": "Rarity: RARE\nKindled Heart\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+14 to Spirit\n+49 to Spirit\n+130 to maximum Life\n+2 to Level of all Minion Skills\n+15% to all Elemental Resistances\n54% increased Mana Regeneration Rate",
-          "advice": "+2 minion levels and Spirit. +3 needs item level 75."
+          "item": "Rarity: RARE\nKindled Heart\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+14 to Spirit\n+152 to maximum Mana\n42% increased maximum Energy Shield\n+2 to Level of all Spell Skills\n19% increased Cast Speed\n54% increased Mana Regeneration Rate",
+          "advice": "Solar Amulet with +2 to Level of all Spell Skills (from item level 41). One of the three pieces with five modifiers. +3 is an upgrade, not needed."
         },
         {
           "slot": "Ring 1",
-          "item": "Rarity: RARE\nBrand Loop\nRuby Ring\nItem Level: 82\nImplicits: 1\n+28% to Fire Resistance\n+132 to maximum Life\n+140 to maximum Mana\n+20% to Cold Resistance\n52% increased Mana Regeneration Rate\n+20% to Chaos Resistance",
-          "advice": "Ruby Ring for the fire resistance implicit. Add life and whichever resistance is low."
+          "item": "Rarity: RARE\nBrand Loop\nMnemonic Ring\nItem Level: 82\nImplicits: 1\n5% increased maximum Mana\n+152 to maximum Mana\n31% increased Lightning Damage\n19% increased Cast Speed\n54% increased Mana Regeneration Rate\n+38% to Fire Resistance",
+          "advice": "Mnemonic Ring with increased Lightning Damage as the fifth modifier. One of the three pieces with five modifiers."
         },
         {
           "slot": "Ring 2",
-          "item": "Rarity: RARE\nStorm Loop\nTopaz Ring\nItem Level: 82\nImplicits: 1\n+28% to Lightning Resistance\n+128 to maximum Life\n+135 to maximum Mana\n54% increased Mana Regeneration Rate\n+19% to Chaos Resistance",
-          "advice": "A resistance ring with mana or mana regeneration."
+          "item": "Rarity: RARE\nStorm Loop\nMnemonic Ring\nItem Level: 82\nImplicits: 1\n5% increased maximum Mana\n+152 to maximum Mana\n19% increased Cast Speed\n54% increased Mana Regeneration Rate\n+38% to Cold Resistance",
+          "advice": "Mnemonic Ring: mana, Cast Speed, Mana Regeneration Rate and a resistance."
         },
         {
           "slot": "Belt",
-          "item": "Rarity: RARE\nChar Cord\nFine Belt\nItem Level: 82\n+172 to maximum Life\n+110 to maximum Mana\n+26% to Fire Resistance\n+22% to Lightning Resistance\n+21% to Chaos Resistance",
-          "advice": "Life and resistances."
+          "item": "Rarity: RARE\nChar Cord\nFine Belt\nItem Level: 82\nImplicits: 2\nHas 3 Charm Slot\nFlasks gain 0.3 charges per Second\n+114 to maximum Mana\n+165 to maximum Life\n+38% to Lightning Resistance\n+21% to Chaos Resistance",
+          "advice": "Fine Belt: mana, life, lightning and chaos resistance."
         },
         {
-          "slot": "Jewel 28544",
-          "item": "Rarity: RARE\nPack Heart\nDiamond\nItem Level: 80\nMinions have 11% increased maximum Life\nMinions deal 10% increased Damage\nMinions have +8% to all Elemental Resistances",
-          "advice": "A Diamond or Ruby with minion life, minion damage or minion resistances."
+          "slot": "Jewel 61419",
+          "item": "Rarity: RARE\nBone Mote\nSapphire\nItem Level: 82\n15% increased maximum Energy Shield\n10% increased Spell Damage\n3% increased Cast Speed",
+          "advice": "Sapphire jewel in the socket next to Illuminated Crown: Energy Shield, Spell Damage, Cast Speed. One point from the tree."
+        },
+        {
+          "slot": "Flask 1",
+          "item": "Rarity: MAGIC\nUltimate Life Flask\nItem Level: 80",
+          "advice": "Life flask. Your only repair after Bleeding or Poison: nothing else restores life in a fight."
+        },
+        {
+          "slot": "Flask 2",
+          "item": "Rarity: MAGIC\nUltimate Mana Flask\nItem Level: 80",
+          "advice": "Mana flask. It puts you back above 65% mana, which doubles Pyromantic Pact."
+        },
+        {
+          "slot": "Charm 1",
+          "item": "Rarity: MAGIC\nThawing Charm\nItem Level: 70",
+          "advice": "Thawing Charm: removes Freeze by itself."
+        },
+        {
+          "slot": "Charm 2",
+          "item": "Rarity: MAGIC\nStaunching Charm\nItem Level: 70",
+          "advice": "Staunching Charm: stops Bleeding by itself, with 3 seconds of immunity per use. Bleeding goes past Energy Shield to your life."
+        },
+        {
+          "slot": "Charm 3",
+          "item": "Rarity: MAGIC\nAntidote Charm\nItem Level: 70",
+          "advice": "Antidote Charm: stops Poison by itself. Poison goes past Energy Shield to your life."
         }
       ],
+      "config": {},
+      "goal": "One average hit for a normal Tier 15 monster, two for a blue one.",
+      "passive_notes": "A jewel in the socket next to Illuminated Crown, Enhanced Barrier for Energy Shield, then Cremation for more fire damage.",
       "gear_priorities": [
-        "Minion skill levels: +3 sceptre, +2 helmet, +2 amulet. Hound life is 22,812 with these.",
-        "Minions have increased maximum Life on the sceptre and jewels.",
-        "Energy Shield and life: 4,978 and 2,546 listed.",
-        "Mana regeneration only until the Magus stops running dry: 202 per second is listed, and one round of its four spells costs about 178.",
-        "Chaos resistance to 60%."
+        "Staff: more Spell Damage and +4 lightning levels.",
+        "Chaos resistance at 75%.",
+        "Energy Shield.",
+        "Mana and Mana Regeneration Rate."
       ],
       "notes": [
-        "Buttons: 0 in maps, 0-1 on bosses (Command).",
-        "Spirit is 390 with 373 reserved: Raging Spirits, Ravenous Swarm, Withering Presence, the Elemental Weakness aura and five Arsonists.",
-        "Path of Building's damage figure for this build (1,789 per second) is one hound's bite. The ignite, the explosions, Command and the Magus are not modelled.",
-        "For scale, Path of Building's other per-minion figures against a pinnacle boss at this stage, each read with that skill selected. Raging Spirit: 2,237 (up to 10). Skeletal Arsonist: 1,575 (5). Ravenous Swarm with its poison: 2,444 (5). Sceptre Warrior: 910 (2). With three hound bites that is about 50,000 if every minion is attacking.",
-        "By the gem text the hound ignite is 22,812 x 20% x 20% x 2.5, about 2,300 fire damage per second before resistances, Elemental Weakness, Fire Exposure and Withered.",
-        "On a boss, stay within 4 metres and press Command on Summon Infernal Hound. The hound that explodes revives in a few seconds. Nothing else you can press helps.",
-        "Minion resistances are 83% to all three elements and 50% chaos.",
-        "Listed defences: 2,546 life, 4,978 Energy Shield, 60% chaos resistance. Largest physical hit you survive in Path of Building: 8,436."
+        "Buttons: 1 in maps and areas, 2 on bosses (Orb of Storms).",
+        "One Arc hit averages about 59,500 on a normal level 79 monster, which has 24,852 life. Rolls vary widely: about 18% of them survive the first hit.",
+        "The page's opening hit is higher because Path of Building assumes full mana. Ours is the hit after paying for the cast.",
+        "Boss figure, an estimate over 40 seconds: 117,500 with Arc and Orb of Storms, 89,700 with Arc alone. If the Orb's bolts do not take your mana bonuses it is 93,700 instead.",
+        "Mana stays above 65% on any length of fight: 359 regenerated per second against about 332 spent on Arc.",
+        "Pack time: about 1.9 and 1.7 seconds for 12 monsters spread over a 4 metre radius, standing still and walking in, by our simulation.",
+        "Defence: 1,435 life (961 unreserved), 6,910 Energy Shield, 19,511 effective hit pool, largest physical hit 9,696, chaos resistance 75%. No armour, evasion or block.",
+        "For fewer survivors swap Enfeeble for Elemental Weakness in Blasphemy: an 82,000 hit in our draft, and about 12% instead of 18% survive. It does nothing for the boss figure. The page would show an effective hit pool about 9% lower; against normal monsters, which Enfeeble weakens fully, you lose about 18%.",
+        "1 Spirit is left over."
       ],
-      "config": {}
+      "estimates": {
+        "boss_dps": {
+          "value": 117500,
+          "source": "Path of Building readings of this stage against its pinnacle boss, summed over 40 seconds from full mana, no flask, no Shock counted. Arc is held and the Orb recast when its bolts are gone: 9 Orbs, 54 Arc casts, 54 bolts in 40.1 seconds. (54 x 58,930 + 54 x 28,405) / 40.1 = about 117,549. If the bolts do not take the mana bonuses they average 10,660 and the sum is 93,666. Arc alone: 61 x 59,453 / 40.4 = 89,719. The mean hits include the casts below 65% mana. Repeat it with out/infernalist/scratch/orb.py."
+        }
+      }
     }
   ]
 }

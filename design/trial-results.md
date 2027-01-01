@@ -158,6 +158,7 @@ Old figure, then new. Pack: 12 monsters spread over a 4 metre radius at level 90
 | Stormweaver: Comet Season | about 0.2 s at best, one Comet | 0.4 s at best, one Comet | 19,399 at best, 22,372 | 87,958 at best, 102,172 | 1.75 s standing, 1.4-2.2 s walking | 19,762, 19,612 | 1 / 1, 1 / 2 |
 | Ritualist: Stormblood Leaper | 0.13 s, 0.15 s (estimates) | 0.69 s, 0.44 s (estimates) | 16,121, 23,608 | 125,105, 122,113 | 1.8 s standing, 2.8 s walking | 22,015, 21,112 | 1 / 1, 1 / 1 |
 | Martial Artist: Shatterbell | 0.48 s, one hit | 1.45 s, one or two hits | 7,807, 31,400 (estimate) | 30,301, 109,900 (estimate) | 2.9-3.2 s standing, 1.5-1.6 s walking | 16,885, 22,370 | 1 / 1, 2 / 2-4 |
+| Infernalist: Kindled Arc | not computable (one hound 11.41 s), one hit | one hound 23.49 s, two hits | about 6,000, 21,900 (estimates) | about 50,000, 117,500 (estimates) | 1.9 s standing, 1.7 s walking | 16,162, 19,511 | 0 / 0-1, 1 / 2 |
 
 - **Amazon:** with an ordinary spear 88,872 to 98,799 on a level 90 boss, and 121,600 to 135,400 with War Banner over a minute standing still, or 83,000 to 93,000 throwing 70% of the time.
 - **Blood Mage:** with 1 and 2 s of skeleton running per round 20,134 and 18,866 at 65, 101,188 and 93,766 at 90. The old page printed 16,098 and 88,106, which assumed a corpse for every cast.
@@ -168,3 +169,4 @@ Old figure, then new. Pack: 12 monsters spread over a 4 metre radius at level 90
 - **Stormweaver:** the old figures assume every Firestorm bolt hits; simulated, its pack took 9.4 s. Living Bomb adds about 8% at 90 (estimate, not printed). Plain staff 18,561 at 65 and 88,828 at 90; ordinary amulet 82,098. A Shock version gives 111,090 with one Shock, 86,306 without.
 - **Ritualist:** both figure sets leave out bleeding bonuses that only work on critical hits; the old page printed 20,325 and 151,727 with them. 22,889 at 65 and 118,093 at 90 with 0.1 s lost per leap. A respec at 90 gives 0.10 / 0.34 s for slower standing packs.
 - **Martial Artist:** 87,200 at 90 without War Banner, 100,300 on a moving boss, 117,700 if Glory fills while the banner stands (the game text allows it). Without one ice explosion per boss loop about 98,400. Quarterstaff instead of empty hands.
+- **Infernalist:** Arc alone 16,504 at 65 and 89,719 at 90. If the Orb's bolts take no mana bonuses 18,325 and 93,666, or 20,408 and 105,301 with the Lightning Infusion counted. About 18% of normal monsters survive the first hit at 90.

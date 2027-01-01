@@ -1,7 +1,7 @@
 {
- "name": "Ember Pack (endgame)",
+ "name": "Kindled Arc (endgame)",
  "author": "Low-button builds",
- "description": "Three Infernal Hounds set fire to everything near you, a Demon Magus casts your fire spells, and burning enemies explode when they die. You walk.",
+ "description": "Hold Arc. Your mana pool adds fire and lightning to every hit, and a Tier 15 pack falls in about two seconds.",
  "ascendancy": "Witch1",
  "passives": [
   {
@@ -9,14 +9,20 @@
    "weapon_set": 0
   },
   {
-   "id": "intelligence11",
-   "weapon_set": 0,
-   "additional_text": "Allocate Strength"
+   "id": "spells15",
+   "weapon_set": 0
   },
   {
-   "id": "intelligence12",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
+   "id": "spell_criticals2__",
+   "weapon_set": 0
+  },
+  {
+   "id": "spell_criticals1",
+   "weapon_set": 0
+  },
+  {
+   "id": "witch_sorceress_notable1",
+   "weapon_set": 0
   },
   {
    "id": "intelligence13",
@@ -24,35 +30,51 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "witch_sorceress_notable1",
+   "id": "intelligence14",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence15",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence16",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "spells1",
    "weapon_set": 0
   },
   {
-   "id": "cast_speed10",
+   "id": "spells3",
    "weapon_set": 0
   },
   {
-   "id": "cast_speed36_",
+   "id": "spells12",
    "weapon_set": 0
   },
   {
-   "id": "cast_speed15_",
+   "id": "spells33",
    "weapon_set": 0
   },
   {
-   "id": "witch_sorceress_notable2",
+   "id": "intelligence88",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "lightning_penetration8",
    "weapon_set": 0
   },
   {
-   "id": "energy_shield_recovery24",
+   "id": "lightning_penetration10",
    "weapon_set": 0
   },
   {
-   "id": "energy_shield_recovery14",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield_recovery29",
+   "id": "lightning_penetration25",
    "weapon_set": 0
   },
   {
@@ -63,27 +85,240 @@
   {
    "id": "intelligence84",
    "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
+   "additional_text": "Allocate Strength"
   },
   {
-   "id": "intelligence86",
+   "id": "intelligence85",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "minion_defence20",
+   "id": "intelligence79",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes69",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes68",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence62",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "lightning_penetration1",
    "weapon_set": 0
   },
   {
-   "id": "minion_defence12",
+   "id": "lightning_penetration2",
    "weapon_set": 0
   },
   {
-   "id": "minion_defence19",
+   "id": "lightning_penetration3",
    "weapon_set": 0
   },
   {
-   "id": "minion_defence15",
+   "id": "lightning_penetration22_",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration46",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration45",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration50_",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_recovery29",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana18",
+   "weapon_set": 0
+  },
+  {
+   "id": "attributes23",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes24",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes86",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes1",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "projectile_spells1",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Small9",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Notable9",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectile_spells3",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectile_spells9",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectile_spells2",
+   "weapon_set": 0
+  },
+  {
+   "id": "projectile_spells8",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning67_",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning66",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning65__",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning70",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_recovery14",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_recovery24",
+   "weapon_set": 0
+  },
+  {
+   "id": "witch_sorceress_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence60",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence59",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "intelligence58",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "lightning17",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning19",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning20__",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning21",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Small4",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Notable4",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning22",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning29",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence63__",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "attributes61",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "mana34",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana30",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana37",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield12",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield7",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield13",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield34_",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence103",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield44",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield33_",
    "weapon_set": 0
   },
   {
@@ -95,87 +330,85 @@
    "weapon_set": 0
   },
   {
-   "id": "elemental14",
-   "weapon_set": 0
-  },
-  {
-   "id": "cold2",
-   "weapon_set": 0
-  },
-  {
-   "id": "cold34",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence26",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "attributes2",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence27",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence37",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence38",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence2",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "minion_offence18",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_offence19",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence21",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence13",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_offence25",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_offence21_",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence16",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
    "id": "intelligence6",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "AscendancyWitch1Small7",
+   "id": "mana_regeneration15",
    "weapon_set": 0
   },
   {
-   "id": "AscendancyWitch1Notable7",
+   "id": "mana_regeneration24",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration23",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration19",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence35_",
+   "weapon_set": 0,
+   "additional_text": "Allocate Intelligence"
+  },
+  {
+   "id": "spells53",
+   "weapon_set": 0
+  },
+  {
+   "id": "spells55",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence101_",
+   "weapon_set": 0
+  },
+  {
+   "id": "fire_penetration6",
+   "weapon_set": 0
+  },
+  {
+   "id": "fire_penetration8",
+   "weapon_set": 0
+  },
+  {
+   "id": "fire_penetration23_",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield16",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield35",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning51",
+   "weapon_set": 0
+  },
+  {
+   "id": "lightning46",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Small5",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Small2",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield10_",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield37",
    "weapon_set": 0
   },
   {
@@ -199,133 +432,9 @@
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "minion_defence31",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence33",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence35",
-   "weapon_set": 0
-  },
-  {
    "id": "attributes78",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "attributes62",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "minion_reservation11",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_reservation12",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_reservation13_",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_reservation15_",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_reservation16",
-   "weapon_set": 0
-  },
-  {
-   "id": "mana18",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence57",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence56",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence45",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "AscendancyWitch1Small10",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyWitch1Notable10",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_offence35",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_offence16",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence49",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "attributes53",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence76",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "attributes79",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "companions43",
-   "weapon_set": 0
-  },
-  {
-   "id": "companions44",
-   "weapon_set": 0
-  },
-  {
-   "id": "companions50",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence6",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence7",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_offence40",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield11",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield37",
-   "weapon_set": 0
   },
   {
    "id": "energy_shield29",
@@ -336,274 +445,181 @@
    "weapon_set": 0
   },
   {
-   "id": "intelligence58",
+   "id": "attributes56",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "intelligence59",
+   "id": "evasion_and_energy_shield20",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield18",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion_and_energy_shield12_",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Small1",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyWitch1Notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "jewel_slot1972",
+   "weapon_set": 0
+  },
+  {
+   "id": "intelligence45",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "minion_defence28",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence30",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence42",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_offence17",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_offence39",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence48",
+   "id": "intelligence54",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "minion_defence32",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence24",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence36_",
-   "weapon_set": 0
-  },
-  {
-   "id": "life_recoup3",
-   "weapon_set": 0
-  },
-  {
-   "id": "life_recoup4__",
-   "weapon_set": 0
-  },
-  {
-   "id": "life_recoup13",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence18",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence9",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyWitch1Small11",
-   "weapon_set": 0
-  },
-  {
-   "id": "AscendancyWitch1Notable11_",
-   "weapon_set": 0
-  },
-  {
-   "id": "intelligence102",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield46_",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield33_",
-   "weapon_set": 0
-  },
-  {
-   "id": "auras8",
-   "weapon_set": 0
-  },
-  {
-   "id": "auras6",
-   "weapon_set": 0
-  },
-  {
-   "id": "auras19",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield12",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield16",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield35",
-   "weapon_set": 0
-  },
-  {
-   "id": "energy_shield27",
-   "weapon_set": 0
-  },
-  {
-   "id": "jewel_slot2006",
-   "weapon_set": 0
-  },
-  {
-   "id": "attributes14",
+   "id": "intelligence53_",
    "weapon_set": 0,
    "additional_text": "Allocate Intelligence"
   },
   {
-   "id": "attributes13",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "AscendancyWitch1Small4",
+   "id": "energy_shield24",
    "weapon_set": 0
   },
   {
-   "id": "AscendancyWitch1Notable4",
+   "id": "energy_shield23",
    "weapon_set": 0
   },
   {
-   "id": "attributes83",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "intelligence51",
-   "weapon_set": 0,
-   "additional_text": "Allocate Intelligence"
-  },
-  {
-   "id": "minion_offence7",
+   "id": "energy_shield36",
    "weapon_set": 0
   },
   {
-   "id": "minion_offence9",
+   "id": "fire13",
    "weapon_set": 0
   },
   {
-   "id": "minion_defence11__",
+   "id": "fire18",
    "weapon_set": 0
   },
   {
-   "id": "minion_offence11",
+   "id": "fire_penetration10",
    "weapon_set": 0
   },
   {
-   "id": "minion_offence12_",
+   "id": "fire_penetration11_",
    "weapon_set": 0
   },
   {
-   "id": "minion_offence14",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence8",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence10",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence17",
-   "weapon_set": 0
-  },
-  {
-   "id": "minion_defence16",
+   "id": "fire_penetration24",
    "weapon_set": 0
   }
  ],
  "skills": [
   {
-   "id": "Metadata/Items/Gem/SkillGemRagingSpirits",
-   "additional_text": "Level 19. Automatic. Fifth socket, opened with a Perfect Jeweller's Orb: Minion Mastery. Path of Building shows 2,237 damage per second for each spirit against a pinnacle boss.",
+   "id": "Metadata/Items/Gems/SkillGemArc",
+   "additional_text": "Level 20. Hold it. Fifth socket: Considered Casting. Until then run the other four.",
    "support_skills": [
-    "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
-    "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+    "Metadata/Items/Gems/SupportGemControlledDestruction",
+    "Metadata/Items/Gem/SupportGemConsideredCasting",
+    "Metadata/Items/Gem/SupportGemDeliberation",
     "Metadata/Items/Gems/SupportGemElementalFocus",
-    "Metadata/Items/Gems/SupportGemMartialTempoTwo",
-    "Metadata/Items/Gems/SupportGemMinionMastery"
+    "Metadata/Items/Gems/SupportGemInspirationTwo"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemOrbOfStorms",
+   "additional_text": "Level 20. Cast it near the boss, then hold Arc within 3.6 metres of it. Each Arc makes it fire one bolt; cast it again after 6 bolts, about every 4 seconds. Adds about 31% boss damage by our estimate.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemElementalFocus",
+    "Metadata/Items/Gem/SupportGemDeliberation",
+    "Metadata/Items/Gems/SupportGemControlledDestruction",
+    "Metadata/Items/Gem/SupportGemConsideredCasting",
+    "Metadata/Items/Gems/SupportGemInspirationTwo"
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemArchmage",
+   "additional_text": "Level 20. Automatic. Costs 100 Spirit. Adds lightning damage to your spells from your maximum mana, and raises their cost.",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemClarity"
    ]
   },
   {
    "id": "Metadata/Items/Gems/SkillGemBlasphemy",
-   "additional_text": "Level 19. Automatic aura, 60 Spirit. Elemental Weakness lowers the resistances of enemies near you. Magnified Area II widens the aura; Path of Building reserves no extra Spirit for it.",
+   "additional_text": "Level 20. Automatic. Enemies near you deal less damage.",
    "support_skills": [
+    "Metadata/Items/Gem/SupportGemRitualisticCurse",
     "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
-   "additional_text": "Level 19. Automatic. 34 Spirit with Lord of Horrors, with Minion Mastery.",
-   "support_skills": [
-    "Metadata/Items/Gems/SupportGemMinionMastery"
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
-   "additional_text": "Level 19. Automatic aura, 30 Spirit. Holds about 4 Withered stacks on enemies in your Presence: 20% increased damage over time taken. First to drop if Spirit is short."
-  },
-  {
-   "id": "Metadata/Items/Gems/SkillGemSkeletalArsonist",
-   "additional_text": "Level 19. Automatic. Five Arsonists. Minion Mastery replaces Elemental Army: gear and tree already hold their resistances at 83%.",
-   "support_skills": [
-    "Metadata/Items/Gem/SupportGemLastGasp",
-    "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
-    "Metadata/Items/Gems/SupportGemElementalFocus",
-    "Metadata/Items/Gems/SupportGemMinionMastery"
    ]
   }
  ],
  "inventory_slots": [
   {
    "inventory_id": "Weapon1",
-   "additional_text": "<yellow>{<b>{Hallowed Sceptre}}\n<grey>{Grants Skill: Level 19 Skeletal Warrior Minion}\n<grey>{+3 to Level of all Minion Skills}\n<grey>{57% increased Spirit}\n<grey>{Allies in your Presence deal 80% increased Damage}\n<grey>{Minions have 46% increased maximum Life}\n<grey>{Allies in your Presence have +14% to all Elemental Resistances}\n\nThe build's one chase item. Minion levels first, then increased Spirit, minion life, and Allies in your Presence deal increased Damage."
-  },
-  {
-   "inventory_id": "Offhand1",
-   "additional_text": "<yellow>{<b>{Tasalian Focus}}\n<grey>{+84 to maximum Energy Shield}\n<grey>{92% increased Energy Shield}\n<grey>{+130 to maximum Mana}\n<grey>{+32% to Fire Resistance}\n<grey>{+34% to Lightning Resistance}\n\nAny focus with Energy Shield and two resistances."
-  },
-  {
-   "inventory_id": "Helm1",
-   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+162 to maximum Life}\n<grey>{+66 to maximum Energy Shield}\n<grey>{85% increased Energy Shield}\n<grey>{+32% to Cold Resistance}\n\n+2 to Level of all Minion Skills rolls on helmets from item level 41."
+   "additional_text": "<yellow>{<b>{Paralysing Staff}}\n<grey>{Grants Skill: Level 20 Enervating Nova}\n<grey>{71% more Spell Damage}\n<grey>{+4 to Level of all Lightning Spell Skills}\n<grey>{35% increased Cast Speed}\n\nThe same staff as in early maps. With +3 levels instead of +4 the hit is about 52,400 and the boss figure about 103,700, so a +3 staff is a good fallback."
   },
   {
    "inventory_id": "BodyArmour1",
-   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+55 to Spirit}\n<grey>{+185 to maximum Life}\n<grey>{95% increased Energy Shield}\n<grey>{+34% to Cold Resistance}\n<grey>{+28 to Intelligence}\n\nEnergy Shield robe with life and a resistance. + to Spirit can roll from level 16."
+   "additional_text": "<yellow>{<b>{Vile Robe}}\n<grey>{+85 to maximum Energy Shield}\n<grey>{95% increased Energy Shield}\n<grey>{+57 to Spirit}\n<grey>{+38% to Fire Resistance}\n<grey>{+21% to Chaos Resistance}\n\nTwo Energy Shield prefixes, Spirit, fire and chaos resistance. One of the three pieces with five modifiers."
+  },
+  {
+   "inventory_id": "Helm1",
+   "additional_text": "<yellow>{<b>{Ancestral Tiara}}\n<grey>{+66 to maximum Energy Shield}\n<grey>{95% increased Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+21% to Chaos Resistance}\n\nEnergy Shield, cold and chaos resistance."
   },
   {
    "inventory_id": "Gloves1",
-   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+150 to maximum Life}\n<grey>{+52 to maximum Energy Shield}\n<grey>{88% increased Energy Shield}\n<grey>{+34% to Fire Resistance}\n\nLife and one resistance."
+   "additional_text": "<yellow>{<b>{Sirenscale Gloves}}\n<grey>{+54 to maximum Energy Shield}\n<grey>{95% increased Energy Shield}\n<grey>{+38% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nEnergy Shield, lightning and chaos resistance."
   },
   {
    "inventory_id": "Boots1",
-   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+148 to maximum Life}\n<grey>{86% increased Energy Shield}\n<grey>{+32% to Cold Resistance}\n<grey>{+32% to Lightning Resistance}\n\nMovement speed first: you walk everywhere. Then resistances."
+   "additional_text": "<yellow>{<b>{Sekhema Sandals}}\n<grey>{30% increased Movement Speed}\n<grey>{+54 to maximum Energy Shield}\n<grey>{+38% to Cold Resistance}\n<grey>{+38% to Fire Resistance}\n\nMovement speed, Energy Shield and two resistances."
   },
   {
    "inventory_id": "Amulet1",
-   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+14 to Spirit}\n<grey>{+49 to Spirit}\n<grey>{+130 to maximum Life}\n<grey>{+2 to Level of all Minion Skills}\n<grey>{+15% to all Elemental Resistances}\n<grey>{54% increased Mana Regeneration Rate}\n\n+2 minion levels and Spirit. +3 needs item level 75."
+   "additional_text": "<yellow>{<b>{Solar Amulet}}\n<grey>{+14 to Spirit}\n<grey>{+152 to maximum Mana}\n<grey>{42% increased maximum Energy Shield}\n<grey>{+2 to Level of all Spell Skills}\n<grey>{19% increased Cast Speed}\n<grey>{54% increased Mana Regeneration Rate}\n\nSolar Amulet with +2 to Level of all Spell Skills (from item level 41). One of the three pieces with five modifiers. +3 is an upgrade, not needed."
   },
   {
    "inventory_id": "Ring1",
-   "additional_text": "<yellow>{<b>{Ruby Ring}}\n<grey>{+28% to Fire Resistance}\n<grey>{+132 to maximum Life}\n<grey>{+140 to maximum Mana}\n<grey>{+20% to Cold Resistance}\n<grey>{52% increased Mana Regeneration Rate}\n<grey>{+20% to Chaos Resistance}\n\nRuby Ring for the fire resistance implicit. Add life and whichever resistance is low."
+   "additional_text": "<yellow>{<b>{Mnemonic Ring}}\n<grey>{5% increased maximum Mana}\n<grey>{+152 to maximum Mana}\n<grey>{31% increased Lightning Damage}\n<grey>{19% increased Cast Speed}\n<grey>{54% increased Mana Regeneration Rate}\n<grey>{+38% to Fire Resistance}\n\nMnemonic Ring with increased Lightning Damage as the fifth modifier. One of the three pieces with five modifiers."
   },
   {
    "inventory_id": "Ring2",
-   "additional_text": "<yellow>{<b>{Topaz Ring}}\n<grey>{+28% to Lightning Resistance}\n<grey>{+128 to maximum Life}\n<grey>{+135 to maximum Mana}\n<grey>{54% increased Mana Regeneration Rate}\n<grey>{+19% to Chaos Resistance}\n\nA resistance ring with mana or mana regeneration."
+   "additional_text": "<yellow>{<b>{Mnemonic Ring}}\n<grey>{5% increased maximum Mana}\n<grey>{+152 to maximum Mana}\n<grey>{19% increased Cast Speed}\n<grey>{54% increased Mana Regeneration Rate}\n<grey>{+38% to Cold Resistance}\n\nMnemonic Ring: mana, Cast Speed, Mana Regeneration Rate and a resistance."
   },
   {
    "inventory_id": "Belt1",
-   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{+172 to maximum Life}\n<grey>{+110 to maximum Mana}\n<grey>{+26% to Fire Resistance}\n<grey>{+22% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nLife and resistances."
+   "additional_text": "<yellow>{<b>{Fine Belt}}\n<grey>{Has 3 Charm Slot}\n<grey>{Flasks gain 0.3 charges per Second}\n<grey>{+114 to maximum Mana}\n<grey>{+165 to maximum Life}\n<grey>{+38% to Lightning Resistance}\n<grey>{+21% to Chaos Resistance}\n\nFine Belt: mana, life, lightning and chaos resistance."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Ultimate Life Flask}}\n\nLife flask. Your only repair after Bleeding or Poison: nothing else restores life in a fight."
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Ultimate Mana Flask}}\n\nMana flask. It puts you back above 65% mana, which doubles Pyromantic Pact.",
+   "slot_x": 1
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Thawing Charm}}\n\nThawing Charm: removes Freeze by itself.",
+   "slot_x": 2
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Staunching Charm}}\n\nStaunching Charm: stops Bleeding by itself, with 3 seconds of immunity per use. Bleeding goes past Energy Shield to your life.",
+   "slot_x": 3
+  },
+  {
+   "inventory_id": "Flask1",
+   "additional_text": "<blue>{<b>{Antidote Charm}}\n\nAntidote Charm: stops Poison by itself. Poison goes past Energy Shield to your life.",
+   "slot_x": 4
   }
  ]
 }
