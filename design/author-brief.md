@@ -85,7 +85,9 @@ modifier limits in `tools/AUTHORING.md` hold at every stage.
 
 ## The other builds
 
-Your build must play differently from these. This is each one's main engine:
+Your build must play differently from these. This is each one's main engine. Invoker, Witchhunter
+and Smith of Kitava are missing because they are being reworked now; your own brief says what
+each used to be.
 
 - Infiltrator: Null Trap and Fire Trap thrown by hand; on bosses Fire Trap detonates Poison Trap clouds.
 - Lich: held Hexblast, detonating the curses of Blasphemy auras, with Withering Presence.
@@ -94,11 +96,8 @@ Your build must play differently from these. This is each one's main engine:
 - Infernalist: Infernal Hounds, Demon Magus, Raging Spirits.
 - Oracle: Ancestral Warrior Totems with Earthquake.
 - Knight: Leap Slam with a maul on packs, Sunder on bosses, a Squire beside.
-- Witchhunter: a held crossbow attack, Zealous Inquisition explosions.
-- Invoker: Comet from Cast on Minion Death, fed by burning Skeletal Warriors.
 - Deadeye: Bow Shot, Freezing Mark, Mirage Deadeye with Ice Shot, Herald of Ice.
 - Spirit Walker: Wild Protector and two tamed beasts.
-- Smith of Kitava: Cyclone with a two-hand sword, Manifest Weapon.
 - Stormweaver: three Firestorms, Elemental Storms.
 - Titan: Furious Slam as a bear.
 - Blood Mage: Detonate Dead on its own Skeletal Warriors.
@@ -172,6 +171,22 @@ Skills and damage:
 - **A layer in the tagline that adds little.** Put a number on every automatic layer (its
   share of the damage on a boss and in a map). Drop a layer that does not earn its ascendancy
   points or Spirit, and do not advertise a small extra.
+
+- **Ignored cooldowns.** Every figure respects every cooldown, including that of an Ignite or an
+  explosion that only a skill on cooldown can cause.
+- **One use read as a rate.** For a skill whose damage Path of Building shows per use, divide by
+  the real time per use yourself.
+- **One dead monster is not a dead pack.** State the time from key press to dead pack for 12
+  monsters spread over a 4 metre radius, with ordinary aim, from the skill's real shape and
+  size. Aim for about 2 seconds at level 90, and give it for levels 65 and 78 too. A delayed
+  second hit, such as an Aftershock, does not count as an immediate kill. Damage far above a
+  monster's life is better spent on speed or area.
+- **Unproven upkeep or interactions.** Count nothing unproven towards a target. Give it in the
+  text as a bonus.
+- **A moving boss.** The checked boss figure assumes the boss stands still. Give the figure for a
+  moving one in the text.
+- **Running out of Mana.** State for each stage how many seconds of a boss fight the Mana lasts
+  without a flask, and whether clearing packs back to back empties it.
 
 Items and tree:
 
