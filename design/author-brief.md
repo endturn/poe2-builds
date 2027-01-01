@@ -91,7 +91,7 @@ old engine may be in the list too: you may keep it.
 - Infiltrator: Null Trap and Fire Trap thrown by hand; on bosses Fire Trap detonates Poison Trap clouds.
 - Lich: held Hexblast, detonating the curses of Blasphemy auras, with Withering Presence.
 - Acolyte of Chayula: Storm Wave with a quarterstaff, Falling Thunder up close, War Banner on bosses.
-- Martial Artist: in work.
+- Martial Artist: Shattering Palm and Tempest Bell with a quarterstaff.
 - Infernalist: in work.
 - Oracle: in work.
 - Knight: Leap Slam with a maul on packs, Sunder on bosses, a Squire beside.
@@ -101,7 +101,7 @@ old engine may be in the list too: you may keep it.
 - Amazon: held Spear Throw with chaining, accuracy turned into damage.
 - Titan: Furious Slam as a bear.
 - Blood Mage: Detonate Dead on its own skeletons.
-- Deadeye: Bow Shot, Freezing Mark, Mirage Deadeye with Ice Shot, Herald of Ice.
+- Deadeye: in work.
 - Spirit Walker: Wild Protector and two tamed beasts.
 - Stormweaver: hand-cast Comet whose cold hits Shock, Elemental Storms.
 - Tactician: Ravenous Swarm, Wolf Pack and Skeletal Brutes.
@@ -204,6 +204,10 @@ Items and tree:
 - **Gear over the limits.** Count the modifier lines after the implicits on every Rare at
   every stage: 3 in the campaign, 4 in early maps, 5 in late maps and not all top tier. If two
   lines are one hybrid modifier, say so in your report with the page you read it on.
+- **A weapon that carries the target.** Four drafts met the boss target only with a lucky weapon.
+  List one an ordinary self-found player can hope for (two good prefixes, middling rolls, one
+  useful suffix), meet the targets with it, and show the lucky one only as an upgrade with its
+  figures. Aim for about 10% margin on the boss targets.
 - **Too lucky at level 90.** A self-found player has five chosen modifiers on two or three
   pieces, not on all of them. Put the rest in `endgame.upgrades` with the figure they add.
 - **Unspent passive points.** Every stage spends all its points, on nodes that stay in the
