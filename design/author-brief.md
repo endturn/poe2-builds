@@ -85,8 +85,8 @@ modifier limits in `tools/AUTHORING.md` hold at every stage.
 
 ## The other builds
 
-Your build must play differently from these. This is each one's main engine. A build that is
-being reworked beside yours may be missing; your own brief names it.
+Your build must play differently from these. This is each one's main engine. Your own build's
+old engine may be in the list too: you may keep it.
 
 - Infiltrator: Null Trap and Fire Trap thrown by hand; on bosses Fire Trap detonates Poison Trap clouds.
 - Lich: held Hexblast, detonating the curses of Blasphemy auras, with Withering Presence.
@@ -98,6 +98,9 @@ being reworked beside yours may be missing; your own brief names it.
 - Invoker: Gathering Storm with a quarterstaff, released with Perfect Timing.
 - Witchhunter: held Rapid Shot with a crossbow, chaining bolts.
 - Smith of Kitava: Temper Weapon charges, Mace Strike and Combust explosions.
+- Amazon: held Spear Throw with chaining, accuracy turned into damage.
+- Titan: Furious Slam as a bear (in work).
+- Blood Mage: Detonate Dead on its own skeletons (in work).
 - Deadeye: Bow Shot, Freezing Mark, Mirage Deadeye with Ice Shot, Herald of Ice.
 - Spirit Walker: Wild Protector and two tamed beasts.
 - Stormweaver: three Firestorms, Elemental Storms.
