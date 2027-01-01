@@ -156,6 +156,7 @@ Old figure, then new. Pack: 12 monsters spread over a 4 metre radius at level 90
 | Master at Arms: Stampede and Aftershock | about 10,000 at once and 62,084 after 2.4 s, one charge | not measured, two charges | 12,176, 25,642 | 55,260, 115,818 (estimate) | 1.7-2.3 s | 21,034, 22,574 | 1 / 1, 1 / 1-3 |
 | Gemling Legionnaire: Breach Loader | 0.18 s at best, one bolt | 0.53 s at best, two bolts | 17,623 at best, 23,100 (estimate) | 89,266 at best, 107,900 (estimate) | 1.7-2.1 s | 27,761, 22,131 | 1 / 1, 1 / 4 |
 | Stormweaver: Comet Season | about 0.2 s at best, one Comet | 0.4 s at best, one Comet | 19,399 at best, 22,372 | 87,958 at best, 102,172 | 1.75 s standing, 1.4-2.2 s walking | 19,762, 19,612 | 1 / 1, 1 / 2 |
+| Ritualist: Stormblood Leaper | 0.13 s, 0.15 s (estimates) | 0.69 s, 0.44 s (estimates) | 16,121, 23,608 | 125,105, 122,113 | 1.8 s standing, 2.8 s walking | 22,015, 21,112 | 1 / 1, 1 / 1 |
 
 - **Amazon:** with an ordinary spear 88,872 to 98,799 on a level 90 boss, and 121,600 to 135,400 with War Banner over a minute standing still, or 83,000 to 93,000 throwing 70% of the time.
 - **Blood Mage:** with 1 and 2 s of skeleton running per round 20,134 and 18,866 at 65, 101,188 and 93,766 at 90. The old page printed 16,098 and 88,106, which assumed a corpse for every cast.
@@ -164,3 +165,4 @@ Old figure, then new. Pack: 12 monsters spread over a 4 metre radius at level 90
 - **Master at Arms:** 95,157 at 90 without War Banner. A moving boss takes 55,982 with Leap Slam from within 1 m, 30,000 to 48,000 with Stampede. Without the Conviction mastery the hit is 43,023.
 - **Gemling Legionnaire:** at 90 holding Explosive Shot alone 64,100, three buttons 98,900. One step weaker crossbow: hit 35,413, boss 94,500. The old Oil Barrage figure could have been as low as 28,122; the data does not settle its pace.
 - **Stormweaver:** the old figures assume every Firestorm bolt hits; simulated, its pack took 9.4 s. Living Bomb adds about 8% at 90 (estimate, not printed). Plain staff 18,561 at 65 and 88,828 at 90; ordinary amulet 82,098. A Shock version gives 111,090 with one Shock, 86,306 without.
+- **Ritualist:** both figure sets leave out bleeding bonuses that only work on critical hits; the old page printed 20,325 and 151,727 with them. 22,889 at 65 and 118,093 at 90 with 0.1 s lost per leap. A respec at 90 gives 0.10 / 0.34 s for slower standing packs.
