@@ -93,7 +93,7 @@ old engine may be in the list too: you may keep it.
 - Acolyte of Chayula: Storm Wave with a quarterstaff, Falling Thunder up close, War Banner on bosses.
 - Martial Artist: Shattering Palm and Tempest Bell with a quarterstaff.
 - Infernalist: held Arc fed by mana (Archmage, Pyromantic Pact), Orb of Storms on bosses.
-- Oracle: Rolling Magma as a wyvern, Flame Breath and Rend on bosses.
+- Oracle: Rolling Magma as a wyvern, Flame Breath on bosses.
 - Knight: Leap Slam with a maul on packs, Sunder on bosses, a Squire beside.
 - Invoker: Gathering Storm with a quarterstaff, released with Perfect Timing.
 - Witchhunter: held Rapid Shot with a crossbow, chaining bolts.
@@ -105,7 +105,7 @@ old engine may be in the list too: you may keep it.
 - Spirit Walker: Wild Protector and two tamed beasts.
 - Stormweaver: hand-cast Comet whose cold hits Shock, Elemental Storms.
 - Tactician: Supporting Fire on command (Unleash Hell!), with minions between volleys.
-- Chronomancer: in work (slowed Ball Lightning until now).
+- Chronomancer: held Flameblast centred on Solar Orb, Inevitable Agony on bosses.
 - Warbringer: Shield Wall shattered by Fortifying Cry, Shield Wave.
 - Ritualist: Thunderous Leap, bleeding from lightning.
 - Assassin: in work (Shadow Assault with Shades until now).
@@ -113,7 +113,7 @@ old engine may be in the list too: you may keep it.
 - Master at Arms: Stampede with a two-hand mace, Earthquake on bosses.
 - Shaman: in work (nineteen Skeletal Snipers until now).
 - Disciple of Varashta: Reap from a Reaping Staff.
-- Pathfinder: eight kinds of Spirit-reserved skeletons.
+- Pathfinder: in work (eight kinds of Spirit-reserved skeletons until now).
 
 Do not open or edit the files of the other builds in work.
 
