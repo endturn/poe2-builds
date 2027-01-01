@@ -110,7 +110,7 @@ old engine may be in the list too: you may keep it.
 - Ritualist: Thunderous Leap, bleeding from lightning.
 - Assassin: Shadow Assault with seven Shades.
 - Gemling Legionnaire: Explosive Shot with a crossbow, Explosive Grenades on bosses.
-- Master at Arms: in work.
+- Master at Arms: Stampede with a two-hand mace, Earthquake on bosses.
 - Shaman: nineteen Skeletal Snipers.
 - Disciple of Varashta: Reap from a Reaping Staff.
 - Pathfinder: eight kinds of Spirit-reserved skeletons.
