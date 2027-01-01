@@ -11,7 +11,7 @@ Working notes for whoever picks this up next. Every ascendancy now has a publish
 
 ## Damage-first rework
 
-The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Acolyte of Chayula, Knight and Warbringer are reworked and published. The reworked Lich (Curse Breaker) is finished but held back on local branch `lich-curse-breaker` until someone tests it at level 41. The other 21 have not been reworked. Check a build with `tools/check_targets.py <slug>`.
+The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight and Warbringer are reworked and published. The other 21 have not been reworked. Check a build with `tools/check_targets.py <slug>`.
 
 ## Builds
 
@@ -20,7 +20,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 | Build | State |
 |---|---|
 | infiltrator (Gas and Spark) | Published. Reworked for damage on 2026-12-31 |
-| lich (Curse Walker) | Published (the old guide). Its rework, Curse Breaker, is held back: it rests on Hexblast detonating Blasphemy curses, untested in 1.0 |
+| lich (Curse Breaker) | Published. Reworked for damage on 2026-12-31. A guild member confirmed that Hexblast detonates Blasphemy curses; how fast a used-up curse returns is unknown, and the boss figures depend on it |
 | martial-artist (Bell Ringer) | Published |
 | acolyte-of-chayula (Purple Fissure) | Published. Reworked for damage on 2026-12-31 |
 | infernalist (Ember Pack) | Published. The review found it is a variant of the ladder's standard Infernalist, not an original chassis; the guide says so |

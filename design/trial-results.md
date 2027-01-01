@@ -1,7 +1,5 @@
 # Trial results: Infiltrator, Lich, Acolyte of Chayula
 
-The reworked Lich is not published yet: the site keeps the old Lich guide until someone confirms at level 41 that Hexblast detonates Blasphemy curses. The Lich figures below are for the unpublished rework.
-
 2026-12-31. Old and new specs were compiled with the same compiler. Nothing has been play-tested.
 
 | | Infiltrator old | new | Lich old | new | Acolyte old | new |
@@ -32,7 +30,7 @@ The old figures leave out what Path of Building cannot compute: the Infiltrator'
 
 Bold figures are under the target.
 
-- **Lich:** nobody knows how long a Blasphemy curse takes to return after Hexblast uses it up. The full level 90 figure needs each back within 0.92 s. The whole build also rests on Hexblast working on Blasphemy curses, which nobody has confirmed in 1.0.
+- **Lich:** nobody knows how long a Blasphemy curse takes to return after Hexblast uses it up. The full level 90 figure needs each back within 0.92 s. A guild member has confirmed that Hexblast works on Blasphemy curses, without the bonus for a half-expired curse, which no figure here includes.
 - **Infiltrator, pace:** a wide pack (12 monsters over a 4 metre radius) takes about 2 seconds with ordinary aim, by our simulation. The first explosion comes about 0.83 s after the press. The one-hit kill in the table does not include either.
 
 ## The other 23 builds
