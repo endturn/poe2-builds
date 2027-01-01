@@ -11,7 +11,7 @@ Working notes for whoever picks this up next. Every ascendancy now has a publish
 
 ## Damage-first rework
 
-The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter, Smith of Kitava, Amazon, Blood Mage, Titan, Disciple of Varashta, Master at Arms, Gemling Legionnaire, Stormweaver and Ritualist are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
+The rules changed on 2026-12-31: see `design/` (design, plan, author brief, trial results). Infiltrator, Lich, Acolyte of Chayula, Knight, Warbringer, Invoker, Witchhunter, Smith of Kitava, Amazon, Blood Mage, Titan, Disciple of Varashta, Master at Arms, Gemling Legionnaire, Stormweaver, Ritualist and Martial Artist are reworked and published. The others are being reworked three at a time. Check a build with `tools/check_targets.py <slug>`.
 
 ## Builds
 
@@ -21,7 +21,7 @@ The rules changed on 2026-12-31: see `design/` (design, plan, author brief, tria
 |---|---|
 | infiltrator (Gas and Spark) | Published. Reworked for damage on 2026-12-31 |
 | lich (Curse Breaker) | Published. Reworked for damage on 2026-12-31. A guild member confirmed that Hexblast detonates Blasphemy curses; how fast a used-up curse returns is unknown, and the boss figures depend on it |
-| martial-artist (Bell Ringer) | Published |
+| martial-artist (Shatterbell) | Published. Reworked for damage on 2027-01-01. Boss figures are estimates with four buttons and a cautious War Banner count; whether ice chains between monsters is untested |
 | acolyte-of-chayula (Purple Fissure) | Published. Reworked for damage on 2026-12-31 |
 | infernalist (Ember Pack) | Published. The review found it is a variant of the ladder's standard Infernalist, not an original chassis; the guide says so |
 | oracle (Totem Grove Oracle) | Published. One button from level 52; a two-button mace character before that |
