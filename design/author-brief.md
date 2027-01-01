@@ -104,14 +104,14 @@ old engine may be in the list too: you may keep it.
 - Deadeye: Lightning Arrow on packs, perfectly timed Snipe on bosses.
 - Spirit Walker: Wild Protector and two tamed beasts.
 - Stormweaver: hand-cast Comet whose cold hits Shock, Elemental Storms.
-- Tactician: in work (swarms, wolves and Brutes until now).
+- Tactician: Supporting Fire on command (Unleash Hell!), with minions between volleys.
 - Chronomancer: in work (slowed Ball Lightning until now).
 - Warbringer: Shield Wall shattered by Fortifying Cry, Shield Wave.
 - Ritualist: Thunderous Leap, bleeding from lightning.
 - Assassin: in work (Shadow Assault with Shades until now).
 - Gemling Legionnaire: Explosive Shot with a crossbow, Explosive Grenades on bosses.
 - Master at Arms: Stampede with a two-hand mace, Earthquake on bosses.
-- Shaman: nineteen Skeletal Snipers.
+- Shaman: in work (nineteen Skeletal Snipers until now).
 - Disciple of Varashta: Reap from a Reaping Staff.
 - Pathfinder: eight kinds of Spirit-reserved skeletons.
 
