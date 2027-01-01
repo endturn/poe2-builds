@@ -161,6 +161,7 @@ Old figure, then new. Pack: 12 monsters spread over a 4 metre radius at level 90
 | Infernalist: Kindled Arc | not computable (one hound 11.41 s), one hit | one hound 23.49 s, two hits | about 6,000, 21,900 (estimates) | about 50,000, 117,500 (estimates) | 1.9 s standing, 1.7 s walking | 16,162, 19,511 | 0 / 0-1, 1 / 2 |
 | Oracle: Ember Wyrm | not computable, one hit | not computable, two hits | about 25,600 at best, 21,772 (estimates) | about 105,000 at best, 111,302 (estimates) | 1.9-2.6 s standing, 1.2 s walking | 10,733, 19,522 | 1 / 1, 1 / 1-2 |
 | Chronomancer: Sundial | one orb 0.60 s, one hit | one orb 1.20 s, one hit | 7,834, 43,527 (estimate) | 56,937, 138,541 (estimate) | 1.8 s with the orb, 1.5 s walking | 35,200, 34,395 | 1 / 1, 2 / 3 |
+| Tactician: Fire Mission | one swarm 2.22 s, one volley | one swarm 4.44 s, two volleys at most | 23,091, 56,500 (estimate) | 112,809, 180,000 (estimate) | 1.6-2.3 s for a fresh command, 2.0-2.4 s for packs every 3 s | 45,891, 18,861 | 0 / 0, 1 / 1 |
 
 - **Amazon:** with an ordinary spear 88,872 to 98,799 on a level 90 boss, and 121,600 to 135,400 with War Banner over a minute standing still, or 83,000 to 93,000 throwing 70% of the time.
 - **Blood Mage:** with 1 and 2 s of skeleton running per round 20,134 and 18,866 at 65, 101,188 and 93,766 at 90. The old page printed 16,098 and 88,106, which assumed a corpse for every cast.
@@ -174,3 +175,4 @@ Old figure, then new. Pack: 12 monsters spread over a 4 metre radius at level 90
 - **Infernalist:** Arc alone 16,504 at 65 and 89,719 at 90. If the Orb's bolts take no mana bonuses 18,325 and 93,666, or 20,408 and 105,301 with the Lightning Infusion counted. About 18% of normal monsters survive the first hit at 90.
 - **Oracle:** with Rend between breaths 25,667 and 130,605. Out of the fire 1 s in 4: 16,329 and 83,477 with Flame Breath alone. Without Rage a hit at 90 is 33,622. The Multishot gain in Acts 1 and 2 needs each ball to hit the same monster, which is unproven.
 - **Chronomancer:** one blast in four lost 32,645 at 65 and 103,906 at 90; 39,686 and 126,317 if each stage is worth less. Hit pool without Phased Form 10,112 at 65 and 23,994 at 90. Cast Speed raises Flameblast's cost, which Path of Building leaves out.
+- **Tactician:** the command returns every 3.7 s from Act 5 on. Ten packs met every 3 s: 1.9-2.1 s at 65, 2.2-2.6 at 78, 2.0-2.4 at 90, if they walk at you; 2.5-3.2 s if they stand still. Boss at 90 without overlap 180,000, with it 196,587, moving 125,600-142,000. Weaker gear: volley 40,602.
