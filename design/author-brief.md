@@ -99,8 +99,8 @@ old engine may be in the list too: you may keep it.
 - Witchhunter: held Rapid Shot with a crossbow, chaining bolts.
 - Smith of Kitava: Temper Weapon charges, Mace Strike and Combust explosions.
 - Amazon: held Spear Throw with chaining, accuracy turned into damage.
-- Titan: Furious Slam as a bear (in work).
-- Blood Mage: Detonate Dead on its own skeletons (in work).
+- Titan: Furious Slam as a bear.
+- Blood Mage: Detonate Dead on its own skeletons.
 - Deadeye: Bow Shot, Freezing Mark, Mirage Deadeye with Ice Shot, Herald of Ice.
 - Spirit Walker: Wild Protector and two tamed beasts.
 - Stormweaver: three Firestorms, Elemental Storms.
@@ -109,8 +109,8 @@ old engine may be in the list too: you may keep it.
 - Warbringer: Shield Wall shattered by Fortifying Cry, Shield Wave.
 - Ritualist: Thunderous Leap, bleeding from lightning.
 - Assassin: Shadow Assault with seven Shades.
-- Gemling Legionnaire: Oil Barrage as a wyvern.
-- Master at Arms: Earthquake with Blades of the Blackguard.
+- Gemling Legionnaire: Explosive Shot with a crossbow, Explosive Grenades on bosses.
+- Master at Arms: in work.
 - Shaman: nineteen Skeletal Snipers.
 - Disciple of Varashta: Reap from a Reaping Staff.
 - Pathfinder: eight kinds of Spirit-reserved skeletons.
